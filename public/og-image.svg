@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow1" cx="30%" cy="40%">
+      <stop offset="0%" stop-color="#ff3d5a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0a0e14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="70%" cy="60%">
+      <stop offset="0%" stop-color="#ffb800" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0a0e14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0a0e14"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- Grid lines (subtle) -->
+  <g stroke="#1e2a3a" stroke-width="0.5" opacity="0.4">
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+  </g>
+
+  <!-- Buzz dots (simulating heatmap) -->
+  <circle cx="280" cy="250" r="18" fill="#ff3d5a" opacity="0.6"/>
+  <circle cx="280" cy="250" r="30" fill="#ff3d5a" opacity="0.15"/>
+  <circle cx="350" cy="280" r="12" fill="#ff6b3d" opacity="0.5"/>
+  <circle cx="350" cy="280" r="22" fill="#ff6b3d" opacity="0.1"/>
+  <circle cx="220" cy="310" r="10" fill="#ffb800" opacity="0.4"/>
+  <circle cx="420" cy="230" r="8" fill="#00e5a0" opacity="0.4"/>
+  <circle cx="180" cy="270" r="14" fill="#ff6b3d" opacity="0.5"/>
+  <circle cx="180" cy="270" r="24" fill="#ff6b3d" opacity="0.1"/>
+
+  <circle cx="900" cy="350" r="15" fill="#ff3d5a" opacity="0.5"/>
+  <circle cx="900" cy="350" r="26" fill="#ff3d5a" opacity="0.12"/>
+  <circle cx="960" cy="380" r="10" fill="#ffb800" opacity="0.4"/>
+  <circle cx="850" cy="320" r="8" fill="#00e5a0" opacity="0.35"/>
+  <circle cx="1020" cy="340" r="12" fill="#ff6b3d" opacity="0.45"/>
+
+  <!-- Logo dot -->
+  <circle cx="100" cy="180" r="8" fill="#ff3d5a"/>
+  <circle cx="100" cy="180" r="14" fill="#ff3d5a" opacity="0.2"/>
+
+  <!-- Title -->
+  <text x="130" y="190" font-family="monospace" font-size="42" font-weight="bold" fill="#ff3d5a" letter-spacing="-1">HOTMAP</text>
+
+  <!-- Subtitle -->
+  <text x="100" y="240" font-family="sans-serif" font-size="22" fill="#8892a4">Food Signal Monitor</text>
+
+  <!-- Main tagline -->
+  <text x="100" y="380" font-family="sans-serif" font-size="48" font-weight="bold" fill="#e8edf3">Discover what's</text>
+  <text x="100" y="440" font-family="sans-serif" font-size="48" font-weight="bold" fill="#e8edf3">buzzing <tspan fill="#ff3d5a">right now</tspan></text>
+
+  <!-- Stats -->
+  <text x="100" y="520" font-family="monospace" font-size="18" fill="#556270">65 CITIES</text>
+  <text x="300" y="520" font-family="monospace" font-size="18" fill="#556270">3 DATA SOURCES</text>
+  <text x="560" y="520" font-family="monospace" font-size="18" fill="#556270">DAILY BUZZ SCORE</text>
+
+  <!-- Bottom accent line -->
+  <rect x="100" y="560" width="120" height="3" rx="1.5" fill="#ff3d5a"/>
+  <rect x="240" y="560" width="60" height="3" rx="1.5" fill="#ff6b3d" opacity="0.6"/>
+  <rect x="320" y="560" width="30" height="3" rx="1.5" fill="#ffb800" opacity="0.4"/>
+</svg>
