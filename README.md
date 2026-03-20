@@ -7,6 +7,17 @@
 ![MapLibre](https://img.shields.io/badge/MapLibre_GL-396CB2?style=flat)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
+## Screenshots
+
+### World View — 65 cities ranked by Buzz Score
+![World View](docs/screenshots/01-world-view.png)
+
+### City View — Seoul restaurants with category filters
+![Seoul View](docs/screenshots/02-seoul-view.png)
+
+### Detail Card — Restaurant info with cross-platform ratings
+![Detail Card](docs/screenshots/03-detail-card.png)
+
 ## What is HotMap?
 
 기존 맛집 서비스(구글맵, 망고플레이트)는 **누적 평점** 기반. HotMap은 **실시간 인기도(Buzz Score)**로 "지금 뜨는 맛집"을 보여줍니다.
