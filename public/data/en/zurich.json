@@ -1,0 +1,1192 @@
+{
+  "id": "zurich",
+  "name": "Zurich",
+  "nameKo": "취리히",
+  "lat": 47.3769,
+  "lng": 8.5417,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:57.040Z",
+  "brief": [
+    "<strong>Haus Hiltl</strong> is the hottest in Zurich with Buzz 87. <strong>Zeughauskeller</strong> (Buzz 86) and <strong>The Dolder Grand</strong> (Buzz 80) follow closely.",
+    "Hot zones in Zurich: Sihlstrasse 28, Bahnhofstrasse 28A, Kurhausstrasse 65. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Zurich: <strong>Restaurant</strong> (7 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Haus Hiltl",
+      "cat": "Vegan",
+      "lat": 47.373302599999995,
+      "lng": 8.5366792,
+      "buzz": 87,
+      "area": "Sihlstrasse 28",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF70",
+      "rating": "4.6",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 9.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Comfy, airy eatery for veggie salads, soups & Mediterranean fare with buffet, a ",
+      "summary": "Comfy, airy eatery for veggie salads, soups & Mediterranean fare with buffet, a la carte & takeaway.",
+      "websiteUri": "http://hiltl.ch/?utm_source=gmb%20HH%20W&utm_medium=organic&utm_campaign=Website%20Haus%20Hiltl",
+      "googleMapsUri": "https://maps.google.com/?cid=8831837250769917060&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 227 70 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Presumably the oldest vegan restaurant in the world\nPrices:\n- lunch bowl 9chf (all you can fit)\n- dinner 5chf per 100g\n\nTwo levels\n-Ground flor is mor...",
+          "author": "michał uherek",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food is genuinely excellent and there’s a huge selection of vegetarian and vegan options — you can build a plate that’s totally different every ti...",
+          "author": "Michelle Dsouza",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We dined at Haus Hiltl few times during our stay in Zurich.\nLarge vegetarian buffet offering a wide range of international dishes, suitable for both v...",
+          "author": "Michelle Ry Chong",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 3
+    },
+    {
+      "name": "Zeughauskeller",
+      "cat": "Restaurant",
+      "lat": 47.3704208,
+      "lng": 8.5399742,
+      "buzz": 86,
+      "area": "Bahnhofstrasse 28A",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF70",
+      "rating": "4.5",
+      "reviews": "13.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 13.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rustic Swiss dishes & draft beers in a 15th-century building, with oak beams & h",
+      "summary": "Rustic Swiss dishes & draft beers in a 15th-century building, with oak beams & historic artifacts.",
+      "websiteUri": "http://www.zeughauskeller.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=15622472877203166342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 220 15 15",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is an iconic spot located in the heart of Zürich. The restaurant is very busy, often crowded, with groups seated together at shared tables. The m...",
+          "author": "Lectori Salutem",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very cool restaurant located in the heart of Zurich, in an old munitions factory. Lots of cool memorabilia on the walls, artillery pieces and anti air...",
+          "author": "Julian Krywonis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are looking for a proper, traditional Swiss dining experience in the heart of Zurich, Zeughauskeller is a must-visit.\n\nThe decor and atmosphere...",
+          "author": "Darren Keague",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Dolder Grand",
+      "cat": "Bar",
+      "lat": 47.3727455,
+      "lng": 8.5731945,
+      "buzz": 80,
+      "area": "Kurhausstrasse 65",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end, 19th-century hotel offering 2 chic restaurants, plus a spa with an ind",
+      "summary": "High-end, 19th-century hotel offering 2 chic restaurants, plus a spa with an indoor pool & a gym.",
+      "websiteUri": "https://www.thedoldergrand.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11112475022291452161&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 456 60 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Dolder Grand is, in our view, one of the finest hotels in Switzerland and an example of absolute top-class hospitality in every respect. We regula...",
+          "author": "SB",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is the best hotel we have stayed in, by far. Excellent service at all times. The spa is amazing!!! The food was excellent. The views of the city ar...",
+          "author": "Brenda Daniels",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel hold a special place in my heart. We came to this hotel for many years and had so many special occasions there. The last visit was even mor...",
+          "author": "A W",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Frau Gerolds Garten",
+      "cat": "Bar",
+      "lat": 47.38566480000001,
+      "lng": 8.5193622,
+      "buzz": 80,
+      "area": "Geroldstrasse 23",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF60",
+      "rating": "4.5",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eatery serving home-style cuisine in an urban garden setting, with heated tents ",
+      "summary": "Eatery serving home-style cuisine in an urban garden setting, with heated tents in winter, plus bar.",
+      "websiteUri": "http://www.fraugerold.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=4192727051825145946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 78 971 67 64",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:45 PM",
+        "Friday: 11:00 AM – 11:45 PM",
+        "Saturday: 11:00 AM – 11:45 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We found a spot for new years eve dinner. No standard menu, we've been free to choose. Good fondue in a very nice location. The restaurant is inside a...",
+          "author": "black_bourbon87",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a fondue evening at Frau Gerolds Garten and… wow. These people don’t just pay attention to details — they worship them. Every corner is decorated ...",
+          "author": "Karl Leo",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Frau Gerolds Garten was the perfect last-day-in-Zurich spot. We went around 6pm and it wasn’t busy yet, so sitting outdoors was super relaxed — it sta...",
+          "author": "Michelle Dsouza",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Swiss Chuchi Restaurant",
+      "cat": "Restaurant",
+      "lat": 47.373163899999994,
+      "lng": 8.543659200000002,
+      "buzz": 77,
+      "area": "Rosengasse 10",
+      "price": "CHF",
+      "rating": "4.3",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hotel-adler.ch/swiss-chuchi-restaurant/",
+      "googleMapsUri": "https://maps.google.com/?cid=1831317199510827319&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 266 96 66",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:15 PM",
+        "Tuesday: 11:30 AM – 11:15 PM",
+        "Wednesday: 11:30 AM – 11:15 PM",
+        "Thursday: 11:30 AM – 11:15 PM",
+        "Friday: 11:30 AM – 11:15 PM",
+        "Saturday: 12:00 – 11:15 PM",
+        "Sunday: 12:00 – 11:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1stv trip of the year to Europe and in Switzerland fir a few days.  Headed to the historical old town for dinner and festivals.\n\nWas in the mood for F...",
+          "author": "Happy Lappy",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We are so glad our hotel concierge recommended this fondue restaurant in Old Town Zurich. We had a lovely dining experience! There was no waiting in l...",
+          "author": "Maria Vee",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best place in old town Zürich, my girls took me here to celebrate my birthday and it was fantastic from cheese fondue to our meals it was best food we...",
+          "author": "Sam Plav",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "mit&ohne kebab",
+      "cat": "Takeout",
+      "lat": 47.375850299999996,
+      "lng": 8.516258,
+      "buzz": 77,
+      "area": "Badenerstrasse 248",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF20",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.mitundohne.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4261260713819968479&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:30 PM",
+        "Saturday: 11:00 AM – 11:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "What a fantastic kebab place. They always have a a queue inside and outside the shop. Such brilliantly new baked bread, it was oozing all the right fl...",
+          "author": "Richa Thaper",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best kebab in Zürich 🥙🔥\nWe’ve been here many times, and it never disappoints! The kebabs are generous in size, packed with flavourful, tender meat t...",
+          "author": "Palate Pilgrim",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent kebab shop in Zurich, fresh baked bread, soft and crisp from the outside. The beef is kebab is great. The best in town. They are generous. H...",
+          "author": "A B",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Samigo Amusement",
+      "cat": "Brunch",
+      "lat": 47.3588617,
+      "lng": 8.537022,
+      "buzz": 74,
+      "area": "Mythenquai 59",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip lakeside eatery serving global fare including small plates, burgers & pizza,",
+      "summary": "Hip lakeside eatery serving global fare including small plates, burgers & pizza, plus Sunday brunch.",
+      "websiteUri": "https://samigo.ch/de/garden-restaurant/",
+      "googleMapsUri": "https://maps.google.com/?cid=7584982947263159334&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 405 61 61",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "​A truly wonderful night out! The food was fantastic and the atmosphere was lovely, but it was the service that made our evening truly special. Our se...",
+          "author": "From Ann With Love",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good food\nNice menu\nFriendly service/ kids friendly\nLove this place inside in winter and outside in summer. We are often here and we are happy every t...",
+          "author": "P S",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our friend who is local to the area took us here for brunch. It wasn't too busy when we dined, we sat outside. The service was attentive, efficient an...",
+          "author": "Venenosa",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ruby Mimi Hotel & Bar",
+      "cat": "Restaurant",
+      "lat": 47.376198599999995,
+      "lng": 8.5410802,
+      "buzz": 73,
+      "area": "Beatenpl. 4",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed rooms, some with balconies, in an old-world hotel featuring a movie loun",
+      "summary": "Relaxed rooms, some with balconies, in an old-world hotel featuring a movie lounge & a 24-hour bar.",
+      "websiteUri": "https://www.ruby-hotels.com/hotels-destinations/zurich/ruby-mimi",
+      "googleMapsUri": "https://maps.google.com/?cid=10005259597738783714&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 244 10 60",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I gotta tell you. This hotel has been such a find. A hidden gem, a sanctuary for cool vibes and what a welcoming and helpful staff (Lena and Becky - l...",
+          "author": "Alex LaFerney",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "By complete accident using HotelTonight on a business trip to Zurich in June 2024, I came across this quirky hotel that is centrally located adjacent ...",
+          "author": "Edward Amorosi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a great hotel, located close to the train and bus stations, so walking around to see the many museum's, historical buildings/churches and lake...",
+          "author": "Klaudia Knight",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Volkshaus",
+      "cat": "Restaurant",
+      "lat": 47.3755922,
+      "lng": 8.527135,
+      "buzz": 71,
+      "area": "Stauffacherstrasse 60",
+      "price": "CHF",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Multipurpose venue, founded 1910, with theater hosting music & drama events, plu",
+      "summary": "Multipurpose venue, founded 1910, with theater hosting music & drama events, plus restaurant & bar.",
+      "websiteUri": "https://www.restaurantvolkshaus.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=8808000689993093873&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 242 11 55",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everything was absolutely delicious—from the fresh tartare and tender tagliata to the crispy cordon bleu. The pistachio tiramisu and chocolate dessert...",
+          "author": "Nastasia López Borbolla",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good food and top service ina very appropriate atmosphere. We were a aprty a aix people and really enjoyed the dinner. Great value, great locatio...",
+          "author": "Carsten Kreuzer",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Incredible restaurant, great Menu and Andrew is an incredible host, the house is lucky to have him!",
+          "author": "Matt Payne",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "25hours Hotel Zürich Langstrasse",
+      "cat": "Bar",
+      "lat": 47.380297,
+      "lng": 8.5285875,
+      "buzz": 69,
+      "area": "Langstrasse 150",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy boutique hotel with station views, Levantine dining & a cozy bar, plus lo",
+      "summary": "Trendy boutique hotel with station views, Levantine dining & a cozy bar, plus loaner Minis & bikes.",
+      "websiteUri": "http://www.25hours-hotels.com/zurich-langstrasse",
+      "googleMapsUri": "https://maps.google.com/?cid=11851674631488653027&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 576 50 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "After surviving a passport control queue that felt long enough to qualify as a second flight, walking into 25Hours Hotel Zurich was pure bliss. We’d b...",
+          "author": "Lion-in-London-Town",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Fun hotel with a great design and a lively atmosphere. The rooms were comfortable and the breakfast and bar were both very good. The only downside was...",
+          "author": "Our Own Path - Kassie and Rick",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "This is a design hotel with specific things to love about. The decor is wonderful from checkin to the room signs. Has amazing food and drinks options ...",
+          "author": "Deepak Tandon",
+          "time": "4 weeks ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Museum Rietberg",
+      "cat": "Cafe",
+      "lat": 47.3589294,
+      "lng": 8.530225,
+      "buzz": 68,
+      "area": "Gablerstrasse 15",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Non-European artworks displayed within a 19th-century villa & landmark modern ex",
+      "summary": "Non-European artworks displayed within a 19th-century villa & landmark modern extension.",
+      "websiteUri": "https://rietberg.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=11440481731248290717&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 415 31 31",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 5:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 5:00 PM",
+        "Friday: 10:00 AM – 5:00 PM",
+        "Saturday: 10:00 AM – 5:00 PM",
+        "Sunday: 10:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Lovely small museum divided in two building, an old mansion and a more contemporary part.\nCollections are nice and overall well presented.\nIt is locat...",
+          "author": "Romain S",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Museum is nice. Park is great and free.\n\nMuseum Rietberg is dedicated to non-European art and is composed of several historic villas.\n\nThe main buildi...",
+          "author": "Kent Wang",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s a hidden gem. A little bit slope climbing from the tram station. The number of collections will almost surely exceed your expectation given the s...",
+          "author": "Yulan Zhou",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Babu's",
+      "cat": "Brunch",
+      "lat": 47.3731034,
+      "lng": 8.5343354,
+      "buzz": 68,
+      "area": "Löwenstrasse 1",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF30",
+      "rating": "4.4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern flavors combine on the light menu of this sophisticated cafe serving espr",
+      "summary": "Modern flavors combine on the light menu of this sophisticated cafe serving espresso drinks.",
+      "websiteUri": "http://babus.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=9462823063812511376&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 307 10 10",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Babu’s Brunch was really nice with fresh ingredients and everything tasted high quality. On weekends you should definitely reserve, otherwise the wait...",
+          "author": "Moh Pey",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A charming cafe that delights with both exquisite pastries and premium specialty coffee. Don't miss the cinnamon rolls — they're absolutely phenomenal...",
+          "author": "A S",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The cafe has a lovely atmosphere and friendly staff.\n\nThey have gluten free options including bread and sweets, managed to substitute the bread for my...",
+          "author": "Ahmed Abdulmajeed",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baur au Lac",
+      "cat": "Restaurant",
+      "lat": 47.367301,
+      "lng": 8.539371000000001,
+      "buzz": 65,
+      "area": "Talstrasse 1",
+      "price": "CHF",
+      "rating": "4.6",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Swanky rooms & suites in a grand, luxe 1844 hotel offering 4 posh restaurants & ",
+      "summary": "Swanky rooms & suites in a grand, luxe 1844 hotel offering 4 posh restaurants & canal views.",
+      "websiteUri": "https://www.bauraulac.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=11054400127337865529&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 220 50 20",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our stay at the Baur au Lac was truly exceptional. From the moment we arrived, we felt genuinely welcomed and cared for with remarkable warmth and pro...",
+          "author": "Guy Estoppey",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at Baur au Lac and truly loved every moment of it.\n\nThe rooms are absolutely beautiful, elegant, comfortable, and finished with...",
+          "author": "Maxime Schmid",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Going to Baur au Lac for cocktails is truly an experience in itself.\n\nWe paid around €50 per person for two cocktails each, and it was absolutely wort...",
+          "author": "Lucia Walther Montenegro",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald’s",
+      "cat": "Restaurant",
+      "lat": 47.3767013,
+      "lng": 8.5403486,
+      "buzz": 65,
+      "area": "Bahnhofplatz 5",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF20",
+      "rating": "3.7",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com/ch/fr-ch/location/z-rich-bahnhofplatz/780077.html?gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTYtH6rTm0Ddqgh4oFcui3wEvmff2RMGfpEc0j3XvWmMOn-tLJxr0EcaAoE_EALw_wcB?utm_source=google&utm_medium=Yext&utm_campaign=780077",
+      "googleMapsUri": "https://maps.google.com/?cid=11739285656891700590&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 211 80 70",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 1:00 AM",
+        "Tuesday: 8:00 AM – 1:00 AM",
+        "Wednesday: 8:00 AM – 1:00 AM",
+        "Thursday: 8:00 AM – 3:00 AM",
+        "Friday: 8:00 AM – 6:00 AM",
+        "Saturday: 8:00 AM – 7:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I waited 1 hour and 10 minutes before I had to leave, to catch my train.\nThere was a American family of 6 they had waited longer, and also had to run ...",
+          "author": "Dag Brunstad",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I never thought a McDonald’s could feel like fine dining, but this one proved me wrong. The staff greeted me like I was royalty, and my burger arrived...",
+          "author": "Matthias McConnell",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Staff was very friendly and came to talk to us. The food was actually surprisingly good, probably one of the best Mcdonald’s I have ever tried. I had ...",
+          "author": "Eugene Wang",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Europaallee",
+      "cat": "Restaurant",
+      "lat": 47.3776637,
+      "lng": 8.534512399999999,
+      "buzz": 63,
+      "area": "Europaallee",
+      "price": "CHF",
+      "rating": "4.4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary shopping compound featuring boutiques, cafes, hip restaurants & eve",
+      "summary": "Contemporary shopping compound featuring boutiques, cafes, hip restaurants & events.",
+      "websiteUri": "http://www.europaallee.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=14237476507968471391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:30 PM",
+        "Tuesday: 6:00 AM – 9:30 PM",
+        "Wednesday: 6:00 AM – 9:30 PM",
+        "Thursday: 6:00 AM – 9:30 PM",
+        "Friday: 6:00 AM – 9:30 PM",
+        "Saturday: 7:30 AM – 9:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Europaallee in Zurich is a vibrant and modern area that perfectly blends urban style with Swiss charm. The architecture is sleek, the streets are clea...",
+          "author": "Onlysterbsli",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Europaallee is Zürich’s modern side — a sleek, contemporary shopping centre just steps from the main train station (Zürich HB). Inside you'll find spo...",
+          "author": "Tasha (AutismFamilyTravelGuide)",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great open area and there are a lot of public events happening here all around the year (e.g. Christmas market, Food Zurich, Bike fest etc). A lot of ...",
+          "author": "Palak Kashyap",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Luigia Zurich",
+      "cat": "Italian",
+      "lat": 47.3704873,
+      "lng": 8.5354656,
+      "buzz": 61,
+      "area": "Talstrasse 61",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF80",
+      "rating": "4.1",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.luigia.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=1331206940435164944&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 700 22 22",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 PM, 6:00 – 10:30 PM",
+        "Tuesday: 11:30 AM – 2:00 PM, 6:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 2:00 PM, 6:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 2:00 PM, 6:00 – 10:30 PM",
+        "Friday: 11:30 AM – 2:00 PM, 6:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is one of my absolute favourite places to have Italian food in Zurich! Their pizzas are so good and fluffy, their pastas are really delicious and...",
+          "author": "Sabrina Scherer",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything ran smoothly and the quality was excellent. The experience felt genuinely authentic, and I was especially impressed to find a proper OG mar...",
+          "author": "Dhruv Gupta",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food was good but overprized. The pasta portion was limited and for 25-30 chf! And tiramisu 13chf! The pizzas are homemade, you can see how they m...",
+          "author": "Jennifer",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seebad Enge",
+      "cat": "Bar",
+      "lat": 47.361633999999995,
+      "lng": 8.5367532,
+      "buzz": 58,
+      "area": "Mythenquai 9",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple outside bar with wood decking at lakeside resort, open in summer, serving",
+      "summary": "Simple outside bar with wood decking at lakeside resort, open in summer, serving BBQs & light bites.",
+      "websiteUri": "http://www.seebadenge.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=1457114483756530746&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 201 38 89",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What an amazing place with incredible views.  Unfortunately the day we were here, it had just snowed, so the piers were tight to get in and out of, bu...",
+          "author": "Nathan Choler",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Always very busy, but come in the mornings to the women’s side and you’ll get to relax with an unobstructed beautiful view on the lake and the alps. S...",
+          "author": "Jasmin Vu",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love this Badi. I go to the Ladies section. The bar has nice healthy food at reasonable prices, but they have always stress. Lockers, showers, wc, etc...",
+          "author": "harly MW",
+          "time": "8 months ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Steakhouse Old Town",
+      "cat": "Steak",
+      "lat": 47.37368310000001,
+      "lng": 8.543581399999999,
+      "buzz": 54,
+      "area": "Niederdorfstrasse 19",
+      "price": "CHF",
+      "rating": "4.3",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Generous meat & seafood dishes served in a rustic destination with a seasonal te",
+      "summary": "Generous meat & seafood dishes served in a rustic destination with a seasonal terrace.",
+      "websiteUri": "https://www.steakhouse-oldtown.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=4118669160424482622&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 43 321 84 84",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:30 PM",
+        "Saturday: 10:00 AM – 11:30 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing place — everything was top-notch. We ordered the meat platter for two, and it was perfect: great quality and incredible flavor. We loved the h...",
+          "author": "Ilya Smolienko",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good food, kind and service oriented staff. Thank you Konstantin for an amazing service. Made our last night in Zurich happy.\n\nWe initially went to Si...",
+          "author": "Ryan Paul",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Restaurant ambience was good. Staff were welcoming and made recommendations accordingly. However some service consistency could have been improved.\n\nA...",
+          "author": "Ridtz Rahmat",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 3
+    },
+    {
+      "name": "Swiss Casino Zürich",
+      "cat": "Bar",
+      "lat": 47.373253899999995,
+      "lng": 8.532750499999999,
+      "buzz": 54,
+      "area": "Gessnerallee 3/5",
+      "price": "CHF",
+      "rating": "3.9",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Gaming house with tables for blackjack, poker & roulette, plus slot machines & c",
+      "summary": "Gaming house with tables for blackjack, poker & roulette, plus slot machines & cocktail bars.",
+      "websiteUri": "https://www.swisscasinos.ch/zuerich",
+      "googleMapsUri": "https://maps.google.com/?cid=11999385423683890357&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 43 330 30 30",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 4:00 AM",
+        "Tuesday: 11:00 AM – 4:00 AM",
+        "Wednesday: 11:00 AM – 4:00 AM",
+        "Thursday: 11:00 AM – 4:00 AM",
+        "Friday: 11:00 AM – 6:00 AM",
+        "Saturday: 11:00 AM – 6:00 AM",
+        "Sunday: 11:00 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place has a lot of cool promotions. I was here on chinese new year and they had a lot of asian theme stuff like karaoke, muy thai, chinese instru...",
+          "author": "Ray Chen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a lovely surprise on Chinese New Year's Eve at the Swiss Casino Zurich. Thank you for the wonderful entertainment.",
+          "author": "mikx",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Swiss Casino Zürich was an interesting experience. The place is quite strict with rules and has a very quiet atmosphere, which feels a bit intense at ...",
+          "author": "Dalia Beaini",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grand Café Lochergut",
+      "cat": "Cafe",
+      "lat": 47.375808,
+      "lng": 8.516991599999999,
+      "buzz": 48,
+      "area": "Badenerstrasse 230",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF60",
+      "rating": "4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Smart eatery serving Mediterranean & Middle Eastern specialties. plus cocktails,",
+      "summary": "Smart eatery serving Mediterranean & Middle Eastern specialties. plus cocktails, wine & beer.",
+      "websiteUri": "https://www.lochergut.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=17510662514057334056&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 212 13 14",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 11:00 PM",
+        "Tuesday: 7:30 AM – 11:00 PM",
+        "Wednesday: 7:30 AM – 11:00 PM",
+        "Thursday: 7:30 AM – 11:00 PM",
+        "Friday: 7:30 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Got a couple of cappuccinos and oat milk while we waited to get out Airbnb in the morning. A nice cozy cafe with smiling staff. Clean washrooms and go...",
+          "author": "Vishal Kumarr Chadha",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice atmosphere. Good if you have allergies or intolerances, as the menu has allergens labels.",
+          "author": "Cristina Cayo Ascencio",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Overall a nice cafe. We tried their cheesecake and chocolate cake and both very delicious. The waitress serving us seemed slightly unhappy to be there...",
+          "author": "Ag Jucht",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    }
+  ]
+}

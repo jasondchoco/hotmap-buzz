@@ -1,0 +1,1117 @@
+{
+  "id": "yangon",
+  "name": "Yangon",
+  "nameKo": "양곤",
+  "lat": 16.8661,
+  "lng": 96.1951,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:27.145Z",
+  "brief": [
+    "<strong>Burbrit Craft Beer @North Dagon, Yangon</strong> is the hottest in Yangon with Buzz 86. <strong>Wake n' Bake</strong> (Buzz 77) and <strong>Mya Nandar Thai Food & BBQ</strong> (Buzz 74) follow closely.",
+    "Hot zones in Yangon: U Wisara Rd. <strong>1</strong> places with Buzz 80+.",
+    "Top category in Yangon: <strong>Restaurant</strong> (8 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Burbrit Craft Beer @North Dagon, Yangon",
+      "cat": "Bar",
+      "lat": 16.8667144,
+      "lng": 96.1784875,
+      "buzz": 86,
+      "area": "U Wisara Rd",
+      "price": "K",
+      "rating": "4.4",
+      "reviews": "757",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 757 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 757 reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.burbrit.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10156796261714011520&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 44995 0395",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I tried the Burbrit Mandalay Wheat Beer, and it was a pleasant surprise. The beer has a bright golden color with a nice foamy head. The aroma is light...",
+          "author": "Boe Shall Myohtet",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I am a fan of this local brewery. They are of high quality, and good variety as well. Price is okay, not so expensive and not cheap either. Now, for t...",
+          "author": "Theha Khant",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s really nice to drink quietly and peacefully here. The food is just the way I like it, and thanks to the friendly and attentive staff, I feel very...",
+          "author": "Yoon Htet May",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wake n' Bake",
+      "cat": "Cafe",
+      "lat": 16.8480998,
+      "lng": 96.18179640000001,
+      "buzz": 77,
+      "area": "No. 941 (A Thitsar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K40,000",
+      "rating": "4.1",
+      "reviews": "468",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 468 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/wakenbake.ygn.mm",
+      "googleMapsUri": "https://maps.google.com/?cid=2681817537230251395&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 798 407510",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It is present on Thitsar Road, South Okalapa, Yangon. Car parking is not huge. This shop present near bus station. This is nice decoration and the cus...",
+          "author": "Aye Aung Ko",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The most famous place for durian food and most of the deserts are fantastic and creative. Their signature is also durian flavoured deserts. Must try o...",
+          "author": "Phone Thit Aung",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Although this place is listed as a bakery, it is widely known for selling good quality Durians at very fair price. It is best to follow its facebook p...",
+          "author": "Kyaw Thu",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mya Nandar Thai Food & BBQ",
+      "cat": "Thai",
+      "lat": 16.8457663,
+      "lng": 96.17888049999999,
+      "buzz": 74,
+      "area": "1228 Thitsar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K50,000",
+      "rating": "4.1",
+      "reviews": "269",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 269 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13607238692278311136&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 40377 3944",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:30 PM",
+        "Tuesday: 10:30 AM – 10:30 PM",
+        "Wednesday: 10:30 AM – 10:30 PM",
+        "Thursday: 10:30 AM – 10:30 PM",
+        "Friday: 10:30 AM – 10:30 PM",
+        "Saturday: 10:30 AM – 10:30 PM",
+        "Sunday: 10:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Simple Thai restaurant.\nFood is normal and already adapted to the local taste.\n\nService is a bit slow but the crews are attentive.\n\nAtmosphere: Outsid...",
+          "author": "Akkarin Borihankijpiboon",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tasty and Fresh Foods Menus Good Air and Outdoor Environment, Good for dinner and Gathering , Meeting and Appointment also. Chill and Relax Please, Wa...",
+          "author": "aungkhaing thaw",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good and reasonably priced Thai food …\nPlace could get a bit crowded on the weekends but their service remains quite attentive …",
+          "author": "eddie ykk",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "K2 KTV",
+      "cat": "Bar",
+      "lat": 16.8812106,
+      "lng": 96.17617179999999,
+      "buzz": 73,
+      "area": "No 206-A Minyekyawswar Street",
+      "price": "K",
+      "rating": "4.1",
+      "reviews": "253",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 253 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2026960260016624313&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 787 872999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good services & Cheap",
+          "author": "Hnin Kalayar",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good morning beautiful lady hope you're feeling better soon and you have been in touch for me",
+          "author": "U Than Aung",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice sound system and rooms decorating are very looks nice.",
+          "author": "Htet Win Lwin",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Pentagon",
+      "cat": "Cafe",
+      "lat": 16.8850527,
+      "lng": 96.1925,
+      "buzz": 70,
+      "area": "Maharbandula Road",
+      "price": "K",
+      "priceRange": "K1~K60,000",
+      "rating": "4.1",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 193 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/CafePentagon.NorthDagon/",
+      "googleMapsUri": "https://maps.google.com/?cid=2292759572179656414&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 979 732781",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "𝗤𝘂𝗶𝗲𝘁 & 𝗣𝗲𝗮𝗰𝗲𝗳𝘂𝗹 𝗣𝗹𝗮𝗰𝗲 🍀\n\nThis place is a quiet and peaceful spot in this area. I can relax and enjoy my time here. The place is co...",
+          "author": "Dr.OG-ACKoKoMAR",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "I recently visited Cafe Pentagon and had a wonderful experience enjoying their live show of Classic Myanmar songs. The ambiance was cozy, and the musi...",
+          "author": "Ko Oo",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The most I love coffee shop in Yangon. Food are nice, clean and beautiful. You can also serve Ice cold beer, wine, cocktail and whiskey bottle. There ...",
+          "author": "Jack NayLa",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pyinnyar Lan Htate - A Thote Sine",
+      "cat": "Restaurant",
+      "lat": 16.849924700000003,
+      "lng": 96.1775686,
+      "buzz": 69,
+      "area": "Nandawin Market",
+      "price": "K",
+      "priceRange": "K1~K10,000",
+      "rating": "3.9",
+      "reviews": "447",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 447 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4898634830570347159&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 45001 0398",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 7:00 PM",
+        "Tuesday: 10:30 AM – 7:00 PM",
+        "Wednesday: 10:30 AM – 7:00 PM",
+        "Thursday: 10:30 AM – 7:00 PM",
+        "Friday: 10:30 AM – 7:00 PM",
+        "Saturday: 10:30 AM – 7:00 PM",
+        "Sunday: 10:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Must try if you are lover of Myanmar street foods. Especially chilli & termire sauce for Myanmar noddle salad. Tasty and price reasonable. I give over...",
+          "author": "Thet Tun Oo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "There were plenty of options for skewers (not sure what to call them, haha). It was quite crowded on the weekend—we had to wait for a seat and ended u...",
+          "author": "Patricia",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Burmese kinda variety snacks available though place is a bit tight. Have to go early when there is popular among locals, they sold out fast. Foods tas...",
+          "author": "May",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK"
+    },
+    {
+      "name": "Parisian Cake & Coffee",
+      "cat": "Bakery",
+      "lat": 16.870574299999998,
+      "lng": 96.1914145,
+      "buzz": 68,
+      "area": "1225 Pinlon Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4.2",
+      "reviews": "59",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 59 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7546570149963367743&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 295280",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 7:30 PM",
+        "Tuesday: 7:30 AM – 7:30 PM",
+        "Wednesday: 7:30 AM – 7:30 PM",
+        "Thursday: 7:30 AM – 7:30 PM",
+        "Friday: 7:30 AM – 7:30 PM",
+        "Saturday: 7:30 AM – 7:30 PM",
+        "Sunday: 7:30 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1. Taste and Quality:\n\nOne reviewer highlighted the yogurt cake as a standout, calling it \"surprisingly very good.\" Other favorites included the choco...",
+          "author": "Han Sak",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love this bakery, it's my go to since I live near it and the cakes never disappoint. The coffee is great too, and the interior of the shop is clean an...",
+          "author": "NayNay",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Clean, quiet and nice shop to chill with a cup of coffee and a piece of cake or a toast of bread if you wish to. Customer services are good enough to ...",
+          "author": "sithu hein",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chilli Pot North Dagon",
+      "cat": "Restaurant",
+      "lat": 16.8671134,
+      "lng": 96.18544519999999,
+      "buzz": 67,
+      "area": "9 Pinlon Rd",
+      "price": "K",
+      "rating": "4.4",
+      "reviews": "44",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 44 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17461428065291077245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 955 223874",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 8:30 PM",
+        "Tuesday: 10:30 AM – 8:30 PM",
+        "Wednesday: 10:30 AM – 8:30 PM",
+        "Thursday: 10:30 AM – 8:30 PM",
+        "Friday: 10:30 AM – 8:30 PM",
+        "Saturday: 10:30 AM – 8:30 PM",
+        "Sunday: 10:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A cozy place for chilli pot lovers\n2 storey building with parking area in front of the shop\nStaff are too friendly and serving time is not too long\nOn...",
+          "author": "Alicia",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "a great spot for a delicious mala xiang guo. The atmosphere is cozy and the service is excellent. The staffs are super attentive and genuinely cares a...",
+          "author": "Aye Nyein",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favorite go to place for Mala Xian Guo. More parking lot will be very appreciated.",
+          "author": "Here And There Wanderer",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Chilli Pot ( North Dagon)",
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Steak Village",
+      "cat": "Restaurant",
+      "lat": 16.8731419,
+      "lng": 96.1758024,
+      "buzz": 66,
+      "area": "529 U Wisara Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4.1",
+      "reviews": "82",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 82 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2687789409465446909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 776 685122",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 9:30 PM",
+        "Tuesday: 12:00 – 9:30 PM",
+        "Wednesday: 12:00 – 9:30 PM",
+        "Thursday: 12:00 – 9:30 PM",
+        "Friday: 12:00 – 9:30 PM",
+        "Saturday: 12:00 – 9:30 PM",
+        "Sunday: 12:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I was in the neighborhood and was lunch time. The name Steak Village attracted me as i passed by. Turns out steak is just one type and they sell a lot...",
+          "author": "Theha Khant",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Yummy 😋 food and different steaks at reasonable price are available here. Prior reservation is recommended especially in the evening, or else it's di...",
+          "author": "Aung Aung",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Steak Village offers tasty steaks and both open and indoor seating. However, waiting times are abnormally long. Service needs significant improvement ...",
+          "author": "Hein Thaw (ဟိန်း‌သော်)",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ဝိုင်းခြုံမ (အကြော်ဆိုင်)",
+      "cat": "Restaurant",
+      "lat": 16.8801344,
+      "lng": 96.1957304,
+      "buzz": 63,
+      "area": "Shwe Gon Thiri St",
+      "price": "K",
+      "priceRange": "K1~K10,000",
+      "rating": "3.8",
+      "reviews": "195",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 195 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7344368569266309340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 321226",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 5:30 PM",
+        "Wednesday: 11:00 AM – 5:30 PM",
+        "Thursday: 11:00 AM – 5:30 PM",
+        "Friday: 11:00 AM – 5:30 PM",
+        "Saturday: 11:00 AM – 5:30 PM",
+        "Sunday: 11:00 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "ဘူးသီးကြော် အကောင်းဆုံး\nVarieties of Burmese Fritters are available.\nGourd, Onion, pennywort, lady finger, bamboo-shoot, potato, corn, tofu, different...",
+          "author": "Ei Mon Naing",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "not to good. oily",
+          "author": "Zaw Moe Han",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nice little side of the road crisp fied veges shop. Outdoor tables. Parking is on the side of the road. Tricky.",
+          "author": "Aung Than Oo",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lu Lar Lar Lay",
+      "cat": "Bar",
+      "lat": 16.881605,
+      "lng": 96.1768644,
+      "buzz": 62,
+      "area": "Min Ye Kyaw Swar Rd",
+      "price": "K",
+      "rating": "4.3",
+      "reviews": "34",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 34 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4058480804313449185&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 44053 5535",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fair price for live night. Hospitable waiters, Clean and new room.",
+          "author": "Nyan Win",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "“The sound system delivers impressive quality, especially for the price paid.”",
+          "author": "Cueen Pearl Myanmar",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best of the best\nThe sound system is very good. I recommend this place to people who value sound.",
+          "author": "zawmyo naing",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dragon Pot Malatang South Okkalapa",
+      "cat": "Chinese",
+      "lat": 16.8507179,
+      "lng": 96.1766768,
+      "buzz": 62,
+      "area": "1175a Thu Mingalar Rd",
+      "price": "K",
+      "rating": "4.2",
+      "reviews": "39",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 39 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5994219989542550267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 880 005286",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Even spice level 2 wasn’t hot enough, so if you can handle it, go for the highest. The side dishes come after we finish the main dish, haha",
+          "author": "Patricia",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "You can choose your spice level and soup options, such as Bone Soup, Mala Tang, Sichuan Mala Tang, and Mala Pan Pan (this one doesn’t include soup and...",
+          "author": "Aung Phyo Wai",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's a nice place for Malatang, and their bone soup is quite good. Next time, I'll ask them to make it less salty. I might go back again.",
+          "author": "Mai Aye Aye Aung",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Dragon Pot Malatang (South Okkalapa)",
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Green House Cafe & Lounge",
+      "cat": "Cafe",
+      "lat": 16.853826899999998,
+      "lng": 96.17444839999999,
+      "buzz": 61,
+      "area": "5 Wards",
+      "price": "K",
+      "priceRange": "K20,000~K50,000",
+      "rating": "4.1",
+      "reviews": "54",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 54 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5960852148737059339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 944 222666",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 8:00 PM",
+        "Tuesday: 7:00 AM – 8:00 PM",
+        "Wednesday: 7:00 AM – 8:00 PM",
+        "Thursday: 7:00 AM – 8:00 PM",
+        "Friday: 7:00 AM – 8:00 PM",
+        "Saturday: 7:00 AM – 8:00 PM",
+        "Sunday: 7:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A cozy spot to meet up, featuring stylish interior design and a warm atmosphere. The food and drinks are good as well. They stay open until 9 PM, whic...",
+          "author": "Karlene Sebastian",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The cafe lounge lives up to its name, providing a cozy, lush green environment with a refreshing and natural vibe. The decor incorporates plenty of pl...",
+          "author": "Ei Mon Naing",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Excellent food and drinks but the service needs a bit of work. When we sat down, we were told to wait and then they sent someone to order. We said we ...",
+          "author": "Helen",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ဝက်ဘုရင်(ပြိုင်စံရှား)",
+      "cat": "Restaurant",
+      "lat": 16.8905669,
+      "lng": 96.19104310000002,
+      "buzz": 61,
+      "area": "Myay tine",
+      "price": "K",
+      "priceRange": "K5,000~K10,000",
+      "rating": "4",
+      "reviews": "67",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 67 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4947228227465662848&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 42529 9446",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:01 – 5:00 PM",
+        "Tuesday: 12:01 – 5:00 PM",
+        "Wednesday: 12:00 – 5:00 PM",
+        "Thursday: 12:01 – 5:00 PM",
+        "Friday: 12:01 – 5:00 PM",
+        "Saturday: 12:01 – 5:00 PM",
+        "Sunday: 12:01 – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The pork stick at this restaurant is amazing. It’s big and very tasty, making each bite satisfying. Because it’s so delicious, many people want it. It...",
+          "author": "Khin Yupar Thinn",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "The pork chops are very tasty. Everyone who comes and eats them will get a free tamarind juice.",
+          "author": "Kki Gyi",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Taste is acceptable and price is reasonable. they provide welcome drink but I noticed some flies",
+          "author": "MAUNG MAUNG",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Star Indian Restaurant",
+      "cat": "Restaurant",
+      "lat": 16.8393949,
+      "lng": 96.1929698,
+      "buzz": 61,
+      "area": "15 Yadanar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "3.8",
+      "reviews": "156",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 156 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17113608192688567527&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 40153 7873",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Delicuous Authentic Indian food. Stuffs are very friendly with great services. A little extra taste of tamarind sauce in some curries (such as fish he...",
+          "author": "Tin Ko",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I highly recommend Fried Mutton and Mutton Tripe cuisine. If you come around 12:00 PM, seat are very limited. Most of the cuisine set menu around 9000...",
+          "author": "Aung Phyo Wai",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's a very good restaurant...you can order whatever you want, not just takeaway. The seating area is spacious, so you can eat whenever you want...if ...",
+          "author": "LearnEnglishWith KYA",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Black Beard Bar B3",
+      "cat": "Bar",
+      "lat": 16.8683042,
+      "lng": 96.1789503,
+      "buzz": 59,
+      "area": "No.844/845/846 U Wisara Rd",
+      "price": "K",
+      "rating": "3.8",
+      "reviews": "132",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 132 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/BlackBeardBarB3",
+      "googleMapsUri": "https://maps.google.com/?cid=12040827913077724258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 885 998833",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Nice place to chill and fun with girl and high",
+          "author": "Aung bai",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "getting good taste for  all food and great drink we`d got   at Shwe Palinn Food Center .... 😁",
+          "author": "zar ni",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delightful experience! The restaurant and bar exude a vibrant ambiance, perfect for any occasion. The menu boasts a diverse array of delectable dishes...",
+          "author": "Zaw Min Htay",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pinlon Lounge Bar & Restaurant",
+      "cat": "Bar",
+      "lat": 16.8659007,
+      "lng": 96.1845329,
+      "buzz": 59,
+      "area": "Thin Win Street",
+      "price": "K",
+      "priceRange": "K20,000~K30,000",
+      "rating": "4.1",
+      "reviews": "41",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 41 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4695909001437306742&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 940 400666",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food tastes good, the place feels comfortable, and the prices are fair.",
+          "author": "Stella Su",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Pinlon Lounge offers a delightful outdoor atmosphere with comfortable seating and ambient lighting. The indoor space is equally inviting, featuring st...",
+          "author": "Hein Thaw (ဟိန်း‌သော်)",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Mosquitoes bite around outdoor and indoor.  Price are expensive",
+          "author": "Thet lwin",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "O Sushi South Okkala",
+      "cat": "Japanese",
+      "lat": 16.848974,
+      "lng": 96.1932231,
+      "buzz": 58,
+      "area": "သံသုမာလမ်း",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4",
+      "reviews": "56",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 56 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Osushi-Tamwe-102845429236866/",
+      "googleMapsUri": "https://maps.google.com/?cid=9685946607870653585&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 952781",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sushi buffet! Price is reasonable compared to it's sushi setting.\nAlthough u can't expect every menu items u see on usual sushi bar.  Kinda budget fri...",
+          "author": "Naywon thar1997",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Space is a little tight but taste and service is good.",
+          "author": "MinThant Hein",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "If you enjoy meat(like salmon/tuna) more than mayonnaise and rice in sushi/maki/nigiri, this place is not very recommended as it usually puts rice in ...",
+          "author": "Su Myat Min Khin",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ကရင်မလေးဇလုံထမင်းနယ်",
+      "cat": "Restaurant",
+      "lat": 16.8767453,
+      "lng": 96.1819493,
+      "buzz": 49,
+      "area": "Street Bo Min Yaung Road",
+      "price": "K",
+      "rating": "4",
+      "reviews": "5",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9752299442281578214&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 42010 6259",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "White rice is served with fried chicken and noodles, and served with a variety of vegetables. For the meat, you can choose a Myanmar-style dish. The d...",
+          "author": "Leo Tao",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "မင်းသားကြီး (ထမင်းဆိုင်)",
+      "cat": "Restaurant",
+      "lat": 16.8670734,
+      "lng": 96.1840672,
+      "buzz": 45,
+      "area": "V58M+RHQ",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "3.6",
+      "reviews": "17",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 17 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10695343260980373316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 7:00 PM",
+        "Tuesday: 9:00 AM – 7:00 PM",
+        "Wednesday: 9:00 AM – 7:00 PM",
+        "Thursday: 9:00 AM – 7:00 PM",
+        "Friday: 9:00 AM – 7:00 PM",
+        "Saturday: 9:00 AM – 7:00 PM",
+        "Sunday: 9:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Good",
+          "author": "NYI NYI AUNG",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The shop is small but the taste is good and the price is reasonable.",
+          "author": "Climber Poe Pin",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "It's good, it's good, the rice cake doesn't hurt your teeth, even if you eat a spoonful, it costs 12,000 won per cake.",
+          "author": "Shwe Min Thar",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "MMK",
+      "priceLevel": 2
+    }
+  ]
+}

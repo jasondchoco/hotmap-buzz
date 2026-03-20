@@ -1,0 +1,1330 @@
+{
+  "id": "rome",
+  "name": "Rome",
+  "nameKo": "로마",
+  "lat": 41.9028,
+  "lng": 12.4964,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:50.864Z",
+  "brief": [
+    "<strong>La Nuova Piazzetta</strong> is the hottest in Rome with Buzz 93. <strong>Tonnarello</strong> (Buzz 92) and <strong>Nannarella</strong> (Buzz 90) follow closely.",
+    "Hot zones in Rome: 23/a, 1/2/3, 7/a. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Rome: <strong>Italian</strong> (8 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "La Nuova Piazzetta",
+      "cat": "Italian",
+      "lat": 41.89332460000001,
+      "lng": 12.489191,
+      "buzz": 93,
+      "area": "23/a",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.8",
+      "reviews": "47.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 47.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 47.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Pasta, pizza & other classic dishes pair with wine in this basic, brick-lined ea",
+      "summary": "Pasta, pizza & other classic dishes pair with wine in this basic, brick-lined eatery with a terrace.",
+      "googleMapsUri": "https://maps.google.com/?cid=5816990672718758843&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 351 940 4029",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 10:30 PM",
+        "Tuesday: 11:30 AM – 10:30 PM",
+        "Wednesday: 11:30 AM – 10:30 PM",
+        "Thursday: 11:30 AM – 10:30 PM",
+        "Friday: 11:30 AM – 10:30 PM",
+        "Saturday: 11:30 AM – 10:30 PM",
+        "Sunday: 11:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The shrimp pasta looks very good visually and tastes good as well. However, the bacon pizza has too many fat portions of the bacon which we don’t like...",
+          "author": "Peach Pusamlidlert",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a great restaurant. The food was very tasty, we finished everything and enjoyed it so much that we ordered dessert as well. The dessert was serve...",
+          "author": "Alua Yelyubayeva",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "The taste is very ordinary, it feels like an Indian restaurant. Many Koreans come to eat here, but I don't know why it has such a high rating. There a...",
+          "author": "Ron Liu",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tonnarello",
+      "cat": "Italian",
+      "lat": 41.889804,
+      "lng": 12.4693004,
+      "buzz": 92,
+      "area": "1/2/3",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "102.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 102.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 102.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual stop for pasta, meatballs & other simple Roman dishes, plus patio seating",
+      "summary": "Casual stop for pasta, meatballs & other simple Roman dishes, plus patio seating & acoustic guitar.",
+      "websiteUri": "https://tonnarello.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=4669838674805706072&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an amazing experience at Tonnarello thanks to our wonderful waiter, Mostafa. Since it was our first time and we weren’t familiar with the menu,...",
+          "author": "Mahboube P",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a wonderful experience. Came here for my 31st birthday and it was amazing. The food was INCREDIBLE, the service was outstanding. Eslam, the wai...",
+          "author": "Mora Marchioli",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We heard this was one of the best spots in Trastevere, and it didn't disappoint. We waited about 15 minutes in line, but it was definitely worth the w...",
+          "author": "Eli Rafie nia",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Tonnarello | Paglia",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nannarella",
+      "cat": "Italian",
+      "lat": 41.8889194,
+      "lng": 12.4707297,
+      "buzz": 90,
+      "area": "7/a",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "42.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 42.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 42.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modest eatery offering Italian staples such as pasta, pizza & seafood, plus wine",
+      "summary": "Modest eatery offering Italian staples such as pasta, pizza & seafood, plus wine & sidewalk seating.",
+      "websiteUri": "https://nannarellaroma.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=2422391210513644180&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 581 5378",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:30 PM",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Atmosphere was fun and bustling! Service was excellent: our server Giacomo made great recommendations and was very attentive to details. He was very f...",
+          "author": "Lorraine Lam",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything was absolutely delicious and the atmosphere is nice👌🏻\n\nWe started with deep fried artichokes perfectly crispy, but too much oily for my t...",
+          "author": "Nina",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Some people say that Nannarella is a tourist trap but i don’t agree at all. The food was amazing, we ordered Cacio e pepe, Carbonara and Tiramisu. The...",
+          "author": "Kristína Ženišová",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Two Sizes",
+      "cat": "Bakery",
+      "lat": 41.8980142,
+      "lng": 12.471566,
+      "buzz": 83,
+      "area": "88",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "15.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 15.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy nook famed for its 5 flavors of tiramisu, in large or small portions, plus ",
+      "summary": "Cozy nook famed for its 5 flavors of tiramisu, in large or small portions, plus Sicilian cannoli.",
+      "googleMapsUri": "https://maps.google.com/?cid=16786292612841468529&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 6476 1191",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely phenomenal tiramisu at Two Sizes. I tried both the classic tiramisu and the pistachio tiramisu, and honestly, they are on another level.\n\nT...",
+          "author": "Sohil Gupta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The tiramisu was decent but nothing really special that warrants this hype around it. If there is no cue and you feel like one, try the original but n...",
+          "author": "Lotti",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We searched for the best place to eat Tiramisu in Rome and Two Sizes was the clear winner. As the name suggests, you can choose between two sizes—I’m ...",
+          "author": "Anvekchha Malani",
+          "time": "3 weeks ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Osteria da Fortunata - Rinascimento",
+      "cat": "Italian",
+      "lat": 41.8976934,
+      "lng": 12.4739066,
+      "buzz": 83,
+      "area": "17",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.6",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 18.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unassuming restaurant highlighting traditional homemade pasta dishes, plus desse",
+      "summary": "Unassuming restaurant highlighting traditional homemade pasta dishes, plus desserts.",
+      "websiteUri": "https://www.osteriadafortunata.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=14521810144986826313&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 3937 8791",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:30 AM",
+        "Tuesday: 11:30 AM – 12:30 AM",
+        "Wednesday: 11:30 AM – 12:30 AM",
+        "Thursday: 11:30 AM – 12:30 AM",
+        "Friday: 11:30 AM – 12:30 AM",
+        "Saturday: 11:30 AM – 12:30 AM",
+        "Sunday: 11:30 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "To me, this is the best carbonara in rome. A friend and I were recommended this place by local Romans and it did not disappoint. It was so good, i had...",
+          "author": "J Khoo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was the very first restaurant I visited in Rome, and it turned out to be a wonderful way to start my trip. It was my first dinner in the city, an...",
+          "author": "Hajar Fawzy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We visited the restaurant on 15/02/2026, and waited about 45 minutes in line. Despite this, the experience started on a very positive note thanks to t...",
+          "author": "effie th",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Osteria da Fortunata",
+      "cat": "Italian",
+      "lat": 41.8961166,
+      "lng": 12.471670699999999,
+      "buzz": 81,
+      "area": "11/12",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "29.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 29.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 29.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Organic recipes & handmade pasta are offered in this down-to-earth, country-styl",
+      "summary": "Organic recipes & handmade pasta are offered in this down-to-earth, country-style venue.",
+      "websiteUri": "https://www.osteriadafortunata.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=16398542044249920393&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 6066 7391",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:30 AM",
+        "Tuesday: 11:30 AM – 12:30 AM",
+        "Wednesday: 11:30 AM – 12:30 AM",
+        "Thursday: 11:30 AM – 12:30 AM",
+        "Friday: 11:30 AM – 12:30 AM",
+        "Saturday: 11:30 AM – 12:30 AM",
+        "Sunday: 11:30 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everyone told us that this place had the best carbonara on planet earth. I consider myself to be a carbonara snob so I was skeptical. This place has a...",
+          "author": "Katherine Martineau",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Osteria da Fortunata was such a great experience! The food tasted very authentic and freshly made, especially the pasta. You can really tell that the ...",
+          "author": "Frances Sophia Flores",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was already my third visit, and once again it did not disappoint. We had caprese as a starter and carbonara as the main course – both absolutely ...",
+          "author": "Jozef Cisarik",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Giolitti",
+      "cat": "Cafe",
+      "lat": 41.9010245,
+      "lng": 12.4772026,
+      "buzz": 80,
+      "area": "40",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "27.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 27.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 27.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.giolitti.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=4062539611586396423&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 699 1243",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 12:00 AM",
+        "Tuesday: 7:30 AM – 12:00 AM",
+        "Wednesday: 7:30 AM – 12:00 AM",
+        "Thursday: 7:30 AM – 12:00 AM",
+        "Friday: 7:30 AM – 12:00 AM",
+        "Saturday: 7:30 AM – 12:00 AM",
+        "Sunday: 7:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "You don’t plan to come here. You just walk past, notice a dense crowd outside, people seated at scattered tables with cones rising like small monument...",
+          "author": "Jacob K",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We loved this place so much that we ended up coming back every night of our stay.\n\nThe ice cream is genuinely delicious! Fresh, full of flavour and ex...",
+          "author": "Christopher Leslie Bespoke Ltd",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m almost kicking myself as I write this review. Why? Because I’m afraid more people will end up going to this place than already do.  Our local guid...",
+          "author": "Sweat Less Travel",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercato Centrale",
+      "cat": "Restaurant",
+      "lat": 41.8988083,
+      "lng": 12.5034472,
+      "buzz": 77,
+      "area": "36",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "15.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 15.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mercatocentrale.it/roma",
+      "googleMapsUri": "https://maps.google.com/?cid=14291975631158666829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 462029",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 11:30 PM",
+        "Tuesday: 7:30 AM – 11:30 PM",
+        "Wednesday: 7:30 AM – 11:30 PM",
+        "Thursday: 7:30 AM – 11:30 PM",
+        "Friday: 7:30 AM – 12:00 AM",
+        "Saturday: 7:30 AM – 12:00 AM",
+        "Sunday: 7:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mercato Centrale Roma is a vibrant and lively food hall that really captures the energy of Rome’s food scene. The space is beautifully designed, with ...",
+          "author": "Diane InParis",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mercato Centrale Roma is much more than just a food court; it is a true culinary destination in the heart of Rome, conveniently located right at Termi...",
+          "author": "Vardan Arakelian",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful food market with a variety to chose from! Choosing what to eat can be a challenge, as everything looks so good.\nThere’s everything for every...",
+          "author": "Juliette Brown",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mariuccia",
+      "cat": "Pizza",
+      "lat": 41.8960899,
+      "lng": 12.471943699999999,
+      "buzz": 76,
+      "area": "92",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.7",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 8.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hole-in-the-wall trattoria with a patio, known for thin-crust pizza, plus house ",
+      "summary": "Hole-in-the-wall trattoria with a patio, known for thin-crust pizza, plus house cocktails & lasagne.",
+      "websiteUri": "http://mariuccia.plateform.app/",
+      "googleMapsUri": "https://maps.google.com/?cid=393294968276594635&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very authentic, tasty and fun experience.\nService was top notch and our waitress Marica elevated the experience with her kindness and happiness.\nFood ...",
+          "author": "Oded Ben Yeoshua",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very cosy atmosphere inside and outside. The plates are really delicious and the portions are enough even for men.\n\nWe ordered bruschetta, croquettes,...",
+          "author": "danai maria chatz",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Would 100% recommend! The issue we have found with Rome is that most places serve Roman pizza rather than the classic neopolitan pizza we are used to....",
+          "author": "Ravi Chotalia",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Piccolo Buco NO PRENOTAZIONI-NO RESERVATIONS",
+      "cat": "Pizza",
+      "lat": 41.9012999,
+      "lng": 12.4846381,
+      "buzz": 70,
+      "area": "91",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Wood-fired pizzas & pasta with a focus on protected origin ingredients, served i",
+      "summary": "Wood-fired pizzas & pasta with a focus on protected origin ingredients, served in a cozy space.",
+      "websiteUri": "http://pizzeriapiccolobuco.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=9374032940627699452&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The thin crust and the flavor of the toppings were really good. We went in January. We waited in line for half an hour outside before we could get in ...",
+          "author": "ayhan özcan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a rainy Wednesday, so surprisingly there wasn’t a long queue, in fact in 10 minutes we seated as a group of 3.\n\nthe place is tiny, but I love t...",
+          "author": "Odile Guadagno",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Piccolo Buco is one of those rare places where a single bite tells you everything you need to know. The pizza here is truly outstanding: soft, airy, b...",
+          "author": "CamTN Tn",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "nameOriginal": "Piccolo Buco (NO PRENOTAZIONI-NO RESERVATIONS)",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Antico Forno Roscioli",
+      "cat": "Bakery",
+      "lat": 41.8945667,
+      "lng": 12.4742778,
+      "buzz": 69,
+      "area": "34",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Renowned bakery & deli founded in 1972, popular for its crispy, thin-crust Roman",
+      "summary": "Renowned bakery & deli founded in 1972, popular for its crispy, thin-crust Roman-style pizzas.",
+      "websiteUri": "http://www.anticofornoroscioli.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=17287562275274339091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 686 4045",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 8:00 PM",
+        "Tuesday: 7:30 AM – 8:00 PM",
+        "Wednesday: 7:30 AM – 8:00 PM",
+        "Thursday: 7:30 AM – 8:00 PM",
+        "Friday: 7:30 AM – 8:00 PM",
+        "Saturday: 7:30 AM – 8:00 PM",
+        "Sunday: 7:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Delicious pastries, both savory and sweet. During my visit to Rome, I stumbled upon this place by accident the first time, and for the next two days, ...",
+          "author": "Pablito",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you find yourself wandering the  streets of Rome, do yourself a favor and visit this gem. I actually stumbled upon it completely by accident on our...",
+          "author": "Irina Lortkipanidze",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Honestly truly worth the hype and queue outside. Excellent pizza al taglio with a variety of toppings and pizza bianca made to order. The base is nice...",
+          "author": "M",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trattoria Da Enzo",
+      "cat": "Italian",
+      "lat": 41.8880847,
+      "lng": 12.4778554,
+      "buzz": 68,
+      "area": "29",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "9.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "A simple, tucked-away eatery with sidewalk tables, serving Roman classics such a",
+      "summary": "A simple, tucked-away eatery with sidewalk tables, serving Roman classics such as fried artichoke.",
+      "websiteUri": "http://www.daenzoal29.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13079102255380409080&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 581 2260",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Tuesday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Wednesday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Thursday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Friday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Saturday: 12:00 – 3:00 PM, 6:30 – 10:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great food and experience. Went early to beat the lines and well worth the trip. Everything was great, from the Carbonara to the Meatballs, and tried ...",
+          "author": "Gino Abano",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Enzo al 29 in Trastevere fully deserves its reputation. Excellent Roman cuisine, prepared with care and consistency. The pasta dishes are outstanding,...",
+          "author": "Gianaurelio Cuniberti (Giovanni)",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Was looking for a place to eat and found this place with about 15 people waiting in line, that's a clue.  It is very tight quarters inside.  Our waite...",
+          "author": "Mike Thompson",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sant' Eustachio Caffè",
+      "cat": "Cafe",
+      "lat": 41.8982749,
+      "lng": 12.475425399999999,
+      "buzz": 68,
+      "area": "82",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.1",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 12.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee shop famed for its home-roast beans, blended with water from an ancient a",
+      "summary": "Coffee shop famed for its home-roast beans, blended with water from an ancient aqueduct.",
+      "websiteUri": "https://caffesanteustachio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7298372981774856920&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 6880 2048",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 12:00 AM",
+        "Tuesday: 7:30 AM – 12:00 AM",
+        "Wednesday: 7:30 AM – 12:00 AM",
+        "Thursday: 7:30 AM – 12:00 AM",
+        "Friday: 7:30 AM – 12:00 AM",
+        "Saturday: 7:30 AM – 1:00 AM",
+        "Sunday: 7:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "They serves one of the best coffees in Rome. The coffee was excellent, rich, and really enjoyable.\n\nThe place itself is also very beautiful. We sat ou...",
+          "author": "A Oki",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This spot serves what has to be some of the finest coffee in Rome—rich, bold, and truly exceptional. The setting is just as impressive as the drinks. ...",
+          "author": "Irina Lortkipanidze",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "For me this is the best espresso in Rome.\nI tried 10 espresso's in this Rome visit and this one was the best espresso!!\n\nDo not order food or some tou...",
+          "author": "Amit Bluman",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "All'Antico Vinaio",
+      "cat": "Bakery",
+      "lat": 41.8999637,
+      "lng": 12.476477299999999,
+      "buzz": 67,
+      "area": "3",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.allanticovinaio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16156619555929005113&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 884 0057",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best, if not the best, street food spots in Rome! Huge portions and excellent quality.\nDon’t be put off by the line — the staff work quickl...",
+          "author": "Nikos Papoutsis",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A tiny little shop that prepares amazing fresh, artisanal sandwiches right in the heart of Rome. In fact, there are two small shops side by side, both...",
+          "author": "Smy Zed",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "we came here for lunch. There was quite a line but I had heard good things about this place so we were totally fine waiting in line for our meal. When...",
+          "author": "Kat",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Regoli Pasticceria",
+      "cat": "Bakery",
+      "lat": 41.8948172,
+      "lng": 12.500949199999999,
+      "buzz": 64,
+      "area": "60",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Century-old, family-owned shop with arched ceilings, selling classic creme-based",
+      "summary": "Century-old, family-owned shop with arched ceilings, selling classic creme-based pastries & tarts.",
+      "websiteUri": "http://www.pasticceriaregoli.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9237740779048108237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 487 2812",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This spot is worth it! If possible you need to try this while in Rome. Cappuccino was great but the Maritozzo was amazing! Far better than anything el...",
+          "author": "Matthew Reid",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Would give 100/10 if possible haha! Worth all the hype as their maritozzi is super fresh and melts in your mouth! We also tried their fruit tart but f...",
+          "author": "Jahnavi Sathiyapriyan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything here is delicious! We ordered several things to try, and they were all great. But the wild strawberry tart is the absolute best! I loved it...",
+          "author": "Olha Siri",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald’s",
+      "cat": "Restaurant",
+      "lat": 41.9047699,
+      "lng": 12.4835014,
+      "buzz": 64,
+      "area": "46",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.9",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 9.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=8120339424587735294&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 6992 3613",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 4:00 AM",
+        "Tuesday: 7:00 AM – 4:00 AM",
+        "Wednesday: 7:00 AM – 4:00 AM",
+        "Thursday: 7:00 AM – 4:00 AM",
+        "Friday: 7:00 AM – 5:00 AM",
+        "Saturday: 7:00 AM – 5:00 AM",
+        "Sunday: 7:00 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "This is the famous McDonald’s at Piazza di Spagna — the oldest McDonald’s in Italy — and honestly, it’s worth seeing at least once. The entrance looks...",
+          "author": "Sweat Less Travel",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "this is the “rome’s most beautiful mcd” you see on social media. nothing much tbh, just that extra statue. if you order specific drinks, you have to g...",
+          "author": "stan haikaveh ハイカヴェ",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have visited many countries over the years and tried McDonald’s food in countless locations around the world, but this particular branch truly stood...",
+          "author": "Vardan Arakelian",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Pompi",
+      "cat": "Bakery",
+      "lat": 41.906542099999996,
+      "lng": 12.4808551,
+      "buzz": 61,
+      "area": "88",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://barpompi.it/pompi-roma-via-della-croce/",
+      "googleMapsUri": "https://maps.google.com/?cid=11291619039947018231&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 2430 4431",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Pompi is a nice place to stop for dessert, especially if you want to try different versions of tiramisu. The service was good and everything was quick...",
+          "author": "Marko",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I tried Pompi’s Classico tiramisù, and wow—it literally melts in your mouth like a dream. Each bite is creamy heaven, and the dark chocolate bits give...",
+          "author": "Keerthana R",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Saw this online and had to visit, the tiramisu is so nice and also there’s a display to look at before you place your order which is handy as there’s ...",
+          "author": "Aliyya Darji",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Tavernetta 29 da Tony e Andrea",
+      "cat": "Italian",
+      "lat": 41.8904071,
+      "lng": 12.4704865,
+      "buzz": 60,
+      "area": "29a",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Easygoing destination with a terrace & an old-school ambiance dishing up traditi",
+      "summary": "Easygoing destination with a terrace & an old-school ambiance dishing up traditional cuisine.",
+      "websiteUri": "https://la-tavernetta-29-da-tony-e-andrea.eatbu.com/?lang=it",
+      "googleMapsUri": "https://maps.google.com/?cid=9844231331054102006&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 331 117 3123",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:30 – 3:00 PM, 5:30 – 10:00 PM",
+        "Wednesday: 12:30 – 3:00 PM, 5:30 – 10:00 PM",
+        "Thursday: 12:30 – 3:00 PM, 5:30 – 10:00 PM",
+        "Friday: 12:30 – 3:00 PM, 5:30 – 10:00 PM",
+        "Saturday: 12:30 – 3:00 PM, 5:30 – 10:00 PM",
+        "Sunday: 12:30 – 3:00 PM, 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best restaurants we ate at in Rome.🍝✨\n\nI especially loved the way they prepare artichokes. They’re not like in many other places in Rome w...",
+          "author": "Nina",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had this on our first night in Rome based on the recommendation of our hotel. It was the best food we had throughout the week so we ended up here a...",
+          "author": "Chris Cannon",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We ended up liking the food so much that we came 2 days in a row for dinner here. Beat carbonara and lasagna we've ever tasted. Service was great also...",
+          "author": "Juan Lucero",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Roscioli Salumeria con Cucina",
+      "cat": "Italian",
+      "lat": 41.894256,
+      "lng": 12.4742417,
+      "buzz": 59,
+      "area": "21",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling destination with an eatery serving Italian fare, plus a bakery, deli co",
+      "summary": "Bustling destination with an eatery serving Italian fare, plus a bakery, deli counter & wine shop.",
+      "websiteUri": "http://www.salumeriaroscioli.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2742538736156126537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 687 5287",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:30 PM",
+        "Tuesday: 9:00 AM – 11:30 PM",
+        "Wednesday: 9:00 AM – 11:30 PM",
+        "Thursday: 9:00 AM – 11:30 PM",
+        "Friday: 9:00 AM – 11:30 PM",
+        "Saturday: 9:00 AM – 11:30 PM",
+        "Sunday: 9:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had dinner at Roscioli, and everything was absolutely outstanding. The food was divine, every bite full of flavor and care, and the service was simp...",
+          "author": "Panna Bordas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came for the restaurant, as some of my friends visited the place earlier to buy some nice salami, and the smell caught their noses.\n\nWell, we arriv...",
+          "author": "Daniel A",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was the highlight of my trip to Rome. I loved it so much I went there for both lunch and dinner in the same day. Great food and extensive selecti...",
+          "author": "Jenny Z",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Mr. 100 Tiramisù",
+      "cat": "Bakery",
+      "lat": 41.897867,
+      "lng": 12.4746641,
+      "buzz": 57,
+      "area": "11/12",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.1",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 6.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Tiramisù in dozens of unique flavors, plus cured meats, cheese & wine, in a warm",
+      "summary": "Tiramisù in dozens of unique flavors, plus cured meats, cheese & wine, in a warm, intimate setting.",
+      "websiteUri": "https://mr-100-tiramisu.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=10632402387767149836&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 8797 9667",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mr 100 Tiramisu is a fantastic spot for anyone who loves variety and bold flavors. The idea of having so many choices of tiramisu is exciting, and eac...",
+          "author": "rachel tam",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super nice service.\nThe combination of tasting tiramisu and wine is such a great idea!\nOur tiramisus were excellent and super nicely dressed on the pl...",
+          "author": "Baptiste Coccia",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It has a friendly atmosphere, we had a great time. The staff is ultra nice, they make delicious tiramisus. They really have 100 types of it. 😄 They a...",
+          "author": "Emese Balázs",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Sanctuary Eco Retreat",
+      "cat": "Restaurant",
+      "lat": 41.8934119,
+      "lng": 12.4983917,
+      "buzz": 45,
+      "area": "4A",
+      "price": "€",
+      "rating": "3.1",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.1 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Tranquil spot for global fare, plus garden seating, wellness treatments & an out",
+      "summary": "Tranquil spot for global fare, plus garden seating, wellness treatments & an outdoor pool.",
+      "websiteUri": "http://www.thesanctuaryecoretreat.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12832682631905850868&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 06 8379 6820",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 6:00 PM – 4:00 AM",
+        "Friday: 6:00 PM – 4:00 AM",
+        "Saturday: 6:00 PM – 4:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We came to The Sanctuary for a birthday dinner and were lucky to get seats at the bar without a reservation. The food and drinks did not disappoint – ...",
+          "author": "Alsu",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This place is beautiful! We had a great experience coming here on a Saturday night for drinks - we got invited to skip the queue, the wait at the bar ...",
+          "author": "Mali Foster",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went on a Thursday night. The vibes are nice and the venue is covered & warm in February! The music was good",
+          "author": "GG",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    }
+  ]
+}

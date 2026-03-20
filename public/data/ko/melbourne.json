@@ -1,0 +1,1274 @@
+{
+  "id": "melbourne",
+  "name": "Melbourne",
+  "nameKo": "멜버른",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:28.334Z",
+  "brief": [
+    "<strong>Delhi Rocks</strong>이(가) 멜버른에서 Buzz 91으로 가장 뜨겁습니다. <strong>Crown Towers Melbourne</strong> (Buzz 83)과 <strong>Stalactites Restaurant</strong> (Buzz 80)이 뒤를 잇고 있습니다.",
+    "멜버른의 핫존: 205 King St, 8 Whiteman St, 177/183 Lonsdale St 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "멜버른 인기 카테고리: <strong>바</strong> (3곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Delhi Rocks",
+      "cat": "인도식",
+      "lat": -37.81538,
+      "lng": 144.95510160000003,
+      "buzz": 91,
+      "area": "205 King St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.6",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 12.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "늦게까지 영업하는 카레 뷔페 레스토랑으로 전통 인도 음식을 뷔페에서 맛보거나 테이크아웃할 수 있습니다.",
+      "summary": "늦게까지 영업하는 카레 뷔페 레스토랑으로 전통 인도 음식을 뷔페에서 맛보거나 테이크아웃할 수 있습니다.",
+      "websiteUri": "https://www.delhirocks.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6418607321582026794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 478 601 100",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ AM 12:00",
+        "화요일: AM 10:30 ~ AM 12:00",
+        "수요일: AM 10:30 ~ AM 12:00",
+        "목요일: AM 10:30 ~ AM 12:00",
+        "금요일: AM 10:30 ~ AM 2:00",
+        "토요일: AM 10:30 ~ AM 2:00",
+        "일요일: AM 10:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맛있습니다. 하지만 향료를 싫어하시는 분들은 추천하지 않습니다. 인도 특유의 향료가 쓰인 것 같습니다. 좋은 경험임다.",
+          "author": "Je S",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바로 옆집의 케밥과 함께, 늦은시간 포장해서 먹었어요. 한국인 입맛엔 그냥 무난하게 코엑스 아그라가 더 낫긴 합니다. 찾아오실 정도는 아니고, 밤늦게 야식 포장으로는 괜찮아요.",
+          "author": "Celina",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "난을 무한리필로 계속줘요!\n커리완전 맛잇고 다 인도분들이예요 손님들도\n매운거 좋아하시면 매운카레 추천해달라도 해주시면 해주셔요!",
+          "author": "련",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD"
+    },
+    {
+      "name": "Crown Towers Melbourne",
+      "cat": "바",
+      "lat": -37.8223655,
+      "lng": 144.9600278,
+      "buzz": 83,
+      "area": "8 Whiteman St",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 8.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고급스러운 객실과 스위트룸을 갖춘 고급 호텔로 실내 수영장, 헬스장, 세련된 바를 이용할 수 있습니다.",
+      "summary": "고급스러운 객실과 스위트룸을 갖춘 고급 호텔로 실내 수영장, 헬스장, 세련된 바를 이용할 수 있습니다.",
+      "websiteUri": "https://www.crownhotels.com.au/melbourne/crown-towers",
+      "googleMapsUri": "https://maps.google.com/?cid=4277501844939254685&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9292 6868",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "객실은 고층에서 보이는 야라 강 뷰가 괜찮습니다.\n다만 이 장점 빼고는 모든 부분에서 별로였습니다. 체크인 과정에서 조식 같은 호텔 내 시설 관련 안내도 없고 예약 보장 내용도 잘 못 알고 있는 내용을 전달받아서 재확인 요청 해도 카지노 멤버 아니면 그런거 없다고 그냥...",
+          "author": "SangPil Jun",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "뷰도 좋고 프란더즈역까지 다리위로 걸어서\n이동 편하고 쇼핑거리로도 가깝고\n호텔 안에 쇼핑몰도 좋아요 ~",
+          "author": "김영미",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "크라운 타워스 멜번은 그냥 완벽함.\n더 이상 말 할 게 없음.\n비용만 상관없다면 여기에서만 계속 숙박하고 싶음.",
+          "author": "MJ Shin",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Stalactites Restaurant",
+      "cat": "테이크아웃",
+      "lat": -37.8110808,
+      "lng": 144.9670491,
+      "buzz": 80,
+      "area": "177/183 Lonsdale St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.3",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "노출된 석벽과 종유석 천장이 돋보이는 식당으로 대표적인 그리스 음식을 즐길 수 있습니다.",
+      "summary": "노출된 석벽과 종유석 천장이 돋보이는 식당으로 대표적인 그리스 음식을 즐길 수 있습니다.",
+      "websiteUri": "http://www.stalactites.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=9792852267985768242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9663 3316",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "왜 유명한지 모르겠어요 걍 보이는 그대로의 맛\n플래터로 시키면 소스와 랩도 다 따로 시켜야하고 그러면 되게 비싸져요 비추\n시킬거면 랩으로 시키는거 추천\n근데 걍 굳이 싶네요\n맛있는 집이 너무 많습니다",
+          "author": "Rachel",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "A very welcoming restaurant in Melbourne. The staff were really friendly, and every dish we tried was perfectly cooked and full of flavor. Thank you f...",
+          "author": "Gaon Na",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Mixed Giro platter 맛있어요\n소스도 다 맛있고 분위기도 멋져요\n식사시간에 가면 웨이팅이 있어요.. 2시쯤 가니까 웨이팅없이 들어갔습니다 (하지만 식당 안에는 사람이 많았습니다) 피터브래드는 꼭 시키세오 무조건",
+          "author": "전용맹",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Universal Restaurant",
+      "cat": "이탈리안",
+      "lat": -37.8038454,
+      "lng": 144.9661208,
+      "buzz": 80,
+      "area": "141 Lygon St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.4",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "현대적인 인테리어가 돋보이는 공간에서 클래식한 이탈리안 요리와 수제 파스타를 맛볼 수 있습니다.",
+      "summary": "현대적인 인테리어가 돋보이는 공간에서 클래식한 이탈리안 요리와 수제 파스타를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.universalrestaurant.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=621516571455222269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9347 4393",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:30",
+        "토요일: AM 11:00 ~ PM 11:30",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "치킨 파르마 추천! 특히 같이 나오는 버섯소스가 맛있다\n양이 많아 먹다 좀 물리고 식어서 맛없어지기는 하는데\n뜨끈할때 먹으면 정말 맛있음\n직원들도 친절",
+          "author": "binnie",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "이 식당의 장점은 맛있는 음식을 저렴하게 판매하는것 같아요.\n까르보나라는 양이 많고 맛있었어요.\n피자는 제 입맛에 별로였습니다.\n단점으로눈 직원이 손님을 접대하는 태도는 그리 좋지 못하며\n분위기가 좀 지저분하다는 느낌을 받았습니다.\n저렴하게 즐기기는 좋지만 재방문의사는...",
+          "author": "AErony",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있어요 양도 넉넉하고 친절해서 기분 좋게 먹었습니다. 치킨 슈니첼 겉은 적당히 바삭하고 속은 촉촉하고 맛있어요",
+          "author": "양희영",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Patricia Coffee Brewers",
+      "cat": "카페",
+      "lat": -37.814693399999996,
+      "lng": 144.9582383,
+      "buzz": 78,
+      "area": "Rear of",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.8",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 4.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "트렌디하면서 편안한 분위기의 입식 카페로 주문 즉시 장인이 내린 커피와 간단한 간식을 즐길 수 있습니다.",
+      "summary": "트렌디하면서 편안한 분위기의 입식 카페로 주문 즉시 장인이 내린 커피와 간단한 간식을 즐길 수 있습니다.",
+      "websiteUri": "http://www.patriciacoffee.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=14702440401848209537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 4:00",
+        "화요일: AM 7:00 ~ PM 4:00",
+        "수요일: AM 7:00 ~ PM 4:00",
+        "목요일: AM 7:00 ~ PM 4:00",
+        "금요일: AM 7:00 ~ PM 4:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기가 정말 쾌활하고 직원분들 너무 친절하고\n커피맛도 최고에요!!! 플랫화이트 마셨는데 듁스커피보다 맛있었어요\n원두 구매하니 어떻게 먹을거냐고 물어보면서 커피콩도 갈아주시고 구매한 원두도 너무 맛있어요\n많이들 추천하는 까눌레는 걍 평범해요 안시켜도 될듯",
+          "author": "Rachel",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피맛이 달라요~강추추!👍라떼 맛있고요..롱블랙도 맛좋아요😊직원분들 미소와 친절함에 기분까지 좋아져요.매직커피마시러 한번더 가려구요😉",
+          "author": "Simple JUNG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일단 매장이 작아요. 손님들은 스탠딩으로 커피를 마시기도 하시고, 매장 밖에 간이로 마련된 좌석에서 잠깐 앉았다 가시는 분들도 있고, 테이크아웃을 해가시는 분들도 계십니다. 출근 시간에 가면 특히 웨이팅이 많으므로 한국 여행객분들은 참고 바랍니다〰 커피는 산미가 많고 ...",
+          "author": "Bllu",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune Croissanterie Fitzroy",
+      "cat": "카페",
+      "lat": -37.7959659,
+      "lng": 144.9799313,
+      "buzz": 76,
+      "area": "119 Rose St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lunecroissanterie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15935342478678214132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 3:00",
+        "화요일: AM 7:30 ~ PM 3:00",
+        "수요일: AM 7:30 ~ PM 3:00",
+        "목요일: AM 7:30 ~ PM 3:00",
+        "금요일: AM 7:30 ~ PM 3:00",
+        "토요일: AM 8:00 ~ PM 3:00",
+        "일요일: AM 8:00 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유명하다던 룬베이커리에 와보았어요!\n1월 2일 금요일 기준 7시 15분에 매장 앞 도착했는데 1번 손님이었어요..(7시 30분 오픈)\n태어나서 처음으로 오픈런 1등을 멜번에서.. 오 신기해요.\n(현금 불가 매장. 카드only)\n\n아몬드 크루와상(AUD12.5) 하나만 ...",
+          "author": "yumyams",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이들의 유명세만큼이나 맛있는 크로와상이였다. 크로와상의 모양을 연상케하는 재밌는 네이밍도 그렇고, 맛 자체나 운영 모두 좋았다.",
+          "author": "Sewon Yoon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아몬드크로와상이 메인이라해서 먹어봤습니다. 단거 안좋아하는데 첫 세입은 황홀했고 그다음부터는 물려서 남기고 포장했습니다. 그래도 그 맛이 잊혀지지않아서 조금씩 먹었는데 단거 좋아하지 않는 사람이라면 시그니쳐인 아몬드크로와상은 너무 달게 느껴질수있을거같네요. 그렇다하더라...",
+          "author": "JANE GO",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "차이나타운",
+      "cat": "레스토랑",
+      "lat": -37.812006,
+      "lng": 144.9668036,
+      "buzz": 76,
+      "area": "Little Bourke St",
+      "price": "A$",
+      "rating": "4.3",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 중국 음식점, 상점, 문화 이벤트를 즐길 수 있는 활기차고 유서 깊은 지역입니다.",
+      "summary": "다양한 중국 음식점, 상점, 문화 이벤트를 즐길 수 있는 활기차고 유서 깊은 지역입니다.",
+      "websiteUri": "http://chinatownmelbourne.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=17745877490206818294&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 474 043 600",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "차이나타운 자체에 볼게 많은건 아니지만 중간쯤이 있는 훠궈집 앞에서 공연을 봤다 매일 하는건진 모르겟슨.",
+          "author": "게봉지",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "차이나타운은 걷기만 했어요\n이곳에 백종원본가가 있어요.\n먹어보진 않았지만 반갑더라구요\n시내에 자리잡고 있어서\n동선으로 들르기 쉬워요.",
+          "author": "Sunny Jo",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 저녁에 가면 사람이 많고, 주말엔 사람이 엄청 많습니다. 많은 음식점들과 맛좋은 음식들이 많습니다.\n\n여기 사진에는 없지만 만두(wonton)이 너무너무 맛있습니다.. 마파두부도 맛있고,,,,, wonton이 가장가장 맛있어요!!!!😀",
+          "author": "Heart Elastic",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chin Chin",
+      "cat": "태국식",
+      "lat": -37.8156149,
+      "lng": 144.9703757,
+      "buzz": 74,
+      "area": "125 Flinders Ln",
+      "price": "A$",
+      "rating": "4.2",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 8.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "아시아풍 메뉴가 있는 편안한 분위기의 레스토랑으로 DJ가 있는 칵테일 바 위에 현지 예술작품이 전시되어 있습니다.",
+      "summary": "아시아풍 메뉴가 있는 편안한 분위기의 레스토랑으로 DJ가 있는 칵테일 바 위에 현지 예술작품이 전시되어 있습니다.",
+      "websiteUri": "https://www.chinchin.melbourne/",
+      "googleMapsUri": "https://maps.google.com/?cid=1357286203979728317&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8663 2000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아는언니 추천으로 방문했습니다!\n둘이서 푸파 찍었어요.\n한국인이라면 꼭 포크벨리?랑 버터치킨카레를 드셔보세요!🤍계란 볶음밥도 시켰는데 얘는 걍 무난했어요! 멜버른 여행중 최고 맛집이였어요…ㅠㅠ",
+          "author": "이예은",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "신나는 음악이 흘러나오고 분위기 좋았습니다 생선샐 러드는 상큼하고 여러가지 향신채소가 들어간것같아요 코코넛맛도나고 고수향도 진하고 그외에 향기진한 허브가 많이들어간듯? 오묘하면서 맛있음 치킨 바삭한데 짜요 카레는 이것도 향기가 많이나서 밥하고 비벼먹기에는 어색합니다 모...",
+          "author": "Vera",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "일요일 저녁6시 예약해서 방문했는데\n웨이팅 없이 바로 입장했고\n창가자리 앉았는데 분위기도 너무 좋았습니다!\n저희는 버터치킨커리 스파이시로 요청해서 맛있게 먹었어요! 한국분들은 맵게 요청하는걸 추천드립니다!\n에그누들도 맛있고 여자2인에 버터치킨커리에 기본밥 하나 나오고 ...",
+          "author": "임수현",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brunetti Classico Carlton",
+      "cat": "이탈리안",
+      "lat": -37.7980417,
+      "lng": 144.9678255,
+      "buzz": 70,
+      "area": "380 Lygon St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.3",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "디저트로 유명한 이탈리안 카페로 현대적인 분위기에서 피자와 가정식 파스타를 맛볼 수 있습니다.",
+      "summary": "디저트로 유명한 이탈리안 카페로 현대적인 분위기에서 피자와 가정식 파스타를 맛볼 수 있습니다.",
+      "websiteUri": "https://brunetticlassico.com.au/carlton/?utm_source=gbp&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=15984613490439328251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 7034 7066",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:00 ~ PM 11:00",
+        "화요일: AM 5:00 ~ PM 11:00",
+        "수요일: AM 5:00 ~ PM 11:00",
+        "목요일: AM 5:00 ~ PM 11:00",
+        "금요일: AM 5:00 ~ AM 12:00",
+        "토요일: AM 5:00 ~ AM 12:00",
+        "일요일: AM 5:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "장점: 다양한 음료와 다과 , 평타이상의 맛 단점: 너무 크고 사람 겁나많은",
+          "author": "Jason Joe",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "카페 브런치\n쏘쏘\n커피.디저트 굳~~",
+          "author": "ALICE",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 학창 시절부터 이곳의 맛있는 수제 비스킷 때문에 꾸준히 방문했어요. 예전에는 대학교 근처 패러데이 거리에 있던 아늑하고 정겨운 카페였죠. 지금은 시네마 노바 정문 바로 옆에 있어서 훨씬 편리해졌어요. 하지만 여전히 이 지점을 가장 좋아해요. 거리가 좀 멀어서 보통...",
+          "author": "Eurp",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune Croissanterie Melbourne CBD on Russell",
+      "cat": "베이커리",
+      "lat": -37.8156295,
+      "lng": 144.9692426,
+      "buzz": 69,
+      "area": "16/161 Collins St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lunecroissanterie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7215021143028699244&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 5:00",
+        "화요일: AM 7:30 ~ PM 5:00",
+        "수요일: AM 7:30 ~ PM 5:00",
+        "목요일: AM 7:30 ~ PM 5:00",
+        "금요일: AM 7:30 ~ PM 5:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: AM 8:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "금요일 아침에 갔는데요. 오픈하고 한 20분? 지나서였던 것 같아요. 역시나 줄이 길게 늘어서 있더군요. 한 40분 기다린 것 같아요. 고민을 많이 했는데 결국 아몬드 크로와상과 레몬커스타드를 먹었어요. 제가 신 걸 좋아해서 첫 맛은 레몬 커스타드가 더 맛있었지만 먹다...",
+          "author": "지금이리즈",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "클래식 크로와상이 한국인 입맛에 제일 맛있었음. 이외 제품으로 아몬드와 쇼꼴라를 먹었는데 달다는 느낌을 받았음. 하지만 전반적으로 다 맛있었음. 8시 반쯤 갔을 때 웨이팅을 30분 가량 했던 것 고려할 필요 있음.",
+          "author": "JS Ryu",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛은 있는데 가격이 너무 비쌉니다. 주말 8시 오픈인데 여덟 시에 가시면 30분 대기 합니다.",
+          "author": "JY KIM",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Higher Ground",
+      "cat": "브런치",
+      "lat": -37.8158034,
+      "lng": 144.9530273,
+      "buzz": 68,
+      "area": "650 Little Bourke St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.1",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 5.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "인더스트리얼 분위기의 현대적인 고급 음식점으로 옛 발전소를 개조하였으며 노출된 벽돌 벽 장식이 돋보입니다.",
+      "summary": "인더스트리얼 분위기의 현대적인 고급 음식점으로 옛 발전소를 개조하였으며 노출된 벽돌 벽 장식이 돋보입니다.",
+      "websiteUri": "https://highergroundmelbourne.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=5606829168410894815&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8899 6219",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 5:00",
+        "화요일: AM 7:00 ~ PM 5:00",
+        "수요일: AM 7:00 ~ PM 5:00",
+        "목요일: AM 7:00 ~ PM 5:00",
+        "금요일: AM 7:00 ~ PM 5:00",
+        "토요일: AM 7:30 ~ PM 5:00",
+        "일요일: AM 7:30 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "분위기 좋아요. 커피맛은 괜찮고 유명한 팬케익 한개 시켰는데 진짜 최소 4인분 되어 보여요. ㅋ\n열심히 먹었는데 둘이서 절반 남김. (둘중한명 소식자)\n와볼만한테 팬케익은 주문은 생각해보세요. ㅍㅎㅎ",
+          "author": "Jungho Park",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "플랫 화이트 맛있음! 한국가면 생각날듯\n팬케이크 대표 메뉴래서 시켰는데 양이 너무 많음;;  8인분은 될듯.. 그리고 너무 달아요 혈당과의 싸움...\n아보카도 프레츨은 보통. 사실 팬케이크가 너무 달아서 중화시키기 위해 먹음..!!",
+          "author": "정석희",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "메뉴 선택을 잘 해야해요. 연어 와플 특이한 맛이라 주문했는데 먹을만하지만 다른 메뉴들 먹음직한거 많네요.",
+          "author": "시프하연",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Woolworths Qv",
+      "cat": "테이크아웃",
+      "lat": -37.8103574,
+      "lng": 144.9655342,
+      "buzz": 67,
+      "area": "27 Qv Square",
+      "price": "A$",
+      "rating": "4.3",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.woolworths.com.au/shop/storelocator/vic-melbourne-3304?utm_source=google&utm_medium=organic&utm_campaign=googleplaces&utm_content=woolworths_supermarkets_3304",
+      "googleMapsUri": "https://maps.google.com/?cid=1768042274391724427&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8347 6524",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "규모가 커서 정말 좋아요! 취사되는 숙소면  소고기 꼭 사다가 드세요! 애플망고도 잘 익은게 있다면 한국에 비해서 훨씬 싸니까 많이 드시고 쵸바니나 깁스랜드 요거트도 많이 사먹으세요~",
+          "author": "김민정",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "I live in CBD and this is the closest grocery store for everyone living here. Super convenient because its in the center of CBD. They frequently have ...",
+          "author": "시누시누시누",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "규모가 있고 꽤 늦은 시간까지 영업하는것이 장점\n중심지이기 때문에 저녁 시간에 가면 과일이나 채소는 원하는게 없음\n냉장고에 있는 시원한 커피를 찾을 수 없음",
+          "author": "ちゃんハチワレ",
+          "time": "1년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Brick Lane Melbourne",
+      "cat": "브런치",
+      "lat": -37.8113938,
+      "lng": 144.9598114,
+      "buzz": 67,
+      "area": "33 Guildford Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "크래프트 커피와 창의적인 브런치를 즐길 수 있는 활기찬 카페 겸 베이커리로 빈티지한 붉은 벽돌 전면부가 돋보입니다.",
+      "summary": "크래프트 커피와 창의적인 브런치를 즐길 수 있는 활기찬 카페 겸 베이커리로 빈티지한 붉은 벽돌 전면부가 돋보입니다.",
+      "websiteUri": "http://thebricklane.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=2474200547043877019&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 416 198 743",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 2:30",
+        "화요일: AM 7:30 ~ PM 2:30",
+        "수요일: AM 7:30 ~ PM 2:30",
+        "목요일: AM 7:30 ~ PM 2:30",
+        "금요일: AM 7:30 ~ PM 2:30",
+        "토요일: AM 8:00 ~ PM 2:30",
+        "일요일: AM 8:00 ~ PM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "멜버른 브런치맛집 찾아왔는데 분위기도 활기차고 안에 꽤넓어서 금방 들어갔어요\n사람이 많아서 조금시끄럽긴하나 직원분들 모두 친절하시고 에그베네딕트도 맛있었습니다\n베이컨이 한국사람입맛엔 조금짜긴해요\n롱블랙도 진하니 맛있게 잘먹었습니다",
+          "author": "Sooj",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "토요일 오전 8시 좀 넘어서 방문했는데 사람이 벌써.. 다행히 웨이팅은 안하고 바로 들어가서 에그 베네딕트랑 플랫화이트 주문해서 먹었는데 진짜 맛있었어요...! 에그 베네딕트는 선택하는 건데 smoked salmon으로 추천해주시는 것 같아서 고민하다가 먹었는데 진짜 ...",
+          "author": "Dahi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10분 웨이팅하고 들어가서 늦은 점심. 음식을 눈으로 먼저 먹고 (비쥬얼 좋음).카페라테에 우유대신 두유로 선택.",
+          "author": "Kyoung Rok Kim",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Good Measure",
+      "cat": "카페",
+      "lat": -37.8011848,
+      "lng": 144.9666528,
+      "buzz": 67,
+      "area": "193 Lygon St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.goodmeasure.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6061171234962005744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ AM 1:00",
+        "토요일: AM 8:00 ~ AM 1:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음료 맛은 좋습니다. 한국의 티라미슈를 생각하고 시키진 마세요. 굉장히 달아요",
+          "author": "이정욱",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피를 못 마시고 안 좋아하는데\n여기 커피는 맛있게 마셨다\n오렌지 향이 좋음! 사람 많지만 빨리 빠짐",
+          "author": "binnie",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호주 멜버른에 왔다면 꼭 와봐야 하는 커피 매장이라고 단언컨데 말할수 있을거 같습니다 ㅎㅎ 진짜 5점 만점 5점이고 너무 맛있습니다 1주일 동안 계속 먹었습니다👍",
+          "author": "Gil Ju Hwang",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD"
+    },
+    {
+      "name": "Yo-Chi",
+      "cat": "레스토랑",
+      "lat": -37.7985493,
+      "lng": 144.967996,
+      "buzz": 66,
+      "area": "194 Faraday St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yochi.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=5788513431015968533&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9349 3112",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "티비에 나온 곳 찾아왔다. 멜번 대학교인근이라 그런지 학생처럼 보이는 시람 많음. 바깥에서 보는거랑 다르게 안은 큰 매장이다. 쉬면서 계획짜기 좋은 곳인 것 같다.",
+          "author": "SK Park",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "내가 원하는 아이스크림, 토핑을 골라담고 무게로 계산해서 먹는 아이스크림 가게예요. 시그니처 아이스크림은 생각보다 한국 요아정이랑 비슷하고 쿠키앤크림 맛 아이스크림이 진짜 맛있더라고요! 무게가 200g에 10달러 가량 나온 것 같아요. 비싸긴 함 ㅜ",
+          "author": "잴둥이",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이스크림과 여러가비 토핑을 곁들여 먹어서 내입맛에 딱맞았다 초코맛과 요거트와 하나더 고른 아사히맛이 있었는데 아사히가 상큼하고 맛있었다 가격은 가성비가 떨어지지만 호주와서 먹어보면 좋은 아이스크림 이다 멤버쉽에 가입할꺼냐고 직원분이 계산할때 물어본다",
+          "author": "Sam Cha",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brunetti Oro Flinders Lane",
+      "cat": "이탈리안",
+      "lat": -37.8167025,
+      "lng": 144.96584,
+      "buzz": 62,
+      "area": "250 Flinders Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.2",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "디저트로 유명한 이탈리안 카페로 현대적인 분위기에서 피자와 가정식 파스타를 맛볼 수 있습니다.",
+      "summary": "디저트로 유명한 이탈리안 카페로 현대적인 분위기에서 피자와 가정식 파스타를 맛볼 수 있습니다.",
+      "websiteUri": "https://brunettioro.com.au/?utm_source=local&utm_medium=organic&utm_campaign=gmb-listing_flinderslane",
+      "googleMapsUri": "https://maps.google.com/?cid=9900828692384233200&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9069 3169",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "아는분이랑 같이 갔는데 좋은것 같아요. 사람은 많은데 매장 크기가 커서 그런지 다들 편하게 쉬다 가는것 같네요. 섹션별로 나눠져 있어서 좋은것 같아요 특히 매장 안쪽에 미니 바가 있는건 몰랐네요. 점심시간때 한잔 하고 싶을때 오면 딱 좋을것 같네요. 화장실 내부에 있고...",
+          "author": "JOJO -",
+          "time": "7년 전"
+        },
+        {
+          "rating": 1,
+          "text": "직원 \"PAI\"\n호주여행 중 유일하게 불쾌한 기억이네요. 저녁시간대 너무 시끄러운 장소라 주문번호를 부르면 셀프 픽업하는 방식인지 몰랐어요.  음료를 서빙하는 직원도 있었기에 헷갈려서 뒤에 있던 직원 \"PAI\"에게 물어봤어요. 그 여직원은 눈도 잘 마주치지 않으려 하더...",
+          "author": "NK Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "짐 체크아웃 하고 저녁까지 관광을 해야 한 상황.  3~4시면 다른 카페들이 문을 닫아서 어디 있을 곳 없나 찾아보다가 찾았는데 매장 엄청 크고 커피, 케잌, 젤라또 다 팔고 22시까지 운영하는 곳이라 시간 보내기에 매우 좋았음",
+          "author": "Seong Min Yang",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tori’s",
+      "cat": "베이커리",
+      "lat": -37.8129882,
+      "lng": 144.961502,
+      "buzz": 59,
+      "area": "28 Niagara Ln",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.toris.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=115860282328501460&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 468 928 928",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호지차와 우베 치즈 케이크를 먹었습니다. 호지차는 달달하면서도 호지차 특유의 쓴 맛이 있어서 너무 맛있게 잘 마셨고, 치즈 케이크도 아주 꾸덕하니 좋습니다! 카페도 귀엽고 아기자기해서 분위기도 좋구요! 다음에 멜버른 가면 또 가고 싶은 카페입니다 💗",
+          "author": "전해정",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마들렌, 얼그레이케이크, 까눌레 전부 맛있어요. 일본\n차도 곁들어서 드세요. 인기가 많아서 약간의\n웨이팅 있습니다.",
+          "author": "moonhyung lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "내가 옛날에 야매로만든 바스크 치즈케이크가 더 맛있고 잘 만들었다\n이게 왜 인기가많고 줄 서는지 1도 이해가안감\n케이크 기대하고 가신 분들이면 실망할듯\n딸기케이크 시트는 스펀지고 치즈케이크 향 진짜 약해요\n음료는 안먹어서 모름",
+          "author": "purip",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Soi 38 Melbourne",
+      "cat": "태국식",
+      "lat": -37.8138765,
+      "lng": 144.9669012,
+      "buzz": 58,
+      "area": "38 Royal Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.2",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.soi38.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12042615729900604212&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "화요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "일요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "실내에 태국 야장 분위기를 옮겨놓은듯. 로컬들이 많이 찾는 음식점인듯 했다. 태국 남부 스타일이라 그런지 간이 전반적으로 자극적이지만 맛있다. 단 똠양꿍은 라면 사리만 많고 내용물은 부실한데 비해 가격이 너무 사악하다(38불) 그거빼곤 대체로 만족",
+          "author": "Clém",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음 방문하면 입구를 찾기 어려울 수 있습니다.\n식당내부는 매우 깨끗하게 관리되고있으며 음식은 너무 맛있습니다.\n제게는 좀 매웠지만, 아래에 보이는 메뉴는 강력추천합니다..!!! 매우니까 계란 하나 더 추가하는 것도 좋을 것 같습니다!!!!\n멜버른에서 먹은 음식중 손에...",
+          "author": "Hei In Nam",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "연어샐러드? 먹는데 절임반찬 느낌이었어요.. 너무 짜서 다 먹을 수가 없었어요\n그래서 곱창꼬치?도 시켰는데 아무래도 양이 적습니다..\n딱히 배가 안찼는데 46달러 나왔어요",
+          "author": "정영빈",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Collins Square",
+      "cat": "레스토랑",
+      "lat": -37.8207312,
+      "lng": 144.9501392,
+      "buzz": 57,
+      "area": "727 Collins St",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "843",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 843건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.collinssquare.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6165200478445391975&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9252 7600",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 7:00",
+        "화요일: AM 7:00 ~ PM 7:00",
+        "수요일: AM 7:00 ~ PM 7:00",
+        "목요일: AM 7:00 ~ PM 7:00",
+        "금요일: AM 7:00 ~ PM 7:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다양한 식당이 있는 멋진 광장이에요!\n•이모가 점심 먹으러 여기로 초대해 주셨어요.\n•아주 붐비지만 예쁜 곳이에요!\n•크리스마스 장식이 정말 잘 되어 있어요!\n•주변에 카페와 레스토랑이 많아요.\n•사무실과도 아주 가까워요.",
+          "author": "BA",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "콜린스 스퀘어 이벤트 센터에서 크리스마스 업무 모임 오찬에 참석했습니다. 음식은 평범해서 좀 실망스러웠습니다. 디저트만 괜찮았습니다.",
+          "author": "Catherine Tien",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "콜린스 스퀘어는 멜버른의 아름다운 현대적 지역으로, 세련된 고층 빌딩, 눈길을 사로잡는 건축물, 그리고 활기 넘치는 분위기를 자랑합니다. 50개가 넘는 카페, 레스토랑, 소매점과 고급 오피스 공간이 어우러져 업무와 여가를 위한 역동적인 중심지입니다.",
+          "author": "leonardo claver",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garden State Hotel",
+      "cat": "바",
+      "lat": -37.815419999999996,
+      "lng": 144.971164,
+      "buzz": 53,
+      "area": "101 Flinders Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "4.1",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "비어 가든과 연회장을 갖춘 북적이는 음식점으로 클래식한 펍 메뉴, 수제 맥주, 칵테일을 판매합니다.",
+      "summary": "비어 가든과 연회장을 갖춘 북적이는 음식점으로 클래식한 펍 메뉴, 수제 맥주, 칵테일을 판매합니다.",
+      "websiteUri": "http://www.gardenstatehotel.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=360063529181640553&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8396 5777",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 3:00",
+        "토요일: PM 12:00 ~ AM 3:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "간단하게 술 한잔 하기 좋은 곳",
+          "author": "maro",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "45분 정도 기다릴 만한 가치가 충분히 있는 곳이에요. 여자들끼리의 모임, 팀 회식, 아니면 퇴근 후 갑자기 맥주 한잔 하고 싶을 때에도, 이곳은 시내 중심가에서 우리가 가장 좋아하는 장소 중 하나가 되었죠.\n\n우리가 계속해서 이곳을 찾는 이유는 분위기뿐만 아니라 음식...",
+          "author": "Cansu Parlak",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진 공간이에요! 분위기가 너무 편안하고 좋았어요. 서비스와 음식 모두 훌륭했는데, 특히 피자가 정말 맛있었어요! 친구들과 점심 먹기에도, 아이들과 함께 가기에도 좋은 곳이에요! 자연 친화적인 분위기와 식물들로 꾸며진 공간이 특별한 매력을 더해줍니다.",
+          "author": "Natasha Lara",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "HER",
+      "cat": "바",
+      "lat": -37.811498199999996,
+      "lng": 144.96415489999998,
+      "buzz": 48,
+      "area": "270 Lonsdale St",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "3.9",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.her.melbourne/",
+      "googleMapsUri": "https://maps.google.com/?cid=12985829568217743340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9997 0437",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 1:00",
+        "화요일: AM 11:30 ~ AM 1:00",
+        "수요일: AM 11:30 ~ AM 1:00",
+        "목요일: AM 11:30 ~ AM 2:00",
+        "금요일: AM 11:30 ~ AM 3:00",
+        "토요일: AM 11:30 ~ AM 3:00",
+        "일요일: AM 11:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "루프탑 바도 분위기가 좋다. 자리 없이 붐비더라. 공간마다 따로 결제하는 시스템. Her 시켰는데, 잔 디자인대로 엎지르기 좋게 생겼더라니 몇 모금 마시고 엎지름. 딱히 처우해주진 않는다. $24이었나 싶은데, 분위기 값인 듯",
+          "author": "Paige",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "문어가 부드럽고 맛있네요. 소스가 궁금했습니다\n에일 맥주와 잘맞는 안주인듯요 강추입니다",
+          "author": "HE K",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "화요일 오후 5시쯤 스테이크 프라이를 먹으러 예약 없이 왔는데, 다행히 하이 테이블이 남아 있었어요.\n\n스테이크와 프라이는 정말 맛있었어요! 베르네즈 소스와 함께 주문했는데, 크리미하고 허브 향이 가득해서 정말 맛있었어요.\n\n음료로는 게이타임 밀크 펀치를 마셔봤는데 정...",
+          "author": "Josephine Hannah",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    }
+  ]
+}

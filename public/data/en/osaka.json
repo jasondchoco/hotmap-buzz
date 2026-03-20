@@ -1,0 +1,2845 @@
+{
+  "id": "osaka",
+  "name": "Osaka",
+  "nameKo": "오사카",
+  "lat": 34.6937,
+  "lng": 135.5023,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:59.191Z",
+  "brief": [
+    "<strong>Gyukatsu Motomura Namba Branch</strong> is the hottest in Osaka with Buzz 92. <strong>Imperial Hotel Ōsaka</strong> (Buzz 82) and <strong>ICHIRAN Dotonbori -South Building-</strong> (Buzz 82) follow closely.",
+    "Hot zones in Osaka: Chuo Ward, Osaka. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Osaka: <strong>Restaurant</strong> (16 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Gyukatsu Motomura Namba Branch",
+      "cat": "Japanese",
+      "lat": 34.666616999999995,
+      "lng": 135.50197409999998,
+      "buzz": 92,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.8",
+      "reviews": "13.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 13.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.gyukatsu-motomura.com/store/Namba?utm_source=google&utm_medium=GBP_namba",
+      "googleMapsUri": "https://maps.google.com/?cid=14346478757428778963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1722-0646",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\nAbsolutely worth the hype! Gyukatsu Motomura Namba Branch delivers an unforgettable dining experience. The beef cutlet was perfectly tender and ...",
+          "author": "Tristan James",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was a very nice restaurant to dine in!\n\nThe food and service were amazing! Yuna was our server. She was very helpful and really really friendly. ...",
+          "author": "JOHN Narciso",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very delicious! As soon as we sat down our food was already prepared for us. The staff gave clear instructions on how to enjoy our meal and were so ki...",
+          "author": "nicolle peterson",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Imperial Hotel Ōsaka",
+      "cat": "Restaurant",
+      "lat": 34.7007884,
+      "lng": 135.51968430000002,
+      "buzz": 82,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warm quarters in an elegant hotel offering river views, dining & bars, plus an i",
+      "summary": "Warm quarters in an elegant hotel offering river views, dining & bars, plus an indoor pool & saunas.",
+      "websiteUri": "https://www.imperialhotel.co.jp/osaka?cid=gmap_osaka&utm_source=gmap&utm_medium=gmap&utm_campaign=gmap_osaka",
+      "googleMapsUri": "https://maps.google.com/?cid=4039368007260043961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6881-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A classic-style five-star hotel. The service is excellent, and its riverside location makes it perfect for a morning run. The rooms and bathrooms are ...",
+          "author": "DLP",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Me and my family stayed here for four nights and five days. We stayed in a room with two single beds and a sofa bed. Let me start with the parts that ...",
+          "author": "Joey Huang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What an amazing hotel with top service. I booked a room during the Expo Osaka and was great to explore the event and also the city. The rooms are desi...",
+          "author": "David Basulto",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Dotonbori -South Building-",
+      "cat": "Japanese",
+      "lat": 34.6684219,
+      "lng": 135.5032242,
+      "buzz": 82,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "8.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/kinki/dotonbori-south/",
+      "googleMapsUri": "https://maps.google.com/?cid=5996734370962942050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1807-2561",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Open for 24 hours is really do these branch only good thing. You found yourself tired hopping from store to store in Dotonburi and ended up here.\n\nThe...",
+          "author": "Gea Wisesa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Well executed ramen with consistency. Expect queues for both table and booth sitting. Do make ample of time for waiting. Queue does move quite efficie...",
+          "author": "JuzChris L.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience as always. The entrance staff were very patient and polite, taking the time to clearly explain the waiting time and process to custom...",
+          "author": "Shawn Ng",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Daimaru Shinsaibashi",
+      "cat": "Restaurant",
+      "lat": 34.6732406,
+      "lng": 135.5009613,
+      "buzz": 79,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "16.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 16.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lively department store featuring a variety of popular retailers, along with res",
+      "summary": "Lively department store featuring a variety of popular retailers, along with restaurants.",
+      "websiteUri": "https://www.daimaru.co.jp/shinsaibashi/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=01",
+      "googleMapsUri": "https://maps.google.com/?cid=12525137505886472735&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1781-0000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hi Daimaru Shinsaibashi Management,\nGood morning to you all.\n\nThank you for all the wonderful services & attentive staff of the various brands that at...",
+          "author": "WiT Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited Daimaru Shinsaibashi to shop for shoes, and it was a pleasant experience overall. The store is elegant, clean, and offers a great selection ...",
+          "author": "Tim_Foodholic",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Visiting Daimaru Shinsaibashi was a fantastic shopping experience. Located in the heart of Osaka’s bustling Shinsaibashi area, the department store is...",
+          "author": "Neil - The Backpack Adventures",
+          "time": "4 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel New Otani Osaka",
+      "cat": "Restaurant",
+      "lat": 34.6908166,
+      "lng": 135.5335447,
+      "buzz": 78,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale property with airy rooms, lounge bars & international restaurants, plus ",
+      "summary": "Upscale property with airy rooms, lounge bars & international restaurants, plus a spa & 2 pools.",
+      "websiteUri": "https://www.newotani.co.jp/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=9765881842970281552&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6941-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A nine-day stay in October at this hotel was an unforgettable experience. The location is excellent, very close to the train stations. If you are comi...",
+          "author": "Jack",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was an excellent stay and service.\nThe hotel is super convenient location. One stop ride to osaka station. The food is good. Service was great.\nI...",
+          "author": "eir eda",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Slight bias: my first time abroad ever.\nEvery poor review about this hotel isnt worth reading. During our stay here we have thoroughly enjoyed the ser...",
+          "author": "Ryan France",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Osaka Takashimaya",
+      "cat": "Cafe",
+      "lat": 34.6646089,
+      "lng": 135.50126330000003,
+      "buzz": 77,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "16.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 16.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.takashimaya.co.jp/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=8755743815820642124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6631-1101",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An exceptional shopping experience right in the heart of Namba. Takashimaya Osaka flagship offers a perfect mix of luxury brands, local Japanese produ...",
+          "author": "The Travel Hunter",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "For tourists who like luxury brands from the current season and not keen on travelling to outlet malls, Takashimaya is the perfect place for a fulfill...",
+          "author": "MH Tham",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's HUGE!!!! A Rolex MUSEUM on the ground floor that I wonder why people still Q to enter. Got me a pair of shoes. 5% tourist discount with valid pas...",
+          "author": "Nathanael Tan",
+          "time": "3 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Nikko Osaka",
+      "cat": "Takeout",
+      "lat": 34.6739002,
+      "lng": 135.49971050000002,
+      "buzz": 77,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Airy rooms in a straightforward lodging offering global dining & a top-floor bar",
+      "summary": "Airy rooms in a straightforward lodging offering global dining & a top-floor bar with city views.",
+      "websiteUri": "https://www.hno.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16895646082966114071&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6244-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a truly wonderful stay at Hotel Nikko Osaka during my recent trip to Japan. The location is excellent, the rooms are spotless and comfortable, a...",
+          "author": "Jin Kim",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My stay at Hotel Nikko Osaka was absolutely excellent from start to finish. The location is unbeatable ,right above Shinsaibashi Station and within wa...",
+          "author": "The Travel Hunter",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Staying at Hotel Nikko was a very comfortable and pleasant experience.\nFrom the moment I entered the hotel, I felt a sense of calm and cleanliness. Th...",
+          "author": "イシタサユリ",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dynamic Kitchen & Bar SUN OBP Twin Tower",
+      "cat": "Japanese",
+      "lat": 34.6929543,
+      "lng": 135.5313147,
+      "buzz": 76,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional specialties are served in this relaxed spot set in a high-rise prope",
+      "summary": "Traditional specialties are served in this relaxed spot set in a high-rise property with city views.",
+      "websiteUri": "https://www.dynacjapan.com/brands/sun/shops/obp-twintower/?utm_source=google&utm_medium=map&utm_campaign=top",
+      "googleMapsUri": "https://maps.google.com/?cid=16607187488572098340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3164-0307",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 PM, 5:30 – 10:00 PM",
+        "Tuesday: 11:00 AM – 2:00 PM, 5:30 – 10:00 PM",
+        "Wednesday: 11:00 AM – 2:00 PM, 5:30 – 10:00 PM",
+        "Thursday: 11:00 AM – 2:00 PM, 5:30 – 10:00 PM",
+        "Friday: 11:00 AM – 2:00 PM, 5:30 – 10:00 PM",
+        "Saturday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Sunday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dynamic kitchen & bar had amazing food & the atmosphere was elegant and intimate. We had the anniversary set meal, & each course was delicious and ver...",
+          "author": "Nicolette Quizon",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s an absolutely magical place. The food is simple, but everything is incredibly delicious. The view is unforgettable.\nSome of the staff speak Engli...",
+          "author": "Надежда Васильева",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a wonderful experience! Incredible views on the castle and skyline, great taste and value lunch set (incl free refill of miso, rice, salad) and c...",
+          "author": "Joe",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gyukatsu Tomita",
+      "cat": "Japanese",
+      "lat": 34.6627484,
+      "lng": 135.5039325,
+      "buzz": 76,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5283956538724007843&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:00 PM",
+        "Saturday: 11:00 AM – 9:00 PM",
+        "Sunday: 11:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The beef cutlet comes lightly breaded, perfectly pink inside, and unbelievably juicy. You get a personal hot stone to finish the sear to your liking, ...",
+          "author": "Jol F.",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A gyu katsu place near Namba, on the second floor. The entrance is easy to miss, but most of the time the queue extends till the first floor.\n\nThe pla...",
+          "author": "John",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I arrived at 11.00, there was long queue, then we got served 40 minutes after.\n\nMeat is perfect, taste very nice, condiments are nice including the gr...",
+          "author": "Lily Gunawan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hanadako",
+      "cat": "Takeout",
+      "lat": 34.703155699999996,
+      "lng": 135.49798099999998,
+      "buzz": 75,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "No-frills stop for takoyaki, grilled spheres of octopus & batter, topped with gr",
+      "summary": "No-frills stop for takoyaki, grilled spheres of octopus & batter, topped with green onions & mayo.",
+      "websiteUri": "http://shinume.com/shop/%E3%81%AF%E3%81%AA%E3%81%A0%E3%81%93/",
+      "googleMapsUri": "https://maps.google.com/?cid=11352409233880323705&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6361-7518",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tucked away in the bustling Umeda district of Osaka, 'Hanadako' offers an experience that transcends a simple street snack. You might be initially int...",
+          "author": "Micheal Yun",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "IF THE PAVEMENT IN OSAKA HAD A TASTE, THIS WOULD BE IT\n\n·\n\nVIBE CHECK\nthis is a legendary street side window serving up pure osaka soul food. it's a c...",
+          "author": "yumz",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "By far the best takoyaki we had during our Japan trip!\n\nThere’s always a queue so you may have to allow yourself a bit more time when visiting this pl...",
+          "author": "Joon Lee",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "Hankyu Sanban Gai",
+      "cat": "Restaurant",
+      "lat": 34.705966800000006,
+      "lng": 135.4984748,
+      "buzz": 75,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "15.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 15.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.h-sanbangai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13051751431141811663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6371-3303",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Underground shopping at its best! This place covers 3 floors of shopping and food - and we felt that the vibes here aee much better compared to the Na...",
+          "author": "Andrew Ang",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome stores located here. But can be at two different building as they are not linked. This is also a bus terminal and train station so there are m...",
+          "author": "Shawn",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "There are quite a few anime-related items here. Worth a visit!",
+          "author": "Yang T.C.",
+          "time": "7 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Hankyu RESPIRE OSAKA",
+      "cat": "Restaurant",
+      "lat": 34.7047014,
+      "lng": 135.4961473,
+      "buzz": 74,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished hotel offering streamlined rooms, an Italian restaurant & a bar, plus a",
+      "summary": "Polished hotel offering streamlined rooms, an Italian restaurant & a bar, plus a fitness room.",
+      "websiteUri": "https://www.hankyu-hotel.com/hotel/respire/osaka?utm_source=googlemybusiness&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=4548582871689473998&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6372-8006",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My wife and I stayed at this hotel and loved it. The location is great and there are so many dining and shopping options right in the same building.  ...",
+          "author": "Brian 64",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is a good places to stay with family. The hotel is clean or located in the heart of Umeda. The room is large with competitive room rate. Be sure to...",
+          "author": "Damian Siu",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Really nice hotel right next to the train station.\nRooms are modern with, ac that works during the winter! Let me tell you the shower is probably the ...",
+          "author": "Nate_yeah84",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kani Doraku Dotonbori Main Branch",
+      "cat": "Japanese",
+      "lat": 34.668799299999996,
+      "lng": 135.5014873,
+      "buzz": 74,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://douraku.co.jp/kansai/honten/",
+      "googleMapsUri": "https://maps.google.com/?cid=10320232838878048301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6211-8975",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I rarely give 5 stars for every category but this establishment which might look like a tourist trap really impressed me beyond expectations. Now the ...",
+          "author": "Jechtto",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We had the crab set dinner for two, and it was a very well-thought-out and satisfying dining experience from start to finish. The courses were nicely ...",
+          "author": "Salted Fish",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were so lucky to snag a table with a stunning view of the river that evening ! Our little one had been begging for hairy crab, so we went with the ...",
+          "author": "Dorothy Kai",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pokemon Center Osaka DX",
+      "cat": "Cafe",
+      "lat": 34.6731719,
+      "lng": 135.5007545,
+      "buzz": 73,
+      "area": "Shinsaibashisuji",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.pokemon.co.jp/shop/pokecen/osakadx/",
+      "googleMapsUri": "https://maps.google.com/?cid=12198195759342313551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4256-1125",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Pokémon Center is a really nice store with a huge variety of merchandise and exclusive items that fans will love. It has everything from plush toys to...",
+          "author": "A",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Bit bigger than other branches but so crowded, line to cashier was long and winding. More unique merch than usual. This is located inside Daimaru mall...",
+          "author": "Astrow Ty",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Vibrant place with very friendly staff . Crowd with people. The cafe also cute but you must make reservation to eat there, still can buy cafe merch. Y...",
+          "author": "bibi kim",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Namba Okonomiyaki Ajinoya Honten",
+      "cat": "Japanese",
+      "lat": 34.668065,
+      "lng": 135.50097599999998,
+      "buzz": 73,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed eatery featuring traditional okonomiyaki, savory Japanese pancakes fried",
+      "summary": "Relaxed eatery featuring traditional okonomiyaki, savory Japanese pancakes fried at the table.",
+      "websiteUri": "https://ajinoya-okonomiyaki.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13558371125293422542&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1809-4021",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Went in peak lunch hours on a weekday, luckily the queue wasn't long, only waited around 15 minutes for a table.\n\nWe got their signature okonomiyaki w...",
+          "author": "Yuhng Yeap",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I arrived about 10–15 minutes before opening and there were already a few groups waiting in line. The staff took our orders even before the restaurant...",
+          "author": "C Benz",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience. They cook the okonomiyaki right in front of you. Added on the yakisoba and the oyster pancake. All were delicious. Went around 2pm a...",
+          "author": "Julian Lim",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tempura Makino Namba",
+      "cat": "Japanese",
+      "lat": 34.6664593,
+      "lng": 135.5019007,
+      "buzz": 73,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Narrow tempura joint with counter seating, pairing fried-to-order vegetables & p",
+      "summary": "Narrow tempura joint with counter seating, pairing fried-to-order vegetables & proteins with beer.",
+      "websiteUri": "https://www.toridoll.com/shop/makino/",
+      "googleMapsUri": "https://maps.google.com/?cid=15203998873125917188&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6630-6239",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Easily the best meal I had in Osaka. Ordered two sets. One came with rice and the other we changed to soba. Soba was fantastic but a little small port...",
+          "author": "Chan ZK",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food here is absolutely excellent, the tempura is light, crispy, and clearly prepared with high-quality ingredients. The service was top-notch, th...",
+          "author": "Sandra",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Absolutely loved this tempura spot! The tempura was oh-so freshly done - light, crispy and full of flavour. The prawn tempura was the highlight for us...",
+          "author": "Candis Yeo",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rikuro’s Namba Main Branch",
+      "cat": "Bakery",
+      "lat": 34.666126999999996,
+      "lng": 135.501566,
+      "buzz": 73,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rikuro.co.jp/shoplist/134.html",
+      "googleMapsUri": "https://maps.google.com/?cid=9250892613011960260&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 120-572-132",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: 9:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Got here at around opening time (9am) and there was already a queue! Interesting getting to watch the process as we waited for our cheesecake. I didn’...",
+          "author": "Lynette",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Stopped by on a Wednesday afternoon and waited in the \"freshly baked\" line which took about 10 minutes.\n\nRoughly $6.74 for 1 cheesecake (quite large)....",
+          "author": "Jamie Oakland",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are in Osaka, you must try this. It is incredibly soft, airy, and has the perfect balance of sweetness.\n• Size: It’s surprisingly large!\n• Fres...",
+          "author": "Lautaro Schiaffino",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "Hotel Monterey Grasmere Osaka",
+      "cat": "Restaurant",
+      "lat": 34.666715499999995,
+      "lng": 135.49617580000003,
+      "buzz": 72,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Understated rooms, some with English country-style decor, in a refined hotel off",
+      "summary": "Understated rooms, some with English country-style decor, in a refined hotel offering 3 restaurants.",
+      "websiteUri": "https://www.hotelmonterey.co.jp/grasmere_osaka/?utm_source=google&utm_medium=mybusiness&utm_campaign=website_mongro",
+      "googleMapsUri": "https://maps.google.com/?cid=11801764483374970226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6645-7111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We stayed at Hotel Monterey Grasmere Osaka for 10 nights and absolutely loved it! The location is unbeatable — it’s so close to Dotonbori, making it s...",
+          "author": "Remee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Unfortunately, our check-in experience at Hotel Monterey Grasmere Osaka was very disappointing.\n\nWe booked a double room with an upgraded king bed, th...",
+          "author": "Michael Glaser",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good hotel with nice rooms and very well situated. We spent a few nights here in our Honeymoon. It was perfect for our Trip because it is located righ...",
+          "author": "Chris “WinterIsComing”",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Daimaru Umeda Store",
+      "cat": "Restaurant",
+      "lat": 34.701789,
+      "lng": 135.4965763,
+      "buzz": 72,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 6.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.daimaru.co.jp/umedamise/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=06",
+      "googleMapsUri": "https://maps.google.com/?cid=198368065973321956&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1780-0000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Daimaru Umeda Store is not your quiet, typical department store—it's a bustling hub of energy where shopping feels like an event. I visited during the...",
+          "author": "Daniel Zhang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited an animie exhibition at the top of the building, quite enjoyable.\nThere are plenty of food restaurant  options on two of the upper levels.\nS...",
+          "author": "Plexqus J",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very big departmental store/mall to shop in. Plenty of things to see and buy. Pokémon center, Tomica, One Piece & Capcom are all located on the thir...",
+          "author": "Cameron G",
+          "time": "5 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Hankyu International",
+      "cat": "Restaurant",
+      "lat": 34.7084962,
+      "lng": 135.498605,
+      "buzz": 72,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warm rooms & suites in a posh high-rise hotel featuring 8 restaurants, a tea lou",
+      "summary": "Warm rooms & suites in a posh high-rise hotel featuring 8 restaurants, a tea lounge & a bar.",
+      "websiteUri": "https://www.hankyu-hotel.com/hotel/hh/hhinternational?utm_source=googlemybusiness&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=14883504770195404983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6377-2100",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is a beautiful hotel with great service. The entrance was a little difficult to find but as we came in with our luggage to check in we were immed...",
+          "author": "Janine",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The hotel is located in a very convenient area, with easy access to major railway lines connecting to Namba, Dotonbori, Kansai Airport, and Kyoto. The...",
+          "author": "Inchang Hwang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Friendly staff and a cool experience. This hotel is technically 5 star but is pretty dated now (has 1980s vibes). But it was cool to stay in a place t...",
+          "author": "Liam",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "551 Horai Honten",
+      "cat": "Chinese",
+      "lat": 34.6664051,
+      "lng": 135.5013457,
+      "buzz": 71,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Dumplings, set meals & sweets, as well as dim sum with an all-you-can-drink serv",
+      "summary": "Dumplings, set meals & sweets, as well as dim sum with an all-you-can-drink service.",
+      "websiteUri": "https://www.551horai.co.jp/shop/list/13/",
+      "googleMapsUri": "https://maps.google.com/?cid=2120556066066794875&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6641-0551",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:30 PM",
+        "Tuesday: Closed",
+        "Wednesday: 10:00 AM – 9:30 PM",
+        "Thursday: 10:00 AM – 9:30 PM",
+        "Friday: 10:00 AM – 9:30 PM",
+        "Saturday: 10:00 AM – 9:30 PM",
+        "Sunday: 10:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "551 Horai was a toss up between 3 and 4 stars for me. We came to the location in Dotonbori. There was an eat- in dining area upstairs but I wanted to ...",
+          "author": "Map Roy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is a must-visit for anyone in Osaka who loves authentic steamed buns. The lines can get quite long, especially during peak hours, but they ...",
+          "author": "geh dee",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great Chinese restaurant & service! Delicious fare. My family stopped in for lunch & we had their lunch combo which was fantastic- & reasonably priced...",
+          "author": "Richard F.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "HIYORI HOTEL OSAKA NAMBA STATION",
+      "cat": "Restaurant",
+      "lat": 34.6627374,
+      "lng": 135.500701,
+      "buzz": 71,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined rooms in a casual hotel offering an Italian restaurant, a cafe & fre",
+      "summary": "Streamlined rooms in a casual hotel offering an Italian restaurant, a cafe & free happy hour drinks.",
+      "websiteUri": "https://namba.hiyori-hotel.jp/?utm_source=GBP&utm_medium=GBP&utm_term=GBP&utm_content=GBP&utm_campaign=GBP",
+      "googleMapsUri": "https://maps.google.com/?cid=1851029144805162681&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6643-5280",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was a fantastic hotel as a base to take day trips in the Kansai region. Although the room was compact, it was very well designed, where the separ...",
+          "author": "Cindy W",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time travelling to Japan from Perth, Australia, and we had a fantastic stay at Hiyori Hotel Osaka -Namba Station. The location is extremely conv...",
+          "author": "Wasabi Q",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely beautiful hotel. Rooms were well equipped with everything you may need. Front desk staff were extremely polite and helpful. Close to a huge...",
+          "author": "KAMINI",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Shinsaibashi",
+      "cat": "Japanese",
+      "lat": 34.6742741,
+      "lng": 135.50189129999998,
+      "buzz": 71,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/kinki/shinsaibashi/",
+      "googleMapsUri": "https://maps.google.com/?cid=9302434002850131002&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2625",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 6:00 AM",
+        "Saturday: 10:00 AM – 6:00 AM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My first time travelling to Osaka and Ichiran Ramen is in my itinerary. Had planned to have during our 3rd day there. We went to the outlet at Shinsai...",
+          "author": "Jasmine Lee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Famous for its pork broth ramen that you can customise to your taste bud. Go for strong broth with garlic for maximum gastronomic experience. Noodle y...",
+          "author": "JuzChris L.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Walking into Ichiran feels like entering ramen-mode: you grab a ticket from a vending machine, fill out a little form to pick exactly how you like you...",
+          "author": "Lilly B",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "LINKS UMEDA",
+      "cat": "Restaurant",
+      "lat": 34.704704,
+      "lng": 135.4965441,
+      "buzz": 70,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://links-umeda.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=11921849483679978371&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6486-2225",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "LINKS UMEDA is a big, modern shopping complex that’s easy to enjoy whether you’re browsing, eating, or just passing through. The layout is clean and w...",
+          "author": "iEat",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Complete shopping area, also many good food’s restaurants",
+          "author": "LIMA",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Busy Chinese food place - dumplings were very good. Chose the set meal for 2 and my favorite was the almond pudding dessert, but I'm an almond pudding...",
+          "author": "Aaron Sang",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOHO Cinemas Namba",
+      "cat": "American",
+      "lat": 34.6654408,
+      "lng": 135.5013812,
+      "buzz": 70,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hlo.tohotheater.jp/net/schedule/032/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=15750865606414245844&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5043",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Watched the Chainsaw Man movie in their imax theater, the experience was pretty good, the hall was super filled because its first day of the denreze p...",
+          "author": "LI YAN",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The iMax screen is stunning. Fine detail and full sound fills the cinema. The bass is body trembling. Watching the new Led Zeppelin film at 9:30pm  wa...",
+          "author": "Ian Davis",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Solid movie theater with decent concessions. I watched Avatar Fire and Ash here and it had excellent sound and a great IMAX screen. The only thing I'd...",
+          "author": "Joseph “FitzerPritzer” Fitzpatrick",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "SOT COFFEE ROASTER - Osaka Tenmabashi",
+      "cat": "Cafe",
+      "lat": 34.6858163,
+      "lng": 135.51501249999998,
+      "buzz": 69,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sotcoffee.jp",
+      "googleMapsUri": "https://maps.google.com/?cid=15361161054551635126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 800-808-8288",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 7:00 PM",
+        "Tuesday: 8:00 AM – 7:00 PM",
+        "Wednesday: 8:00 AM – 7:00 PM",
+        "Thursday: 8:00 AM – 7:00 PM",
+        "Friday: 8:00 AM – 7:00 PM",
+        "Saturday: 8:00 AM – 7:00 PM",
+        "Sunday: 8:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A must-visit for any coffee enthusiast in Osaka. 📍 SÖT Coffee Roastery has a vast and impressive variety of beans, with a particularly strong focus o...",
+          "author": "Stella Benita",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a wonderful coffee spot with a beautiful interior, nestled in a great location near Osaka Castle. The coffee is great, the service is awesome, an...",
+          "author": "Aviel Beltsazar",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent coffee roasters! I especially enjoyed my SÖT Special Latte (this latte uses premium beans, and the bean for this latte changes regularly). T...",
+          "author": "Big TW Reviews",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "福太郎 本店",
+      "cat": "Japanese",
+      "lat": 34.6655916,
+      "lng": 135.504538,
+      "buzz": 69,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy main outlet for small chain serving okonomiyaki pancakes made with market f",
+      "summary": "Busy main outlet for small chain serving okonomiyaki pancakes made with market fresh meat & fish.",
+      "websiteUri": "https://2951.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=806559085317412531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6634-2951",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 – 10:45 PM",
+        "Tuesday: 5:00 – 10:45 PM",
+        "Wednesday: 5:00 – 10:45 PM",
+        "Thursday: 5:00 – 10:45 PM",
+        "Friday: 5:00 – 10:45 PM",
+        "Saturday: 12:00 – 10:45 PM",
+        "Sunday: 12:00 – 10:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Master of \"Fuwa-Toro\" Texture\nUnlike the firm, dense pancakes you might find elsewhere, Fukutaro is famous for a texture that is crispy on the out...",
+          "author": "Jirun Boonpasuk",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Super lucky! Passed by around 5pm and no one queuing but inside was crowded. Ordered the mix okonimiyaki (savoury pancake), negiyaki (spring onion  sa...",
+          "author": "Thaddeus Liew",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "The okonomiyaki here is really tasty, with well-balanced flavors and generous portions. Ordering is straightforward thanks to the non-Japanese menu, w...",
+          "author": "Jialeng Lee",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Premier Hotel -CABIN PRESIDENT- Osaka",
+      "cat": "Restaurant",
+      "lat": 34.6972455,
+      "lng": 135.51067179999998,
+      "buzz": 68,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined hotel next to a subway station, plus a casual-chic restaurant, meeting s",
+      "summary": "Refined hotel next to a subway station, plus a casual-chic restaurant, meeting space & free Wi-Fi.",
+      "websiteUri": "https://cabin.kenhotels.com/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=9098021643788265576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6363-1201",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a wonderful stay at Premier Hotel Cabin President Osaka. The hotel is clean, comfortable, and very well located, but what truly stood out was t...",
+          "author": "Christine Amitsal",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my best stay of the trip! There's a subway station right next door that takes you to all the major parts of town, room was comfortable and sp...",
+          "author": "Eric Krueger",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stayed in the Premier Queen Room which included free breakfast for the duration of our stay + lounge access in the evenings where they offered complim...",
+          "author": "Channey Kim",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sushi Sakaba Sashisu",
+      "cat": "Japanese",
+      "lat": 34.6670162,
+      "lng": 135.5051444,
+      "buzz": 68,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥6,000",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17374332037517770750&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6214-5230",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We were attracted by the long queue with mostly locals during Sunday lunch hour and fell in line.  After a 40 minute wait, we got our cramped seats in...",
+          "author": "Mun Mun",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "This sushi place only has a few standout items—the bluefin tuna roll and the fatty salmon roll with salmon roe. Everything else is pretty average. For...",
+          "author": "Kitty Phung",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went to the senyo kawaski tourtist trap and decided to head over elsewhere. Walk thru the long underpass and found local was queuing. Joined the q but...",
+          "author": "Jk K",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Royal Park Canvas Osaka Kitahama",
+      "cat": "Cafe",
+      "lat": 34.6909208,
+      "lng": 135.5069232,
+      "buzz": 67,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth hotel featuring complimentary Wi-Fi, plus a chic cafe/bar & a 24-h",
+      "summary": "Down-to-earth hotel featuring complimentary Wi-Fi, plus a chic cafe/bar & a 24-hour fitness center.",
+      "websiteUri": "https://www.royalparkhotels.co.jp/canvas/osakakitahama/",
+      "googleMapsUri": "https://maps.google.com/?cid=6543990710798281602&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6220-1111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was our favorite hotel during our 1-month stay in Japan in Dec/Jan 25/26! While the location is a little removed from the main touristy areas of ...",
+          "author": "Christian Boerger",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hotel with decent size room (for Japan), and good amenities and location. It’s right next to one of the metro stations and not a long walk from anothe...",
+          "author": "Lynsa Nguyen",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\n\nWe had such a great stay at Royal Park Canvas Osaka Kitahama. Location was perfect - close to the station and easy to get everywhere, but in a ...",
+          "author": "K R",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Miyako City Osaka Hommachi",
+      "cat": "Restaurant",
+      "lat": 34.6797994,
+      "lng": 135.5067238,
+      "buzz": 67,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Understated rooms, some with city views, in a sleek hotel featuring a restaurant",
+      "summary": "Understated rooms, some with city views, in a sleek hotel featuring a restaurant & a lounge.",
+      "websiteUri": "https://www.miyakohotels.ne.jp/hommachi/",
+      "googleMapsUri": "https://maps.google.com/?cid=5095975291468783110&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6263-0385",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a great location!  This hotel is just a few blocks from local subway station.  It’s also near many shops and restaurants.\n\nThe hotel is very nice...",
+          "author": "R.A. Rimando",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent hotel in a great location. Staff were very friendly and helped with luggage forwarding. Tthe main floor has lots of seating along with free ...",
+          "author": "Stanley Ngo",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed here for three nights during my holiday and was thoroughly impressed. From check-in to check-out, the entire staff was incredibly kind and he...",
+          "author": "Mihye Jeon",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Umeda Shibata",
+      "cat": "Japanese",
+      "lat": 34.705546999999996,
+      "lng": 135.49757599999998,
+      "buzz": 66,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/kinki/umeda-shibata/",
+      "googleMapsUri": "https://maps.google.com/?cid=12867106344743023226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2579",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ichiran ramen is hands down THE BEST creamy tonkatsu ramen ever. They are amazingly consistent across all the outlets I’ve been to, not just in Japan ...",
+          "author": "Chris SG",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most crowded Ichiran near Umeda with snaking queues once lunch time hits. It’s located downstairs which means you have to bring your luggag...",
+          "author": "Saltedeggsushi",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the best Ramen for us. This restaurant is underground. Just look at the sign, and you'll find this. There's just more line here, and if you're...",
+          "author": "Gretha Ecleo",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Lively Osaka Honmachi",
+      "cat": "Bar",
+      "lat": 34.6828297,
+      "lng": 135.507686,
+      "buzz": 63,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "995",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 995 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished rooms in a contemporary hotel offering a bar, a restaurant & a terrace,",
+      "summary": "Polished rooms in a contemporary hotel offering a bar, a restaurant & a terrace, plus a lounge.",
+      "websiteUri": "https://www.livelyhotels.com/thelivelyosaka/?utm_source=google&utm_medium=gmb&utm_campaign=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=15782742866602751444&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3138-1988",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Two nights at Lively Osaka hosting our group and it delivered exactly the kind of energy you want in this city.\n\nThe hotel has a young, social vibe wi...",
+          "author": "Vinesh Ochani",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing stay at Lively Osaka Honmachi! The complimentary evening snacks and drinks were such a thoughtful touch and made the experience even ...",
+          "author": "Rohit Daftari",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a lovely time in this hotel. They are welcoming, the hotel smells amazing, they have excellent amenities for the guests and free beer! My partn...",
+          "author": "Orthi Shahzad",
+          "time": "4 weeks ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ASAKARA GOOD STORE",
+      "cat": "American",
+      "lat": 34.6784253,
+      "lng": 135.5251265,
+      "buzz": 63,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.6",
+      "reviews": "598",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 598 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy cafe with a hip vibe, focusing on all-day breakfast, as well as sandwiches ",
+      "summary": "Cozy cafe with a hip vibe, focusing on all-day breakfast, as well as sandwiches & milkshakes.",
+      "websiteUri": "https://asakara-gs.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5977027880276584335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6467-4009",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 6:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 7:00 AM – 6:00 PM",
+        "Sunday: 7:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "ASAKARA GOOD STORE in Osaka has that soft, earthy pampas-grass aesthetic that makes the whole space feel calm and stylish, and their all-day brunch me...",
+          "author": "Vash",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I 100% will be coming back here next time I am in the area. This is the first meal my parents have both really enjoyed in Japan, as they're a bit fuss...",
+          "author": "Artistic Omens",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "- Excellent, flavorful dishes from breakfasts to acai bowls.\n- Very reasonable prices (around ¥1,000–¥2,000).\n- Big, generous, truly hearty portions.\n...",
+          "author": "Michał Burakowski",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee - Osaka Castle Park Morinomiya",
+      "cat": "Cafe",
+      "lat": 34.6831904,
+      "lng": 135.5317644,
+      "buzz": 62,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-1592/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=1592",
+      "googleMapsUri": "https://maps.google.com/?cid=17190691925475213724&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6910-1645",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 7:00 AM – 9:00 PM",
+        "Sunday: 7:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This Starbucks is located inside Osaka Castle Park at the South East corner. It is a convenient one near the entrance of the metro station. I love the...",
+          "author": "Richard Chu",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Beautiful outlet located at Osaka Castle Park. The outdoor seating is fantastic with views of the trees. Super soothing and calming. Food was good wit...",
+          "author": "Alex Soliman",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 1,
+          "text": "No sign says the outside seat is exclusive to starbucks customers. However they claim the seats are exclusive to starbucks customers only after we sit...",
+          "author": "zhijie han",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Magic Cafe & Bar Shinsekai",
+      "cat": "Bar",
+      "lat": 34.6504792,
+      "lng": 135.5065119,
+      "buzz": 62,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.7",
+      "reviews": "160",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 160 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.magicshinsekai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9290898958369899818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4395-5441",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:00 – 10:00 PM",
+        "Wednesday: 6:00 – 10:00 PM",
+        "Thursday: Closed",
+        "Friday: 6:00 – 10:00 PM",
+        "Saturday: 2:00 – 10:00 PM",
+        "Sunday: 2:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you're a sucker for magic - any type of magic  this place was perfect for you. For only ¥1,000 you can enjoy 30 mins of close up magic from the pro...",
+          "author": "Danielle Veluz",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had so much fun, my eight year old son loved it! He was so nice, we did not know it’s cash only. We didn’t bring enough but he wanted us to have fu...",
+          "author": "Tammy Hui",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most memorable nights I had in Osaka. Thanks Mr MK!! I enjoyed my time here.",
+          "author": "Light",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "GRAND GREEN OSAKA",
+      "cat": "Restaurant",
+      "lat": 34.7024579,
+      "lng": 135.4913958,
+      "buzz": 62,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "922",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 922 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://umekita.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7593428275278623927&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It felt like a smaller version of Central Park—a beautiful blend of nature and the city. The space is new and very modern, with trendy fashion brand s...",
+          "author": "SangA Choi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you ever visit Osaka on a trip, this is a place you absolutely must see. It has a park with lawns, hot spring facilities, shops selling Osaka's fam...",
+          "author": "長谷川幸恵",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Grand Green Osaka is a beautiful new area — modern, stylish, and clean, especially during the day. The architecture and landscaping are impressive, an...",
+          "author": "Tim_Foodholic",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Henry's PIZZA",
+      "cat": "Pizza",
+      "lat": 34.680596699999995,
+      "lng": 135.5184751,
+      "buzz": 61,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "591",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 591 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/henrys_pizza_osaka",
+      "googleMapsUri": "https://maps.google.com/?cid=17737086142384880007&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6766-4312",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:30 PM",
+        "Tuesday: 11:30 AM – 9:30 PM",
+        "Wednesday: 11:30 AM – 9:30 PM",
+        "Thursday: 11:30 AM – 9:30 PM",
+        "Friday: 11:30 AM – 9:30 PM",
+        "Saturday: 11:30 AM – 9:30 PM",
+        "Sunday: 11:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I went here last winter around Christmas time. It was so beautiful there with the Christmas tree. The pizza was delicious, with the crust being crispy...",
+          "author": "Alvania Kartika",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Henry's does it right! The crust, sauce and cheese all remind me of my neighborhood Long Island pizza joint I grew up with. If you want an authentic N...",
+          "author": "John DiGiacomo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I managed to squeeze in just a few minutes before closing and I was afraid I was going to be turned away, but they served me anyway and allowed me to ...",
+          "author": "mmats01",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "APA HOTEL＆RESORT OSAKA NAMBA EKIMAE TOWER",
+      "cat": "Japanese",
+      "lat": 34.666213299999995,
+      "lng": 135.4960658,
+      "buzz": 59,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.apahotel.com/resort/osaka-namba-ekimae-tower/",
+      "googleMapsUri": "https://maps.google.com/?cid=14096027177771112911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 570-010-711",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Have stayed at other APA hotels and they are always a good value.  Rooms a little on the small size. Reasonably clean room.  Hallway was cold as they ...",
+          "author": "Stephen May",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We've stayed in multiple APA hotels in several visits to Japan, but this is one hands down is the best APA Hotel we've been to.\nAmazing view of city s...",
+          "author": "Dozuro Fajiri",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is our first time staying here at an APA hotel and this was fantastic!\n\nTo those planning to stay here;\nPLAN! PLAN! PLAN!\n\nCheck-in was super eas...",
+          "author": "Jerry Last",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Hanshin Annex Osaka",
+      "cat": "Restaurant",
+      "lat": 34.6964217,
+      "lng": 135.4852516,
+      "buzz": 59,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "749",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 749 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed rooms in a sophisticated hotel offering a restaurant & a minimalist lobb",
+      "summary": "Relaxed rooms in a sophisticated hotel offering a restaurant & a minimalist lobby lounge.",
+      "websiteUri": "https://www.hankyu-hotel.com/hotel/hs/hanshinannex?utm_source=googlemybusiness&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=15611443162684131332&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6344-1662",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The rooms are smaller than American size hotels, but we didn't mind. Our twin room accommodated us well. We absolutely loved the design of the room an...",
+          "author": "D Berry",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the better hotel I've been to. Hotel is really clean. It is a little out of the way (city), but very close to the station, so taking the Osaka ...",
+          "author": "W. Tan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The room is too small to open suitcase properly; however, the location is so convenient not only to Umeda but to USJ. Various types of restaurants are...",
+          "author": "Chen Julia",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Osaka Tokyu REI Hotel",
+      "cat": "Restaurant",
+      "lat": 34.7025333,
+      "lng": 135.5037917,
+      "buzz": 59,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "3.8",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished lodging offering warm rooms with free Wi-Fi, plus a streamlined restaur",
+      "summary": "Polished lodging offering warm rooms with free Wi-Fi, plus a streamlined restaurant with a terrace.",
+      "websiteUri": "https://www.tokyuhotels.co.jp/osaka-r/index.html",
+      "googleMapsUri": "https://maps.google.com/?cid=3929210862762399813&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6315-0109",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great location, close to restaurants and queer/gay bars. Service was quick and efficient. Ask for a non-smoking room if you are not a smoker, as smoki...",
+          "author": "Bowen He",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The location’s pretty good—about 10 minutes walk from Umeda Station, and you’ll pass by lots of food spots on the way, which was great for grabbing di...",
+          "author": "Her Jaily",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Good location but room was very dusty with toenails and small rubbish on the floor. Even after cleaning this dirt and rubbish was still on  the floor ...",
+          "author": "Shafee L",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rikuro Daimaru Umeda",
+      "cat": "Bakery",
+      "lat": 34.7016519,
+      "lng": 135.496192,
+      "buzz": 58,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "646",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 646 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rikuro.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16677757776721371066&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 120-572-132",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolute heaven! This is the best cheesecake I’ve ever had! It reminds me of a Japanese pancake with how airy, fluffy, light and delicious it is! They...",
+          "author": "Marissa Raia",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you're in Umeda, a visit to Rikuro Daimaru Umeda is practically a rite of passage. Located in the basement food hall of the huge Daimaru Umeda depa...",
+          "author": "Daniel Zhang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It was fun to watch the ladies behind the counter filling the tins with batter for baking the cheesecakes. The baked cakes looked so good, I thought w...",
+          "author": "Amber C",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "Miraiza Osaka-Jo",
+      "cat": "Cafe",
+      "lat": 34.6858783,
+      "lng": 135.5265243,
+      "buzz": 58,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic complex in a historic building, featuring restaurants, bars & samurai- & ni",
+      "summary": "Chic complex in a historic building, featuring restaurants, bars & samurai- & ninja-themed stores.",
+      "websiteUri": "http://www.miraiza.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=15925870793725959051&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6755-4320",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:30 PM",
+        "Tuesday: 9:00 AM – 5:30 PM",
+        "Wednesday: 9:00 AM – 5:30 PM",
+        "Thursday: 9:00 AM – 5:30 PM",
+        "Friday: 9:00 AM – 5:30 PM",
+        "Saturday: 9:00 AM – 5:30 PM",
+        "Sunday: 9:00 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Right next to Osaka Castle, I called past for a quick burger and a beer. Service was quick and easy. Super juice beef patties. Beer and burger was app...",
+          "author": "Damien Smith",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Who said there is no souvenir or special goods for Osaka castle? Miraiza, this place has a ton of goods related to castle, ninja, samurai any also col...",
+          "author": "Kanato Butler",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Miraiza Osaka-Jo ミライザ大阪城\nMiraiza Osaka-Jo is a charming and classic building that offers a variety of facilities, including shops, restaurants, cafes,...",
+          "author": "Muh Fuei",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ramen Tsuji",
+      "cat": "Japanese",
+      "lat": 34.6828222,
+      "lng": 135.5158505,
+      "buzz": 58,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "No-frills, compact stop known for foamy, soy & salt-based broth made from chicke",
+      "summary": "No-frills, compact stop known for foamy, soy & salt-based broth made from chicken & pork.",
+      "websiteUri": "https://instagram.com/ramentsuji",
+      "googleMapsUri": "https://maps.google.com/?cid=95778445716286493&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:30 – 9:15 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:30 – 9:15 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:30 – 9:15 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:30 – 9:15 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:30 – 9:15 PM",
+        "Saturday: 11:30 AM – 9:15 PM",
+        "Sunday: 11:30 AM – 9:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came with very limited Japanese and left having had the best Ramen I've tasted. The staff were kind and the service was quick, and the serving sizes...",
+          "author": "Julian Knight",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ramen Tsuji is a hidden gem so small it only seats eight people at a time, and that's precisely part of its magic. The intimate, focused atmosphere me...",
+          "author": "Dayu Widy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "9/10 for me.\nPrice point and service were fine. Ramen quality was solid, but did not stand out much for me. The shop itself was quite small, with only...",
+          "author": "Dani Roseanné",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Teuchisoba Shuhari Tanimachi",
+      "cat": "Restaurant",
+      "lat": 34.6822642,
+      "lng": 135.5146063,
+      "buzz": 58,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shuhari.site/",
+      "googleMapsUri": "https://maps.google.com/?cid=17506773134811792869&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6944-8808",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Saturday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM",
+        "Sunday: 11:30 AM – 2:30 PM, 5:30 – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were there in Oct of 2023 and had a great meal. We’re planning on coming back this year and will definitely eat there again when we go to Osaka Cas...",
+          "author": "Anne Katherine Santos",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was the best meal we had in our South Korea / Japan 2 week vacation.\nAbsolutely amazing!!",
+          "author": "Charly",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Been for lunch this week, and I find it real nice.\n\nSoba noodles was well cooked, duck broth with the charred shironegi very nice.\nWe got some side di...",
+          "author": "Mat",
+          "time": "4 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "R Baker Osaka-jo",
+      "cat": "Bakery",
+      "lat": 34.6831405,
+      "lng": 135.5322373,
+      "buzz": 57,
+      "area": "Osaka",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.2",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://r-baker.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11527139351323540683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6926-4950",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 5:00 PM",
+        "Friday: 7:00 AM – 5:00 PM",
+        "Saturday: 7:00 AM – 6:00 PM",
+        "Sunday: 7:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is excellent for brunch or a quick lunch. Bread is fresh and really warm and the coffe is well brewed too! The prices are amazing for where...",
+          "author": "Samael Murguia",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited R Bakery today and absolutely loved it. Their service system is super smooth, everything is well-organized, and the staff is kind. I started...",
+          "author": "Anraka",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I had already eaten breakfast before coming to this area, but the cozy environment of this shop caught my attention, so I decided to try their best-se...",
+          "author": "Wei Kang",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Garden Oriental Osaka",
+      "cat": "Cafe",
+      "lat": 34.6940205,
+      "lng": 135.5240561,
+      "buzz": 57,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Historic building hosting events, with an Italian restaurant serving seasonal di",
+      "summary": "Historic building hosting events, with an Italian restaurant serving seasonal dishes.",
+      "websiteUri": "https://www.gardenoriental.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9933459859778790744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6358-5533",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 5:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 11:00 AM – 5:00 PM",
+        "Thursday: 11:00 AM – 5:00 PM",
+        "Friday: 11:00 AM – 5:00 PM",
+        "Saturday: 12:00 – 5:00 PM",
+        "Sunday: 12:00 – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely place as well as friendly and welcoming staff. We went the course menu, which they allowed us to edit with other items on the menu. The prices ...",
+          "author": "Abdullah Shehri",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place was owned by Osaka city as guest house. But now, it is open to public. Anyone can walk and enjoy the beautiful garden and Japanese architec...",
+          "author": "Y Y",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was an impromptu find for us after touring the city and was absolutely wonderful. The dinner is a set menu but the chef was able to arrange appet...",
+          "author": "Sarah Sato",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "木津市場",
+      "cat": "Japanese",
+      "lat": 34.65735600000001,
+      "lng": 135.50000509999998,
+      "buzz": 55,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "291",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 291 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kizu-ichiba.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16839957347020356573&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6631-1139",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Kizu Market is one of those places where you can truly feel the culinary heartbeat of Osaka. As you approach the wooden entrance, it feels like steppi...",
+          "author": "I CarryU",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fresh sashimi with an outdoor sitting area for consumption of your purchased items. Recommended to be there before 10 AM as items can be sold out quic...",
+          "author": "Jimmy Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's worth waking up early to pay a visit. Sashimi and sushi sold were fresh and delicious. Best of all was value for money spent.",
+          "author": "Martlet",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee - Tanimachisuji NS Building",
+      "cat": "Cafe",
+      "lat": 34.6864206,
+      "lng": 135.5176461,
+      "buzz": 51,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.1",
+      "reviews": "606",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 606 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-117/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=117",
+      "googleMapsUri": "https://maps.google.com/?cid=9918789355132360641&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6944-2670",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great service, very friendly, and relaxed atmosphere. Tasty drinks too!",
+          "author": "Kyle Wolfe",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Another amazing Starbucks located in downtown Osaka Japan. Friendly staff speaks some English and they know how to make an amazing drink",
+          "author": "cody pfister",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "Coffee was ok, not trained baristas, very milky pour.",
+          "author": "Nick Mahnken",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "River station Hachiken'ya",
+      "cat": "Japanese",
+      "lat": 34.6905497,
+      "lng": 135.5145167,
+      "buzz": 47,
+      "area": "Osaka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "372",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 372 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://8ken-ya.osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=12081088170244680820&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 7:00 AM – 6:00 PM",
+        "Sunday: 7:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Peaceful and quiet place to have lunch. Good service too.",
+          "author": "Chung SeeFook",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good place to take a walk.",
+          "author": "Artwit",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed at Hachikenya River Station (Tenmabashi area, Osaka).\n\nLocated right next to Tenmabashi Station, along Hachikenya Beach,\nit's a great spot to...",
+          "author": "あきやん",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

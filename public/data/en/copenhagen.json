@@ -1,0 +1,1161 @@
+{
+  "id": "copenhagen",
+  "name": "Copenhagen",
+  "nameKo": "코펜하겐",
+  "lat": 55.6761,
+  "lng": 12.5683,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:55.952Z",
+  "brief": [
+    "<strong>Copenhagen Zoo</strong> is the hottest in Copenhagen with Buzz 89. <strong>Warpigs Brewpub</strong> (Buzz 85) and <strong>Gasoline Grill</strong> (Buzz 84) follow closely.",
+    "Hot zones in Copenhagen: Roskildevej 32, Flæsketorvet 25-37, Landgreven 10. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Copenhagen: <strong>Bar</strong> (6 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Copenhagen Zoo",
+      "cat": "Restaurant",
+      "lat": 55.671690999999996,
+      "lng": 12.523429,
+      "buzz": 89,
+      "area": "Roskildevej 32",
+      "price": "kr",
+      "rating": "4.4",
+      "reviews": "25.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 25.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 25.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Established zoo with airy Norman Foster-designed elephant house & Arctic habitat",
+      "summary": "Established zoo with airy Norman Foster-designed elephant house & Arctic habitat for polar bears.",
+      "websiteUri": "https://www.zoo.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=4313216863516412399&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 72 20 02 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 4:00 PM",
+        "Tuesday: 10:00 AM – 4:00 PM",
+        "Wednesday: 10:00 AM – 4:00 PM",
+        "Thursday: 10:00 AM – 4:00 PM",
+        "Friday: 10:00 AM – 4:00 PM",
+        "Saturday: 10:00 AM – 4:00 PM",
+        "Sunday: 10:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We visited in late December. The zoo was fairly quiet, and some of the animals were inside. The zoo was well-spaced out and clean. The elephant enclos...",
+          "author": "Dan Lloyd",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A nice zoo park just a little walk from city center!!the stuff was kind..\nThe whole park was clean and well take care..\nSaw some animals that i ve nev...",
+          "author": "Dim076",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice Zoo located in Copenhagen.\n\nInformation up front: the experience is much better in spring/summer as a lot of animas were located inside thei...",
+          "author": "Alex Jezdik",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Warpigs Brewpub",
+      "cat": "Bar",
+      "lat": 55.668502399999994,
+      "lng": 12.5599359,
+      "buzz": 85,
+      "area": "Flæsketorvet 25-37",
+      "price": "kr",
+      "priceRange": "kr200~kr300",
+      "rating": "4.4",
+      "reviews": "12.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 12.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, laid-back eatery for slow cooked BBQ meats, hearty sides & beers plus ",
+      "summary": "Spacious, laid-back eatery for slow cooked BBQ meats, hearty sides & beers plus patio seating.",
+      "websiteUri": "https://warpigs.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=17970556012460689348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 43 48 48 48",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 11:30 AM – 2:00 AM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Warpigs absolutely delivered. The brisket had a perfect bark with deep smoky flavor, the pork neck was tender and juicy, and the sausage had that idea...",
+          "author": "Allan Harding",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I’d heard my colleagues talking about this place, so I decided to give it a try, and overall it was a good experience.\n\nI ordered a 1/4lb of pulled po...",
+          "author": "Boeing driver",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Sort of decent but very pricey.\n\nBrisket was mostly very dry. I initially asked for fatty brisket, was assured that would be difficult to manage, and ...",
+          "author": "Jerry",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gasoline Grill",
+      "cat": "American",
+      "lat": 55.683242,
+      "lng": 12.5851505,
+      "buzz": 84,
+      "area": "Landgreven 10",
+      "price": "kr",
+      "priceRange": "kr100~kr200",
+      "rating": "4.5",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.gasolinegrill.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13151930837767427210&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 31 33 78 92",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 8:30 PM",
+        "Tuesday: 11:00 AM – 8:30 PM",
+        "Wednesday: 11:00 AM – 8:30 PM",
+        "Thursday: 11:00 AM – 8:30 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best burgers in Copenhagen is an understatement. The line at this one was quite long but service was quick and efficient. Some seating outside. Butter...",
+          "author": "Yasir",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "There was a queue when we arrived at this place and we waited for about 20 mins from ordering to receiving the burger. We tried the double cheeseburge...",
+          "author": "Pallavi Nayak",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best burgers I’ve had. Very simple menu, great meat, perfectly cooked, and well balanced. Everything tastes clean and focused. Busy place, ...",
+          "author": "Said Hantous",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Magasin du Nord",
+      "cat": "Cafe",
+      "lat": 55.6793408,
+      "lng": 12.5847839,
+      "buzz": 80,
+      "area": "Kongens Nytorv 13",
+      "price": "kr",
+      "rating": "4.2",
+      "reviews": "16.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 16.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.9K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.magasin.dk/sider/om-magasin/find-forretning/kongensnytorv.html",
+      "googleMapsUri": "https://maps.google.com/?cid=12917629045643752490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 11 44 33",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Magasin du Nord\n: Copenhagen's Shopping Heaven! 🛍️✨\nRating: ⭐⭐⭐⭐⭐\nWelcome to the heart of Copenhagen's shopping scene! Magasin du Nord, located in an...",
+          "author": "Abhishek Navlakha",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favorite department store when I was visiting Copenhagen. Stopped here every day before heading home since they are adjacent to transit center. Lov...",
+          "author": "Jenny Lee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Just love this kind of malls, all the brands, the service, the display. You can find great gifts, souvenirs, even veggies and food. Even purchase from...",
+          "author": "Lamis El Ghor",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tivoli Hotel",
+      "cat": "Bar",
+      "lat": 55.665990699999995,
+      "lng": 12.5663029,
+      "buzz": 79,
+      "area": "Arni Magnussons Gade 2",
+      "price": "kr",
+      "rating": "4.3",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hotel with 3 restaurants, 2 bars & an indoor pool, plus event space",
+      "summary": "Contemporary hotel with 3 restaurants, 2 bars & an indoor pool, plus event space.",
+      "websiteUri": "https://www.tivolihotel.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=15436910401760207032&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 32 68 40 00",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was our second time staying at this lovely hotel, and once again we had a wonderful experience.\n\nThe reception staff were incredibly friendly and...",
+          "author": "PloysmileDK Denmark",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very convenience at the check-in and check-out. Indoor pool and gym are very good. Spcaious lobby area. Very nice and friendly staff. Located near the...",
+          "author": "waingchit aung",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I didn’t appreciate what a great hotel this would be at the time of booking it.  Yes, it’s name is synonymous with Tivoli Gardens which you can walk t...",
+          "author": "D D",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Steel House Copenhagen",
+      "cat": "Bar",
+      "lat": 55.676340100000004,
+      "lng": 12.559762599999999,
+      "buzz": 76,
+      "area": "Herholdtsgade 6",
+      "price": "kr",
+      "rating": "4.3",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Industrial-style hostel featuring modern dorms & private rooms, plus an indoor p",
+      "summary": "Industrial-style hostel featuring modern dorms & private rooms, plus an indoor pool & a bar.",
+      "websiteUri": "https://www.steelhousecopenhagen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7483648550187784352&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 17 71 10",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best hostel I have ever been to. Cheap, with gym, kitchen, games, and amazing lobby, a place to study. Extremely clean. The staff is AMAZING,super...",
+          "author": "Elena Tryfonos",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place honestly is barely a hostel. Yes you sleep in shared rooms place but that’s where it ends. The lobby is incredibly nice. So much room to si...",
+          "author": "Nate",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed at Steel House Copenhagen last December as a solo traveler. I booked a hostel room, which was comfortable, clean, and well maintained. The ro...",
+          "author": "Krishalika Rathnayake",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Folkehuset Absalon",
+      "cat": "Cafe",
+      "lat": 55.6653981,
+      "lng": 12.550297899999999,
+      "buzz": 71,
+      "area": "Sønder Blvd. 73",
+      "price": "kr",
+      "priceRange": "kr1~kr100",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual restaurant with live events, offering global cuisine, breakfast & communi",
+      "summary": "Casual restaurant with live events, offering global cuisine, breakfast & community dinners.",
+      "websiteUri": "http://absaloncph.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=5963226342340834784&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 12:00 AM",
+        "Tuesday: 7:30 AM – 12:00 AM",
+        "Wednesday: 7:30 AM – 12:00 AM",
+        "Thursday: 7:30 AM – 12:00 AM",
+        "Friday: 7:30 AM – 2:00 AM",
+        "Saturday: 7:30 AM – 2:00 AM",
+        "Sunday: 7:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "The place is super crowded with teenagers playing ping pong or just hanging around. The lunch costs 60 DKK and it is what they prepared for the day. I...",
+          "author": "Laura M.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My goodness,  where to start.  What a special evening. We had delicious, healthy food and met incredible people.  Such a mix of people from locals and...",
+          "author": "caroline burgess",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must go in Copenhagen. Absolutely love the concept and just such a Danish experience. We love the community dinners, obviously, such a great way to ...",
+          "author": "Dionne Chen",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "DKK"
+    },
+    {
+      "name": "Danish Architecture Center",
+      "cat": "Cafe",
+      "lat": 55.6722883,
+      "lng": 12.578926599999999,
+      "buzz": 71,
+      "area": "Bryghuspladsen 10",
+      "price": "kr",
+      "rating": "4.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Iconic cultural museum for architecture & design exhibitions and seminars, plus ",
+      "summary": "Iconic cultural museum for architecture & design exhibitions and seminars, plus conference space.",
+      "websiteUri": "https://dac.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=15237371919198031727&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 32 57 19 30",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Good museum but limited in exhibitions. Reasonably priced in comparison to others in Copenhagen. The slide was my favourite part and is included in th...",
+          "author": "Ailbhe Helen Finn",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must-visit for architecture lovers. The exhibitions are engaging, well-curated, and accessible, offering deep insight into Danish design and urban t...",
+          "author": "Pablo Feldman",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really fascinating exhibits here. There’s a really great exhibit on danish, design and architecture (permanent) and a very thought-provoking one on bu...",
+          "author": "Kari Kistler",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Copenhagen Admiral Hotel",
+      "cat": "Restaurant",
+      "lat": 55.6817438,
+      "lng": 12.593858299999999,
+      "buzz": 69,
+      "area": "28",
+      "price": "kr",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooms & suites in a waterfront property featuring a spa & a polished restau",
+      "summary": "Chic rooms & suites in a waterfront property featuring a spa & a polished restaurant.",
+      "websiteUri": "https://admiralhotel.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=14138157978268165411&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 74 14 14",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Very nice hotel , bedrooms very nice. Some areas let it down. Location is great close walk to anywhere, lovely new bar .\n\nStaff could be nicer , espec...",
+          "author": "Ben Moloney",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel has so much character.  The entrance has been remodeled and is absolutely gorgeous.  The rooms are super cozy and cute!  There's a fridge w...",
+          "author": "Jennifer Halama",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Great decor, terrible unmanaged service, good location.\n\nI stayed in February 2026, and they simply hadn't sorted out the service. I would order food ...",
+          "author": "Edward Buttery",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Skt. Peders Bageri",
+      "cat": "Bakery",
+      "lat": 55.6791425,
+      "lng": 12.5692086,
+      "buzz": 68,
+      "area": "Sankt Peders Stræde 29",
+      "price": "kr",
+      "priceRange": "kr1~kr100",
+      "rating": "4.7",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy establishment offering up cinnamon rolls, breads & sweet treats in a long-s",
+      "summary": "Cozy establishment offering up cinnamon rolls, breads & sweet treats in a long-standing building.",
+      "websiteUri": "https://instagram.com/sct.pedersbageriogkonditori?utm_medium=copy_link",
+      "googleMapsUri": "https://maps.google.com/?cid=16462686672618981645&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 11 11 29",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 5:00 PM",
+        "Tuesday: 7:30 AM – 5:00 PM",
+        "Wednesday: 7:30 AM – 5:00 PM",
+        "Thursday: 7:30 AM – 5:00 PM",
+        "Friday: 7:30 AM – 5:00 PM",
+        "Saturday: 8:00 AM – 4:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Skt. Peders Bageri is one of those Copenhagen spots where the line tells you everything before you even step inside. It’s usually packed, sometimes ve...",
+          "author": "G Lee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came here because of the reviews saying it’s the best cinnamon roll in town. When I arrived, I saw a very long line, but I still decided to queue 🤣...",
+          "author": "Chana' Ch.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The pastries were freshly baked and still warm we ordered. Coffee was really good too. The staff were really nice they gave some recommendations. The ...",
+          "author": "Hazel Sam",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mad & Kaffe",
+      "cat": "Brunch",
+      "lat": 55.6659376,
+      "lng": 12.5503967,
+      "buzz": 68,
+      "area": "Sønder Blvd. 68",
+      "price": "kr",
+      "priceRange": "kr200~kr300",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.madogkaffe.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=5167617965899403612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 31 35 08 80",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 8:00 PM",
+        "Tuesday: 8:30 AM – 8:00 PM",
+        "Wednesday: 8:30 AM – 8:00 PM",
+        "Thursday: 8:30 AM – 8:00 PM",
+        "Friday: 8:30 AM – 8:00 PM",
+        "Saturday: 8:30 AM – 8:00 PM",
+        "Sunday: 8:30 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mad & Kaffe is one of the most unique places I have been to for brunch! The ordering system is so efficient & I love that everything is fully customis...",
+          "author": "Kia Carroll",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mad Coffee in Copenhagen is absolutely worth the hype. Yes, we had to wait about an hour in the queue, but the food more than made up for it. The conc...",
+          "author": "Mabel Kakai",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place was on my partners and I list when looking for places to eat in Denmark 🇩🇰. Mad & kaffe didn’t disappoint. We both went for the Christmas...",
+          "author": "Rianna Bowman",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wakeup Copenhagen, Borgergade",
+      "cat": "Restaurant",
+      "lat": 55.683090099999994,
+      "lng": 12.584239,
+      "buzz": 68,
+      "area": "Borgergade 9",
+      "price": "kr",
+      "rating": "4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary rooms in a colorful budget hotel offering a funky lounge & complime",
+      "summary": "Contemporary rooms in a colorful budget hotel offering a funky lounge & complimentary Wi-Fi.",
+      "websiteUri": "https://www.wakeupcopenhagen.dk/hotellerne/koebenhavn/borgergade",
+      "googleMapsUri": "https://maps.google.com/?cid=8133418543904588455&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 44 80 00 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Rooms are very small, especially for a double bed.  Not able to get around bed as there is no space.  Lack of storage space as well. Probably fine for...",
+          "author": "clifford maxwell",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "I requested early check-in and mentioned my husband's birthday via Booking. I received a message saying we could ask at reception upon arrival before ...",
+          "author": "Nilay Yavuz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "A really great budget hotel, my favourite thing about the hotel was how central it was to everything. It was only a few minutes walk away from bars & ...",
+          "author": "Natalie A",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Next House Copenhagen",
+      "cat": "Bar",
+      "lat": 55.669658299999995,
+      "lng": 12.5708629,
+      "buzz": 68,
+      "area": "Bernstorffsgade 27",
+      "price": "kr",
+      "rating": "4.3",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern quarters in a trendy hostel with a rooftop garden, bars & a pizzeria, plu",
+      "summary": "Modern quarters in a trendy hostel with a rooftop garden, bars & a pizzeria, plus a gym & yoga.",
+      "websiteUri": "https://www.nexthousecopenhagen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3275811142233151268&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 30 11 00",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was an amazing stay. The rooms are conveniently spaced for a dorm style room. Families can happily use this space. They have so much facilities l...",
+          "author": "Sree Parvathi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The rooms are great, small walking space but beds were very private and felt like a nice space of your own!\nThe bathroom in the room was great and com...",
+          "author": "Solen B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "As hostels go, this place was great. The room itself (private ensuite) , although cosy had a lovely bed, storage for our bags and a lovely sized bathr...",
+          "author": "Shan Dallas",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Copenhagen",
+      "cat": "Bar",
+      "lat": 55.6831332,
+      "lng": 12.582759699999999,
+      "buzz": 68,
+      "area": "7",
+      "price": "kr",
+      "rating": "4.1",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hostel with private rooms & dorms, a quirky 24-hour cafe/bar, a res",
+      "summary": "Contemporary hostel with private rooms & dorms, a quirky 24-hour cafe/bar, a restaurant & a terrace.",
+      "websiteUri": "https://staygenerator.com/hostels/copenhagen?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Copenhagen",
+      "googleMapsUri": "https://maps.google.com/?cid=4333664076582246428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 78 77 54 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Generator Copenhagen was home for a couple of nights for me and my two besties. We had a mixed room, and there were 3 other roommates there. Surprisin...",
+          "author": "strilinga",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "We stayed on this hostel for a couple of nights, and I have a couple of complains. Firstly, the pillows were so flat we had neck pain the whole mornin...",
+          "author": "Алиса Ч",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A friend recommended this hotel because of it's great location, it didn't dissapoint. The location was perfect, walking distance to prertt much everyt...",
+          "author": "Eve Riesch",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Scandic Copenhagen",
+      "cat": "Bar",
+      "lat": 55.6749448,
+      "lng": 12.5596266,
+      "buzz": 64,
+      "area": "Vester Søgade 6",
+      "price": "kr",
+      "rating": "4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip, stylish lodging with a free breakfast buffet & an eatery, plus a gym & an u",
+      "summary": "Hip, stylish lodging with a free breakfast buffet & an eatery, plus a gym & an upscale lobby bar.",
+      "websiteUri": "https://www.scandichotels.com/en/hotels/scandic-copenhagen?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=copenhagen",
+      "googleMapsUri": "https://maps.google.com/?cid=6572580233876459459&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 14 35 35",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The rooms are on the smaller side, at least for my taste, and they offer just the essentials—towels, bath gel and conditioner, an iron, a safe, plus a...",
+          "author": "Ndzulo Tueche",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Just returned from 4 nights at the Scandic Copenhagen and we really enjoyed our time there. The room was a good size, clean and very quiet for sleepin...",
+          "author": "Hayley McHugh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Outstanding hotel! Excellent room facilities; extremely clean with comfortable beds and very warm duvets; great shower! The staff are very welcoming a...",
+          "author": "Eva G",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Comfort Hotel Vesterbro",
+      "cat": "Restaurant",
+      "lat": 55.6728671,
+      "lng": 12.5590186,
+      "buzz": 61,
+      "area": "Vesterbrogade 23/29",
+      "price": "kr",
+      "rating": "4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip rooms with bright murals, plus a bar/restaurant, a lounge & complimentary Wi",
+      "summary": "Hip rooms with bright murals, plus a bar/restaurant, a lounge & complimentary Wi-Fi.",
+      "websiteUri": "https://www.strawberry.dk/hotell/danmark/kopenhamn/comfort-hotel-vesterbro/?utm_campaign=gmb-listing&utm_medium=organic&utm_source=google",
+      "googleMapsUri": "https://maps.google.com/?cid=15891335422034079104&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 78 80 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Stayed here recently for 3 nights, modern rooms and you can check in early for an extra 200dkr. (Check in&check out can be self serve if needed) Break...",
+          "author": "Hannah",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "To begin with I have to say that standart rooms are so small, you have to understand it properly. Its almost impossible for 2 people to stay there. I ...",
+          "author": "Muhammet Ikbal Karatas (Alumni)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a very pleasant time here! Even though the compact room was a litte too small (no desk, no drawers) - the service, location and other amenities ...",
+          "author": "Markus E.",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "BUKA",
+      "cat": "Italian",
+      "lat": 55.6769893,
+      "lng": 12.570663099999999,
+      "buzz": 60,
+      "area": "Frederiksberggade 21",
+      "price": "kr",
+      "priceRange": "kr100~kr200",
+      "rating": "4.3",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://buka-bakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17850170811620689938&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 53 84 52 58",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Buka is very well located and quite spacious, with plenty of tables. Even so, it is almost always full, so you usually need to wait a bit for a table ...",
+          "author": "daniel G",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Buka is a delight for pastry lovers.\n\nThe croissants are superb, perfectly flaky and buttery, and all their pastries maintain the same high quality.\n\n...",
+          "author": "Ma Ry",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious croissants. Expensive, but well worth it if you’re on holidays in Copenhagen.\n\nThe pistachio one was definitely my favourite followed by the...",
+          "author": "Earl Squirrelsonn",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wakeup Copenhagen, Carsten Niebuhrs Gade",
+      "cat": "Restaurant",
+      "lat": 55.6668251,
+      "lng": 12.5671154,
+      "buzz": 57,
+      "area": "Carsten Niebuhrs Gade 11",
+      "price": "kr",
+      "rating": "3.8",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hotel offering minimalist rooms, bike rentals, a lounge & a busines",
+      "summary": "Contemporary hotel offering minimalist rooms, bike rentals, a lounge & a business center.",
+      "websiteUri": "https://www.wakeupcopenhagen.dk/hotellerne/koebenhavn/carsten-niebuhrs-gade/",
+      "googleMapsUri": "https://maps.google.com/?cid=13579583439799172037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 44 80 00 00",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Lovely staff, lovely hotel room. Super cozy, clean, perfect for the price and a quick stay! Lovely and modern and the staff were very friendly and hel...",
+          "author": "Lucie D",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great location, value for money. We stayed here for 4 days. It was reasonable for the price and the service I received there. We could check in late i...",
+          "author": "pmtraveler",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Quite a fair Hotel, really downtown.\nAbout 8 mins walking distance to the main train station.\nThe bathroom might be a weird thing if you're going with...",
+          "author": "Alien Beerson",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Andersen & Maillard",
+      "cat": "Cafe",
+      "lat": 55.6813728,
+      "lng": 12.5824663,
+      "buzz": 54,
+      "area": "Ny Østergade 15",
+      "price": "kr",
+      "priceRange": "kr1~kr100",
+      "rating": "4.3",
+      "reviews": "687",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 687 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.andersenmaillard.dk/",
+      "googleMapsUri": "https://maps.google.com/?cid=14806231264499267611&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+45 33 32 23 22",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The best almond croissant I’ve ever had in my life, absolutely delicious.\n\nUnfortunately, the staff were a bit inattentive and not very welcoming. The...",
+          "author": "Viola Bakos",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was a popular little bakery right next to my Airbnb, and I wisely stopped by twice. It’s a small place — just enough room to grab your baked good...",
+          "author": "G Lee",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Andersen & Maillard is a solid bakery overall. The quality is good, the presentation is beautiful, and it’s the kind of place that immediately catches...",
+          "author": "Petek S.",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "DKK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Poulette",
+      "cat": "Takeout",
+      "lat": 55.690492299999995,
+      "lng": 12.5552853,
+      "buzz": 49,
+      "area": "Møllegade 1",
+      "price": "kr",
+      "priceRange": "kr100~kr200",
+      "rating": "4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://etteetteette.dk/poulette",
+      "googleMapsUri": "https://maps.google.com/?cid=10001099406767135205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 8:00 PM",
+        "Tuesday: 12:00 – 8:00 PM",
+        "Wednesday: 12:00 – 8:00 PM",
+        "Thursday: 12:00 – 8:00 PM",
+        "Friday: 12:00 – 8:00 PM",
+        "Saturday: 12:00 – 8:00 PM",
+        "Sunday: 12:00 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Small cozy chicken burger place. Definitely lived up to its hype. Seasoned perfectly with smoked paprika and a spicy touch.\n\nTheir fries were good too...",
+          "author": "Eggsontoast",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The chicken was very crunchy and juicy but a bit too spicy to enjoy all the flavors. The fries were also very good. Overall, it’s a great chicken sand...",
+          "author": "Rebecca Tannous",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Honestly not sure what the hype about this place is... Apparently the chicken sandwich was Dua Lipa'a favourite, so I guess a lot of people came to tr...",
+          "author": "Isaac Sim",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "DKK",
+      "priceLevel": 2
+    }
+  ]
+}

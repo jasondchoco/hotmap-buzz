@@ -1,0 +1,1240 @@
+{
+  "id": "tel_aviv",
+  "name": "Tel Aviv",
+  "nameKo": "텔아비브",
+  "lat": 32.0853,
+  "lng": 34.7818,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:44.826Z",
+  "brief": [
+    "<strong>Prozdor</strong> is the hottest in Tel Aviv with Buzz 87. <strong>claro;</strong> (Buzz 84) and <strong>Vitrina</strong> (Buzz 83) follow closely.",
+    "Hot zones in Tel Aviv: Mendele Mokher Sfarim St 6, Ha'arbaa st 23, Shlomo Ibn Gabirol St 36. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Tel Aviv: <strong>Restaurant</strong> (4 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Prozdor",
+      "cat": "American",
+      "lat": 32.079145,
+      "lng": 34.7685716,
+      "buzz": 87,
+      "area": "Mendele Mokher Sfarim St 6",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed restaurant featuring more than 20 styles of burgers, plus sides, craft b",
+      "summary": "Relaxed restaurant featuring more than 20 styles of burgers, plus sides, craft beer & wine.",
+      "websiteUri": "http://prozdor.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=13878811755563613335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-523-3223",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This restaurant took me out of Israel for a couple of hours. They nailed the US burger joint vibe with a great atmosphere, massive burger menu, some g...",
+          "author": "Aron Steg",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "𝑻𝒐 𝒃𝒆 𝒉𝒐𝒏𝒆𝒔𝒕 𝒘𝒆 𝒅𝒊𝒅𝒏𝒕 𝒄𝒐𝒎𝒆 𝒉𝒆𝒓𝒆 𝒇𝒐𝒓 𝒕𝒉𝒆 𝒃𝒖𝒓𝒈𝒆𝒓 𝒂𝒔 𝒐𝒏𝒆 𝒎𝒊𝒈𝒉𝒕 𝒕𝒉𝒊𝒏𝒌. 𝑫𝒐𝒏𝒕 𝒈𝒆𝒕 𝒖𝒔 𝒘𝒓𝒐𝒏𝒈...",
+          "author": "Randy “Topsy Turvy” Del mundo",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ordered the Moshe burger and certainly one of the top tiers. Patties are very tender and juicy yet have a nice texture to it. Highly recommended!",
+          "author": "Lim Seng Wei",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "claro;",
+      "cat": "Restaurant",
+      "lat": 32.0705483,
+      "lng": 34.7878816,
+      "buzz": 84,
+      "area": "Ha'arbaa st 23",
+      "price": "₪",
+      "priceRange": "₪100~₪400",
+      "rating": "4.5",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Roomy, rustic-chic restaurant offering an extensive wine list & farm-to-table Me",
+      "summary": "Roomy, rustic-chic restaurant offering an extensive wine list & farm-to-table Mediterranean cuisine.",
+      "websiteUri": "http://clarotlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5121871190899176278&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-601-7777",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:30 PM, 5:30 – 10:00 PM",
+        "Tuesday: 12:00 – 3:30 PM, 5:30 – 10:00 PM",
+        "Wednesday: 12:00 – 3:30 PM, 5:30 – 10:00 PM",
+        "Thursday: 12:00 – 3:30 PM, 5:30 – 10:00 PM",
+        "Friday: 9:00 AM – 2:30 PM, 6:00 – 10:15 PM",
+        "Saturday: 9:00 AM – 12:00 PM, 1:30 – 4:00 PM, 6:00 – 10:15 PM",
+        "Sunday: 12:00 – 3:30 PM, 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’m still buzzing after an incredible dinner at Claro. If you’re looking for a dining experience in Tel Aviv that feels like a true escape, this is it...",
+          "author": "Oded Haker",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had lunch there on a weekday and had a great experience. The location is very central, just a few steps from the light rail station. It’s set inside...",
+          "author": "hila",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Absolutely gorgeous design that makes you feel as if you're on a vacation in Europe. Food and service are also good. Their dish of pork belly with pom...",
+          "author": "Inna MB",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Vitrina",
+      "cat": "American",
+      "lat": 32.076062799999995,
+      "lng": 34.7817682,
+      "buzz": 83,
+      "area": "Shlomo Ibn Gabirol St 36",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/vitrinush/",
+      "googleMapsUri": "https://maps.google.com/?cid=5826783246151597255&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-696-0304",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: Closed",
+        "Saturday: 5:30 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the finest hamburgers in town. The seasoned fries are nice and I had a mint pineapple juice that was very refreshing!\nThere's very limited sitt...",
+          "author": "Tal Berliner",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are keen on a really good burger, this is the place to go. The meat is superb, such a good combo. The chips are to die for. In a way it is prob...",
+          "author": "Hava Webb",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Delicious burger joint. The fried chicken tastes too much like Bisli Grill, not in a good way. The person taking the order is artificially making sure...",
+          "author": "Eliran Mesika",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thai House",
+      "cat": "Thai",
+      "lat": 32.0775921,
+      "lng": 34.7682231,
+      "buzz": 79,
+      "area": "Bograshov St 8",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 9.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed choice dishing up Thai classics & desserts, plus cocktails, sake & a rob",
+      "summary": "Relaxed choice dishing up Thai classics & desserts, plus cocktails, sake & a robust wine list.",
+      "websiteUri": "http://www.thai-house.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=10390224906063886201&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-517-8568",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Tuesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Wednesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Thursday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Friday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Saturday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Sunday: 12:00 – 5:00 PM, 6:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Apparently a long standing institution that very much deserves its status as the best Thai in Tel Aviv. Food is fresh and amazing and full of flavour,...",
+          "author": "Jenny Kohn",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow, just wow, you look at the faint meh and think “oh one of these places doing too many things and not even doing true thai food”, but then you orde...",
+          "author": "Jordan Feintech",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It took me quite a while to get seated, is the only slight complaint.\nOther than that, delicious, authentic Thai food, very nice waiters, and a lively...",
+          "author": "Yotam Gilad",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Nam",
+      "cat": "Thai",
+      "lat": 32.0954014,
+      "lng": 34.7760846,
+      "buzz": 78,
+      "area": "Dizengoff St 275",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://namrestaurant.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=8044178358902181884&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-670-8050",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Tuesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Wednesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Thursday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+        "Friday: 12:00 – 4:00 PM, 5:30 PM – 12:00 AM",
+        "Saturday: 12:00 – 4:30 PM, 6:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 5:00 PM, 6:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "There are two locations only 50 meters from each other. I went to the takeout / delivery location but the second one is full service sit down. The pom...",
+          "author": "David Ribovski",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything is consistently fresh and tasty, with professional service. Easily one of my favourite Thai restaurants in Israel.\n\nFood: 8.8 (60%)\nService...",
+          "author": "daile chenko",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "An amazing place!\nVery nice staff, excellent food and great atmosphere. The place is very clean and tidy, including the bathroom.\nThe food a fair whil...",
+          "author": "Slimpzy",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "HaKosem",
+      "cat": "Restaurant",
+      "lat": 32.0763896,
+      "lng": 34.7766843,
+      "buzz": 78,
+      "area": "Shlomo HaMelekh St 1",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Shawarma, falafel & hummus plates are the draw at this busy restaurant in a comp",
+      "summary": "Shawarma, falafel & hummus plates are the draw at this busy restaurant in a compact space.",
+      "googleMapsUri": "https://maps.google.com/?cid=10274547913365375062&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-525-2033",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 3:30 PM",
+        "Saturday: Closed",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I ABSOLUTELY LOVED HAKOSEM! It was super busy but i found a place to sit and got their huge servings of hummus, friend eggplant, falafel, schawarma! D...",
+          "author": "Rachele Laro",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "You know you are going to have a good felafel when you have to queue to get a seat. This is Israel. There is felafel everywhere. Being considered one ...",
+          "author": "Aron Steg",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had some of the best food we’ve ever tasted and it was definitely the best we’ve had in Tel Aviv.\nThe falafel was absolutely delicious and the wrap...",
+          "author": "Georgia P",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS"
+    },
+    {
+      "name": "Haachim",
+      "cat": "Restaurant",
+      "lat": 32.0745789,
+      "lng": 34.7821292,
+      "buzz": 75,
+      "area": "Shlomo Ibn Gabirol St 26",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.5",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.haachim.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=12832236306590062449&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-691-7171",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were looking for a typical Israeli restaurant, and we certainly found it at Haachim. Our waiter surprised us with the appetizer. Delicious small di...",
+          "author": "Randy Davies",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an amazing experience at Haachim in Tel Aviv! The food was absolutely delicious — fresh, flavorful, and beautifully presented. The ambience was wa...",
+          "author": "Shay Matters",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "HaAchim\" (The Brothers) successfully combines genuine, delicious, root-based Israeli cuisine with a modern and enjoyable concept. This is not pretenti...",
+          "author": "zeev fld",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Teder.fm",
+      "cat": "Pizza",
+      "lat": 32.0606806,
+      "lng": 34.76945,
+      "buzz": 74,
+      "area": "Derech Jaffa 9",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Online radio station with a popular pizzeria & a bustling weekend scene with liv",
+      "summary": "Online radio station with a popular pizzeria & a bustling weekend scene with live music & DJ sets.",
+      "websiteUri": "http://www.teder.fm/",
+      "googleMapsUri": "https://maps.google.com/?cid=9927548817927642528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-571-9622",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 2:00 AM",
+        "Tuesday: 6:00 PM – 2:00 AM",
+        "Wednesday: 6:00 PM – 2:00 AM",
+        "Thursday: 6:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: 6:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Outdoor courtyard type bar, also known for their huge pizzas and big events.\n\nPretty unique venue in Tel Aviv. Free entry which is a huge plus in this...",
+          "author": "Nat Wise",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the weirdest, coolest \"bar\" (I don't even know if that's the right name) that I've ever been to in the entire world. If they ever film Walking...",
+          "author": "Joseph Berman",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place in TLV is awesome, super cool, and friendly! Their pizza and beer are top-notch!\n\nThe only bummer is that there weren't many places to sit....",
+          "author": "Rudi Ts.",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Under the Tree",
+      "cat": "Cafe",
+      "lat": 32.0901755,
+      "lng": 34.774119,
+      "buzz": 71,
+      "area": "Ben Yehuda St 202",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.7",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/underthetreetlv/",
+      "googleMapsUri": "https://maps.google.com/?cid=9815919947402250522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-635-9033",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:00 AM",
+        "Tuesday: 7:00 AM – 12:00 AM",
+        "Wednesday: 7:00 AM – 12:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 4:00 PM",
+        "Saturday: 7:00 AM – 12:00 AM",
+        "Sunday: 7:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Once I had there lunch, immediately fell in love with this place and decided to have breakfast there the next day. The place is located on a street, i...",
+          "author": "Екатерина Елисеева",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "An amazing all around place. You can come here to have coffee to work or just hangout with friends.\nEverything is delicious, the coffee, the food, the...",
+          "author": "Yair Graif",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "All good things must pass I guess. Unfortunately, this place has gone downhill. They changed the menu (and perhaps ownership). The selection is much s...",
+          "author": "David Blume",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cicchetti",
+      "cat": "Italian",
+      "lat": 32.0656421,
+      "lng": 34.778573699999995,
+      "buzz": 69,
+      "area": "Yehuda ha-Levi St 58",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.5",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy, laid-back restaurant plating Italian fare including pasta, seafood & desse",
+      "summary": "Cozy, laid-back restaurant plating Italian fare including pasta, seafood & desserts, plus wine.",
+      "websiteUri": "https://www.cicchettitlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2442061418310762232&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-685-3499",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 6:00 – 11:00 PM",
+        "Saturday: 11:00 AM – 3:00 PM, 6:00 – 11:00 PM",
+        "Sunday: 5:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I enjoyed it. Like most restaurants in Israel, there are a few gaps in the level of service as most youngsters haven't had proper experience in this f...",
+          "author": "Doron Snapiri",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food was tasty, but nothing special that is worth the price, hype, wait or the small servings. The service was good, and the wine and dessert pric...",
+          "author": "Tamar Holder",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 2,
+          "text": "The place is pleasant, we were seated outside on the street. Very noisy from the street. The food is tasty, a bit too much soucey and pay for an expen...",
+          "author": "Adar Omry",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Magazzino",
+      "cat": "Italian",
+      "lat": 32.0635931,
+      "lng": 34.7795553,
+      "buzz": 69,
+      "area": "Menakhem Begin Rd 21",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.3",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed Italian eatery whipping up small plates, pizza, meat dishes & pasta, plu",
+      "summary": "Relaxed Italian eatery whipping up small plates, pizza, meat dishes & pasta, plus wine & cocktails.",
+      "websiteUri": "https://www.magazzino.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=17371882285869405190&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-757-0535",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 – 4:00 PM, 5:00 – 11:30 PM",
+        "Saturday: 12:00 – 4:00 PM, 5:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a wonderful dinner at Magazzino Italian Restaurant in Tel Aviv. From the very first plates, everything was impressive — the eggplant starter an...",
+          "author": "Semion Galkovski",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I ate here for the second time, again for my friend’s birthday (same friend), and this time I liked it more than last year. Last time there were fewer...",
+          "author": "vetallin",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "An amazing Italian place, great service (we were a family of 8, the waitress was kind and attentive).\nThe first courses were a bit delayed (that's why...",
+          "author": "Eyal Dolev",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Italia",
+      "cat": "Italian",
+      "lat": 32.066523,
+      "lng": 34.794124599999996,
+      "buzz": 69,
+      "area": "Kremenetski St 6",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.4",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal eatery serving Italian classics such as pasta, meat & fish plates, plus",
+      "summary": "Informal eatery serving Italian classics such as pasta, meat & fish plates, plus a robust wine list.",
+      "websiteUri": "http://cafe-italia.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=18335560249926837074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-561-2888",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 3:30 PM, 5:00 – 11:00 PM",
+        "Saturday: 12:00 – 3:30 PM, 5:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Woooooow, it was so good! I was there with my daughter for lunch. Yes, we were hungry, but, it doesn't matter, cause first of all - everything we orde...",
+          "author": "Aleksandra Shtoda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "All the dishes are consistent, delicious and well made, and the price is fare. The dishes are ready pretty fast.\nIf you are searching for a nice night...",
+          "author": "Ori Seri",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time in this Italian-vibe resto and its relaxed ambience. We had the mixed variety of nature divine mushrooms along with the Asoboko meat, both ...",
+          "author": "Rafi Hai",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Moon Sushi",
+      "cat": "Japanese",
+      "lat": 32.0756358,
+      "lng": 34.7720656,
+      "buzz": 66,
+      "area": "Bograshov St 58",
+      "price": "₪",
+      "priceRange": "₪50~₪300",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.moon-sushi.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=10395633192471704700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-629-1155",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Worst service I’ve experienced.\nAfter ordering, we waited 45 minutes, only to ask about our food and be told they didn’t have it. That’s completely un...",
+          "author": "Daniel Salame",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I’m pretty shocked about the other ratings here. I had the chirashi bowl, and I didn’t feel that the tuna was exceptionally fresh. More importantly, t...",
+          "author": "Noah Schij",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best sushi place in tel aviv. The menu is vast and super creative. We ordered one of the business lunches and then drank some warm sake to have a seco...",
+          "author": "Clemens Wan",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Schnitt",
+      "cat": "Bar",
+      "lat": 32.070248299999996,
+      "lng": 34.784202799999996,
+      "buzz": 64,
+      "area": "HaArba'a St 12",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.schnitt.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=113395051076830637&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-736-3070",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Dropped into Schnitt Brewing Company on HaArba'a in Tel Aviv expecting good beer, and man, it exceeded – 10+ fresh craft taps with rotating IPAs, sour...",
+          "author": "I Berezner",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome little brewpub.\nI had their West Coast IPA 'Oldschool' and I loved it.\nThe finger food was freshly made and yummy.\n\nI've been here many times ...",
+          "author": "Erez Amit",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "An atmosphere of a beer garden, at the heart of Tel Aviv. Good music, excellent beer brewed on location and greasy food to complement it. Classics lik...",
+          "author": "Noa Shinar-ron",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Noir",
+      "cat": "Restaurant",
+      "lat": 32.065574,
+      "lng": 34.775686199999996,
+      "buzz": 64,
+      "area": "Tel Aviv-Yafo",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Seasonal, global menu offered in a high-end European-inspired restaurant with a ",
+      "summary": "Seasonal, global menu offered in a high-end European-inspired restaurant with a terrace.",
+      "websiteUri": "https://www.cafenoir.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=6143719753392556059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-566-3018",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Café Noir has a wonderful European atmosphere — it genuinely feels like being in a small bistro in France. The ambiance is warm, relaxed, and very cha...",
+          "author": "C.P.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "I booked a table well in advance for Valentine’s Day Eve, specifically requesting to sit inside the main dining room. Instead, we were shoved into a g...",
+          "author": "Zak Ben Avi",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was amazing, the service was wonderful, and the atmosphere was great. It was a little noisy and stuffy because we were sitting inside. My mom...",
+          "author": "Eden Bashir",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Men Tenten Ramen Bar",
+      "cat": "Japanese",
+      "lat": 32.0641624,
+      "lng": 34.7715381,
+      "buzz": 60,
+      "area": "Nahalat Binyamin St 57",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.2",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual restaurant serving sushi, ramen & shared plates, plus cocktails, bento & ",
+      "summary": "Casual restaurant serving sushi, ramen & shared plates, plus cocktails, bento & other Japanese fare.",
+      "websiteUri": "http://www.mentententlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15468222625741898348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-672-5318",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Got in for a quick lunch with a friend.\n\nThe place feels really authentic and cozy, just more suitable for small groups of people.\nThere good Japanese...",
+          "author": "ilia avidon",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing atmosphere — you seriously feel like you just teleported to Japan. Even though the place was packed, the wait was surprisingly short. The rame...",
+          "author": "Alice A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "The service was very poor.\nThe waiter was impatient and not friendly.\nThe pork ramen soup was awful. After eating it, our whole family had stomach ach...",
+          "author": "mvictoriacm",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "GDB",
+      "cat": "American",
+      "lat": 32.0738098,
+      "lng": 34.7819443,
+      "buzz": 59,
+      "area": "Shlomo Ibn Gabirol St 22",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plentiful burgers served in a buzzing, trendy hangout that has industrial decor ",
+      "summary": "Plentiful burgers served in a buzzing, trendy hangout that has industrial decor & a terrace.",
+      "websiteUri": "https://www.facebook.com/gdburger-116169583120987/",
+      "googleMapsUri": "https://maps.google.com/?cid=863972128651380987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 50-336-6622",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best hamburgers that I had - the black topping on the bun adds an amazing sweetness and the cheese mix is rich and tasty. The french fries ...",
+          "author": "Masha Pavlov (MushNush)",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Low point was the atmosphere since its just some tables in a not so nice place and that's it.\nHigh point - The hamburgers... WOW it was amazing! Sweet...",
+          "author": "Yonatan Nir",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "The worst place in town. Orders are collected through a terminal, which is so inconvenient that it takes ages to place an order and creates a huge lin...",
+          "author": "Publius Aemilius",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nabi Yuna",
+      "cat": "Brunch",
+      "lat": 32.0719872,
+      "lng": 34.7690857,
+      "buzz": 58,
+      "area": "Yona HaNavi St 43",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "619",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 619 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://menu.hopa.tech/BjeYver2vcK8LYw7DAaq",
+      "googleMapsUri": "https://maps.google.com/?cid=9189659758221230301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 54-450-7664",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:30 PM",
+        "Tuesday: 7:00 AM – 11:30 PM",
+        "Wednesday: 7:00 AM – 11:30 PM",
+        "Thursday: 7:00 AM – 11:30 PM",
+        "Friday: 7:00 AM – 8:30 PM",
+        "Saturday: 7:30 AM – 11:30 PM",
+        "Sunday: 7:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cute cafe with excellent coffee! They have plenty of indoor and outdoor seating available, including sofas. On the menu there is a range of hot and co...",
+          "author": "Ellie Selway",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved sitting in the sun on the little sofas outside the restaurant, enjoying an iced latte and a delicious sandwich!\n\nA great place if you want to ta...",
+          "author": "Roxana Chiritoiu",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "If only have a few hours in Tel Aviv, I would only go to the beach and to Nabi Yuna. Best cafe. Best vibes. I love it.",
+          "author": "Magali Schapira",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "CafeXoho",
+      "cat": "Cafe",
+      "lat": 32.0809187,
+      "lng": 34.770255399999996,
+      "buzz": 55,
+      "area": "Tel Aviv-Yafo",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quaint cafe with a covered patio for juices, coffee & heath-conscious fare, incl",
+      "summary": "Quaint cafe with a covered patio for juices, coffee & heath-conscious fare, including vegan options.",
+      "websiteUri": "http://www.cafexoho.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5783202797792964211&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 54-710-5855",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 4:00 PM",
+        "Wednesday: 8:00 AM – 4:00 PM",
+        "Thursday: 8:00 AM – 4:00 PM",
+        "Friday: 8:00 AM – 3:00 PM",
+        "Saturday: Closed",
+        "Sunday: 8:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is my happy place on Ben Yehuda. Every visit feels like a warm hug: The team here genuinely makes you feel at home the moment you arrive. I alway...",
+          "author": "ppn one",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "Read the most recent reviews and you’ll see a pattern - a handful of good reviews in the middle of a bunch of reviews about rude waiters, poor service...",
+          "author": "Riley Krull",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Terrible customer service experience. I come to this place almost daily to get a drink or a bite before or after my workout. Today I ordered a Cortado...",
+          "author": "Joey Bresko",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Migdalor Cafe",
+      "cat": "Cafe",
+      "lat": 32.1035464,
+      "lng": 34.777038499999996,
+      "buzz": 47,
+      "area": "Rekhav'am Ze'evi Gandi St 1",
+      "price": "₪",
+      "priceRange": "₪1~₪50",
+      "rating": "4.1",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://orders.beecommcloud.com/#/sites/p-0/6180e0ba01514eecb921da90",
+      "googleMapsUri": "https://maps.google.com/?cid=390761999320808817&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 8:30 PM",
+        "Tuesday: 7:00 AM – 8:30 PM",
+        "Wednesday: 7:00 AM – 8:30 PM",
+        "Thursday: 7:00 AM – 8:30 PM",
+        "Friday: 7:00 AM – 8:30 PM",
+        "Saturday: 7:00 AM – 8:30 PM",
+        "Sunday: 7:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A cool place along the Tel Aviv promenade near the electricity company building. A magical place, you can order food and drinks via an app. Dog friend...",
+          "author": "Hila Freiman",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great atmosphere and view, just by the water. You can order online, pickup your order and eat there / nearby.  The food is decent, priced fairly for t...",
+          "author": "Igal Perelman",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stop by for a short visit to have coffee and some pastries during sunset.\nThis is a very cute café offering some drinks and food and a wonderful vi...",
+          "author": "Lihi Bavli",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    }
+  ]
+}

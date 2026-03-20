@@ -1,0 +1,2951 @@
+{
+  "id": "busan",
+  "name": "Busan",
+  "nameKo": "부산",
+  "lat": 35.1796,
+  "lng": 129.0756,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:52.326Z",
+  "brief": [
+    "<strong>Sulyamyeok Seomyeon</strong> is the hottest in Busan with Buzz 82. <strong>ZM-ILLENNIAL</strong> (Buzz 82) and <strong>Ribs of Legend haeundae</strong> (Buzz 79) follow closely.",
+    "Hot zones in Busan: Busanjin District, Nam-gu. <strong>2</strong> places with Buzz 80+.",
+    "Top category in Busan: <strong>Korean</strong> (27 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Sulyamyeok Seomyeon",
+      "cat": "Korean",
+      "lat": 35.157941,
+      "lng": 129.0626363,
+      "buzz": 82,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sul_ya_muk",
+      "googleMapsUri": "https://maps.google.com/?cid=13530560405426864635&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-2989-7955",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:30 AM",
+        "Tuesday: 4:00 PM – 12:30 AM",
+        "Wednesday: 4:00 PM – 12:30 AM",
+        "Thursday: 4:00 PM – 12:30 AM",
+        "Friday: 4:00 PM – 12:30 AM",
+        "Saturday: 11:30 AM – 12:30 AM",
+        "Sunday: 11:30 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "The food is good, beef was excellent, the signature pork is overrated, good though. The service was cold, unfriendly. One thing worth noting: we order...",
+          "author": "Julien Moine",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic food and wonderful service from our server, Ayu. We come here every time we are in Busan.",
+          "author": "C T",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious food and very friendly service. Highly recommend!",
+          "author": "소금이Saltube",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "ZM-ILLENNIAL",
+      "cat": "Cafe",
+      "lat": 35.138874699999995,
+      "lng": 129.08017189999998,
+      "buzz": 82,
+      "area": "Nam-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 2.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/magnate_official_/",
+      "googleMapsUri": "https://maps.google.com/?cid=13463393972549992624&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-635-5005",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "For obvious reasons, I came here like the rest of ARMY—and after visiting, I can absolutely confirm that this place is a must-go. Not just because of ...",
+          "author": "Marissa G. W",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Like many others I come as an Army whilst visiting Busan, the building was very easy to find using NAVER maps and once inside I was shocked at the lar...",
+          "author": "C J",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "ZM-ILLENNIAL 지밀레니얼\nif you’re Jimin Stan then just go there! So many Jimin just inside the shop and he is placed everywhere 🤭 you can see his dad how ...",
+          "author": "Tsai Miss",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ribs of Legend haeundae",
+      "cat": "Korean",
+      "lat": 35.1599485,
+      "lng": 129.1617164,
+      "buzz": 79,
+      "area": "Haeundae",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://전설의우대갈비.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2583584192381107826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-715-9030",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:10 AM – 9:50 PM",
+        "Tuesday: 11:10 AM – 9:50 PM",
+        "Wednesday: 11:10 AM – 9:50 PM",
+        "Thursday: 11:10 AM – 9:50 PM",
+        "Friday: 11:10 AM – 9:50 PM",
+        "Saturday: 11:10 AM – 9:50 PM",
+        "Sunday: 11:10 AM – 9:50 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The rib itself was absolutely delicious and worth the extra price. Cooked perfectly and completed with the tendon pieces close to the bone. The cold s...",
+          "author": "Clemens Wan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an absolutely wonderful dining experience at this restaurant in Haeundae. For lunch, we ordered the beef ribs and cold noodles, and both dishes...",
+          "author": "Sunny Wong",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ribs are excellent!! The service is wonderful! It’s perfect to enjoy the food with Korean beer or Korean traditional rice wine when the meat is pe...",
+          "author": "Ting Chen",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kkotsaljip Jeonpo",
+      "cat": "Korean",
+      "lat": 35.154876099999996,
+      "lng": 129.06465169999998,
+      "buzz": 79,
+      "area": "Busanjin District",
+      "price": "₩",
+      "rating": "5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/GHvnKM3C",
+      "googleMapsUri": "https://maps.google.com/?cid=13678956341821540338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-6864",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Got the Korean beef 2 person combo. All 3 kinds of beef were incredibly tender. Their instructions for cooking it was perfect. They came back a couple...",
+          "author": "Tik Yip",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great place and interior. Cozy and welcoming ambiance. The staff are really nice. But the best part here is their Hanwoo beef! Topnotch flavor! Perfec...",
+          "author": "Christian Bayoneta",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful BBQ beef restaurant. The beef is soooo delicious. The meat is so  juicy and tender. The staffs are very friendly and approachable. We will d...",
+          "author": "Laura Huang",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sinchon Yangpuni, Seomyeon",
+      "cat": "Restaurant",
+      "lat": 35.1564367,
+      "lng": 129.06029279999998,
+      "buzz": 79,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://naver.me/5KOUFqus",
+      "googleMapsUri": "https://maps.google.com/?cid=3586075099909259255&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-0990",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 10:00 PM",
+        "Tuesday: 11:30 AM – 10:00 PM",
+        "Wednesday: 11:30 AM – 10:00 PM",
+        "Thursday: 11:30 AM – 10:00 PM",
+        "Friday: 11:30 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Do not miss this place! We had the main dish adding a fried cutlet, cheese, aged kimchi and noodles…2 beers! Everything was delicious and we spent les...",
+          "author": "N F",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food here is amazing. First meal that we had upon arriving in Busan and best by far the whole trip! Anyone looking for something besides the usual BBQ...",
+          "author": "ben ho",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is a great restaurant, with a very welcoming environment and warm people the two ladies that attended us were really kind.\n\nThe food is excellent a...",
+          "author": "Ana Catarina Simões",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lee Jae Mo Pizza, Busan Headstore",
+      "cat": "Pizza",
+      "lat": 35.1021046,
+      "lng": 129.0305985,
+      "buzz": 79,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1341495052099093792&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-245-1478",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:30 PM",
+        "Tuesday: 10:00 AM – 8:30 PM",
+        "Wednesday: 10:00 AM – 8:30 PM",
+        "Thursday: 10:00 AM – 8:30 PM",
+        "Friday: 10:00 AM – 8:30 PM",
+        "Saturday: 10:00 AM – 8:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The pizza is good. The cheese is amazing. The pasta is ok. The kimchi fried rice is ok. That said, I definitely don’t think it’s worth the wait for yo...",
+          "author": "Ben Park",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I love Jesus too that's why we went here to eat. Great experience. It's so popular they have a whole store just used as a waiting room. Unreal. We wai...",
+          "author": "David T",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved everything. There is a waiting room across the street from the actual restaurant and make sure you scan the QR code to get your ticket number.\n\n...",
+          "author": "John Y",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sulgodang",
+      "cat": "Korean",
+      "lat": 35.100177699999996,
+      "lng": 129.0291342,
+      "buzz": 78,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.sulgodang.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=6318518230075212339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-244-2607",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 8:00 PM",
+        "Tuesday: 10:30 AM – 8:00 PM",
+        "Wednesday: 10:30 AM – 8:00 PM",
+        "Thursday: 10:30 AM – 8:00 PM",
+        "Friday: 10:30 AM – 8:00 PM",
+        "Saturday: 10:30 AM – 8:00 PM",
+        "Sunday: 10:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Saw this place on google map and came over to try. We were impressed by their food and service. The environment was clean and spacious. We really enjo...",
+          "author": "Jimmy B",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "This food was phenomenal. You will not regret coming here! They only have pork so just be aware - the side dishes are amazing too 😫🥰 Best meal ever ...",
+          "author": "C M",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here to eat after a long trip to Korea, and it was the perfect starting meal.\n\nWe got a set, which cost 28,000 won (I think from memory) for the ...",
+          "author": "Jennifer T",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "올드맨션(Old Mansion)",
+      "cat": "Korean",
+      "lat": 35.1551648,
+      "lng": 129.06448899999998,
+      "buzz": 75,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩70,000",
+      "rating": "4.9",
+      "reviews": "926",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 926 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/Grq9EMRd",
+      "googleMapsUri": "https://maps.google.com/?cid=3171132724244278711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-8549-2211",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Saturday: 12:30 – 11:00 PM",
+        "Sunday: 12:30 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We arrived at 1.40 pm and the staff told us to get a queue number at the entrance. There was no queue outside the entrance. When we were trying to fig...",
+          "author": "Faith Tan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The environment and atmosphere are excellent, and the quality of the meat is fantastic, making it a must-visit itinerary for independent travel.",
+          "author": "陳威盛",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A hidden BBQ pork restaurant in an alleyway.\n\nThe wooden decor inside is cozy and warm.\n\nThis restaurant uses charcoal + gas style grill. staff uses t...",
+          "author": "Yoli C",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mipo-jib Haeundae head store",
+      "cat": "Seafood",
+      "lat": 35.160751,
+      "lng": 129.1714544,
+      "buzz": 75,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩30,000~₩40,000",
+      "rating": "4.5",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4346575724147925265&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-2203",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Thursday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Saturday: 11:00 AM – 3:30 PM, 4:30 – 9:00 PM",
+        "Sunday: 11:00 AM – 3:30 PM, 4:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I'm not crab-loving person...until I came to this restaurant. This place singlehandedly converted me to love crabs. But I can only eat it raw-marinate...",
+          "author": "Moiz Malik",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very helpful staff. We don’t have Korean phone number nor Kakao Talk to trace the queueing status, and the staff immediately assisted when we approach...",
+          "author": "S.C. Ng",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tried the beef bulgogi & octopus pot rice along with the marinated seafood set. The pot rice was tasty and comforting 🍲. The marinated crab, however,...",
+          "author": "Edmund Lam",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "스무고개",
+      "cat": "Korean",
+      "lat": 35.1646492,
+      "lng": 129.1751047,
+      "buzz": 75,
+      "area": "Jwadongsunhwan-ro 468beonga-gil",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1390003666/home?entry=plt",
+      "googleMapsUri": "https://maps.google.com/?cid=16612299949873961394&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-3590-5006",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 – 9:30 PM",
+        "Saturday: 11:30 AM – 9:30 PM",
+        "Sunday: 11:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fantastic meal, the meat is very tender and taste great. Waiter was very attentive and the food was very good. A lot of different portion of different...",
+          "author": "Thierry Rabaud",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "My parents live in the area and we see a lot of ads and reviews of this place so we finally gave it a try.\n\nWe had the assorted plate. Man, except for...",
+          "author": "BMA",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "They took us upstairs without a reservation for dinner! The spread was amazing. We selected our cuts of beef downstairs. The restaurant is absolutely ...",
+          "author": "A Google User",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "수변최고돼지국밥 본점",
+      "cat": "Korean",
+      "lat": 35.1567627,
+      "lng": 129.13427900000002,
+      "buzz": 75,
+      "area": "Suyeong-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.수변최고돼지국밥.kr/%20%20%EB%A7%A4%EC%A3%BC%20%EC%88%98%EC%9A%94%EC%9D%BC%20%ED%9C%B4%EB%AC%B4",
+      "googleMapsUri": "https://maps.google.com/?cid=11207290442782742852&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-754-9222",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We were staying at a hotel around the corner and were looking for a quick dinner when we came across this traditional pork restaurant. It was quite bu...",
+          "author": "Tim N",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came here based on the reviews, expecting the dish to be amazing. Many people said it’s a must-try when visiting Busan. However, the food didn’t qui...",
+          "author": "Huyền Phạm",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "To be really honest, nothing extraordinary or stands out compare to other daejigukbab places in Busan. Im not saying its bad. Its delicious. Just sayi...",
+          "author": "K C",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goraesa Eomuk Fishcake Shop",
+      "cat": "Japanese",
+      "lat": 35.1625695,
+      "lng": 129.1595472,
+      "buzz": 72,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.goraesa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8093800947327207492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 1577-9820",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:30 AM – 9:30 PM",
+        "Sunday: 9:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The place is nice and clean and there’s lots of variety to choose from. You grab all you want to a tray and after you pay you can bring to the dining ...",
+          "author": "Isabella Lui",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Taste is a lot of Variable sweet Fish Cake. But Udon is different, hard to comment. Udon soup is delicious.  If you bring up all the dishes 2nd floor,...",
+          "author": "Henry Kim",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food here was delicious. The food was pretty yummy, the broth was very tasty and it didn’t take too long to get served. Meal was very satisfying.",
+          "author": "Edwin Kwan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haeundae Obok Restaurant",
+      "cat": "Korean",
+      "lat": 35.1626121,
+      "lng": 129.1600382,
+      "buzz": 71,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://fiveblessing.willstay.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1335093694487225009&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-731-1488",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My first meal in Busan, South Korea and what an amazing start! I ordered the traditional pork sausage and meat soup with rice. To my surprise, a varie...",
+          "author": "Shaown Mojumder",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a great spot on the pedestrian mall. The service was fantastic and the food was so perfectly warm and comforting- you could even self-serve addit...",
+          "author": "Reneé Finnell",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food, service, portion size were all great.  Our waitress was so kind to us and helped us order from the electronic tablet.  Food came out fast.  We d...",
+          "author": "Phuong Tran",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Matchandeul Wang Sogeumgui",
+      "cat": "Korean",
+      "lat": 35.1554917,
+      "lng": 129.0556616,
+      "buzz": 71,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.matwang.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10128160011307536382&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-6088",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Terrible experience. Went to the Seomyeon branch around 1 PM and was pushed to the side shop. Sat for 10 minutes with no menu, no service, even though...",
+          "author": "Vincent H",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here on a Saturday evening and we were lucky to wait for only 5 minutes to be seated. We were amazed by both it's food and service. The pork t...",
+          "author": "Lawrence Tang",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Literally the greatest Korean barbecue, or maybe barbecue in general, that I have had in my whole life. There are so many sides and toppings that you ...",
+          "author": "David Liu",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Miryang Sundae Dwaeji-Gukbap - Haeundae Branch",
+      "cat": "Korean",
+      "lat": 35.1615822,
+      "lng": 129.1604592,
+      "buzz": 71,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7854488705827307182&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-731-7005",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is a tourist heavy, but long-standing local spot for Busan's traditional pork rice stew (and a few other options). I tried the pork and soondae (...",
+          "author": "Aaron Phillips",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such comfort food! We came around 5pm the eve of Chuseok and there was no wait. We ordered 1 regular pork soup and the other with sundae. The soup was...",
+          "author": "Angela Tsoi",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Currently in Busan now , understand this is a famous must try food and true enough it Gooooood !\n\nFood - good\nService - moderate\nPrice - very affordab...",
+          "author": "Anthony Hor",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "TAE TAE TAE",
+      "cat": "Korean",
+      "lat": 35.157044,
+      "lng": 129.05991219999999,
+      "buzz": 70,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "609",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 609 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/taetaetae_46/",
+      "googleMapsUri": "https://maps.google.com/?cid=4180733566479068370&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-818-7942",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 3:00 PM – 2:00 AM",
+        "Tuesday: 3:00 PM – 2:00 AM",
+        "Wednesday: 3:00 PM – 2:00 AM",
+        "Thursday: 3:00 PM – 2:00 AM",
+        "Friday: 3:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Awesome vibe.  Indoor area is comfortable and has patio heaters. Delicious food as pictured.\nVegan menu if required and open super late. Wine highball...",
+          "author": "Bianca B",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Friendly service for starters! Not a veggie restaurant but a very good Asian pub with some great vegan options. Delicious scorched rice soup and mandu...",
+          "author": "eki, :*",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ate there 3 times in a row.\nThere is a vegan menu.\nGreat food, the staff super kind and friendly.\nHighly recommend.",
+          "author": "Hadas Schneider",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haeundae Amsogalbi-jip",
+      "cat": "Korean",
+      "lat": 35.163246199999996,
+      "lng": 129.1662962,
+      "buzz": 70,
+      "area": "Haeundae",
+      "price": "₩",
+      "rating": "3.9",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.haeundaegalbi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3464819347378224185&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-746-0033",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Tuesday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Wednesday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Thursday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Friday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Saturday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Sunday: 11:30 AM – 2:00 PM, 5:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very popular beef BBQ restaurant and it is listed on Michelin. Pricey but worth it. Meat was excellent - both the marinated and non-marinated versions...",
+          "author": "Toi et moi",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is quite expensive, but the quality of the meat is excellent, and the service is great.\nI was really lucky — there was no line when I arrived...",
+          "author": "R. R (Mrs Aew)",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "yes long wait. they had hot tea, blankets and space heaters.\n\nstaff were efficient not rushed and courteous.\n\nwe were able to get the last of the unma...",
+          "author": "Joshua Paul",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 4
+    },
+    {
+      "name": "Musoehwaro",
+      "cat": "BBQ",
+      "lat": 35.157189800000005,
+      "lng": 129.0619121,
+      "buzz": 69,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.9",
+      "reviews": "458",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 458 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15723625498020353441&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-817-1075",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 3:00 PM – 1:00 AM",
+        "Tuesday: 11:20 AM – 1:00 AM",
+        "Wednesday: 11:20 AM – 1:00 AM",
+        "Thursday: 11:20 AM – 1:00 AM",
+        "Friday: 11:20 AM – 1:00 AM",
+        "Saturday: 11:20 AM – 1:00 AM",
+        "Sunday: 11:20 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A great spot for beef lovers. The BBQ beef was exceptionally tender, juicy, and well-seasoned, with just the right balance of smokiness and flavor. Th...",
+          "author": "Chye Soon Lee",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Incredibly delicious Korean BBQ! When we arrived, the place was pretty empty. However, we were given a very warm welcome and the service was super fri...",
+          "author": "Elias Egal",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "incredible meal we had here!! came without expecting much the waitress was so sweet. when we took the first bite of the beef stirloin, it was heavenly...",
+          "author": "Giselle Ho",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jinwoorin Haejang",
+      "cat": "Korean",
+      "lat": 35.161889300000006,
+      "lng": 129.1633981,
+      "buzz": 68,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "439",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 439 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1776538517",
+      "googleMapsUri": "https://maps.google.com/?cid=5800783066506445673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71471-0354",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff very friendly and can speak english little. The food quite good at fair price. Also they provide babychair. Reccomended place.",
+          "author": "leonardo tejo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's very delicious ! Quality is good,portion is more than enough and service is good . Should try once u come to haeundae. U can feel taste of Korean...",
+          "author": "Hyunsuk Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the most suitable and excellent 'beef and rice' restaurant I have ever tried in Haeundae. Those who visit Haeundae sea beach, must visit here ...",
+          "author": "Johirul Islam",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Samojeong",
+      "cat": "Korean",
+      "lat": 35.1565813,
+      "lng": 129.0584166,
+      "buzz": 68,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "928",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 928 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://samojeong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15216317198331684499&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-3533",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Tuesday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Wednesday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Thursday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Saturday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM",
+        "Sunday: 11:00 AM – 3:00 PM, 4:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I would like to give a great compliment to this restaurant, the chicken is sooo tender and smooth, while the soup is still fresh and with hint of gins...",
+          "author": "kk KK (Kevaeller)",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I would try the samgyetang next time instead of the bibimbap. The stone bowl was made hot on the fire, but, you could tell that the rice was kept luke...",
+          "author": "Max Vilimpoc",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Samgyetang was the definition of warm comfort. The broth was wonderfully infused with aromatic ginseng, and perfectly complemented by the tender c...",
+          "author": "Jia Qi Lau",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pohang Dwaeji-gukbap",
+      "cat": "Korean",
+      "lat": 35.1557935,
+      "lng": 129.0585494,
+      "buzz": 68,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16376672885049831735&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-807-5439",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Busan food has been great so far, second day of my trip. This place serves very home style light pork broth soup. Refreshing. The pork slices and pork...",
+          "author": "Pei Leng Tho",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good pork, offal, sundae, and broth. Came with garlic chives, radish kimchi, garlic cloves, seam jjang, soybean paste, and saeujeot for mixing and dip...",
+          "author": "Max Vilimpoc",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Guk -bab haven in Busan ....\nDon't get me wrong ... I am not pickey and all gukbab in Busan all excellent quality ...\nSo, you can pick any restaurant ...",
+          "author": "Roy B",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Obanjang",
+      "cat": "Korean",
+      "lat": 35.1615099,
+      "lng": 129.15916750000002,
+      "buzz": 68,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15859114634999843643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-8085",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This Korean BBQ place is really worth a visit. The side dishes are tasty and fresh, and both the pork and beef are flavorful. The price is surprisingl...",
+          "author": "cin ss",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Obanjang is a go-to spot for classic Korean street-style comfort food. The dishes are flavourful and comforting, especially the tteokbokki and fried c...",
+          "author": "An Võ",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "There are two choices: beef and pork, both quite tasty, especially the marinated version. There's something unique about eating here: if you order ric...",
+          "author": "Christian Halim",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Matchandeul Wang Sogeum Gui, Haeundae",
+      "cat": "Korean",
+      "lat": 35.1610861,
+      "lng": 129.1590465,
+      "buzz": 67,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩70,000",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.naver.com/p/entry/place/37704363?lng=129.1590424&lat=35.1610414&placePath=%2Fbooking%3Fentry%3Dplt&entry=plt&searchType=place",
+      "googleMapsUri": "https://maps.google.com/?cid=13087769411770355319&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-742-0106",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+        "Tuesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+        "Wednesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+        "Thursday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+        "Friday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Waited 50mins until our turn, but the service was quick and easy - the waiter bbq the meat and taught us the way to eat them. The meat were super tast...",
+          "author": "Soon",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We chanced upon this famous grilled aged pork restaurants that was near our hotel, serving aged pork in a variety of cuts and of course needless to sa...",
+          "author": "Lorelai D",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "We arrived as a family (2 adults and 2 children) for our dinner at about 6.30pm and were greeted by a waiting line outside the restaurant. I registere...",
+          "author": "alvin pek",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "기장손칼국수",
+      "cat": "Korean",
+      "lat": 35.1554833,
+      "lng": 129.05828879999999,
+      "buzz": 67,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2445942175720865203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-806-6832",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: 9:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Hand made noodle. Soup was bland. Add vinegar is more tasty. There’s no meat inside soup. The dry spicy noodle is tastier with the cabbage inside.",
+          "author": "wen",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The place has a lot of enthusiastic reviews so I felt compelled to try it. Its a short walk from the Lotte hotel where I stay so I went for breakfast....",
+          "author": "Ted Weitz MD",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nice handmade noodles! Light broth with generous toppings. Small menu with just 4 items. Very affordable! Would be nice if there’s some meat options o...",
+          "author": "Rennie Lee",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "HASH TABLE",
+      "cat": "Brunch",
+      "lat": 35.1576884,
+      "lng": 129.0677287,
+      "buzz": 65,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "411",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 411 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/hashtable_brunchcafe",
+      "googleMapsUri": "https://maps.google.com/?cid=18144050535064676469&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:00 PM",
+        "Tuesday: 9:00 AM – 5:00 PM",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 5:00 PM",
+        "Friday: 9:00 AM – 5:00 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A little cozy place that serve amazing food, we ordered their  Egg in Hell and French toast\nEgg in Hell did not disappoint me it was so yummy, taste w...",
+          "author": "lim jenn ching",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We loved the french toast, eggs in hell and croffle. The french toast was crispy on the outside, soft on the inside, very delicious. Eggs in hell rese...",
+          "author": "Zehra Betül Kuzu",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A lovely brunch cafe near Jeonpo Station with a great atmosphere.\nAs soon as you step inside, you’re welcomed by a pleasant incense scent, good music,...",
+          "author": "이승민",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Adela",
+      "cat": "Cafe",
+      "lat": 35.0940487,
+      "lng": 129.0372874,
+      "buzz": 65,
+      "area": "Yeongdo-gu",
+      "price": "₩",
+      "rating": "4.2",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed high-rise hotel featuring city & harbor views, plus a restaurant, a cafe",
+      "summary": "Relaxed high-rise hotel featuring city & harbor views, plus a restaurant, a cafe/bar & a gym.",
+      "websiteUri": "http://www.hoteladela.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2259429731476416744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-418-8888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Needed a hotel to accommodate a group of 3, but with privacy. This hotel had an adjoining room. The view was simply amazing. Location fantastic as it'...",
+          "author": "S D",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Hotel ratings in Korea are NOT based on quality.\n\nThe room was dingy with stained, old carpet and patchy wallpaper. Smelled like smoke.\n\nThere are thr...",
+          "author": "Nick Pasero",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The hotel is shared with the North Harbor Hotel which can be pretty confusing especially the entrance to the lobby which shows both hotel names togeth...",
+          "author": "Imran Becks",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "바다마루전복죽 미포본점",
+      "cat": "Korean",
+      "lat": 35.160578799999996,
+      "lng": 129.17124099999998,
+      "buzz": 65,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.6",
+      "reviews": "512",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 512 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6619304109291141571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-746-0397",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM",
+        "Tuesday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM",
+        "Wednesday: 7:00 AM – 3:00 PM",
+        "Thursday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM",
+        "Friday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM",
+        "Saturday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM",
+        "Sunday: 7:00 AM – 2:30 PM, 4:00 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Abalone, abalone and abalone! The place is very very small. They only serve abalone, mainly abalone congee. The congee should be cooked with abalone l...",
+          "author": "Alfred Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s just a simple pleasure to have warm porridge after a day’s long walk. (or after drinking too much, or got caught in a rain).\n\nThe menu is simple ...",
+          "author": "Z Z",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The abalone porridge had a well-balanced flavor, with abalone that was tender, bouncy, and very fresh. I tried abalone sashimi for the first time, but...",
+          "author": "Mina N.",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Daegeon Myeongga",
+      "cat": "Korean",
+      "lat": 35.1176812,
+      "lng": 129.04140759999999,
+      "buzz": 64,
+      "area": "Dong-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "924",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 924 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14599377984349761587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-442-1117",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good business. Friendly staff. Pork and rice soup is recommended. Reasonable prices. Kimchi and other side dishes are unlimitedly served at the self-h...",
+          "author": "Antony Li",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "12132025. The gukbap tasted very delicious. It has a very homey feel. We ate the gukbap for breakfast, and it was a great way to start the day. We fel...",
+          "author": "KJJ",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is perhaps best hangover cure. The staff is so friendly and nice. They showed me how to prepare the soup in the traditional style. I had the orig...",
+          "author": "Travis Logan Cornwell",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seomyeon Milmyeon",
+      "cat": "Korean",
+      "lat": 35.1579669,
+      "lng": 129.0626033,
+      "buzz": 63,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.5",
+      "reviews": "565",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 565 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7345775097809246537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-817-2812",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 8:30 PM",
+        "Tuesday: 10:30 AM – 8:30 PM",
+        "Wednesday: 10:30 AM – 8:30 PM",
+        "Thursday: 10:30 AM – 8:30 PM",
+        "Friday: 10:30 AM – 8:30 PM",
+        "Saturday: 10:30 AM – 8:30 PM",
+        "Sunday: 10:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’m so glad I tried this place! It was my first time having milmyeon, and this place really delivers. The menu is simple with only three options, but ...",
+          "author": "John Y",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stumbled upon this milmyeon spot that serves just three items — cold noodles in soup, dry spicy cold noodles, and steamed dumplings 🥟. Simple menu, b...",
+          "author": "Edmund Lam",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "life changing. i think about it all the time. no one else’s ice cold noodles can compare. i came first in 2024 and again in 2026. between those years ...",
+          "author": "Michelle Zhou",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gohasun",
+      "cat": "BBQ",
+      "lat": 35.1575744,
+      "lng": 129.06398009999998,
+      "buzz": 62,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.8",
+      "reviews": "221",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 221 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://search.naver.com/search.naver?sm=tab_hty.top&where=nexearch&ssc=tab.nx.all&query=%EA%B3%A0%ED%95%98%EC%88%9C&oquery=%EB%84%A4%EC%9D%B4%EB%B2%84%EA%B3%A0%ED%95%98%EC%88%9C&tqi=iopeLlqps8wssPndmdVsssssts8-035578",
+      "googleMapsUri": "https://maps.google.com/?cid=4717687675109789269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-9243",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best pork BBQ so far we in Busan and Seoul, They give us free refill sour plum juice, good service they cooked in front of us the best is Pork Bel...",
+          "author": "Martabak Piring Aliang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We ordered a pork belly, pork ribs and a neck, the server grilled it perfectly for us, definitely a must eat if you are looking for good quality pork ...",
+          "author": "Yuting Liao",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing!! Service was so friendly and the grill chefs are such pros. Thank you so much for our best meal in Korea. We are so grateful. All the cuts we...",
+          "author": "Kathy Nguyen",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "영자면옥 손칼국수 본점",
+      "cat": "Korean",
+      "lat": 35.1596063,
+      "lng": 129.0595404,
+      "buzz": 62,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "954",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 954 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=181966367047486787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-6958",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 8:00 PM",
+        "Tuesday: 7:30 AM – 8:00 PM",
+        "Wednesday: 7:30 AM – 8:00 PM",
+        "Thursday: 7:30 AM – 8:00 PM",
+        "Friday: 7:30 AM – 8:00 PM",
+        "Saturday: 7:30 AM – 8:00 PM",
+        "Sunday: 7:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A bowl of jajangmyeon (black bean noodles) and a bowl of kalguksu (handmade knife-cut wheat flour noodles served in a savory broth) for only KRW3,500....",
+          "author": "CS Chai",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious food, very reasonably priced. Fast efficient service. English menu available Highly recommend",
+          "author": "Dianne Padgham",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stopped in for some Kalguksu, black bean noodles and dumplings. IT WAS SO GOOD!! One of my best meals while visiting Korea. The service was quick and ...",
+          "author": "Nisha Williams",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Jayeondo Sogeumppang Salt Bread & Jayeondohae",
+      "cat": "Bakery",
+      "lat": 35.1603382,
+      "lng": 129.1706577,
+      "buzz": 61,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "442",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 442 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/saltbread.in.seaside/",
+      "googleMapsUri": "https://maps.google.com/?cid=18127148190779801209&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-741-2245",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Found this little shack at the entrance of blue line Park one block from Haeundae beach. They only sell one item and that's how you know it's good! Th...",
+          "author": "Pungkas Nataatmaja",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had my first bite of this salt bread in Seoul and was so delighted to see it again in Busan.\nThe sky capsules got me all hungry, I enjoyed every bite....",
+          "author": "Mallika Jamy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I got attracted to this bakery by its smell, I smelled the rich butter and baking from far across the street. The breads were not to disappoint, it wa...",
+          "author": "Alice",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Jayeondo Sogeumppang (Salt Bread) & Jayeondohae",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Strut Coffee",
+      "cat": "Cafe",
+      "lat": 35.1541096,
+      "lng": 129.0668198,
+      "buzz": 61,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.7",
+      "reviews": "229",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 229 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://strutcoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12522603370018388818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8840-2635",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 7:00 PM",
+        "Tuesday: 8:30 AM – 7:00 PM",
+        "Wednesday: 8:30 AM – 7:00 PM",
+        "Thursday: 8:30 AM – 7:00 PM",
+        "Friday: 8:30 AM – 7:00 PM",
+        "Saturday: 9:30 AM – 7:00 PM",
+        "Sunday: 9:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is a true gem for professional coffee lovers. Everything—from the equipment setup to the precision of the barista—shows serious craft. The ...",
+          "author": "Same Likeyou",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good coffee and kind of a unique residential vibe that other cafes don’t have. I got their signature latte! It had a very delicious flavor. It was thi...",
+          "author": "Lia",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best flat whites I’ve had! You could pick the bean, which I always love. The staff is kind and speak English. Definitely recommend! Outside...",
+          "author": "Olympe",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kyochon Chicken",
+      "cat": "Takeout",
+      "lat": 35.1592422,
+      "lng": 129.0600543,
+      "buzz": 61,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.1",
+      "reviews": "981",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 981 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kyochon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10938467251859259857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-9981",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited Kyochon right at opening time, so it was nice and quiet to start with. Ordering was simple and convenient via the tablet. We chose a house-...",
+          "author": "Karen Graham",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great Fried Chicken, service was a little bit on the slow side but you know it is freshly prepared. I had the single serving of soy garlic chicken and...",
+          "author": "Sierra Romeo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Ordering was a bit confusing at the Seomyeon Kyochon branch. I wanted to order boneless half and half chicken with honey garlic and soy sauce, but the...",
+          "author": "nik",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "EGGDROP Seomyeon Lotte Back Gate",
+      "cat": "Restaurant",
+      "lat": 35.1557765,
+      "lng": 129.0553859,
+      "buzz": 61,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "593",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 593 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.eggdrop.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=2757687831443754102&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-807-2477",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’ve been told to try a lot of different places for egg sandwiches, but honestly, this one is hands down the best I’ve had so far. I’m not sure why th...",
+          "author": "Marissa G. W",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Quite a queue had formed even by 9am. Had the avocado sandwich. The sandwich was amazing. Scrambled eggs were perfect and the bread is crispy, enhance...",
+          "author": "Joy Doodle",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Came here for breakfast as a westerner who likes to have eggs for breakfast. The sandwich was nicely presented but very light so not very filling and ...",
+          "author": "Hollipops 33",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jejuga",
+      "cat": "Seafood",
+      "lat": 35.0987741,
+      "lng": 129.0342243,
+      "buzz": 60,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.2",
+      "reviews": "840",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 840 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tripadvisor.co.kr/Restaurant_Review-g297884-d2037648-Reviews-Jejuga-Busan.html",
+      "googleMapsUri": "https://maps.google.com/?cid=6279682594834072974&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-246-6341",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 7:00 AM – 9:00 PM",
+        "Sunday: 7:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Tried their abalone porridge and it was above average - loved the sesame oil taste, and they were generous with the abalone slices. The deep-fried fis...",
+          "author": "Viny W",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The abalone porridge is absolutely delicious. I would definitely want to come back again. Their roasted anchovies banchan is amazing !",
+          "author": "Irene Love",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We are muslim that looking for halal food. Eventough it is not directly labeled as halal restaurant, they are only selling seafood. We order abalone p...",
+          "author": "Ardo",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Ggogigupneun Namja, Seomyeon",
+      "cat": "Korean",
+      "lat": 35.157167699999995,
+      "lng": 129.0615061,
+      "buzz": 60,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.5",
+      "reviews": "400",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 400 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/FxLXAqn8",
+      "googleMapsUri": "https://maps.google.com/?cid=6377604761441295999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-3809",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:30 AM",
+        "Tuesday: 11:30 AM – 12:30 AM",
+        "Wednesday: 11:30 AM – 12:30 AM",
+        "Thursday: 11:30 AM – 12:30 AM",
+        "Friday: 11:30 AM – 12:30 AM",
+        "Saturday: 11:30 AM – 12:30 AM",
+        "Sunday: 11:30 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came for lunch and the vicinity had most of the shops closed. The owner was managing the shop himself as the crew will come in at 4pm. Food was pretty...",
+          "author": "wen",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an excellent meal at this Korean BBQ restaurant specializing in pork 🐖. The pork was tender, juicy, and full of flavor. We also shared a soybean ...",
+          "author": "Edmund Lam",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I think it’s really difficult to find a bad kbbq place, since the pork served in every establishment I’ve been to, has always been really high quality...",
+          "author": "Joshua Then",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eomeoni Ganjang Gaejang Soy Crab",
+      "cat": "Restaurant",
+      "lat": 35.1035099,
+      "lng": 129.0351385,
+      "buzz": 60,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "225",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 225 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2673304274305191711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-254-1150",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 – 8:00 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 8:00 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 8:00 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 – 8:00 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 – 8:00 PM",
+        "Saturday: 11:30 AM – 3:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here as a solo diner for lunch.\n\nThere is only one set for single diners as the other 2 sets are for a minimum of 2 people.\n\nThe single diner (KR...",
+          "author": "Sheila Sim",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you like raw crab, you should come to this famous restaurant run by a mama, who offers very friendly and warm services.  The food quality is great,...",
+          "author": "Stephen CHENG",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very tourist friendly and attentive with the customers. Ordering food was simple and the owner spoke some English which we were able to communication ...",
+          "author": "Tere Maldonado",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Eomeoni Ganjang Gaejang (Soy Crab)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haeundae 31cm Haemulseafood Kalguksu",
+      "cat": "Restaurant",
+      "lat": 35.162143799999996,
+      "lng": 129.1630449,
+      "buzz": 59,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩1~₩30,000",
+      "rating": "4.4",
+      "reviews": "450",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 450 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17875480895709150251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-521-3434",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM",
+        "Wednesday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM",
+        "Thursday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM",
+        "Friday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM",
+        "Saturday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM",
+        "Sunday: 10:50 AM – 2:50 PM, 4:00 – 8:50 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Came here for a late dinner on a cold night. There were about 6 persons in front of us but cleared within 5-10 minutes. We were told to pay 10k won pe...",
+          "author": "CK Woo",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I'm not someone who usually writes reviews, but I hope you understand that I'm leaving this one so that this can be helpful for others. Visiting home ...",
+          "author": "Nicole Ahn",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here at 6pm and we were second in line. There is only one menu and where each pax cost $10,000won. 4$3 kimchi is fantastic, super spicy and u can...",
+          "author": "wen",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "Haeundae 31cm Haemul(seafood) Kalguksu",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nampo Seolleongtang",
+      "cat": "Korean",
+      "lat": 35.098466699999996,
+      "lng": 129.0320586,
+      "buzz": 59,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.2",
+      "reviews": "710",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 710 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7567923698277093341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-255-2263",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had the Galbi tang & it was really flavourful. Not as much meat as I’d like but taste was on point. I like my soups spicy and these came with the chil...",
+          "author": "Gaia",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely restaurant and friendly staff, not too touristy, got the group beef bone soup and was absolutely lush, comes out. Definitely recommend! Would'v...",
+          "author": "Mil",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Service was fast, portion was not very big, but meat was lean. Soup lacked depth in flavour. But nice to have during cold winter.",
+          "author": "The InvisibleGaijin",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "목구멍 남포점",
+      "cat": "Restaurant",
+      "lat": 35.098583,
+      "lng": 129.02579509999998,
+      "buzz": 58,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "200",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 200 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/mgm_np/profilecard/?igsh=MTU3am41c281ZjQ2OQ==",
+      "googleMapsUri": "https://maps.google.com/?cid=7271563682552362361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-242-9240",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:00 AM",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 4:00 PM – 12:00 AM",
+        "Sunday: 4:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I am not a beef eater but i must say their beef taste better than kobe beef.\nThe servers are mainly younger age gorup so they can understand and speak...",
+          "author": "JS Chng",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such an amazing experience! I went here with a group of 5 each time. We ate very good and drank a few beers and the total came to about 18,000-20,000w...",
+          "author": "Mai Nguyen",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was overall very good. The cashier was friendly and explained our order clearly when we were billed.",
+          "author": "Chu Kent Lau (Kent Lau)",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Matchandeul Wang Sogeum Gui Bupyeong",
+      "cat": "BBQ",
+      "lat": 35.0996604,
+      "lng": 129.02544780000002,
+      "buzz": 58,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.2",
+      "reviews": "607",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 607 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1412470350/home",
+      "googleMapsUri": "https://maps.google.com/?cid=5363106780666546227&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-231-8392",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went to this restaurant because my hotelier recommended. I would not have known cheaper or better ones as it was the first one I ate at in busan. But ...",
+          "author": "James Wong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow! What a fabulous lunchtime experience! To start off, the staff were outstanding giving just the most fantastic service. We had the mixed meat with...",
+          "author": "Darryl Hunt",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "This BBQ restaurant is one of the best. The meat taste fresh and good, The waitress will help to cook and cut the meat in front of you. For the best e...",
+          "author": "Leo Tang",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "Outdark Seomyeon",
+      "cat": "Restaurant",
+      "lat": 35.1562335,
+      "lng": 129.0610618,
+      "buzz": 58,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.5",
+      "reviews": "318",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 318 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://blog.naver.com/PostView.naver?blogId=outdark_korea&logNo=222440987827&categoryNo=22&parentCategoryNo=&from=thumbnailList",
+      "googleMapsUri": "https://maps.google.com/?cid=9137075317803977197&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 3:00 PM – 2:00 AM",
+        "Tuesday: 3:00 PM – 2:00 AM",
+        "Wednesday: 3:00 PM – 2:00 AM",
+        "Thursday: 3:00 PM – 2:00 AM",
+        "Friday: 3:00 PM – 2:00 AM",
+        "Saturday: 3:00 PM – 2:00 AM",
+        "Sunday: 3:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best Korean fried chicken and beer experience\nFor an authentic “chimaek” (Korean fried chicken and beer) experience, Outdark never disappoints. Th...",
+          "author": "Rapid Link",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First try this fried chicken in Busan Seomyeon, super very nice, recommended the orignal flavour as it have 4 sauce to mix, eating the fried chicken w...",
+          "author": "Wei Pin Lai",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yummy fried chicken and fries. Went here for a small team event in the evening to have beer and chicken and it was unhealthy but sinfully tasty. Would...",
+          "author": "Walk with Jonas",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Miryang Sundae Dwaeji-Gukbap - Bupyeong Branch",
+      "cat": "Korean",
+      "lat": 35.0993344,
+      "lng": 129.02562469999998,
+      "buzz": 58,
+      "area": "Jung-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.1",
+      "reviews": "889",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 889 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8471627215776166651&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-242-5020",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "You know you are going to have a good local meal when the people keep coming into and out of a restaurant. Today is a soup kind of day. I wish we had ...",
+          "author": "D C",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It is not a fancy place, but the price is good and the food is delicious. I had the pork rice soup, and I would definitely come back for this once a w...",
+          "author": "Brian Colvin",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Convenient corner shop.  Pork soup excellent - not too strong and flavours were good, served with slices of pork.  Pork bone soup is a bit more like A...",
+          "author": "kit",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Puradak Chicken",
+      "cat": "Takeout",
+      "lat": 35.1649621,
+      "lng": 129.1693981,
+      "buzz": 58,
+      "area": "Haeundae",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 203 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.puradakchicken.com/main",
+      "googleMapsUri": "https://maps.google.com/?cid=13459690069632836470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-9208",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 4:00 – 11:00 PM",
+        "Wednesday: 4:00 – 11:00 PM",
+        "Thursday: 4:00 – 11:00 PM",
+        "Friday: 4:00 – 11:00 PM",
+        "Saturday: 4:00 – 11:00 PM",
+        "Sunday: 4:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nice spot with tasty fried chicken served swiftly.\n\nThe only thing I would change, is maybe to go a bit easier on the seasoning? Was a bit tew much.\n\n...",
+          "author": "Dani Kavu",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Was visiting Busan and came across this place! Best chicken i ever had. It was so juicy and flavorful! I wish i could go back just to have Puradak aga...",
+          "author": "Ady Lopez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Damn, this chicken is next-level crazy good. Crispy like a dream, juicy as hell, and the flavors just smack you in the best way. Honestly, it’s some b...",
+          "author": "Rene Schulz",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Busandaek",
+      "cat": "Korean",
+      "lat": 35.1583999,
+      "lng": 129.06153659999998,
+      "buzz": 56,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.5",
+      "reviews": "218",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 218 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6607909517999427130&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-0661",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is our best meal in Busan✨\nWe came here twice during our four-day trip!\nI rarely eat pork back in Taiwan, but I had the most delicious pork here ...",
+          "author": "西卡羊",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent pork and small dishes, but obviously best with larger group.  Well worth it if you are in the area.  That’s the “small” plate BTW.",
+          "author": "Andrew Backer",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best Korean bbq that I ever had! Ordered a small set for 2 pax. Pork belly wasn’t greasy and the meat was great even without any seasoning and sid...",
+          "author": "Wan Yun",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Woojung Dolsot Bibimbap Seomyeon",
+      "cat": "Korean",
+      "lat": 35.156238,
+      "lng": 129.0620248,
+      "buzz": 56,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "380",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 380 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/woojungs_bibimbap_1979/",
+      "googleMapsUri": "https://maps.google.com/?cid=9532508064157759633&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-803-0303",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:30 PM",
+        "Tuesday: 9:00 AM – 8:30 PM",
+        "Wednesday: 9:00 AM – 8:30 PM",
+        "Thursday: 9:00 AM – 8:30 PM",
+        "Friday: 9:00 AM – 8:30 PM",
+        "Saturday: 9:00 AM – 8:30 PM",
+        "Sunday: 9:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Service was lovely and spoke English and explained the vegan menu items. I ordered the kimchi stew which was pretty decent. It’s not as flavorful as I...",
+          "author": "Britz Man",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is very rare that I will return to the same restaurant on the same trip but this one deserves an exception. This is probably the best Bibimbab meal...",
+          "author": "Edwin Lee",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best, if not the best, bibimbap I've had in Busan. The ordering and service are fast, and the staff are welcoming. Everything was perfect. ...",
+          "author": "Checco",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Lee Jae Mo Pizza, Seomyeon",
+      "cat": "Pizza",
+      "lat": 35.1553369,
+      "lng": 129.0640056,
+      "buzz": 53,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 203 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3807983414345320390&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-809-1478",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:10 PM",
+        "Tuesday: 10:00 AM – 9:10 PM",
+        "Wednesday: 10:00 AM – 9:10 PM",
+        "Thursday: 10:00 AM – 9:10 PM",
+        "Friday: 10:00 AM – 9:10 PM",
+        "Saturday: 10:00 AM – 9:10 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A nice pizza restaurant, with creativity.  I am a pizza lover but theirs are not my cup of tea.  I can only say it's creative, but the unique aroma an...",
+          "author": "Stephen CHENG",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you already experienced NY, Chicago, Italy and Turkey or other countries pizza, then you won't like it much. Ingredients are fresh and lots of chee...",
+          "author": "David S",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "So good, we tasted bulgogi pizza with extra garlic,  amazing.\nWe tasted some time ago in Gragnano, near Napoli Italy, some amazing italian pizzas, and...",
+          "author": "Regis IVANOV",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "ISAAC TOAST Busan Seomyeon Lotte",
+      "cat": "Restaurant",
+      "lat": 35.1578928,
+      "lng": 129.0569553,
+      "buzz": 52,
+      "area": "Busanjin District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "368",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 368 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.isaac-toast.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=7581430607525820948&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-816-0430",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I’ve been told to try this place three different times, and unfortunately, I’m still not a huge fan. Especially after finding other spots that suit my...",
+          "author": "Marissa G. W",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cheap, tasty toasted sandwiches! Perfect for breakfast on the go otherwise they have a few seats inside. We ordered the egg, ham + potato toast and th...",
+          "author": "Mishy",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Small shop with only 9 seats, 2 table seats, and 7 countertop seats.\n\nI didn't have to wait at all to place my order, and the toast is ready real quic...",
+          "author": "Jianhui",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Having moment",
+      "cat": "Cafe",
+      "lat": 35.0798024,
+      "lng": 129.0437483,
+      "buzz": 51,
+      "area": "Yeongdo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "198",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 198 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/having__moment/",
+      "googleMapsUri": "https://maps.google.com/?cid=14181139558095625227&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71393-6919",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This cafe as amazing ambiance. Pictures view with amazing relaxing vibe. I had a matcha latte it was quite nice it wasn’t too hot! The best thing for ...",
+          "author": "Lara",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely go for coffee to HAVING MOMENT ✨ I will forever dream of the sesame seed latte and together with the view it is an absolute kick start of a...",
+          "author": "Lasma L",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This cafe was on my list for a while but came as the perfect rescue when I was walking in the middle of an intens rain storm. It was quite busy but ok...",
+          "author": "Anouk van de Kerkhof",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    }
+  ]
+}

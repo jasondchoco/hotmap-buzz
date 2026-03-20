@@ -1,0 +1,1484 @@
+{
+  "id": "cebu",
+  "name": "Cebu",
+  "nameKo": "세부",
+  "lat": 10.3157,
+  "lng": 123.8854,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:21.239Z",
+  "brief": [
+    "<strong>Quest Hotel and Conference Center - Cebu</strong> is the hottest in Cebu with Buzz 88. <strong>House of Lechon</strong> (Buzz 83) and <strong>Acacia Steakhouse</strong> (Buzz 80) follow closely.",
+    "Hot zones in Cebu: Cebu City. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Cebu: <strong>Restaurant</strong> (10 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Quest Hotel and Conference Center - Cebu",
+      "cat": "Restaurant",
+      "lat": 10.3193763,
+      "lng": 123.90305300000001,
+      "buzz": 88,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.5",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary rooms & suites in a relaxed hotel with a casual bistro, a gym & an ",
+      "summary": "Contemporary rooms & suites in a relaxed hotel with a casual bistro, a gym & an outdoor pool.",
+      "websiteUri": "https://www.questhotelsandresorts.com/cebu/",
+      "googleMapsUri": "https://maps.google.com/?cid=8012038630996504621&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 230 5888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Rooms are always great. Clean and quiet and walk to Ayala Mall. So manny good restaurants and stores.\nI just had the dinner buffet for $18. It was inc...",
+          "author": "chris martin",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful customer experience flows through the Quest Cebu. A warm welcome from Cindy, Ian and their super friendly team that go above and beyond to...",
+          "author": "Cheryl Slender",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful dining experience! The food was absolutely delicious and well-prepared. What made it even better was the staff, they were all very a...",
+          "author": "BONGCAWIL JOHN LLOYD",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "House of Lechon",
+      "cat": "Restaurant",
+      "lat": 10.3177386,
+      "lng": 123.90172150000001,
+      "buzz": 83,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.4",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://house-of-lechon.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=13743440350264205159&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 916 662 0163",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The taste is good, but the halaan/clam was very tough almost like hard rubber. The lechon skin was not crispy, but the meat was very tender and flavor...",
+          "author": "I AM THE GIRL WHO TRAVELS",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We tried their dinner, sadly the lechon is no longer available. I highly suggest to go by atleast 5pm. We still try their dishes with lechon such as s...",
+          "author": "Concha, Joe",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Michelin-selected House of Lechon absolutely lives up to the hype. The place was fully packed when we went — definitely make a reservation unless you’...",
+          "author": "Yasmin Unda",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Acacia Steakhouse",
+      "cat": "Steak",
+      "lat": 10.323151099999999,
+      "lng": 123.8919049,
+      "buzz": 80,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱3,500",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://acacia.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=15531813004630109992&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 906 268 7733",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 10:00 PM",
+        "Tuesday: 11:30 AM – 10:00 PM",
+        "Wednesday: 11:30 AM – 10:00 PM",
+        "Thursday: 11:30 AM – 10:00 PM",
+        "Friday: 11:30 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I ordered the Brochetta to start and it was very good\n\nWagyu Steak Medium with mashed potatoes was also very good.\n\nMango shake was okay. I’ve definit...",
+          "author": "Dexter Moon",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Where do I even begin? Came here because a lot of people said this was the best steakhouse in Cebu. We were very excited, but oh boy, worst steak Ive ...",
+          "author": "Christian Penafiel",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Good.  Not great.\n\nBathrooms are a 1 star.\nWines out of stock.\nSteak and salmon were good.\n\nWent because of the reviews.   Won’t go back.  Had a good ...",
+          "author": "Brian Bazely",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Parisienne Cebu",
+      "cat": "Bakery",
+      "lat": 10.3262134,
+      "lng": 123.8981652,
+      "buzz": 79,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.3",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://lavielifestyle.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=7187646701021494392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 999 885 4318",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 1:00 AM",
+        "Tuesday: 6:00 AM – 1:00 AM",
+        "Wednesday: 6:00 AM – 1:00 AM",
+        "Thursday: 6:00 AM – 1:00 AM",
+        "Friday: 6:00 AM – 1:00 AM",
+        "Saturday: 6:00 AM – 1:00 AM",
+        "Sunday: 6:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Food:\nLa Vie Pizza is delicious in flavor; however, it was served cold when it arrived at our table. We asked to have it reheated, and it was promptly...",
+          "author": "Mery Ghyrzle Ann M. Bargaso",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "La Parisienne in Cebu is a lovely spot with a cozy and elegant Parisian-inspired vibe. The place feels warm and inviting perfect for a relaxed coffee ...",
+          "author": "Sir Chad",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ambience, the choice of music, the staff, the food, the service and the value for money call for a five-star rating. They have wide selection of w...",
+          "author": "Miriam Cinconiegue",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Pig and Palm",
+      "cat": "Restaurant",
+      "lat": 10.3128745,
+      "lng": 123.90452610000001,
+      "buzz": 76,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.5",
+      "reviews": "965",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 965 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.thepigandpalm.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=17718796946580532616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 255 8249",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a fantastic meal!  We were offered seats at the kitchen counter, which we quickly accepted.  We love to watch the \"show\".  After offering menus, ...",
+          "author": "Lisa J",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow what a meal and we just ordered from the starter menu. Beautiful restaurant designed by famous architects Nero and Hu (Cebuano and Shanghainese du...",
+          "author": "Joey C.",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We really intended to eat here because a friend recommended it. We ordered two starters, a salad, two mains, and two cocktails. All were good. Serving...",
+          "author": "Caffeinated Capybara",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Casino Español de Cebu",
+      "cat": "Restaurant",
+      "lat": 10.3076235,
+      "lng": 123.89819740000002,
+      "buzz": 76,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.casinoespanol.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=6470592822412091741&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 253 1261",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We booked two private rooms for a family gathering in Casa Español de Cebu.\n\nEXCELLENT service indeed! Food is superb!\n\nThe place is clean and comfort...",
+          "author": "Gerson Llames",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "great place for big celebrations. the hall we dine in can accommodate approx 50-60 people. there are other halls which are bigger too, so i think it w...",
+          "author": "Audrey Quider",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have to start by saying amazing service! Friendly and attentive without being \"in your face\". Good quality was fantastic and relatively affordable.",
+          "author": "Eric Robert Perez",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pungko-pungko sa Fuente",
+      "cat": "Takeout",
+      "lat": 10.3111372,
+      "lng": 123.89406439999998,
+      "buzz": 76,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.3",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/pungkopungkosafuente/",
+      "googleMapsUri": "https://maps.google.com/?cid=5128433107481718296&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 916 896 4714",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:00 PM",
+        "Tuesday: 6:00 AM – 10:00 PM",
+        "Wednesday: 6:00 AM – 10:00 PM",
+        "Thursday: 6:00 AM – 10:00 PM",
+        "Friday: 6:00 AM – 10:00 PM",
+        "Saturday: 6:00 AM – 10:00 PM",
+        "Sunday: 6:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had such a fun and authentic food experience at Pungko-Pungko sa Fuente in Cebu City! The food was freshly cooked, crispy, and absolutely satisfying...",
+          "author": "Rod Miler Gutierez",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Unique food, unique atmosphere and unique experience of Filipino food. Each table is operated by different operator. It is very fun and the operator t...",
+          "author": "Chee Loh",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A truly Cebuano food experience\n\nIts location is strategic. Near the Fuente Osmeña Circle in the heart of Cebu City, once you enter, there are many di...",
+          "author": "Angelo Miguel Cañete",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Good Cup Coffee Co.",
+      "cat": "Cafe",
+      "lat": 10.306816,
+      "lng": 123.8968081,
+      "buzz": 74,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.8",
+      "reviews": "551",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 551 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.goodcup.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=9522847695298067296&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 380 2362",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 6:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This shop is right by the roadside, but the atmosphere is very warm and welcoming. We were lucky because one of the owners was there when we visited. ...",
+          "author": "Mj Piedad",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Their flat white is really good so you know they use great beans and know how to make a good cup of coffee. Place has a nice ambience as well. Barista...",
+          "author": "Grace Eunice Salvacion",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good Cup Coffee is hands down one of the best coffee experiences in Cebu. From the moment you walk in, you can feel the care, passion, and respect the...",
+          "author": "Patricia Castanon Rodriguez",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shamrock Pasalubong Center",
+      "cat": "Bakery",
+      "lat": 10.2972401,
+      "lng": 123.90367909999999,
+      "buzz": 74,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱3,000",
+      "rating": "4.5",
+      "reviews": "764",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 764 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shamrockotap.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15663747174894521467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 956 438 9989",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 6:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the highlights of Shamrock’s is the quality of its food. Their baked items are consistently fresh, flavorful, and comforting, making them perfe...",
+          "author": "Mark Darwin Antig",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place was good, there a re variety of products you can buy, but there is only one cashier so we still have wait to pay our purchased products.",
+          "author": "Jude Mar Ben Gualberto",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Just a casual pasalubong shop but their products are delisciously made. They have simple set of open cabinets where you easily find the variety of pas...",
+          "author": "gary makilan",
+          "time": "9 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Verified Rooftop Bar & Lounge",
+      "cat": "Bar",
+      "lat": 10.325218699999999,
+      "lng": 123.90632539999999,
+      "buzz": 72,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱3,500",
+      "rating": "4.5",
+      "reviews": "712",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 712 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://web.facebook.com/verifiedlounge",
+      "googleMapsUri": "https://maps.google.com/?cid=7533248851115858367&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 956 504 4253",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 1:00 AM",
+        "Tuesday: 5:00 PM – 1:00 AM",
+        "Wednesday: 5:00 PM – 1:00 AM",
+        "Thursday: 5:00 PM – 1:00 AM",
+        "Friday: 5:00 PM – 2:00 AM",
+        "Saturday: 5:00 PM – 2:00 AM",
+        "Sunday: 5:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Went up for the view of Cebu and a couple of drinks. We ordered beers which unfortunately were warm, not a good start. Our friend ordered cocktails, b...",
+          "author": "Christiaan van Arkel",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of the better rooftop bars in Cebu.\nThe staff is friendly and professional. There’s a great international vibe.\nViews all over central Cebu.\nPrice...",
+          "author": "Jorgen Frohlich",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I had a great experience at Verified Rooftop Bar & Lounge. The drinks were well-crafted and balanced, clearly prepared with attention to quality and f...",
+          "author": "Icar Anonar",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mezzo Hotel",
+      "cat": "Restaurant",
+      "lat": 10.321906799999999,
+      "lng": 123.91406409999999,
+      "buzz": 66,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4",
+      "reviews": "995",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 995 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal hotel featuring a casual cafe, a polished wine bar & an indoor pool, pl",
+      "summary": "Informal hotel featuring a casual cafe, a polished wine bar & an indoor pool, plus free Wi-Fi.",
+      "websiteUri": "http://www.mezzohotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14438279427280794467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 139 7204",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As a solo traveller, I had such a relaxing stay at Mezzo Hotel! The rooms are a total highlight—spacious, modern, and the bed was actually comfortable...",
+          "author": "ANA THERESE OLAMIT",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The room was very clean and we'll stocked and labeled with everything you need. Room service is available. I had the Bacon breakfast and it was very g...",
+          "author": "Scott Baker",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Beware of this hotel. It may look nice at first, but my experience has been terrible from the very beginning.\nFirst the air conditioner leaked heavily...",
+          "author": "Cristian Rodriguez",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shamrock Pasalubong Center",
+      "cat": "Bakery",
+      "lat": 10.310394299999999,
+      "lng": 123.8924769,
+      "buzz": 65,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱3,000",
+      "rating": "4.3",
+      "reviews": "662",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 662 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://shamrockotap.com/contact",
+      "googleMapsUri": "https://maps.google.com/?cid=10115515394612208711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 238 5464",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My go-to Pasalubong center in Cebu City, especially that it is near Business Park and IT Park. Only a few minutes by motorcycle or taxi depending wher...",
+          "author": "Sheryl Ngaya",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shamrock Fuentes: A Pasalubong Paradise!\n\nIn search of the perfect Cebu pasalubong, I stumbled upon the Shamrock Fuentes branch, conveniently close to...",
+          "author": "Naughty OFW",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Their Otap cookies are all individually packaged, available in everything from small packs to large boxes. They also sell mango dried fruit from other...",
+          "author": "Alana Chai",
+          "time": "8 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sarrosa International Hotel & Residential Suites",
+      "cat": "Bar",
+      "lat": 10.3247558,
+      "lng": 123.91529070000001,
+      "buzz": 64,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "3.9",
+      "reviews": "993",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 993 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warm quarters in an informal hotel with dining, an indoor pool, a gym & a beauty",
+      "summary": "Warm quarters in an informal hotel with dining, an indoor pool, a gym & a beauty salon.",
+      "websiteUri": "http://www.sarrosahotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11164130973083953385&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 263 0069",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Nice place close to the airport and the Chabad House, we arrived at the hotel and were upgraded to a better room but the shower smelled of sewage. We ...",
+          "author": "עידו עמרני",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "i travelled with my sister and came to this hotel. it was value for money, and the friendly staffs.stayed here for 5 nights with spacious rooms. the p...",
+          "author": "Micah Joanna Tan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had a pleasant stay here.\nStaff was nice and professional,room nice but abit small.\nBreakfast was alright.\nDid not have time to try the pool.\nCan reco...",
+          "author": "Marcus Olson",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "COOEE",
+      "cat": "Cafe",
+      "lat": 10.3097847,
+      "lng": 123.8950941,
+      "buzz": 63,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.5",
+      "reviews": "294",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 294 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16074766648623266903&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 253 3793",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: 12:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Food is well presented and tasty, though can be pricey. I hope the owner and manager can educate the staff how to maintain atmosphere of the restocafe...",
+          "author": "Arun Das (ADTC Rulez)",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Just visited again for the first time since 2021, and I still love the generous serving of their smoothie bowls which is definitely worth the price, t...",
+          "author": "Kaye Santos",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "-Friendly staff\n-Certain smoothie bowls weren't available, I didn't ask why\n-Nice decor and vibe\n-Takes cash and card payments\n-Vegan, Vegetarian and ...",
+          "author": "Ally",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "TIPSY SUPER CLUB CEBU",
+      "cat": "Bar",
+      "lat": 10.3301049,
+      "lng": 123.9007214,
+      "buzz": 63,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "157",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 157 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://clubtipsycebu.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6499342910162772908&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 961 048 7610",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 9:00 PM – 5:00 AM",
+        "Friday: 9:00 PM – 5:00 AM",
+        "Saturday: 9:00 PM – 5:00 AM",
+        "Sunday: 9:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love the crowd, the music, the space, and the people. I’ve been to several different disco clubs around Cebu, and this one definitely deserves a hig...",
+          "author": "Michelle Olbenario",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I'm visiting my son in the great City of Cebu and have been here several times. It definitely has a party vibe and great crowds on the popular nights....",
+          "author": "Denise Cockrell",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s really good atmosphere and people are behaving very well you can enjoy with them. They are very friendly. DJ is playing really good.",
+          "author": "Subhash Bain",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Palm Grass The Cebu Heritage Hotel",
+      "cat": "Restaurant",
+      "lat": 10.2985051,
+      "lng": 123.89996900000001,
+      "buzz": 62,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4",
+      "reviews": "726",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 726 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed hotel with a cafe & an exercise area, plus a roof terrace offering a bar",
+      "summary": "Relaxed hotel with a cafe & an exercise area, plus a roof terrace offering a bar & a plunge pool.",
+      "websiteUri": "http://www.palmgrasshotel.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=17676878711346809183&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 624 3475",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at palm grass hotel. The location is very convenient right in the heart of downtown cebu, making it easy to access nearby landm...",
+          "author": "Byul Park",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently had the opportunity to dine at the restaurant of Palm Grass The Heritage Hotel, and it was a very pleasant experience. The ambiance immedia...",
+          "author": "Norme Abella",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had breakfast at Palmgrass Hotel and really enjoyed the experience. I came in close to 10 AM, when the breakfast buffet was almost ending, but the s...",
+          "author": "Recalyn Empalmado",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eat Fresh Cebu",
+      "cat": "Chinese",
+      "lat": 10.3208173,
+      "lng": 123.9009058,
+      "buzz": 61,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.4",
+      "reviews": "296",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 296 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/eatfreshhongkongstreetfood",
+      "googleMapsUri": "https://maps.google.com/?cid=4191617236612116003&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 905 167 3485",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I recently ate at Eat Fresh Cebu and it was a really satisfying experience. The restaurant serves Hong Kong–style street food and the dishes are packe...",
+          "author": "Ezekiel Wilson",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "the atmosphere feels very cafeteria-ish. but it sort of adds to the street food authenticity vibes. the queue is long during rush hours but the food i...",
+          "author": "Chipper Chihuahua",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Every time I come and visit Eat Fresh I always get the original laksa. Will never get tired of the food here it’s definitely something I will always c...",
+          "author": "Dominique Varga",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Andok's",
+      "cat": "Restaurant",
+      "lat": 10.3142648,
+      "lng": 123.9150346,
+      "buzz": 61,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.2",
+      "reviews": "443",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 443 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://andoks.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=17954317584428662597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Andok’s Lechon Manok never fails to satisfy. Juicy, flavorful, and perfectly roasted, the chicken is infused with spices down to the bone. The skin is...",
+          "author": "Paulo Niño",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Andok’s Mabolo branch is likely one of the oldest and most well-known locations around. It holds a lot of nostalgic value, especially for those who us...",
+          "author": "Dabi Condeno",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great Food and Service! Yet the place is full of flies and needs renovation.\n\nOrdered their Pork Sinigang, which is not available in other branches. I...",
+          "author": "Edil Brave Anthon Saavedra",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP"
+    },
+    {
+      "name": "Bintana Coffee House",
+      "cat": "Cafe",
+      "lat": 10.3150189,
+      "lng": 123.89598459999999,
+      "buzz": 60,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.3",
+      "reviews": "301",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 301 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/bintanacebu",
+      "googleMapsUri": "https://maps.google.com/?cid=6571667380746492745&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 8:00 PM",
+        "Tuesday: 11:00 AM – 8:00 PM",
+        "Wednesday: 11:00 AM – 8:00 PM",
+        "Thursday: 11:00 AM – 8:00 PM",
+        "Friday: 11:00 AM – 8:00 PM",
+        "Saturday: 11:00 AM – 8:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "there roasted beef is delicious partnered with mash, I like the overall vibe of the place though its a bit far from the main road but if you want to h...",
+          "author": "Jerome Amor",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Disappointing experience. I ordered Vietnamese Coffee (₱150), but it didn't taste authentic at all—it honestly reminded me of a basic 3-in-1 mix. Defi...",
+          "author": "organictomatopaste",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "overhyped, overpriced. Chicken is hard and dry. Has very small serving, not worth the money. Juice is okay but overpriced. Only 4 small chicken and ab...",
+          "author": "Christine Jane Legaspi",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "RF Suites",
+      "cat": "Restaurant",
+      "lat": 10.305131,
+      "lng": 123.896869,
+      "buzz": 58,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.1",
+      "reviews": "398",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 398 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple rooms with a/c in a low-key hotel offering free Wi-Fi, plus a guest loung",
+      "summary": "Simple rooms with a/c in a low-key hotel offering free Wi-Fi, plus a guest lounge with a TV.",
+      "googleMapsUri": "https://maps.google.com/?cid=15924511061064095005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 933 868 8088",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a wonderful stay in this hotel! The location was perfect, and very affordable.\nThe staff was welcoming and accommodating right from the moment we ...",
+          "author": "Pheter Belicario",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went to cebu for a seminar. Rf suites was referred by a friend. The rooms were very clean and comfortable. The staff are helpful with my needs. Good i...",
+          "author": "Jh Labadia",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Front desk staff were incredibly helpful and friendly!☺️☺️made are late check- in hassle -free . The whole team was attentive and made our stay enjoya...",
+          "author": "Anfe Bacolod",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "88th Avenue",
+      "cat": "Restaurant",
+      "lat": 10.328261399999999,
+      "lng": 123.90904859999999,
+      "buzz": 57,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "4.1",
+      "reviews": "367",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 367 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.88thavenue.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=7576414786378862214&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 346 9353",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Overall I enjoyed my stay. I slept well, and shops, restaurants and pubs are at walking distance. Ayala mall is also close by. Staff was helpful and t...",
+          "author": "Antonios Papadimitriou",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "This hotel is absolutely ridiculous. The staff may be friendly, but the hotel itself is dirty and poorly maintained. The balcony is not worth the pric...",
+          "author": "DNE RESOURCES HR",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "I would like to share my honest opinion.\n\n1️⃣ Immediately after check-in, when we entered the room, the door would not close properly. It stayed half ...",
+          "author": "Togo",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Tavern",
+      "cat": "Bar",
+      "lat": 10.3088093,
+      "lng": 123.90141570000002,
+      "buzz": 56,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.3",
+      "reviews": "259",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 259 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17470489856342848007&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 3:00 AM",
+        "Tuesday: 5:00 PM – 3:00 AM",
+        "Wednesday: 5:00 PM – 3:00 AM",
+        "Thursday: 5:00 PM – 3:00 AM",
+        "Friday: 5:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I usually just chill in the terrace area with my friends for beer & fries after a hearty dinner in the nearby restaurant (which is very convenient). T...",
+          "author": "안보라",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was with my closest friends from college and we had so much fun. Service was really good. I even tried to sing on the stage. They have really nice b...",
+          "author": "Rafa Tourist",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had great time with my friends. The place got the best vibes. The band is very entertaining . Yeah we wish to stay bit longer.🎉",
+          "author": "Christine Marie Alon",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dean & Deluca",
+      "cat": "Restaurant",
+      "lat": 10.331894799999999,
+      "lng": 123.90851459999999,
+      "buzz": 50,
+      "area": "Cebu City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "3.6",
+      "reviews": "296",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 296 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.deandeluca.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=2106136711036785833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 7:30 AM – 10:30 PM",
+        "Saturday: 7:30 AM – 10:30 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The atmosphere, food, and service are overall very good. The dishes are delicious, and there’s nothing bad to say. However, to be honest, the food fee...",
+          "author": "Jose",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "We had dinner here one night thinking it would be a more upscale experience. It was not.\n\nI had the pesto pasta with shrimp. It was good. The pasta wa...",
+          "author": "Carlotta Audain",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "First time dining here for my niece’s birthday, and it was  very disappointing.\n\nA large portion of the menu wasn’t available—almost all of the mains....",
+          "author": "Lawrence Mariano",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Barrio Bar and Lounge",
+      "cat": "Bar",
+      "lat": 10.3093902,
+      "lng": 123.90147610000001,
+      "buzz": 45,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "3.8",
+      "reviews": "94",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 94 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/BarrioCebu?mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=2917507045055369101&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Definitely a great place to party! The bouncers are very attentive, as are the maintenance staff. The entire venue is clean and well-kept, and the foo...",
+          "author": "K Garcia",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very good place for a party. Not expensive. Good crew and perfect music for party. Such an incredible experience we had last Friday January 17.\nMy f...",
+          "author": "Jemman Poh",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited Barrio Bar and Lounge with my gay bestie on a Saturday night, and overall, we had a great time. Here’s a breakdown of our experience:\n\nAmbia...",
+          "author": "Ella de la Victoria",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mabolo Royal Hotel",
+      "cat": "Cafe",
+      "lat": 10.3138188,
+      "lng": 123.9133166,
+      "buzz": 42,
+      "area": "Cebu City",
+      "price": "₱",
+      "rating": "3.1",
+      "reviews": "113",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.1 · 113 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple dorms, apartments & rooms in a casual hotel with free breakfast, plus a c",
+      "summary": "Simple dorms, apartments & rooms in a casual hotel with free breakfast, plus a cafe & event space.",
+      "websiteUri": "http://maboloroyalhotel.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=2589301582204298511&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 32 412 0610",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "November 2025 - Basic hotel — definitely a 2-star experience for me. The room is spacious, but the squeaky bed, old AC, worn-out towels and sheets, an...",
+          "author": "Drake Hogestyn",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "SCAM SCAM SCAM, DO NOT STAY HERE. Absolutely filthy hotel, old period blood on bedsheet - yes only one thin sheet to cover the bed so we had to sleep ...",
+          "author": "Brandon U.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "We booked this hotel because we're affected by typhoon Tino. The room was decent, but not great. It didn't have table or a kettle to heat up water. It...",
+          "author": "Compostela_Daisy Lou Bataluna",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    }
+  ]
+}

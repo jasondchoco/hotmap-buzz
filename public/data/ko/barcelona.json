@@ -1,0 +1,1799 @@
+{
+  "id": "barcelona",
+  "name": "Barcelona",
+  "nameKo": "바르셀로나",
+  "lat": 41.3874,
+  "lng": 2.1686,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:05.832Z",
+  "brief": [
+    "<strong>Colom Restaurant</strong>이(가) 바르셀로나에서 Buzz 91으로 가장 뜨겁습니다. <strong>Billy Brunch</strong> (Buzz 86)과 <strong>El Nacional Barcelona</strong> (Buzz 83)이 뒤를 잇고 있습니다.",
+    "바르셀로나의 핫존: Ciutat Vella, Eixample 일대. Buzz 80 이상 <strong>9곳</strong>.",
+    "바르셀로나 인기 카테고리: <strong>스페인</strong> (7곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Colom Restaurant",
+      "cat": "스페인",
+      "lat": 41.379852799999995,
+      "lng": 2.1765,
+      "buzz": 91,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "32.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 32.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 32.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "캐주얼한 콜럼버스 테마 레스토랑으로 파에야, 상그리아, 그 외 일반 현지 특선 요리를 선보입니다.",
+      "summary": "캐주얼한 콜럼버스 테마 레스토랑으로 파에야, 상그리아, 그 외 일반 현지 특선 요리를 선보입니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=7009296806988406449&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 01 85 29",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:30 ~ AM 12:00",
+        "화요일: PM 12:30 ~ AM 12:00",
+        "수요일: PM 12:30 ~ AM 12:00",
+        "목요일: PM 12:30 ~ AM 12:00",
+        "금요일: PM 12:30 ~ AM 12:00",
+        "토요일: PM 12:30 ~ AM 12:00",
+        "일요일: PM 12:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번 유럽에서 찾은 최고의 식당 중 하나입니다. 구엘저택 구경하고 가까운 곳에 있어서 오픈시각(12:30)에 맞춰서 방문했는데 이미 대기줄이 있었습니다. 다행히 조금 기다려서 바로 입장을 했는데, 나올 때 보니까 여전기 대기줄이 있어서 방문하시는 분들은 감안하시기 바랍...",
+          "author": "YONGJUN KIM",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "웨이팅할 만한 가치가 있는 가게입니다. 웨이팅은 가게 건너편에서 하면 됩니다. 저는 운이 좋아서 웨이팅을 20분 정도만 한 것 같아요. 가격이 저렴해서 더 좋았어요. 아쉬운 점은 파에야는 2인분 이상 주문해야 하는 점이 아쉬웠어요. 식후 제공되는 술은 달콤한 위스키 같...",
+          "author": "ChangHui Kim (Hui_story)",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "입맛은 지극히 개인적이지만 빠에야 랑 문어 요리는 상당히 좋았습니다. 문어는 아주 적당히 요리되어 식감이 훌륭했습니다. 빠에야는 짜지 않았고 레몬즙 뿌려 먹으니 입맛이 확 올라왔습니다. 사람들이 아주 많습니다. 서비스를 하는 스탭분들도 상당히 친절하고 기분 좋게 응대해...",
+          "author": "Hwa-Jeong NAM",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Billy Brunch",
+      "cat": "브런치",
+      "lat": 41.3976991,
+      "lng": 2.1693767,
+      "buzz": 86,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.8",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 12.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "현지인들이 자주 찾는 클래식한 브런치 식당으로 계란 요리, 팬케이크, 종일 조식 메뉴, 칵테일을 선보입니다.",
+      "summary": "현지인들이 자주 찾는 클래식한 브런치 식당으로 계란 요리, 팬케이크, 종일 조식 메뉴, 칵테일을 선보입니다.",
+      "websiteUri": "http://www.billybrunch.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2649226484022027140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 5:00",
+        "화요일: AM 9:30 ~ PM 5:00",
+        "수요일: AM 9:30 ~ PM 5:00",
+        "목요일: AM 9:30 ~ PM 5:00",
+        "금요일: AM 9:30 ~ PM 5:00",
+        "토요일: AM 9:30 ~ PM 5:00",
+        "일요일: AM 9:30 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "많은 분들이 추천하시길래 가봤는데 정말 맛있었습니다. 짭조름하게 간이 잘 된 감자, 간간한 샐러드, 그리고 매우 뛰어난 에그 베네딕트. 소스도 넉넉하고 간이 매우 잘되어 있으며 완벽하게 반숙인 수란까지. 생선을 좋아하지 않아서 베이컨으로 주문했는데 베이컨도 바삭하게 잘...",
+          "author": "익OO",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Juan이 정말 친절하고 서비스를 잘해주셔서 좋았고,직원분들이 기본적으로 미소를 짓고 에너지 있는 분위기였습니다. 음식도 너무 예쁘고 맛있었습니다. 브런치 식당으로 강추드립니다.",
+          "author": "Mr6n0w",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인분들 여기 꼭꼭 가세요!!!😋 사실 리뷰들이 광고인가 싶어서 반의심하며 갔는데 대기손님까지 있는 가게 보고 의심을 풀었어요ㅋㅋㅋ 무엇보다 너무너무너무x100 친절한 직원들의 응대에 더 기분 좋게 음식을 먹었습니당! 카메라 들고 영상 찍으니깐 본인이 찍어주겠다고 ...",
+          "author": "디융",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Nacional Barcelona",
+      "cat": "스페인",
+      "lat": 41.390583,
+      "lng": 2.1683914,
+      "buzz": 83,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "4.4",
+      "reviews": "39.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 39.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 39.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "구운 고기, 스페인 해산물 요리, 타파스를 전용 공간에서 즐길 수 있는 식당으로 넓은 공간과 높은 층고를 자랑합니다.",
+      "summary": "구운 고기, 스페인 해산물 요리, 타파스를 전용 공간에서 즐길 수 있는 식당으로 넓은 공간과 높은 층고를 자랑합니다.",
+      "websiteUri": "https://www.elnacionalbcn.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=787139403907623797&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 935 18 50 53",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "분위기는 놀러 온 분위기 나고 가격은 비쌈, 식당 생각보다 많진 않음. 튀김류나 감바스는 따듯하니 맛이 없진 않은데 특별한 맛은 아님. 빠에야는 덜 짜게 해달라고 해도 자극적임. 맛은 있음. 간이 아예 안 되거나 자극적이거나 둘 중 하나임~타파스류를 이런 가격에 먹을 ...",
+          "author": "Bori",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "각 매장마다 분위기가 다르고 메뉴들도 다양해서 가볼만합니다. 카바한잔에 타파스2가지 먹었는데 스페인에서 처음 먹은 타파스.. 뭔지 모르고 골랐는데 맛있었어요.\n연어크림?타파스 맛있어요^^",
+          "author": "Chardas",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예쁜곳들만 모아놓은곳 식사부터 간단하게 한잔 하기도 좋은 곳 가격대는 약간 있지만 한번은 와볼만 한 곳",
+          "author": "Liya",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vinitus",
+      "cat": "바",
+      "lat": 41.3900261,
+      "lng": 2.1640484,
+      "buzz": 82,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "16.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 16.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 16.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "조명으로 장식한 와인 선반이 있는 세련된 식사 공간에서 고급 생선 요리와 클래식한 타파스를 맛볼 수 있습니다.",
+      "summary": "조명으로 장식한 와인 선반이 있는 세련된 식사 공간에서 고급 생선 요리와 클래식한 타파스를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10700564397123021420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 63 21 27",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "4인 가족이 저녁 6시 정도에 방문했는데, 나중에 보니까 마드리드에도 있는 체인점이었습니다. 예약을 받지 않아서 다소 걱정을 했는데, 다행히도 높은 테이블석이 있어서 바로 입장을 했습니다. 식당 내부에는 사람이 많이 있었습니다.\n1. 새우감바스, 문어요리를 시켰는데 손...",
+          "author": "YONGJUN KIM",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제가 오늘 이 Vinitus에 간 것은 저의 바르셀로나 여행에 매우 큰 부분을 차지했던 것 같아요. 음식이 다 맛있을 뿐만 아니라, 이곳의 직원분과 손님분들 모두 다 즐기는 것 같더라고요. 정말 만족감 있었습니다. 게다가 직원분이 저희에게 한국어를 하려고 노력하시는 모...",
+          "author": "열차파",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음 꿀대구와 문어 타파스, 이달의 와인 한 잔 시켰어요. 이걸 먹으러 한국 사람들이 이렇게 많이 온다고? 흠터레스팅..이네요. 대구 자체에 간이 거의 안되어있고 얹어진 소스 맛으로 먹어야되는데 마요네즈소스?는 저한테 좀 많이 느끼했어요. 시우다드콤달이랑 같은 계열사라고...",
+          "author": "Kyung Kim",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "하드 락 카페",
+      "cat": "아메리칸",
+      "lat": 41.385894199999996,
+      "lng": 2.1707582999999997,
+      "buzz": 81,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "27.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 27.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 27.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "summary": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://cafe.hardrock.com/barcelona/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=4654964071606201008&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 70 23 05",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "남지친구가 하드락 카페 버거 먹고싶다고 해서 왔는데, 굽기도 추천받고 맛있게 먹었어요. 레전더리 버거랑 비비큐 버거 맛나용! ㅎㅎMiguel Angel 친절하게 응대해줘서 기분이 좋았어용~~ 피지컬 100 재밌게 봤대요ㅋㅋㅋ",
+          "author": "Sue쑤",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "햄버거보단 요리를 먹는 느낌이라 좋았고\n직원들이 활기차서 더 좋았다.\n일요일 저녁에 방문하려 하였으나 내겐 너무 시끄러워 방문하지 않았고\n월요일 저녁에 방문하니 너무 좋았습니다.",
+          "author": "Jm J",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바르셀로나에서 느끼는 미국의 맛. 하드락 카페는 필리핀, 홍콩 같은 동남아시아나 사이판 같은데서도 한번씩 들러보곤 했는데 여태까지 방문했던 모든 지점 중에 바르셀로나 지점이 가장 분주한 느낌입니다. 현지인들보다 외국인들이 많이 오는 느낌이고 사람 정말 정말 많아요. 그...",
+          "author": "Rachel Lee",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cerveceria Catalana",
+      "cat": "스페인",
+      "lat": 41.3923251,
+      "lng": 2.1608514999999997,
+      "buzz": 81,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "23.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 23.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 23.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "전통적인 타파스 요리를 선보이는 활기찬 레스토랑으로 바 좌석과 그늘진 야외 테이블이 마련되어 있습니다.",
+      "summary": "전통적인 타파스 요리를 선보이는 활기찬 레스토랑으로 바 좌석과 그늘진 야외 테이블이 마련되어 있습니다.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7860387390770853690&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 16 03 68",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 1:00",
+        "화요일: AM 9:00 ~ AM 1:00",
+        "수요일: AM 9:00 ~ AM 1:00",
+        "목요일: AM 9:00 ~ AM 1:00",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "내가 기억하고 싶어서 쓰는 리뷰..\n\n기본적으로 어떤 음식을 시켜도 다 맛있음\n이 집 쉐프들이 손 맛이 좋음\n다만 항상 일정한 퀄리티는 아니고 조리하는 사람이 누구냐에 따라 조금씩 쿠킹의 정도가 다름\n‘24년 연말에 2~3번 방문, ‘25년 연말 2번 방문\n\n1. 꿀대...",
+          "author": "da hyeon",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다른 분들 말처럼... 모든게 맛있네요.. 많이도 먹었네요.\n주문 받아주시는 동양인 서버 아저씨도 한국말 잘하시고 너무 친절했고 다 너무 좋았어요. 바르셀로나 마지막 날에 또 올까도 고민해볼 정도네용",
+          "author": "셀",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "1. 음식 순위: 꿀대구 > 감자 오믈렛 > 미니 햄버거 > 소고기 안심+푸아그라\n2. 순위 이유: 꿀대구는 처음 먹어봐서 그 맛에 대한 신기함과 새로움 덕에 맛있게 느껴졌음.\n감자 오믈렛은 소금 없이 해달라고 요청했고 이미 들어가있을 수 있지만 더 추가하지 않게 해주...",
+          "author": "올리뱌",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "라 플라우타",
+      "cat": "스페인",
+      "lat": 41.3868596,
+      "lng": 2.1610638,
+      "buzz": 81,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 12.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "신선한 생선을 판매하는 카운터가 있는 은은한 조명의 전통 식당으로 해산물 타파스가 유명합니다.",
+      "summary": "신선한 생선을 판매하는 카운터가 있는 은은한 조명의 전통 식당으로 해산물 타파스가 유명합니다.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2929054871185784197&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 23 70 38",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:30",
+        "화요일: AM 9:00 ~ AM 12:30",
+        "수요일: AM 9:00 ~ AM 12:30",
+        "목요일: AM 9:00 ~ AM 12:30",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바르셀로나에서는 무조건 타파스바 여기로 가십쇼. 비니투스, 씨유다드콘달 다 좋은데 여긴 꼭 한 번은 가봐야합니다. 꿀대구는 많이 먹어서 그냥 먹어보고 싶은 메뉴들 위주로 시켰는데, 분위기도 너무 좋고 파구이랑 메뉴들도 너무 맛있게 먹었어요. (스패니쉬 오믈렛 추천이요!...",
+          "author": "Na Young Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바르셀로나 체류기간 동안 3번 방문 했습니다.\n음식이 약간 편차가 있긴하지만 대체적으로 평균치가 상당히 높았습니다.\n깔솟타다는 약간 아쉬웠지만 해산물은 실망시키지 않았습니다",
+          "author": "jay jay",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "꿀대구가 맛있는 음식점이라는 추천을 받아 방문했습니다. 유명한 음식점이라 약간의 대기시간이 있었습니다\n식재료는 신선했으며 꿀대구는 대구살이 아주 부드러웠고 달고 맛있었어요. 고추튀김과 생선튀김은 특별한 맛은 아니었고 푸아그라 스테이크는 상당히 좋았습니다. 다만 비싼 식...",
+          "author": "묭묭",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "시우다드 콘달",
+      "cat": "스페인",
+      "lat": 41.388854699999996,
+      "lng": 2.1670032999999997,
+      "buzz": 80,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "22.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 22.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 종류의 우아한 가구와 넓은 야외 좌석이 있는 넓고 유명한 타파스 바입니다.",
+      "summary": "다양한 종류의 우아한 가구와 넓은 야외 좌석이 있는 넓고 유명한 타파스 바입니다.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11422915082919327190&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 18 19 97",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 1:00",
+        "화요일: AM 9:00 ~ AM 1:00",
+        "수요일: AM 9:00 ~ AM 1:00",
+        "목요일: AM 9:00 ~ AM 1:00",
+        "금요일: AM 9:00 ~ AM 1:30",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "한국인들이 많이 가시는 곳이라 후기를 보고 어느정도 기대하고 방문했습니다. 대체로 이런 후기는 남기지 않지만 한 서버때문에 굉장히 불쾌한 경험을 해 직접 후기를 남깁니다. 음식과 분위기는 좋았으나 이 서버는 굉장히 불친절했고, 기분나쁜 듯이 손님을 대하며 대답 조차 잘...",
+          "author": "김민정",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행 중 3번이나 방문한 가게. 꿀대구가 반건조 생선 이용한 듯한 감칠맛과 식감이 좋았다. 새우꼬치도 새우를 적당히 잘 익혀서 맛있었다. 다른 여러 음식들도 맛있고 괜찮았지만 3번 방문 모두 맛의 편차가 있었다. 마지막 3번째 방문이 제일 아쉬웠는데 만약 3번째 방문했...",
+          "author": "한강식",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "브레이크타임 없으니 좋네요. 요리 이거저거 시켰고 대부분 맛있었어요. 토띠아는 기대보단 별로였고 아스파라거스 버섯구이가 의외로 제일 맛있었어요. 푸아그라와 비프도 맛있었어요. 추천해주신 화이트와인도 굿. 인기많은 이유가 있네요. ^^",
+          "author": "냥냥티비맘",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Arenas de Barcelona",
+      "cat": "스페인",
+      "lat": 41.3763031,
+      "lng": 2.1493854999999997,
+      "buzz": 80,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "69.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 69.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 69.8K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.arenasdebarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2595632837171430877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 89 02 44",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "기대 안하고 들어가서 구경했는데 좋았습니다. 지하 1층에는 음식점들도 있어서 젤라또랑 이것저것 팔고 있어요. 영화관도 있어서 근처 사는 사람들이 놀러 오는 작은 규모의 복합몰 역할을 하는 것 같습니다. 내부는 탁 트여있어서 조금 무서울 수 있지만 개방감 있어요. 외부는...",
+          "author": "LazyDog",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "쇼핑몰의 크기가 기대했던 것에 비하면 아주 큰 규모는 아닙니다.\n몇몇 익숙한 브랜드들이 들어와 있으며 꼭대기 층에 360도 원형으로 돌아가면서 음식점들이 포진하여 있는데 아주 괜찮은 장소가 될 수 있습니다.\n식료품 슈퍼마켓은 일요일날 문을 닫았고 대체적으로 크게 쇼핑할...",
+          "author": "DS Han",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "쇼핑몰 내부는 투우경기장 형태만 가졌지 그 어떤 흔적도 찾아볼 수 없어 그다지 가볼만한 이유가 없더라고요.\n그리고 옥상은 성인 기준 3유로 내면 엘리베이터 이용해서 올라갈 수 있는, 딱히 마법의분수 쪽 전망 말고는 뭔가 탁 트이게 보이거나 좋은 느낌은 없네요.",
+          "author": "Yoon",
+          "time": "4달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Honest Greens Plaça Catalunya",
+      "cat": "비건",
+      "lat": 41.3876869,
+      "lng": 2.1680468,
+      "buzz": 79,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 11.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6758613576609853922&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 11:00",
+        "화요일: AM 8:30 ~ PM 11:00",
+        "수요일: AM 8:30 ~ PM 11:00",
+        "목요일: AM 8:30 ~ PM 11:00",
+        "금요일: AM 8:30 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "어플을 깔아서 주문하는게 훨씬 편합니다\n바셀와서만 두번 방문\n첫방문때 음식마다 고수 다져서뿌려져있어서 넘힘들었어요 걸러내느냐고 ㅋㅋㅋㅋㅋ\n✨꼭 주문할때 고수빼주세요 어플에 적거나 직접주문할땐 말하기!!\n스윗고구마 맛도리고\n썸머토마토 머시기도 맛있고\n무엇보다 삐리삐리닭고...",
+          "author": "jinkyung kim",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "바르셀로나 처음 와서 먹은 음식, 맛 자체는 훌륭하나 배달이나 포장이나 다 음식이 매우 식어있는 걸로 봐서 미리 만들어 놓는 것 같음. 어플 주문이 편하기는 함, 언어가 안 되면. 양도 많고 느끼하고 기름진 음식이 기본 베이스인 식당들 사이에서 그나마 산뜻하게 먹을만한...",
+          "author": "Bori",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "곳곳에 매장이 보임. 어딜 가든 너무 만족스럽고 저녁메뉴보다는 브런치를 더 추천! (다만 리필되는 건강 음료는 절대 비추)",
+          "author": "sm",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "DeLaCrem",
+      "cat": "베이커리",
+      "lat": 41.3879027,
+      "lng": 2.1619416,
+      "buzz": 76,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "장인이 만든 이탈리아식 아이스크림과 셔벗, 케이크와 커피를 맛볼 수 있는 작은 젤라토 가게입니다.",
+      "summary": "장인이 만든 이탈리아식 아이스크림과 셔벗, 케이크와 커피를 맛볼 수 있는 작은 젤라토 가게입니다.",
+      "websiteUri": "http://delacrem.cat/",
+      "googleMapsUri": "https://maps.google.com/?cid=25112469904463023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 930 04 10 93",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 9:30",
+        "화요일: AM 9:30 ~ PM 9:30",
+        "수요일: AM 9:30 ~ PM 9:30",
+        "목요일: AM 9:30 ~ AM 12:30",
+        "금요일: AM 9:30 ~ AM 12:30",
+        "토요일: AM 10:00 ~ AM 12:30",
+        "일요일: AM 10:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "구운사과와 시나몬맛, 망고맛 젤라또를 먹었습니다. 개인적으로 이번여행에서 먹은 젤라또 중에 제일 기본적인 맛이었다고 생각해요. 많이 달지 않고 적당한 단맛에 식감은 적당히 쫀득하고 잘 갈려있어서 원물의 알갱이가 느껴지지 않아서 부드러웠습니다",
+          "author": "묭묭",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스페인에 있는 5일동안 네번 왔어요. 영영 망하지 말고 다음에 스페인 올때도 있었으면 좋겠어요. 양도 많고 부담스럽지 않은 단맛에 맛도 다양하고 맛있어요. 아포가토도 꼭 한번 드셔보세요. 저는 아포가토는 한번 먹었는데 더 먹을걸 하고 후회했습니다. 과일종류는 정말 상큼...",
+          "author": "강영은",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "헤이즐넛은 생각보다 향이 강하지않고 피스타치오는 고소하고 맛이 좋았습니다\n아포가토엔 바닐라 아이스크림을 골랐는데 헤이즐넛으로 먹어보면 좋을거 같아요",
+          "author": "nareum je",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "DeLaCrem | Enric Granados",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cañete",
+      "cat": "스페인",
+      "lat": 41.37915280000001,
+      "lng": 2.1731249999999998,
+      "buzz": 75,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 공간에서 해산물 파에야, 오리 칸넬로니, 조개 등의 전통 요리와 현지 와인을 맛볼 수 있습니다.",
+      "summary": "세련된 공간에서 해산물 파에야, 오리 칸넬로니, 조개 등의 전통 요리와 현지 와인을 맛볼 수 있습니다.",
+      "websiteUri": "http://www.barcanete.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2051304937619323747&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 70 34 58",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 12:00",
+        "화요일: PM 1:00 ~ AM 12:00",
+        "수요일: PM 1:00 ~ AM 12:00",
+        "목요일: PM 1:00 ~ AM 12:00",
+        "금요일: PM 1:00 ~ AM 12:00",
+        "토요일: PM 1:00 ~ AM 12:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바르셀로나 미슐랭 1스타 레스토랑\n솔직 후기\n재방문 의사 : 있음\n서비스 : 매우 훌륭함. 3분 단위로 케어받는 느낌\n\n식사 요리 : (사진 1,2,3 참조)\n1. Pulpo (뿔뽀/문어요리)\n2. Bocadillo con calamari (오징어 샌드위치)\n3. 스테...",
+          "author": "이재훈",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오징어 샌드위치 꼭 드셔보세요. 이 리뷰를 적으면서 그 맛을 떠올렸더니 또 먹고 싶어집니다🥲 뽈뽀도 맛있었어요. 스페셜이라고 해서 소고기 요리 먹어봤는데, 한국 갈비찜만큼 맛있진 않아요. 굳이 안 시켜도 됨.\n1시 예약하고 갔는데 줄을 엄청 서계시더라고요. 전부 예약...",
+          "author": "유리",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바르셀로나에서 갔던 식당 중에서 최고\n분위기 북적북적하고 서버들 빠릿빠릿하고 친절합니다!\n시킨 메뉴들 다 수준급이었어요\n예약 필수로 하고 방문 하시길 추천드립니다",
+          "author": "soul wone",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "El Xampanyet",
+      "cat": "바",
+      "lat": 41.3845391,
+      "lng": 2.181679,
+      "buzz": 73,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 6.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기차고 편안함이 느껴지는 공간에서 전통 타파스, 카바, 와인을 선보이는 아늑한 바입니다.",
+      "summary": "활기차고 편안함이 느껴지는 공간에서 전통 타파스, 카바, 와인을 선보이는 아늑한 바입니다.",
+      "websiteUri": "http://elxampanyet.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8937116140485914040&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 19 70 03",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00~11:00",
+        "화요일: PM 12:00~3:30, PM 7:00~11:00",
+        "수요일: PM 12:00~3:30, PM 7:00~11:00",
+        "목요일: PM 12:00~3:30, PM 7:00~11:00",
+        "금요일: PM 12:00~3:30, PM 7:00~11:00",
+        "토요일: PM 12:00~3:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행을 계획하면서 기대를 했던 곳 중 하나였고, 실제로 기대 이상이었습니다.\n음식들은 전부 맛있었고 카바도 훌륭했습니다.\n서서 먹는 바 테이블을 이용했던게 가게의 분위기를 느끼고 직원과 가벼운 대화를 할 수 있어서 좋았습니다.\n머무는 내내 친절하게 서비스를 해주었습니다...",
+          "author": "유현욱",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "바르셀로나에서 간 식당 중 제일 좋았어요! 오픈 전부터 줄이 길었는데, 운 좋게 자리 잡을 수 있었어요. 술도 음식도 다 최고였고 분위기도 좋았습니다. 한 번밖에 못가서 너무 아쉬웠어요.",
+          "author": "Kwon Kwon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "피카소 미술관 돌아보고 근처에 있는 유명한 타파스집이라 하여 들렀습니다. 굉장히 붐비고 활기찬 느낌의 음식점입니다.\n실내는 좁았지만 많은 손님들이 가득했고 많은 수의 직원들도 쉴새없이 움직였네요. 자리가 안나 기다리는 저희에게 직원들이 지나갈때마다 미안하다는 표정을 지...",
+          "author": "Youri Nam",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "추레리아 라이에타나",
+      "cat": "카페",
+      "lat": 41.3864026,
+      "lng": 2.1756892999999997,
+      "buzz": 71,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 5.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "따뜻한 분위기의 작은 카운터 주문형 매장으로 전통 추로스와 초콜릿 딥핑소스가 주 메뉴입니다.",
+      "summary": "따뜻한 분위기의 작은 카운터 주문형 매장으로 전통 추로스와 초콜릿 딥핑소스가 주 메뉴입니다.",
+      "websiteUri": "http://www.facebook.com/xurrerialaietana",
+      "googleMapsUri": "https://maps.google.com/?cid=16650918293944019507&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 77 66 99",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:30",
+        "화요일: AM 7:00 ~ PM 9:30",
+        "수요일: AM 7:00 ~ PM 9:30",
+        "목요일: AM 7:00 ~ PM 9:30",
+        "금요일: AM 7:00 ~ PM 9:30",
+        "토요일: AM 8:00 ~ PM 9:30",
+        "일요일: AM 8:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바셀에서 추로스집 6군데 정도 가봤는데 여기가 가격도 조금 더 비싸긴 하지만 제일 맛있네요. 일단 초코라테가 딱 많이 안달면서 약간 점성도 있어서 디핑소스 역할을 너무 잘해요. 먹어본 중에 초코라떼 제일 맛있어요. 추러스는 진짜 갓튀겨내온 걸 먹어야 맛있는데 수요가 많...",
+          "author": "Kyung Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "츄로스 전문점으로 츄로스와 좀 더 넓은 버전 두가지를 판매합니다. 줄을 서야했고 대기시간이 꽤 길었습니다. 즉석에서 나온 따뜻한 츄로스를 먹을 수 있다는건 큰 장점입니다.\n츄로스는 생각보다 간이 되어있지만 초코시럽을 찍어먹으면 간식으로 좋아요. 시럽은 자판기 코코아를 ...",
+          "author": "묭묭",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "츄러스+뽀라스 먹었는데 바삭하면서도 맛있아요. 특히 초콜릿 소스가 진짜 킥입니다... 시나몬 가루 뿌리고 설탕뿌려진 츄로에다가 초콜릿소스 푹 찍고 한입 먹은 후 라떼 한잔하면 바르셀로나를 사랑하게 돼요...\n+직원들 엄청 친절하심ㅠ\n한국사람 얼마나 많이 갔으면 계산 여...",
+          "author": "오별",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Maná 75",
+      "cat": "한식",
+      "lat": 41.368862,
+      "lng": 2.1882694,
+      "buzz": 69,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€80",
+      "rating": "4.4",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "테라스 좌석을 갖춘 넓고 채광이 좋은 레스토랑으로 파에야와 카탈루냐 음식을 전문으로 합니다.",
+      "summary": "테라스 좌석을 갖춘 넓고 채광이 좋은 레스토랑으로 파에야와 카탈루냐 음식을 전문으로 합니다.",
+      "websiteUri": "https://www.instagram.com/mana75barcelona/",
+      "googleMapsUri": "https://maps.google.com/?cid=452075530689175277&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 930 47 40 29",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:45 ~ AM 12:30",
+        "화요일: PM 12:45 ~ AM 12:30",
+        "수요일: PM 12:45 ~ AM 12:30",
+        "목요일: PM 12:45 ~ AM 12:30",
+        "금요일: PM 12:45 ~ AM 12:30",
+        "토요일: PM 12:45 ~ AM 12:30",
+        "일요일: PM 12:45 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있습니다\n전체적으로 싱겁지는 않지만 간이 적당히 되어 있기 때문에 주문을 샐러드랑 덜짠 요리를 같이 주문 해야 덜 짜게 드실 수 있을 것 같아요\n저희는 전체적으로 짠 요리만 주문 해서 조금 짜긴했는데 그래도 맛있었습니다\n\n문어도 너무 잘 익혀졌고 크고 맛있습니다.\n바...",
+          "author": "Robin",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "해번앞의 유명한 레스토랑.\n손님들을 정말 많이 있습니다\n빠에야 요리가 맛있다고 하네요.\n직원도 친절합니다\n예약을 하는것이 좋다고하여\n내일 점심식사도 예약하고 왔습니다\n추천합니다\n재방문의사 있습니다",
+          "author": "Victor Lee",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 너무 좋고 유럽에서 흔치않은 모던한 인테리어의 깔끔하고 위생적인 식당. 직원들 서비스도 너무 좋고 빠에야에 대한 자부심도 상당함. 착석부터 식사준비 디저트안내까지 서버가 친절하고 상냥함. 한국인 속도에 맞는 빠른 서비스도 좋음. 음식도 전반적으로 매우 맛있다. ...",
+          "author": "조조",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "L'Ovella Negra",
+      "cat": "바",
+      "lat": 41.395876200000004,
+      "lng": 2.1902611,
+      "buzz": 69,
+      "area": "Sant Martí",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.2",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 9.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "넓은 창고를 개조한 트렌디한 선술집으로 푸짐한 가정식 요리와 맥주를 판매합니다.",
+      "summary": "넓은 창고를 개조한 트렌디한 선술집으로 푸짐한 가정식 요리와 맥주를 판매합니다.",
+      "websiteUri": "http://www.ovellanegra.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16753305638311013073&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 09 59 38",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~5:00, PM 7:00 ~ AM 2:30",
+        "화요일: PM 12:00~5:00, PM 7:00 ~ AM 2:30",
+        "수요일: PM 12:00~5:00, PM 7:00 ~ AM 2:30",
+        "목요일: PM 12:00~5:00, PM 7:00 ~ AM 2:30",
+        "금요일: PM 12:00 ~ AM 3:00",
+        "토요일: PM 5:00 ~ AM 3:00",
+        "일요일: PM 7:00 ~ AM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바르셀로나 여행 마지막날'' 현지 축구경기팀의 응원분위기를 보고싶어서 택시까지 타고 방문했어요.\n응대해주신 직원분이 일단 너~ 무 친절하셔서 기분이 좋고 고마웠습니다. 맥주와 함께 시킨 윙, 감튀, 나초등은 사실 조금 짰지만, 그냥 저희는 여행객 이잖아요.\n분위기, 서...",
+          "author": "DAISY NA",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "우연히 숙소를 잡다가 근처 펍을 찾았는데...\n생각보단 좋네요\n10대 20대 바르셀로나 젊은이들이 모이는 곳이네요.\n\n저는 출장으로 왔지만\n\n넓은 공간과 저렴한 가격에 만족...\n\n메뉴는 많으나 크게 두가지...\n\n샐러드류 , 버거류...\n\n버거는 버거킹 와퍼보다 크네...",
+          "author": "CJ LEE",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "스페인의 정열을 느낄 수 있는 곳!\n20대 현지인들로 바글바글\n그리고 5리터 맥주왼 햄버거!",
+          "author": "강진규",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "L'Ovella Negra | Marina",
+      "currency": "EUR"
+    },
+    {
+      "name": "만다린 오리엔탈 바르셀로나",
+      "cat": "레스토랑",
+      "lat": 41.391167599999996,
+      "lng": 2.1665772999999997,
+      "buzz": 68,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명 레스토랑과 세련된 바, 스파, 루프탑 수영장이 있는 고급 호텔입니다.",
+      "summary": "유명 레스토랑과 세련된 바, 스파, 루프탑 수영장이 있는 고급 호텔입니다.",
+      "websiteUri": "https://www.mandarinoriental.com/en/barcelona/passeig-de-gracia?src=loc.local_listing.mobcn.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=5180471564386163584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 51 88 88",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바르셀로나에서 이만한 룸컨디션과 위치를 함께 제공하는 호텔은 드물다고 봅니다.물론 가격이 비싼건 단점이 될수 있지만 까사 바뜨요 바로 앞에 위치한 위치 걸어서 왠만한곳들을 갈수 있다는 위치적장점. 현대적룸과 내부 시설 모든게 잘 조화롭습니다.\n바르셀로나에 오신다면 꼭 ...",
+          "author": "데니얼",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고 좋은 위치, 최고 좋은 서비스. 만다린 오리엔탈 바르셀로나는 스페인 여행을 하면서 최고의 경험이었습니다. 4일동안 조식, 블랑 점심, 스파 모두 이용해봤는데 정말 모두 만족스러웠습니다. 바르셀로나를 여행할때 이 호텔을 선택한다면 멋진 여행을 경험할 수 있어요.  ...",
+          "author": "이자영(ELLY)",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "다 좋았습니다. 가격은 조금 비쌌지만요. 대로 앞이라서 접근성이 아주 좋았어요. 입구가 오르막인데 직원분이 캐리어 끌어줍니다. 웰컴 드링크로 생수를 주고 숙도 도착하면 초콜릿과 과일을 줘요. 또 가고 싶네요.",
+          "author": "이규호",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Barcelona",
+      "cat": "카페",
+      "lat": 41.399238499999996,
+      "lng": 2.1625606,
+      "buzz": 68,
+      "area": "Gràcia",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 도미토리와 개인용 객실을 갖춘 활기 넘치는 호스텔로 북적이는 바가 있으며 무료 Wi-Fi가 제공됩니다.",
+      "summary": "깔끔한 도미토리와 개인용 객실을 갖춘 활기 넘치는 호스텔로 북적이는 바가 있으며 무료 Wi-Fi가 제공됩니다.",
+      "websiteUri": "https://staygenerator.com/hostels/barcelona?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Barcelona",
+      "googleMapsUri": "https://maps.google.com/?cid=14008889353207222339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 20 03 77",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "8인 혼성 도미토리 이용했는데, 커튼 없고 2층침대는 칸막이 없어서 아침에 일어나면 상대방과 얼굴을 마주쳐야 하기도 했어요..😂 코골이는 자장가라고 생각할 수 있는데 대마초인지 뭔지.. 무언가에 찌든 사람이랑 같은 방 써서 냄새 때문에 힘들었어요(창문을 열어도 냄새 ...",
+          "author": "고연우",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "데스크의 직원이 너무 친절하고 부대시설 관련하여 자세한 안내까지 받았습니다. 청결이 1순위이신분들은 모르겠지만 만족스럽습니다.",
+          "author": "Shin Park",
+          "time": "11달 전"
+        },
+        {
+          "rating": 3,
+          "text": "대다수 직원이 영어가 가능해서 좋았습니다. 위치는 별로이나 가격은 만족했어요. 가격대비의 퀄리티입니다! 엘리베이터 정말 정말 느립니다! 짐이 없다면 계단으로 다니세용…^^ 샤워실 엄청 좁습니다,, 청소는 그냥저냥,, 아무튼 가격대비 괜찮습니다!!😃😃",
+          "author": "ming shin",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shôko",
+      "cat": "레스토랑",
+      "lat": 41.385520899999996,
+      "lng": 2.1969779,
+      "buzz": 66,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "3.7",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 10.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Global dishes in an elegant restaurant with a terrace & sea views, plus a club w",
+      "summary": "Global dishes in an elegant restaurant with a terrace & sea views, plus a club with DJs & dancing.",
+      "websiteUri": "https://shoko.biz/",
+      "googleMapsUri": "https://maps.google.com/?cid=13056471367417045150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 25 92 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 6:00",
+        "화요일: AM 11:00 ~ AM 6:00",
+        "수요일: AM 11:00 ~ AM 6:00",
+        "목요일: AM 11:00 ~ AM 6:00",
+        "금요일: AM 11:00 ~ AM 6:00",
+        "토요일: AM 11:00 ~ AM 6:00",
+        "일요일: AM 11:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "밤에 가니 핫플이었음\n음식/술 가격, 양, 맛 가성비 굿\n그리고 직원분들 친절하심\n안내부터 의자 빼주시는 것까지 해서\n기분 좋게 식사 가능",
+          "author": "민둥민둥",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "화장실찾다가 들어가서 에스프레소 한잔하고 나옴\n점원들 친절하고 해변앞이라 뷰도좋음.\n저녁에는 핫해지는 음식점이라고함.",
+          "author": "Gom Lee (Gom)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "재밌었습니다! 게스트신청하고 1시 전에 가서 물었더니 줄 서라고 하더라구요. 줄이길어서 줄서다가 1시 넘었는데 게스트 안된대요! 기다리시는 분들 계시면 미리 말하고 들어가세요. 근데 입장료 20유로 내고 2잔 프리드링크 받고 들어갔어요 들어가서 사먹는거랑 비슷한거같은ㅋ...",
+          "author": "Sunny김챌떡 (김챌떡)",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "La Flauta",
+      "cat": "레스토랑",
+      "lat": 41.3928668,
+      "lng": 2.1607347,
+      "buzz": 64,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=101839136453012667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 934 15 51 86",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 1:00",
+        "화요일: AM 9:00 ~ AM 1:00",
+        "수요일: AM 9:00 ~ AM 1:00",
+        "목요일: AM 9:00 ~ AM 1:00",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "워낙 인기있는 곳이라 아침 일찍 갔어요 오픈 맞춰가니 모닝메뉴만 되는데 10시 전후로 가면 타파스 메뉴 주문 가능합니다 웨이팅 없이 먹을 수 있고 한산해서 아침 방문 추천해요 진짜 어떻게 다 맛있나요… 다른 타파스집은 실패도 있었는데 여긴 다 100점입니다",
+          "author": "AHYUN KANG",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "꿀대구가 맛있었고 푸아그라는 정말 말도 안될만큼 맛있었어요. 우리 서버는 너무 친절하고 했어요. 물을 시켰다가 샹그리아로 드링크 메뉴를 변경했을때도 매우 친절하게 도와줬어요. 음식은 하나하나 정성이 들어가있었어요. 처음 먹어본 푸아그라였는데 이 후에 다른 곳에 가서 먹...",
+          "author": "Jane Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "현지인도 관광객도 늘 많이 붐비는 곳\n꿀대구는 무조건 드시고 계란 감자 비빈거는 굳이? 싶네요.\n전반적으로 다 맛나요!!\n평일 3~4시 기준 웨이팅 40분정도였어요!",
+          "author": "Danica J",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "La Flauta | Rambla de Catalunya",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jon Cake",
+      "cat": "베이커리",
+      "lat": 41.3873142,
+      "lng": 2.1776090999999997,
+      "buzz": 64,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.joncake.es/en/info",
+      "googleMapsUri": "https://maps.google.com/?cid=792783488706446674&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 938 39 34 13",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국인들에겐 극찬 ”적당히 달고 아주 맛있다”\n피스타치오도 많이 올려주고 에스프레소랑 같이 먹으면 환상입니다. 지나가다가 잘 들어왔어요. 추천! 오늘이 바르셀로나 마지막날이라 다른 맛을 더 못보는게 아쉽습니다..",
+          "author": "홍홍홍",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "치즈케익의 끝판왕이란 소개듣고 찾아갔더니 이미\n근처에 긴줄이 늘어서 있었네요. 성심당 같은 분위기.. 대신 케익 고르고 잘라서 계산하면 끝이니 줄은 비교적 빨리 줄어들어요.\n포장해서 집에 갖고오는 사이에 아이스크림처럼 녹아내려서 살짝 얼려 먹었습니다. 치즈의 풍미가 좋...",
+          "author": "Youri Nam",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가게 앞에 살짝 떨어져서 줄 서있는데 저는 10분~15분 정도 기다렸어요. 저녁에 방문해서 솔트카라멜은 품절이었고ㅠ제일 작은 사이즈로 잘라달라고 해서 클래식, 브리, 고르곤졸라 3가지 해서 11유로 좀 안됐어요. 스푼도 엄청 넉넉하게 챙겨주시고 직원분 친절해요. 한국에...",
+          "author": "Kyung Kim",
+          "time": "2달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paradiso",
+      "cat": "바",
+      "lat": 41.383677399999996,
+      "lng": 2.1836913,
+      "buzz": 64,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.3",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "조명이 은은한 아름다운 바로 독창적인 칵테일과 전형적인 바 안주를 맛볼 수 있으며 칵테일 제조 강습도 진행됩니다.",
+      "summary": "조명이 은은한 아름다운 바로 독창적인 칵테일과 전형적인 바 안주를 맛볼 수 있으며 칵테일 제조 강습도 진행됩니다.",
+      "websiteUri": "https://paradiso.cat/",
+      "googleMapsUri": "https://maps.google.com/?cid=11787371834999161204&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 2:30",
+        "화요일: PM 5:00 ~ AM 2:30",
+        "수요일: PM 5:00 ~ AM 2:30",
+        "목요일: PM 4:30 ~ AM 2:30",
+        "금요일: PM 4:30 ~ AM 2:30",
+        "토요일: PM 4:30 ~ AM 2:30",
+        "일요일: PM 4:30 ~ AM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바르셀로나의 이름난 칵테일바로 추천받아 방문\n문처럼 안보이는 입구 뒤 공간이 숨어있다\n안내해주시는 분을 따라가면 되니 걱정하지 않아도 될듯\n내부 분위기는 직원들의 텐션으로 매우 즐거운 분위기\n칵테일은 다양한 아이디어로 신기한 비주얼로\n나를 비롯한 고객들이 흥미로워하는게...",
+          "author": "김기주",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바르셀로나에 살면서 유일하게 자주 오는 바입니다. 집 근처도 아닌데 메트로까지 타고 방문하는 곳입니다. 제가 갔던 바 중에 가장 친절하고 분위기도 화려한 곳입니다. 구글 리뷰 처음 남겨보네요. 그만큼 정말 좋아하는 바입니다. 다만, 그만큼 웨이팅이 항상 있어요. 그래도...",
+          "author": "이소율",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약을 필수로 꼭꼭해야하는데 일단 인테리가 너무 예뻐여 칵테일 퍼포먼스도 아주 멋져요 꼭 가볼만한 곳입니다 가격은 쪼꼼 비싸요!",
+          "author": "Hyomiten",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pacha Barcelona",
+      "cat": "바",
+      "lat": 41.3857442,
+      "lng": 2.1970635,
+      "buzz": 62,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "3.2",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.2 · 리뷰 8.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy dance club serving Mediterranean & Asian fare in a loungey setup with a b",
+      "summary": "Trendy dance club serving Mediterranean & Asian fare in a loungey setup with a beachfront terrace.",
+      "websiteUri": "http://www.kubarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4248330849959104091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 647 83 57 51",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 11:55 ~ AM 5:00",
+        "화요일: PM 11:55 ~ AM 5:00",
+        "수요일: PM 11:55 ~ AM 5:00",
+        "목요일: PM 11:55 ~ AM 5:00",
+        "금요일: PM 11:55 ~ AM 5:45",
+        "토요일: PM 11:55 ~ AM 5:45",
+        "일요일: PM 11:30 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "생각보다 팝송이 많이 나와서 관광객이 엄청 많고, 동양인들은 많이 없었습니다. 게스트를 미리 예약하면 새벽 1시 반전에 무료 입장 가능하니 꼭 미리 예약하세요. 그래도 금요일포함한 주말이면 입장 대기줄이 기니까 넉넉하게 12시 30분에는 도착하시는 걸 추천드립니다. 거...",
+          "author": "예지현 (지콩이)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 2,
+          "text": "테크노 음악나옴 취향이면 가볼만한데 궝용홝좡숼+화장실 묹궔이 다 뿌솴졁있얽섨 ㅈㄴ아찘함 무줛건 문지기한명 있어야함 입장료 20유로 술27유로냄 술 ㄹㅇ쥰나븻사긘훼욝 글읡오 뒈뫄춰 궍유하는 양놈 셁기듨 줜낮 쨪읭놔여 싒얈 숔혹 가보세요 평 좋아요^^",
+          "author": "봄소식",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "월요일에 새벽 1시 좀 넘게 있었는데 스페인 느낌 노래만 나옴. 애들 많고 잘 놀아주는데 노래가 너무 좀.\n여기랑 오피움 중엔 오피움.\n직원들 친절함.\n입장권+프리드링크 10유로 구매했는데 예거밤은\n2유로 추가.\n진토닉은 15유로",
+          "author": "순두",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Opium Barcelona Restaurant and Club",
+      "cat": "바",
+      "lat": 41.3853365,
+      "lng": 2.1967534,
+      "buzz": 62,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "3.5",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.5 · 리뷰 8.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy option offering eclectic global fare & a sushi bar in a loungey setup fea",
+      "summary": "Trendy option offering eclectic global fare & a sushi bar in a loungey setup featuring beach views.",
+      "websiteUri": "https://opiumbarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15803368006927918052&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 655 57 69 98",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 5:00",
+        "화요일: PM 12:00 ~ AM 5:00",
+        "수요일: PM 12:00 ~ AM 5:00",
+        "목요일: PM 12:00 ~ AM 5:00",
+        "금요일: PM 12:00 ~ AM 6:00",
+        "토요일: PM 12:00 ~ AM 6:00",
+        "일요일: PM 12:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "클럽계의 가장 핫한 장소!!\n여권은 필수지참이고, 츄리닝은 입장 불가입니다^^;\n해변으로 연결되어있어 편리해요!",
+          "author": "반뚝배기",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "밤에 오면 비싼 자리라는 해변 보이는 좌석에서 낮에는 편하게 음료가격만 내고 신선놀음할 수 있어 좋았어요. 샹그리아 중에 화이트와인으로 만든게 맛있었음.",
+          "author": "Hyemmm P",
+          "time": "8년 전"
+        },
+        {
+          "rating": 4,
+          "text": "바르셀로나에세 유명한 클럽이다.\n\n(코로나 시국 이전 기준)우리나라에서 볼 수 없는 화려한 디제이들이 온다. 페스티벌에서만 볼 수 있는 이름만 들어도 아는 그런 유명한 디제이들 말이다.\n\n클럽 좋아하고 이색 경험을 하고 싶다면 방문해보는것도 좋다.",
+          "author": "오주형",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "99 cheesecake",
+      "cat": "베이커리",
+      "lat": 41.3877064,
+      "lng": 2.1605757,
+      "buzz": 61,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://99cheesecake.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9494368151624084987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 623 34 97 18",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "테이크아웃해서 먹었는데 맛있어요!!! 마드리드가서 또 먹어야겠어요\n기본맛1개와 토핑세트 먹었고, 토핑은 직원분께 추천받아 두바이초콜렛처럼 먹었습니다",
+          "author": "태태",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사람들이 줄 서서 먹는 이유가 있습니다. 가격도 저렴하고 맛있습니다. 깊은 풍미가 느껴지고 입에서 사르르 녹습니다. 바르셀로나에 방문한다면 꼭 드셔보시길 추천합니다!",
+          "author": "Jinsu Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "1유로도 안되는 치즈케잌이 약간 달긴하지만 치즈풍미가 느껴지고 토핑을 다양하게 할수 있어서 좋아요 1번 방문하고 맘에 들어 다음날 이동시 먹으려고 다시 가서 포장했어요",
+          "author": "김현숙",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "nameOriginal": "99 cheesecake | Aribau",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "레스토랑",
+      "lat": 41.3919,
+      "lng": 2.16582,
+      "buzz": 59,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.8",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 7.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://mcdonalds-mcdelivery.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=4336500880426241503&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 934 87 44 60",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 2:30",
+        "화요일: AM 6:00 ~ AM 2:30",
+        "수요일: AM 6:00 ~ AM 2:30",
+        "목요일: AM 6:00 ~ AM 2:30",
+        "금요일: AM 6:00 ~ AM 3:00",
+        "토요일: AM 6:00 ~ AM 3:00",
+        "일요일: AM 6:00 ~ AM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "크로와상 맛있는데 저렴하고 커피도 괜찮아요!\n조식 추천입니다.\n바르셀로나에서 약간 허기질 때 많이 들렸어요~\n맥플러리 아침에는\n주문 안됩니다!",
+          "author": "정지성",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가우디의 까사바뜨요 앞 맥도날드답게 외관과 내부 장식이 독특하고 예뻤어요. 음식은 먹어보지 못했지만 너무나 가우디스러운 곳? 이랄까요. 다음에 방문한다면 꼭 먹어볼게요. ^^",
+          "author": "Grace Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "전세계 어디나 있는 맥도널드지만 여행자에겐 절대 피해야할 장소입니다.\n주문한지 30분이 넘어도 안나와 물어봐도 퉁명스러운 직원은 영어가 안됩니다. 대기 번호도 랜덤이라 언제 나오는지 알수 없고. 빠른 서비스가 브랜드 가치인데 관광지에선 무례한 스탭에 늦은 서비스뿐입니다",
+          "author": "이호천",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "McDonald's | Passeig de Gràcia",
+      "currency": "EUR"
+    },
+    {
+      "name": "호프만 베이커리",
+      "cat": "베이커리",
+      "lat": 41.385079,
+      "lng": 2.1827036,
+      "buzz": 58,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hofmannpasteleria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14952980735517401426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 68 82 21",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: AM 9:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "마스카포네 크루아상 그렇게 유명하다길래 먹어봤는데, 달달하고 크림 양도 많고 부드럽고 맛있어요.\n\n피스타치오 크림 들어있는 빵도 원물맛 많이 나고 상큼한 오렌지? 잼이 들어있어서 매력있네요.",
+          "author": "히오",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "바르셀로나에서 유명한 빵집이래서 저녁쯤 방문, 손님이 별로 없어서 여기서 유명하다는 크로와상을 구매.\n마스카포네, 프람포아즈, 라즈베리, 초코 등 다양한 크림과 필링이 포함한 크로와상이 판매되고 있다는데, 이 중 가장 맛있는 메뉴는 마스카포네 크로와상이라고 함.\n저녁식...",
+          "author": "NAMTAEK KIM",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "호텔 근처라 먹어봤는데 명성에 비해서는 평범해요\n한국에서 먹는 크림크로와상보다는 덜 달고 덜 자극적인 맛이고, 크림 비율이 적은(사실상 적당한) 편이라\n반죽이 눅눅해지지 않아 좋더라구요\n반죽이 쫄깃하기보다는 가볍고 부드러운 편이에요\n가까우면 한 번쯤 먹어볼만하고, 겉에...",
+          "author": "조은혜",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alice Secret Garden",
+      "cat": "브런치",
+      "lat": 41.390278599999995,
+      "lng": 2.1708714,
+      "buzz": 57,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "3.9",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 5.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "잎이 무성한 안뜰과 독특한 인테리어가 돋보이는 카페로 케이크, 파이, 브런치를 즐길 수 있습니다.",
+      "summary": "잎이 무성한 안뜰과 독특한 인테리어가 돋보이는 카페로 케이크, 파이, 브런치를 즐길 수 있습니다.",
+      "websiteUri": "https://alicesecretgardenbarcelona.com/es/",
+      "googleMapsUri": "https://maps.google.com/?cid=10989531856513666411&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 680 90 12 63",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:30",
+        "화요일: PM 12:00~11:30",
+        "수요일: PM 12:00~11:30",
+        "목요일: PM 12:00~11:30",
+        "금요일: PM 12:00 ~ AM 2:30",
+        "토요일: PM 12:00 ~ AM 2:30",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "당근케이크 맛있어요!\n커피도 괜찮구요\n케이크 가격이 저렴하지는 않은데 맛있어요\n여자직원분도 엄청 친절하시고 분위기도 좋아요",
+          "author": "Lina. C",
+          "time": "7년 전"
+        },
+        {
+          "rating": 1,
+          "text": "아름다운 카페이나 동양인 여자 혼자 방문했을때 불쾌한 감정을 느꼈다. 손님이 많아서 여유있게 기다렸지만 그 어떤 직원도 응대하지 않았다 심지어 내 뒷사람의 음식이 나올때까지! 바르셀로나 지역에 반감을 가지게 만든 지역 식당이다",
+          "author": "구구구",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "달걀 요리와 케익을 먹었는데 정말 맛있다. 집 근처에 있으면 매일 찾고 싶음. 눅진하고 달콤한 제대로 된 케익을 좋아한다면 반드시 찾아야",
+          "author": "Taehyeong Kim",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tko tacos",
+      "cat": "레스토랑",
+      "lat": 41.380691399999996,
+      "lng": 2.1747289,
+      "buzz": 53,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tkotacos.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14860871174399937983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 629 92 00 92",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 1:00",
+        "화요일: PM 1:00 ~ AM 1:00",
+        "수요일: PM 1:00 ~ AM 1:00",
+        "목요일: PM 1:00 ~ AM 1:00",
+        "금요일: PM 1:00 ~ AM 1:00",
+        "토요일: PM 12:30 ~ AM 1:00",
+        "일요일: PM 12:30 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "싸고 맛있어요!\n근데 일유로 짜리중에 소고기는 진짜 좀 오 처음먹어보는 꼬린내..?\n\n양파 안올라간 돼지고기 일우로짜리 맛있어요!",
+          "author": "­신나은(약학대학 약학과)",
+          "time": "8달 전"
+        },
+        {
+          "rating": 1,
+          "text": "별점 1점도 아까워요\n타코  포장하는데 1유로 따로 받고  주문하고 나서부터도  30분이상 걸렸어요 . 많이 주문한것도 아닌데\n취소하겠다하니 2분이면 된다고  하고 주네요 ㅡㅡ\n여행중에 방문하는거 추천하지 않습니다.",
+          "author": "홍수정",
+          "time": "9달 전"
+        },
+        {
+          "rating": 1,
+          "text": "서비스 최악입니다 절대 가지마세요 타코 꼴랑 3개 포장하는데도 30분 넘게 기다리는데 취소해달라고 하니까 타코가 바로 나오네요ㅎ 와서 기분 나빠지고 싶으면 들르시길",
+          "author": "홍승희",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

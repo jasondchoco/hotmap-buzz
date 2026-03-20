@@ -1,0 +1,1240 @@
+{
+  "id": "tel_aviv",
+  "name": "Tel Aviv",
+  "nameKo": "텔아비브",
+  "lat": 32.0853,
+  "lng": 34.7818,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:00.687Z",
+  "brief": [
+    "<strong>Prozdor</strong>이(가) 텔아비브에서 Buzz 87으로 가장 뜨겁습니다. <strong>claro;</strong> (Buzz 84)과 <strong>Vitrina</strong> (Buzz 83)이 뒤를 잇고 있습니다.",
+    "텔아비브의 핫존: Mendele Mokher Sfarim St 6, Ha'arbaa st 23, Shlomo Ibn Gabirol St 36 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "텔아비브 인기 카테고리: <strong>레스토랑</strong> (4곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Prozdor",
+      "cat": "아메리칸",
+      "lat": 32.079145,
+      "lng": 34.7685716,
+      "buzz": 87,
+      "area": "Mendele Mokher Sfarim St 6",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed restaurant featuring more than 20 styles of burgers, plus sides, craft b",
+      "summary": "Relaxed restaurant featuring more than 20 styles of burgers, plus sides, craft beer & wine.",
+      "websiteUri": "http://prozdor.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=13878811755563613335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-523-3223",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "서비스 비용도 없고 한국인 입맛에\n맞는 그냥햄버거 입니다.",
+          "author": "신악당펭귄",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "버거는 미국버거맛 생각하면 됨. 항상 사람이 바글거려 밥때 아닌때 가면 줄안서도됨. 전체적으로 종업원들은 친절함이 떨어짐.",
+          "author": "Eric Hong",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "이스라엘물가치고는 많이 비싸지않고 버거메뉴가 다양해서 고르기 쉬운편 런치에는 음료와 사이드가 함께 제공 됨",
+          "author": "Ethan Jaekwon LEE",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "claro;",
+      "cat": "레스토랑",
+      "lat": 32.0705483,
+      "lng": 34.7878816,
+      "buzz": 84,
+      "area": "Ha'arbaa st 23",
+      "price": "₪",
+      "priceRange": "₪100~₪400",
+      "rating": "4.5",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Roomy, rustic-chic restaurant offering an extensive wine list & farm-to-table Me",
+      "summary": "Roomy, rustic-chic restaurant offering an extensive wine list & farm-to-table Mediterranean cuisine.",
+      "websiteUri": "http://clarotlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5121871190899176278&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-601-7777",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~3:30, PM 5:30~10:00",
+        "화요일: PM 12:00~3:30, PM 5:30~10:00",
+        "수요일: PM 12:00~3:30, PM 5:30~10:00",
+        "목요일: PM 12:00~3:30, PM 5:30~10:00",
+        "금요일: AM 9:00 ~ PM 2:30, PM 6:00~10:15",
+        "토요일: AM 9:00 ~ PM 12:00, PM 1:30~4:00, PM 6:00~10:15",
+        "일요일: PM 12:00~3:30, PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매우 좋았습니다. 파트너사와 함께했습니다.\n이스라엘 물가가 높고 음식가격이 확실히 조금 비싸다 느꼈습니다.\n주차장 할인권이 6시~8시만 적용되어서 할인을 못받았어요.\n5시50분 입차 8시 5분 출차 인데 0%할인 입니다.\n2시간 할인이 아닌 해당 시간 내에 입차 출차 ...",
+          "author": "Tyler Choi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "저희는 수년간 클라로에서 아침이나 브런치를 즐겨왔습니다. 레스토랑의 분위기, 디자인, 음식, 위치, 주차 공간, 안식일에도 영업한다는 점 등 모든 것이 마음에 들었습니다. 항상 커플 트레이를 주문하는데, 물론 다른 메뉴도 먹어봤지만 커플 트레이가 가장 만족스러웠습니다....",
+          "author": "Michael Pol",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "도시에서 가장 오래되고 맛있는 레스토랑 중 하나로, 오랜 세월 동안 높은 품질과 신선함을 유지해 왔습니다!\n의심할 여지 없이 도시에서 가장 특별하고 멋지게 디자인된 공간입니다.\n오픈 키친 앞 바부터 아늑하고 편안한 소파까지 다양한 좌석 옵션을 갖춘 아름다운 레스토랑 공...",
+          "author": "Ori Lazar",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Vitrina",
+      "cat": "아메리칸",
+      "lat": 32.076062799999995,
+      "lng": 34.7817682,
+      "buzz": 83,
+      "area": "Shlomo Ibn Gabirol St 36",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/vitrinush/",
+      "googleMapsUri": "https://maps.google.com/?cid=5826783246151597255&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-696-0304",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: 휴무일",
+        "토요일: PM 5:30~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "정말 끔찍한 곳이고 서비스도 최악이었어요. 음식은 괜찮았지만, 서비스 때문에 전체적인 경험이 망쳐졌습니다. 도착하자마자 40분이나 줄을 서서 기다려야 했고, 그 직후에는 결혼해도 기뻐하지 않을 것 같은 무뚝뚝한 계산원을 만났습니다. 게다가 버거 재료를 조금만 바꿔달라고...",
+          "author": "Oz Hasson",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "저희는 5명이서 방문했는데 아주 좋은 경험을 하고 돌아갔습니다.\n서비스는 훌륭했고, 친절하고 신속했으며, 분위기는 젊고 밝고 재미있었습니다.\n음식은 전반적으로 괜찮았지만 개선할 점도 있었습니다. 버거는 굽기 정도를 선택할 수 없었고, 몇몇 사람들은 고기가 약간 과하게 ...",
+          "author": "omer zohar",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "정말 믿을 수가 없네요... 주말에 모든 소셜 미디어에 월요일 스테이크 샌드위치 판매를 예고하셨잖아요. 저는 예비군 학교에 방학 나온 아들과 함께 갔습니다. 차로 한 시간이나 이동하고, 분당 10셰켈씩 받는 주차장에 주차하고, 줄도 길게 서서 기다렸습니다. 스테이크 샌...",
+          "author": "Nir Yativ",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thai House",
+      "cat": "태국식",
+      "lat": 32.0775921,
+      "lng": 34.7682231,
+      "buzz": 79,
+      "area": "Bograshov St 8",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 9.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed choice dishing up Thai classics & desserts, plus cocktails, sake & a rob",
+      "summary": "Relaxed choice dishing up Thai classics & desserts, plus cocktails, sake & a robust wine list.",
+      "websiteUri": "http://www.thai-house.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=10390224906063886201&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-517-8568",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~5:00, PM 6:00~11:00",
+        "화요일: PM 12:00~5:00, PM 6:00~11:00",
+        "수요일: PM 12:00~5:00, PM 6:00~11:00",
+        "목요일: PM 12:00~5:00, PM 6:00~11:00",
+        "금요일: PM 12:00~5:00, PM 6:00~11:00",
+        "토요일: PM 12:00~5:00, PM 6:00~11:00",
+        "일요일: PM 12:00~5:00, PM 6:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약필수..비싸지만 이스라엘은 어디든 비싸서...",
+          "author": "김보연",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있어요 근데 좀 비싸죠",
+          "author": "정진홍",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이스라엘 최고의 레스토랑",
+          "author": "Kyoung Seon Son",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "HaKosem",
+      "cat": "레스토랑",
+      "lat": 32.0763896,
+      "lng": 34.7766843,
+      "buzz": 78,
+      "area": "Shlomo HaMelekh St 1",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "작지만 손님이 많은 식당으로 샤와르마, 팔라펠, 후무스 요리가 인기입니다.",
+      "summary": "작지만 손님이 많은 식당으로 샤와르마, 팔라펠, 후무스 요리가 인기입니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=10274547913365375062&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-525-2033",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 3:30",
+        "토요일: 휴무일",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "하코셈 정말 최고였어요! 엄청 붐볐지만 자리 하나 찾아서 후무스, 가지튀김, 팔라펠, 샤와르마를 푸짐하게 시켰어요! 혼자 먹기엔 양이 너무 많았지만 정말 맛있었어요! 후무스는 환상적이었고, 팔라펠은 초록색에 바삭바삭했어요! 샐러드는 직접 만들어 먹을 수 있고, 소스랑 ...",
+          "author": "Rachele Laro",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄을 서서 기다려야 자리가 생긴다면, 그 집 팔라펠은 정말 맛있을 거라는 보장이 있죠. 여긴 이스라엘이니까요. 이스라엘에는 팔라펠 가게가 정말 많아요. 그런 곳에서 최고로 꼽힌다는 건 정말 특별한 일이죠.\n\n팔라펠 모듬을 시켰는데, 정말 끝내주게 맛있었어요. 훌륭한 팔...",
+          "author": "Aron Steg",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "우리가 먹어본 음식 중 최고였고, 텔아비브에서 먹어본 음식 중에서도 단연 최고였습니다.\n팔라펠은 정말 맛있었고, 랩, 피타, 접시 요리 모두 훌륭했습니다. 계산대 직원들은 매우 친절하고 도움이 되었지만, 음식을 만드는 직원들은 그다지 친절하지 않았습니다.",
+          "author": "Georgia P",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS"
+    },
+    {
+      "name": "Nam",
+      "cat": "태국식",
+      "lat": 32.0954014,
+      "lng": 34.7760846,
+      "buzz": 78,
+      "area": "Dizengoff St 275",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://namrestaurant.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=8044178358902181884&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-670-8050",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~5:00, PM 6:00~11:00",
+        "화요일: PM 12:00~5:00, PM 6:00~11:00",
+        "수요일: PM 12:00~5:00, PM 6:00~11:00",
+        "목요일: PM 12:00~5:00, PM 6:00~11:00",
+        "금요일: PM 12:00~4:00, PM 5:30 ~ AM 12:00",
+        "토요일: PM 12:00~4:30, PM 6:00 ~ AM 12:00",
+        "일요일: PM 12:00~5:00, PM 6:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "6명이 6가지음식시켜먹었어요. 모두다 만족스러웠던..ㅋㅋ커리와 야채볶음 고추네개짜리 모두 맛있어요!!!",
+          "author": "박선현",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있는 타이식 요리",
+          "author": "Myungho Jung",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "음, 저는 원래 후기를 길게 쓰는 편은 아니지만, 이번에는 정말 최악이었어요. 늦게 집에 돌아와서 맛있고 익숙한 음식을 먹고 싶었거든요. 이 식당에 수십 번은 가봤는데, 이번에는 맛이 완전히 달랐어요.\n팟타이는 붉은 소스로 가득 차 있었어요. 팟타이 맛이 전혀 안 났어...",
+          "author": "Paz Dahan",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haachim",
+      "cat": "레스토랑",
+      "lat": 32.0745789,
+      "lng": 34.7821292,
+      "buzz": 75,
+      "area": "Shlomo Ibn Gabirol St 26",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.5",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.haachim.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=12832236306590062449&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-691-7171",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "툴리가 \"하아키\"로 자리를 옮겼는데, 정말 차원이 다른 곳이에요! 이 동네 최고의 아침 식사!\n저희 경험: 저희는 툴리 때문에 일부러 찾아왔어요. 몇 년 동안 툴리의 팬이었거든요. 그녀가 \"노미\"를 떠났을 때 너무 아쉬웠는데, 툴리가 이끄는 \"하아키\"에서 처음으로 아침...",
+          "author": "Sagit Mis",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "월요일 오전 11시 30분에 도착했는데 여전히 사람들로 가득 차 있었어요. 그럴 만도 하죠. 이곳은 활기찬 분위기이면서도 차분하고, 주변 거리의 분위기와는 조금 동떨어진 듯한 느낌이었어요. 아침 식사를 하러 갔는데, 일반 레스토랑과는 약간 떨어진 곳에 있고 메뉴가 따로...",
+          "author": "Mishel Beygelman",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "\"더 브라더스\" 방문 후기:\n애피타이저: 5코스 세트를 주문했습니다. 맛은 훌륭했지만 양이 너무 적었고, 찰라 빵은 다른 스프레드에 비해 양이 너무 적었습니다.\n메인 요리: 시금치 스튜는 아주 만족스러웠습니다. 버섯 꼬치는 정말 최고였습니다. 식감과 맛이 마치 고기 같...",
+          "author": "זיו ליבנה",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Teder.fm",
+      "cat": "피자",
+      "lat": 32.0606806,
+      "lng": 34.76945,
+      "buzz": 74,
+      "area": "Derech Jaffa 9",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Online radio station with a popular pizzeria & a bustling weekend scene with liv",
+      "summary": "Online radio station with a popular pizzeria & a bustling weekend scene with live music & DJ sets.",
+      "websiteUri": "http://www.teder.fm/",
+      "googleMapsUri": "https://maps.google.com/?cid=9927548817927642528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-571-9622",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 2:00",
+        "화요일: PM 6:00 ~ AM 2:00",
+        "수요일: PM 6:00 ~ AM 2:00",
+        "목요일: PM 6:00 ~ AM 3:00",
+        "금요일: PM 12:00 ~ AM 3:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: PM 6:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "시끌법적하고 재밌어요",
+          "author": "Brett Jeon",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "피자는 맛있지만 비싸요.\n분위기는 재밌고 좋아요.\n\n좌석이 부족해서 대부분 서서 봤어요.\n청결 상태가 좋지 않았어요.\n서비스는 평범하고 약간 불친절했어요.",
+          "author": "hedva glazer",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "야외 안뜰형 바는 거대한 피자와 대규모 이벤트로도 유명합니다.\n\n텔아비브에서 꽤 독특한 장소입니다. 무료 입장이라는 점이 이 도시에서는 큰 장점입니다(문 앞에 있는 사람들은 경비를 담당하는 사람들이지, 입장료를 받는 게 아닙니다).\n\n테더의 분위기는 그날그날에 따라 크...",
+          "author": "Nat Wise",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Under the Tree",
+      "cat": "카페",
+      "lat": 32.0901755,
+      "lng": 34.774119,
+      "buzz": 71,
+      "area": "Ben Yehuda St 202",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.7",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/underthetreetlv/",
+      "googleMapsUri": "https://maps.google.com/?cid=9815919947402250522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-635-9033",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ PM 4:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "***이 리뷰는 네오트 아페카 지점에 대한 것입니다.***\n저는 차가운 말차, 시나몬 롤, 토스트를 주문했습니다. 물을 베이스로 한 마짜를 주문했는데, 주문한 것과는 전혀 다른 색깔로 나왔습니다. (특히 소셜 미디어에서 마짜에 대해 그렇게 자랑하는 곳인데 말이죠.) 시...",
+          "author": "alma boaron",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "활기차고 인기 있는 곳입니다. 거의 하루 종일 사람들로 북적입니다. 훌륭한 요리도 있지만, 평범하거나 평균 이하인 요리도 있습니다. 저는 밥, 요거트, 아보카도 등을 곁들인 야채 튀김이 정말 맛있었습니다. 가격은 52NIS입니다.\n여기서는 핫볼(영어로 볼이라고 합니다)...",
+          "author": "Shimon N",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "아침 식사와 큰 사이즈의 거꾸로 된 커피를 주문했는데, 마치 맛있는 식사처럼 푸짐하게 나왔어요. 반숙 스크램블 에그, 토마토, 오이, 무 몇 조각, 아보카도 약간, 흰 치즈 조금, 그리고 빵 반쪽 두 조각이 나왔죠.\n\"큰\" 사이즈 커피는 손잡이 없는 작은 유리잔에 나왔...",
+          "author": "אלי פריוה",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Italia",
+      "cat": "이탈리안",
+      "lat": 32.066523,
+      "lng": 34.794124599999996,
+      "buzz": 69,
+      "area": "Kremenetski St 6",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.4",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal eatery serving Italian classics such as pasta, meat & fish plates, plus",
+      "summary": "Informal eatery serving Italian classics such as pasta, meat & fish plates, plus a robust wine list.",
+      "websiteUri": "http://cafe-italia.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=18335560249926837074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-561-2888",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~3:30, PM 5:00~11:00",
+        "토요일: PM 12:00~3:30, PM 5:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여러 파스타 메뉴가 매우 훌륭합니다",
+          "author": "정윤석",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "오늘 비즈니스 점심 식사를 했는데, 처음으로 양상추 샐러드와 생선 링귀니 파스타(농어)를 주문했어요. 음식은 정말 훌륭했습니다. 파스타는 신선하고 깔끔하게 만들어졌고, 마늘과 올리브 오일로 양념한 농어의 조합은 정말 환상적이었어요! 서비스는 조금 느렸지만, 점심시간이라...",
+          "author": "אורי גלר",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "정말 안타깝네요. 너무나 안타까워요. 왜냐하면 이곳은 제가 가장 좋아하는 레스토랑 중 하나였거든요. 사실 정말 좋아했었어요. 오늘 정오에 친구 생일 파티를 하러 갔는데, 음식은 그저 그랬어요. 가격은 괜찮았지만요.\n실망스러운 건 매니저 때문이었어요.\n저는 아메리카노에 ...",
+          "author": "hila designs",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Cicchetti",
+      "cat": "이탈리안",
+      "lat": 32.0656421,
+      "lng": 34.778573699999995,
+      "buzz": 69,
+      "area": "Yehuda ha-Levi St 58",
+      "price": "₪",
+      "priceRange": "₪100~₪300",
+      "rating": "4.5",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy, laid-back restaurant plating Italian fare including pasta, seafood & desse",
+      "summary": "Cozy, laid-back restaurant plating Italian fare including pasta, seafood & desserts, plus wine.",
+      "websiteUri": "https://www.cicchettitlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2442061418310762232&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-685-3499",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~11:00",
+        "화요일: PM 5:00~11:00",
+        "수요일: PM 5:00~11:00",
+        "목요일: PM 5:00~11:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 6:00~11:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 6:00~11:00",
+        "일요일: PM 5:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "저는 만족했습니다. 이스라엘의 대부분 레스토랑처럼 서비스 수준에 약간의 미흡한 점이 있었는데, 젊은 직원들이 이 분야에 대한 경험이 부족했기 때문입니다. 음식은 잘 준비되었지만 특별히 훌륭하지는 않았기에 별 4개를 주었습니다.\n전반적으로 비스트로 스타일의 레스토랑으로는...",
+          "author": "Doron Snapiri",
+          "time": "2주 전"
+        },
+        {
+          "rating": 2,
+          "text": "수요일 저녁, 친구 세 명이 치체티 레스토랑에서 식사를 했는데 음식은 정말 맛있었습니다.\n하지만 우연의 일치일 수도 있고, 식사와 관련이 있는지는 모르겠지만, 다음 날인 목요일 아침에 우리 세 명 모두 심한 복통과 몸 상태가 좋지 않았습니다.\n이 문제를 확인하기 위해 ...",
+          "author": "Dana Turjeman",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "처음 가는 건 아니지만 이번이 마지막 방문이 될 것 같네요.\n샐러드와 소시지 플래터는 맛있었어요.\n하지만 다시는 안 갈 이유는 다음과 같습니다.\n저희 일행은 4명이고 메인 요리 4개를 주문했는데,\n소고기 꼬치는 아예 나오지 않았습니다. 새우 요리는 맛있었어요. 하지만 ...",
+          "author": "דניאל שמאי",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Magazzino",
+      "cat": "이탈리안",
+      "lat": 32.0635931,
+      "lng": 34.7795553,
+      "buzz": 69,
+      "area": "Menakhem Begin Rd 21",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.3",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed Italian eatery whipping up small plates, pizza, meat dishes & pasta, plu",
+      "summary": "Relaxed Italian eatery whipping up small plates, pizza, meat dishes & pasta, plus wine & cocktails.",
+      "websiteUri": "https://www.magazzino.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=17371882285869405190&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-757-0535",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00~4:00, PM 5:00~11:30",
+        "토요일: PM 12:00~4:00, PM 5:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한마디로: 최고!\n뻔하게 들릴지 모르지만, 여기 음식은 정말 최고예요.\n뭘 시켜도 후회하지 않을 거예요. 모든 음식이 맛있을 겁니다.\n모든 작은 부분까지 신경을 썼고, 서비스는 매끄럽고 빠르고 훌륭하며 그야말로 프로다웠어요.\n이렇게 즐거운 시간을 보낸 건 정말 오랜만이...",
+          "author": "Eran Sherman",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "생일 축하하러 왔어요.\n\n레몬 파스타, 시칠리아식 생선 파스타, 리코타 피자, 말린 토마토와 애호박 샐러드, 그리고 아티초크 튀김을 주문했어요.\n\n정말 훌륭했어요!\n피자는 물론 파스타와 아티초크도 완벽했어요. 시칠리아식 생선 파스타는 정말 맛있었고, 피자는 특별했어요!...",
+          "author": "פנינה סירמה- שמוחה",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "מקום נחמד ולא יותר . קצת אסתטיקה של הקירות לא היתה מזיקה..בטון חשוף לתת כאילו מראה מתוחכם אך בפועל עזה בבסטה .. בכניסה בשביל למסעדה ישנם בלוני גז שקצת...",
+          "author": "emi bar",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Moon Sushi",
+      "cat": "일식",
+      "lat": 32.0756358,
+      "lng": 34.7720656,
+      "buzz": 67,
+      "area": "Bograshov St 58",
+      "price": "₪",
+      "priceRange": "₪50~₪300",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.moon-sushi.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=10395633192471704700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-629-1155",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "참치를 먹을수 있는 곳 ㅋ",
+          "author": "Brett Jeon",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "텔아비브 보그라쇼프 지점의 월트 마몬 스시에서 배달 주문을 했는데, 이 주문은 텔아비브의 유명 스시 레스토랑이 배달 서비스에서도 좋은 품질과 명성을 유지하는 방법을 보여주는 전형적인 예라고 생각합니다.\n우선 배달 시간이 거의 한 시간이나 걸렸다는 점은 아쉬웠지만, 결국...",
+          "author": "מעין סאסי",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "직접 픽업 주문을 했는데, 롤 4개 만드는데 한 시간 넘게 걸렸어요. 정말 어이가 없네요. 게다가 직원들 태도도 차갑고 불친절했고, 오래 기다리게 한 것에 대해 사과 한마디도 없었어요. 데리야끼 소스 대신 이상한 매운 소스를 줬고, 롤 하나는 재료가 빠져 있었어요.\n한...",
+          "author": "Anna Rivkin",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Café Noir",
+      "cat": "레스토랑",
+      "lat": 32.065574,
+      "lng": 34.775686199999996,
+      "buzz": 64,
+      "area": "Ahad Ha'Am St 43",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Seasonal, global menu offered in a high-end European-inspired restaurant with a ",
+      "summary": "Seasonal, global menu offered in a high-end European-inspired restaurant with a terrace.",
+      "websiteUri": "https://www.cafenoir.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=6143719753392556059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-566-3018",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "한 세 번째 온 것 같은데 서버 갭이 큰 곳. 피크타임엔 이용 시간 제한도 있음.\n\n한 세 번쯤 가본 것 같은데 이번에 갔을 땐 물도 안주고 감자튀김에 케찹도 안주고 불러도 못 본 척 기분이 좋지 않았음.\n\n그냥 배고파서 밥만 먹고 나왔는데 지난번에 갔을 땐 서비스가 ...",
+          "author": "Heeae Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "텔아비브 중심부에 위치한 유서 깊은 레스토랑 카페 누아르는 복고풍 분위기와 유럽풍 요리가 조화롭게 어우러진 곳입니다. 1930년대 파리의 우아함을 떠올리게 하는 고급스러운 가구와 세심하면서도 편안한 서비스가 특징입니다. 메뉴는 엄선된 재료와 절제된 플레이팅으로 완성도 ...",
+          "author": "Pierluigi DL",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "어제는 가족 생일 파티를 했어요. 마침 발렌타인데이 전날이기도 했죠. 저녁은 조금 순조롭지 못하게 시작됐어요. 특정 시간에 예약을 했는데도 자리가 날 때까지 식당 밖에서 30분 정도 기다려야 했거든요. 이런 상황은 분명히 더 잘 처리할 수 있었을 텐데 아쉬워요.\n하지만...",
+          "author": "שחר לוי",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Schnitt",
+      "cat": "바",
+      "lat": 32.070248299999996,
+      "lng": 34.784202799999996,
+      "buzz": 64,
+      "area": "HaArba'a St 12",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.schnitt.co.il/",
+      "googleMapsUri": "https://maps.google.com/?cid=113395051076830637&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-736-3070",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "전국 최고의 수제 맥주!\n오픈 이후로 꾸준히 방문하고 있고, 생일 파티도 여기서 했어요!\n제 친구들도 모두 이 곳을 알고 있죠. 강력 추천합니다!\n넓은 공간에 좋은 음악, 맛있는 음료, 그리고 치킨 샌드위치와 윙은 최고예요.",
+          "author": "Pola Gur",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "이곳은 실내와 야외 좌석이 모두 있습니다. 금요일에 갔는데 사람이 많아서 음식이 나오기까지 시간이 좀 걸렸어요. 나초, 풀드 비프, 윙에 맥주까지 시켰는데 정말 맛있었습니다. 가격도 적당했어요.",
+          "author": "Eyal Levy",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 귀엽고 편안한 분위기의 장소예요 (음악은 조금 크지만요). 직원분들도 친절해서 분위기가 훨씬 좋아요.\n정말 추천합니다! 밖에 있는 벤치도 좋은 아이디어인데, 가끔 너무 추울 때도 있어요 😅",
+          "author": "Ziv Lavee",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Men Tenten Ramen Bar",
+      "cat": "일식",
+      "lat": 32.0641624,
+      "lng": 34.7715381,
+      "buzz": 61,
+      "area": "Nahalat Binyamin St 57",
+      "price": "₪",
+      "priceRange": "₪100~₪150",
+      "rating": "4.2",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual restaurant serving sushi, ramen & shared plates, plus cocktails, bento & ",
+      "summary": "Casual restaurant serving sushi, ramen & shared plates, plus cocktails, bento & other Japanese fare.",
+      "websiteUri": "http://www.mentententlv.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15468222625741898348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 3-672-5318",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "한국인이라면 스탑하라는 리뷰를 봤지만 라멘이 먹고싶어서 도전하는 마음으로 방문했음.\n\n라멘을 그냥 먹을거면 스탑하는게 맞는데 한국에서 먹는 일식 라멘이랑 비슷하게 먹고싶다면 아래 레시피 추천.\n\n탄탄라멘을 주문하고 서빙된 라멘에 물 1~2컵을 붓고 테이블 위에 있는 고...",
+          "author": "Heeae Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "라면, 교자, 쯔께멘 거기에 기린 생맥주까지.. 대만족입니다!",
+          "author": "Brett Jeon",
+          "time": "6년 전"
+        },
+        {
+          "rating": 2,
+          "text": "일본라멘이라는데 그닥",
+          "author": "Dongkook Shin",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "GDB",
+      "cat": "아메리칸",
+      "lat": 32.0738098,
+      "lng": 34.7819443,
+      "buzz": 59,
+      "area": "Shlomo Ibn Gabirol St 22",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plentiful burgers served in a buzzing, trendy hangout that has industrial decor ",
+      "summary": "Plentiful burgers served in a buzzing, trendy hangout that has industrial decor & a terrace.",
+      "websiteUri": "https://www.facebook.com/gdburger-116169583120987/",
+      "googleMapsUri": "https://maps.google.com/?cid=863972128651380987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 50-336-6622",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "양도 많고, 버거 맛있어요!  시끄럽고, 정신이 없긴합니당 기본 20분 기다리도 길면 40분까지 걸려요. 텔아비브 여행오면 먹을만함.",
+          "author": "Ahry C",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "리뷰에 대한 답변을 미처 못 드린 게 아쉽네요.\n정말 맛이 없었어요!\n아주 달콤한 빵에 싸인 심플한 버거는 모든 맛을 덮어버리고, 한 입 베어 물면 맛이 전혀 느껴지지 않아요.\n감자튀김은 소금이 너무 많이 뿌려져 있어서 제가 먹어본 것 중 최악이었어요.\n\n직원분들은 정...",
+          "author": "AVI BARHAIM",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "이건 제가 살면서 먹어본 버거 중에 최악이고 맛도 없었어요. 버거 크기도 너무 작고, 패티는 퍽퍽하고, 체리 샐러드는 그냥 방울토마토랑 일반 토마토 몇 개만 올려놓은 거고, 드레싱은 종이상자에 부어 먹으라고 주더라고요. 도대체 어떻게 뿌려 먹으라는 건지 모르겠어요. 소...",
+          "author": "GILI GILI",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nabi Yuna",
+      "cat": "브런치",
+      "lat": 32.0719872,
+      "lng": 34.7690857,
+      "buzz": 58,
+      "area": "Yona HaNavi St 43",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.5",
+      "reviews": "619",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 619건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://menu.hopa.tech/BjeYver2vcK8LYw7DAaq",
+      "googleMapsUri": "https://maps.google.com/?cid=9189659758221230301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 54-450-7664",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:30",
+        "화요일: AM 7:00 ~ PM 11:30",
+        "수요일: AM 7:00 ~ PM 11:30",
+        "목요일: AM 7:00 ~ PM 11:30",
+        "금요일: AM 7:00 ~ PM 8:30",
+        "토요일: AM 7:30 ~ PM 11:30",
+        "일요일: AM 7:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 좋은 카페예요. 노트북으로 작업하는 사람들과 카푸치노를 즐기는 사람들도 많지만, 편하게 모여 보드게임을 하는 사람들도 많아요.\n\n서비스도 친절하고 분위기도 편안해요.\n\n밖에는 소파와 안락의자가 있어서 편하게 쉴 수 있어요.\n\n여러 번 방문했는데 앞으로도 계속 갈 ...",
+          "author": "Daniel Schaetzler",
+          "time": "4주 전"
+        },
+        {
+          "rating": 2,
+          "text": "여기는 셀프 서비스 카페인데, 계산할 때 팁을 얼마나 줄 건지 물어보더라고요?! 왜죠?!\n주문한 걸 가지러 갈 때는 쟁반도 없고 컵 손잡이도 없어서 뜨거운 커피에 데일 뻔했으니 왔다 갔다 해야 했어요.\n커피 맛은 괜찮았지만, 주문한 걸 가지러 갔을 때 받는 서비스는 형...",
+          "author": "talyal90",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있는 커피를 즐길 수 있는 예쁜 카페! 소파를 포함한 실내외 좌석이 넉넉합니다. 메뉴에는 따뜻한 음료와 차가운 음료, 샌드위치, 페이스트리, 케이크 등 다양한 메뉴가 있습니다. 특히 당근 케이크는 정말 맛있었고, 살라미 샌드위치도 꼭 드셔보세요! 꼭 한번 들러볼 만한...",
+          "author": "Ellie Selway",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "CafeXoho",
+      "cat": "카페",
+      "lat": 32.0809187,
+      "lng": 34.770255399999996,
+      "buzz": 55,
+      "area": "Ben Yehuda St 73",
+      "price": "₪",
+      "priceRange": "₪50~₪100",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quaint cafe with a covered patio for juices, coffee & heath-conscious fare, incl",
+      "summary": "Quaint cafe with a covered patio for juices, coffee & heath-conscious fare, including vegan options.",
+      "websiteUri": "http://www.cafexoho.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5783202797792964211&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+972 54-710-5855",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 4:00",
+        "화요일: AM 8:00 ~ PM 4:00",
+        "수요일: AM 8:00 ~ PM 4:00",
+        "목요일: AM 8:00 ~ PM 4:00",
+        "금요일: AM 8:00 ~ PM 3:00",
+        "토요일: 휴무일",
+        "일요일: AM 8:00 ~ PM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "생각보다 너무 별로였어요. 음식도 고만고만하고 음료라고 특히 맛나지않았음. 줄선것에 비해서 많이 평범했습니다. 서비스도 그냥저냥",
+          "author": "Eric Hong",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "벤 예후다 거리에서 제가 가장 좋아하는 곳이에요. 갈 때마다 따뜻한 포옹을 받는 기분이에요. 이곳 직원들은 진심으로 손님을 편안하게 맞아줘서 도착하는 순간부터 편안함을 느끼게 해줘요. 그래서 항상 예정보다 오래 머물게 되죠.\n음식 중에서는 아보카도를 추가한 연어 샌드위...",
+          "author": "ppn one",
+          "time": "1주 전"
+        },
+        {
+          "rating": 1,
+          "text": "최근 리뷰들을 읽어보시면 공통적인 패턴을 발견하실 수 있을 겁니다. 무례한 웨이터, 형편없는 서비스, 그리고 모든 사람을 힘들게 하는 듯한 매니저에 대한 리뷰가 대부분이지만, 좋은 리뷰는 몇 개에 불과합니다. 저희도 그런 경험을 했습니다.\n\n업데이트: 서비스는 정말 형...",
+          "author": "Riley Krull",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ILS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Migdalor Cafe",
+      "cat": "카페",
+      "lat": 32.1035464,
+      "lng": 34.777038499999996,
+      "buzz": 47,
+      "area": "Rekhav'am Ze'evi Gandi St 1",
+      "price": "₪",
+      "priceRange": "₪1~₪50",
+      "rating": "4.1",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://orders.beecommcloud.com/#/sites/p-0/6180e0ba01514eecb921da90",
+      "googleMapsUri": "https://maps.google.com/?cid=390761999320808817&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 8:30",
+        "화요일: AM 7:00 ~ PM 8:30",
+        "수요일: AM 7:00 ~ PM 8:30",
+        "목요일: AM 7:00 ~ PM 8:30",
+        "금요일: AM 7:00 ~ PM 8:30",
+        "토요일: AM 7:00 ~ PM 8:30",
+        "일요일: AM 7:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "이 카페의 장점은 해변가에 위치해 멋진 전망과 시원한 바닷바람을 즐길 수 있다는 점입니다.\n하지만 음식 종류는 제한적이고 가격은 비쌉니다.\n참치 샌드위치를 ​​주문했는데, 가격에 비해 양이 너무 적었습니다.\n앱으로 커피를 주문했는데, 커피가 준비되었다는 알림을 받지 못...",
+          "author": "Yevgeny Tsirulsky",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "토요일 오전 11시 30분, 바다 앞에서 커피와 페이스트리를 마실 수 있다는 순진한 마음으로 마그달로르에 도착했습니다. 하지만 사실 제가 경험한 것은 마치 러시아워의 중앙역을 연상시키는 경험이었습니다. 다만 맛있는 커피 향과 멋진 경치만 있었을 뿐이죠.\n붐비고 시끄러웠...",
+          "author": "Roni Tropper",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "제가 거기 있었어요. 비트루트 치즈 샌드위치를 ​​47셰켈에 주문하고 작은 커피 두 잔을 시켰어요. 그리고 알코올 강화 커피를 118셰켈에 추가했죠. 계산대에 가서 직원에게 물어보니 \"뭘 원하세요?\"라고 되물었어요. \"샌드위치랑 커피 강화 커피인데요.\"라고 대답했죠. ...",
+          "author": "סיון קסטרו",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ILS",
+      "priceLevel": 2
+    }
+  ]
+}

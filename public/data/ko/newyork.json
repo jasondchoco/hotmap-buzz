@@ -1,0 +1,2059 @@
+{
+  "id": "newyork",
+  "name": "New York",
+  "nameKo": "뉴욕",
+  "lat": 40.7128,
+  "lng": -74.006,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:18.146Z",
+  "brief": [
+    "<strong>Grand Central Terminal</strong>이(가) 뉴욕에서 Buzz 93으로 가장 뜨겁습니다. <strong>원 월드 전망대</strong> (Buzz 90)과 <strong>LOS TACOS No.1</strong> (Buzz 87)이 뒤를 잇고 있습니다.",
+    "뉴욕의 핫존: 89 E 42nd St, 117 West St, 229 W 43rd St 일대. Buzz 80 이상 <strong>7곳</strong>.",
+    "뉴욕 인기 카테고리: <strong>바</strong> (6곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Grand Central Terminal",
+      "cat": "바",
+      "lat": 40.752714,
+      "lng": -73.97722689999999,
+      "buzz": 93,
+      "area": "89 E 42nd St",
+      "price": "$",
+      "priceRange": "$1~$30",
+      "rating": "4.8",
+      "reviews": "31.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 31.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 31.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.grandcentralterminal.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14821948101822627237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-340-2583",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 5:15 ~ AM 2:00",
+        "화요일: AM 5:15 ~ AM 2:00",
+        "수요일: AM 5:15 ~ AM 2:00",
+        "목요일: AM 5:15 ~ AM 2:00",
+        "금요일: AM 5:15 ~ AM 2:00",
+        "토요일: AM 5:15 ~ AM 2:00",
+        "일요일: AM 5:15 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "실내는 궁에 가까울 정도로 넓고\n화려하다.\n텅스텐 조명이 아늑하고 따뜻한\n분위기를 더해준다.\n많은 방문객들이 기념촬영에 열중~\n한겨울 혹한 피난처와 관광지 역할\n모두 충족시킨다.\n뉴욕에 꼭 봐야할 버킷리스트로\n강력 추천한다!!!",
+          "author": "김선평",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "\"Grand Central Terminal never ceases to amaze me. I chose to stay nearby for easy airport access this time, and it was the best decision.\nBeyond the s...",
+          "author": "Phoebe",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "마치 영화의 한 장면처럼 웅장하고 아름다운 곳.\n지하에 간단한 푸드코트까지 있고 좋네요\n좋네요.",
+          "author": "H K",
+          "time": "1달 전"
+        }
+      ],
+      "cuisine": "seafood",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "원 월드 전망대",
+      "cat": "카페",
+      "lat": 40.713006199999995,
+      "lng": -74.013173,
+      "buzz": 90,
+      "area": "117 West St",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "25.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 25.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 25.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "원 월드 트레이드 센터의 100~102층에 위치한 전망대로 전시장과 레스토랑이 있습니다.",
+      "summary": "원 월드 트레이드 센터의 100~102층에 위치한 전망대로 전시장과 레스토랑이 있습니다.",
+      "websiteUri": "https://www.oneworldobservatory.com/?utm_source=googlebusiness&utm_medium=organic&utm_campaign=places",
+      "googleMapsUri": "https://maps.google.com/?cid=10368221563270370132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-602-4000",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "멀리서 보는것도 아름답습니다.\n올라오시면 더 많은걸 보고 느끼고 감동합니다.\n경이로운 감동을 선사합니다.\n준비한 모든분들께 감사드립니다.\n올라 오시면 위에서 아래를 보는 즐거움\n신은 존재한다..",
+          "author": "황재만",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "🏙 원 월드 트레이드 센터(One World Observatory) 방문 후기\n\n📍위치: 117 West St, New York, NY\n\n🕓 방문 시기: 맑은 아침, 맨해튼이 눈부시게 빛나던 날\n\n⸻\n\n🌆 “세상을 내려다보는 듯한 평화”\n\n엘리베이터 문이 열리자...",
+          "author": "Namaste",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "9.11 테러로 폐허가 된 그라운드 제로에서 다시 세워진 1 WTC건물에 위치한 전망대. 100층부터 102층까지를 전망대로 사용하고 있다. 이 건물의 93층 바로 다음이 100층인데, 9.11테러 때 충돌당한 94~99층은 추모의 의미로 제외를 시켜 그런 것.\n전망대...",
+          "author": "HEE LEE",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "LOS TACOS No.1",
+      "cat": "멕시칸",
+      "lat": 40.757321399999995,
+      "lng": -73.98765399999999,
+      "buzz": 87,
+      "area": "229 W 43rd St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.8",
+      "reviews": "15.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 15.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Small pit stop with standing tables serving authentic Mexican street food.",
+      "summary": "Small pit stop with standing tables serving authentic Mexican street food.",
+      "websiteUri": "http://www.lostacos1.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5618924015427954654&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "[뉴욕 타임스퀘어 최고의 타코 맛집! 해리포터 연극 전 필수 코스]\n\n뉴욕 여행 중 가장 기억에 남는 타코집입니다. 타임스퀘어 근처라 접근성이 좋고, 특히 '해리포터와 저주받은 아이' 극장 바로 맞은편이라 공연 전후로 들르기 완벽합니다.\n\n👍 추천 메뉴 & 팁:\n\nA...",
+          "author": "유선민",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "🌵 베지테리언을 위한 옵션, 비건도 즐길 수 있는 구운 선인장 타코 Nopal 먹으러 왔어요. 부드러운 옥수수 토르티야 위에 잘게 썬 구운 선인장과 양파, 고수, 아보카도 등이 올라가있어는데 선인장의 식감이 생각보다괜찮았는어요. 씹을수록 수분감이 느껴지면서 담백하고 ...",
+          "author": "Tae Tae",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "하나 시키면 진짜 딱 한개만 나와요\n고기양도 많아서 적게 먹는 여자분은 하나만 드셔도 될 것 같고\n보통은 2개 시키시는 것 같아요\n전 다른 디저트류도 먹으려고 하나만 시켰어요\n병음료는 옆에 얼음에 싸여있어서 하나 빼서 주문할 때 주면 따주십니다\n주문하고 종이 받아서 옆...",
+          "author": "JK J",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "mexican",
+      "phone": "+1 212-574-4696",
+      "currency": "USD"
+    },
+    {
+      "name": "캇치스 델리커테슨",
+      "cat": "아메리칸",
+      "lat": 40.722232999999996,
+      "lng": -73.98742899999999,
+      "buzz": 86,
+      "area": "205 E Houston St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "51.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 51.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 51.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1888년에 문을 연 캐주얼한 델리로 극장에 온 듯한 분위기에서 독특한 서비스와 대형 샌드위치를 즐길 수 있습니다.",
+      "summary": "1888년에 문을 연 캐주얼한 델리로 극장에 온 듯한 분위기에서 독특한 서비스와 대형 샌드위치를 즐길 수 있습니다.",
+      "websiteUri": "https://katzsdelicatessen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3545819340560108778&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-254-2246",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:30",
+        "토요일: 24시간 영업",
+        "일요일: AM 12:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번 10박 여행중 탑 3가 있음. 그중 하나임.. 샌드위치 하나시켜서 둘이 노나먹었고 치킨누들숲 하나 시켰는데 하나도 안퍽퍽하고 넘나리 부드럽고 살살녹았다... 만.. 대기줄 김. 밖에서 한 20분 + 들어와서 20분 기다린듯...지만 또 먹고싶다.\n\n(내부 인원수 ...",
+          "author": "Cassie Im",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "since1888.\n\n호밀빵에 파스트라미, 머스타드 넣은 샌드위치로 주문. 소 양지머리를 염지하고 훈연한 파스트라미는 깊은 훈연 향과 후추 맛이 강력하다. 짭조름하면서 부드럽고 촉촉한 고기를 전문 커터가 즉석에서 썰어줌. 두툼하게 넣은 고기가 압도적인 맛. 느끼할 때쯤...",
+          "author": "Traveller Jun",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "뉴욕 고유의 미식경험에서 여길 빼놓으면 섭할듯. 전통 코셔식 파스트라미와 피클을 먹을 수 있음. 웨이팅도 금방 빠지니 기다려봄직. 주문시 맛뵈기 고기 한 점 주는 서비스가 좋았음. 음료 등 주문은 별도 줄에서. 계산은 퇴장시 진행하는 방식",
+          "author": "GWT Lee",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "deli",
+      "reservation": "yes",
+      "payment_cards": "yes",
+      "payment_cash": "yes",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pier 17",
+      "cat": "레스토랑",
+      "lat": 40.705573,
+      "lng": -74.00145669999999,
+      "buzz": 84,
+      "area": "89 South St",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 12.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Pier venue featuring shows, bars and eateries.",
+      "summary": "Pier venue featuring shows, bars and eateries.",
+      "websiteUri": "https://rooftopatpier17.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5938628829933681355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-732-8257",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "자유의여싱상 크루즈 타는 곳인데 다운타운 크루즈로 50분간 이용했습니다\n자유의 여신상 보기 좋았는데, 겨울이라 바람이 엄청나게 불어서 바깥에서 구경하기엔 체력적으로 많이 힘들었습니다..\n그래도 날씨가 좋아서 잘 구경했습니다😊",
+          "author": "오수연",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "자유의 여신상 보러가는 크루즈 노선은 여기가 제일 좋은 것 같아요 브루클린 브릿지도 잘 볼 수 있고. 시간도 적당하고.. 더 길면 지루할 것 같음. 강에서 보는 맨해튼 빌딩들도 너무 멋졌어요. instargram: @sixtyjung",
+          "author": "Summer Winter",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "뉴욕에서 가장 먼저 만들어진 브루클린 브릿지.\n길이가 1.8km에 달하며 뉴욕을 대표하는 다리로\n맨해튼과 브루클린을 연결하는 다리입니다.\nPier 17(뉴욕 17번 부두)에서의 조망이 좋은 곳.\n여행을 오신다면 여기서 추억을 남기세요.",
+          "author": "박경호",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Joe's Pizza Broadway",
+      "cat": "피자",
+      "lat": 40.754679499999995,
+      "lng": -73.9870291,
+      "buzz": 84,
+      "area": "1435 Broadway",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "24.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 24.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 24.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 카운터 서비스 피자 가게의 지점으로 현대적인 공간에서 뉴욕 스타일 조각 피자와 파이를 맛볼 수 있습니다.",
+      "summary": "오랜 역사의 카운터 서비스 피자 가게의 지점으로 현대적인 공간에서 뉴욕 스타일 조각 피자와 파이를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.joespizzanyc.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4280570365733019477&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 646-559-4878",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 3:00",
+        "화요일: AM 10:00 ~ AM 3:00",
+        "수요일: AM 10:00 ~ AM 3:00",
+        "목요일: AM 10:00 ~ AM 4:00",
+        "금요일: AM 10:00 ~ AM 5:00",
+        "토요일: AM 10:00 ~ AM 5:00",
+        "일요일: AM 10:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "뉴욕 3대피자집 중 하나로 영화 스파아더맨에 나온 집으로 유명해 웨이팅이 엄청난 곳이지만 기다려서 먹어봤어요\n치즈피자랑 카프레제 먹어봤는데 둘다 넘 맛있어요ㅠㅠ\n얇은 도우에 오븐에 한번더 구워주셔서 바삭함이 있었고 치즈도 짜지 않아서 좋았고 카프레제는 신선한 느낌이 있...",
+          "author": "오수연",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "40분 기다려서 먹을민한 가치가 있는 피자!\n겉보기는 코스트코 피자 같은데, 한 입 배어물면 생각이 180도 달라짐!\n크리스피한 도우에 토마토 감칠맛이 완벽한 페어링으로 미국에서 먹은 100판 넘는 피자 중에 1등!!",
+          "author": "Taehoon Kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "카를로스 사인츠 닮은 메르세데스 팬 캐셔가 아주아주 친절합니다. 맛은 환상적이였습니다. 새벽에 방문하면 기다리는 거 없이 먹을 수 있습니다!",
+          "author": "li ev",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "pizza",
+      "wheelchair": "yes",
+      "smoking": "no",
+      "payment_cards": "yes",
+      "payment_cash": "yes",
+      "currency": "USD"
+    },
+    {
+      "name": "Carmine's - Time Square",
+      "cat": "이탈리안",
+      "lat": 40.757498,
+      "lng": -73.986654,
+      "buzz": 81,
+      "area": "200 W 44th St",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 18.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 18.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed, family-friendly restaurant serving a menu of homestyle Southern Italian",
+      "summary": "Relaxed, family-friendly restaurant serving a menu of homestyle Southern Italian meals.",
+      "websiteUri": "https://carminesnyc.com/locations/times-square",
+      "googleMapsUri": "https://maps.google.com/?cid=1155783591561813087&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-221-3800",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "식당 분위기가 활기차고 흥겨워요! 가족 혹은 친구들이랑 모임하기 너무 좋을 것 같아요:) 특히, 우리테이블을 담당해준 darwin씨의 친절한 응대와 서비스 덕분에 뉴욕여행 첫날을 정말 기분좋게 마무리했어요🥰  훌륭한 메뉴추천 덕분에 정말 맛있는 저녁을 즐겼고, 중간중...",
+          "author": "뭉태TV",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 많은 양의 음식으로 유명한  패밀리레스토랑.\n에피타이저 하나와 메인요리 하나면 성인 4인이 충분히 먹을 수 있는 장소.\n맛은 뉴욕에 와서 제일 맛있는 스테이크와 스파게티를 맛봄.\n직원들이 매우 친절하고 계속적으로 관심을 가져주어 좋았다",
+          "author": "정Krug",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "분위기는 좋고 음식의 양이 매우 많습니다. 근데 그게 전부 입니다. 음식의 퀄리티가 매우 별로 입니다. 미트볼에서는 이물질이 씹혔습니다.\n\n웨이터는 나이스한 태도로 응대하지만 음식 먹는 중간에 계속 말을 걸고 질문을 합니다. 배가 부르다는 말을 듣자마자 음식을 치워도 ...",
+          "author": "Takara Inc.",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "italian",
+      "reservation": "recommended",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Grande Boucherie",
+      "cat": "프렌치",
+      "lat": 40.7626274,
+      "lng": -73.98084109999999,
+      "buzz": 79,
+      "area": "145 W 53rd St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.6",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 9.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "아르누보 양식의 넓은 공간에 난방이 되는 우아한 중앙 홀을 갖추고 있는 세련된 프렌치 레스토랑입니다.",
+      "summary": "아르누보 양식의 넓은 공간에 난방이 되는 우아한 중앙 홀을 갖추고 있는 세련된 프렌치 레스토랑입니다.",
+      "websiteUri": "https://www.boucherieus.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3122996375818853997&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-510-7714",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dorji가 내 테이블을 담당해줬는데 그는 매우 친절하고 전문적인 직원이다.\n메뉴는 모두 맛있었으며 전반적인 분위기와 서비스에 매우 만족한다.(특히 달팽이와 바게트빵이 매우 맛있다.-꼭 추천)\n달팽이 요리 소스에 바게트를 찍어먹으면 천국이나 다름없다.\n다음에 재방문을 ...",
+          "author": "babe hi",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진 레스토랑입니다. NY STRIP(WITH BONE)와 와규 브루스게타 그리고 레드와인을 주문했는데 다 훌륭한 음식이였습니다. 인테리어도 너무 좋았구요, 특히  DRAGANA씨의 훌륭한 서비스덕분에 좋은시간 보낼 수 있었습니다.",
+          "author": "이혜리",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "영어가 짧아 의사소통하며 약간의 실수가 있었습니다. 다른 식당에선 스틸워터와 스파클링 워터가 기본으로 제공되어 똑같이 주문했더니 에비앙 탄산수를 가져다 줘서 물리고 '레귤러' 워터를 받았습니다.\n아무튼 음식을 주문했고 식사중 '돌'로 추정되는게 나왔습니다. 돌 씹을때 ...",
+          "author": "minwoo gu",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french",
+      "reservation": "yes",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ellen's Stardust Diner",
+      "cat": "아메리칸",
+      "lat": 40.7618723,
+      "lng": -73.98343559999999,
+      "buzz": 79,
+      "area": "1650 Broadway",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "23.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 23.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "50년대를 테마로 한 다층 음식점으로 웨이터가 노래하는 것을 들으며 다양한 미국 전통 요리를 맛볼 수 있습니다.",
+      "summary": "50년대를 테마로 한 다층 음식점으로 웨이터가 노래하는 것을 들으며 다양한 미국 전통 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.ellensstardustdiner.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2198151489620267995&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-956-5151",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "생각보단 기대에 미치지 못 했음.(프로페셔널한 공연으로 너무 큰 기대감을 가지고 있었던 것 같음) 그러나 신선하고 색다른 분위기에서 즐기는 경험은 새로웠음. 일이 힘들어서 그런지 노래하는 서버들의 모습이 형식적으로 느껴졌고, 음식 맛도 가격도 합리적이지는 못 했음. 그...",
+          "author": "김성일",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국에서 뉴욕에 오는 순간부터 이곳을 기대했습니다.\n줄이 길었지만 두명이라 앞사람들보다 먼저 들어갔고 운이 좋게 2층 바 자리에 앉았습니다\n공연은 거의 계속 이어지는데 모든 공연이 좋았습니다 한국인인 저도 아는 노래가 많았습니다\n음식도 평균 이상이고 미국 다이너의 느낌...",
+          "author": "후와박",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인에게 이미 너무 유명한 곳입니다!\n뮤지컬펍이라는 특성 만으로도 한 번 가볼만한 곳입니다.\n음식은 평범합니다! 바베큐치킨? 이었던 것 같은데 그냥저냥 먹을만 합니다.\n알바분들이 돌아가면서 노래하는데 다들 유쾌하고 재밌습니다!",
+          "author": "Daeyoung Hyun",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "american",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Riu Plaza Manhattan Times Square",
+      "cat": "바",
+      "lat": 40.7589022,
+      "lng": -73.9836073,
+      "buzz": 78,
+      "area": "145 W 47th St",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "헬스장, 극장 스타일의 식사 공간, 조식, 제한된 주차 공간을 이용할 수 있는 세련된 호텔입니다.",
+      "summary": "헬스장, 극장 스타일의 식사 공간, 조식, 제한된 주차 공간을 이용할 수 있는 세련된 호텔입니다.",
+      "websiteUri": "https://www.riu.com/en/hotel/united-states/new-york/hotel-riu-plaza-manhattan-times-square?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=ZMH",
+      "googleMapsUri": "https://maps.google.com/?cid=510024492934087713&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-706-3170",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "🏨 리우 플라자 호텔 맨해튼 이용 후기 (RIU Plaza Manhattan Hotel)\n\n✅ 장점\n\n1. 최고의 위치 – 타임스퀘어 바로 옆\n\n호텔 위치는 단연 최고입니다. 타임스퀘어와 불과 몇 걸음 거리라서, 브로드웨이 공연 관람, 쇼핑, 맛집 탐방, 지하철 이용...",
+          "author": "Namaste",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치가 타임스퀘어랑 가깝다보니 가볍게 돌아다니기 좋아요\n다만 복도 방음이 잘 안되고 샤워기 수압이 좀 약해요\n그래도 바깥방음은 잘되어서 밤에 잘 잤습니다\n1층에 있는 식당 가격도 합리적이고 모두 친절했어요",
+          "author": "Jenny J",
+          "time": "8달 전"
+        },
+        {
+          "rating": 1,
+          "text": "비용은 고급 호텔 비용이지만 침구류는 담요입니다. 호텔에서 기본적으로 제공되는 커피포트나 얼음등도 없어요. 침실내엔 먼지도 많아요. 이 비용으로 다시 이용하고 싶진 않은 호텔입니다.",
+          "author": "Su Young Jung",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "피터 루거 스테이크 하우스",
+      "cat": "스테이크",
+      "lat": 40.709877399999996,
+      "lng": -73.9625052,
+      "buzz": 77,
+      "area": "178 Broadway",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "15.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 15.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "현금 결제만 가능한 독일 비어홀 분위기의 유명한 스테이크하우스로 오래된 웨이터가 숙성시킨 소고기를 서빙합니다.",
+      "summary": "현금 결제만 가능한 독일 비어홀 분위기의 유명한 스테이크하우스로 오래된 웨이터가 숙성시킨 소고기를 서빙합니다.",
+      "websiteUri": "https://peterluger.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5087410620311667698&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 718-387-7400",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ PM 9:30",
+        "화요일: AM 11:45 ~ PM 9:30",
+        "수요일: AM 11:45 ~ PM 9:30",
+        "목요일: AM 11:45 ~ PM 9:30",
+        "금요일: AM 11:45 ~ PM 9:30",
+        "토요일: AM 11:45 ~ PM 9:30",
+        "일요일: AM 11:45 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "너무 유명한 그리고 한국인들에게 유명한 스테이크 요리 식당입니다. RESY 어플로 예약을 했고, 시간에 맞춰 입장과 안내를 도와줬습니다. 2인이라 스테이크 2인분과 샐러드, 익힌 시금치를 사이드로 주문했습니다. 샐러드의 신선함과 치즈가 너무 훌륭했습니다. 스테이크는 등...",
+          "author": "Hyunkyu Choi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "since1887.\n\n하우스 포터 스테이크와 크림스피니치 주문. 스테이크는 잘 숙성된 드라이 에이징에서 나오는 꼬릿하면서도 깊고 진한 풍미가 있음. 뜨거운 접시에 담긴 스테이크 위에 녹아 있는 육즙과 버터가 킥! 뜨거운 버터가 고기의 감칠맛을 더 하면서, 더욱 촉촉하고...",
+          "author": "Traveller Jun",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "2025.11.24 PM 1:15분 점심 예약으로 갔는데 30분정도 일찍 도착해서 물어나 보고자 들어깄다 바로 앉을 수 있었습니다. 아마도 평일이라 가능하지 않았나..^^ 자리도 좋은 곳에 안내받고 서버분도 자주와서 체크해 주고 불편함은 없었습니다.\n뉴욕 스테이크 울프...",
+          "author": "최인영",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "steak_house",
+      "wheelchair": "yes",
+      "reservation": "recommended",
+      "payment_cash": "only",
+      "currency": "USD",
+      "priceLevel": 4
+    },
+    {
+      "name": "John's of Bleecker Street",
+      "cat": "피자",
+      "lat": 40.7316187,
+      "lng": -74.00344679999999,
+      "buzz": 76,
+      "area": "278 Bleecker St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 8.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1929년경 개업한 피자 가게로 얇고 바삭한 크러스트가 특징인 파이 형태의 피자를 판 단위로만 판매합니다.",
+      "summary": "1929년경 개업한 피자 가게로 얇고 바삭한 크러스트가 특징인 파이 형태의 피자를 판 단위로만 판매합니다.",
+      "websiteUri": "http://johnsofbleecker.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4740722753943719540&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-243-1680",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 10:00",
+        "화요일: AM 11:30 ~ PM 10:00",
+        "수요일: AM 11:30 ~ PM 10:00",
+        "목요일: AM 11:30 ~ PM 10:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "since1929.\n\n뉴욕 스타일 피자의 고전적인 맛을 유지하는 곳. 페퍼로니에 바질 추가해서 주문. 피자 엣지는 탄 듯하게 그을렸는데, 이것이 석탄 오븐에서 나오는 시그니처 불 맛과 스모키한 향의 비법이라고. 도우는 얇지만 축 처지지 않고, 바삭함과 쫄깃함이 있음. ...",
+          "author": "Traveller Jun",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미트볼은 그저그랬고, 피자는 반반으로 했는데, 무조건 오리지널로 시키세요! 토핑을 올리니 어디서나 먹을 수 있는 흔한맛의 피자가 되었습니다. 오리지널은 정말정말 맛있습니다!! 담백하고 느끼하지 않고 도우가 엄청 바삭하고ㅠㅠ 또 먹고싶고 생각나는 맛이에용",
+          "author": "코코",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무너무 맛있었어요\n토핑선택을 어떻게 해야할지 몰랐으나 직원분이 본인은 페퍼로니에 바질만 넣는다며...\n맛있었어요",
+          "author": "달빛",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "230 Fifth Rooftop Bar",
+      "cat": "바",
+      "lat": 40.7441081,
+      "lng": -73.9888201,
+      "buzz": 76,
+      "area": "1150 Broadway",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "24.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 24.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 펜트하우스 바 겸 라운지로 루프톱 정원과 라이브 음악 공연장이 있으며 세계 각국의 음식과 브런치를 제공합니다.",
+      "summary": "세련된 펜트하우스 바 겸 라운지로 루프톱 정원과 라이브 음악 공연장이 있으며 세계 각국의 음식과 브런치를 제공합니다.",
+      "websiteUri": "http://www.230-fifth.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4235485169198813141&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-725-4300",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 2:00 ~ AM 2:00",
+        "화요일: PM 2:00 ~ AM 2:00",
+        "수요일: PM 2:00 ~ AM 2:00",
+        "목요일: PM 2:00 ~ AM 2:00",
+        "금요일: PM 2:00 ~ AM 3:00",
+        "토요일: PM 1:00 ~ AM 4:00",
+        "일요일: PM 1:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "입장료 15불 내고 들어가는 루프탑바 현지인들을 여길 classic이라고 하더라 관광객들이 많이 가는 듯하다 야외에서 엠파이어 스테이트가 바로 보여서 사진 찍기 좋은데 엄청 시끄럽다 춤추고 술먹는 분위기임 음식도 퀄이 막 좋진 않은데 밤에 시끄러운 데서 술 먹고 싶다 ...",
+          "author": "레드레몬",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "🤩 뉴욕 뷰맛집 끝판왕, 230 Fifth Rooftop Bar! 엠파이어스테이트 빌딩 뷰는 거저 얻어 가세요! ✨🍺",
+          "author": "Tae Tae",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글 길찾기만 보지 말고 건물 위치보고 오세요\n목테일은 맛없었지만 저렴한 식사 음료 가격에 야경보기 정말 좋았어요 추천합니다\n보고 별로면 구경만 하고 가도 되는 분위기에요",
+          "author": "Eva Jang",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "UNIQLO 5th Avenue",
+      "cat": "카페",
+      "lat": 40.7604228,
+      "lng": -73.9760834,
+      "buzz": 75,
+      "area": "660 5th Ave",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Clothing retailer producing a collection of casualwear & accessories for men & w",
+      "summary": "Clothing retailer producing a collection of casualwear & accessories for men & women.",
+      "websiteUri": "https://www.uniqlo.com/us/en/",
+      "googleMapsUri": "https://maps.google.com/?cid=6182067377655413673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 855-486-4756",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:00",
+        "화요일: AM 11:00 ~ PM 8:00",
+        "수요일: AM 11:00 ~ PM 8:00",
+        "목요일: AM 11:00 ~ PM 8:00",
+        "금요일: AM 11:00 ~ PM 8:00",
+        "토요일: AM 11:00 ~ PM 8:00",
+        "일요일: AM 11:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국에서도 일본에서도 품절이어서 못산 제품을 여기서 살수있었어요!\n대신 환율땜에 조금 비싼건 어쩔 수 없음",
+          "author": "JS HAN",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "디스플레이가 좋아서 같은 옷도 더 멋지게 보인다.",
+          "author": "Jenny Lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "UT 매장에서 원하는 디자인을 선택하고 그 자리에서 바로 유나클로 민자티에 프린팅해서 티셔츠 제작해줌. 5분 정도 소요 되서 정말 빠르게 원하는 티셔츠 구매 가능",
+          "author": "Roy C",
+          "time": "2년 전"
+        }
+      ],
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eataly - Flatiron",
+      "cat": "카페",
+      "lat": 40.742045,
+      "lng": -73.9900845,
+      "buzz": 74,
+      "area": "200 5th Ave",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "10.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 10.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명한 이탈리아 마켓의 지점으로 카운터형 식당과 레스토랑이 있으며 요리 시연을 선보입니다.",
+      "summary": "유명한 이탈리아 마켓의 지점으로 카운터형 식당과 레스토랑이 있으며 요리 시연을 선보입니다.",
+      "websiteUri": "https://www.eataly.com/us_en/stores/nyc-flatiron",
+      "googleMapsUri": "https://maps.google.com/?cid=11379484203744188786&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-229-2560",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "지난 6월 방문한뒤에 파스타맛이 생각나서 9월에 또다시 찾아왔습니다. 한국에서 14시간 비행을 해서 뉴욕에 다시 오게 됐고 이번에는 아내와 딸이 함께 맛있는 시간을 보냈습니다. 날씨가 좋아서 야외에서 먹는 맛이 더 좋고 완벽했어요.",
+          "author": "이인수",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "볼것 많은 이태리 식료품 가게\n타르트도 맛이 좋았지만 가장 기억에 남는 것은 하몽과 치즈가 정말 신선하고 퀄리티가 좋았던 것.\n\n집 근처에 이런 가게가 있었다면 정말 자주 사먹었을 것 같다",
+          "author": "Root Lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "사람이 많아 복잡하지만 (강아지도 데리고 오네요) 식료품, 식기도구, 초콜렛 특히 Christmas 라 panettone 종류가 많았어요\n다음에 식구들과 같이 식사해도 좋을것같아요\nRestaurant도 있고 서서 먹거나 간단한 의자에 앉아 먹을수 있어요",
+          "author": "YUNA CHUNG",
+          "time": "2년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "italian",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "internet_access": "wlan",
+      "reservation": "yes",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bubby's",
+      "cat": "아메리칸",
+      "lat": 40.719819,
+      "lng": -74.0083829,
+      "buzz": 71,
+      "area": "120 Hudson St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 8.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "지역에서 생산한 식재료를 주로 사용한 미국 가정식 요리를 선보이는 인기 식당으로 주말에는 브런치를 맛볼 수 있습니다.",
+      "summary": "지역에서 생산한 식재료를 주로 사용한 미국 가정식 요리를 선보이는 인기 식당으로 주말에는 브런치를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.bubbys.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5611732157661087317&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-219-0666",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2명이서 grits와 spicy chicken sandwich 배달해서 먹음\ngrits는 기본에 충실한 맛이었고 spicy chicken sandwich는 바삭하게 치킨이 촉촉한 bun과 아삭한 야채 사이에 잘 씹혀서 조화를 이루었음\n직접 방문해서도 먹어보고 싶은 맛",
+          "author": "김은지",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "오픈시간 예약하고 방문했는데 조금 일찍가서 보니 오픈전부터 줄서고 있음\n앞사람들은 창가 분위기 좋은자리로 안내 해주다가 갑자기 나는 안쪽 구석탱이로 데리고 가려해서 나도 창가쪽으로 요청함.\n이때 살짝 기분 나빴음.\n3가지 토핑을 즐길수 있다는 팬케익을 주문했는데\n양이 ...",
+          "author": "Jass",
+          "time": "10달 전"
+        },
+        {
+          "rating": 3,
+          "text": "너무 시끄러워서 대화하는데 목이 다 나가네요..\n시그니처라고해서 팬케이크 시켜봤는데 생각보다 너무 퍽퍽했어요… 양은 진짜 많아요..\n터키 샌드위치가 진짜 맛있어요.. 꼭 드셔보세용~~",
+          "author": "Minju Choo",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": "yes",
+      "internet_access": "wlan",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Time Out Market New York",
+      "cat": "바",
+      "lat": 40.7034205,
+      "lng": -73.9921457,
+      "buzz": 71,
+      "area": "55 Water St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "강변에 자리한 복층 구조의 푸드 코트에서 엄선된 현지 음식 및 음료를 맛보고 문화 행사를 즐길 수 있습니다.",
+      "summary": "강변에 자리한 복층 구조의 푸드 코트에서 엄선된 현지 음식 및 음료를 맛보고 문화 행사를 즐길 수 있습니다.",
+      "websiteUri": "https://www.timeoutmarket.com/newyork/",
+      "googleMapsUri": "https://maps.google.com/?cid=15282526839072256612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 917-810-4855",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "이스트강변에 위치한 아주 평범한 푸드마켓이다.\n브루클린다리를 도보로 건너\n다리밑 강변 파크 지나면\n만날 수 있다.\n세계 어딜가나 만나는\n각국 음식을 맛볼 수 실내 푸드 스트리트~~\n특별함 없으니 큰 기대는 금물!",
+          "author": "김선평",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "타임아웃 마켓은 따뜻하며 푸드코트가 다양하고 화장실도 깔끔하게 관리됨.\n5층 옥상 전망대는 무료로 올라갈 수 있고 경치 버기 좋은 곳.",
+          "author": "H K",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "푸드코트 느낌이에요\n전 에싸베이글, 친구는 햄버거 주문했습니다\n갑자기 비가 오는 바람에 사람들이 많이 모여 앉을 곳이 부족했는데 일찍 문 닫은 곳 식당 앞에 자리 잡고 먹을 수 있었습니다!\n다 먹고 나갈 준비하고 있었는데 타임아웃마켓 직원분께서 저희 먹은 거 정리해 주...",
+          "author": "지우",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Liberty Bagels Midtown",
+      "cat": "카페",
+      "lat": 40.7524936,
+      "lng": -73.99252969999999,
+      "buzz": 69,
+      "area": "260 W 35th St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "크림치즈나 계란, 점심 샌드위치용 고기를 곁들인 수제 베이글을 판매하는 간소한 카운터 주문 식당입니다.",
+      "summary": "크림치즈나 계란, 점심 샌드위치용 고기를 곁들인 수제 베이글을 판매하는 간소한 카운터 주문 식당입니다.",
+      "websiteUri": "https://libertybagels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12150708574836797168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-279-1124",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 5:00",
+        "화요일: AM 6:00 ~ PM 5:00",
+        "수요일: AM 6:00 ~ PM 5:00",
+        "목요일: AM 6:00 ~ PM 5:00",
+        "금요일: AM 6:00 ~ PM 5:00",
+        "토요일: AM 7:00 ~ PM 5:00",
+        "일요일: AM 7:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "베이글 싫어해도 한번정도 트라이~!\n기본적으로 20-30분 정도 기다려야 할 정도로 인기많고 사람이 많아요\n정말 맛있고 실내먹을공간은 없고\n외부 테이블 아닌 테이블 있고\n직원들도 친절합니다",
+          "author": "Junu Nam",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "자, 제말을 잘 들으세요.\n크림치즈 + 베이컨.\n이걸로 드세요. 대존맛임 진짜.\n저희 부부는 하나 사서\n커피랑 같이 매장 앞 테이블에서 서서 먹었는데\n이게 뉴욕 도착하자마자 첫 식사였음.\n그 맛을 잊지 못함… 날도 추웠는데\n커피가 얼마나 뜨겁고 맛있던지…\n잊지 못하겠음...",
+          "author": "슬기로운피니",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "I tried the famous Rainbow Bagel with cream cheese, tomato, lettuce, and egg. My first impression after one bite was that the bagel was chewier and mu...",
+          "author": "JY H",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "bagel",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "internet_access": "no",
+      "currency": "USD"
+    },
+    {
+      "name": "The FRIENDS™ Experience: The One in New York City",
+      "cat": "카페",
+      "lat": 40.7394044,
+      "lng": -73.98516699999999,
+      "buzz": 67,
+      "area": "130 E 23rd St",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy coffee house designed to resemble Central Perk from the set of the TV sho",
+      "summary": "Trendy coffee house designed to resemble Central Perk from the set of the TV show Friends.",
+      "websiteUri": "https://www.friendstheexperience.com/new-york/?utm_source=google&utm_medium=localcards&utm_campaign=110671_nyc",
+      "googleMapsUri": "https://maps.google.com/?cid=8815355105913607836&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: 휴무일",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국에서 온라인으로 미리 예매하고 갔습니다. 프렌즈 덕후라서 너무 재밌었어요. 직원분들 다 친절하셔서 기분좋은 시간이었습니다. 개인 폰으로 사진 찍어달라고 부탁드리면 잘 찍어주시긴하는데 결과물이 엄청 만족스럽진 않았어여. 아무래도 전문 카메라랑 동시에 찍으시느라 폰카는...",
+          "author": "감자캐는개구리",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "어릴 때부터 프렌즈를 보고 또 보고했던 덕후로써 너무 만족스러운 방문이었습니다.\n\n사진 찍어주시는 직원분들도 정말 친절하셨고, 카메라와 핸드폰 둘다로 찍어주시는 투혼을 발휘해주셨습니다.\n\n굿즈샵도 기대했던 것보다 아담하고 좋았어요~\n\n커피샵의 커피도 맛있었고 잠깐 앉아...",
+          "author": "LILY LALA",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "센트럴 퍼크, 모니카집, 조이와 챈들러집 등 모든 것이 너무 잘 구현되어 있고 배우들이 입었던 옷들도 잘 보관되어 있다. 팬으로서 너무 좋았다.",
+          "author": "Hyo Ju Jang",
+          "time": "4달 전"
+        }
+      ],
+      "takeout": false,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Balthazar",
+      "cat": "프렌치",
+      "lat": 40.722668,
+      "lng": -73.99822979999999,
+      "buzz": 67,
+      "area": "80 Spring St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.4",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "빨간색 긴 의자가 있는 세련된 공간에서 스테이크 프릿츠, 조식, 페스트리를 맛볼 수 있는 유명 프렌치 브라세리입니다.",
+      "summary": "빨간색 긴 의자가 있는 세련된 공간에서 스테이크 프릿츠, 조식, 페스트리를 맛볼 수 있는 유명 프렌치 브라세리입니다.",
+      "websiteUri": "http://www.balthazarny.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13799948123386944265&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-965-1414",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "가격대비 음식은 쏘쏘지만 분위기, 서비스 최상\n근데 디저트는 겁나 고수임.. 예약 필수\n유명한 셀럽들이 날마다 모이는 곳이라는게 일단 재밌는 점 (저녁을 너무 일찍 먹으러가서 아무도 못봄;;)\n위와같은 이유 때문에 뉴욕에서 가장 핫한 곳이라고 함. 메인들은 그냥 쏘쏘했...",
+          "author": "chaerin yoo",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "들어오는 순간 클래식함이 느껴져요\n음악도 테이블도\n연말이라 분위기가 더 좋아요\n대기는 기본입니다\n음식은 빨리 나와요\n에스카르고는 짜지않고 좋은데 어니언슾은 짜네요\n햄버거는  로즈마리 aioli 향이나서 특이해요\n식전빵은 사워도우랑 버터가 맛있어요\n옆에는 bakery가 ...",
+          "author": "YUNA CHUNG",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "평일 저녁 방문했는데 여전히 인기 많은 장소.\n에스까르고는 여전히 맛있어요. 랍스터 스파게티랑 송아지 튀김(?) 시켰는데 둘 다 맛은 쏘쏘했어요. 특히 송아지 튀김은 돈까스 비주얼에 맛은 음...\n\n논알콜 칵테일 시켰는데 가격에 비해서 아닙니다.. 딴거 시켜드세요.",
+          "author": "Yeommy",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french",
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "L’industrie Pizzeria - West Village",
+      "cat": "피자",
+      "lat": 40.733222399999995,
+      "lng": -74.0049081,
+      "buzz": 67,
+      "area": "104 Christopher St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.7",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lindustriebk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8717713234455965360&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-256-0648",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "너무 유명한 피자집입니다. 저녁 9시 늦게 방문했는데 밖에 대기줄은 굉장히 길었습니다. 그래도 생각보다 빨리 줄어들었고, 주문을 받는 직원의 스몰토크와 유쾌함이 기대감을 갖게 했습니다. 3개 정도 종류별로 주문했고 각 피자마다 맛은 훌륭했습니다. 빵과 재료의 발란스가 ...",
+          "author": "Hyunkyu Choi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "엄청 맛있다고 해서 찾아갔는데 생각보다 줄이 길지 않았고(그렇다고 사람이 적진 않았습니다 먹고있으니 줄이 길어지더라구요) 회전율이 좋은편입니다 린터스트리 피자를 먹었는데 도우 끝부분이 좀 많이 탔고 프로슈토가 너무 짜서..그냥 그랬어요 굳이 30분 이상 줄서서 먹을 필...",
+          "author": "_꿀떡을꿀떡꿀떡",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "투어 가이드가 피자 맛집이라며 추천해준 곳\n오후 3시, 애매한 시간에 가도 30분 정도는 기다려야했음.\n무화과잼&베이컨, 부라타치즈 2조각을 시켰는데 도우가 얇아 먹기가 편하고 맛도 좋았음. 가게 안에서도 먹을 수 있으나 바로 옆 수제맥주집에 반입도 가능하니 맥주와 함...",
+          "author": "임대현",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "italian_pizza",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "YOTEL New York Times Square",
+      "cat": "바",
+      "lat": 40.7591608,
+      "lng": -73.9954657,
+      "buzz": 66,
+      "area": "W 42nd St",
+      "price": "$",
+      "rating": "3.9",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 9.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "아늑한 객실과 스위트룸을 갖춘 트렌디하고 세련된 호텔로 루프톱 레스토랑과 피트니스 센터를 이용할 수 있습니다.",
+      "summary": "아늑한 객실과 스위트룸을 갖춘 트렌디하고 세련된 호텔로 루프톱 레스토랑과 피트니스 센터를 이용할 수 있습니다.",
+      "websiteUri": "https://www.yotel.com/en/hotels/yotel-new-york?utm_source=Google&utm_medium=Yext_YONYC",
+      "googleMapsUri": "https://maps.google.com/?cid=696628097211612938&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 646-449-7700",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "워스트 오브 워스트입니다. 시설도 엉망이고 나갔다 왔더니 제 방이 체크아웃 되어있었어요 ㅜ 피곤한데 해결하느라 너무 힘들었지만 사과는 받지 못했습니다. 셀프 체크인이라고 되어있지만 인포에 줄서서 해야했어요.",
+          "author": "정재용",
+          "time": "9달 전"
+        },
+        {
+          "rating": 1,
+          "text": "타임스퀘어에서 멀음\n교통 안좋음 지하철까지 9분\n짐보관 한시간맡겼는데 가방당  현금 3달러요구.\n조식 22불인데 핫케이크, 베이컨, 스크럼블에그에 음료\n방 개작음\n어메니티 거의없고 방안에 가전제품이랄게\n티비 드라이어 밖에없고 와이파이는 초당 2메가짜리인데\nResort ...",
+          "author": "하용모",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "진짜 비추입니다.\n\n- 짐보관: 전세계 호텔 어디를 다녔어도 짐맡기는것에 돈을 내야 하는 (그것도 현금으로만 가능하다고 함) 곳은 처음 봅니다. 무료로 맡기는 옵션도 있었는데 (로봇으로 일일이 하나씩 등록해야하고 오래걸림) 처음에는 얘기 안해주다가 짐맡기는데 돈을 내야...",
+          "author": "Estelle Kang",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 40.7545529,
+      "lng": -73.984657,
+      "buzz": 65,
+      "area": "1095 6th Ave",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/bryantpark?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=12794250613978033624&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 917-728-5700",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "브라이언트 공원 앞에 있어 여기서 먹을거 사서 공원에서 먹기 좋아요\n50% 세일하는 샌드위치,랩 등의 식품 구매해서 공원에서 먹어도 좋아요\n랩 크기도 어마무시..한국 마트에서 파는 랩이랑 크기가 너무 다르네요;\n계산할 때 패드에 팁 선택하는게 있는데 1달러부터 있었어요",
+          "author": "JK J",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "여행객으로 들러 과일, 음료 사기에좋았습니다\n과일도 종류별로 많아 좋았는데\n1층 여자직원이 완전 불친절ㅜㅜ",
+          "author": "여박지나",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "뉴욕에서 가장 처음 갔던 마트. 요거트도 과일도 맛있었고 맥주 종류가 다양해서 사다놓기 좋았어요. 생수값도 근방에서 제일 저렴했던것 같구요. 브라이언트 파크에 잠시 쉬러 갈 때 간식 사기 딱 좋은것 같습니다😆",
+          "author": "손사탕 TV Candy Son",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": false,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "피어 57",
+      "cat": "레스토랑",
+      "lat": 40.743423799999995,
+      "lng": -74.00901209999999,
+      "buzz": 63,
+      "area": "25 11th Ave",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1950년대 조성된 여가를 즐길 수 있는 부두로 레스토랑, 전시 공간이 있고 허드슨강 전망을 감상할 수 있습니다.",
+      "summary": "1950년대 조성된 여가를 즐길 수 있는 부두로 레스토랑, 전시 공간이 있고 허드슨강 전망을 감상할 수 있습니다.",
+      "websiteUri": "https://www.pier57nyc.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15512310500193461730&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 1:00",
+        "화요일: AM 6:00 ~ AM 1:00",
+        "수요일: AM 6:00 ~ AM 1:00",
+        "목요일: AM 6:00 ~ AM 1:00",
+        "금요일: AM 6:00 ~ AM 1:00",
+        "토요일: AM 6:00 ~ AM 1:00",
+        "일요일: AM 6:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "루프탑에 올라가면 리틀 아일랜드와 허드슨 강을 볼 수 있고 밖에서 식사도 가능해서 좋다. 편히 쉴수 있는 편한 휴게실도 굿!",
+          "author": "양헤이린",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳에서는 마켓57이라는 푸드홀과 건물 옥상에 있는 루프탑 공원을 갈 수 있다. 루프탑 공원에서는 리틀아일랜드와 로어 맨해튼, 저지시티의 전경을 볼 수 있다. 마켓 57 내부에 루프탑 공원으로 올라가는 엘리베이터가 있다. 루프탑 공원 운영시간에는 마켓57 건물도 열려있...",
+          "author": "HEE LEE",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "허드슨강 공원이에요.\n경치가 좋고 산책하기 좋아요. 런닝하는 사람도 있고 평온한 느낌입니다. 근처 첼시마켓 방문했다가 들렀어요.",
+          "author": "미르미르",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Levain Bakery",
+      "cat": "베이커리",
+      "lat": 40.7386923,
+      "lng": -73.9924834,
+      "buzz": 61,
+      "area": "2 W 18th St",
+      "price": "$",
+      "priceRange": "$1~$10",
+      "rating": "4.7",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bakery chain known for its signature chocolate chip cookies, which are baked fre",
+      "summary": "Bakery chain known for its signature chocolate chip cookies, which are baked fresh daily.",
+      "websiteUri": "https://levainbakery.com/pages/flatiron-nyc",
+      "googleMapsUri": "https://maps.google.com/?cid=37405087000246274&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 646-974-5901",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "창가 좌석에 앉아서 먹고왔어요. 피넛버터쿠키를 먹었는데 너무너무 맛있었어요. 커피필수! 매장에 쿠키냄새가 가득하고 분위기도 좋아요. 밖의 파란 의자에서 인증샷은 꼭 찍고가세요! 굿즈는 대충 봐서 살게없었지만 직원들이 하고있는 스카프가 갖고싶었어요. 르뱅 쿠키 완전 추천...",
+          "author": "감자캐는개구리",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "디저트 처돌이가 인정하는 진짜 충격적인 미친 존맛\n따뜻하고 달고 맛도리\n아아 필수\n진짜 꼭 먹기 추천\n개인적으로 화이트 마카다미아가 더 맛있었음 그치만 또 와도 두개 먹을꺼임",
+          "author": "김세은",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바나나초콜렛칩 케이크 미친놈이다 진짜 이건 갓 나왔을때 먹어야한다 따끈따끈 폭신 촉촉 다한다. 쿠키는 초콜렛칩월넛이랑 다크초콜릿피넛버터 먹었는데 둘다 달고 촉촉하니 맛있었음. 근데 바나나어쩌고는 필수임. 쿠키는 내생각엔 다 비슷 맛있을거같은데 바나나가 찐임. 근데 공복...",
+          "author": "Marin (Hailey)",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mei Lai Wah",
+      "cat": "중식",
+      "lat": 40.715172599999995,
+      "lng": -73.9989063,
+      "buzz": 61,
+      "area": "41 Mott St",
+      "price": "$",
+      "priceRange": "$1~$10",
+      "rating": "4.4",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "No-frills, cozy Chinese restaurant & bakery serving traditional buns, congee & r",
+      "summary": "No-frills, cozy Chinese restaurant & bakery serving traditional buns, congee & rice noodle rolls.",
+      "websiteUri": "http://meilaiwah.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=190693334900187940&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-966-7866",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 8:00",
+        "화요일: AM 8:30 ~ PM 8:00",
+        "수요일: AM 8:30 ~ PM 8:00",
+        "목요일: AM 8:30 ~ PM 8:00",
+        "금요일: AM 8:30 ~ PM 8:00",
+        "토요일: AM 8:30 ~ PM 8:00",
+        "일요일: AM 8:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "흑백요리사 요리괴물님이 추천해서 방문했습니다. 파인애플 포크 번 정말 맛있고 로스트 포크 번도 맛있었습니다. 줄이 조금 있지만 빨리 줄어드니까 조금만 기다렸다가 꼭 먹어보세요",
+          "author": "Andy Cho",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "뉴욕에서는 특별한 음식일 수 있겠습니다만, 광동지역을 포함한 중화권 및 동남아 관련된 사람이라면 특별한 메뉴도 아니고, 맛 자체도 평범하게 느낄 듯 합니다. 싸고 간편한 간식으로서는 나쁘지 않을 듯 합니다. 단, 현금만 받으니 미리 준비하세요.",
+          "author": "ふうみんおこめつぶ",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "카드사용가능(키오스크)\n어차피 주문번호로 불러줘서 휴대전화번호 대충 입력해도 됨\n중국식 돼지고기볶음 들어있는 빵인데 빵 맛도리 소 맛도리",
+          "author": "ᄋᄌᄋ",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "chinese",
+      "currency": "USD"
+    },
+    {
+      "name": "스타벅스 리저브 로스터리 뉴욕",
+      "cat": "카페",
+      "lat": 40.7416,
+      "lng": -74.00529999999999,
+      "buzz": 61,
+      "area": "61 9th Ave",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.3",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Large Starbucks outlet featuring coffee roastery, baked sweets and cocktails in ",
+      "summary": "Large Starbucks outlet featuring coffee roastery, baked sweets and cocktails in a bright setting.",
+      "websiteUri": "https://www.starbucksreserve.com/locations/new-york-roastery",
+      "googleMapsUri": "https://maps.google.com/?cid=7231903711028778805&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-691-0531",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "전세계 5개밖에 없는 reserved\nSeattle, Chicago, New York,  Milan, Shanghai,Tokyo\n아기자기한 상품이 많고 분위기도 좋아요\n근데 coffee는 그냥 그런걸 어떻할까요?차라리 기념품만 사고 coffee는 다른곳에서 마시던가 이...",
+          "author": "YUNA CHUNG",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "뉴욕 로스터리 리저브 스타벅스으로 위스키 베럴 에이지드가 유명한 곳!\n첼시마켓 근처라 방문하기 좋았어요\n매장은 넓은데 사람들로 북적여서 자리잡기는 좀 힘들었어요\n\n베럴 에이지드 커피는 독특해서 기억에 남았어요!🤩",
+          "author": "오수연",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "입구에 들어서는 순간, 친절한 바리스타분이 위스키 배럴에서 숙성된 특별한 원두를 테이스팅 할 기회와 함께 상세한 설명을 해주셔서 들어서자마자 카페인 충전 스타트!\n스타벅스 리저브 로스터리 뉴욕점은 원두가 로스팅 되고 추출되는 전 과정을 눈으로 보고 경험하는 커피 테마파...",
+          "author": "Tae Tae",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "coffee_shop",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Park Central Hotel New York",
+      "cat": "바",
+      "lat": 40.764595799999995,
+      "lng": -73.9809508,
+      "buzz": 59,
+      "area": "870 7th Ave",
+      "price": "$",
+      "rating": "3.8",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 7.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현대적이고 세련된 객실을 갖춘 1920년대 호텔로 헬스장, 트렌디한 라운지, 캐주얼한 카페를 이용할 수 있습니다.",
+      "summary": "현대적이고 세련된 객실을 갖춘 1920년대 호텔로 헬스장, 트렌디한 라운지, 캐주얼한 카페를 이용할 수 있습니다.",
+      "websiteUri": "http://www.parkcentralny.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17386443200226254877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-247-8000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "최악중에 최악\n단순히 티비안되서 엔지니어 부르는데 대응만 두시간 걸리고\n결국 안되서 방교체 하는데 있엇던일 대응 하는사람마다 이야기해줘야함 결국 매니저 한테도 똑같이 처음부터 상황설명다해주고 하니까 청소전혀안된 등급 낮은 방으로 바꿔줌\n역시나 바꿔준 방도 티비안됨\n그 ...",
+          "author": "우하우하",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "거리도 가깝고 좋아요!\n\n옇기 옺찌맣셍효 짉원 여l으l도 어ㅂㅅ고 뱡예설 이쌍환 냄쎄까 놔훃히잉 긇ㅣ고 🐮음이 쉼홰효 이 머ㄴl엘섥 족ㄱ끔만 보ㅌH묜 더 죻은홑엘 있으ㄹ뜼ㅎㅏl요웅\n재방문하고싶네요 ^^",
+          "author": "김토리",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "위치는 좋았으나 모든 면에서 최악\n\n급하게 예약하느라 후기도 못보고 갔는데 진심 방에서 걸레냄새 곰팡이 냄새 장난아님 아고다로 예약하였으나 프론트직원이 확인 안된다함 부킹번호 다 알려주고 아고다랑 문제없는거 확인햇음에도 어찌하냐 물어보니 자긴 모른다며 알아서 해결하라함...",
+          "author": "Jack",
+          "time": "5달 전"
+        }
+      ],
+      "cuisine": "american",
+      "wheelchair": "limited",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thai Diner",
+      "cat": "태국식",
+      "lat": 40.7207143,
+      "lng": -73.99565,
+      "buzz": 57,
+      "area": "186 Mott St",
+      "price": "$",
+      "priceRange": "$30~$50",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "인기 레스토랑 그룹이 운영하는 개성 있고 멋진 다이너 스타일 식당으로 정통 태국 요리와 음료를 판매합니다.",
+      "summary": "인기 레스토랑 그룹이 운영하는 개성 있고 멋진 다이너 스타일 식당으로 정통 태국 요리와 음료를 판매합니다.",
+      "websiteUri": "http://www.thaidiner.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17937629165256273327&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 646-559-4140",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 10:30",
+        "화요일: AM 8:30 ~ PM 10:30",
+        "수요일: AM 8:30 ~ PM 10:30",
+        "목요일: AM 8:30 ~ PM 11:30",
+        "금요일: AM 8:30 ~ PM 11:30",
+        "토요일: AM 10:00 ~ PM 11:30",
+        "일요일: AM 10:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "랍스터와 오믈렛이 들어간 커리를 시켰어요. 랍스터와 오믈렛이 다소 많이 짰지만 랍스터가 작아도 신선했습니다. 커리소스는 커리향이 약했고 요거트 같은 것을 얹었는데 신맛이 두드러지고 저에게는 식사라기엔 좀 안어울리는듯 했어요.\n뉴욕에서 5번째 가는 태국식당이었고 1등으로...",
+          "author": "Jy Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 2,
+          "text": "기대하던 음식점이였어요\n하지만 웨이팅 기다리고\n배고픈 상태에서 먹었는데도..\n짜고 면은 뭉쳐있고\n정말 많이 실망했어요 😢\n같이 가자고 한 친구에게 미안할 정도였어요",
+          "author": "Jang S.E",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "2명이 breakfast 먹기 위해 똠양꿍 오믈렛, 타이 스타일 에그 샌드위치, 타이 스타일 달걀 튀김 밥을 주문함\n설명하자면 똠양꿍 오믈렛은 다른 메뉴에 비해서 짭짤해서 굳이 시키지 않아도 될 것 같음\n에그 샌드위치와 달걀 튀김밥은 매우 훌륭했음\n다음에는 런치 이후로...",
+          "author": "김은지",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "thai",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "골든 다이너",
+      "cat": "레스토랑",
+      "lat": 40.712435899999996,
+      "lng": -73.99402669999999,
+      "buzz": 57,
+      "area": "123 Madison St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "전 세계의 영향을 받은 다이너 스타일 요리를 맛볼 수 있으며 카운터 좌석도 있습니다.",
+      "summary": "전 세계의 영향을 받은 다이너 스타일 요리를 맛볼 수 있으며 카운터 좌석도 있습니다.",
+      "websiteUri": "http://www.goldendinerny.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4000249899603926253&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 917-472-7800",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "어떻게 팬케익이 주문한지 3분만에 나올 수 있는거지? 아니나다를까 한 입 먹자마자 이건 무슨 만들어놓은지 최소 2-30분은 지난것처럼 빵이 시럽에 절여지다못해 아예 스펀지처럼 녹아 내리는 수준이었음 나이프가 필요 없을정도임 포크로 그냥 살짝 찍어도 빵이 으스러져 부숴지...",
+          "author": "Jane",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "팬케이크 촉촉하니 맛있어요 레몬맛도 좋고 소스가 생각보단 느끼하지않아 좋았어요 ~! 에그샌드위치도 해쉬브라운 들어가서 짱맛있.✌🏻",
+          "author": "Jenny",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "펜케익이랑 그냥기본 아침 먹었는데 괜찮았어요 해쉬브라운도 맛있고 팬케익은 두툼합니다 안에 스페이스가 작고 테이블이 적어서 웨이팅 있습니다 웨이팅은 전화번호 불러주면 차례되면 문자 보내줍니다 힌국번호 국가번호까지 불러주면 됩니다 밖에 좌석은 좀 시끄러워서 가능하면 안에 ...",
+          "author": "박수인",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "chinese",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 40.716140900000006,
+      "lng": -73.9597096,
+      "buzz": 56,
+      "area": "238 Bedford Ave",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/williamsburg?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=15758379493681235160&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 718-734-2321",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "유기농제품 한가득  먹거리 좋아요  한끼식사도 포장 가능하구요 메뉴는 메일 조금씩  달라지는듯 합니다 왠만한 제품은 모두 있구요 빵 도 멋지게 진열되어  있네요 할로원데이라 호박도 등장 했네요 아이들도 좋아할듯 합니다 치약  먹거리   선물용으로 잔뜩 사왔네요 잘 찾으...",
+          "author": "세사미엘모",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "많고 좋다 단 관리에 문제가 있다. 머핀에 곰팡이가 수북히 쌓여 있는 제품이 있었는데 아무도 눈치채지 못한듯해서 놀랐다. 밀봉제품만 사게 되었지만 그것만으로도 훌륭하긴 하다.",
+          "author": "SungBum Park",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "마켓 들어오자마자 푸드파는공간에 한국음식파는 곳이 있는데요 맛도 괜찮고 양도 괜찮네요 근처 호텔에 묵고 한국음식이 땡긴다면 추천합니다. 소고기비빔밥이랑 삼각김밥 먹었는데 일반김밥도 마는거 보니깐 괜찮아 보였어요 김치랑 소스도 무료 제공이네요. 계산하고 나오면 옆쪽에 먹...",
+          "author": "Dae hwan Kim",
+          "time": "6년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Raising Cane's Chicken Fingers",
+      "cat": "아메리칸",
+      "lat": 40.757361599999996,
+      "lng": -73.9862806,
+      "buzz": 54,
+      "area": "1501 Broadway",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "치킨 텐더, 크링클 컷 감자튀김, 텍사스 토스트를 전문으로 하는 패스트푸드 체인점입니다.",
+      "summary": "치킨 텐더, 크링클 컷 감자튀김, 텍사스 토스트를 전문으로 하는 패스트푸드 체인점입니다.",
+      "websiteUri": "https://locations.raisingcanes.com/ny/new-york/1501-broadway",
+      "googleMapsUri": "https://maps.google.com/?cid=6570192765218223320&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 917-780-4035",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 3:00",
+        "화요일: AM 9:00 ~ AM 3:00",
+        "수요일: AM 9:00 ~ AM 3:00",
+        "목요일: AM 9:00 ~ AM 3:00",
+        "금요일: AM 9:00 ~ AM 3:00",
+        "토요일: AM 9:00 ~ AM 3:00",
+        "일요일: AM 9:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "타임스퀘어에서 가성비와 맛을 모두 잡은 최고의 치킨 맛집입니다. 미국 3대 치킨 중 하나인 레이징 케인스의 플래그십 스토어답게 매장 분위기가 정말 힙합니다. DJ가 음악을 틀어주고 인테리어가 화려해서 식사하는 내내 즐거웠습니다.\n\n[장점]\n한국어 지원 키오스크: 영어를...",
+          "author": "유선민",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "열흘 동안 세 번이나 갔을 정도로 맛있음\n웬만하면 매장에서 먹는걸 추천!\n겨울이라 숙소 가는 동안 다 식어서 매장에서 먹는 것만 못했음 ㅜㅜ\n빵에서는 발냄새가 나긴 하지만 그냥저냥 먹을 만함\n케요네즈 너무 맛있음\n한국에도 들어왔음 좋겠당",
+          "author": "이은서",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "치킨 맛있어요! 가격은 16달러정도 했어요. 영화 엘프 실제 복장이 매장 안에 전시돼있습니다.",
+          "author": "CY S",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "chicken",
+      "currency": "USD"
+    },
+    {
+      "name": "Din Tai Fung 鼎泰豐",
+      "cat": "중식",
+      "lat": 40.7621135,
+      "lng": -73.98400219999999,
+      "buzz": 51,
+      "area": "1633 Broadway",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dtf.com/en/locations/new-york",
+      "googleMapsUri": "https://maps.google.com/?cid=10744327853602385005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 212-287-9178",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:30",
+        "화요일: AM 11:00 ~ PM 10:30",
+        "수요일: AM 11:00 ~ PM 10:30",
+        "목요일: AM 11:00 ~ PM 10:30",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Nice clean modern atmosphere.\nFood and services was ok.\nBut i wouldn’t go again. Sorry not worth for me.\n\n사실 큰 기대를 가지고 가기엔 생각보다 별로였음\n깨끗하고 격식있는 레스토랑 빼곤...",
+          "author": "Lea",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "간이 적당하고 쾌적하고 직원이 친절함",
+          "author": "Hamin Kim",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "궤 붐비는 곳이고 - 줄섬\n본래 맛에는 못 미치지만\n좋은 한끼 식사에 우육면 볶음밥+돈육 우롱차가 나름 맛있게 먹었음.",
+          "author": "Ntnc Lee",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

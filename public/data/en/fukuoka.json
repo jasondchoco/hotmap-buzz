@@ -1,0 +1,1174 @@
+{
+  "id": "fukuoka",
+  "name": "Fukuoka",
+  "nameKo": "후쿠오카",
+  "lat": 33.5904,
+  "lng": 130.4017,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:03.190Z",
+  "brief": [
+    "<strong>Hakata Meidai Yoshizuka Unagiya</strong> is the hottest in Fukuoka with Buzz 89. <strong>CANAL CITY HAKATA</strong> (Buzz 88) and <strong>ICHIRAN Original Shop and Headquarters</strong> (Buzz 85) follow closely.",
+    "Hot zones in Fukuoka: Fukuoka. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Fukuoka: <strong>Japanese</strong> (10 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Hakata Meidai Yoshizuka Unagiya",
+      "cat": "Japanese",
+      "lat": 33.5926068,
+      "lng": 130.4089564,
+      "buzz": 89,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥2,000~¥7,000",
+      "rating": "4.4",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 8.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-standing, casual restaurant for grilled unagi eel set meals with rice & sou",
+      "summary": "Long-standing, casual restaurant for grilled unagi eel set meals with rice & soup.",
+      "websiteUri": "https://yoshizukaunagi.com/?utm_source=GBP&utm_medium=GBP&utm_term=GBP&utm_content=GBP&utm_campaign=GBP",
+      "googleMapsUri": "https://maps.google.com/?cid=18295488444069659604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-271-0700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: Closed",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went at lunchtime, the wait was pretty quick.\nAll the staffs were very friendly, they have different languages menu available, which they would ask...",
+          "author": "Dede L",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love the authentic local vibes and service e.g. taking off our shoes and being served by very professional wait ladies dressed in traditional attires....",
+          "author": "Wei Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Friendly staff that was quick for the most part.\n\nThe servings were small but it’s a unagi restaurant with heritage and lots of international customer...",
+          "author": "Camy Kwok",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "CANAL CITY HAKATA",
+      "cat": "Cafe",
+      "lat": 33.5896305,
+      "lng": 130.41094780000003,
+      "buzz": 88,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "52.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 52.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 52.8K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "Sprawling shopping mall with brand-name & specialty stores, dining options & fou",
+      "summary": "Sprawling shopping mall with brand-name & specialty stores, dining options & fountain shows.",
+      "websiteUri": "https://canalcity.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16207815243977726417&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-282-2525",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "There are many different categories of shops and products. These include various sports such as basketball, running, and golf... In addition, the food...",
+          "author": "mannix wong",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A nice and big mall with a multiple floors. I feel like a kid in a candy with the sheer amount of shops that I could spend a day exploring and looking...",
+          "author": "Hun Sern Tan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "A nice mall but comparatively older when compared to the newer and bigger malls in Tenjin and Hakata. Nonetheless, the mall is still worth a visit as ...",
+          "author": "Rex Tan",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Original Shop and Headquarters",
+      "cat": "Japanese",
+      "lat": 33.5932405,
+      "lng": 130.4045974,
+      "buzz": 85,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.4K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/kyushu/sohonten/",
+      "googleMapsUri": "https://maps.google.com/?cid=7524611293723795643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3733-2600",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Be prepared to wait, we waited about an hour but the line moves.  Go to the ticket booth and pick your options.  You can always order more when you’re...",
+          "author": "Lemuel Kasilag",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We went on a weekday around 11+pm, there was a Q but it was fast. We Q for 15-20mins and got our seats. I ordered x10 spicy but it wasn’t spicy at all...",
+          "author": "Claire Leow",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went to queue for the first time with two hours waiting period. Decided to return during the evening period and manage to get a seat within 30 mins. S...",
+          "author": "Agnes Lee",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shin Shin",
+      "cat": "Japanese",
+      "lat": 33.5927497,
+      "lng": 130.39684459999998,
+      "buzz": 84,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hakata-shinshin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7588674618156966490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-732-4006",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 AM",
+        "Tuesday: 11:00 AM – 3:00 AM",
+        "Wednesday: Closed",
+        "Thursday: 11:00 AM – 3:00 AM",
+        "Friday: 11:00 AM – 3:00 AM",
+        "Saturday: 11:00 AM – 3:00 AM",
+        "Sunday: 11:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everyone kept saying this is the best ramen in town, so obviously I had to see what the hype was about. Then I saw the queue. Way too long. I actually...",
+          "author": "Kristel",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shin-Shin: The BEST Ramen of the Trip!\nAmong all the incredible ramen I tried on this Fukuoka trip, Shin-Shin Ramen (しんしんラーメン) was hands-down my favor...",
+          "author": "ben lim",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here near after midnight not expecting a lot of people, but there was still quite a queue which explains the popularity of this place! Delicious ...",
+          "author": "Abbey",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hakata Issou Honten",
+      "cat": "Japanese",
+      "lat": 33.586377999999996,
+      "lng": 130.4250999,
+      "buzz": 75,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 6.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hearty bowls of hakata-style thin noodles in thick, smooth pork broth, plus frie",
+      "summary": "Hearty bowls of hakata-style thin noodles in thick, smooth pork broth, plus fried gyoza dumplings.",
+      "websiteUri": "https://tabelog.com/fukuoka/A4001/A400101/40032701/",
+      "googleMapsUri": "https://maps.google.com/?cid=14997510692567609889&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-472-7739",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The flavour is very different from what you get in generic Tokyo and ASEAN chains. I like it nonetheless. Clean and not too thick. Noodles were medium...",
+          "author": "James",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I came on a Tuesday at 6:30 PM and there was no wait. Buy your ticket first at the vending machine first and then queue afterwards for a seat. This wa...",
+          "author": "K H",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went on a Friday night around 7pm, from queue to food on the table was approximately an hour. Decent amount of seating. Staff ran the line very effici...",
+          "author": "Maria Danielle Primm",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fukuoka PARCO",
+      "cat": "Cafe",
+      "lat": 33.5907445,
+      "lng": 130.39866519999998,
+      "buzz": 74,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://fukuoka.parco.jp/?utm_source=mybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=5083421680458460640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-235-7000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:30 PM",
+        "Tuesday: 10:00 AM – 8:30 PM",
+        "Wednesday: 10:00 AM – 8:30 PM",
+        "Thursday: 10:00 AM – 8:30 PM",
+        "Friday: 10:00 AM – 8:30 PM",
+        "Saturday: 10:00 AM – 8:30 PM",
+        "Sunday: 10:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Mid-sized trendy mall in the middle of Tenjin's shopping district. Alleyways a little narrow compared to other bigger malls so if its crowded it gets ...",
+          "author": "Andrew Ang",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great mall. you can also find vintage designer watches, second hand clothing like apc, marni, etc. A lot of quality made japanese glasses, and varied ...",
+          "author": "Linh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Like all other Parco I visited in Tokyo and Osaka, it carries some of the very interesting and trendy shops. If the regular department store is too bo...",
+          "author": "Wong Francis",
+          "time": "2 years ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ramen Kanetora",
+      "cat": "Japanese",
+      "lat": 33.5872002,
+      "lng": 130.40120299999998,
+      "buzz": 71,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular ramen bar known for hearty bowls of tsukemen-style broth & thick noodles",
+      "summary": "Popular ramen bar known for hearty bowls of tsukemen-style broth & thick noodles, plus toppings.",
+      "websiteUri": "https://www.kanetora.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=1615588943183878116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-726-6700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 9:45 AM – 10:00 PM",
+        "Sunday: 9:45 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love the tsukemen ramen here. It’s very tasty and yummy. Q was definitely long but because the place is small. Can’t fault that. But the service is ...",
+          "author": "Leala Eroma",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The sauce for the tsukemen was good and when mixed with the broth and drink it as soup, it was wonderful. The ramen on the other hand was so chewy and...",
+          "author": "Rex Tan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely phenomenal tsukemen! The perfect mix of katsuobushi and pork, loved the noodle texture. Worth every second of the 30-minute wait.\nSuper kin...",
+          "author": "Adrian Pardede",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hakata seafood Uoden",
+      "cat": "Japanese",
+      "lat": 33.5917452,
+      "lng": 130.4050992,
+      "buzz": 70,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.3",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elaborate raw & cooked seafood dishes are served at this laid-back restaurant wi",
+      "summary": "Elaborate raw & cooked seafood dishes are served at this laid-back restaurant with a chic vibe.",
+      "websiteUri": "http://uoden092.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5329648831249614543&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-292-7444",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This restaurant is really impressive. The food is delicious and the sashimi is extremely fresh. The ikura (salmon roe) tastes great and isn’t too salt...",
+          "author": "Alex Sudvilai",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is fresh & delicious and the ambience is cozy with great service all around. I would like to give a special shoutout to Yukito who made the e...",
+          "author": "Yen Kang",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "Came here for the hype and food looks good and aesthetic. Unfortunately it is a disappointment. In my opinion, the food is not worth the price. We ord...",
+          "author": "Jean",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ganso Hakata Mentaiju Nishinakasu",
+      "cat": "Japanese",
+      "lat": 33.591250699999996,
+      "lng": 130.404067,
+      "buzz": 70,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "3.9",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 6.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish, sleek restaurant specializing in mentaiko cod roe dishes, plus dipping ",
+      "summary": "Stylish, sleek restaurant specializing in mentaiko cod roe dishes, plus dipping ramen.",
+      "websiteUri": "http://www.mentaiju.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16000112296655436028&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-725-7220",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:30 PM",
+        "Tuesday: 7:00 AM – 10:30 PM",
+        "Wednesday: 7:00 AM – 10:30 PM",
+        "Thursday: 7:00 AM – 10:30 PM",
+        "Friday: 7:00 AM – 10:30 PM",
+        "Saturday: 7:00 AM – 10:30 PM",
+        "Sunday: 7:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "【Mentaiko Specialty Shop in Fukuoka Nakasu: Juicy Umami & Language-Friendly Gem】\n\nDuring my trip to Fukuoka, I stumbled upon this \"Must-Try List\" rest...",
+          "author": "Eon Wang",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A must-visit for mentaiko lovers\n\nExceptional mentaiko and a truly authentic Hakata experience.\n\nThe flavors are perfectly balanced, the presentation ...",
+          "author": "Leonardo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you like Mentaiko, give this place a try. A bit pricy but food, service and atmoshere is great. A very popular place so be prepared to queue at mea...",
+          "author": "Sebastian Lim",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Sun Palace Hotel",
+      "cat": "Restaurant",
+      "lat": 33.6037889,
+      "lng": 130.4020344,
+      "buzz": 70,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined rooms in a contemporary business hotel offering a French restaurant ",
+      "summary": "Streamlined rooms in a contemporary business hotel offering a French restaurant with port views.",
+      "websiteUri": "https://www.f-sunpalace.com/stay/",
+      "googleMapsUri": "https://maps.google.com/?cid=13107256567562465940&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-272-1123",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I went to a music concert. There aren’t much public transportation to get there…\n❌🚌🚆\n\nBut the infrastructure is good for music event, and the restro...",
+          "author": "P.J.",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "I came here for two nights of concerts. This venue is not next to any train station. The closest station is Gion which is about ten minutes walk. Alte...",
+          "author": "Michel Lam",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "I didn't really use the hotel. I came to a concert and it was amazing so I can only speak for the hall. It is a bit old. The seats are very small but ...",
+          "author": "Claudia Valencia",
+          "time": "8 years ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Hakata within the Sun Plaza underground mall",
+      "cat": "Japanese",
+      "lat": 33.5900609,
+      "lng": 130.4184004,
+      "buzz": 69,
+      "area": "Hakata Ekimae",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/kyushu/hakata/",
+      "googleMapsUri": "https://maps.google.com/?cid=5172017730335996504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2058",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Solo dining experience!\nToday we tried Hakata-style ramen at the Ichiran Hakata Sun Plaza branch - classic tonkotsu ramen with charsiu, boiled egg, sc...",
+          "author": "Suzie Lee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time at Ichiran, and it was very delicious and a unique experience. Although the wait time was quite long (30+ minutes), we were fortunate enoug...",
+          "author": "Enmeth Gutierrez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "If I wasn't so conscious of my salt intake, I could eat this daily. And being able to order my noodles 'extra firm' is always a welcome option. Very g...",
+          "author": "Cecil M",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "ICHIRAN Hakata (within the Sun Plaza underground mall)",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mina Tenjin",
+      "cat": "Cafe",
+      "lat": 33.5927599,
+      "lng": 130.3985129,
+      "buzz": 68,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Multi-level department store offering fashions, foods & craft supplies, plus a r",
+      "summary": "Multi-level department store offering fashions, foods & craft supplies, plus a rooftop futsal court.",
+      "websiteUri": "http://www.mina-tenjin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18036947488806088742&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One stop shop in Tenjin!\n\nIf you’re in Fukuoka, Mina Tenjin is such an easy place to shop. It’s honestly a one stop shop. You can find fashion, beauty...",
+          "author": "Kathy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Housed within this mall are your typical brands of Uniqlo, GU, 3 Coins and many more under one roof. Place is often crowded especially when there are ...",
+          "author": "Andrew Ang",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "It is extremly surprising to see NO free wifi for such a big shopping mall. Customers are kicking around by shops's staff because of occuping seats an...",
+          "author": "David Wu",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Full Full Hakata",
+      "cat": "Bakery",
+      "lat": 33.5898843,
+      "lng": 130.4125482,
+      "buzz": 65,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.full-full.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=2916074012331889391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-292-7838",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you love bread, you should try this! The breads are freshly made and the turnover is fast. I queued for around 10 minutes, the queue was moving fas...",
+          "author": "ZongYen Lim",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here in Feb 2024...there was a crazy lineup outside. Waited about 30 mins to get in.\n\nThey have delicious breads and baked goods. Each one I had ...",
+          "author": "Justin Yeung",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Is it overhyped? Yes\nIs the queue worth it? No\n\nBut yes it's somewhat delicious\n\nChoking point is the cashier, they're seriously slow because they pac...",
+          "author": "Yizhou Wu",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oriental Hotel Fukuoka Hakata Station",
+      "cat": "Cafe",
+      "lat": 33.5907383,
+      "lng": 130.4220933,
+      "buzz": 63,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Straightforward property featuring 2 relaxed restaurants, a lounge & a cocktail ",
+      "summary": "Straightforward property featuring 2 relaxed restaurants, a lounge & a cocktail bar.",
+      "websiteUri": "https://fukuoka-orientalhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14768126831290939589&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-461-0170",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Location is great, close to subway station and various restaurants, cafes, and shops. Room is clean and fit for 2 persons (21 sqm). Other facility is ...",
+          "author": "Namm Kanokkorn",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Execellent stay and location on buses and trains connections. Rooms were clean and moderate room size, comfortable and relaxing. Great and friendly st...",
+          "author": "Maycia Hong",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "I had a very disappointing experience at this hotel due to their strange and inconsiderate policies.\n\nIn the lobby they offer free alcohol that guests...",
+          "author": "Xavier Boix",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nakasu Food Stalls Street",
+      "cat": "Japanese",
+      "lat": 33.590398199999996,
+      "lng": 130.4082999,
+      "buzz": 63,
+      "area": "Nakasu",
+      "price": "¥",
+      "rating": "3.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8299763336248263788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 12:00 AM",
+        "Tuesday: 6:00 PM – 12:00 AM",
+        "Wednesday: 6:00 PM – 12:00 AM",
+        "Thursday: 6:00 PM – 12:00 AM",
+        "Friday: 6:00 PM – 12:00 AM",
+        "Saturday: 6:00 PM – 12:00 AM",
+        "Sunday: 6:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nakasu Yataiyokocho is considered a tourist attraction for both locals and overseas guests. The place truly comes to life after 7pm.\n\nWe started our e...",
+          "author": "Alvin Li",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "There may be a long waiting time, but once you pick a stall to your liking, you will enjoy the local, cramped, great dining.\n\nThere are plenty of food...",
+          "author": "Ilan Kader",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Bustling and sense of traditional stalls, super busy during the weekends. Roughly 10 stalls with ramens, grilled and beers.\n\nVery good vibes and nice ...",
+          "author": "百聞は一見に如かず",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pain Stock Tenjin",
+      "cat": "Bakery",
+      "lat": 33.5916517,
+      "lng": 130.40404189999998,
+      "buzz": 62,
+      "area": "Fukuoka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end bakeshop showcasing a diverse array of baked goods in a rustic-chic atm",
+      "summary": "High-end bakeshop showcasing a diverse array of baked goods in a rustic-chic atmosphere.",
+      "websiteUri": "https://stockonlineshop.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3506534535511288643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-406-5178",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 8:00 AM – 7:00 PM",
+        "Wednesday: 8:00 AM – 7:00 PM",
+        "Thursday: 8:00 AM – 7:00 PM",
+        "Friday: 8:00 AM – 7:00 PM",
+        "Saturday: 8:00 AM – 7:00 PM",
+        "Sunday: 8:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We can early, about 15 minutes before they opened and then waited another 20 minutes but once I tried the bread, I understood why the wait was so long...",
+          "author": "Britz Man",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The mentaiko loaf bread (no. 1 recommended) is the bread to get (though all other breads were good too). Crispy on the outside, soft and flavorful on ...",
+          "author": "Nicholas Chan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The breads are all so yummy there! We waited for an hour in the line on a rainy day on Saturday about 8:30 and finally got into the store and it took ...",
+          "author": "Tina Tian",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "博多",
+      "cat": "Takeout",
+      "lat": 33.591346699999995,
+      "lng": 130.4191895,
+      "buzz": 61,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.h-bt.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16887012789156441814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-431-1441",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Bus terminal building includes Daiso, Kinokuniya, and Nidori stores, as well as a variety of restaurants. Quite convenient for shopping.",
+          "author": "Rodney Gottula",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The mall near Hakata Station is okay convenient location and a decent selection of shops, but nothing particularly special. It’s a good spot if you ne...",
+          "author": "Marcel",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The woman at the ticket office was neither smart nor friendly.\nThe man kindly solved the problem.\nI think this is a matter of willingness to help.",
+          "author": "LIM",
+          "time": "3 months ago"
+        }
+      ],
+      "nameOriginal": "博多バスターミナル",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dacomecca",
+      "cat": "Bakery",
+      "lat": 33.5874397,
+      "lng": 130.4193439,
+      "buzz": 59,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://dacomecca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3049944856696640556&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-477-1050",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best Item is Mentaiko Bread.\nAlso tried the Pork with Sauerkraut Bun. Both of these hot items were delicious. Especially enjoyed the Pork Bun which ha...",
+          "author": "Sakurazaki Naoki",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Located right near Hakata Station, this bakery is in such a convenient spot. I completely understand why it's so popular now! They have a huge variety...",
+          "author": "Siti Fatimah",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loads of varieties!! Everything we bought was delicious!\n\nFor the sandwich, I reckon the sausage!! It is grilled in-house, smoky and not salty! ❤️ -WI...",
+          "author": "Jecael Maree Kaw",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "I’m donut ?",
+      "cat": "Cafe",
+      "lat": 33.588482899999995,
+      "lng": 130.4023833,
+      "buzz": 50,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "3.7",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/i.m.donut",
+      "googleMapsUri": "https://maps.google.com/?cid=918517573977431702&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Soft, Cloud-Like Perfection in Fukuoka\n\nI Am Donut? in Fukuoka totally lived up to the hype! and honestly, even exceeded it. I didn’t expect to be tha...",
+          "author": "Kathy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Cashless payment is lame, simple as that. Everything else is perfect.\n\nHuge variety of fresh made donuts, savory and sweet. The store is small but the...",
+          "author": "Ramencafe",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best donuts I've ever had! I went 3 times so far. I wish I could have them in Europe.\n\nThe classic flavours (nama or brioche) are the best, my favouri...",
+          "author": "Linda R",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "I’m donut ? 福岡店",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fukuoka nakasu Food Stalls Street",
+      "cat": "Japanese",
+      "lat": 33.5899407,
+      "lng": 130.4089399,
+      "buzz": 46,
+      "area": "Fukuoka",
+      "price": "¥",
+      "rating": "3.7",
+      "reviews": "707",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 707 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6478615020334360372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It is an experience to be able to eat a light dinner, semi-alfresco style under the late autumn night sky in Fukuoka. Steam coming through the boiler ...",
+          "author": "Mark Yeo",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The stalls started around 5.00 pm along the riverside. There are about 20 stalls selling various kinds of light Japanese foods. Prices are not cheap. ...",
+          "author": "eddie chua",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Recommend if u want some local feel - ok la - Simple and nice place; not many stands but foods are quite nice - local foods, u can grab a beer, evenin...",
+          "author": "Anita Yiu",
+          "time": "3 months ago"
+        }
+      ],
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

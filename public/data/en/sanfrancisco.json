@@ -1,0 +1,1588 @@
+{
+  "id": "sanfrancisco",
+  "name": "San Francisco",
+  "nameKo": "샌프란시스코",
+  "lat": 37.7749,
+  "lng": -122.4194,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:03.680Z",
+  "brief": [
+    "<strong>House of Prime Rib</strong> is the hottest in San Francisco with Buzz 87. <strong>The Buena Vista</strong> (Buzz 86) and <strong>Tony's Pizza Napoletana</strong> (Buzz 83) follow closely.",
+    "Hot zones in San Francisco: San Francisco. <strong>5</strong> places with Buzz 80+.",
+    "Top category in San Francisco: <strong>American</strong> (6 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "House of Prime Rib",
+      "cat": "French",
+      "lat": 37.7934329,
+      "lng": -122.42273200000001,
+      "buzz": 87,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 7.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Old-school, English-style restaurant serving acclaimed prime rib & martinis sinc",
+      "summary": "Old-school, English-style restaurant serving acclaimed prime rib & martinis since the 1940s.",
+      "websiteUri": "http://houseofprimerib.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=4535787543201006809&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-885-4605",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 10:00 PM",
+        "Tuesday: 5:00 – 10:00 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 10:00 PM",
+        "Friday: 5:00 – 10:00 PM",
+        "Saturday: 4:00 – 10:00 PM",
+        "Sunday: 4:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Got a last minute RSVP @10pm. Arrived early and the host graciously seated us almost half hour earlier than our reservation. My last meal here was mor...",
+          "author": "Michael N.",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience. Highly recommend for solo or duo travelers, not so much parties.\n\nIf no reservation, come as soon or before they open and put name o...",
+          "author": "Sean Zheyuan Tang",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The portions are amazing!!! Fresh food!!! I showed up exactly before they open to get me a seat at the BAR WITH NO RESERVATIONS!! And I got a seat!! T...",
+          "author": "SamisTina Samara",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Buena Vista",
+      "cat": "American",
+      "lat": 37.8065338,
+      "lng": -122.42071849999999,
+      "buzz": 86,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 8.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Opened in 1916, this corner spot serves its signature Irish coffee alongside Ame",
+      "summary": "Opened in 1916, this corner spot serves its signature Irish coffee alongside American staples.",
+      "websiteUri": "http://www.thebuenavista.com/home/home.html",
+      "googleMapsUri": "https://maps.google.com/?cid=14927879775871877059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-474-5044",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Alright, I had a great time here. Known this place for ages but finally went, especially for the Irish Coffee. We went around an hr after they open an...",
+          "author": "Christopher T",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Known for their Irish coffees. Kind of a tourist trap, due to location right next to Ghirardelli square.  But also a SF staple!\n\nSpace- old school bar...",
+          "author": "Sharlene Simon",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Visited for breakfast with my family and really enjoyed the experience. The café has a cosy, welcoming feel with a menu that offers plenty of great op...",
+          "author": "Shane J",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tony's Pizza Napoletana",
+      "cat": "Italian",
+      "lat": 37.8003815,
+      "lng": -122.4090457,
+      "buzz": 83,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$10~$60",
+      "rating": "4.5",
+      "reviews": "9.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling Italian eatery with varied pizza options from coal-fired to Roman-style",
+      "summary": "Bustling Italian eatery with varied pizza options from coal-fired to Roman-style, plus beer on tap.",
+      "websiteUri": "http://tonyspizzanapoletana.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13813662513369709376&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-835-9888",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Tony’s Pizza Napoletana in San Francisco is a must-stop for any pizza lover. The menu has tons of styles to choose from, and every slice tastes fresh,...",
+          "author": "Sukhpreet",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Delicious, authentic, romantic, and delicious!!\nWent for dinner around 7:30 pm on a Thursday with my girlfriend and there was no wait for a table outs...",
+          "author": "Aryan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Seeing the pizza made from scratch and cooked in the coal fire oven was fantastic. The authentic Italian style for making real pizza compared to any o...",
+          "author": "Kat K",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fairmont San Francisco",
+      "cat": "Restaurant",
+      "lat": 37.7923897,
+      "lng": -122.41044429999998,
+      "buzz": 80,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxe landmark lodging offering plush quarters, some with bay views, plus refined",
+      "summary": "Luxe landmark lodging offering plush quarters, some with bay views, plus refined dining & a spa.",
+      "websiteUri": "https://www.fairmont.com/san-francisco/?goto=fiche_hotel&code_hotel=A576&merchantid=seo-maps-US-A576&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=932337608444387060&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-772-5000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a great stay here with fantastic views. Recommend the tower rooms. Take time to wander and read about the history of the place. Reminds me of grov...",
+          "author": "John",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s always been my dream to stay here and we were finally able to make it come true this December! My sister and I were attending an event at the Mas...",
+          "author": "Bryanna Gallagher",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed at the Fairmont San Francisco during a recent trip, and it really does live up to its reputation. The hotel itself feels like a historic land...",
+          "author": "Julio Garcia",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sotto Mare",
+      "cat": "Italian",
+      "lat": 37.7997503,
+      "lng": -122.40834489999999,
+      "buzz": 80,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$30~$50",
+      "rating": "4.6",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Neighborhood spot with nautical decor and a menu of pasta, cioppino, and other I",
+      "summary": "Neighborhood spot with nautical decor and a menu of pasta, cioppino, and other Italian-style seafood.",
+      "websiteUri": "http://sottomaresf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11842344414635121701&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-398-3181",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:00 PM",
+        "Tuesday: 11:30 AM – 9:00 PM",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 11:30 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a very warm welcome by staff and was seated in the downstairs banquet area. Atmosphere is lively and the food was so fresh. We started out with th...",
+          "author": "T",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such amazing Italian food!! Ordered a half dozen of east + west oysters. I personally prefer east cuz it’s sweater. Absolutely favorite is the seafood...",
+          "author": "Sy W",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Located in the heart of Little Italy, North Beach San Francisco.  This is my favorite place for classic cioppino, fresh oysters and marinated Dungenes...",
+          "author": "Richard H",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "In-N-Out Burger",
+      "cat": "American",
+      "lat": 37.8077951,
+      "lng": -122.41851189999998,
+      "buzz": 79,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic burger chain serving customizable burgers, hand-cut fries & shakes.",
+      "summary": "Classic burger chain serving customizable burgers, hand-cut fries & shakes.",
+      "websiteUri": "https://locations.in-n-out.com/154",
+      "googleMapsUri": "https://maps.google.com/?cid=10373071729987273145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 800-786-1000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 1:00 AM",
+        "Tuesday: 10:30 AM – 1:00 AM",
+        "Wednesday: 10:30 AM – 1:00 AM",
+        "Thursday: 10:30 AM – 1:00 AM",
+        "Friday: 10:30 AM – 1:30 AM",
+        "Saturday: 10:30 AM – 1:30 AM",
+        "Sunday: 10:30 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited December 16, 2025\n\nFive stars without hesitation. We are heading out tomorrow on a 17 day cruise to Hawaii and flew into San Francisco a day e...",
+          "author": "Foodieextreme Foodieextreme",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was the first thing I wanted to try coming all the way from MI and being in the area I had to see if it was worth the hype!!! I enjoyed the toast...",
+          "author": "Alyssia Hall",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Stopped by the In-N-Out at Pier 39 while visiting San Francisco. It was pretty packed, but the line moved along fairly quickly considering how busy it...",
+          "author": "Omar",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD"
+    },
+    {
+      "name": "La Taqueria",
+      "cat": "Mexican",
+      "lat": 37.7508961,
+      "lng": -122.41808669999999,
+      "buzz": 78,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "This no-frills taqueria serves Mexican eats, including famed traditional-style, ",
+      "summary": "This no-frills taqueria serves Mexican eats, including famed traditional-style, rice-free burritos.",
+      "websiteUri": "https://lataqueriasf.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=2449088951294747765&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-285-7117",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 11:00 AM – 8:45 PM",
+        "Thursday: 11:00 AM – 8:45 PM",
+        "Friday: 11:00 AM – 8:15 PM",
+        "Saturday: 11:00 AM – 8:15 PM",
+        "Sunday: 11:00 AM – 7:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We came here today because we had often seen long lines outside and were curious to try it ourselves. For the burritos, I ordered the beef tongue, and...",
+          "author": "Ati Goli",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The burrito here was incredible, you watch them grill the meat fresh and all the ingredients were high quality and you can tell by the test. They reco...",
+          "author": "David Murillo",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I finally had the chance to taste what is arguably the most famous burrito in all of SF. I went close to noon on weekday, and the queue was about 15 m...",
+          "author": "Suman Hazra",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Tartine Bakery",
+      "cat": "Cafe",
+      "lat": 37.761434699999995,
+      "lng": -122.42408209999999,
+      "buzz": 76,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Organic ingredients provide the makings for breakfast pastries, hot pressed sand",
+      "summary": "Organic ingredients provide the makings for breakfast pastries, hot pressed sandwiches & coffee.",
+      "websiteUri": "http://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6926389544917822571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-487-2600",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:00 PM",
+        "Tuesday: 7:30 AM – 6:00 PM",
+        "Wednesday: 7:30 AM – 6:00 PM",
+        "Thursday: 7:30 AM – 6:00 PM",
+        "Friday: 7:30 AM – 6:00 PM",
+        "Saturday: 7:30 AM – 6:00 PM",
+        "Sunday: 7:30 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visiting Tartine Bakery was honestly one of those “this is why people rave about it” moments for me. The moment I walked in, the smell of freshly bake...",
+          "author": "Aditi Bhattacharya",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of the famous bakeries in San Francisco, this shop prepares its pastries on-site. Although there was a line when we arrived in the morning, it mov...",
+          "author": "Dharma M",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I was rather unimpressed with the baked goods from this this bakery, the service was friendly and efficient and it's definitely got a busy big vibe an...",
+          "author": "Burt",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alamo Drafthouse Cinema New Mission",
+      "cat": "Bar",
+      "lat": 37.7562178,
+      "lng": -122.4191225,
+      "buzz": 76,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish theater chain for new & classic films features cocktails & creative bite",
+      "summary": "Stylish theater chain for new & classic films features cocktails & creative bites served seat-side.",
+      "websiteUri": "https://drafthouse.com/sf/theater/new-mission",
+      "googleMapsUri": "https://maps.google.com/?cid=15224872426782469719&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-549-5959",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I want to give the Alamo Drafthouse 5 stars because I love seeing films in the movie theatre and the New Mission is such an iconic cinema with all of ...",
+          "author": "Gina LoBuglio",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "The experience has gone down a lot. I've gone here consistently since 2021. Everyone should know about the new policy where you have to use your phone...",
+          "author": "Rechee J",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "It was my first time watching a movie at this theater, and it was really fun. You could order some light bites and drinks at your seat. Write down you...",
+          "author": "Alice Hou",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "USD"
+    },
+    {
+      "name": "La Mar Cocina Peruana San Francisco",
+      "cat": "Seafood",
+      "lat": 37.797239,
+      "lng": -122.39539219999999,
+      "buzz": 73,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Celeb chef Gastón Acurio serves Peruvian seafood in a large, partially outdoor s",
+      "summary": "Celeb chef Gastón Acurio serves Peruvian seafood in a large, partially outdoor space on the pier.",
+      "websiteUri": "https://lamarcebicheria.com/san-francisco/",
+      "googleMapsUri": "https://maps.google.com/?cid=12288100453195726903&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-397-8880",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Saturday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Sunday: 11:30 AM – 2:30 PM, 5:00 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We had a great visit to La Mar. The space is beautiful and very spacious, and we were seated right by the window inside the tent with a nice view of t...",
+          "author": "Kimberly Do",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had lunch today at La Mar and absolutely loved it. I already knew and enjoyed back when I lived in Miami, so coming to this San Francisco location fel...",
+          "author": "Patricia Gebrael",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Peruvian food is rapidly becoming one of my favorite types of cuisine. La Mar is a delicious restaurant with great food options to choose from. We din...",
+          "author": "Bay Area Reviews",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Golden Gate Fortune Cookie Factory",
+      "cat": "Bakery",
+      "lat": 37.7957222,
+      "lng": -122.4073361,
+      "buzz": 73,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Landmark bakery preparing homemade fortune cookies in a tiny open kitchen, with ",
+      "summary": "Landmark bakery preparing homemade fortune cookies in a tiny open kitchen, with tours available.",
+      "websiteUri": "https://www.goldengatefortunecookies.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16930207791946126224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-806-8243",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 7:00 PM",
+        "Tuesday: 9:00 AM – 7:00 PM",
+        "Wednesday: 9:00 AM – 7:00 PM",
+        "Thursday: 9:00 AM – 7:00 PM",
+        "Friday: 9:00 AM – 7:00 PM",
+        "Saturday: 9:00 AM – 7:00 PM",
+        "Sunday: 9:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Personalized Fortune Cookies for Tea Ceremony Party Favors. Consistent Product, Diligent Craftmanship, Unique Experience, Memorable and Delicious!\nWe ...",
+          "author": "Tracy & Davis Sabatino",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was following Google map and got lost right in front of the factory, as I didn't expect such a small humble entrance. 😅😅\nInside of the factory was...",
+          "author": "jin hee ahn",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cute hole in the wall spot that has been around for a long time and is a must go to while exploring china town! They give you hot fortune cookies and ...",
+          "author": "Michelle M",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Kokkari Estiatorio",
+      "cat": "Takeout",
+      "lat": 37.7970323,
+      "lng": -122.3997559,
+      "buzz": 71,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Taverna-inspired cuisine served in a candlelit, wood-beamed dining room that att",
+      "summary": "Taverna-inspired cuisine served in a candlelit, wood-beamed dining room that attracts a chic crowd.",
+      "websiteUri": "https://kokkari.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12957869814535908416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-981-0983",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:00 – 10:00 PM",
+        "Saturday: 5:00 – 10:00 PM",
+        "Sunday: 5:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was planning to try this SF staple for a while and was not disappointed. Beautiful lively restaurant, amazing food and great service. It wasn’t easy...",
+          "author": "Аlisa Paludeti",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great interior design, many details that keep you engaged with the space as you enjoy the food. Food was exceptional. Reasonably priced for the qualit...",
+          "author": "Christos Bletsios",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We had a reservation on Sunday. It was nice that they had the exact table ready for us - they were just opening back up at 5pm. The waitress was atten...",
+          "author": "Manda E",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 4
+    },
+    {
+      "name": "SPARK Social SF",
+      "cat": "Bar",
+      "lat": 37.7707793,
+      "lng": -122.39143070000002,
+      "buzz": 70,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rotating menu of local food trucks plus beer & sangria in a festive outdoor sett",
+      "summary": "Rotating menu of local food trucks plus beer & sangria in a festive outdoor setting.",
+      "websiteUri": "http://sparksocialsf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13058251630736931626&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Thursday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 4:00 – 9:00 PM",
+        "Saturday: 11:00 AM – 9:00 PM",
+        "Sunday: 11:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a treat it was to find an outdoor venue with so many different dining options.\nWe were at the nearby UCSF hospital for Business & were looking fo...",
+          "author": "Brent Thompson",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lots of options and consistently good food quality, but the prices are on par with sit-down restaurants. Still, it’s a fun place to hang out with cowo...",
+          "author": "Hana K",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cool food truck neighborhood. Sheltered benches to eat if you need to find a place to get out of the chill and warm up. Fire pits needed to be rented ...",
+          "author": "Csilla Zsuzsa",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "The Grove Restaurant & Bar",
+      "cat": "American",
+      "lat": 37.786542399999995,
+      "lng": -122.40198620000001,
+      "buzz": 69,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular spot for American home cooking in a mountain-lodge-like setting with com",
+      "summary": "Popular spot for American home cooking in a mountain-lodge-like setting with communal seats.",
+      "websiteUri": "https://www.thegrovesf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8426102553862613404&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-655-9194",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 10:00 PM",
+        "Tuesday: 7:30 AM – 10:00 PM",
+        "Wednesday: 7:30 AM – 10:00 PM",
+        "Thursday: 7:30 AM – 10:00 PM",
+        "Friday: 7:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The atmosphere is killer. Loved how it looks inside with the huge trees, lights, and multiple floors. It’s almost like one of those romantic movie fil...",
+          "author": "snarkyguy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely LOVED this place! Service & food was unbelievable. Truly a hidden gem. Can’t WAIT to go back here next time I’m in SF.\n\nAmazing goat cheese...",
+          "author": "Alex Cruz",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent vibe. Was here during SB weekend so it was busy.\nYou place your order first and then find seating. Plenty of space and you have the option o...",
+          "author": "PhillyNEFL",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tartine Manufactory",
+      "cat": "American",
+      "lat": 37.7618278,
+      "lng": -122.41189720000001,
+      "buzz": 68,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bread is the star here, whether heritage grain loaves, sweet pastries or rustic ",
+      "summary": "Bread is the star here, whether heritage grain loaves, sweet pastries or rustic sandwiches.",
+      "websiteUri": "https://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9860582280079748003&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-757-0007",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐ 5 Stars\nTartine Bakery absolutely lives up to the hype. From the moment we walked in, the service was warm, attentive, and genuinely welcoming. ...",
+          "author": "Thomas Reeh",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We went to this popular place for brunch. The line was long but it did move quickly. There was ample space indoors to sit. The service was quick.\nWe o...",
+          "author": "Lisa HD",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The sourdough bread at Tartine is the best in the city. Manufactory is their best spot for brunch (other locations are smaller, more cramped and the S...",
+          "author": "Sylwia K",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waterbar Restaurant",
+      "cat": "Seafood",
+      "lat": 37.7904926,
+      "lng": -122.3890417,
+      "buzz": 68,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish seafood spot with oysters, a horseshoe-shaped bar, and patio with up-clo",
+      "summary": "Stylish seafood spot with oysters, a horseshoe-shaped bar, and patio with up-close views of Bay Bridge.",
+      "websiteUri": "https://www.waterbarsf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12626790939350947437&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-284-9922",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:00 PM",
+        "Tuesday: 11:30 AM – 9:00 PM",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 11:30 AM – 9:30 PM",
+        "Saturday: 11:30 AM – 9:30 PM",
+        "Sunday: 11:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great experience with our baby! The staff sooo nice to us and super helpful~\nThe food is great ~ the oyster of the day is only $1.5!!! Can’t believe i...",
+          "author": "Yusi",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I got surprised here for a birthday dinner date. We got here almost 20 minutes late to our reservation. We called ahead of time to give them a heads u...",
+          "author": "Sriharsha A.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve been coming to Waterbar for over seven years, and moments like today remind me why this place is truly special.\n\nEvery Friday, Waterbar offers th...",
+          "author": "Alessandra Silva",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Mensho Tokyo SF",
+      "cat": "Japanese",
+      "lat": 37.7867348,
+      "lng": -122.41434309999998,
+      "buzz": 62,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "American spin-off of Tokyo’s standout ramen brand brings a variety of combos to ",
+      "summary": "American spin-off of Tokyo’s standout ramen brand brings a variety of combos to petite, modern digs.",
+      "websiteUri": "https://mensho.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17252469779755439990&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 10:00 PM",
+        "Tuesday: 5:00 – 10:00 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 10:00 PM",
+        "Friday: 4:00 – 11:00 PM",
+        "Saturday: 4:00 – 11:00 PM",
+        "Sunday: 4:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’ve eaten at the OG Jikasei Mensho in Tokyo, and somehow this spot in SF holds its own. The flavors genuinely compare.\n\nThe GKO Vegan is my forever o...",
+          "author": "Singinsaturday",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "I tried the GKO and the Signature ramen at Mensho Tokyo after hearing all the hype (and knowing it’s Michelin-listed), and overall I left feeling a bi...",
+          "author": "Will",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mensho Tokyo SF is a cute little ramen spot in the Tenderloin. Went here by 5pm on a Tuesday, and was able to get easy seating for two people. Street ...",
+          "author": "Monique Obiniana",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dumpling Home",
+      "cat": "Chinese",
+      "lat": 37.7758205,
+      "lng": -122.42263609999998,
+      "buzz": 62,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, colorful eatery dishing up fried, steamed, or boiled dumplings, plus noo",
+      "summary": "Casual, colorful eatery dishing up fried, steamed, or boiled dumplings, plus noodles and small plates.",
+      "websiteUri": "http://www.dumplinghome.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18262744718463610406&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-503-1666",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:15 PM, 5:00 – 8:15 PM",
+        "Tuesday: 11:30 AM – 2:15 PM, 5:00 – 8:15 PM",
+        "Wednesday: 11:30 AM – 2:15 PM, 5:00 – 8:15 PM",
+        "Thursday: 11:30 AM – 2:15 PM, 5:00 – 8:15 PM",
+        "Friday: 11:30 AM – 2:15 PM, 5:00 – 8:45 PM",
+        "Saturday: 11:30 AM – 2:15 PM, 5:00 – 8:45 PM",
+        "Sunday: 11:30 AM – 2:15 PM, 5:00 – 8:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We had the steamed Beef Xiao Long Bao (8 pieces). Although we’re not very familiar with Chinese cuisine, we really enjoyed it. The dumplings were smoo...",
+          "author": "Azadeh Dadgar",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Their fried bun tastes better than the XLB, also very juicy. I got my pants ruined bc of the juice and that’s on me. So becareful. Use the little spoo...",
+          "author": "Jay Wu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Steamed dumplings (Xiao long bao) are amazing. We ordered one spicy and one squash/shrimp.\nPan fired dumplings are not the best in Bay Area, I’ll give...",
+          "author": "Alexica Qian",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wayfare Tavern",
+      "cat": "American",
+      "lat": 37.7921097,
+      "lng": -122.3999688,
+      "buzz": 60,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular upscale eatery serving Tyler Florence's American fare in a British pub-s",
+      "summary": "Popular upscale eatery serving Tyler Florence's American fare in a British pub-style setting.",
+      "websiteUri": "https://www.wayfaretavern.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3987028339363157431&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-772-9060",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:00 PM",
+        "Tuesday: 11:30 AM – 9:00 PM",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 11:30 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Was grateful to get a reservation on Valentines Day! My niece called them and they were able to seat a group of us (7) within an hour. Excellent servi...",
+          "author": "Aimee Arreygue",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Excellent food it was perfect. The portions are shareable and I really really enjoyed the mashed potato Buratta. All the portions are so big.\n\nService...",
+          "author": "MH Apin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lunch was excellent. I had the salmon entrée with Brussels sprouts and the lemonade of the day — everything was cooked perfectly. I usually order thei...",
+          "author": "Shannon",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Arsicault Bakery",
+      "cat": "Bakery",
+      "lat": 37.7808373,
+      "lng": -122.4133492,
+      "buzz": 60,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy bakeshop with modern decor offering typical French fare like croissants &",
+      "summary": "Trendy bakeshop with modern decor offering typical French fare like croissants & quiche.",
+      "websiteUri": "https://arsicault-bakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12431703149500480606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-926-5155",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:00 PM",
+        "Tuesday: 8:00 AM – 3:00 PM",
+        "Wednesday: 8:00 AM – 3:00 PM",
+        "Thursday: 8:00 AM – 3:00 PM",
+        "Friday: 8:00 AM – 3:00 PM",
+        "Saturday: 8:00 AM – 3:00 PM",
+        "Sunday: 8:00 AM – 3:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It IS what it’s claimed to be — they are one of the best croissant makers in the city. I got a chocolate almond croissant with a drip coffee and it wa...",
+          "author": "Millie the Cat",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Arsicault Bakery was exceptional! The cinnamon croissant and all our pastries were insanely good, and the Londoner sandwich was delicious too. Great c...",
+          "author": "Remi Tayar",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious and fresh!!!\nFor all the vegetarians who don’t like egg washed croissants this is the place!!! None of the  croissants had that eggy flavor ...",
+          "author": "Sandhya Prashant",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Safeway",
+      "cat": "Bakery",
+      "lat": 37.769175499999996,
+      "lng": -122.4278748,
+      "buzz": 60,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "3.8",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Longtime supermarket chain carrying brand-name & house-label groceries, plus a d",
+      "summary": "Longtime supermarket chain carrying brand-name & house-label groceries, plus a deli, bakery & more.",
+      "websiteUri": "https://local.safeway.com/safeway/ca/san-francisco/2020-market-st.html",
+      "googleMapsUri": "https://maps.google.com/?cid=13147609849703900207&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-861-7660",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:00 PM",
+        "Tuesday: 6:00 AM – 9:00 PM",
+        "Wednesday: 6:00 AM – 9:00 PM",
+        "Thursday: 6:00 AM – 9:00 PM",
+        "Friday: 6:00 AM – 9:00 PM",
+        "Saturday: 6:00 AM – 9:00 PM",
+        "Sunday: 6:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great location for the downtown area of San Francisco, due to being on the path of public transit just off Market Street. The bakery really knows how ...",
+          "author": "Art USA",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I truly appreciate this particular Safeway on Church & Market  location! The cashiers, managers, and all the employees who work the afternoon shift, t...",
+          "author": "Queen of Me",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I bought green noodles at this store. When I decided to make something with the noodles I found they were not wheat free/gluten free. So, I came to ma...",
+          "author": "Gennifer Mary Elizabeth Carter",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "cat": "American",
+      "lat": 37.7872434,
+      "lng": -122.4074588,
+      "buzz": 60,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "3.8",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "American chain restaurant offering sizable portions from a vast menu including s",
+      "summary": "American chain restaurant offering sizable portions from a vast menu including signature cheesecake",
+      "websiteUri": "https://locations.thecheesecakefactory.com/ca/san-francisco-34.html?utm_source=Google&utm_medium=Maps&utm_campaign=Google+Places",
+      "googleMapsUri": "https://maps.google.com/?cid=2634884257418276549&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-391-4444",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a great meal at The Cheesecake Factory in Union Square. The food was solid as always - generous portions and reliable favourites. We had sliders w...",
+          "author": "MJ Tio",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Came here with some friends and went to the balcony for the nice views!\n\nGood:\n- The place is a lot fancier and upscale than expected for a big chain\n...",
+          "author": "Jenny Xu",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m surprised by the low reviews. I had lunch here today and everything was great—from the bread starter to the main course and dessert. The Peruvian ...",
+          "author": "Efendi Lim",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "R & G Lounge",
+      "cat": "Chinese",
+      "lat": 37.794115,
+      "lng": -122.40494199999999,
+      "buzz": 59,
+      "area": "San Francisco",
+      "price": "$",
+      "priceRange": "$30~$50",
+      "rating": "4.3",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Celebrated Cantonese grub, dished out in a basic downstairs space & more formal ",
+      "summary": "Celebrated Cantonese grub, dished out in a basic downstairs space & more formal upstairs room.",
+      "websiteUri": "https://www.rnglounge.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9919333893051552971&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-982-7877",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Definitely going back if I’m in SF. If you ever wondered what kind of Chinese restaurants are good and authentic this place is. You know it’s legit wh...",
+          "author": "Jessica T.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a fabulous meal!\nIncredibly delicious food, really efficient and caring service, and great vibe!\n\nWe loved the salt and pepper crab, the eggplant...",
+          "author": "Sanaya Bharucha",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "R&G Lounge gets two stars from me because the Peking duck experience was really disappointing. For the price and the restaurant’s reputation, the way ...",
+          "author": "City Mom In The Burbs",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holiday Inn San Francisco-Golden Gateway by IHG",
+      "cat": "Bar",
+      "lat": 37.7898079,
+      "lng": -122.42194710000001,
+      "buzz": 58,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Straightforward high-rise lodging with a laid-back restaurant & a bar, plus a gy",
+      "summary": "Straightforward high-rise lodging with a laid-back restaurant & a bar, plus a gym & an outdoor pool.",
+      "websiteUri": "https://www.ihg.com/holidayinn/hotels/us/en/san-francisco/sfogg/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-US-_-SFOGG",
+      "googleMapsUri": "https://maps.google.com/?cid=17873551672904412049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-441-4000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’m going to give this hotel 5 stars! Straight to the point..this hotel provided me with what I was looking for..close to the show I was attending and...",
+          "author": "Tiffany H.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Incredible views! Oldish building but nicely laid out. Rooms are somewhat small but perfectly adequate: big bed, huge window, climate control, hot sho...",
+          "author": "Naz Stobe-Kirst",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Holiday Inn in San Francisco, located in the heart of San Francisco in the Polk Gulch District, serves business travelers and tourists well. Locat...",
+          "author": "Edward J Rutyna",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Safeway",
+      "cat": "Bakery",
+      "lat": 37.8044671,
+      "lng": -122.4328651,
+      "buzz": 53,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Longtime supermarket chain carrying brand-name & house-label groceries, plus a d",
+      "summary": "Longtime supermarket chain carrying brand-name & house-label groceries, plus a deli, bakery & more.",
+      "websiteUri": "https://local.safeway.com/safeway/ca/san-francisco/15-marina-blvd.html",
+      "googleMapsUri": "https://maps.google.com/?cid=2918524568391085250&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-563-4946",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 12:00 AM",
+        "Tuesday: 5:00 AM – 12:00 AM",
+        "Wednesday: 5:00 AM – 12:00 AM",
+        "Thursday: 5:00 AM – 12:00 AM",
+        "Friday: 5:00 AM – 12:00 AM",
+        "Saturday: 5:00 AM – 12:00 AM",
+        "Sunday: 5:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I have been a daily customer at this Marina Safeway for over a year. Anything was ok until this illegal and traumatizing experience I had on March 3rd...",
+          "author": "Sf Resident",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow, I just had a great experience at this store with Sunny at customer service!  Did an online order and ran into an issue with a coupon not being ap...",
+          "author": "ford vantyle",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was at the self-checkout lane today 1/27/2026 at 5:34 PM and I've never seen someone working so fast and polite at the same time taking care of the ...",
+          "author": "Corgis mclean",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "Bakery",
+      "lat": 37.7687595,
+      "lng": -122.42705249999997,
+      "buzz": 51,
+      "area": "San Francisco",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eco-minded chain with natural & organic grocery items, housewares & other produc",
+      "summary": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/2001marketstreet?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=6353588238324409422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-626-1430",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I visited the Whole Foods Market in San Francisco. It was a bit smaller than what I am used to, but that is pretty normal for the city. I was happy to...",
+          "author": "Lydia Chu",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Grocery Store located on 2001 Market Street\n\nAmerica Healthiest Grocery Store\n\nOpen 7 days a week\nMonday to Sunday 08:00-22:00\nCoffee bar open until 1...",
+          "author": "Steve Dalphrase Woodman",
+          "time": "a year ago"
+        },
+        {
+          "rating": 1,
+          "text": "I usually shop at wholefood at California St and I loved it. it’s my first time to shop at this location. The vegetables quality is much lower in this...",
+          "author": "Alex Liu",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    }
+  ]
+}

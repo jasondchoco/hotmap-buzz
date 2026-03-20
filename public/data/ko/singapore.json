@@ -1,0 +1,1706 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "nameKo": "싱가포르",
+  "lat": 1.3521,
+  "lng": 103.8198,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:22.844Z",
+  "brief": [
+    "<strong>마리나 베이 샌즈 싱가포르</strong>이(가) 싱가포르에서 Buzz 94으로 가장 뜨겁습니다. <strong>라우 파삿</strong> (Buzz 88)과 <strong>맥스웰 푸드 센터</strong> (Buzz 87)이 뒤를 잇고 있습니다.",
+    "싱가포르의 핫존: 10 Bayfront Ave, 18 Raffles Quay, 1 Kadayanallur St 일대. Buzz 80 이상 <strong>5곳</strong>.",
+    "싱가포르 인기 카테고리: <strong>레스토랑</strong> (21곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "마리나 베이 샌즈 싱가포르",
+      "cat": "레스토랑",
+      "lat": 1.2837574999999999,
+      "lng": 103.8591065,
+      "buzz": 94,
+      "area": "10 Bayfront Ave",
+      "price": "S$",
+      "rating": "4.7",
+      "reviews": "62.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 62.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 62.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "여러 레스토랑과 바가 있는 고급 호텔로 만 전망이 내려다보이며 스파와 루프톱 수영장이 있습니다.",
+      "summary": "여러 레스토랑과 바가 있는 고급 호텔로 만 전망이 내려다보이며 스파와 루프톱 수영장이 있습니다.",
+      "websiteUri": "https://www.marinabaysands.com/?utm_source=google&utm_medium=GMB&utm_campaign=hotel_info_main",
+      "googleMapsUri": "https://maps.google.com/?cid=174684905472875991&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6688 8868",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매우 비싸지만 가격이 아깝진 않았다.\n직원들도 매우 친절하고 객실 컨디션 좋고 전망도 좋음.\n그리고 최고의 인피니티풀까지.\n싱가포르에서 한번은 묵을만한 가치가 있음.",
+          "author": "동거노인",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "싱가포르를 여행하면서 이 건물은 비켜 갈 수가 없다.\n지하철에서 내려서 걷다보면 자연히 이 건물속이다.\n푸드 코트에서 음식은 서너차례 먹었지만 상점들은 가격이 꽤 나가는 럭셔리 상점위주라 나 하고는 상관없고 건물은 무지하게 크고 여러곳으로 연결되어 있다\n컨벤션센터,애플...",
+          "author": "Ilsung Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "숙박했어요 !\n28층 이였고 뷰는 나쁘지 않았어요 ㅎ 지하철역과 백화점이 이어져있어서 비가 계속 왔지만 큰 불편함 없이 다닐 수 있는 것 같아요\n\n호텔안에 초콜릿이나 차 어매니티 같은건 기본 적으로 재공되서 마음에 들었어요 변기도 자동으로 뚜껑 열리고 물도 자동으로 내...",
+          "author": "쿠키/Cookie",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "라우 파삿",
+      "cat": "레스토랑",
+      "lat": 1.2805121,
+      "lng": 103.8503809,
+      "buzz": 88,
+      "area": "18 Raffles Quay",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.4",
+      "reviews": "37.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 37.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 37.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "CBD에 있는 재건된 빅토리아 양식의 호커 센터로 지역 별미와 세계 음식을 판매하는 가판대가 있습니다.",
+      "summary": "CBD에 있는 재건된 빅토리아 양식의 호커 센터로 지역 별미와 세계 음식을 판매하는 가판대가 있습니다.",
+      "websiteUri": "https://laupasat.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=18296669017417104736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6220 2138",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있는 음식이 많은 곳으로 멀라이언 파크에서 좀 멀기는 하지만 호커센터 체험상 한번 가 보기를 추천한다. 점심시간에는 직장인들이 너무 많아 자리 잡기도 힘들다. 이곳은 모두 카드를 받는데, 가격도 저렴하고 모든 음식이 맛있어서 입맛대로 고르기만 하면 된다.",
+          "author": "sechae kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일찍 갔는데 야외는 아니었지만 내부에 음식점에 많은 사람들이 식사를 하고 있었습니다. 내부는 매우 더웠어요.\n\n저도 6시쯤 내부에 있는 꼬치집에서 포장했습니다.\n맛있고 불맛이 많이 납니다.\n맥주와 잘 어울립니다.!\n\n7시쯤 되니 야외에 테이블과 의자를 준비하고 있었습니...",
+          "author": "SUJIN CHO",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "싱가포르에 돌아다니면서 여기 라우파삿 음식점 적절한 가격에 먹을수있는곳입니다 여기는 동남아/중국/서남아시아 여러 다민족음식들이 파는 글로벌 푸드코트입니다 싱가포르 여러 현지인들과 모든 외국인들이.이곳에 저녁을 먹기위해 방문을합니다 안에 들어가보면 테이블도 많고 시끌벅적...",
+          "author": "Changyeong Yong",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "맥스웰 푸드 센터",
+      "cat": "레스토랑",
+      "lat": 1.2803361,
+      "lng": 103.844767,
+      "buzz": 87,
+      "area": "1 Kadayanallur St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.4",
+      "reviews": "22.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 22.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "차이나타운에 있는 호커 센터로 명물 치킨 라이스, 딤섬 같은 길거리 음식을 파는 가판대가 늘어서 있습니다.",
+      "summary": "차이나타운에 있는 호커 센터로 명물 치킨 라이스, 딤섬 같은 길거리 음식을 파는 가판대가 늘어서 있습니다.",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview",
+      "googleMapsUri": "https://maps.google.com/?cid=14879639582559932586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "한 번 오시는 거 추천드립니다\n미슐랭 식당도 생각보다 너무 많아서 미슐랭 식당 위주로 드시면 너무 괜찮고 로작.같은 경우는 불고기 집 맛이 나는 시원한 냉채 같은 느낌\n포피아, 역시 시원한 게 맛있게 먹을 수 있습니다. 안에 저는 칠리를 넣었습니다.\n고기집에도 줄을 많...",
+          "author": "Sangwook Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있고 저렴한 음식이 많은 호커센터인데 거의 현금만 받는다. 음식 종류가 너무 많아 무얼 사 먹어야 할지 모를 지경이지만 모두 맛있으니 그냥 맘에 드는 걸로 고르면 된다.",
+          "author": "sechae kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "저렴한 음식과 음료파는 푸드코트 개념입니다.. 아침 일찍 갔더니 몇군데 오픈해서 아침드시는 손님있어서  저도 팥죽비슷한거 한그릇 싱가폴달러 2달러에 맛있게 먹었습니다..\n사장님이 추천해주셔서 맛괜찮냐고 물어봐주시고 로컬 느낌 느끼고싶은 분들에게 추천합니다..",
+          "author": "글로리 곽",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "스위소텔 더 스탬포드",
+      "cat": "레스토랑",
+      "lat": 1.2936866,
+      "lng": 103.8533912,
+      "buzz": 82,
+      "area": "2 Stamford Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 품격 있는 숙박시설로 고급 레스토랑, 2곳의 수영장, 테니스, 스파를 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 품격 있는 숙박시설로 고급 레스토랑, 2곳의 수영장, 테니스, 스파를 이용할 수 있습니다.",
+      "websiteUri": "https://www.swissotel.com/hotels/singapore-stamford/?goto=fiche_hotel&code_hotel=A5D3&merchantid=seo-maps-SG-A5D3&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&y_source=1_MTIzNjEzNTQtNzE1LWxvY2F0aW9uLmdvb2dsZV93ZWJzaXRlX?goto=fiche_hotel&code_hotel=A5D3&merchantid=seo-maps-SG-A5D3&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=17523403895452040076&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6338 8585",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우리는 기대보다 낮은 층수를 받은 것 외에는 모든것이 완벽했습니다. 위치도 좋았고 수영장도 좋았어요. 다만 관광을 하느라 그 좋은 호텔을 다 누리지 못한것 같아 아쉬워요 ^^. 싱가포르를 재방문 한다면 거의 확실히 전 여기 다시 묵을 예정입니다.",
+          "author": "Su Young Jung",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔 객실에서 전망이 아주 좋았고 2층의 조식당(CLOVE)와 65층의 라운지에서의 해피아워도 좋았다. 1일차에 방문했던 SKAI에서도 좋은 전망에서 식사가 가능했다. 래플스시티 내에 있어 간단한 외식이나 쇼핑을 즐기기에도 편안했고, 주요 관광지로 교통편이 잘 연결되어...",
+          "author": "K U",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁에 보는 뷰만으로도 너무 너무 행복해지는 호텔입니다. 지하 식당가랑 바로 연결되는 것도 아이와 함께 여행하기에 최적의 조건이었습니다.\n풀북이라 마리나베이뷰 업그레이드가 불가능한 상황 속에서도 최대한 좋은 뷰의 객실을 제공해주고 얼리 체크인을 제공해주신 호텔리어께 감...",
+          "author": "Eunjoo Kim",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "만다린 오리엔탈 싱가포르",
+      "cat": "레스토랑",
+      "lat": 1.2913367999999998,
+      "lng": 103.85747459999999,
+      "buzz": 81,
+      "area": "5 Raffles Ave.",
+      "price": "S$",
+      "rating": "4.6",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 고급 베이사이드 숙박시설로 수영장, 스파, 품위 있는 레스토랑을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 고급 베이사이드 숙박시설로 수영장, 스파, 품위 있는 레스토랑을 이용할 수 있습니다.",
+      "websiteUri": "https://www.mandarinoriental.com/en/singapore/marina-bay?src=loc.yext.mosin.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=2319620118525988565&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6338 0066",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "할수 있다면 지금이라도 환불 받고 싶다\n\n2개의 방을 예약했다.\n2시간 가량 지연되어 체크인을 했다.\n별다른 사과는 없었고 바빠서 그렇다고는 말뿐이다.\n기분이 매우 불쾌하다\n우리 가족여행의 분위기는 만다린호텔이 망쳤다\n만다린 호텔이 빠쁜 것은 알겠다만, 왜 우리 가족여...",
+          "author": "hy",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "아주 서비스가 형편 없었다. 체크인이 2시간 가량 지연되었다. 알려주지 않았으며 미안해하지도 않았다. 매우 불편하고 다시오고 싶지 않을 만큼 우리 가족여행의 분위기를 망쳤다\n\nBad Memory of my first family trip to Singapore Mand...",
+          "author": "CH",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "객실이 매우 아늑하고 깨끗하다. 호텔로비도 밝고 화려하고 깨끗하다. 이 호텔의 문제는 체크인 카운트의 뺀질거리며 느린 일처리와 직원이 고객을 차별해서 대하는 것이다. 대부분의 직원들은 백인고객과 동양인 고객을 대할때 태도가 확연히 다르다. 직원들은 백인들에게 굽실거리고...",
+          "author": "Kukin Manaba",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "올드 에어포트 로드 푸드 센터",
+      "cat": "베이커리",
+      "lat": 1.3082405,
+      "lng": 103.88584449999999,
+      "buzz": 79,
+      "area": "51 Old Airport Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 12.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "국수, 볶음 요리, 카레, 만두 매대로 번화한 실내 호커 센터입니다.",
+      "summary": "국수, 볶음 요리, 카레, 만두 매대로 번화한 실내 호커 센터입니다.",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview#onemap",
+      "googleMapsUri": "https://maps.google.com/?cid=2965702216461135037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:30",
+        "화요일: AM 6:00 ~ PM 10:30",
+        "수요일: AM 6:00 ~ PM 10:30",
+        "목요일: AM 6:00 ~ PM 10:30",
+        "금요일: AM 6:00 ~ PM 10:30",
+        "토요일: AM 6:00 ~ PM 10:30",
+        "일요일: AM 6:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bak Chor Mee from Pork Bros 아주 맛있다. 면은 촉촉하고 소스는 상큼했다. 다음엔 고기와 덤플링을 추가해야겠다.",
+          "author": "Sanghyun Lee",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "로컬 느낌 강하게 풍기는 푸드센터 입니다! 저 국수가 정말\n맛있더라구요 다들 드셔보시길 추천합니다",
+          "author": "박찬규",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말로 많은 가게들이 있어요. 저녁 시간에 갓는데 사람들이 넘쳐나고 음식 냄새가 나요. 다양한 먹거리가 넘쳐나요. 싱가폴에도 이런 시장이 있다는 게 좋아요. 가격대 저렴해요",
+          "author": "민병두",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Swee Choon Jalan Besar",
+      "cat": "중식",
+      "lat": 1.3081642,
+      "lng": 103.8569394,
+      "buzz": 78,
+      "area": "191 Jln Besar",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.3",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 11.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 분위기에서 전통 광둥식 메인 요리와 스몰 플레이트 메뉴를 제공하는 오랜 역사를 지닌 식당입니다.",
+      "summary": "편안한 분위기에서 전통 광둥식 메인 요리와 스몰 플레이트 메뉴를 제공하는 오랜 역사를 지닌 식당입니다.",
+      "websiteUri": "http://www.sweechoon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2143376039435820926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 2:00",
+        "화요일: AM 7:00 ~ AM 2:00",
+        "수요일: AM 7:00 ~ AM 2:00",
+        "목요일: AM 7:00 ~ AM 2:00",
+        "금요일: AM 7:00 ~ AM 4:00",
+        "토요일: AM 7:00 ~ AM 4:00",
+        "일요일: AM 7:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "샤오롱바오 너무 맛있어서 한판먹고 두판 추가했어요.\n새우 들어간건 다 맛있네요\n쇼마이 ,HK 새우완탕, 식빵에 올려 튀긴것두요~\n탄탄면은 엄청 매워 보이는데 전혀 맵지 않았고, 먹으면 먹을수록 중독성 있어요.\n커스타드크림 들어간 찐빵은 시그니처라고 해서 먹었는데 안먹었...",
+          "author": "백인주",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 맛있고 저렴해요.\n제기준 샤오롱바오는 평범했는데 평타는 쳤고\n쇼마이가 진짜 맛있음 ㅠㅠ 추가주문함.\n라임쥬스도 시원하니 맛있었음!\n사고는 뭔가 망고주스 넣은 맛인데 계속 먹으니 맛있었음 ㅋㅋㅋ\n결국 다 먹음.. 아 여긴 이번 여행 중 다시 올 수도..!!\n그리고 ...",
+          "author": "맛집기억계정",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "식당이 오래된만큼 개미집 확장하듯이 여러개의 식당이 연결되어 있어서 식당 입구에서 번호표를 받아서 식당 종업원이 안내 하는곳으로 가서 테이블 식탁의 OR코드로 주문하면 오래지 않아 주문한 음식이 나온다.\n음식 맛은 내가 다녀본 수십군데의 딤섬 식당중에서는 말레이시아의 ...",
+          "author": "Ilsung Lee",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tiong Bahru Market",
+      "cat": "레스토랑",
+      "lat": 1.2850770999999999,
+      "lng": 103.83280719999999,
+      "buzz": 77,
+      "area": "30 Seng Poh Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "10.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 10.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "싱가포르식 음식 가판대와 농산물, 고기, 생선을 판매하는 재래시장이 자리한 활기찬 푸드 코트입니다.",
+      "summary": "싱가포르식 음식 가판대와 농산물, 고기, 생선을 판매하는 재래시장이 자리한 활기찬 푸드 코트입니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=4726285401114284914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "싱가폴 현지 느낌을 경험하고 싶다면 바로 푸드센터입니다! 싸고 중국식 음식?이 많아요\n티옹바루  푸드센터는 점심까지 엄청 활발하다가 오후되면 문 닫는 분위기이니 오후보단 아점으로 가시는걸 추천드려요~ 줄은 제일 긴곳이 짱입니다\n아래 세개 음식 사진은 10달러로 다 먹은...",
+          "author": "이서주",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "기본 3SSD 고기 많이 4SSD\n양차이는 비교해보세요!\n성인 남자 기준으로 큰게 더 나았어요. 로스트가 오후 3시만 되면 매진이라 맛 못 본게 아쉬웠습니다. 기본으로 주는 국은 백숙 맛이 났고 미슐랭 맛집인 이유를 알겠더라구요. 부담없이 즐기기 좋았고 소 내장도 맛있...",
+          "author": "정민교",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "전 주로 생선 산다고 가서~~\n꽃도 사오고 ㅋ\n\n2층 후드 코트엔 유명한 새우국수집이며 떡집 만두집 당근 케잌..\n맛있는게  너무 많아요!\n\n이 마켓은 사랑입니다…\n\n1층에  계란 집이 있어요.. 모녀가 하시는 ..\n여기서 초란을 살수있답니다. 초란은 닭이 첨으로 난 ...",
+          "author": "서은주",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "송파 바쿠테 본점",
+      "cat": "중식",
+      "lat": 1.2890099,
+      "lng": 103.84769829999999,
+      "buzz": 77,
+      "area": "11 New Bridge Rd",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.4",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바쿠테(싱가포르식 돼지갈비탕)와 고기 조림 요리로 유명해 많은 손님이 찾는 아늑한 레스토랑입니다.",
+      "summary": "바쿠테(싱가포르식 돼지갈비탕)와 고기 조림 요리로 유명해 많은 손님이 찾는 아늑한 레스토랑입니다.",
+      "websiteUri": "http://www.songfa.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=14392686212514869493&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:15",
+        "화요일: AM 10:00 ~ PM 9:15",
+        "수요일: AM 10:00 ~ PM 9:15",
+        "목요일: AM 10:00 ~ PM 9:15",
+        "금요일: AM 10:00 ~ PM 9:15",
+        "토요일: AM 10:00 ~ PM 9:15",
+        "일요일: AM 10:00 ~ PM 9:15"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "워낙 유명하다고 해서 한참 기다릴줄 알았는데 본점 옆에 있는 다른 공간으로 데려가서 빨리 먹을수 있었다.\n\n바쿠테는 후추맛 많이 나는 갈비탕이었고 고기가 부드러웠으며 모닝글로린줄 알았는데 야채는 주문 실패했다. 음료는 너무 더워서 라임주스 시켰는데 음식의 느끼함을 잘 ...",
+          "author": "갑오징어의 사생활",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오전 10시부터 오픈인데 9시 30분정도부터 줄을 서기 시작 한다. 10시 정각에 셧터가 열리며 식사는 바로 바로 나온다. 모든 음식이 맛이 있고 직원들도 모두 친절하다.",
+          "author": "임메아리 (海印)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "쪽갈비 갈비탕 볼이 작지만 뜨거운 국물 리필 잘해주시고\n불고기도 딱 한국인 입맛에 맞아요...오픈보다 한시간 일찍가서 동행자가 건너편 바쿠테집 열어있는거 보고 거기 가자는거 어기고 기다리다 들어갔는데 여기꺼 먹길 잘했다고 하더라구요...\n4인이 갈비탕3개 야채1개 불고...",
+          "author": "Eunyoung Lim",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tekka Centre",
+      "cat": "인도식",
+      "lat": 1.3063839,
+      "lng": 103.85070139999999,
+      "buzz": 77,
+      "area": "Tekka",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "22.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 22.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1915년에 문을 연 다목적 시장으로 1982년부터 이 건물에 자리해 왔습니다.",
+      "summary": "1915년에 문을 연 다목적 시장으로 1982년부터 이 건물에 자리해 왔습니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=16670539394555039452&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "인도쪽의 음식이 대부분인 곳으로 저렴하고 맛이 아주 좋다.\n첫번째 사진 집의 란이 특히 맛있었지만 즉석에서 구워주기 때문에 다른 집들도 훌륭하였다. 싱가포르에서 맥주가 비싸 마시기 부담스러운데 이곳에 있는 매점은 8% 9%짜리도 있고 가격도 4달러 정도로 싸서 좋았다....",
+          "author": "sechae kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이색적이고 음식 맛있습니다. 하지만 청결과 위생을 적극 개선해야 합니다. 각 음식점에서 사용하는 고객용 트레이에 때가 시커멓게 꼈습니다.",
+          "author": "조승용",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "시장을 리노베이션 해놔서 듣던 소문보다 청결함. 식탁 깨끗. 음식도 깔끔. 다만 조류들이 드나들지 못하도록 여기저기 망을 쳐놨음에도 1층 출입구를 통해 식당주위와 식탁 가까이까지 와서 귀찮게 함.",
+          "author": "Noah Kim",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "점보 시푸드 - 리버사이드 포인트",
+      "cat": "해산물",
+      "lat": 1.2889217,
+      "lng": 103.84466139999999,
+      "buzz": 76,
+      "area": "30 Merchant Rd",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.jumboseafood.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=15842127738215567666&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6532 3435",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "리버크루즈 관광 후 귀가길에 식당을 이용했습니다. 리버크루즈 근처에 있는 리버사이트 포인트입니다.  23시까지 영업을 한다고 해서 이용하려고 하는데 안으로 들어가니 21시 좀 넘은 시간에도 사람이 많았습니다. 미리 예약을 하지 않아 현장에서 예약을 했고, 로컬, 관광객...",
+          "author": "연Lotus",
+          "time": "1주 전"
+        },
+        {
+          "rating": 1,
+          "text": "칠리크랩은 크랩에 칠리소스로 볶은맛이고 약간은 매움. 후추크랩은 칠리크랩 먹고 나서 먹어서 솔직히 무슨맛인지 모르겠음. 볶음밥은 짜다.\n제일 황당한건 가자마자 나가는 시간을 한시간반 정도의 시간을 준다.  근데 주문한 후 음식이 20분후부터 나오기 시작함.  볶음밥 칠...",
+          "author": "테니짱",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "푸드판다에서 시켜먹었는데 포장이 너무 튼튼하게 와서 첫인상이 너무 좋았습니다.\n\n리뷰를 남길정도의 정말 맛있는 음식들이었습니다.\n저는 1인이 식사했지만 여행와서 여러 음식을 맛보고 싶고, 처음먹는 음식이 맛없을 경우를 대비하여 많이 시키는 편입니다.\n칠리머드크랩 1개,...",
+          "author": "김효정",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 3
+    },
+    {
+      "name": "뉴턴 푸드 센터",
+      "cat": "레스토랑",
+      "lat": 1.3119888,
+      "lng": 103.8395742,
+      "buzz": 76,
+      "area": "500 Clemenceau Ave N",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.2",
+      "reviews": "14.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 14.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "해산물과 지역 특산품을 판매하는 수많은 가판대와 행상이 있는 활기 넘치는 시장입니다.",
+      "summary": "해산물과 지역 특산품을 판매하는 수많은 가판대와 행상이 있는 활기 넘치는 시장입니다.",
+      "websiteUri": "https://r.grab.com/o/b2eQfmau",
+      "googleMapsUri": "https://maps.google.com/?cid=15313617145150253769&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2월 16일 설 전날 저녁 8시에 갔는데도 다양한 마켓이 열려있었다!! 27.31번은 문이 닫혀있었고, 43번에서 칠리크랩 팔길래 시켰다. 가격은 60싱달! 음식이 전체적으로 짰다ㅠㅠ... 그래도 너무 배고파서 잘 먹었음! 밤늦게 가도 열려있어 여러가지 먹기 좋음.",
+          "author": "은지",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인에 친근한 31번 다녀 왔습니다.\n가족 4명이 푸짐하고 맛나게 먹었고, 옆집 음료수 카드가 되지 않았는데.\n31번에서 같이 결제하게 해주셔서 너무 감사했습니다.\n현재는 말레이시아 와있는데 담주에 또 방문 하려구요.^^",
+          "author": "윤린빠빠",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "칠리크랩 블랙페퍼크랩 가성비 좋고 맛있습니다 씨리얼새우는 새우가 좀 작아서 그냥그랬어요 테이블이 지저분한 곳이 많으니 티슈와 물티슈 필수로 챙겨가세요 야외테이블은 갑자기 비가 올수 있어서 날씨 보고 앉으세요 저희는 먹다가 갑자기 비와서 음식들고 자리 이동한적 있고 한번...",
+          "author": "H lee",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fairmont Singapore",
+      "cat": "레스토랑",
+      "lat": 1.2942639,
+      "lng": 103.8537619,
+      "buzz": 74,
+      "area": "80 Bras Basah Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실과 스위트룸을 갖춘 고급 호텔로 레스토랑, 실내 및 실외 수영장, 스파가 있습니다.",
+      "summary": "편안한 객실과 스위트룸을 갖춘 고급 호텔로 레스토랑, 실내 및 실외 수영장, 스파가 있습니다.",
+      "websiteUri": "https://www.fairmont.com/singapore/?goto=fiche_hotel&code_hotel=A5G8&merchantid=seo-maps-SG-A5G8&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=15606695681294378124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6339 7777",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "옆 호텔과는 비교되지 않을 서비스를 제공\n시설은 같이 오래됐으나 관리를 너무 잘해서 훨씬 좋음.\n위치 - 래플스 시티 쇼핑몰과 함께 있어 환상적이고, 이동하는데 전혀 문제되지 않음.\n서비스 - 말할필요 없이 좋음\n\n단 하나의 단점을 찾는다면, 스위소텔과 커뮤니티 시설을...",
+          "author": "야자겐차",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "비행기 시간으로 인해 오전 7시도 안되서 갔음에도 벨보이는 나에게 친절히 인사하며 짐을 옮겨주었고 체크인카운터에서는 얼리체크인과 룸 업그레이드를 조금의 추가비용만 지불한 후 가능하게 해주었다. 덕분에 우리는 샤워와 짐정리를 미리 할수있어 너무 편안한 여행을 시작할수있었...",
+          "author": "소연",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "룸 컨디션이 매우 좋았습니다.\n결혼기념일을 감안하여 전망이 좋은 방으로 배정해 주셨습니다.\n전체적으로 굉장히 만족스러웠습니다.",
+          "author": "Sh Park",
+          "time": "4주 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "점보 씨푸드 - 리버워크",
+      "cat": "해산물",
+      "lat": 1.2893135,
+      "lng": 103.84829479999999,
+      "buzz": 72,
+      "area": "20 Upper Circular Rd",
+      "price": "S$",
+      "rating": "4.7",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.jumboseafood.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=17970142972322688673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6534 3435",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "칠리 크랩 1kg 로 시킨다고 했더니 굉장히 화내면서 1.4kg 밖에 안된다고 소리 지르더군요 저 진짜 악플 왠만하면 후기 안남기는데 진짜 별로입니다\n그리고 메인디시인 칠리 크랩도 한참 있다 나옵니다\n볶음밥, 씨리엘 새우…칠리크랩 순으로 나오고..새우 나온 뒤에 한참 ...",
+          "author": "메리메리",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "6시 40분인가 예약했는데, 조금 일찍 갔어요.\n사람들 블로그 보면 칠리크랩, 시리얼새우랑 볶음밥 시켜먹길래\n그 조합으로 먹었어요.\n사실 가격표 볼줄도 모르고 사람들 인기조합으로 시킨것.\n\n칠리크랩 다리에 살도 한가득이었고,\n음식 호불호 없이 한국사람들이 좋아할 맛이었...",
+          "author": "Jinyoung Ryu",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매우 맛있었다.\n나는 칠리크랩 소스과 흰밥을 같이 먹는 것을 선호하여, 볶음밥을 먹지 않고 흰밥을 시켰다. 시리얼 새우는 껍질이 벗겨진 것으로 s사이즈를 주문했고 (머드크랩칠리 800\nG+흰밥2개+시리얼새우s+탄산수)는 둘이서 먹기에 조금 많은듯 딱 좋았다. 서버가 친...",
+          "author": "임예진",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Golden Mile Food Centre",
+      "cat": "레스토랑",
+      "lat": 1.3030907999999999,
+      "lng": 103.86392990000002,
+      "buzz": 71,
+      "area": "505 Beach Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12471520734774353430&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "B1-54의 prawn noodle을 먹었습니다. 주인 할아버님이 정말 친절하십니다. 국수 가격은 사이즈에 따라 6에서 12달러까지입니다. 작은 사이즈로 먹었는데도 맛있고 배불렀어요. 국물이 참 맛있습니다.",
+          "author": "Junheum Jang",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "비치로드를 따라 걸어가면 나오는 호커 센터\n3층으로 되있고 1층 2층 음식점 3층은 군용 옷을 판다\n음식은 여러나라 음식이 많고 2016 17 년고 미슐랭에 올랐던 음식점도 있다\n잘 모르겠다면 사람들 줄 많이 서있는 곳으로 가면 음식메뉴 초이스 실패하기 어렵다 수고",
+          "author": "EMPIRICISM 경험주의",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기가 진정한 호커식당이다.\n여러곳 가봤지만 여기가 그중 최고",
+          "author": "김혁",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "ATLAS",
+      "cat": "바",
+      "lat": 1.3001137999999999,
+      "lng": 103.8577754,
+      "buzz": 71,
+      "area": "600 N Bridge Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유럽 요리, 애프터눈 티, 칵테일을 즐길 수 있는 1920년대 아르데코 양식의 고급스러운 식당입니다.",
+      "summary": "유럽 요리, 애프터눈 티, 칵테일을 즐길 수 있는 1920년대 아르데코 양식의 고급스러운 식당입니다.",
+      "websiteUri": "http://www.atlasbar.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=1910136169754153619&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6396 4466",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 2:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "그야말로 오픈런 이지만 부지런한 친구가 예약 완료했지요.\n워낙 인기가 많아 최소 2~3주 전에는 온라인 예약을 하는 것이 좋다고 합니다. 저희도 예약 못 할 뻔했어요\n저희는 점심이라 복장 자유롭게 입고갔지만 오후 5시부터는 엄격한 드레스코드가 적용된다니 참고하세요~\n\n...",
+          "author": "Jinyoung Ryu",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "커플여행이어도 가족여행이어도 추천하는 곳입니다!\n멤버 중 알쓰가 2명이나 있었지만 무알코올 칵테일도 있고 아예 커피, 음료도 팔고 있어서 선택지가 다양해요!\n세계 50대 안에 드는 바인만큼 정말 실내가 웅장하고 구경하기에 최고입니다. 호텔 내 위치한만큼 직원들의 친절 ...",
+          "author": "Wonny워니",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기 클래식하고 정말 멋있어요.\n아르데코 인테리어에 뉴욕 어느 멋진 건물에 들어온것 같은 기분이에요.. 애프터눈티 먹었는데 한달전에 예약했고 예약할때 4인이라 자리가 있었는데 2인석은 이미 마감이었습니다. 워크인으로 오는분들은 바테이블에 앉으시더라구요.. 가볼만한 곳...",
+          "author": "박민영",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "SGD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Chinatown Complex",
+      "cat": "레스토랑",
+      "lat": 1.2819186999999999,
+      "lng": 103.84334469999999,
+      "buzz": 70,
+      "area": "335 Smith St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 8.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 소매점이 입점한 간소한 상업시설로, 여러 식당이 영업 중인 푸드코트도 있습니다.",
+      "summary": "다양한 소매점이 입점한 간소한 상업시설로, 여러 식당이 영업 중인 푸드코트도 있습니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=12402707062307830442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "위생이 조금은 걱정되지만 10불도 안되는 가격에 현지인들과 함께 사탕수수 음료수 마시며 새우국수 한 그릇 먹을 수 잇다.\n저렴한 가격에 맛있는 음식 골라와서 먹어볼것",
+          "author": "JUNSANG LEE (쮸니구리)",
+          "time": "3년 전"
+        },
+        {
+          "rating": 3,
+          "text": "맛집잘찾아야됩니다 ㅎㅎ;\n화장실에 휴지없어서 아쉬움",
+          "author": "sikiflow 2",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "그다지 크진않아서 머무는 시간이 길지않았습니다\n작은 골목길에 상점들이 있고 기념품 사기에 좋아요\n다른곳보다 확실히 저렴했습니다. 여기서 소주컵  3개에 12싱딸이었나 그랬던거같은데 다른 관광지에선 거의 2배였습니다",
+          "author": "윤성준",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hong Lim Market & Food Centre",
+      "cat": "레스토랑",
+      "lat": 1.2853948,
+      "lng": 103.8458272,
+      "buzz": 69,
+      "area": "531A Upper Cross St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "훈툰탕, 락사, 볶음국수 등 싱가포르 요리를 판매하는 가판대가 즐비하며 인파가 북적이는 시장입니다.",
+      "summary": "훈툰탕, 락사, 볶음국수 등 싱가포르 요리를 판매하는 가판대가 즐비하며 인파가 북적이는 시장입니다.",
+      "websiteUri": "http://www.nea.gov.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=5035158222305761835&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 8:00",
+        "화요일: AM 6:00 ~ PM 8:00",
+        "수요일: AM 6:00 ~ PM 8:00",
+        "목요일: AM 6:00 ~ PM 8:00",
+        "금요일: AM 6:00 ~ PM 8:00",
+        "토요일: AM 6:00 ~ PM 8:00",
+        "일요일: AM 6:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "(2025.7.2 방문)\n여기 새우 국수 가성비 미쳤다! 1번 새우국수 스몰 사이즈 5.5 달러. 스몰 사이즈인데 양이 많았음. 하지 레인 근처에 있는 유명한 새우 국수집보다 새우는 작지만 국물이 진짜 맛있었음! 😋 현금만 가능.",
+          "author": "Lena _K",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "로컬 푸드, 주변에 상가가 많아서 생활에 필요한 많은것들을 구매할 수 있고 차이나 타운이 가까움",
+          "author": "푸른뫼정태희",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2층에 있어요 왼쪽 끝쯤 현금결제만 가능해요 많이 더워요 위생은...각자판단 휴지,물,물티슈 꼭 챙겨다니세요 찐한 닭육수에  땅콩을 갈아넣은듯 껄쭉,꼬소,끝맛이 살짝 단맛인가 첨먹어본맛인데 깊어요 국수도 다른두종류 시켰더니 반반섞어주시네요 닭고기,감자,유부,어묵,야채 ...",
+          "author": "간지나는쭈야",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Paradox Singapore",
+      "cat": "레스토랑",
+      "lat": 1.2884308,
+      "lng": 103.8458053,
+      "buzz": 68,
+      "area": "20 Merchant Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "강이 내려다보이는 세련된 숙박시설로 2곳의 레스토랑, 야외 수영장, 복층 피트니스 센터를 이용할 수 있습니다.",
+      "summary": "강이 내려다보이는 세련된 숙박시설로 2곳의 레스토랑, 야외 수영장, 복층 피트니스 센터를 이용할 수 있습니다.",
+      "websiteUri": "https://www.paradoxhotels.com/singapore/?utm_source=local-directories&utm_medium=organic&utm_campaign=travelclick-localconnect",
+      "googleMapsUri": "https://maps.google.com/?cid=9318030435907614473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6337 2288",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "객실은 고급스러운 느낌과는 거리가 있지만 충분히 깨끗해서 별4개\n\n서비스는 특별히 불편한것도 감동받은것도 없어서 별4개\n\n위치는 감동적이었음.\n매우 편리하고 접근성 좋은 곳.\n마리아베이샌즈까지도 걸어서 30분이면 충분함.",
+          "author": "김민규",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "시내중심부 클락키센트럴에 있어 교통이 편리합니다. 호텔앞 강가를 따라 러닝하거나 강아지산책하는 사람들도 많고 안전하고 쾌적해요. 조식뷔페도 맛있고 야외수영장도 작지만 깨끗합니다.",
+          "author": "InKyung Hong",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실은 오래된 곳이라 조금은 좁고 낡은 부분은 있습니다 하지만 이 호텔은 최고의 서비스를 제공해주는 곳이였습니다 일찍 도착하여 짐만 맡기고 여행을 시작하려고 했는데 선뜻 얼리체크인을 해주셨고 게다가 배정받은 방의 위치가 맘에 안들어 교체를 요구했는데 최선을 다해 방을 ...",
+          "author": "조윤진",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "JEN Singapore Tanglin by Shangri-La",
+      "cat": "레스토랑",
+      "lat": 1.3043259999999999,
+      "lng": 103.8239282,
+      "buzz": 68,
+      "area": "1A Cuscaden Rd",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 현대적인 호텔로 식당, 스파, 수영장, 무료 지역 셔틀을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 현대적인 호텔로 식당, 스파, 수영장, 무료 지역 셔틀을 이용할 수 있습니다.",
+      "websiteUri": "https://www.hoteljen.com/tanglin",
+      "googleMapsUri": "https://maps.google.com/?cid=8441723661517196886&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6738 2222",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "새로 레노를 해서 매우깔끔 합니다.\n물병대신 정수기가 있어 더 좋습니다\n\n전철역이 코앞입니다. 어디든 쉽고 빠르게 갈수있습니다. 오차드 번잡구역에서 도보로 10분 거리라 두가지 느낌을 맛볼수 있습니다\n연결된 건물에 식당 수퍼마켓  편의점 다 있습니다\n\n서비스는 5 ST...",
+          "author": "Kwangjae Lee",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "breakfast place was great. especially, Kim who made me laksa noodles was very happy friendly person. Also, a girl who worked on December 19, 2024 in t...",
+          "author": "이은영",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가족 여행으로 부모님 모시고 갔는데 전반적으로 괜찮았음\n\n서비스: 좋음. 항상 웃는얼굴이고 프론트서비스는 훌룡함\n\n조식: 별로임. 조식포함을 했는데 만약에 다음에 또 투숙을 한다면 조식… 음 생각해보겠음\n\n객실: 수영장이 보이는 방이고 전반적으로 가격대비 적당함.\n\n큰...",
+          "author": "Jessica Kim",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "로열 플라자 온 스코츠",
+      "cat": "레스토랑",
+      "lat": 1.3069695,
+      "lng": 103.83196670000001,
+      "buzz": 64,
+      "area": "25 Scotts Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 스위트룸을 갖춘 화려한 비즈니스 숙박 시설로 할랄 레스토랑과 야외 수영장을 이용할 수 있습니다.",
+      "summary": "세련된 객실과 스위트룸을 갖춘 화려한 비즈니스 숙박 시설로 할랄 레스토랑과 야외 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.royalplaza.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=11189121388844722989&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6737 7966",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "청결하고 서비스가 좋습니다\n조금 머뭇거리고 있는듯이 보면 직원분들이 먼저다가와서 필요한게 있는지 물어봅니다.\n객실이 예쁘진않지만 깨끗하게 청소가 되어있고\n호텔 물이 잘 나옵니다.\n조식종류가 많습니다.\n오므라이스가.정말맛있으니 꼭드세요.\n베딩은 자주 갈아주지않는 것같습니...",
+          "author": "정지영 (carrot Jung)",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치는 좋았지만 전망은 안좋았어요.\n처음엔 에어컨에서 냄새가 약간 났는데 금방 괜찮아졌어요.\n직원분들은 모두 친절하시고 룸은 깨끗했어요.\n생수 6병, 사과쥬스 2개, 오렌지쥬스 2개가 있었어요.\n하루는 11시에 청소하러 오셔서 나중에 해달라고하고 12시에 외출했는데 깨...",
+          "author": "HJ C",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔이 비싼 싱가폴에서 제법 가성비 좋은 호텔이며 자주 이용하는 곳입니다. 시내에 있음에도 방 사이즈가 크고 조용하고 전망도 좋은 편입니다. 친절한 정도는 싱가폴 평균이구요 조식수준은 상위권 입니다.",
+          "author": "임정준",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "사테 바이 더 베이",
+      "cat": "레스토랑",
+      "lat": 1.2821346,
+      "lng": 103.86887279999999,
+      "buzz": 63,
+      "area": "18 Marina Gardens Dr",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 6.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "녹음이 우거진 정원에서 사테와 세계 각국의 요리를 판매하는 드넓은 야외 푸드코트입니다.",
+      "summary": "녹음이 우거진 정원에서 사테와 세계 각국의 요리를 판매하는 드넓은 야외 푸드코트입니다.",
+      "websiteUri": "http://sataybythebay.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=1744317702721498302&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6538 9956",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가든스바이더베이 근처에서  먹을것 찾다가 가족들과 함께 방문해서 먹었습니다.\n꼬치 부터 태국음식 치킨 맥주 음료등 아이들과 함께 가서 먹기에도 좋았어요.\n아이들도 꼬치 매우 맛있게 먹었습니다.\n팟타이 파인애플 볶음밥도 있어서 아이들 식사도 좋습니다.\n꼬치 주문하는곳에 ...",
+          "author": "sam antoni",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "가든스바이더베이, 슈퍼트리, ocbc스카이웨이, 슈퍼트리그루브관람하고 슈퍼트리그루브 쇼를 기다리면서 시간을 때울 때 가서 간단하게 식사하기 편합니다. 식당이 야외라서 좋기도하고 불편하기도(벌레, 새 등)하지만 나름 낭만있고 호커 수준의 음식을 맛볼 수 있습니다. 음료와...",
+          "author": "연Lotus",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "가격은 비싸고 맛은 보통이었어요. 맛과 질보다는 분위기에 먹는 그냥 저렴한 맛 그런 느낌입니다. 마리나버라지. 수퍼트리 들르면서 간단히 들리기 좋을것 같아요.",
+          "author": "EE L",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "파크로열 온 비치 로드, 싱가포르",
+      "cat": "중식",
+      "lat": 1.3000319999999999,
+      "lng": 103.8605722,
+      "buzz": 62,
+      "area": "7500 Beach Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "시내 전망의 야외 수영장, 세련된 식당, 스파, 헬스장을 이용할 수 있는 고급 숙박시설입니다.",
+      "summary": "시내 전망의 야외 수영장, 세련된 식당, 스파, 헬스장을 이용할 수 있는 고급 숙박시설입니다.",
+      "websiteUri": "https://www.panpacific.com/en/hotels-and-resorts/pr-beach-road.html?utm_source=google&utm_medium=business_listing&utm_campaign=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=15853081489694988100&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6505 5666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "비치로드에 위치한 호텔.싱가포르 호텔치곤 넓고 청결상태 좋음.\n하지레인.아랍스트리트에 근접.쇼핑하기도 좋고\n맛집도 많고 관광하기에 위치 좋음.",
+          "author": "이윤숙 (vivian)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "호텔은 핫한 거리에 가까이 위치하고, 지하철과 버스 이용이 편리하다. 대형몰에도 접근성이 뛰어나다. 마리나 샌즈 베이와 사자상도 가까운 위치이다. 가격과 위치의 장점이 있고, 조식도 괜찮다. 다양한 국가를 타겟하는 식단들이 구비되어 있다.\n\n방 컨디션도 모던하면서 무난...",
+          "author": "반태현",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "싱가폴 여행 내내 여기 이용했는데 대체로 아주 만족.\n\n1. 객실 : 깨끗 편안 웬만한 거 다 있으니까 없는 거 알려줌. 무료 생수 있다해서 물 안 사 갔는데 냉장고에 물이 없음... 알고보니 세면대에 음수대 있음. 헤어 컨디셔너 없음. 에어컨 있다고 써있는데 있었겠지...",
+          "author": "디디",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whampoa Food Block 91 Food Centre",
+      "cat": "레스토랑",
+      "lat": 1.3234135999999999,
+      "lng": 103.85408369999999,
+      "buzz": 62,
+      "area": "91 Whampoa Dr",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview",
+      "googleMapsUri": "https://maps.google.com/?cid=8625277717344965093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일반적인 호커센터인데 개중 괜찮은 곳이라고 현지인 친구가 그러네요! 가격도 싸고 뭔가 많이 팔아요 현지인이 줄 서있는 곳에서 먹으면 평타는 치지않을까합니다ㅎㅎ 여기는 당근이 하얀색이래요 저는 당근케익 먹었는데 그냥 계란밥 같은 느낌이었어요 3달러밖에 안하고 좋았어요 사...",
+          "author": "Susie Seo",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "현지 주민들로만 가득한 푸드센터.",
+          "author": "몽실몽실",
+          "time": "11달 전"
+        },
+        {
+          "rating": 3,
+          "text": "과대평가된 푸드센터입니다. 여기 올라온 많은 리뷰와는 달리, 저는 아직 이 푸드센터에서 제대로 된 음식을 먹어본 적이 없습니다. 제가 이곳에 오는 이유는 제가 어렸을 때 먹었던 완탕면이 여기로 옮겨왔기 때문입니다. 그런데 이 완탕면은 그렇게 훌륭하지 않습니다. 익숙해지...",
+          "author": "Hatsune Miku",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Tian Tian Hainanese Chicken Rice",
+      "cat": "레스토랑",
+      "lat": 1.2804528,
+      "lng": 103.8447987,
+      "buzz": 60,
+      "area": "1 Kadayanallur St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "3.9",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 6.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chicken rice is the specialty of this bustling hawker stall in Maxwell Food Cent",
+      "summary": "Chicken rice is the specialty of this bustling hawker stall in Maxwell Food Centre.",
+      "websiteUri": "https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.instagram.com/tiantianchicken/&ved=2ahUKEwiImqz2hrviAhXSAxAIHcUdDckQjjgwA3oECAUQAQ&usg=AOvVaw1jLyB6PVYK2YdkdvTwhVBu",
+      "googleMapsUri": "https://maps.google.com/?cid=15725009434388808285&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 9691 4852",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "치킨라이스 유명하고 뭐시기 감칠맛이 뭐시기 엄청나거 뭐시기해서 갔는데 그냥 치킨이랑 소스뿌린 밥임. 엄청난걸 기대하고 갔다면 후회함. 차라리 편의점 도시락이 구성도 더 좋고 다양하고 맛있음. 유명하니까 먹으러가는거면 이해하지만 이런 시궁창같은곳에서 별 맛도 없는 음식 ...",
+          "author": "정원욱",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "예전에 맥스웰푸드코트가 아닌듯...너무 청결하지 못한게 가장 큼. 예전엔 좀 정리 되고 깔끔 했는데 너무 덥고 쟁반조차 썼던걸레로 쓱쓱 닦아서 이물질이 있는 그대로 음식을 줌. 30분이상 대기줄을 건물 밖까지 서 있어야 함. 우선 음식 스팀치킨은 원래 힌두교는 닭에 피...",
+          "author": "송애니",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "They had spoons and forks placed on the counter, so when I tried to take an extra one for my companion, the staff shoved my hand away and said, “This ...",
+          "author": "유그레이스",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "SGD"
+    },
+    {
+      "name": "Amoy Street Food Centre",
+      "cat": "레스토랑",
+      "lat": 1.2794273999999999,
+      "lng": 103.8467957,
+      "buzz": 59,
+      "area": "7 Maxwell Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "싱가포르 요리를 판매하는 매장이 늘어선 호커 센터로 점심시간에는 자리를 잡기 어렵습니다.",
+      "summary": "싱가포르 요리를 판매하는 매장이 늘어선 호커 센터로 점심시간에는 자리를 잡기 어렵습니다.",
+      "websiteUri": "http://www.nea.gov.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=14179387312410727983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 9:00",
+        "화요일: AM 6:30 ~ PM 9:00",
+        "수요일: AM 6:30 ~ PM 9:00",
+        "목요일: AM 6:30 ~ PM 9:00",
+        "금요일: AM 6:30 ~ PM 9:00",
+        "토요일: AM 6:30 ~ PM 9:00",
+        "일요일: AM 6:30 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Cheap, a lot of choices (except for sweet food) but crowded and hot.\n가격이 저렴한 편이고 음식의 선택지가 많아요 그런데 점심 시간대에 많이 붐비고 더워요.",
+          "author": "Byulman Park",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "퇴근길 만나는 푸드센터\n손만두국과 건강을 위해 5청주스 주문해서 먹었습니다\n저녁엔 대부분 문닫는 가게가 많고 그만큼 손님도 적어서 한산합니다\n이런 푸드센터가 좋아요",
+          "author": "조아라",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "비슷한 장소로 먼저 방문해본 곳은 뉴턴푸드센터였다. 굳이 비교를 해보자면 뉴턴역의 푸드센터는 랍스타로 유명하지만 메뉴가 많지않고 외지인 또는 관광객이 많은 반면, 이곳 Amoy는 메뉴가 굉장히 많고 현지인이 대다수라는 점이다. 싱가포르 현지식을 원한다면 방문해볼 것",
+          "author": "Andrew Kim",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "SAFRA Toa Payoh",
+      "cat": "레스토랑",
+      "lat": 1.3302722,
+      "lng": 103.85467159999999,
+      "buzz": 57,
+      "area": "293 Lor 6 Toa Payoh",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.safra.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=2762523386271297004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6259 4000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "주말에는 붐비는 괜찮은 식당들이 여러 군데 있었습니다. 드래곤 놀이터 바로 길 건너편이라 위치가 편리했습니다. 가족끼리 즐거운 하루를 보냈습니다.\n수유실도 꽤 좋았습니다.",
+          "author": "Jean Seah",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매우 크고 넓은 사프라(Safra)로 다양한 편의시설을 갖추고 있습니다. 올림픽 규격 수영장 1개와 유아용 풀 2개가 ​​있습니다. 평일 오후에는 실업자들이 많지 않아 수영장이 비교적 한산합니다. 맥도날드와 야쿤(Yakun)도 입점해 있습니다. 저희는 2층 KTV룸 안...",
+          "author": "Truth Fairy",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "최근 당구장 방문에 대한 피드백을 공유하고 싶습니다. 처음 들어갔을 때 우리를 응대했던 직원이 매우 불친절했고 무례하게 대했습니다.\n그는 대기자 명단에 이름을 적어야 한다는 사실을 알려주지 않았습니다. 제가 물어봤지만 대답하지 않았습니다. 그래서 우리는 그냥 다른 대기...",
+          "author": "Johnny TK",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "콩코드 호텔 싱가포르",
+      "cat": "레스토랑",
+      "lat": 1.3007654,
+      "lng": 103.84153599999999,
+      "buzz": 57,
+      "area": "100 Orchard Rd",
+      "price": "S$",
+      "rating": "4.2",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실을 갖춘 고급 호텔로 일부 객실에는 발코니가 있으며 레스토랑과 실외 수영장이 있습니다.",
+      "summary": "편안한 객실을 갖춘 고급 호텔로 일부 객실에는 발코니가 있으며 레스토랑과 실외 수영장이 있습니다.",
+      "websiteUri": "http://singapore.concordehotelsresorts.com/?utm_source=gmb&utm_medium=link&utm_campaign=gmb_hotel_listing",
+      "googleMapsUri": "https://maps.google.com/?cid=12654608137996577510&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6733 8855",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "방음이 아쉬운 곳.\n\n방이 어두운 편이고 옆방 소리가 다 들려요. 예민하지 않아도 옆방이 시끄러우면 잠을 잘 자기 힘듦.\n\n직원들은 친절하고 위치도 너무 좋아요.",
+          "author": "Tori Kim",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "호텔이 오래된 거나 위치가 애매한건 어쩔수 없다고 생각합니다.\n그래도 서비스는 좋고 가성비가 좋은 곳인건 맞는거같습니다.",
+          "author": "Jaeyong Lee (Jayden)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "그냥 당연해서 사진 안찍었네요. ^^ 위치 굿 가격 굿 서비스 굿 라운지 미니바 조식 포함이라 많이 먹고 마셨는데 가격은 저렴 싱가포르에 사는 딸과 사위 조식 세번 샀는데 대충 10만원 정도 추가 결제 했어요.  위치는 오차드라 말할것도 없고 중심가에 이가격이면 ^^ ...",
+          "author": "김동욱",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "아마라 싱가포르",
+      "cat": "레스토랑",
+      "lat": 1.2752457,
+      "lng": 103.8434106,
+      "buzz": 54,
+      "area": "165 Tg Pagar Rd",
+      "price": "S$",
+      "rating": "4.1",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 편의시설을 갖춘 고급 호텔로 다양한 고급 레스토랑과 발리 스타일의 수영장, 스파를 이용할 수 있습니다.",
+      "summary": "세련된 객실과 편의시설을 갖춘 고급 호텔로 다양한 고급 레스토랑과 발리 스타일의 수영장, 스파를 이용할 수 있습니다.",
+      "websiteUri": "https://singapore.amarahotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8088526205979366261&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6879 2555",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "객실 상태 아주 좋고 뷰도 아주 좋았음\n위치도 더할나위 없이 좋고\n수영장까지있음(물이 약간 차가워 30분하면 추움)\n수영장에 직원이 상주하지 않아 타올을 넉넉히 채우지만 손님이 여러개씩 챙겨 타올이 자주 모자름\n\n조식은 조금 아쉬움. “먹을게 많다 하지만 막상 먹은 건...",
+          "author": "하늘 에세이",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "싱가포르 3번째인데 이번엔 리모델링한 아마라 호텔 왔는데 좋네요. 평점 별루여서 긴가민가 했는데 생각보다 좋아요.\n3일 지내면서 너무친절한 매니져님 덕분에 객실 업그레이드에 레이트체크아웃까지 최고입니다.\n객실도 매일 깨끗하게 치워주시고\n아이스바켓 요청도 바로바로 가져다...",
+          "author": "Dongsuk Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "별1개도 아깝다. concierge , in room dining 전화 절대 안받음. 그냥 아에 안받음. 방에 전화기는 왜 놨을까요 장식품인가요? 보통 전화 miss하면 다시 콜백 해주지 않나요? 동급 호텔중에 이런 응대를 하는 호텔은 처음이네요.\ndirectory는 ...",
+          "author": "여행자",
+          "time": "1주 전"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "queic by Olivia",
+      "cat": "베이커리",
+      "lat": 1.2809099,
+      "lng": 103.842174,
+      "buzz": 48,
+      "area": "41 Kreta Ayer Rd",
+      "price": "S$",
+      "rating": "4.1",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://queic.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=12239981800989224177&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 8068 5525",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "사실 비주얼이 정말 좋아보이고, 평점도 높아서 방문했는데 맛은... 보이는 것보다 평범합니다.\n가장 유명한 두 개를 시켜보았는데, 큰 단점은 없지만 저 작은 조각들에 15싱달, 17싱달이라는 가격에 걸맞는 맛인지는 잘 모르겠습니당 🥲🥲\n한 번 쯤은 시도해볼만 한데,...",
+          "author": "만날때마당마음을담앙",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "블루 치즈가 들어간 케이크라서 너무 달지고 않고 적당히 짭짤하고 엄청 풍부한 맛이 느껴져요! 흐르는 치즈케이크라서 순식간에 입에서 사라져요 👍🏻👍🏻👍🏻\n점원 언니는 기계적이지만 아주 친절해요 😂",
+          "author": "뚤비",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "특별하지않아요\n너무 비싸기만하네요",
+          "author": "Bom L",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    }
+  ]
+}

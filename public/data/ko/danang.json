@@ -1,0 +1,2212 @@
+{
+  "id": "danang",
+  "name": "Da Nang",
+  "nameKo": "다낭",
+  "lat": 16.0471,
+  "lng": 108.2068,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:27.490Z",
+  "brief": [
+    "<strong>다낭 벱꾸온</strong>이(가) 다낭에서 Buzz 92으로 가장 뜨겁습니다. <strong>피자 4P's 다낭 인도차이나점</strong> (Buzz 88)과 <strong>🍕피자 4P's</strong> (Buzz 88)이 뒤를 잇고 있습니다.",
+    "다낭의 핫존: An Hải, Street, Phước Ninh 일대. Buzz 80 이상 <strong>8곳</strong>.",
+    "다낭 인기 카테고리: <strong>레스토랑</strong> (12곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "다낭 벱꾸온",
+      "cat": "베트남식",
+      "lat": 16.0579628,
+      "lng": 108.2451505,
+      "buzz": 92,
+      "area": "An Hải",
+      "price": "₫",
+      "priceRange": "₫100,000~₫300,000",
+      "rating": "4.9",
+      "reviews": "15.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 15.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/DINNER.LUNCH.BEPCUON/",
+      "googleMapsUri": "https://maps.google.com/?cid=15858543023798826021&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 702 689 989",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 9:00",
+        "화요일: AM 10:30 ~ PM 9:00",
+        "수요일: AM 10:30 ~ PM 9:00",
+        "목요일: AM 10:30 ~ PM 9:00",
+        "금요일: AM 10:30 ~ PM 9:00",
+        "토요일: AM 10:30 ~ PM 9:00",
+        "일요일: AM 10:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미리 예약해서 갔어요. 뗏기간 시작 바로 전에 운 좋게 방문했습니당\n\n음식들은 향신료 향이 세지 않아서 호불호 없이 먹기 좋아욥 실내/실외 나눠져 있는데 실외는 너무너무 정신 없어서 가족 여행이면 실내 ! 실내에서도 안쪽! 추천드립니다. 중간쪽은 공간 효율성때문에 테이...",
+          "author": "Jihyun Moon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글 리뷰가 좋아 찾아간 식당인데 역시나 존맛입니다!! 이렇게 먹고 5만원 안쪽으로 나왔고, 너무 배고팠는데 음식이 빨리 나와서 좋았어요.",
+          "author": "째구미사운드",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "작년에 오고 또 왔어요! 너무너무 맛있음... 반쎄오 분짜 쌀국수 모닝글로리 파인애플 볶음밥 소고기 볶음면 먹었는데 소고기 볶음면 빼고 다 잘 먹었어요!!\n테이블 담단해주신 HAI님 덕분에 더 즐거운 식사시간이었어요!! 다낭 오게 되면 또 올 거예요!!",
+          "author": "MH",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "피자 4P's 다낭 인도차이나점",
+      "cat": "일식",
+      "lat": 16.0700193,
+      "lng": 108.2249075,
+      "buzz": 88,
+      "area": "Street",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "10.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 10.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8006025648679338542&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 1900 6043",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다낭 10일 일정 유일하게 재방문한 음식점입니다. 같이온 아내가 브라타 치즈 피자를 너무 애정하네요. 사람이 많아 한시간 넘게 기다렸는데 서비스 디저트를 제공해주셔서 맛도! 기분도! 좋았어요. 처음 먹을때 바테이블에서 피자 만들어지는 모습 보는것도 흥미로웠지만, 재방문...",
+          "author": "쌍십일",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭시내에 위치한 가장 핫한 식당중 하나.\n도우에 굽는 화덕 피자를 제공하는데 아마 대부분의 사람들이 살면서 먹어본 가장 맛있는 피자가운데 하나라고 말할것이다.\n그만큼 맛은 퍼펙트하다.\n분위기도 이 지점은 힙하다. 매우 크고 한강을 조망하며, 1층은 좀 초라하지만 2층...",
+          "author": "JONGHOON KIM",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭에서 먹은 식당 제일 맛있어요\n반드시 드셔보세요\n부라타 치즈가 올라간 햄 피자 강추\n안먹으면 이거 드시러 나와야돼요.\n치즈가 환상입니다, 깔끔한데 부드럽고 꾸덕해요, 햄과 환상입니다\n볼로네제 스파게티도 꿀맛입니다\n오후 2시-6시 에 오면 맥주 1+1 챙겨드세요. 수...",
+          "author": "Nunchi",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "🍕피자 4P's",
+      "cat": "일식",
+      "lat": 16.0627429,
+      "lng": 108.2227982,
+      "buzz": 88,
+      "area": "Phước Ninh",
+      "price": "₫",
+      "rating": "4.8",
+      "reviews": "14.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 14.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15153788408304610630&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 1900 6043",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절한 직원 Nhung 님 덕분에 쾌적하고 즐거운 식사 시간을 가졌습니다. 피자 맛 훌륭합니다. 이 리뷰를 보신다면 믿고 방문하세요. 진짜 맛있었어요. 포장과 매장 식사 둘 다 경험했는데 매장에서 갓 나온 피자를 먹는 것을 적극적으로 추천합니다. 다낭에 다시 올 때 또...",
+          "author": "이지원",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "남편이 미리 예약해두고 방문한 피자집. 예약해도 웨이팅 해야함.. 근데 나름 회전율은 좋은 듯 ? 사람이 진짜진짜 많아요. 그래서 식당 내 분위기가 좀 어수선하고 시끄러운 편입니다. 주문 받으시는 분들 대부분 영어를 많이 잘해서 소통하는데 전혀 문제가 없어서 주문하는데...",
+          "author": "NATALIE S",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "28개월 아기와 함께 예약 없이 방문을 했습니다. 아이의 투정과 함께 기다리는 저희를 보고 안쓰러우셨는지.. 일찍 입장할 수 있게 처음부터 도움을 받았는데요. 대환장의 식사 속에서 체하는 것 같은 기분으로 먹었는데요.. 수박 주스를 아이가 좀 쏟으니까 유아용컵에 새로 ...",
+          "author": "박명호",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hải sản Mộc quán Đà Nẵng",
+      "cat": "해산물",
+      "lat": 16.0639962,
+      "lng": 108.24157439999999,
+      "buzz": 87,
+      "area": "An Hải",
+      "price": "₫",
+      "rating": "4.7",
+      "reviews": "18.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 18.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 18.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://mocseafood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2059427300039139311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 905 665 058",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다낭 여행 중 가장 기억에 남는 식사였습니다. 특히 크레이피쉬의 칠리와 갈릭 소스는 누구나 호불호 없이 좋아할 맛이라, 다낭을 방문하는 분들에게 강력 추천하고 싶은 조합입니다. 입맛에 딱 맞는 음식을 만나 여행의 즐거움이 배가 되었을 것 같네요!",
+          "author": "Ryan",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 맛있고 좋아요\n예약하고 갔더니 깔끔하고 에어컨도 빵빵\n음식도 이 가격에 이 품질이 맞나 싶어요.\nSK할인하고 나니 미안할 정도입니다\n\n1. 바삭한 버섯과 샐러드: 버섯을 튀겨서 샐러드와 나옵니다. 깔끔하고 맛납니다\n2. 맛조개 모닝글로리 볶음: 말해 뭐합니까 ㅋ\n...",
+          "author": "문현식",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "워낙 유명하고 입소문이 자자해서 꼭 가보자고 맘 먹은 곳이예요.  일단 사람 엄청 많아요 90프로 한국인이고요 ㅎ\n직운들은 친절하고 음식도 맛있어요  기본 랍스터에 조개 오징어 다 맛볼수 있구요 모닝글로리가 너무 맛있어서 추가로 주문해서 먹었어요.  사람이 많다보니 같...",
+          "author": "KANG YUMI",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bé Ni 2",
+      "cat": "해산물",
+      "lat": 16.066801599999998,
+      "lng": 108.2449953,
+      "buzz": 87,
+      "area": "An Hải",
+      "price": "₫",
+      "rating": "4.8",
+      "reviews": "12.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 12.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1280184014731027025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 773 515 685",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "타이거새우 600그램 반은 버터갈릭, 반은 그냥구이로 먹었는데 먹기좋게 까주셔서 편하게 먹었어요. 맛이야 두말할 필요없이 맛있었구요.\n모닝글로리볶음 양도 많고 아삭아삭 맛있었어요. 맛조개 500그램은 칠리볶음으로 했는데 매콤하니 맵찔이는 힘들겠다 생각했지만 전 맵찔이가...",
+          "author": "yunmi oh",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭에 도착하는 처음날 방문했어요.\n미케비치 근처에 새벽까지 하는 식당이라 늦게 도착할때 그랩으로 이동해도 될거같아요.\n24시간이라고 써있지만 새벽 3시 정도 까지 하는거 같습니다.\n베니2의 장점은 가격이 다른 식당들보다 저렴하다는겁니다.\n가격이 저럄한데 맛도 좋습니다...",
+          "author": "Roketman",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "숙소 근처이고 평도 괜찮아서 방문했습니다. 주로 현지인들이 많이 오는것 같았어요. 가격이 조조나 템하이산보다 조금 저렴하긴하지만 많은 차이는 아니고 좀 시끄러운 분위기 즐기는편이면 나쁘지 않습니다. 음식은 다 맛있구요. 재료도 신선하고, 옆에서 열심히 랍스터랑 새우 까...",
+          "author": "joseph jeon",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "티엔킴",
+      "cat": "레스토랑",
+      "lat": 16.0666255,
+      "lng": 108.22468939999999,
+      "buzz": 87,
+      "area": "166 Bạch Đằng",
+      "price": "₫",
+      "priceRange": "₫100,000~₫700,000",
+      "rating": "4.8",
+      "reviews": "10.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 10.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/thienkimrestaurant?mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=17931853035616055888&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 773 566 882",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:30",
+        "화요일: AM 10:00 ~ PM 9:30",
+        "수요일: AM 10:00 ~ PM 9:30",
+        "목요일: AM 10:00 ~ PM 9:30",
+        "금요일: AM 10:00 ~ PM 9:30",
+        "토요일: AM 10:00 ~ PM 9:30",
+        "일요일: AM 10:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한 강 근처 맛집으로 유명한 티엔킴에 왔어요. 웨이팅은 하지않았고 편하게 와서 바로 먹었어요.\n직원들 친절하고 음식도 깔끔했어요. 먹는법을 모르면 가르쳐주기도 합니다. 아주 만족스러운 식사였어요!",
+          "author": "TAYLOR JEONG",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "쌀국수 국물 진짜 깊고 깔끔했어요. 고기 잡내 전혀 없고, 면이랑 같이 먹으니까 계속 들어가는 맛 🤤\n해산물 쌀국수는 오징어랑 홍합, 새우까지 푸짐하게 들어있어서 국물에서 시원함이 확 올라와요. 살짝 매콤한데 부담 없는 정도라 딱 좋았습니다.\n스프링롤은 바삭함이 예술...",
+          "author": "연Do부v",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "인생 첫 해외여행으로 베트남 왔고 첫 식당으로 여기 왔어요. 너무 맛있어요 ㅠㅠㅠ 한국인에게 인기 있는 메뉴 추천해 달라고 부탁했는데 친절히 잘 설명해 주셨어요. 음식 정말 맛있고 곱창쌀국수가 감칠맛 있고 정말 좋아요. 꼭 드셔보세요!\nIt was my first lo...",
+          "author": "이경원",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "나 벱 수아",
+      "cat": "베트남식",
+      "lat": 16.066057999999998,
+      "lng": 108.2443163,
+      "buzz": 83,
+      "area": "An Hải",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.8",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 8.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17223004486738205102&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 906 123 858",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:30",
+        "화요일: AM 10:00 ~ PM 9:30",
+        "수요일: AM 10:00 ~ PM 9:30",
+        "목요일: AM 10:00 ~ PM 9:30",
+        "금요일: AM 10:00 ~ PM 9:30",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 3:30, PM 5:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다낭 여행 중 방문한 '나 벱 수아'는 기대 이상으로 만족스러운 곳이었습니다. 일단 식당 분위기가 깔끔하고 예뻐서 부모님이나 아이와 함께 오기에도 정말 좋을 것 같아요. 가장 인상 깊었던 반세오는 피가 정말 바삭하고 속이 알차서 라이스페이퍼에 싸 먹는 재미가 있었고, ...",
+          "author": "모가리_모든 가게 리뷰",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오후 1시 30분경에 방문했는데 대기가 3팀 있었지만 5분정도 기다렸다가 입장할 수 있었습니다. 메뉴판에 한국어도 있어서 주문하기 어렵지 않았고 매운해물쌀국수를 먹었는데 맵기는 그렇게 많이 맵지 않았고 해물 육수 느낌이 아니라 일반 소고기국수 국물에 매운 소스가 추가된...",
+          "author": "조병훈",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "반세오도 맛있고 특별히 미꽝이 맛있습니다.  이번 여행중 한두번 더 가고 싶은집입니다. 건강한 느낌을  주는 음식이고 가성비도 좋은편입니다.",
+          "author": "Sei Man Choi",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "해산물 / 템 하이산",
+      "cat": "해산물",
+      "lat": 16.0570832,
+      "lng": 108.24546300000002,
+      "buzz": 83,
+      "area": "An Hải",
+      "price": "₫",
+      "rating": "4.8",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 7.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14378541914985934539&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 946 495 571",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "5월달에 가족들과 오고나서 너무 음식이 맛있고 직원들이 친절해서 이번에 시댁식구들과 재방문을 했습니다. 직원들이 한국어도 능숙하게 구사해서 언어의 벽이 없고 음식 맛있는건 말해뭐해요~ 블랙페퍼, 다금바리회, 생새우회는 꼭 드세요. 한국에서는 절대 먹을수 없는 금액^^ ...",
+          "author": "정경선",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭 여행 중 방문한 템하이산(Tem Hai San)! 기대 이상으로 너무 만족스러운 식사였습니다.\n• 타이거 생새우회: 일단 새우가 정말 크고 신선해요. 탱글탱글한 식감이 일품이고 씹을수록 단맛이 올라와서 감동했습니다.\n• 파기름 가리비 구이: 고소한 파기름 향과 바...",
+          "author": "Ryan",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "생새우회는 정말 꼭 먹어보세요! 베트남에서 생새우회 안 먹으면 후회하실거에여.. 템하이산에서 드시는것도 강추! 카톡으로 예약하면 2층 에어컨 자리에서 시원하게 드실수있음. 직원들도 친절하고 애써주시구 음식도 다 입맛에 잘맞았어요.",
+          "author": "BECCA",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Go - 다낭 냐고비엣",
+      "cat": "베트남식",
+      "lat": 16.0679495,
+      "lng": 108.2232911,
+      "buzz": 79,
+      "area": "49 Nguyễn Thái Học",
+      "price": "₫",
+      "priceRange": "₫100,000~₫700,000",
+      "rating": "4.9",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 5.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://nhagoviet.imweb.me/",
+      "googleMapsUri": "https://maps.google.com/?cid=12664944836025868011&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 342 454 487",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기부터 베트남 현지 느낌이 물씬 나서 여행 온 기분 제대로 느낄 수 있었고 내부 인테리어도 깔끔하면서 따뜻한 느낌이라 편하게 식사하기 좋았습니다 또한 직원분들도 친절해서 처음 가도 부담 없었습니다! 음식도 전반적으로 향이 강하지 않아서 베트남 음식 처음 먹는 사람도...",
+          "author": "김도희",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인이라면 무조건 맛있게 먹을 수 있는 맛집!!\n일단 깨끗해서 넘 좋았어요! 저는 베트남 오면 청결한게 중요한데, 음식 자체도 너무 깨끗해서 맛있게 먹을 수 있었어요. 여기서는 뭘 시켜도 실패 없어여👍🏻\n직원 분들도 친절하고, 대부분 한국어를 진짜 잘하셔서 넘 편...",
+          "author": "장수산나",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭 냐고비엣에서 쌀국수, 파인애플 볶음밥, 맛조개 모닝글로리에 스페셜 세트 2번까지 먹고 왔는데 정말 대만족이었습니다. 쌀국수는 국물이 진하고 깊어서 해장되는 기분이었고, 파인애플 볶음밥은 비주얼만큼이나 달콤 짭조름한 풍미가 일품이었어요. 특히 맛조개가 들어간 모닝글...",
+          "author": "이광희",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Nha Go Viet - 다낭 냐고비엣",
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "찐 카페",
+      "cat": "카페",
+      "lat": 16.0673825,
+      "lng": 108.22173269999999,
+      "buzz": 79,
+      "area": "25 Phạm Hồng Thái",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.8",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 6.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/trinhcaphedn/",
+      "googleMapsUri": "https://maps.google.com/?cid=14809056027591623824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 932 453 811",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 11:30",
+        "화요일: AM 6:30 ~ PM 11:30",
+        "수요일: AM 6:30 ~ PM 11:30",
+        "목요일: AM 6:30 ~ PM 11:30",
+        "금요일: AM 6:30 ~ PM 11:30",
+        "토요일: AM 6:30 ~ PM 11:30",
+        "일요일: AM 6:30 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한시장 근처 핑크 성당 뒤로 조금 걸어오시면 한적하고 아름다운 카페를 만나실 수 있으실 거에요.\n우리는 코코넛 커피와 아보카도 커피 그리고 티라미수 케익을 먹었습니다.\n분위기 좋고 시원한 실내에서 먹었는데, 야외의 넓은 좌석들도 편안해 보입니다.\n커피 맛있고, 케잌도 ...",
+          "author": "JEY정용",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "코코넛 커피와 소금커피를 주문하고 에어컨이 있는 실내에 자리를 잡았다. 베트남 전통 골목 느낌의 외부 좌석과 에어컨 없는 2층도 있어 공간은 넓고 다양하다.\n주문하면 잔동벨을 주는데 음식이 준비되면 종업원이 진동벨 소리를 찾아 음식을 가져다 주고 진동벨을 회수해 가는 ...",
+          "author": "Kyung Dug Kwak",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "지나가다가 너무 예뻐서 우연히 들어간 카페,💚\n넓고 햇살도 잘 드는 예뻤던 카페.\n코코넛 커피 / 아이스커피를 주문했는데 두개 다 평타 이상임.\n\n주문하면 진동벨을 주시는데, 진동벨 울리는 곳으로 가져다주시는 시스템임, 그거 모르고 진동벨 들고 테이블 갔다가 서버분이...",
+          "author": "Heejin Kong",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bikini Bottom Express",
+      "cat": "아메리칸",
+      "lat": 16.0487632,
+      "lng": 108.24754349999999,
+      "buzz": 77,
+      "area": "Bắc Mỹ An",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.7",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.bikinibottomexpress.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11270683729179825253&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 934 916 911",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:45",
+        "화요일: AM 8:00 ~ PM 10:45",
+        "수요일: AM 8:00 ~ PM 10:45",
+        "목요일: AM 8:00 ~ PM 10:45",
+        "금요일: AM 8:00 ~ PM 10:45",
+        "토요일: AM 8:00 ~ PM 10:45",
+        "일요일: AM 8:00 ~ PM 10:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번에 다낭와서 햄버거 먹고 싶어서 들른 곳이에요. 육즙 빵빵한 고기와 친절한 직원들 예쁜 굿즈까지 너무너무 만족스럽습니다. 다음에도 또 올 거예요.\n특별히 갈비 베이비버거가 맛있었어요^^",
+          "author": "서동미",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "왜 술 마시고 먹으면 더 맛있을까\n혹시 몰라서 술 안 마시고 와서 한 번 더 먹었는데\n왜 더 맛있을까\n\n맛: 나이스\n양: 버거킹 보다 많음\n서비스: 직원들이 항상 즐겁게 일하고 한국어메뉴가 있음\n재방문 의사: 한국에서 생각날거 같음",
+          "author": "kankan tenroku",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "햄버거 괜춘해요! 한국인 리뷰보고 트리플 감자튀김 시켰는데 그녕저냥했어요.ㅠ 오히려 스뮤디볼이 더 맛났어요!\n공간이 꽤 큰데 서양인들을 더 좋은 곳으로 안내하는 느낌을 살짝 받았습니다. 아닐 수도 있지만... 공간 둘러보시고 천고 높고 분위기 좋은데로 가서 드세요!",
+          "author": "김민지",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "반미코티엔",
+      "cat": "레스토랑",
+      "lat": 16.0696404,
+      "lng": 108.223545,
+      "buzz": 77,
+      "area": "Kiệt 80/10 Trần Phú",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.8",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 5.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9748714914855549089&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 947 275 486",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "✔️2026년 1월 말 방문\n에그반미 개도랐음,, 바삭한 반미빵와\n두툼하고 부드러운 달걀말이가 ro미쳤음\n치즈 소고기도 인기메뉴인게 납득 완ㅋ\n고수도 쎄지 않아서 팍팍 넣어먹었고요\n옥수수우유도 도전해볼만한 맛이에요!\n짝꿍은 여기 1일 1에그반미 하겠다고\n날마다 가서 포...",
+          "author": "씬",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한시장 쇼핑후 에그반미 포장해서 콩카페에서 드시는것이 다낭여행의 시작\n다낭살면서 다른 유명한 반미들도 많이 먹어 봤으나 한국인 입맛에 가장 잘 맞는 반미는 이곳의 에그반미임\n조리하는 주방 내부도 깨끗해서 안심하고 드셔도 될듯\n(다른 반미집은 맛은 비슷할지 몰라도 제조과...",
+          "author": "danang love (냉혹한 리뷰어)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2026. 2. 19.\n\n반미 맛집으로 유명해서 아침 9시에 바로 달려갔습니다!\n앞 웨이팅은 세팀 정도 있었어요.\n\n망고주스, 에그반미 3개 시켰는데 망고주스는 10분만에 받고 반미 3개는 30분만에 받았어요. 먹어보니 너무너무 맛있었습니다 ! 뗏 기간이라 반미 하나 ...",
+          "author": "수아",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "티아고 레스토랑 - 다낭",
+      "cat": "베트남식",
+      "lat": 16.052986699999998,
+      "lng": 108.2415777,
+      "buzz": 77,
+      "area": "Bắc Mỹ Phú",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.7",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "스프링롤, 쌀국수, 반미 샌드위치와 그 외 베트남 요리, 맥주를 판매하는 편안한 분위기의 식당입니다.",
+      "summary": "스프링롤, 쌀국수, 반미 샌드위치와 그 외 베트남 요리, 맥주를 판매하는 편안한 분위기의 식당입니다.",
+      "websiteUri": "http://danang.thiagorestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5776029369530758645&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3689 005",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미슐랭이라고해서 가긴했는데 어디에도 표식을 볼 수는 없었습니다.\n물론 미슐랭 홈페이지는 나와 있어요.\n4명이서 배부르게 먹었는데 70만동 정도 들었고.\n현지 친구가 너무너무 맛있다고 칭찬을 아끼지 않았습니다.\n깔끔하고 정갈하고 여러 가지 음식을 한꺼번에 먹을 수 있어서...",
+          "author": "JONGHA LEE",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저번에 다낭 왔을때 맛있게 먹어서 또 방문했습니다. 쌀국수는 로컬 레스트랑에비해서 가격은 좀 비싸지만 맛있어요. 짜조는 평범하지만 분짜는 맛있습니다. 쌀국수 먹다가 매운 소스 추가 해서 먹음 얼큰합니다",
+          "author": "이세영",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "반쎄오,볶음밥,마늘모닝글로리 다 맛있어요.\n다음 방문시에는 다른 메뉴도 시켜보려구요.\n반쎄오와볶음밥 먹어보니 다른 메뉴도 맛  보장되는 식당입니다.\n하이안비치호텔에서 천천히 동네구경하며 걸어갔어요.\n로칼분위기와 맛있는 음식\n저렴한 가격\n안올 이유 없겠죠",
+          "author": "J.H Sul",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "란조",
+      "cat": "베트남식",
+      "lat": 16.0666296,
+      "lng": 108.2238222,
+      "buzz": 75,
+      "area": "169 Trần Phú",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 3.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6319912934061843350&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 973 972 074",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행 기간동안 두번 가서 먹었어요.\n처음 갔을땐 웨이팅 10분 내외로 하고 두번째 갔을땐 웨이팅 없이 바로 들어갔습니다.\n화장실 깨끗하고 물티슈 제공해줘요.\n쌀국수는 솔직히 면이 뭉쳐있는게 많았고 맛있는지도 잘 모르겠는데 그 외에 음식들은 다 맛있어요!\n계란볶음밥, 파...",
+          "author": "다일러",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "란조 너무 만족스러운 식사였습니다. 부모님이 너무 맛있게 드셨어요. 부모님 모시고 오시는 분들 예약하시고 방문 꼭 하시길😊 짜조 분짜 모닝글로리 돼지고기 항정살볶음 곱창쌀국수 모닝글로리볶음밥 게살볶음밥 너무 맛있습니다 망고빙수도 👍🏻",
+          "author": "Juhyeon Kim",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "일단 들어오자마자 분위기도 좋은데 진짜 깨끗해요!\n베트남와서 가장 깨끗한 곳\n메뉴도 다양한데 개인적으로 짜조,파인애플 볶음밥 맛있네요👍🏻 유명한 곳은 이유가 있어요! 너무 고급스러운 식사였어용",
+          "author": "주디",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ăn Thôi 안토이",
+      "cat": "베트남식",
+      "lat": 16.0682463,
+      "lng": 108.2248133,
+      "buzz": 74,
+      "area": "114 Bạch Đằng",
+      "price": "₫",
+      "priceRange": "₫100,000~₫700,000",
+      "rating": "4.7",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 5.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15967010791412460319&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 987 824 285",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 9:30",
+        "화요일: AM 10:30 ~ PM 9:30",
+        "수요일: AM 10:30 ~ PM 9:30",
+        "목요일: AM 10:30 ~ PM 9:30",
+        "금요일: AM 10:30 ~ PM 9:30",
+        "토요일: AM 10:30 ~ PM 9:30",
+        "일요일: AM 10:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "3번째 방문입니다.\n이번여행에만 2번째 방문이고요.\n맛이나 유명세는 익히 들어 알고 있었는데,\n마음만앞서서 메뉴를 너무 많이 시켜서 포장하려는데\n굴치즈구이는 제입맛에 맞지않아서, 1개먹고 안먹엇더니\n알바분이와서 이유를 물으셔서 노땡큐햇는데,\n매니저분인지 사장님인지는 모...",
+          "author": "로즈베이",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "저번 여행에서 너무 맛있게 먹은 기억이 있어서 반년만에 다시 찾은 안토이는 여전히 그대로 맛있네요!\n일부러 늦은 점심 시간에 방문했는데도 30분 정도 웨이팅은 있었지만 기다린게 후회되지 않는 식당이에요.\n망고 스무디는 처음인데 꼭꼭 드시길 추천하고 반쎄오는 말모,,🙊...",
+          "author": "이가은",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "한달살기 중 2번째 방문했어요\n남편이 뗏기간에 다낭에 와서 안토이 음식을 맛보여주고 싶어 방문했어요\n\n직원들도 친절하고 분위기도 좋고 음식은 맛있어서 넘 잘 먹었는데\n처음 방문땐 현금으로 결제했고\n뗏기간 할증이 있는걸로 알고 간터라 그려려니 했는데 분명 카페나 네이버 ...",
+          "author": "Seung-Hee Hong",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "반쎄오 바즈엉",
+      "cat": "베트남식",
+      "lat": 16.058877199999998,
+      "lng": 108.216166,
+      "buzz": 74,
+      "area": "280/23 Hoàng Diệu",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16504230407304081311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3873 168",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 9:30",
+        "화요일: AM 9:30 ~ PM 9:30",
+        "수요일: AM 9:30 ~ PM 9:30",
+        "목요일: AM 9:30 ~ PM 9:30",
+        "금요일: AM 9:30 ~ PM 9:30",
+        "토요일: AM 9:30 ~ PM 9:30",
+        "일요일: AM 9:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "반쎄오를 많이 좋아하는 사람입니다. 한국인들의 반쎄오 성지 같은 곳이라기에 3방만에 첫 방문인데 이집 찍어 먹는 콩소스? 이거 베이스가 고기 육수인지 소스는 먹어 본 곳 중에서 가장 맛있다고 느꼈습니다.\n\n향신채 등 다 좋아하는데 현지 콩된장(?) 같은 걸로 만든 전통...",
+          "author": "윤bone",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2013년 부터 방문한 곳! 그때는 관광객 잘 없을때! 이제는 미슐린에 선정된 간판이 있고 사람 여전히 많음! 가격은 좀 올랐지만 맛은 그대로 특히 옥수수 주스가 맛있음. 골목에 여전히 자리 잡고 있음. 한국에선 이맛도 안나고 이렇게 저렴 할수 없음.이제는 한국분들에게...",
+          "author": "청담주민",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭 올때 마다 방문하는 곳입니다.\n골목안에 있어서 불편하지만 사람들은 항상 많습니다.\n반쎄오의 겉은 바삭하고 속에 고기,새우가 정말 맛있습니다.\n무엇보다 여기 소스가 진짜 맛있습니다.\n맥주랑도 잘 어울립니다.맛집👍🏻",
+          "author": "Henry Inho",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "에스코 비치 바",
+      "cat": "카페",
+      "lat": 16.0659264,
+      "lng": 108.2460097,
+      "buzz": 72,
+      "area": "An Hải",
+      "price": "₫",
+      "rating": "4.6",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.escobeach.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3113794275195289540&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3955 668",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미케비치 해변앞  저녁식사후 9시15분도착 9시30분 불쇼공연인데 자리없다햇는데 안에보고 오겠다하고 들어가봤는데 운좋게 자리가있더라구요\n바빠서 자리확인이 잘안되는거같아요\n피자는 조금짯어요 그래도 맛있어욬 ~\n가격도 괜찮아요 😊\n분위기도좋고12시까지해서 뽕뽑고왔네요~\n...",
+          "author": "처음처럼",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기 넘 좋아요~!!\n음식도 맛있고 음악도 씬나고~~~\n바닷가 파도를 보며 이런 신나는 곳이 있다니 넘 즐거워요.\n특히 한국말 잘하시는 Hoa님 감사드려요.\n수시로 필요한건 없는지 확인해주시고, 바닷 바람에 춥다하니 무릎 담요도 챙겨주시네요^^\n에스코비치 다음 다낭 ...",
+          "author": "ine Maru",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기가 너무 좋은식당 기타소리도 들을수 있어서 좋습니다 불쇼는 수목금토일에 한다고하고 그날 예약하시면 앞자리로 잡아주신다네요 직원이 친절합니다. 음식은 그닥 맛이 특별하지않고 싸지않지만 분위기가 좋아서 추천. 망고?관련된 술먹었는데 맛있었어요 2층까지있고 2층은 조용...",
+          "author": "메렁메렁",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 3
+    },
+    {
+      "name": "콩카페",
+      "cat": "카페",
+      "lat": 16.0690486,
+      "lng": 108.2248767,
+      "buzz": 72,
+      "area": "98-96 Bạch Đằng",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.1",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://congcaphe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9168270420797327174&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 6553 644",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:30",
+        "화요일: AM 7:00 ~ PM 11:30",
+        "수요일: AM 7:00 ~ PM 11:30",
+        "목요일: AM 7:00 ~ PM 11:30",
+        "금요일: AM 7:00 ~ PM 11:30",
+        "토요일: AM 7:00 ~ PM 11:30",
+        "일요일: AM 7:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "콩카페야 워낙 유명해서\n따로 설명할건 없을것 같아요~~^^\n한강바로 앞이라 2층에서 한강보면서 커피 한잔 하기좋아요~~~\n코코넛연유소금커피? 사이공커피등 여러음료 마셨는데\n다 맛있어요~~~^^\n여러 체인점 많아서 어느지점이건 기본은 한답니다.",
+          "author": "이재홍",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음료 주문 후 제 것을 다 먹어갈 때까지 아이의 음료가 나오지않았어요. 체크 부탁드렸는데 답도 없고..카운터로가니 음료는 나와있었다며 끝이었네요. 자리는 여유있었고, 직원분들 많았는데 꼼꼼한 분위긴 아니었어요. 특별한 장점은 잘 모르겠습니다.",
+          "author": "Elle Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "베트남의 콩카페는 분위기 좋고 친절 하지만 서빙하 하는 직원은 매우 친절하지만 바텐더에 있는 직원들은 무관심함 그래서 별하나 뺐음\n\n한강을 바라보며 북적거리는 야외테라스도 분위기 좋고 현지분위기 살린 내부인테리어를 감상하며 코코넛커피스무디를 마시는 여유로움도 좋습니다\n...",
+          "author": "Tae Seong MIN (BARISTA Louis)",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "마이아 비치바",
+      "cat": "해산물",
+      "lat": 16.0516973,
+      "lng": 108.2486229,
+      "buzz": 71,
+      "area": "Bắc Mỹ Phú",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.7",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/MaiaDanang",
+      "googleMapsUri": "https://maps.google.com/?cid=10568636219027931477&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 347 588 190",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 1:00",
+        "화요일: AM 8:00 ~ AM 1:00",
+        "수요일: AM 8:00 ~ AM 1:00",
+        "목요일: AM 8:00 ~ AM 1:00",
+        "금요일: AM 8:00 ~ AM 1:00",
+        "토요일: AM 8:00 ~ AM 1:00",
+        "일요일: AM 8:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오늘은 날이 흐리긴 했는데 오히려\n너무 뜨겁지 않아서 좋았어요!\n다낭에서 갑자기 휴양지 온 느낌 너무 좋았어요!\n망고탱고 스무디와 프렌치프라이 먹었는데 이것만 먹어도 기분이 좋더라고요! 밤에 오면 더 좋을 것 같아요 :)",
+          "author": "이다은",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미케비치가면 여기바 가는거 추천. 분위기 뒤짐. 디제잉도 함. 그리고 시그니처 칵테일중에 윌리웡카 개추천. 초코에 럼 조합 뒤집어짐. 다른건 술맛이 약해서 얼음 녹으면서 거의 음료되서 별론데 아무튼 분위기가 다함. 비싼편임 한국이랑 비슷함. 그냥 분위기 믿고감. 서비스...",
+          "author": "Seungyu Son",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 하나로 갈만해요. 다낭 비치바 중 분위기 1등입니다.\n다만 칵테일 맛은 개선이 필요해보입니다. 칵테일이나, 음식은 옆에 에스코비치바가 더 괜찮았어요. 그냥 기본 코코넛 음료 시키는걸 추천해요.\n직원들은 친절하고, 자리가 비어보이고 좋은 곳이 있으면 계속 알려주고...",
+          "author": "김지민",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "풀먼비치리조트다낭",
+      "cat": "레스토랑",
+      "lat": 16.0405647,
+      "lng": 108.2500872,
+      "buzz": 71,
+      "area": "Khuê Mỹ",
+      "price": "₫",
+      "rating": "4.7",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세계 음식 레스토랑, 야외 인피니티 풀, 전용 해변을 이용할 수 있는 해변 리조트입니다.",
+      "summary": "세계 음식 레스토랑, 야외 인피니티 풀, 전용 해변을 이용할 수 있는 해변 리조트입니다.",
+      "websiteUri": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=8838&merchantid=seo-maps-VN-8838&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=11635923627476186712&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3958 888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호이안이나 쿠킹 클래스 등 액티비티 즐기기에도 시내보다 접근이 훨씬 좋은 위치고, 뷰도 좋고 전반적으로 조용하고 부산스럽지 않아요. 쾌적하고 서비스도 훌륭합니다. 조식도 다양하고 여유있게 즐길 수 있어요. 다시 가도 여기 묵을 거 같아요.",
+          "author": "Bini Lim",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "와이프랑 태교여행으로 왔어요. 모든 직원들 너무 친절하고 객실부터 식당, 부대시설들 굉장히 깔끔하고 좋습니다. 위치가 조금 먼 것 같아도 그랩이 워낙 저렴하고, 별 차이 없어서 나중에도 여기에 머물듯 합니다. 모든 직원들 너무 감사하디만 특히 SANG에게 감사드립니다!",
+          "author": "J J",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대형 리조트들 중 걸을 수 있는 거리에 많은 식당과 마사지샵이 있고 넓고 여유로운 수영장과 전용 해변가 너무 좋음. 싱글 침대는 딱 한명 반듯하게 누울 수 있는 정도로 침대 크기가 조금 아쉬움.",
+          "author": "Dong Hyup Ha",
+          "time": "2주 전"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "온더 라디오 바",
+      "cat": "바",
+      "lat": 16.0652451,
+      "lng": 108.2213507,
+      "buzz": 66,
+      "area": "Phước Ninh",
+      "price": "₫",
+      "rating": "4.6",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "라이브 밴드 및 DJ 공연을 보면서 바 안주, 칵테일, 맥주를 즐길 수 있는 활기 넘치고 북적거리는 바입니다.",
+      "summary": "라이브 밴드 및 DJ 공연을 보면서 바 안주, 칵테일, 맥주를 즐길 수 있는 활기 넘치고 북적거리는 바입니다.",
+      "websiteUri": "https://www.facebook.com/RadioDaNang",
+      "googleMapsUri": "https://maps.google.com/?cid=7891835568617414461&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 901 977 755",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00 ~ AM 2:00",
+        "화요일: PM 7:00 ~ AM 2:00",
+        "수요일: PM 7:00 ~ AM 2:00",
+        "목요일: PM 7:00 ~ AM 2:00",
+        "금요일: PM 7:00 ~ AM 2:00",
+        "토요일: PM 7:00 ~ AM 2:00",
+        "일요일: PM 7:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "젊은 베트남 사람들의 활기찬 모습을 볼수 있어서 좋습니다..노래도 아주 신나고요..빠른 비트노래 나오다가 조용한 음악도 나오고요..\n베트남어를 알아들을수는 없지만 MC가 진행을 아주 신나게 해서 흥을 만듭니다..\n작년에는 왜 안왔는지..\n앞으로 다낭올때마다 방문할듯..",
+          "author": "Henry Inho",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭에. 오면 한국은 없는\n라이브 바로서 열기.열정.젊은을 발생하듯 나도모르게 흐느끼며 땀이 나도록 속에서 열기가 내뿜도록 도와주는 바로서 한국인 여려분 꼭 가기를 추천 합니다\n가수 및 써비스 여직원 들의 예쁨. 내스스로 그녀들의 마음을 홈치게 느끼게. 합니다\n💘💕...",
+          "author": "박용두",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여긴 부자 오빠들이 많음\n나같은 서민들은 가면 일단 구석테이블에 배치됨\n아니 근데 너무 즐거움\n그냥 그 공간자체가 즐거움\n사람들이 나이스 하고 지저분하지 않음\n21시쯤부터 공연이 시작되고 주인공이 계속 바뀌아 지루하지 않음. 댄서분들이 정망 매력적임\n다들 꼭 가봤으면 ...",
+          "author": "유승희",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Be Man Restaurant",
+      "cat": "해산물",
+      "lat": 16.0820695,
+      "lng": 108.24738649999999,
+      "buzz": 66,
+      "area": "Mân Thái",
+      "price": "₫",
+      "rating": "3.7",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 7.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://haisanbeman.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1479927467982690388&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 905 207 848",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: AM 9:00 ~ AM 12:00",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "해산물은 싱싱하게 살아 있네요. 하지만 모든게 유료입니다.\n물티슈도 유료.\n음식은 맛있엇지만..\n\n처음 테이블셋팅을 해주는데... 한국으로치면 상차림비인듯해요.\n(미리얘기안해주어 쫌...) 땅콩, 망고, 구아바, 누룽지튀김비슷한거 조금 주고 50,000동 받았어요.\n\n...",
+          "author": "한지원",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛이있으나 가격이 상당히 비싸게 느껴짐. 다낭 특유의 야장 분위기는 매우 마음에 듭니다. 가까운 숙소에 머물다 간단한 야식과 맥주한잔 하기엔 좋습니다. 파기름 백합조개 맛봤습니다.",
+          "author": "Moongyu Kang",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "민물게라서 맛이 없었습니다.\n음식 가지수는 많으나 손이 가지않아요.\n곱창은 질기고.. 제방문의사 없습니다",
+          "author": "조알렉산더",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Nguyễn Văn Linh",
+      "cat": "아메리칸",
+      "lat": 16.0607781,
+      "lng": 108.2223246,
+      "buzz": 64,
+      "area": "Phường",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.6",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://mcdonalds.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=4325890030347729844&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3530 053",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오늘 맥도날드에서 맥로얄 치즈 버거와 양념 치킨 세트를 먹었습니다.\n\n맥로얄은 역시 두툼하고 맛있었고, 특히 치킨이 전문점처럼 바삭하고 소스가 풍부해서 놀랐습니다. 감자튀김과 상큼한 음료까지 완벽한 한 끼였습니다.\n\n맛과 가성비 모두 최고였습니다! 이 조합 강력 추천합...",
+          "author": "황강인",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "24시간 영업을 하는 맥도날드\n매장은 상당히 크고 깨끗합니다.\n매장앞 주차공간도 넓어서\n오토바이주차가 편리합니다.\n\n주문기계도 여러대가 있어서\n주문할때 기다림없이 매우 편리했습니다.\n용다리 주변에있어서\n접근성도 좋다.\n\n외국인들이 늦은시간까지\n정말 많이 있었다.\n\n그랩...",
+          "author": "Jo MR",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매장이 조금 더운감이 있어 답답하게 느껴졌습니다! 하지만 직원들은 굉장히 친절했고 베트남에만 있는 에그솔트 딥 아이스크림은 맛있었습니다~!!!",
+          "author": "YOHAN Park",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jollibee Đà Nẵng",
+      "cat": "레스토랑",
+      "lat": 16.0465143,
+      "lng": 108.22123719999999,
+      "buzz": 63,
+      "area": "Hoà Cường Bắc",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.7",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "http://zaloapp.com/qr/p/mf1zf3xzs1mn",
+      "googleMapsUri": "https://maps.google.com/?cid=8709310725459920709&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3556 997",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:30",
+        "화요일: AM 9:00 ~ PM 9:30",
+        "수요일: AM 9:00 ~ PM 9:30",
+        "목요일: AM 9:00 ~ PM 9:30",
+        "금요일: AM 9:00 ~ PM 9:30",
+        "토요일: AM 9:00 ~ PM 9:30",
+        "일요일: AM 9:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "졸리비가 너무 좋아 여기는 학교 근처라 초딩 중딩 고딩 들이 많아요 ^^",
+          "author": "SUNG HWAN CHO (TOMAS)",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "현지인들 너무 많아서 정신이 없었지만 직원들 친절하고 맛있게 잘먹고 왔습니다.",
+          "author": "희야에요",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "세트 73k\n\n필리핀에서 먹은 그 바나나케찹맛이 아닌데..? 그냥 평범한 토마토케찹과 면의 맛. 치킨은 여기 kfc 롯데리아 맥도날드 전부 같은 kfc맛이다. 그래도 이거 칠리소스 같은거 찍어먹으니 맛있다. 들어갈려하니까 양쪽 문을 한짝씩 직원이 열어준다. 직원 겁나 ...",
+          "author": "킹은석",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "끄어응오",
+      "cat": "카페",
+      "lat": 16.059578,
+      "lng": 108.24459789999999,
+      "buzz": 61,
+      "area": "An Hải",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.7",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1744476019116734442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 914 101 119",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 9:30",
+        "화요일: AM 6:30 ~ PM 9:30",
+        "수요일: AM 6:30 ~ PM 9:30",
+        "목요일: AM 6:30 ~ PM 9:30",
+        "금요일: AM 6:30 ~ PM 9:30",
+        "토요일: AM 6:30 ~ PM 9:30",
+        "일요일: AM 6:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "감성과 커피를 즐기고 싶다면 이곳에서.\n에그크림커피와 코코넛 커피가 맛있어요. 망고스무디도 맛있었네요. 분위기가 따뜻해보이고, 흘러나오는 bgm도 좋아서 커피마시는 동안 너무 좋았어요.",
+          "author": "봉봉봉",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행전부터 찜했던 카페~☕️\n다낭여행 첫일정을 끄어응오카페로 start~\n다낭에서 이집트 분위기 느낄수 있어서 좋았고~\n다낭 여기저기 카페 다 둘러보았지만~\n여기 끄어응오 에그커피&소금커피가 젤 맛나요😋\n여행다녀와서도 에그커피가 생각나네요.",
+          "author": "알이",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침에 맑은날 그랩타고 유명한 카페라고해서 왔습니다 이집트컨셉이유명한 포토존있는카페이구요 코코넛커피랑 소금커피마셧습니다 9만동으로 저렴한데 굉장히 맛있습니다 주문하고 번호표같은 나무조각을주는데 테이블에놓고기다리면 음료를 가져다주시고 티도 나중에 주십니다 매우만족합니다",
+          "author": "정필웅",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "패닌술라호텔 다낭",
+      "cat": "레스토랑",
+      "lat": 16.0815511,
+      "lng": 108.2471399,
+      "buzz": 60,
+      "area": "Street",
+      "price": "₫",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://peninsulahotel.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=1294863077294257960&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3816 666",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "베트남 숙소중에 탑에 속합니다. 커튼 딱 열면 진짜 뷰는 최고로 엄청 좋습니다. 수압도 좋고 따뜻한물도 잘 나옵니다. 한국인들에게 다들 엄청 친절합니다. 가족 , 연인이 가기에 참 좋은 호텔입니다. 조식먹고 해변 걷고 저녁에 마사지받고 해변걷고 바다 좋아하는 사람들에게...",
+          "author": "다우",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭 처음 방문했습니다.\n호텔에서 보는 바다뷰도 너무좋고, 조식도 아주 좋습니다. 식사하면서 보는 바다는 더 좋네요\n직원들이 친절하고, 특히 고객 담당 직원 VY씨는 매우 아름답고 친절합니다. 다음에 또 오겠습니다.\n감사합니다.",
+          "author": "박春",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "뷰도 좋고 다들 친절하고 베트남의 다른 호텔들에 비해서 엄청 깨끗한 편이에요. 조식도 멜리아 호텔보다 맛있어요! 수영장은 작지만 이상하게도 사진이 아주 잘 나옵니다. 다만 다른 곳들과 조금 동떨어져 있어서 위치가 안 좋지만.. 바다뷰에 조용해서 차라리 더 낫다고 생각합...",
+          "author": "nayoung kang",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "사노우바호텔",
+      "cat": "레스토랑",
+      "lat": 16.066975199999998,
+      "lng": 108.22004539999999,
+      "buzz": 60,
+      "area": "68 Phan Châu Trinh",
+      "price": "₫",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "밝은 분위기의 객실을 갖춘 세련된 호텔로 스파와 트렌디한 레스토랑이 있으며 강이나 도시 전망을 감상할 수 있습니다.",
+      "summary": "밝은 분위기의 객실을 갖춘 세련된 호텔로 스파와 트렌디한 레스토랑이 있으며 강이나 도시 전망을 감상할 수 있습니다.",
+      "websiteUri": "https://www.sanouvadanang.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12612691562255364573&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3823 468",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔은 가성비 너무 좋아요.\n첫번째 일단 환전을 생각하신다면 신한은행에서 트레블카드 미리 만들어놓으세요. 필요할때마다 호텔에서 나오자마자 우측으로  도보 3분거리에있는 무료 은행ATM 기기에서 매일마다 필요한만큼 환전 인출이 가능합니다. 여행전 환전 하나도 하지않았습니...",
+          "author": "김태현",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔에서 이박을 했습니다. 일반룸을 예약 했으나 업그레이드 해주셔서 넓은 방에서 편하게 있었습니다. 저는 가족이 함께 같이 가서 방을 세 개를 썼는데, 각 각 스위트룸으로 업그레이드가 되었더라구요 마지막 날 항공편 스케줄이 변경이 되어서 조식을 못먹게돼서 도시락을 부탁...",
+          "author": "Angela Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사노우바호텔 진짜 완전좋아요 추천~!! 조식도맛있고(오믈렛/쌀국수존맛) 웰컴푸드/마사지30분무료 넘좋았어요…!!! 직원분들도친절하시고 호텔도 너무예쁘고 좋았어요ㅎㅎㅎㅎ 방도넓고 침대도넓고 테이블,소파 도 따로있어서 일정끝내고 쉬기 너무좋았습니다!! 조식도 먹을꺼짱많았어...",
+          "author": "NAMI KANG",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Phở Bắc Hải",
+      "cat": "레스토랑",
+      "lat": 16.066174099999998,
+      "lng": 108.2238004,
+      "buzz": 58,
+      "area": "185 Trần Phú",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tripadvisor.com.tw/Restaurant_Review-g298085-d13810292-Reviews-Pho_Bac_Hai-Da_Nang.html",
+      "googleMapsUri": "https://maps.google.com/?cid=10466735399884916731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 935 195 668",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "로컬 쌀국수가 역시 맛있네요... 여행내내 유명 쌀국수집 다 가봤는데 여기가 1등! 로컬치고 깔끔한 편에 한시장 바로 근처라 먹고 쇼핑하면 딱이에요~ 한번밖에 못먹었다는게 아쉬울 정도입니다.",
+          "author": "eom",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "Pho Bac Hai는 한시장에서 도보5분거리에 위치한 쌀국수전문점입니다. 24시간 운영되고 있어 현지인과 관광객 모두 많이 이용하는 곳입니다. 매장규모는 20명정도 이용이가능한 아담한 규모의 로컬식당이며 매장 내 컨디션은 보통입니다. 기본적으로 쌀국수(40,000동)...",
+          "author": "Teacher Kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "현지 로컬식당\n쌀국수 맛집답게 맛있었어요.\n남편은 국물까지 다 먹었고 다낭에서 먹은 쌀국수 중 제일 제대로라고 하네요.\n길거리라서 엄청 깨끗한건 아니지만 그래도 여행이니 !\n기본 소고기 쌀국수 먹었고 가격은 40k동 혼합식은 60k동이에요. 저렴하고 맛있는 현지 식당!",
+          "author": "tori",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "피비텔 부티크호텔 다낭",
+      "cat": "레스토랑",
+      "lat": 16.0643219,
+      "lng": 108.2205609,
+      "buzz": 58,
+      "area": "Phước Ninh",
+      "price": "₫",
+      "rating": "4.6",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "강 전망이 보이는 쾌적한 객실과 스위트룸을 갖춘 세련된 호텔로 레스토랑과 실외 수영장이 있습니다.",
+      "summary": "강 전망이 보이는 쾌적한 객실과 스위트룸을 갖춘 세련된 호텔로 레스토랑과 실외 수영장이 있습니다.",
+      "websiteUri": "https://www.booking.com/hotel/vn/fivitel-boutique-da-nang.vi.html?aid=7955654",
+      "googleMapsUri": "https://maps.google.com/?cid=14298548065608764902&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3929 668",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번 아버지 생신 기념으로 다낭에 여행을 갔습니다. 2박3일정도 피비텔부티크호텔레 묵었었는데 정말 잘한 선택을 한거 같습니다. 근처 맛집들도 많이 있고 한시장, 핑크성당 또한 가까웠습니다. 그리고 호텔 밖 풍경은 용다리가 보이고 시티뷰 또한 좋았습니다. 오래된 호텔이다...",
+          "author": "이승환",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "완전 좋았어요!!!! 조식 먹을때 오늘의 스케줄을 물어봐주고 장소추천과 차량 추천도 해주시며 룸 컨디션도 물어보면서 쉬운 영어로 대화를 해주셨어요. 조식은 매일 조금씩 바뀌는 메뉴들이나 다양한 과일들, 쌀국수와 계란등등 맛있게 먹을 수 있었고, 전날 밤늦게 생일이라고 ...",
+          "author": "。",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "다낭 시내에서 이만한 가성비 숙소 찾기 힘들 것 같아요. 위치가 좋아서 한시장이나 핑크성당 가기에도 편하고, 무엇보다 호텔 분위기가 정말 고급스럽습니다. 직원들의 서비스 마인드가 훌륭하고 조식도 맛있었어요. 특히 루프탑 수영장에서의 야경은 꼭 보시길 추천합니다! 깨끗하...",
+          "author": "릴레",
+          "time": "1달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "니아 카페",
+      "cat": "카페",
+      "lat": 16.0529845,
+      "lng": 108.2214719,
+      "buzz": 57,
+      "area": "Hòa Thuận Đông",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8041145209910725328&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 903 515 415",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다낭의 로컬 커피숍 중 가장 크고 인테리어 독특하고 분위기 있는 커피숍. 정원에 큰 잉어가 가득한 연못 2개, 다양한 형태의 좌석, 2층에도 스터디 카페와 야외 카페 분위기의 별도 공간이 있음. 한번쯤 방문하길 권함.",
+          "author": "John JH Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "카페가 조용하고 분위기가 좋아요. 로컬 카페인데 깨끗하고 커피도 맛있었어요.",
+          "author": "S.J Chun (livinginthedream71)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "엄청 예쁜 카페 후기. 밤에 분위기 기가막힘 🫢\n\n어제 밤에 정말 괜찮은 카페에 다녀왔습니다. 큰 연못과 비단잉어가 있어서 분위기가 매우 좋았어요. 사람들도 많고 데이트하기에 딱인 장소입니다. 특히 마늘빵이 정말 맛있어서 꼭 드셔보시길 추천드립니다! 전체적으로 힐링되...",
+          "author": "Soo_K",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "민 토안 갤럭시 호텔",
+      "cat": "레스토랑",
+      "lat": 16.0441656,
+      "lng": 108.22272149999999,
+      "buzz": 56,
+      "area": "Hoà Cường Bắc",
+      "price": "₫",
+      "rating": "4.2",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 모던한 호텔로 일부 객실에서는 시내가 보이며 스파, 루프탑 수영장, 바를 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 모던한 호텔로 일부 객실에서는 시내가 보이며 스파, 루프탑 수영장, 바를 이용할 수 있습니다.",
+      "websiteUri": "https://minhtoangalaxyhotel.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=13204562355937144942&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3662 288",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "직원분들 한국말로 인사해주고 친절하세요~조식도 잘 나오는 편이구요\n단, 안쪽 객실로 줘서 빛이 하나도 안들어오고 유리창 위가 열려있어 좀 춥고 복도에서 떠드는 소리도 잘 들려서 불편했어요. 하루있는거라 넘어갔는데, 답답한 안쪽 객실은 피하세요~\n객실은 전체적으로 깔끔했...",
+          "author": "RANG",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예전에 많이 갔던 호텔\n- 직원들 친절하고\n- 조식 맛있게 먹었음\n- 4성 호텔로 가격도 좋아서 8만원대로 큰방 잡았던거 같음\n- 롯데마트랑 가까움.. 반대로 얘기하면 다른곳과는 거리가 있음",
+          "author": "HS LEE",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치가 약간 어중간한 위치가 어디던 그랩으로 이동해야 합니다 그리고 직원분들이 친절하시고 조식종류가 다양합니다",
+          "author": "이DM",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Reply 1988 Cafe",
+      "cat": "카페",
+      "lat": 16.063962,
+      "lng": 108.22283130000001,
+      "buzz": 55,
+      "area": "Phước Ninh",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.6",
+      "reviews": "914",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 914건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Reply1988Cafe",
+      "googleMapsUri": "https://maps.google.com/?cid=8742927349734146627&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 935 273 277",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ AM 12:00",
+        "화요일: AM 7:30 ~ AM 12:00",
+        "수요일: AM 7:30 ~ AM 12:00",
+        "목요일: AM 7:30 ~ AM 12:00",
+        "금요일: AM 7:30 ~ AM 12:00",
+        "토요일: AM 7:30 ~ AM 12:00",
+        "일요일: AM 7:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국적인 인테리어가 좋은것 같아요.\n입구 및 실내 사진 찍는곳이 있는데 무척 이쁜곳이예요.\n아메리카노는 산미가 조금 있고, 약간 가볍지 않은 맛? 무겁지 않고..\n한번쯤 와볼만한 카페인것 같아요 ^^",
+          "author": "김성진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "느낌좋네요. 1층과 2층 모두 편안하게 쉴수있는 분위기 에어컨으로 시원해서 좋습니다.\n와이프와 저는 코코넛커피를 아들은 초코렛음료 시켰어요. 다 맛있고 분위기 좋습니다.",
+          "author": "Sangyoung park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "현지감성보다는 한국감성에 가까운 카페입니다. 오랜기간 다낭에 지내다보니 베트남 현지카페는 많이 다녔기에 에어컨도 시원하게 나오고 가격도 괜찮은 편이여서 저는 잘 이용했습니다.\n하지만 베트남스타일로 주문 후 음료는 가져다 주세요. 현지분들이 대부분이고 멋지고 이쁜 현지분...",
+          "author": "Lsweill",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jollibee Phan Đăng Lưu",
+      "cat": "레스토랑",
+      "lat": 16.036338000000004,
+      "lng": 108.2168499,
+      "buzz": 55,
+      "area": "Hải Châu",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.5",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "https://jollibee.com.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=3237621720719880688&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 236 3626 979",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 9:30",
+        "화요일: AM 9:30 ~ PM 9:30",
+        "수요일: AM 9:30 ~ PM 9:30",
+        "목요일: AM 9:30 ~ PM 9:30",
+        "금요일: AM 9:30 ~ PM 9:30",
+        "토요일: AM 9:30 ~ PM 9:30",
+        "일요일: AM 9:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다낭에서 간편하고 맛있는 패스트푸드를 찾는다면 Jollibee를 추천합니다! 🍗🍝✨\n\n저는 스파게티 2개, 치킨 2조각, 음료 2개, 감자튀김 1개가 포함된 콤보를 주문했는데, 가성비가 정말 좋았어요. 치킨은 바삭하고 촉촉하며, 스파게티는 달콤한 소스가 한국인 입맛...",
+          "author": "이준호",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "입장하니 동공지진이 일어난 직원의 귀여움과 매니져로 보이는 분의 수준급 영어에 재밌는 경험을 한 것 같네요.\n사람들이 졸리비를 찬양한 이유를 알 것 같아요. 애기입맛 취향 저격이네요.\n육즙 팡팡은 아니지만 촉촉하며 닭가슴살은 엄청 부드럽네요. 프라이드는 바삭하니 후추향...",
+          "author": "who au",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "말이 잘통하지는 않았지만 무사히 주문후 숙소에서 먹었습니다 스파게티 존맛.. 소스를 과하게 챙겨주신듯?ㅋㅋ",
+          "author": "SY C",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tân Coffee",
+      "cat": "카페",
+      "lat": 16.0565099,
+      "lng": 108.22162,
+      "buzz": 52,
+      "area": "Bình Hiên",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "922",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 922건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tan-co.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=14058076997829579851&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 777 167 610",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:30",
+        "화요일: AM 7:00 ~ PM 10:30",
+        "수요일: AM 7:00 ~ PM 10:30",
+        "목요일: AM 7:00 ~ PM 10:30",
+        "금요일: AM 7:00 ~ PM 10:30",
+        "토요일: AM 7:00 ~ PM 10:30",
+        "일요일: AM 7:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "커피는 가격대비 구림!\n커피점에서 서비스가 뭐 딱히?\n사람 많을때 가서 구석에 앉았음. 개짜증!\n여행객이라면 여기는 한가한 시간대에 오셔서 인테리어 즐기고 가시면 될듯~ 바쁠때 올 가치가 없음. 노상 로컬 카페에서 같은 커피 2~3번은 먹는 가격임! 인터넷 속도 23M...",
+          "author": "Jay.H",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우연히 걷다가 들림 오전시간인대도 한테이블 남아있음 현지인들이 좋아하는? 분위기인가봅니다\n음료와 커피맛 좋습니다",
+          "author": "바람처럼",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "카페가 너무 예쁘고 커피도 맛있어요. 여기 앉아 있으니까 그냥 힐링되는 느낌이더라구요. 베트남 커피 원래 좋아하는데… 생각보다 진해서 그런지 밤에 잠을 좀 설쳤네요 ㅎㅎ 그래도 만족!",
+          "author": "lee hani",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hawa's Food Đà Nẵng",
+      "cat": "레스토랑",
+      "lat": 16.041742799999998,
+      "lng": 108.2175134,
+      "buzz": 47,
+      "area": "Hoà Cường Bắc",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.2",
+      "reviews": "492",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 492건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3060673261586293863&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00~10:00",
+        "화요일: PM 4:00~10:00",
+        "수요일: PM 4:00~10:00",
+        "목요일: PM 4:00~10:00",
+        "금요일: PM 4:00~10:00",
+        "토요일: PM 4:00~10:00",
+        "일요일: PM 4:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국 치킨을 제대로 구현한 맛에 비즈니스 방식은 베트남식인 재미있는 곳이네요. 한국 bbq 맛 까지는 아닌데 네네치킨이나 60계 비슷한 스타일에 다양한 소스를 줘서 좋습니다. 그리고 불닭볶음면이 세트 ㅎㅎ 재미있어요.\n\n아쉬운건 맥주를 안파는거.. 한국 치킨이면 치맥인...",
+          "author": "조재훈",
+          "time": "9달 전"
+        },
+        {
+          "rating": 2,
+          "text": "냉동닭.. 비린내 많이남.. 가격은 저렴한데 그래도 안먹을듯",
+          "author": "031LIFE",
+          "time": "12달 전"
+        },
+        {
+          "rating": 5,
+          "text": "닭고기가 맛있고 부드럽습니다. 기사를 공유하는 사람들에게 할인 혜택이 제공됩니다.",
+          "author": "lee mamiaaa",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chè Liên Đà Nẵng",
+      "cat": "레스토랑",
+      "lat": 16.060272899999998,
+      "lng": 108.2172477,
+      "buzz": 45,
+      "area": "Nam Dương",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "3.8",
+      "reviews": "575",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 575건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15579093814271422111&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 988 280 898",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 11:00",
+        "화요일: AM 7:30 ~ PM 11:00",
+        "수요일: AM 7:30 ~ PM 11:00",
+        "목요일: AM 7:30 ~ PM 11:00",
+        "금요일: AM 7:30 ~ PM 11:00",
+        "토요일: AM 7:30 ~ PM 11:00",
+        "일요일: AM 7:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "반세오(^^;)먹고, 느끼한거 같아서 들어왔는데 만족 스럽네요. 달달한 연유 느낌에 젤리 이것저것 들어가 있는 디저트 입니다. 아이들도 괜찮을거 같아요. 두리안 들어 있는거 시켰는데 좋네요. 두리안 냄세 심하지도 않고 괜찮습니다.^^ 분위기는 에어컨 없는 로컬 가게 입...",
+          "author": "Dongil Kim",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "선결제하고 음식 받아요. 맛있었어요. 저녁에 가면 자리가 없을수도 있어요. 가격은 2만5천동이요",
+          "author": "짠당티엔",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "식사하러 두 번 왔는데, 매번 여기서 태국식 달콤한 수프를 주문합니다. 코코넛 밀크는 너무 달지 않고 진하고 진해요. 하지만 다음에 갈 때는 전보다 두리안의 양이 줄어들 것 같은 느낌이 듭니다. 어느날 왔는데 그 식당이 다 팔려서 다른 식당으로 가야해서 꽤 불편했어요",
+          "author": "황가은",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "Mì Cay SEOUL Hải Châu",
+      "cat": "한식",
+      "lat": 16.0544692,
+      "lng": 108.22241,
+      "buzz": 44,
+      "area": "Phường",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "3.3",
+      "reviews": "719",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.3 · 리뷰 719건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://micayseoul.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=3558974353588676078&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 397 366 673",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "지나가다가 사람이 하도 많아서 들려보았어요\n여기저기 한국스럽게 꾸며놨는데 메뉴도 맛도 100%한식은 아닙니다 현지인이 운영하는 음식점같습니다\n하지만 베트남 사람들 입맛을 체험해보는 기회가 될거같네요\n맛이 한국인 입맛엔 좀 달아요 참고하세요\n라면이나 떡봌이 김밥 같은 분...",
+          "author": "DongKyu Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "100%베트남 현지식입니다\n한국음식 아닙니다\n달고 고수향 나는 라면을 도전 해보고 싶다 하시는분들께 추천 드립니다",
+          "author": "박소명",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "비가 내리는 저녁이라서 그랬는지 바로 옆 한식당 고기집인 줄 알고 찾아 간 곳.. 직원들 친절하고 매장 환경 깨끗하고  분위기 북적북적 생동적이라 괜찮고.\n음식맛은 한국식 흉내 낸 것으로 평가함.",
+          "author": "韓國（대한민국）",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,1306 @@
+{
+  "id": "lisbon",
+  "name": "Lisbon",
+  "nameKo": "리스본",
+  "lat": 38.7223,
+  "lng": -9.1393,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:10.503Z",
+  "brief": [
+    "<strong>Manteigaria</strong>이(가) 리스본에서 Buzz 88으로 가장 뜨겁습니다. <strong>레스토랑 우마</strong> (Buzz 87)과 <strong>Hygge Kaffe</strong> (Buzz 86)이 뒤를 잇고 있습니다.",
+    "리스본의 핫존: Rua do Loreto 2, R. dos Sapateiros 177, R. Tomás Ribeiro 95B 일대. Buzz 80 이상 <strong>6곳</strong>.",
+    "리스본 인기 카테고리: <strong>바</strong> (5곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Manteigaria",
+      "cat": "베이커리",
+      "lat": 38.7108394,
+      "lng": -9.1440551,
+      "buzz": 88,
+      "area": "Rua do Loreto 2",
+      "price": "€",
+      "priceRange": "€1~€5",
+      "rating": "4.8",
+      "reviews": "10.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 10.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "에그 타르트 또는 시나몬을 뿌린 타르트를 커피와 함께 먹을 수 있는 편안한 분위기의 전문 식당입니다.",
+      "summary": "에그 타르트 또는 시나몬을 뿌린 타르트를 커피와 함께 먹을 수 있는 편안한 분위기의 전문 식당입니다.",
+      "websiteUri": "https://manteigaria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16766755549636354399&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 347 1492",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "리스본 4일동안 매일 나타를 먹다보니 알거 같다. 젤 맛있는 나타는 갓 구워진 나타란 걸. 그런 점에서 벨렘 1등, €0.40짜리 알디 나타 2등. 물론 여기도 맛있다 €1.5",
+          "author": "B",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "리스본 나타전문점에서 처음 맛본 타르트.\n달아요.. 마니... 한개먹으면 끝.\n처음이라 원래 이렇게 다나함..\n시나몬향이 감돌며 매우 크리미하게 부드러음은 매우 좋았으나 달다.....\n내일은 다른곳 과 비교해볼예정..\n아직은 k타르트가 생각듦",
+          "author": "까칠한",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 대박!!!왘전 미쳤다ㅠㅠㅠㅠ!!!!진짜 미쳤어요!!!\n정말정말정말정정말 맛있어요ㅜㅜㅜㅜ진짜 사랑\n한국 에그타르트 못 먹습니다!! 완전 슈크림 같아요ㅜ",
+          "author": "왕희수",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "레스토랑 우마",
+      "cat": "한식",
+      "lat": 38.7120295,
+      "lng": -9.1386951,
+      "buzz": 87,
+      "area": "R. dos Sapateiros 177",
+      "price": "€",
+      "priceRange": "€15~€40",
+      "rating": "4.6",
+      "reviews": "20.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 20.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 20.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://marisqueirauma.eatbu.com/?lang=en",
+      "googleMapsUri": "https://maps.google.com/?cid=1570386326821491736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 962 379 399",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:30",
+        "화요일: AM 10:00 ~ PM 10:30",
+        "수요일: AM 10:00 ~ PM 10:30",
+        "목요일: AM 10:00 ~ PM 10:30",
+        "금요일: AM 10:00 ~ PM 10:30",
+        "토요일: AM 10:00 ~ PM 10:30",
+        "일요일: AM 10:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유럽에서 먹은 음식중에 제일 담백하고 따뜻하고 맛잇었어요\n아니타 직원 너무 친절하고 체리주도 서비스로 줬어요!\n거의 3시쯤 가니 웨이팅 없이 바로 먹을 수 있었고 음식도 금방 나왔어요~\n두명이서 빵 파테 문어샐러드 해물밥1인분 배불리먹었습니다.\n빵+파테+문어샐러드 조합...",
+          "author": "Soo Young Rhee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행 책자에도 나오고 지구오락실에서도 너무 맛있게 먹어서 예약하고 와 봤어요~ 점심, 커피 다 먹고 와서 배 불러서 조금만 시키려고 했는데, 인원수를 보고 추천해주신만큼 해물밥을 먹었는데 역시 직원의 눈썰미는 정확했어요~ 맛있게 잘 먹었습니다. 해물밥은 정말 한국인 입...",
+          "author": "JOOYEON HAN",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "포르투에서 먹지 않고 리스본에서 먹은 인생 첫 해물밥이었습니다 1인분도 가능해 합리적인 가격에 먹을 수 있었고 생각보다 맛도 너무 괜찮았습니다 그리고 닉(Nick)이라는 직원분 친절하게 대해주셔서 감사했습니다 한국인들에게 인기 많은 이유가 있네요 좋은 경험이었습니다",
+          "author": "KOMO",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Hygge Kaffe",
+      "cat": "브런치",
+      "lat": 38.731541299999996,
+      "lng": -9.149072499999999,
+      "buzz": 86,
+      "area": "R. Tomás Ribeiro 95B",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.8",
+      "reviews": "10.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 10.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee & light meals are served at this casual, bohemian eatery that also offers",
+      "summary": "Coffee & light meals are served at this casual, bohemian eatery that also offers specialty cakes.",
+      "websiteUri": "https://hyggekaffe.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=3782930500993252073&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 931 329 691",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 7:00",
+        "화요일: AM 8:00 ~ PM 7:00",
+        "수요일: AM 8:00 ~ PM 7:00",
+        "목요일: AM 8:00 ~ PM 7:00",
+        "금요일: AM 8:00 ~ PM 7:00",
+        "토요일: AM 8:00 ~ PM 7:00",
+        "일요일: AM 8:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "세비야에서 비행기 타고 6시 반에 리스본 도착해서 호텔에 짐만 맡기고 어디 가야 하나 고민하던 차에 일찍 여는 브런치 가게가 있길래 검색해서 들어왔어요. Hygge 2인 세트를 주문했고 36유로 정도였던 걸로 기억해요. 매우 푸짐하고 많은 양이 제공되고 맛은 그다지 특...",
+          "author": "Minnie Yim",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "미리 예약하고 갔고, 손님들이 늘 많습니다. 스크램블 요리는 맛있었어요. FIKA는 저희가 좋아하는 메뉴가 아닌데 골라서 조금 아쉬웠습니다. 직원분들은 친절했고, 음식도 괜찮은 편이에요. 에어컨 대부분 포르투갈 식당에서는 나오지 않는데 조금 더운편이어서 아쉬웠어요.",
+          "author": "퀘렌시아큐레이터",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "브런치 맛집! 주말은 예약을 해야할 정도로 사람들이 많아요:) 대기 시간이 길지는 않으니 예약을 못했더라도 방문해서 여유로운 주말 아침을 보내세요!\n\n브런치 2인 세트를 시켰는데 양도 많고 맛도 좋아요! 여기에 커피 한잔 주문하면 완벽합니다:)",
+          "author": "Nyota ya Africa",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "리스본 타임아웃마켓",
+      "cat": "바",
+      "lat": 38.7070608,
+      "lng": -9.1456691,
+      "buzz": 85,
+      "area": "Lisboa",
+      "price": "€",
+      "priceRange": "€10~€35",
+      "rating": "4.4",
+      "reviews": "72.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 72.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 72.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timeout.pt/time-out-market-lisboa/pt",
+      "googleMapsUri": "https://maps.google.com/?cid=1409592934746217618&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 060 7403",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "주말 12시쯤 도착했을 때는 자리가 좀 있었는데 곧 가득차기 시작했고 자리를 차지하기 위해 많은 사람들이 서로 치열하게 경쟁하기 시작했습니다. 시끌벅적한 분위기와 다양한 음식을 맛 볼 수 있는 점은 좋았습니다.",
+          "author": "HH Jung",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "식당이 다양해서 먹고싶은거 주문하고 가운데 테이블 아무데서 먹으면 돼요. 평일 점심12시쯤 갔는데 사람 별로 없고 편하게 먹을 수 있습니다.\n새우관자파스타 sea me?인가 담백하고 새우 맛있고 괜찮았어요.\n팟타이 맛있는데 간이 좀 세요.\n해물밥 처음 먹어봤는데 새우탕...",
+          "author": "짐인",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "꼭 와봐야 할정도는 아닙니다. 터무니 없이 비싼 가게도 많고, 시간이 많아서 와봤고, 사진상의 분위가 좋아서 와봤는데.... 제가 원하는 감수성은 아니었습니다. 다양한 음식은 한번에 보고 고르고 싶다면 추천해 드립니다.",
+          "author": "DONGWON KIM",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe",
+      "cat": "아메리칸",
+      "lat": 38.716656799999996,
+      "lng": -9.1417668,
+      "buzz": 83,
+      "area": "Av. da Liberdade 2",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "22.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 22.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "summary": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://cafe.hardrock.com/lisbon/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=17972330968302346541&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 324 5280",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 2:00",
+        "화요일: AM 11:30 ~ AM 2:00",
+        "수요일: AM 11:30 ~ AM 2:00",
+        "목요일: AM 11:30 ~ AM 2:00",
+        "금요일: AM 11:30 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "외국인 입장에서 최고의 락카페\n분위기도 좋고 가드, 종업원들도 친절하고 영어도 잘하시고 알잘딱깔센으로 바디랭기지로 다 통합니다.\n여행의 마지막을 여기와서 너무 좋은 경험이었습니다.\n불친절의 가게들만 가다가 서비스가 완벽한 곳이라서 만족도가 높은 곳입니다.\n또한, 보통 ...",
+          "author": "본디바",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식과 술 가격이 약간 비싸지만, 분위기를 생각하면 정말 \"약간\" 비싼 것일 뿐이고 공연까지 볼 경우(매주 일요일 밤 11시) 매우 싼 편이라고 생각합니다! 하드락카페는 처음이었는데 정말 좋아서 귀국하면 한국 하드락카페도 가볼 생각이에요. 하드락 기념품샵은 다소 작은 ...",
+          "author": "우혜경",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "대로변에 위치해 저녁 늦은시간에 방문해도 상대적으로 안전합니다.\n대형화면에 락 공연이나 뮤직비디오 영상이 나오고, 시끌벅적 경쾌한 분위기입니다.\n음료도 맛있고, 직원분들, 가드분들 모두 친절하셔서 편안하게 쉬었다 갈 수 있습니다.",
+          "author": "Sinhye Park",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Hard Rock Cafe | Lisboa",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant - Cervejaria Ramiro",
+      "cat": "해산물",
+      "lat": 38.720257,
+      "lng": -9.1357429,
+      "buzz": 81,
+      "area": "Av. Alm. Reis 1 H",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "19.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 19.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1950년대에 문을 연 편안한 분위기의 3층짜리 식당으로 해산물과 맥주를 판매합니다.",
+      "summary": "1950년대에 문을 연 편안한 분위기의 3층짜리 식당으로 해산물과 맥주를 판매합니다.",
+      "websiteUri": "http://www.cervejariaramiro.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2131959473918823519&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 969 839 472",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번 여행에서 두 번 방문 햇습니다. ㅎㅎ 첫번째는 워크인으로 방문했고, 두번째는 예약해서 방문했습니다. 예약해서 방문했을 때가 분위기가 훨씬 좋은 1층으로 방문해서 좋았습니다. 워크인도 목요일 저녁 9시에 방문하니 바로 입장 가능했습니다.\n\n카바이네로 새우가 진짜 맛...",
+          "author": "S P",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "목요일 밤 10시 자리많음.\n안쪽은 안들어가서 모르겠고\n바깥쪽은 분위기 좋았어요.\nRazor Clams 제일 맛있어요!!\nTiger Prawn 부드럽고 평범한 맛.\nScarlet Shrimp 한마리 150g. 특별한 맛에 손질도 해주셨지만 저희는 인당 한마리면 충분했어...",
+          "author": "Haen",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "버터발린 빵부터 맛있게 시작하는 집입니다.\n게내장을 빵에 올려서 먹으니 더 맛있었습니다.\n굴도 신선했고 맛조개도 맛있었습니다.\n감바스도 좋았습니다 ㅋㅋ\n포트와인 한잔을 같이 하니 훨씬 좋았습니다 ^.^\n까라비네로 새우를 못먹어본 게 아쉽네요\n다시 방문한다면 꼭 먹어보겠...",
+          "author": "Mort La",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Fábrica da Nata - Pastéis de Nata",
+      "cat": "카페",
+      "lat": 38.7157911,
+      "lng": -9.1411032,
+      "buzz": 79,
+      "area": "Praça dos Restauradores 62 -68",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 8.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://fabricadanata.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=10972987016392226298&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 132 5435",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "부드러운 커스타드 크림과 과하지 않은 단맛\n바삭한 페스트리까지 완벽합니다.\n원조집이라고하는 파스테이스 드 벨렘과 견주어도 흠집잡을곳 없이 완벽했어요",
+          "author": "토모 트래블",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "에그타르트가 완전 맛있어요! 좀 많이 기름지고 칼로리가 높은거 같은데 알다시피 칼로리는 맛있는 정도를 표시한 숫자에 불과하니까요~ 여기에 아아 한잔 하니까 너무 좋았습니다. 다만, 비둘기 무리가 자꾸 빵가루를 노리면서 날아다녀요… 싫으신 분들은 실내에서 드세요!",
+          "author": "woongsik shin",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피맛은 쏘쏘지만, 뷰가 넘 좋아요~ 화장실도 깨끗하고 내부에 좌석 넓게 있어요!\n\n포르투갈 나타는 너무 크리미하고 달아서 제스타일이 아니라서 나타는 먹지않았지만, 워낙 유명한 나타 체인점이니 좋아하시는 분들은 드셔보셔도 좋을 것 같네요~!",
+          "author": "슬로생",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Manteigaria - Cream Pastry Factory",
+      "cat": "베이커리",
+      "lat": 38.7115206,
+      "lng": -9.1381154,
+      "buzz": 73,
+      "area": "Baixa",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 5.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://manteigaria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10077499167635720458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 347 0631",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "9년전엔 환상의 맛 같았는데\n그사이 입맛이 변했나….싶습니다. 이렇게 사람이 많은데 차디찬 나타를 판다는게 이해가 안됐어요. 얼마나 많이 만들어 놓는걸까 ? 가게앞에 앉아서 먹을 수 있는 테이블이 7개정도되는거 같아요.",
+          "author": "Park Nara",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쫀득하니 맛있어요 매장에 앉을데는 없지만 테이크아웃해서 세번째 먹네요 가격도 1.5로 다른데보다 좀더 저렴해요",
+          "author": "eunji shim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "리스본에서 먹었던 수많은 에그타르트중 남편과 저의 1등 맛집입니다. 유명한 벨렘지구 파스테이스드 벨렘 보다도 더 맛있었습니다. 현지인부터 관광객까지 끊임없이 찾아오는 맛집이에요. 중심가에 있어 들리기도 좋아요. 만족스러워요~^^",
+          "author": "퀘렌시아큐레이터",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "A Brasileira",
+      "cat": "카페",
+      "lat": 38.7107003,
+      "lng": -9.142031700000002,
+      "buzz": 73,
+      "area": "R. Garrett 120 122",
+      "price": "€",
+      "priceRange": "€5~€30",
+      "rating": "4.2",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 9.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.abrasileira.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=17622184140982228307&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 346 9541",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "고풍스러운 내부와 직원분들의 친절한 응대가 마음을 편하게 느꼈습니다. 아침일찍 방문해서 여유롭게 좌석을 배정받았지만 얼마지나지 않아 대기줄이 생기더군요. 인기 많은 곳임을 실감했습니다.",
+          "author": "Sanghoo Shim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "에그타르트 투어 중입니다\n\n먹었던 나타 중 가장 비싼 가격(2.8유로)이었고\n가장 고급스러운 포장이었습니다\n\n누군가에게 대접할 때는 가장 좋은 곳이겠지만\n다양한 나타를 즐기고 있다면 다소 비싼 가격이라고 생각됩니다\n\n특별한 맛은 아니었구요\n\n경험 비용으로 충분할듯..",
+          "author": "sally harry",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "실내석 원해서 30분정도 웨이팅했지만 굳이 기다릴 필요까지 있을꺼 싶은???\n에소는 맛있었어요..\n지나가다 자리있을때 들르기는 좋을 듯...\n웨이팅이 없다면 추천",
+          "author": "까칠한",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "As Bifanas do Afonso",
+      "cat": "바",
+      "lat": 38.7115249,
+      "lng": -9.135691999999999,
+      "buzz": 72,
+      "area": "R. da Madalena 146",
+      "price": "€",
+      "priceRange": "€1~€5",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tripadvisor.pt/Restaurant_Review-g189158-d12125778-Reviews-As_bifanas_do_Afonso-Lisbon_Lisbon_District_Central_Portugal.html",
+      "googleMapsUri": "https://maps.google.com/?cid=15345654787627030876&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 6:30",
+        "화요일: AM 8:00 ~ PM 6:30",
+        "수요일: AM 8:00 ~ PM 6:30",
+        "목요일: AM 8:00 ~ PM 6:30",
+        "금요일: AM 8:00 ~ PM 6:30",
+        "토요일: AM 9:00 ~ PM 1:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이곳에서만 두번을 사먹었어요\n두번 다 그냥 일반 비파나로 주문했어요\n처음엔 그냥 그런 맛인가 했는데 먹다보니 맛있더라구요^^\n\n한번은 산타루시아 전망대에서 망고주스와 한번은 미라도루 전망대에서 화이트와인과 먹었는데 간편하면서 맛있었어요\n\n처음 11시쯤 방문했을 때는 괜...",
+          "author": "임창숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "11년차 일식요리사 입니다\n한국인이지만 싱거운 불고기를 빵에 넣어 먹는 느낌이 있어서 치즈 추가 하시면 좋고 삐리삐리?소스랑 머스타드 있는데 골고루 뿌려 먹으면 맛있어요 다만 현금만 가능한데 맞은편 건물 atm에서 출금 하는데 4.95유로 수수료 내야되니 현금 있을때만...",
+          "author": "Wook Yaki (Yaki_wook)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있음. 채소 튀김도 좋음\n수퍼복 맥주랑 잘 어울림\n(작은 잔에 생맥주로 판매하는 듯)\n저녁 마감쯤에는 품절 메뉴가 많음",
+          "author": "sz j",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Solar dos Presuntos",
+      "cat": "레스토랑",
+      "lat": 38.7178208,
+      "lng": -9.141697899999999,
+      "buzz": 71,
+      "area": "R. das Portas de Santo Antão 150",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end Portuguese cuisine, rich with fish & seafood but with meat too, in a fa",
+      "summary": "High-end Portuguese cuisine, rich with fish & seafood but with meat too, in a family-style setting.",
+      "websiteUri": "http://www.solardospresuntos.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6887572243664963168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 342 4253",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~3:30, PM 6:30~11:00",
+        "화요일: PM 12:00~3:30, PM 6:30~11:00",
+        "수요일: PM 12:00~3:30, PM 6:30~11:00",
+        "목요일: PM 12:00~3:30, PM 6:30~11:00",
+        "금요일: PM 12:00~3:30, PM 6:30~11:00",
+        "토요일: PM 12:00~3:30, PM 6:30~11:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "왜 유명한 건가요? 해물밥, 랍스타 쉬림프 라이스, 문어, 커리 모두 너무 맛없고 느끼하고, 음식 맛의 밸런스가 엉망입니다. 유일하게 빵과 와인만 먹을만 했습니다. 돈이 아까웠어요.",
+          "author": "Youngji Seo",
+          "time": "1주 전"
+        },
+        {
+          "rating": 1,
+          "text": "너무 가고싶던곳이라 예약까지했는데 진짜 별로였습니다. (이럴줄 알았으면 안왔습니다) 서버를 부르려해도 바빠서 그런지 다들 쳐다도안보고 음식도 하나 나오는데 거의 1시간이고 스테이크는 식어있고 시키지도 않은 메뉴가 영수증에 여러개 찍혀있었습니다. 다른 테이블은 해물밥 냄...",
+          "author": "박소영",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 맛있었습니다 다만 문어의 식감이 쫀득하길 바랬는데 너무 부드러워 제입에는 아쉬운 부분이 있었습니다 잘 먹었습니다",
+          "author": "강경원",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Casa do Alentejo",
+      "cat": "레스토랑",
+      "lat": 38.7158971,
+      "lng": -9.140089399999999,
+      "buzz": 69,
+      "area": "R. das Portas de Santo Antão 58",
+      "price": "€",
+      "priceRange": "€10~€40",
+      "rating": "4.2",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 7.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Perennial restaurant with ornate Moroccan & European influences, serving local c",
+      "summary": "Perennial restaurant with ornate Moroccan & European influences, serving local cuisine & wine.",
+      "websiteUri": "https://casadoalentejo.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=14547073434668153683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 340 5140",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~4:00, PM 7:00~11:00",
+        "화요일: PM 12:00~4:00, PM 7:00~11:00",
+        "수요일: PM 12:00~4:00, PM 7:00~11:00",
+        "목요일: PM 12:00~4:00, PM 7:00~11:00",
+        "금요일: PM 12:00~4:00, PM 7:00~11:00",
+        "토요일: PM 12:00~4:00, PM 7:00~11:00",
+        "일요일: PM 12:00~4:00, PM 7:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "똑같은 이름의 까사두알렌테주 식당 바로 옆에 위치한 포르투갈 알렌테주 지방의 음식과 식재료 그리고 술 등을 판매하고 있습니다. 술은 그 자리에서도 판매하고 있어서 판매하는 안주거리로 간단히 즐겨보실 수도 있습니다. 과자류나 소금 등은 가격도 저렴한 편이라 선물용으로도 ...",
+          "author": "MIA LUIS",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "인테리어는 정말 포루투갈 정통이 느껴지고 아름 답습니다. 내부도 넓구요. 음식은 저도 평소에 짜게 먹는 편인데도 좀 짰었구요. 저 인테리어에 조금만 더 요리에 신경을 써주시먼 정말 좋을 듯 합니다. 서비스도 좋았어요. 음식을 정말 조금 시키시고 술을 즐기러 가시면 좋을...",
+          "author": "Oh Sung kwon",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "정말 모든 음식이 짭니다.\n처음 6유로 주고 사는 빵을 제외한 다른 음식들은\n너무 짭니다.\n그리고 중요한 건 모든 음식에서 각각의 비린내가 다 납니다.\n대구 생선또한 질기고 짜서 끝까지 먹기가 힘듭니다.\n이 식당은 요리사의 솜씨가 아닙니다.",
+          "author": "Kay Kim",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Rossio",
+      "cat": "아메리칸",
+      "lat": 38.714329299999996,
+      "lng": -9.1389523,
+      "buzz": 66,
+      "area": "Praça Dom Pedro IV 81 83",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "3.7",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 9.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.pt/restaurantes/rossio?utm_campaign=7&utm_medium=organic&utm_source=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=9478195189457446534&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 321 1277",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 7:00",
+        "화요일: AM 8:00 ~ AM 7:00",
+        "수요일: AM 8:00 ~ AM 7:00",
+        "목요일: AM 8:00 ~ AM 7:00",
+        "금요일: AM 8:00 ~ AM 7:00",
+        "토요일: AM 8:00 ~ AM 7:00",
+        "일요일: AM 8:00 ~ AM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "맥도널드 중심가에서 접근성이 좋고, 가격이 저렴해서 다양한 사람들이 옵니다. 식사중에 구걸하러도 많이 옵니다. 화장실이 이용객 외에도 공용처럼 사용하고 있어요. 유료세이버 메뉴를 활용하면 더욱 저렴하게 즐길 수 있어요~",
+          "author": "퀘렌시아큐레이터",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "세트하나는 샐러드로 바꿨는데 소스만 주고 샐러드를 안줌… 포장이라 집가서 확인함. 맛은 있어요!\n받자마자 확인하고 나오세요!",
+          "author": "Haen",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "치킨윙을 시켰는데 맥너겟을 넣어줬습니다. 이런 사소한 실수가 하루의 마무리를 기분 나쁘게 합니다. 최악입니다.",
+          "author": "익OO",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "본자르딤",
+      "cat": "레스토랑",
+      "lat": 38.71592400000001,
+      "lng": -9.1406113,
+      "buzz": 64,
+      "area": "Tv. de Santo Antão 11",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.1",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 6.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "간결한 인테리어의 실내와 노천 좌석을 갖춘 레스토랑으로 꼬치에 꽂아 구운 통닭 요리와 피리-피리 소스로 유명합니다.",
+      "summary": "간결한 인테리어의 실내와 노천 좌석을 갖춘 레스토랑으로 꼬치에 꽂아 구운 통닭 요리와 피리-피리 소스로 유명합니다.",
+      "websiteUri": "https://www.tripadvisor.pt/Restaurant_Review-g189158-d1045670-Reviews-Bonjardim-Lisbon_Lisbon_District_Central_Portugal.html",
+      "googleMapsUri": "https://maps.google.com/?cid=17036967864113087774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 342 4389",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "마치 지금은 더이상 볼 수 없는 무한도전 촬영을 눈 앞에서 본 느낌이었다. (코미디 그 자체였다)\n여러 포인트들이 있는데 사진에 설명으로 써놨으니 그걸로 대체한다.\n추가로 인종차별 얘기가 있던데 체감상 그건 아니고, 서버 4분 중 3분이 나이가 좀 있고, 샤이해서 주문...",
+          "author": "CrispyKiwi 키위바삭 (CrispyKiwi_키위바삭)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식맛은 너무 좋았어요~~\n수프는 닭곰탕 맛이엇어용 ㅎㅎㅎ\n치킨도 껍질쪽은 짠데 살쪽은 칠리오일 뿌려먹으니까 딱 좋았어요\n시금치?도 처음먹어보는 맛이엇어요 너무맛있다 이런건 아닌데 한번정도 먹어볼만한??\n\n서비스는.. 2층에서 서빙받았는데\n2분중 1분은 매우 친절해 보...",
+          "author": "야치",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "여행중 말복을 맞아 겸사겸사 방문한 치킨집.\n전기구이 통닭이랑 비슷한맛인데 더 촉촉합니다.\n매콤한 피리피리소스를 뿌리니 느끼함도 잡아 주고 훨씬 맛있게 먹을 수 있어요.\n닭곰탕 비슷한 수프도 먹었는데 이건 굳이 먹지는 않아도 될 맛 ㅎㅎㅎ\n서빙하시는 분이 연세가 좀 있...",
+          "author": "정윤숙",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "아메리칸",
+      "lat": 38.7354768,
+      "lng": -9.144860699999999,
+      "buzz": 64,
+      "area": "Av. República 10F",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 7.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=16493416994339817087&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 315 3126",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 7:00",
+        "화요일: AM 8:00 ~ AM 7:00",
+        "수요일: AM 8:00 ~ AM 7:00",
+        "목요일: AM 8:00 ~ AM 7:00",
+        "금요일: AM 8:00 ~ AM 7:00",
+        "토요일: AM 8:00 ~ AM 7:00",
+        "일요일: AM 8:00 ~ AM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "새벽에 도착해서 먹을 곳을 찾다가 가게된 오아시스 같은 곳\n맛은 보통이고 청결도 좀 떨어짐",
+          "author": "이지혁",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "O McDonald’s é sempre uma opção prática para quem busca uma refeição rápida com bom custo-benefício. O atendimento costuma ser ágil e o padrão dos pro...",
+          "author": "Felipe Vitor",
+          "time": "1주 전"
+        },
+        {
+          "rating": 1,
+          "text": "제가 경험한 맥도날드 중 최악이었어요.\n여자친구랑 새벽 2시쯤에 갔는데, 환승 중이라 비행기를 기다리고 있었어요.\n\n음식은 정말 역겨웠고, 직원이 제 주문을 착각해서 전혀 다른 버거를 줬어요. 치킨을 주문했는데 소고기가 나왔어요? 감자튀김은 정말 형편없었고, 치즈버거는...",
+          "author": "Em",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Corinthia Lisbon",
+      "cat": "바",
+      "lat": 38.7388319,
+      "lng": -9.1664022,
+      "buzz": 62,
+      "area": "Av. Columbano Bordalo Pinheiro 105",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished hotel offering a heated indoor pool, a spa & a restaurant, plus a seaso",
+      "summary": "Polished hotel offering a heated indoor pool, a spa & a restaurant, plus a seasonal terrace.",
+      "websiteUri": "https://www.corinthia.com/lisbon/?utm_source=gmb&utm_medium=seo&utm_campaign=lisbonlisting",
+      "googleMapsUri": "https://maps.google.com/?cid=8441797425033745106&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 723 6300",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "셔틀버스가 유용하니 꼭 사용하세요!\n스파가 유명하다는데 못가서 넘 아쉬워요\n턴다운서비스 초콜렛이 맛있고\n근처에 마트와 빨래방도 유용합니다",
+          "author": "김연지",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "출장으로 와서 목요일까지 있을 예정인데 고급스러운 호텔로 가족 여행에도 좋겠습니다. 식당도 매우 훌륭합니다.",
+          "author": "Chiwon Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 호텔 정말 마음에 들어요. 규모도 꽤 크고 객실도 아주 좋아요. 제가 묵었던 스위트룸은 욕조도 있어서 좋았어요. 실내 온수 수영장도 크고, 헬스장도 괜찮아요. 시내 중심가에서 10~15분 정도 떨어져 있긴 하지만 동물원 바로 옆에 있어서 정말 편리해요. 전반적으로 ...",
+          "author": "Mike Supholla",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Javá",
+      "cat": "레스토랑",
+      "lat": 38.7076621,
+      "lng": -9.1468819,
+      "buzz": 61,
+      "area": "Praça Dom Luís I 30",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "트렌디한 루프톱 바 겸 레스토랑으로 탁 트인 도시 전망을 감상하며 세계 각국의 음식과 칵테일을 즐길 수 있습니다.",
+      "summary": "트렌디한 루프톱 바 겸 레스토랑으로 탁 트인 도시 전망을 감상하며 세계 각국의 음식과 칵테일을 즐길 수 있습니다.",
+      "websiteUri": "http://reservation.umai.io/en/widget/Java",
+      "googleMapsUri": "https://maps.google.com/?cid=16490426474132133053&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 935 945 545",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "리스본 마지막 저녁식사로 완벽했습니디. 가격도 합리적이고 뷰도 좋고 다들 너무 친절했어요!! 다음에 또 가렵니다.. 그리고 새우 맛있으니 두번 드세요!!!!",
+          "author": "Gayeong Park",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미리 예약하고 갔어연\n음식 대따 맛나요 특히 샐러드가 도른맛\n양고기 시켰는데 조끔 냄시가 나긴합니당 다른 거 드셔보세요 짝궁이 자몽에이드 같은 거 시켰는데 진짜 자몽에 탄산수만 넣은 느낌이라 안 달고 써욤ㅋㅋㅋ\n\n직원들 친절하구연\n테라스에서 식사는 못 하고 1차로 밥 ...",
+          "author": "뚜뚜양야야",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "루프탑 자리에 앉아서 먹었는데, 바람이 많이 불고 추워서 먹느라 좀 힘들었지만 뷰가 예뻐서 좋았어요😌 음식 사진도 자연광 받아서 엄청 잘 나와요🤤\n\n저는 맥앤치즈 시켰는데 상상했던 건 체다치즈 녹인? 맛이었는데 그것보단 오븐 크림 파스타 같은 느낌이 강했어요 :> ...",
+          "author": "심예리",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seventh Brunch Lisboa",
+      "cat": "브런치",
+      "lat": 38.7172282,
+      "lng": -9.145125,
+      "buzz": 61,
+      "area": "R. da Conceição da Glória 49",
+      "price": "€",
+      "priceRange": "€10~€35",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.seventhbrunch.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2473489590210720515&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 910 503 442",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 4:00",
+        "화요일: AM 8:00 ~ PM 4:00",
+        "수요일: AM 8:00 ~ PM 4:00",
+        "목요일: AM 8:00 ~ PM 4:00",
+        "금요일: AM 8:00 ~ PM 4:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: AM 8:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이 브런치 레스토랑에서 정말 멋진 경험을 했습니다. 음식이 정말 맛있었어요. 모든 요리가 신선하고 풍미가 가득하며 아름답게 플레이팅되어 있었어요. 직원들도 너무 친절하고 세심해서 방문 내내 따뜻한 환영을 받는 기분을 느낄 수 있었어요. 레스토랑 자체도 아름답고, 밝고 ...",
+          "author": "Shaifa Hirji",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "분위기는 정말 좋았어요. 음악에 맞춰 모든 가사를 따라 부르게 됐고, 인테리어도 너무 예뻤어요. 사진 찍기에도 좋고, 인스타그램에 올리기 딱 좋은 곳이에요. 주문은 휴대폰으로 하는데, 편리할 수도 있겠지만 저는 그다지 마음에 들지 않았어요. 음식 자체는 괜찮았고, 비주...",
+          "author": "Lissette Gama",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 정말 훌륭해요. 메뉴가 여러 언어로 제공되어서 주문하기가 훨씬 편했어요. 인테리어도 너무 예뻤는데, 특히 화장실이 정말 최고였어요! 😂 서비스도 완벽했고, 사무엘이라는 분이 정말 친절하고 세심하게 신경 써주셔서 더욱 만족스러운 경험이었어요!",
+          "author": "Naroa Montero",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Park Rooftop",
+      "cat": "바",
+      "lat": 38.7111904,
+      "lng": -9.147734,
+      "buzz": 54,
+      "area": "Calçada do Combro 58",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/parklisboaofficial/",
+      "googleMapsUri": "https://maps.google.com/?cid=8635606603508500092&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 591 4011",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 2:00",
+        "화요일: PM 4:00 ~ AM 2:00",
+        "수요일: PM 4:00 ~ AM 2:00",
+        "목요일: PM 4:00 ~ AM 2:00",
+        "금요일: PM 2:00 ~ AM 2:00",
+        "토요일: PM 2:00 ~ AM 2:00",
+        "일요일: PM 12:00~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Iran이 서빙해줬습니다 친절하고 너무 좋았네요!",
+          "author": "호잇",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "주차장 입구는 왼쪽에 있습니다. 엘리베이터를 타고 5층으로 올라가신 후 오른쪽으로 돌아서 \"바\" 간판을 찾으세요. 그리고 위층으로 올라가시면 됩니다.\n햇살을 쬐며 맥주를 마셨는데, 경치가 정말 끝내줬어요! 편안하게 휴식을 취하며 멋진 풍경을 즐기기에 더할 나위 없이 좋...",
+          "author": "Евгения А.",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "주차장 꼭대기에 위치한 멋진 루프탑 바에서 환상적인 도시 전망을 감상해 보세요. 분위기도 좋고, 저녁에는 DJ 공연도 있어서 친구나 연인과 함께 편안하게 술 한잔하기에 딱 좋은 곳입니다. 특히 석양이 질 무렵은 정말 아름다워요. 좋은 음악과 편안한 분위기, 그리고 환상...",
+          "author": "David Pérez López",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "K Urban Beach Club",
+      "cat": "바",
+      "lat": 38.7038144,
+      "lng": -9.1554334,
+      "buzz": 52,
+      "area": "Cais da Viscondessa",
+      "price": "€",
+      "rating": "3.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.2 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://urbanbeach.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=7489446420679223563&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 961 312 719",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 11:00 ~ AM 5:00",
+        "수요일: PM 11:00 ~ AM 5:00",
+        "목요일: PM 11:00 ~ AM 6:00",
+        "금요일: PM 11:00 ~ AM 6:00",
+        "토요일: PM 11:00 ~ AM 6:00",
+        "일요일: PM 11:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "회사 동료들이랑 왔는데 여자랑 같이 안 오면 남자들 입밴 당함. 무리에 여자 있으면 여자가 앞에 서는게 중요. 여자들 이미 들어간 다음에 친구니까 입장시켜주세요 이런거 안 통함 ㅜㅜ 입장료는 금요일 기준 20유로라는데, 앞에 사람들한테는 100넘게 달라고 함??? 가드...",
+          "author": "Jasmine",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "인종차별 하는 클럽~ Gard said no Asian.",
+          "author": "송재호",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "Pontos postivos: O lugar é incrível, grande, maioria do publico aparentava 18 a 25 anos,\nambiente limpo musicas boas, banheiros masculinos espaçoso, t...",
+          "author": "Luiz Ferreira",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café da Garagem",
+      "cat": "카페",
+      "lat": 38.7148373,
+      "lng": -9.1328792,
+      "buzz": 51,
+      "area": "Costa do Castelo 75",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.2",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "통유리창으로 탁 트인 도시 풍경을 볼 수 있는 여유로운 분위기의 카페 겸 바에서 커피와 케이크를 선보입니다.",
+      "summary": "통유리창으로 탁 트인 도시 풍경을 볼 수 있는 여유로운 분위기의 카페 겸 바에서 커피와 케이크를 선보입니다.",
+      "websiteUri": "https://teatrodagaragem.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11333848607729169037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 885 4190",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 10:30 ~ PM 8:00",
+        "목요일: AM 10:30 ~ PM 8:00",
+        "금요일: AM 10:30 ~ PM 8:00",
+        "토요일: AM 10:30 ~ PM 8:00",
+        "일요일: AM 10:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "비오는날 무지개가 잘보이는 리스본 제일 예쁜 카페🌈 호텔 조식 신청 안하는날 2인 브랙퍼스트 추천! 직원들은 딱딱한편이지만 필수코스에요. (노트북 사용 억지 부리던 커플보니 관광객에 대한 피로도가 이해가 가기도 해요)\n재즈 들으면서 잠시 여유로운 시간 갖기 좋아요.",
+          "author": "Hedal",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "리스본 전경을 볼 수 있는 카페로 유명해서 일몰 1시간 전쯤 방문했어요. 리셉션 같은 곳이 있어서 10-15분 정도 기다려서 카페 들어갔습니다! 테라스석과 실내석이 있었어요. 인테리어 너무 예쁘게 잘 되어 있었고 서비스도 만족스러웠습니다~ 음료 마시고 전경 조금 감상하...",
+          "author": "연수",
+          "time": "5달 전"
+        },
+        {
+          "rating": 1,
+          "text": "뷰는 괜찮습니다. 저는 7월 초, 낮에 왔는데 시원하게 탁 트여있고 바람도 불고 앉아 있으면 평온하고 좋습니다. 카페 내부는 시끄럽지 않구요. 손님들은 조용한데 종업원들이 서로 수다를 떨어서 살짝 시끄럽긴 합니다.\n근데 말입니다. 응당 카페고 밥집이라고 하면 밥이 맛이...",
+          "author": "여행하는고릴라",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,1316 @@
+{
+  "id": "penang",
+  "name": "Penang",
+  "nameKo": "페낭",
+  "lat": 5.4164,
+  "lng": 100.3327,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:30.557Z",
+  "brief": [
+    "<strong>Nasi Kandar Deen Mutiara</strong>이(가) 페낭에서 Buzz 90으로 가장 뜨겁습니다. <strong>Deens Maju Nasi Kandar</strong> (Buzz 87)과 <strong>Fu Er Dai 富二代</strong> (Buzz 78)이 뒤를 잇고 있습니다.",
+    "페낭의 핫존: 10050 George Town, 10300 George Town 일대. Buzz 80 이상 <strong>2곳</strong>.",
+    "페낭 인기 카테고리: <strong>레스토랑</strong> (9곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Nasi Kandar Deen Mutiara",
+      "cat": "인도식",
+      "lat": 5.4200365,
+      "lng": 100.3304125,
+      "buzz": 90,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.9",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 7.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100078127990611",
+      "googleMapsUri": "https://maps.google.com/?cid=14589075881689130050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1683 9597",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "화요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "수요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "목요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "금요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "토요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00",
+        "일요일: PM 4:00~8:00, PM 11:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "리뷰좋아서 간곳\n좋은곳은 좋은이요가있네요\n또갈의향있네요\n음료2잔포함53.4링깃\n양고기가40링깃인데 양고기먹으러 다시갈거임",
+          "author": "양재섭",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "유명해서 일부러 찾아간 레스토랑, 현지인들이 많았다.\n큰새우 3, 닭다리1개를 밥과 주문했으나 41링깃 가격이 높아서 놀랐다.\n(참고로 스트레이트 키 마리나에서 유명한 고급 식당의 피쉬앤 칩 가격도 30링깃 미만이었음)\n재료는 신선하였고 맛은 평범했고 반 이상 님겼다....",
+          "author": "S “RS” R",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "차를 타고 지나가는데 밥 시간대가 아닌데도 사람이 많아서 찾아봤더니 유명한 집인 것 같더라구요. 나시 칸다르라고 일종의 100반집처럼 밥에 go른 반찬을 올려서 먹는 거예요. 앞에 사람들 뭐 시키나 대충 보고 보기에 맛있어 보이는 걸로 골랐어요. 우리는 아는 인도 카레...",
+          "author": "IRENE KIM",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Deens Maju Nasi Kandar",
+      "cat": "인도식",
+      "lat": 5.409731799999999,
+      "lng": 100.32812489999999,
+      "buzz": 87,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.4",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 11.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 11.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular street stand known for nasi kandar, a traditional local favorite of rice",
+      "summary": "Popular street stand known for nasi kandar, a traditional local favorite of rice & curries.",
+      "websiteUri": "https://deensmajunasikandar.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=10695873230660177324&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-425 2421",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~9:30",
+        "화요일: PM 12:00~9:30",
+        "수요일: PM 12:00~9:30",
+        "목요일: PM 12:00~9:30",
+        "금요일: 휴무일",
+        "토요일: PM 12:00~9:30",
+        "일요일: PM 12:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "유명해서 갔는데 결론은 생각보다 별로 입니다. 다른 사람들 리뷰에는 오이가 있었는데 없었고 치킨은 좀 텁텁하고, 밥은 윤기 있는 쌀을 좋아하면 실망할 수도 있습니다. 커리는 먹을 만합니다. 밥 대신 난을 준다면 더 좋을 것 같네요. 현지인들은 소으로 맛있게 먹기도 합니...",
+          "author": "김상희",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인 리뷰입니다.\n혼자 여행온 사람인데 구글 리뷰만 보고 찾아왔더라죠.\n\n그런데 여기 생각보다 맛있습니다?\n\n아래 리뷰들에 오징어 알 이야기가 있길래 먹어보니 이건 좁 퍽퍽했지만 안이 꽉 찬건 합격점!\n\n치킨은.... 이정도면 괜찮아요! 아니 맛나요!\n\n그리고 계란은...",
+          "author": "김진영",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "기본 인도 카레와 여러 음식 중에서 골라 먹는 식당입니다. 여러 곳에서 인도음식 먹어봤는데 제알 괞찮은 것 같습니다. 탄두리치킨, 오징어튀김 정말 맛있어요. 꼭 와서 드셔보세요",
+          "author": "#바나나스프",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Fu Er Dai 富二代",
+      "cat": "중식",
+      "lat": 5.4231416999999995,
+      "lng": 100.3327422,
+      "buzz": 78,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.fuerdai.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8547714501937019095&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-251 9289",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 2:00",
+        "화요일: AM 6:30 ~ PM 2:00",
+        "수요일: AM 6:30 ~ PM 2:00",
+        "목요일: AM 6:30 ~ PM 2:00",
+        "금요일: AM 6:30 ~ PM 2:00",
+        "토요일: AM 6:30 ~ PM 2:00",
+        "일요일: AM 6:30 ~ PM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "모든 것이 바로 만들어진 음식이라서 따뜻하고 너무 맛있습니다. 종류도 다양하고, 퀄리티 대비 가격이 매우 훌륭합니다. 다섯명이 방문해서 154링깃을 냈는데 배가 너무 불라서 숙소까지 25분을 걸어서 돌아왔어요. 페낭에 손님이 방문하면 꼭 모시고 가야겠습니다. 이렇게 맛...",
+          "author": "EJ",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "주문시스템이 약간 번잡스럽긴 하지만 딤섬 종류도 많고 맛있습니다. 특히 다른집 딤섬보다 크기가 커요. RedbeanBao도 달지않고 맛있었습니다. 가격도 합리적이예요!",
+          "author": "NANA",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저렴한 가격과 활기찬 분위기에 딤섬을 먹을 수 있어요. 전반적으로 맛있어요!\n창펀은 조금 아쉬웠어요.",
+          "author": "ellalll u",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "JEN Penang Georgetown by Shangri-La",
+      "cat": "레스토랑",
+      "lat": 5.4135330999999995,
+      "lng": 100.3303217,
+      "buzz": 78,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warmly furnished quarters in a relaxed hotel offering a stylish restaurant & a c",
+      "summary": "Warmly furnished quarters in a relaxed hotel offering a stylish restaurant & a casual bar.",
+      "websiteUri": "https://www.shangri-la.com/en/hotels/jen/penang/georgetown/",
+      "googleMapsUri": "https://maps.google.com/?cid=17619498295263026695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 2622",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치가 너무 좋아요\n콤타쇼핑몰 붙어있고 어디로 가든 편리\n오래된듯한 느낌의 객실이지만(특히욕실.세면대에 곰팡이낌)\n기본룸 저렴 1박에 조식포함 300링깃대\n디파발리 연휴라 가격만족\n3박 연박시 더 저렴해짐\n낮은층9층 받아서 뷰는 없음\n\n조식당 매일매일 조금 메뉴 바뀌어...",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 2,
+          "text": "체크인은 순조로왔습니다.\n객실은 청소가 전혀 안되어 있었습니다. 체크인하고 관광지 방문하느라 미처 몰랐는데 저녁에 와서 보니 너무 지저분했습니다.\n창문 아래쪽에 탁자와 의자에 가려져 있던 부분에 담배 꽁초와 담배재가 그대로 있어서 청소를 안한지 좀 된 듯했습니다.\n나무...",
+          "author": "박정희",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "조지타운 여기저기 다니기에 위치가 정말 좋고 큰 쇼핑몰, 콤따 터미널 바로 옆이라 교통이 편리합니다\n클럽룸에 투숙했는데 라운지에 음료, 핑거푸드가 잘 구비되어 있어서 중간 중간 잘 이용했고 조식 부페도 한국인이 먹기에 정말 괜찮았어요\n직원들도 친절했고, 객실이 살짝 좁...",
+          "author": "Ashley Jang",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tai Tong Restaurant",
+      "cat": "중식",
+      "lat": 5.417711800000001,
+      "lng": 100.33352839999999,
+      "buzz": 77,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.3",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/taitongrestaurantpenang",
+      "googleMapsUri": "https://maps.google.com/?cid=11216152122792238941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-774 6625",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30",
+        "수요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30",
+        "목요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30",
+        "금요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30",
+        "토요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30",
+        "일요일: AM 6:30 ~ PM 2:00, PM 6:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "입구에 있는 직원에게 대기번호 받고, 의자에 앉아 기다리면 마이크로 \"number ××\"라고 알려주면 들어가시면 되어요.\n직원들은 친절합니다.\n\n먼저 음료와 식사류를 주문하시고, 딤섬은 안에 들어가시면 딤섬 리어카 할머니한테 가서 골라서 주문하시면 됩니다. 딤섬 및 디...",
+          "author": "긍정소년 (positiveboy)",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여섯시반오픈이니 조식부터 가능\n낮에 1시반까지하고 쉬다\n오후 6시에 다시 오픈해서 바로 들어가니\n비가내려 날도 시원하고 반오픈실내\n미니호커센터.가게안 깔끔\n딤섬류 하나 튀김 디저트류 하나\n수레에 실고 돌아댕기신다.\n창펀 주문은 다른곳. 가면 서랍에서 뜨끈한거 꺼내주신다...",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "since1950s.\n\n카트로 딤섬을 배달하는 전통적인 식당. 딤섬 종류가 다양한데 그 중 새우 들어간 딤섬들이 무난했고 에그 타르트가 후식으로 유명. 가성비 좋은 딤섬가게.\n\n맛있게 잘먹고 갑니다.",
+          "author": "Traveller Jun",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Penang Road Famous Teochew Chendul",
+      "cat": "레스토랑",
+      "lat": 5.4169206,
+      "lng": 100.3308922,
+      "buzz": 77,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.1",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 8.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.chendul.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=1919079046689931450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 6002",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 6:00",
+        "화요일: AM 9:00 ~ PM 6:00",
+        "수요일: AM 9:00 ~ PM 6:00",
+        "목요일: AM 9:00 ~ PM 6:00",
+        "금요일: AM 9:00 ~ PM 6:00",
+        "토요일: AM 9:00 ~ PM 6:00",
+        "일요일: AM 9:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "첸돌은 은은하게 단맛\n얼음은 얼음끼리 붙어 덩어리짐 ㅋ\n플라스틱 부실 숟가락으로 깨먹어야함\n그치만 더우니깐 맛있음\n안에 들어간 알갱이 팥에 진심이 느껴짐\n식감좋고. 초록색 아무맛안나는 식감용 젤리컬러가\n식욕을 거부하지만,\n주신 숟가락에 잘 퍼지고 얼음국물만 떠져서\n열심...",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "옆집 락사먹고  코스이동~~^^\n일본인이나 중국인이냐고 물어서 한국인이라고\n하니까 미안하다고 ㅋㅋㅋ\n첸돌 달큰한 누들빙수생각하면댐~\n가볍게 당충전때먹으면좋은맛~\n친절하시고 숙소랑 가까훠서 오며 가며\n생각나면 들를듯~~^^",
+          "author": "장혜숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 앞집에도 첸돌을 팔지만 여기는 줄서서 사람들이 먹는다. 첸돌은 둥그런 플라스틱 그릇에 담아주고 5.5링깃 받고, 플라스틱 봉투에 스트로우와 함께 주는 bungkus는 5링깃 이다. 비닐 봉지에 들고 가면서 먹는 bungkus는 to go라고 말하면 5.5링깃 받고 ...",
+          "author": "Julia Lim",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "청팟제, 블루 맨션",
+      "cat": "레스토랑",
+      "lat": 5.4214508,
+      "lng": 100.33489340000001,
+      "buzz": 76,
+      "area": "10200 George Town",
+      "price": "RM",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고풍스러운 분위기의 숙박 시설로, 일부 전용 풀을 갖춘 일반 객실과 스위트룸, 퓨전 레스토랑을 이용할 수 있습니다.",
+      "summary": "고풍스러운 분위기의 숙박 시설로, 일부 전용 풀을 갖춘 일반 객실과 스위트룸, 퓨전 레스토랑을 이용할 수 있습니다.",
+      "websiteUri": "http://www.cheongfatttzemansion.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=959092630069991632&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 0006",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "특별한 곳이긴한데..관광객들이 있어서 낮에 좀 시끄러워요. 대신 저녁에는 조용해요. 오래된 건물이 주는 분위기가 독특해서 좋아요. 일반 호텔이 아니라서 불편한 면이 있긴하지만 경험삼아 머무를만해요. 조지타운 벽화거리까지는 1키로 정도 걸어야해서 좀 힘들어요. 낮보다는 ...",
+          "author": "김수진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "영어가이드 투어에 참여했다. 리뷰를 보고 기대가 컸으나, 기대에 미치지 못하는 관람이었다. 입구에 들어가서 한눈에 들어오는 중앙홀 1층과 2층이 관람할 수 있는 전부이다. 나머지 공간은 호텔과 식당으로 투숙객이거나 식사 손님이 아니면 들어갈 수 없다.\n\n한바퀴 둘러보는...",
+          "author": "전영우",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "1시간 단위의 온라인 예약을 해야하지만 삼십분 정도 일찍 도착해도 아무런 제한 없이 들어갈 수 있었다. 민트색의 페라나칸 맨션과 함께 꼭 방문해봐야 할 장소. 호텔과 식당 공간은 들어가볼 수 없는 제한이 있기도 하지만 밖에서도 충분히 감상이 가능하다. 페라나칸 맨션에 ...",
+          "author": "H HW",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 톱 페낭",
+      "cat": "바",
+      "lat": 5.4144543999999994,
+      "lng": 100.32954959999999,
+      "buzz": 76,
+      "area": "10000 George Town",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고층 건물 안에 자리한 테마파크로 수족관, 모형 공룡이 있으며 줄타기와 유리 스카이워크에 도전해 볼 수 있습니다.",
+      "summary": "고층 건물 안에 자리한 테마파크로 수족관, 모형 공룡이 있으며 줄타기와 유리 스카이워크에 도전해 볼 수 있습니다.",
+      "websiteUri": "https://thetop.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8676810005730272390&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 17-289 0366",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "추천루트-> 아쿠아리움,공룡 먼저 보고 전망대로 갈것, 전망대로 갈때 시간이 6시가 되기전에 가야 어트렉션 하나 할수있음, 생각보다 아쿠아리움과 공룡 어트렉션이 잘되있어서 놀람, 전망대에 식당이 있으니 시간있으면 식사도하고 야경보는것을 추천",
+          "author": "Sleep Day",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 멋진 곳입니다.\n아이가 너무 좋아하여 이곳에 온지 2주만에 벌써 2번째 방문하였습니다.\n공룡파크, 아쿠아리움, 스카이워크.. 그리고 스카이워크내 식당까지 너무 맛있는! 만족하는 아름다운 곳입니다.",
+          "author": "SeungAh Jung",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "길거리 소소한 구경거리입니다. 구글맵으로 찾아갔는데, 정확한 위치를 알기어려웠어요. 10분여 헤매다가 우연히 찾았어요",
+          "author": "John Kim",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hameediyah Restaurant",
+      "cat": "인도식",
+      "lat": 5.41864,
+      "lng": 100.33250869999999,
+      "buzz": 75,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.1",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 7.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/HAMEEDIYAHRESTAURANTSDNBHD1025046U",
+      "googleMapsUri": "https://maps.google.com/?cid=13872780882176204912&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-261 1095",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "전통 깊은 식당이라고 멀리서 찾아 갔는데 완전 실망이네요. 전 유명하다고 해서 나시칸다르하고 무르타박 시켜서 먹었는데 나시칸다르는 다 식은 상태로 그대 줬는데 맛도 짜고 맵워 억지로 킹새우만 골라 먹었고 무르타박은 그래도 먹을만 했는데 많이 탄 상태로 나와 건강 걱정하...",
+          "author": "정혜원",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "페낭 방문하고 제일 처음 간 식당.\n닭고기의 토실함. 각종소스의 다채로운맛.계란말이는 좀 짭지만\n한국입맛엔 아주 잘맞다.",
+          "author": "전윤주",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "말레이시아 살던 아는 동생이 싱가포르 칠리크랩 비싸니 말레이시아 에서 먹으라고 해서 크루즈가 페낭 들리는 김에 먹으려 했는데..\n택시타고 간 2곳이 전부 닫아서 그랩기사한테 이 지역 유명하거나 맛있는 음식점으로 안내해달라 해서 가게된곳입니다.\n\n메뉴가 뭐가있는지도 모르...",
+          "author": "Jongho Kim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tek Sen Restaurant",
+      "cat": "중식",
+      "lat": 5.417437,
+      "lng": 100.335962,
+      "buzz": 74,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/TekSenRestaurant",
+      "googleMapsUri": "https://maps.google.com/?cid=16954422368265246442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-981 5117",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00",
+        "화요일: 휴무일",
+        "수요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00",
+        "일요일: AM 11:30 ~ PM 2:00, PM 5:30~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "주문한 음식 다 맛있었어요. 돼지고기는 간장 베이스인데 좀 달아서 호불호가 있을 것 같아요. 모닝글로리도 새우향이 좋았고 두부도 특별한 맛은 아니었지만 괜찮았어요. 스몰과 라지 두 사이즈 중 선택을 해야하는데  스몰도 양이 적진 않습니다.\n\n식당 서비스는 별로입니다. ...",
+          "author": "Great Jeong",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있어요~~~~\n\n첫날은 7시쯤에 갔다가\n길게늘어선 줄보고 못들어갔어요.\n다음날 오후 오픈하자마자 공략\n금새 자리차네요~~ 스팀라이스에 먹기에 공심채 간도 딱 좋아요. 줄기가 숨이 다 죽질않고 신선하게 볶아져서 식감이 살아서 맛이 더 좋아요!!\n락사만 그루퍼에 간이 덜...",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1시간 대기끝에 입장..테이블쉐어\n마파두부 살짝매콤,돼지고기 볶음은 달달~\n한국인은 모두 다 아는맛으로 맛있었다...\n그치만 너무 멀리서 찾아오거나 1시간 대기할정도의 가치는 .......ㅡㅡ",
+          "author": "SH LEE",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mohamed Raffee Nasi Kandar",
+      "cat": "인도식",
+      "lat": 5.4302639,
+      "lng": 100.3127466,
+      "buzz": 72,
+      "area": "10350 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.2",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious hangout with outdoor seating, presenting rice dishes & curries wit",
+      "summary": "Unpretentious hangout with outdoor seating, presenting rice dishes & curries with halal meat & fish.",
+      "websiteUri": "https://www.facebook.com/raffe.penang/",
+      "googleMapsUri": "https://maps.google.com/?cid=13337248241402992958&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-228 8466",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:30",
+        "화요일: AM 7:00 ~ AM 12:30",
+        "수요일: AM 7:00 ~ AM 12:30",
+        "목요일: AM 7:00 ~ AM 12:30",
+        "금요일: AM 7:00 ~ AM 12:30",
+        "토요일: AM 7:00 ~ AM 12:30",
+        "일요일: AM 7:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이런 로컬 가게를 가는것을 좋아 한다면 추천할만 한것 같다. 막 엄청난 맛을 기대하기보단 나쁘지 않았다? 정도? 치킨은 굉장히 맛이 있었다. 가격이 매우저렴해서 좋았다 계란 부친거 카레소스 치킨 밥 그리고 마일로 음료수 해서 15링깃 정도?\n줄서서 기다릴정도는 아닌듯....",
+          "author": "kjh123ok",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "거니드라이브 근방에서 제일 잘 나가는 나시칸다르 맛집.\n기본적으로 몇가지 커리소스를 섞어서 얹어주는데 조합이 상당히 괜찮다.\n야채를 섞어구은 계란 부침게가 맛있고, 닭튀김도 수준급.\n밥시간이 아니라도 줄이 길고,\n순서가 되면 그 자리에서 주문하는데로 밥과 음식을 주인장...",
+          "author": "이형직",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "탄두리 치킨 소스맛이 일품.",
+          "author": "페낭지기PenangZigi",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Kandar Sulaiman",
+      "cat": "인도식",
+      "lat": 5.4134994,
+      "lng": 100.31260479999999,
+      "buzz": 69,
+      "area": "10460 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8878767039974996138&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 2:30",
+        "화요일: AM 6:30 ~ PM 2:30",
+        "수요일: AM 6:30 ~ PM 2:30",
+        "목요일: AM 6:30 ~ PM 2:30",
+        "금요일: AM 6:30 ~ PM 2:30",
+        "토요일: AM 6:30 ~ PM 2:30",
+        "일요일: AM 6:30 ~ PM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "정말 유감이지만, 페낭에서 먹어본 나시 칸다르 중 최악이었어요.\n\n2025년 9월 27일 오전 8시쯤 방문했는데, 인도네시아로 돌아가기 전 페낭에서의 마지막 식사였기에 실망스러운 경험으로 여행을 마무리하게 되어 정말 안타까웠습니다.\n\n정확히 어떤 메뉴를 주문했는지는 기...",
+          "author": "unixcornz",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "페낭 최고의 나시 칸다르 맛집 중 하나입니다! 진하고 풍미 가득한 커리와 푸짐한 양으로 언제나 훌륭한 맛을 자랑합니다. 아얌 고렝은 바삭하고, 쿠아 참푸르는 일품이며, 모든 음식이 정통의 맛을 선사합니다. 서비스도 빠르고 가격도 합리적이며, 페낭 특유의 나시 칸다르 분...",
+          "author": "M. Ashraf",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제가 먹어본 나시 칸다르 중 가장 맛있었어요. 소스가 진하고 다른 나시 칸다르와는 확연히 달랐어요. 가격도 아주 저렴했고요. 주방장님과 직원분들도 친절했어요. 이렇게 맛있는 나시 칸다르를 찾기란 정말 어려운데, 여기가 딱이에요. 최고입니다!",
+          "author": "ijoy rahhh",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hin Bus Depot",
+      "cat": "카페",
+      "lat": 5.4122027,
+      "lng": 100.32813519999999,
+      "buzz": 67,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "An old bus depot is now the setting for indoor & outdoor art exhibits, plus a ca",
+      "summary": "An old bus depot is now the setting for indoor & outdoor art exhibits, plus a cafe & weekend market.",
+      "websiteUri": "https://hinbusdepot.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14648979271081413172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일요일에 플리마켓이 열린다고 해서 일요일에 맞춰서 갔는데 너무 좋았어요.\n여행 간 느낌나고 라이브로 음악도 하고 여러 마켓들이 있어서 소소하게 구경하기 좋고 특히 night owl이라는 베이커리류 판매하는 공간이 있는데 까눌레가 진짜 너무 맛있고 모양도 너무너무 이쁘고...",
+          "author": "jin",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "핸드메이드 제품이 아기자기 이뻐요^^ 아이들 키링이 이뻐서 샀어요^^ 간식 시식도 있었어요.",
+          "author": "하이기하이",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마켓과 공연, 분위기 모든것이 조화로웠다. 페낭에서 가장 힙한느낌의 장소가 아닐까싶다.",
+          "author": "June",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "888 Hokkien Mee",
+      "cat": "중식",
+      "lat": 5.411117,
+      "lng": 100.3306767,
+      "buzz": 63,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16953154920432182119&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00~9:30",
+        "화요일: PM 3:00~9:30",
+        "수요일: PM 3:00~9:30",
+        "목요일: 휴무일",
+        "금요일: PM 3:00~9:30",
+        "토요일: PM 3:00~9:30",
+        "일요일: PM 3:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Blanco court의 경우 풍부하고 부드러운 향으로 다가오는데 반해 여기 prawn mee의 경우 새우향이 강하고 직접적으로 다가옵니다. 면이 굵은 계란면과 얇은 쌀면으로 섞여서 매우 잘 어울립니다. 토핑으로 roasted pork를 선택했는데, 새우향이 너무 강해...",
+          "author": "ふうみんおこめつぶ",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "주말인데 대기없이 바로들어감\n여기...그냥..꼭!!!!가세여\n진짜 그 광고카피처럼\n\"국물이..끄~~읕내줘여\"\"👍👍\n주인분 넘 친절하시구여~\n번역기돌려서 진짜맛있다고 하니까\n환한웃음으로 고맙다고~^^\n진짜맛있게 잘먹었습니다~~^^",
+          "author": "장혜숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "since1991.\n\n이 더운 날씨에 에어콘도 없는 곳에서 뜨거운 국수냐 싶지만 꼭 먹어야 할 추천 메뉴. 진한 새우 육수가 일품. 잘 구운 돼지고기가 토핑으로 들어감. 믹스로 주문한 면발과 찰떡. 양 많이 엑스트라 추가 주문 강력 추천.\n\n맛있게 잘 먹고 갑니다~^^",
+          "author": "Traveller Jun",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MYR"
+    },
+    {
+      "name": "The FOUNDERS Hutton",
+      "cat": "카페",
+      "lat": 5.419474699999999,
+      "lng": 100.33084079999999,
+      "buzz": 63,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thefounderscafemy.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3392189058186064955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 18-773 5303",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "대기 30분 이상해서 들어왔는데 피자 베이글 시나몬롤 모두 다 품절. 있는거 중에서 그냥 골랐어요. 베이글은 그냥 흔히 먹을수 있는맛이고  2층에는 좌석은 없고 텅 비어있고 화장실만 있어요. 화장실은 그냥 soso한데 남녀 공용이네요. 가격은 이렇게 받으면서 화장실은 ...",
+          "author": "shannon jung",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "페낭으로 여행을 왔는데 우연히 찾은 느낌있는 카페빵 식감이 훌륭 하고, 서비스 좋고, 인테리어도 너무 맘에 들어요. 무조건 재방문 의사 있습니다",
+          "author": "김허허",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "베이글 넘 맛있어요!",
+          "author": "백지숙",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Chulia Street Hawker Food",
+      "cat": "레스토랑",
+      "lat": 5.4181458,
+      "lng": 100.3362829,
+      "buzz": 63,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=968094036517808722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 12:00",
+        "화요일: PM 4:00 ~ AM 12:00",
+        "수요일: PM 4:00 ~ AM 12:00",
+        "목요일: PM 4:00 ~ AM 12:00",
+        "금요일: PM 4:00 ~ AM 12:00",
+        "토요일: PM 4:00 ~ AM 12:00",
+        "일요일: PM 4:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "덥고 정신없지만 길거리 음식 골라 먹으며 로컬 분위기 느끼기엔 최고.",
+          "author": "장은영",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역시 해가지면서 불이 밝혀지니 더 생기있어지는 장소. 중국어를 쓰면 더 편하겠지만 짧은 영어로도 충분히 소통가능하고, 바디랭귀지까지 풍부하게 사용할수있는 분이라면 만점!\n장인정신 노익장의 느낌이 느껴지는 조금은 나이가 많아보이시는분들이 판매하고 음식을 만들어주시는데에 ...",
+          "author": "kkong coach (꽁코치)",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "호텔근처라 갔었는데 대부분 맛있고 포장도 꼼꼼히 해줘요~ 푸드거리 끝쪽에 완탕면같은 중국음식파는 식당갔었는데 호객때문에 정신없지만 맛있고 남은 음식도 포장해줘요. 음료 구매안하면 자릿세2링깃이구요.\n푸드거리에서 차콰이테오랑 과일, 이름이 확실친 않지만 포피아? 스프링롤...",
+          "author": "Hyeonhee Kim",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Penang Road Famous Laksa",
+      "cat": "레스토랑",
+      "lat": 5.4166609999999995,
+      "lng": 100.33115579999999,
+      "buzz": 61,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/PenangRoadFamousLaksa",
+      "googleMapsUri": "https://maps.google.com/?cid=4401979984245100386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-446 0543",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 5:30",
+        "화요일: AM 9:00 ~ PM 5:30",
+        "수요일: 휴무일",
+        "목요일: AM 9:00 ~ PM 5:30",
+        "금요일: AM 9:00 ~ PM 5:30",
+        "토요일: AM 9:00 ~ PM 5:30",
+        "일요일: AM 9:00 ~ PM 5:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평일이라 대기없이 들어갔어여\n관광객 맛집이라 그런지 종업원들\n정말 서비스좋아요^^\n락사 정말 꽁치김치치개맛~~!!\n크~~말로만들었는데  국물 한수저먹고\n걍 웃음이 나와버렸음~~ㅋㅋㅋㅋ\n오므라이스도맛있어여~\n저기  창밖에서 열심히 만드시는저분!!정말\n맛있게 잘하십니다~^...",
+          "author": "장혜숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄을 거의 안섰고\n이 골목길 끝에 첸돌집하고 가게이름이 거의같음 ㅋ\n먹고 후식먹는 코스 ㅎ\n락사는 누들이 국물간이 쏙베이는 그런면\n말라카랑은 또 다른\n여긴 작은디쉬 알라카르떼 느낌\n일인 1락사해야 양임\n맛보기로 락사,오믈렛(굴 또는 새우 선택),차퀘테우 큰사이즈로(생각...",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "제 입맛에 락사는 무슨 맛인지 설명하기 어렵네요. 맛이 없는 건 아닌데 굉장히 이국적으로 느껴진 맛이어서요. 볶음면은 팟타이같은 거 좋아하시는 분들에게 딱이이요. 전 굴 오믈렛을 시켰는데 시간이 너무 오래 걸렸어요. 그리고 굴에서 약간 비린내도 나서 다 못 먹었어요. ...",
+          "author": "Ska Go",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "New Lane Street Foodstalls",
+      "cat": "레스토랑",
+      "lat": 5.4148035,
+      "lng": 100.3265211,
+      "buzz": 61,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.8",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hawker center for local street-food dishes including rice noodle rolls & BBQ chi",
+      "summary": "Hawker center for local street-food dishes including rice noodle rolls & BBQ chicken wings.",
+      "googleMapsUri": "https://maps.google.com/?cid=15438744223944432663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-443 7463",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00~11:00",
+        "화요일: PM 4:00~11:00",
+        "수요일: 휴무일",
+        "목요일: PM 4:00~11:00",
+        "금요일: PM 4:00~11:00",
+        "토요일: PM 4:00~11:00",
+        "일요일: PM 4:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "초입에 계란판 제일 많은 노점이 맛집\n할아버지 오래오래 파세용~~~\n어디서나 먹는 차퀘테우지만\n이집꺼 먹어봐야징\n늦게가면 줄 있어요~~\n비가와서 정신없음~~",
+          "author": "KL_mango&Latte",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우선 음식 주문을 하고 계산하면 번호표를 줍니다. 근처에 앉으면 필수로 음료를 시켜야 하는데 테이블에 앉아 있으면 뭐 마실지 물어봅니다. 고로 음식 시켜서 앉으면 음료도 필수로 시켜야 하는 시스템인거 같습니다.\n\n가장 있기 있는 볶음면은 줄이 너무 길어서 (저녁 6시 ...",
+          "author": "EA K",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가성비는 별로지만 맛은 진짜 좋은 미니 야시장!\n(그래서 두번 감)\n\n차퀘이티아오는 항상 줄이 엄청 긴데, 말레이시아에서 먹어본 차퀘이티아오중에 제일 맛있었어요!!!!\n\n사떼집도 맛있는데 돼지고기를 추천하고\n무엇보다 이 야시장 굴전이 최고에요!!!!! 진짜 겉은 바삭하...",
+          "author": "아는사람",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Makan Pagi by Fizzy Cafe",
+      "cat": "레스토랑",
+      "lat": 5.416686299999999,
+      "lng": 100.33063899999999,
+      "buzz": 57,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/makanpagi.georgetown",
+      "googleMapsUri": "https://maps.google.com/?cid=5710829478943746736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 13-984 2274",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 5:00",
+        "화요일: PM 4:00 ~ AM 5:00",
+        "수요일: PM 4:00 ~ AM 5:00",
+        "목요일: PM 4:00 ~ AM 5:00",
+        "금요일: PM 4:00 ~ AM 5:00",
+        "토요일: PM 4:00 ~ AM 5:00",
+        "일요일: PM 4:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다른 식당가다가 발견한 곳!\n\n사람들 줄 많이 서있어서 기다렸다가 먹었는데 왜 줄 서 있는지 알겠어요~\n\n좋은 분위기와 맛!!\n이런 로컬 맛집 아주좋아요ㅎㅎ",
+          "author": "미스터윙크",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "사테 맛잇어요 로컬 맛집",
+          "author": "인선",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "사태랑 마시르막 너무달아요..ㅜㅜ",
+          "author": "조정선",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Toh Soon Cafe",
+      "cat": "중식",
+      "lat": 5.4188535,
+      "lng": 100.332139,
+      "buzz": 56,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.8",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5371579678755693083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-261 3754",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 5:00",
+        "화요일: AM 8:00 ~ PM 5:00",
+        "수요일: AM 8:00 ~ PM 5:00",
+        "목요일: AM 8:00 ~ PM 5:00",
+        "금요일: AM 8:00 ~ PM 5:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "카야와 버터 토스트. 반숙계란.커피맛의 조화.\n커피도 특이했고\n토스트도 아무나 즐길수 있는 달달하고 바싹하고\n또 방문하고픈 곳.\n대기줄이 길다",
+          "author": "전윤주",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "since1950.\n\n하이난식 커피와 토스트로 유명한 카페. 페낭 현지인들의 아침을 책임지는 곳으로 숯불로 구운 바삭한 카야 토스트와 진한 로컬 커피가 인기.\n\n맛있게 잘먹고 갑니다.",
+          "author": "Traveller Jun",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "토스트는 환상이네요\n커피는 평균\n나시라막은 딱  생각한그맛이구요\n종업원들이 매우 숙련되었지만 친절은 아니구요\n예전 스벅 첨들어왓을때 직원들하고 비슷한 느낌?\n잘하는데 뭔가살짝 ㅎ ㅎ",
+          "author": "Phi BOB",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MYR"
+    },
+    {
+      "name": "Moh Teng Pheow Nyonya Koay",
+      "cat": "레스토랑",
+      "lat": 5.4194523,
+      "lng": 100.33557119999999,
+      "buzz": 55,
+      "area": "10200 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/penangnyonyakuih/",
+      "googleMapsUri": "https://maps.google.com/?cid=2862686118635518260&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-415 2677",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: AM 10:00 ~ PM 5:00",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "since1933.\n\n1대 사장님이 1933년 kuih꾸이 공장으로 운영해오다 2016년 부터 꾸이 전문 디저트카페로 탈바꿈. Kuih 꾸이라 부르는 쫀득한 말레이시아식 떡. 코코넛잼, 땅콩가루를 곁들이거나 앙금을 넣었는데 한국의 떡보다는 쫄깃하진 않고 덜 달다. 알록...",
+          "author": "Traveller Jun",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아침 오픈 하자마자 사람이 많아요. 그래도 오전에 가면 기다릴 정도는 아니에요. 카야잼이랑 같이 나오는 디저트가 맛있는 편이고, 직원들이 아주 친절한 건 아니어도 필요한 건 잘 챙겨주더라고요. 레몬그라스 진저 음료랑 커피는 너무 진한 편이에요. 논야 디저트 궁금하신 분...",
+          "author": "Ska Go",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "멋진 가게입니다.\n꾸이도 맛있을 뿐더러, 카야잼이 정말 괜찮습니다.\n다음에도 방문할 의향 100%입니다!",
+          "author": ". “‪German iris‬” 저먼",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "七条路巴刹 Pasar Lebuh Cecil",
+      "cat": "레스토랑",
+      "lat": 5.4073154,
+      "lng": 100.32916010000001,
+      "buzz": 46,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.9",
+      "reviews": "163",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 163건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11916340934717635870&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 6:30",
+        "화요일: AM 7:30 ~ PM 6:30",
+        "수요일: AM 7:30 ~ PM 6:30",
+        "목요일: AM 7:30 ~ PM 6:30",
+        "금요일: AM 7:30 ~ PM 6:30",
+        "토요일: AM 7:30 ~ PM 6:30",
+        "일요일: AM 7:30 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "세븐 로즈 마켓은 이번 여행에서 제일 좋았던 곳이에요! 모든 가게 음식이 맛있었어요! 특히 입구 근처 첫 번째 가게에서 파는 구운 고기는 꼭 드셔보세요 😋😋😋",
+          "author": "Pooh Yen",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "七条路巴刹 Pasar Lebuh Cecil은 언제나 활기 넘치는 곳으로, 다양한 현지 음식을 맛볼 수 있습니다.\n\n오리고기 꼬아이 테오를 먹었는데, 맛있고 간단하면서도 마음이 편안해졌습니다. ❤️\n차 꼬아이 테오는 웍 향이 은은하게 나지만, 맛은 조금 부족했습니다.\n파...",
+          "author": "PD",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "구운 돼지고기, 오리고기 꼬아이테오 수프, 카레 미가 유명합니다. 음식은 맛있지만 주차하기 어렵습니다.",
+          "author": "Siew Ean LIM",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    }
+  ]
+}

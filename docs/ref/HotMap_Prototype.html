@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HotMap — Food Signal Monitor</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#0a0e14;--bg2:#111820;--bg3:#1a2332;
+--accent:#ff3d5a;--accent2:#ff6b3d;--accent3:#ffb800;
+--teal:#00e5a0;--blue:#3d9eff;
+--text:#e8edf3;--text2:#8892a4;--text3:#556270;
+--border:#1e2a3a;
+--font-display:'Outfit',sans-serif;
+--font-mono:'JetBrains Mono',monospace;
+}
+body{font-family:var(--font-display);background:var(--bg);color:var(--text);overflow:hidden;height:100vh}
+
+/* === TOP BAR === */
+.topbar{position:fixed;top:0;left:0;right:0;height:48px;background:rgba(10,14,20,.95);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 16px;z-index:1000;backdrop-filter:blur(12px)}
+.logo{font-family:var(--font-mono);font-weight:700;font-size:15px;color:var(--accent);letter-spacing:-0.5px;display:flex;align-items:center;gap:8px}
+.logo-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse-dot 2s infinite}
+@keyframes pulse-dot{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,61,90,.6)}50%{opacity:.7;box-shadow:0 0 0 6px rgba(255,61,90,0)}}
+.logo span{color:var(--text2);font-weight:300;font-size:12px;margin-left:4px}
+.top-controls{display:flex;align-items:center;gap:6px;margin-left:auto}
+.time-btn{font-family:var(--font-mono);font-size:11px;padding:4px 10px;background:transparent;border:1px solid var(--border);color:var(--text2);border-radius:4px;cursor:pointer;transition:.2s}
+.time-btn:hover,.time-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.live-badge{font-family:var(--font-mono);font-size:10px;background:var(--accent);color:#fff;padding:2px 8px;border-radius:3px;animation:live-pulse 1.5s infinite;margin-left:12px}
+@keyframes live-pulse{0%,100%{opacity:1}50%{opacity:.6}}
+
+/* === MAP === */
+#map{position:fixed;top:48px;left:0;right:0;bottom:0;z-index:1}
+.leaflet-control-zoom{display:none!important}
+.leaflet-control-attribution{font-size:9px!important;background:rgba(10,14,20,.8)!important;color:var(--text3)!important}
+.leaflet-control-attribution a{color:var(--text3)!important}
+
+/* === SIGNAL PANEL (LEFT) === */
+.signal-panel{position:fixed;top:48px;left:0;bottom:0;width:340px;background:rgba(10,14,20,.92);border-right:1px solid var(--border);z-index:500;backdrop-filter:blur(12px);display:flex;flex-direction:column;overflow:hidden;transition:transform .3s}
+.signal-panel.collapsed{transform:translateX(-340px)}
+.panel-header{padding:12px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px}
+.panel-title{font-family:var(--font-mono);font-size:12px;color:var(--text2);text-transform:uppercase;letter-spacing:1.5px}
+.signal-count{font-family:var(--font-mono);font-size:11px;background:var(--accent);color:#fff;padding:1px 6px;border-radius:3px;margin-left:auto}
+
+/* Category Filters */
+.cat-filters{padding:8px 12px;display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--border)}
+.cat-btn{font-family:var(--font-mono);font-size:10px;padding:3px 8px;background:var(--bg3);border:1px solid var(--border);color:var(--text2);border-radius:3px;cursor:pointer;transition:.2s}
+.cat-btn:hover,.cat-btn.active{border-color:var(--teal);color:var(--teal)}
+.cat-btn.active{background:rgba(0,229,160,.1)}
+
+/* Signal Feed */
+.signal-feed{flex:1;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.signal-item{padding:10px 14px;border-bottom:1px solid rgba(30,42,58,.5);cursor:pointer;transition:background .2s;animation:slide-in .4s ease-out}
+.signal-item:hover{background:rgba(255,255,255,.03)}
+@keyframes slide-in{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
+.signal-meta{display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.signal-source{font-family:var(--font-mono);font-size:9px;padding:1px 5px;border-radius:2px;font-weight:500}
+.src-tiktok{background:rgba(255,0,80,.15);color:#ff0050}
+.src-insta{background:rgba(193,53,132,.15);color:#c13584}
+.src-google{background:rgba(66,133,244,.15);color:#4285f4}
+.src-user{background:rgba(0,229,160,.15);color:var(--teal)}
+.signal-time{font-family:var(--font-mono);font-size:9px;color:var(--text3);margin-left:auto}
+.signal-name{font-size:13px;font-weight:500;color:var(--text);margin-bottom:2px}
+.signal-desc{font-size:11px;color:var(--text2);line-height:1.4}
+.signal-buzz{display:flex;align-items:center;gap:6px;margin-top:6px}
+.buzz-bar{height:3px;border-radius:2px;flex:1;background:var(--bg3);overflow:hidden}
+.buzz-fill{height:100%;border-radius:2px;transition:width 1s ease}
+.buzz-score{font-family:var(--font-mono);font-size:10px;font-weight:700;min-width:28px;text-align:right}
+
+/* === HOT BRIEF (BOTTOM) === */
+.hot-brief{position:fixed;bottom:16px;left:356px;right:16px;background:rgba(10,14,20,.92);border:1px solid var(--border);border-radius:8px;z-index:500;backdrop-filter:blur(12px);padding:14px 18px;max-width:520px}
+.brief-header{font-family:var(--font-mono);font-size:10px;color:var(--accent);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.brief-header::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse-dot 2s infinite}
+.brief-text{font-size:13px;color:var(--text);line-height:1.6}
+.brief-text strong{color:var(--accent3)}
+
+/* === DETAIL POPUP === */
+.detail-card{position:fixed;top:60px;right:16px;width:320px;background:rgba(10,14,20,.95);border:1px solid var(--border);border-radius:10px;z-index:600;backdrop-filter:blur(16px);overflow:hidden;display:none;animation:card-in .3s ease}
+@keyframes card-in{from{opacity:0;transform:translateY(-10px)scale(.97)}to{opacity:1;transform:translateY(0)scale(1)}}
+.detail-header{padding:14px 16px;border-bottom:1px solid var(--border)}
+.detail-name{font-size:16px;font-weight:600;margin-bottom:2px}
+.detail-sub{font-size:12px;color:var(--text2)}
+.detail-body{padding:14px 16px}
+.detail-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.detail-label{font-family:var(--font-mono);font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:1px}
+.detail-value{font-family:var(--font-mono);font-size:12px;color:var(--text)}
+.detail-signals{margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+.detail-signal{display:flex;align-items:center;gap:6px;padding:4px 0;font-size:11px;color:var(--text2)}
+.detail-close{position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:4px;background:var(--bg3);border:none;color:var(--text2);cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center}
+.detail-close:hover{background:var(--accent);color:#fff}
+.buzz-large{font-family:var(--font-mono);font-size:28px;font-weight:700}
+.buzz-critical{color:var(--accent)}
+.buzz-high{color:var(--accent2)}
+.buzz-medium{color:var(--accent3)}
+.buzz-low{color:var(--teal)}
+
+/* === STATS BAR === */
+.stats-bar{position:fixed;bottom:16px;right:16px;display:flex;gap:8px;z-index:500}
+.stat-chip{font-family:var(--font-mono);font-size:10px;background:rgba(10,14,20,.9);border:1px solid var(--border);padding:6px 10px;border-radius:6px;color:var(--text2);backdrop-filter:blur(8px)}
+.stat-chip b{color:var(--text);font-weight:600}
+
+/* === TOGGLE BUTTON === */
+.panel-toggle{position:fixed;top:60px;left:8px;z-index:600;width:32px;height:32px;border-radius:6px;background:rgba(10,14,20,.9);border:1px solid var(--border);color:var(--text2);cursor:pointer;display:none;align-items:center;justify-content:center;font-size:16px}
+.signal-panel.collapsed~.panel-toggle{display:flex}
+
+/* === CUSTOM MARKERS === */
+.hotmap-marker{position:relative;width:32px;height:32px;display:flex;align-items:center;justify-content:center}
+.marker-dot{width:12px;height:12px;border-radius:50%;border:2px solid rgba(10,14,20,.8)}
+.marker-pulse{position:absolute;width:24px;height:24px;border-radius:50%;animation:marker-ripple 2s infinite;opacity:0}
+@keyframes marker-ripple{0%{transform:scale(.5);opacity:.5}100%{transform:scale(2);opacity:0}}
+.marker-label{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-family:var(--font-mono);font-size:9px;font-weight:700;white-space:nowrap;padding:1px 4px;border-radius:2px;background:rgba(10,14,20,.85);color:#fff}
+
+.buzz-critical .marker-dot{background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.buzz-critical .marker-pulse{background:var(--accent)}
+.buzz-high .marker-dot{background:var(--accent2);box-shadow:0 0 10px var(--accent2)}
+.buzz-high .marker-pulse{background:var(--accent2)}
+.buzz-medium .marker-dot{background:var(--accent3);box-shadow:0 0 8px var(--accent3)}
+.buzz-medium .marker-pulse{background:var(--accent3)}
+.buzz-low .marker-dot{background:var(--teal);box-shadow:0 0 6px var(--teal)}
+.buzz-low .marker-pulse{background:var(--teal)}
+
+@media(max-width:768px){
+.signal-panel{width:100%;bottom:50%}
+.hot-brief{left:16px;bottom:16px}
+.detail-card{right:8px;left:8px;width:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="logo">
+    <div class="logo-dot"></div>
+    HOTMAP <span>FOOD SIGNAL MONITOR</span>
+  </div>
+  <div class="top-controls">
+    <button class="time-btn" data-range="1h">1H</button>
+    <button class="time-btn active" data-range="24h">24H</button>
+    <button class="time-btn" data-range="7d">7D</button>
+    <button class="time-btn" data-range="30d">30D</button>
+    <div class="live-badge">● LIVE</div>
+  </div>
+</div>
+
+<!-- MAP -->
+<div id="map"></div>
+
+<!-- SIGNAL PANEL -->
+<div class="signal-panel" id="signalPanel">
+  <div class="panel-header">
+    <span class="panel-title">Signal Chain</span>
+    <span class="signal-count" id="signalCount">0</span>
+  </div>
+  <div class="cat-filters" id="catFilters"></div>
+  <div class="signal-feed" id="signalFeed"></div>
+</div>
+
+<!-- HOT BRIEF -->
+<div class="hot-brief">
+  <div class="brief-header">AI Hot Brief — Hong Kong</div>
+  <div class="brief-text" id="briefText"></div>
+</div>
+
+<!-- DETAIL CARD -->
+<div class="detail-card" id="detailCard">
+  <button class="detail-close" onclick="closeDetail()">✕</button>
+  <div class="detail-header">
+    <div class="detail-name" id="detailName"></div>
+    <div class="detail-sub" id="detailSub"></div>
+  </div>
+  <div class="detail-body" id="detailBody"></div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-chip">CITY <b>Hong Kong</b></div>
+  <div class="stat-chip">SIGNALS <b id="totalSignals">0</b></div>
+  <div class="stat-chip">HOT ZONES <b id="hotZones">0</b></div>
+</div>
+
+<script>
+// ===== DATA =====
+const restaurants = [
+  // CRITICAL BUZZ (90+)
+  {name:"Ho Lee Fook",nameKo:"好利來",cat:"모던차이니즈",lat:22.2818,lng:114.1553,buzz:97,area:"Central",price:"5-8만",rating:"4.4",reviews:"1.1K",
+   signals:[{src:"tiktok",text:"#HoLeeFook 바이럴 — 레이저클램 영상 조회수 2.4M",time:"2h"},{src:"insta",text:"@holeefookhk 콜라보 이벤트 3/23-24 게시",time:"5h"},{src:"google",text:"최근 7일 리뷰 +47건, 평점 4.4 유지",time:"12h"}],
+   menu:"레이저클램 유리면, 와규숏립, 쿠로부타차슈"},
+  {name:"Yum Cha",nameKo:"飲茶",cat:"딤섬",lat:22.2813,lng:114.1548,buzz:94,area:"Central",price:"3만",rating:"4.2",reviews:"2.5K",
+   signals:[{src:"tiktok",text:"돼지바오 ASMR 영상 780K views",time:"6h"},{src:"insta",text:"#YumChaHK 이번주 게시물 340+건",time:"3h"},{src:"google",text:"예약 대기 3일 이상",time:"1d"}],
+   menu:"돼지모양 차슈바오, 구토 커스터드번"},
+  {name:"Vission Bakery",nameKo:"",cat:"베이커리",lat:22.2832,lng:114.1522,buzz:92,area:"Central",price:"1.5만",rating:"4.3",reviews:"1K",
+   signals:[{src:"tiktok",text:"피스타치오 대니쉬 틱톡 바이럴 1.8M views",time:"1h"},{src:"insta",text:"릴스 #VissionBakery 급증 — 이번주 +520%",time:"4h"}],
+   menu:"피스타치오 커스터드 대니쉬, 말차모찌 대니쉬"},
+
+  // HIGH BUZZ (75-89)
+  {name:"The Iron Fairies",nameKo:"",cat:"바",lat:22.2810,lng:114.1555,buzz:88,area:"LKF",price:"3-5만",rating:"4.3",reviews:"1K",
+   signals:[{src:"insta",text:"#IronFairies 이번주 릴스 280건 — 나비 천장 인기",time:"3h"},{src:"tiktok",text:"스모키칵테일 영상 420K views",time:"8h"}],
+   menu:"스모키 칵테일, 라이브 음악"},
+  {name:"Big JJ Seafood Hotpot",nameKo:"",cat:"핫팟",lat:22.2835,lng:114.1510,buzz:86,area:"Central",price:"3-5만",rating:"4.2",reviews:"1K",
+   signals:[{src:"tiktok",text:"'3월 이전 마감' 소식에 FOMO 콘텐츠 급증",time:"2h"},{src:"user",text:"유저 제보: 오늘 대기 2시간+",time:"30m"},{src:"insta",text:"칸토팝+핫팟 분위기 릴스 바이럴",time:"6h"}],
+   menu:"로컬비프 모듬, 토마토달걀육수"},
+  {name:"O'rm",nameKo:"",cat:"모던한식",lat:22.2870,lng:114.1490,buzz:85,area:"Sheung Wan",price:"4-6만",rating:"4.3",reviews:"500+",
+   signals:[{src:"insta",text:"한국 인플루언서 3명 연속 방문 포스팅",time:"1d"},{src:"google",text:"오픈 6개월 리뷰 500+ 돌파",time:"2d"}],
+   menu:"육회(캐비아+소이글레이즈)"},
+  {name:"%Arabica",nameKo:"",cat:"카페",lat:22.2937,lng:114.1697,buzz:83,area:"TST",price:"1만",rating:"4.3",reviews:"3K",
+   signals:[{src:"insta",text:"스타페리 뷰 #Arabica 이번주 게시물 890건",time:"2h"},{src:"tiktok",text:"하버뷰+라떼아트 영상 320K",time:"12h"}],
+   menu:"라떼, 플랫화이트"},
+  {name:"The Old Man",nameKo:"",cat:"바",lat:22.2826,lng:114.1530,buzz:82,area:"Central",price:"4-6만",rating:"4.4",reviews:"1.2K",
+   signals:[{src:"insta",text:"Asia's 50 Best Bars 2026 시즌 — 게시물 급증",time:"1d"},{src:"google",text:"최근 30일 평점 4.4→4.5 상승",time:"3d"}],
+   menu:"시그니처 칵테일(시즌별)"},
+  {name:"Lola María",nameKo:"",cat:"스페인",lat:22.2862,lng:114.1505,buzz:80,area:"Sheung Wan",price:"3-5만",rating:"NEW",reviews:"NEW",
+   signals:[{src:"tiktok",text:"3월 오픈 — 'HK 신상 스페인' 해시태그 생성",time:"6h"},{src:"insta",text:"셰프 @edgardsanuy 본인 계정 홍보 시작",time:"1d"},{src:"user",text:"유저 제보: 아직 예약 여유 있음",time:"3h"}],
+   menu:"감바스 알 아히요, 푸아그라 롤리팝"},
+  {name:"Ozone Bar",nameKo:"",cat:"바",lat:22.3030,lng:114.1607,buzz:78,area:"ICC Kowloon",price:"5-8만",rating:"4.2",reviews:"3K",
+   signals:[{src:"insta",text:"#OzoneBar 야경 게시물 — 꾸준한 인기",time:"8h"},{src:"tiktok",text:"118층 엘리베이터 영상 180K",time:"2d"}],
+   menu:"Magellan's Cup, 진토닉"},
+
+  // MEDIUM BUZZ (60-74)
+  {name:"Kam's Roast Goose",nameKo:"甘牌燒鵝",cat:"로스트미트",lat:22.2780,lng:114.1730,buzz:74,area:"Wan Chai",price:"3만",rating:"4.3",reviews:"6K",
+   signals:[{src:"google",text:"꾸준한 미슐랭 1스타 — 리뷰 증가세",time:"1d"}],
+   menu:"로스트구스 반마리, 구스다리밥"},
+  {name:"Tim Ho Wan",nameKo:"添好運",cat:"딤섬",lat:22.3312,lng:114.1630,buzz:72,area:"Sham Shui Po",price:"2만",rating:"4.2",reviews:"10K+",
+   signals:[{src:"google",text:"역대 최저가 미슐랭 — 검색량 꾸준",time:"2d"}],
+   menu:"차슈바오, 새우교자"},
+  {name:"Australia Dairy Co.",nameKo:"澳洲牛奶公司",cat:"차찬텡",lat:22.3050,lng:114.1720,buzz:70,area:"Jordan",price:"1만",rating:"4.2",reviews:"8K",
+   signals:[{src:"google",text:"스크램블에그 불변의 클래식 — 리뷰 8K+",time:"3d"}],
+   menu:"조식세트, 찐우유푸딩"},
+  {name:"Tsim Chai Kee",nameKo:"沾仔記",cat:"면류",lat:22.2825,lng:114.1540,buzz:68,area:"Central",price:"1만",rating:"4.1",reviews:"5K",
+   signals:[{src:"google",text:"미슐랭 빕구르망 완탕면 — 안정적 평점",time:"5d"}],
+   menu:"킹프라운 완탕면"},
+  {name:"Lin Heung Lau",nameKo:"蓮香樓",cat:"딤섬",lat:22.2845,lng:114.1515,buzz:66,area:"Central",price:"2만",rating:"4.0",reviews:"3K",
+   signals:[{src:"tiktok",text:"트롤리 딤섬 체험 영상 꾸준한 조회",time:"3d"}],
+   menu:"트롤리 딤섬(직접 선택)"},
+  {name:"Kai Kai Dessert",nameKo:"佳佳甜品",cat:"디저트",lat:22.3058,lng:114.1708,buzz:64,area:"Jordan",price:"1만",rating:"4.1",reviews:"2K",
+   signals:[{src:"insta",text:"망고사고 포멜로 — 시즌 시작 게시물 증가",time:"2d"}],
+   menu:"망고사고포멜로, 흑깨수프"},
+  {name:"Bakehouse",nameKo:"",cat:"베이커리",lat:22.2770,lng:114.1680,buzz:62,area:"Wan Chai",price:"1.5만",rating:"4.4",reviews:"1.5K",
+   signals:[{src:"insta",text:"크루아상+에그타르트 포스팅 꾸준",time:"4d"}],
+   menu:"크루아상, 에그타르트"},
+  {name:"Hutong",nameKo:"胡同",cat:"북방중식",lat:22.3032,lng:114.1610,buzz:75,area:"TST (ICC)",price:"7-10만",rating:"4.2",reviews:"1.5K",
+   signals:[{src:"insta",text:"하버뷰 저녁 릴스 인기 — 이번주 150건",time:"1d"},{src:"tiktok",text:"크리스피새우 영상 280K views",time:"3d"}],
+   menu:"크리스피새우, 북경오리"},
+  {name:"Megan's Kitchen",nameKo:"",cat:"핫팟",lat:22.2775,lng:114.1750,buzz:60,area:"Wan Chai",price:"4-6만",rating:"4.1",reviews:"2K",
+   signals:[{src:"google",text:"20년 연속 미슐랭 빕구르망",time:"7d"}],
+   menu:"토마토크랩수플레 육수"},
+];
+
+const categories = [...new Set(restaurants.map(r=>r.cat))];
+let activeCategories = new Set(categories);
+let selectedRestaurant = null;
+
+// ===== MAP INIT =====
+const map = L.map('map',{zoomControl:false,attributionControl:true}).setView([22.295,114.172],13);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+  attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
+  subdomains:'abcd',maxZoom:19
+}).addTo(map);
+
+// ===== MARKERS =====
+const markers = [];
+function getBuzzClass(b){return b>=90?'buzz-critical':b>=75?'buzz-high':b>=60?'buzz-medium':'buzz-low'}
+function getBuzzColor(b){return b>=90?'#ff3d5a':b>=75?'#ff6b3d':b>=60?'#ffb800':'#00e5a0'}
+
+function createMarkers(){
+  markers.forEach(m=>map.removeLayer(m));
+  markers.length=0;
+  restaurants.forEach(r=>{
+    if(!activeCategories.has(r.cat)) return;
+    const bc = getBuzzClass(r.buzz);
+    const icon = L.divIcon({
+      className:'hotmap-marker',
+      html:`<div class="${bc}"><div class="marker-pulse" style="background:${getBuzzColor(r.buzz)}"></div><div class="marker-dot"></div></div><div class="marker-label" style="color:${getBuzzColor(r.buzz)}">${r.buzz}</div>`,
+      iconSize:[32,32],iconAnchor:[16,16]
+    });
+    const m = L.marker([r.lat,r.lng],{icon}).addTo(map);
+    m.on('click',()=>showDetail(r));
+    markers.push(m);
+  });
+}
+createMarkers();
+
+// ===== CATEGORY FILTERS =====
+const catEl = document.getElementById('catFilters');
+categories.forEach(c=>{
+  const btn = document.createElement('button');
+  btn.className='cat-btn active';
+  btn.textContent=c;
+  btn.onclick=()=>{
+    if(activeCategories.has(c)){activeCategories.delete(c);btn.classList.remove('active')}
+    else{activeCategories.add(c);btn.classList.add('active')}
+    createMarkers();
+    renderSignals();
+  };
+  catEl.appendChild(btn);
+});
+
+// ===== SIGNAL FEED =====
+function renderSignals(){
+  const feed = document.getElementById('signalFeed');
+  feed.innerHTML='';
+  const allSignals=[];
+  restaurants.forEach(r=>{
+    if(!activeCategories.has(r.cat)) return;
+    r.signals.forEach(s=>{
+      allSignals.push({...s,restaurant:r});
+    });
+  });
+  // Sort by simulated recency
+  allSignals.sort((a,b)=>{
+    const order={'30m':0,'1h':1,'2h':2,'3h':3,'4h':4,'5h':5,'6h':6,'8h':7,'12h':8,'1d':9,'2d':10,'3d':11,'4d':12,'5d':13,'7d':14};
+    return (order[a.time]||99)-(order[b.time]||99);
+  });
+  
+  document.getElementById('signalCount').textContent=allSignals.length;
+  document.getElementById('totalSignals').textContent=allSignals.length;
+  document.getElementById('hotZones').textContent=restaurants.filter(r=>r.buzz>=75&&activeCategories.has(r.cat)).length;
+
+  allSignals.forEach((s,i)=>{
+    const r = s.restaurant;
+    const div = document.createElement('div');
+    div.className='signal-item';
+    div.style.animationDelay=`${i*0.05}s`;
+    div.innerHTML=`
+      <div class="signal-meta">
+        <span class="signal-source src-${s.src}">${s.src.toUpperCase()}</span>
+        <span class="signal-time">${s.time} ago</span>
+      </div>
+      <div class="signal-name">${r.name}</div>
+      <div class="signal-desc">${s.text}</div>
+      <div class="signal-buzz">
+        <div class="buzz-bar"><div class="buzz-fill" style="width:${r.buzz}%;background:${getBuzzColor(r.buzz)}"></div></div>
+        <span class="buzz-score" style="color:${getBuzzColor(r.buzz)}">${r.buzz}</span>
+      </div>
+    `;
+    div.onclick=()=>{showDetail(r);map.flyTo([r.lat,r.lng],16,{duration:.8})};
+    feed.appendChild(div);
+  });
+}
+renderSignals();
+
+// ===== DETAIL CARD =====
+function showDetail(r){
+  selectedRestaurant=r;
+  const card=document.getElementById('detailCard');
+  card.style.display='block';
+  document.getElementById('detailName').textContent=r.name;
+  document.getElementById('detailSub').textContent=`${r.cat} · ${r.area} · ${r.price}원`;
+  
+  const bc = getBuzzClass(r.buzz);
+  let signalsHtml = r.signals.map(s=>
+    `<div class="detail-signal"><span class="signal-source src-${s.src}" style="font-size:8px">${s.src.toUpperCase()}</span>${s.text}</div>`
+  ).join('');
+
+  document.getElementById('detailBody').innerHTML=`
+    <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:12px">
+      <div class="buzz-large ${bc}">${r.buzz}</div>
+      <div style="font-family:var(--font-mono);font-size:10px;color:var(--text3)">BUZZ SCORE</div>
+    </div>
+    <div class="detail-row"><span class="detail-label">Rating</span><span class="detail-value">⭐ ${r.rating} (${r.reviews})</span></div>
+    <div class="detail-row"><span class="detail-label">Must Order</span><span class="detail-value" style="font-size:11px;text-align:right;max-width:180px">${r.menu}</span></div>
+    <div class="detail-signals">
+      <div class="detail-label" style="margin-bottom:6px">LIVE SIGNALS (${r.signals.length})</div>
+      ${signalsHtml}
+    </div>
+  `;
+}
+function closeDetail(){document.getElementById('detailCard').style.display='none'}
+
+// ===== TIME BUTTONS =====
+document.querySelectorAll('.time-btn').forEach(btn=>{
+  btn.onclick=()=>{
+    document.querySelectorAll('.time-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+  };
+});
+
+// ===== AI HOT BRIEF =====
+const briefs = [
+  `<strong>Ho Lee Fook</strong>이 지금 홍콩에서 가장 뜨겁습니다 — 틱톡 레이저클램 영상 2.4M 돌파. <strong>Vission Bakery</strong> 피스타치오 대니쉬는 이번주 인스타 언급량 520% 급증. <strong>Big JJ</strong>는 3월 이전 마감 소식에 FOMO 콘텐츠 폭발 중.`,
+  `지금 Central은 맛집 시그널 밀집 구역 — 반경 500m에 Buzz 90+ 핫플 3곳 집중. <strong>Lola María</strong> 신규 오픈 시그널 감지. <strong>O'rm</strong>은 한국 인플루언서 연속 방문으로 한식 트렌드 가속 중.`,
+  `TST 구역 시그널 상승 — <strong>%Arabica</strong> 하버뷰 게시물 이번주 890건, <strong>Ozone Bar</strong> 118층 야경 콘텐츠 꾸준. ICC 빌딩 일대가 "뷰 맛집" 핫존으로 형성 중.`
+];
+let briefIdx=0;
+function rotateBrief(){
+  document.getElementById('briefText').innerHTML=briefs[briefIdx];
+  briefIdx=(briefIdx+1)%briefs.length;
+}
+rotateBrief();
+setInterval(rotateBrief,8000);
+
+// ===== SIMULATE NEW SIGNALS =====
+const simSignals = [
+  {src:"tiktok",name:"Vission Bakery",text:"피스타치오 대니쉬 크림샷 영상 — 지금 50K 돌파 중",time:"just now"},
+  {src:"user",name:"Big JJ Hotpot",text:"유저 제보: 금요 저녁 대기 90분. 예약 필수",time:"2m"},
+  {src:"insta",name:"Ho Lee Fook",text:"@archanchef 이벤트 스토리 — 1.2K likes in 1hr",time:"5m"},
+  {src:"tiktok",name:"Yum Cha",text:"커스터드번 슬로모 릴스 — 24h 내 420K views",time:"8m"},
+  {src:"google",name:"Lola María",text:"첫 구글 리뷰 등장 — 5.0점 (리뷰 12건)",time:"15m"},
+  {src:"user",name:"The Iron Fairies",text:"유저: 금요 밤 11시 입장 대기 20분",time:"20m"},
+];
+let simIdx=0;
+setInterval(()=>{
+  if(simIdx>=simSignals.length) simIdx=0;
+  const s=simSignals[simIdx++];
+  const feed=document.getElementById('signalFeed');
+  const div=document.createElement('div');
+  div.className='signal-item';
+  div.innerHTML=`
+    <div class="signal-meta">
+      <span class="signal-source src-${s.src}">${s.src.toUpperCase()}</span>
+      <span class="signal-time">${s.time}</span>
+    </div>
+    <div class="signal-name">${s.name}</div>
+    <div class="signal-desc">${s.text}</div>
+  `;
+  feed.insertBefore(div,feed.firstChild);
+  const cnt=document.getElementById('signalCount');
+  cnt.textContent=parseInt(cnt.textContent)+1;
+  const ts=document.getElementById('totalSignals');
+  ts.textContent=parseInt(ts.textContent)+1;
+},6000);
+</script>
+</body>
+</html>

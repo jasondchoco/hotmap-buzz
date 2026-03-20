@@ -1,0 +1,2886 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "nameKo": "파리",
+  "lat": 48.8566,
+  "lng": 2.3522,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:48.589Z",
+  "brief": [
+    "<strong>Pizzeria Popolare</strong> is the hottest in Paris with Buzz 92. <strong>Printemps Haussmann</strong> (Buzz 92) and <strong>Bouillon République</strong> (Buzz 91) follow closely.",
+    "Hot zones in Paris: 111 Rue Réaumur, 64 Bd Haussmann, 39 Bd du Temple. <strong>12</strong> places with Buzz 80+.",
+    "Top category in Paris: <strong>French</strong> (14 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Pizzeria Popolare",
+      "cat": "Italian",
+      "lat": 48.8680344,
+      "lng": 2.34349,
+      "buzz": 93,
+      "area": "111 Rue Réaumur",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "42.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 42.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 42.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.circolopopolare.com/fr/restaurants/pizzeriapopolare-paris?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=2832844203071077109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 9 73 03 43 91",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 2:15 PM, 6:00 – 10:00 PM",
+        "Tuesday: 11:45 AM – 2:15 PM, 6:00 – 10:00 PM",
+        "Wednesday: 11:45 AM – 2:15 PM, 6:00 – 10:00 PM",
+        "Thursday: 11:45 AM – 2:15 PM, 6:00 – 10:15 PM",
+        "Friday: 11:45 AM – 2:15 PM, 6:00 – 10:15 PM",
+        "Saturday: 12:00 – 4:15 PM, 6:00 – 10:15 PM",
+        "Sunday: 12:00 – 4:15 PM, 6:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I found this place through Google reviews, and as you can probably tell from the photos and ratings, it looks absolutely wild, so after a long shoppin...",
+          "author": "OW",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I would highly reccomend booking/reserving a table before going because it’s super busy however i went without a reservation and waited for almost one...",
+          "author": "victoria fmd",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Okay, for someone like me who hasn’t been to Italy, this is by far the BEST Italian food I’ve ever tasted in my life. Especially that truffle pasta, l...",
+          "author": "Samuel Main",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "pizza",
+      "outdoor_seating": "yes",
+      "internet_access": "wlan",
+      "currency": "EUR"
+    },
+    {
+      "name": "Printemps Haussmann",
+      "cat": "French",
+      "lat": 48.8737795,
+      "lng": 2.3281392,
+      "buzz": 92,
+      "area": "64 Bd Haussmann",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "36.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 36.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 36.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant department store in an iconic building with 10 domes selling fashion, be",
+      "summary": "Elegant department store in an iconic building with 10 domes selling fashion, beauty & luxury items.",
+      "websiteUri": "https://www.printemps.com/fr/fr/printemps-paris-haussmann?utm_source=google&utm_medium=organic&utm_campaign=yext_google_my_business",
+      "googleMapsUri": "https://maps.google.com/?cid=17601178807905149187&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 71 25 26 01",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 11:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our first visit to Printemps Haussmann in December 2025, and it didn’t disappoint. The Christmas window displays and exterior lights were beautiful, a...",
+          "author": "Sweat Less Travel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Socheata was so kind and so helpful! She did not mind at all my children being a little bit noisy. She made browsing clothing such an ease. She helped...",
+          "author": "Monika Kollaras",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Honestly, this place is a total vibe on a rainy December night. It’s the perfect spot to duck out of the drizzle because you’ve got everything under o...",
+          "author": "Al Seagull",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bouillon République",
+      "cat": "French",
+      "lat": 48.8660129,
+      "lng": 2.3647516,
+      "buzz": 92,
+      "area": "39 Bd du Temple",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "35.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 35.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 35.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plush restaurant with an old-world vibe serving classic broth, plus seafood dish",
+      "summary": "Plush restaurant with an old-world vibe serving classic broth, plus seafood dishes & desserts.",
+      "websiteUri": "https://bouillonlesite.com/bouillon-republique",
+      "googleMapsUri": "https://maps.google.com/?cid=16487012426854492634&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 59 69 31",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Buillo Republican is a fantastic spot for a satisfying, memorable meal. The beef was outstanding, perfectly cooked, rich in flavor, and clearly high q...",
+          "author": "O D",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Must book well in advance but well worth it. You won’t find this kind of quality of food or service for this price point anywhere else in Paris. We ha...",
+          "author": "Lilymae",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "I honestly do not understand the hype. The atmosphere was nice, the place was packed, and the prices were certainly reasonable, but the experience was...",
+          "author": "Mapa Madhawa",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "reservation": "yes",
+      "payment_cards": "yes",
+      "currency": "EUR"
+    },
+    {
+      "name": "Maslow 1er",
+      "cat": "Brunch",
+      "lat": 48.8581712,
+      "lng": 2.3442631,
+      "buzz": 89,
+      "area": "14 Quai de la Mégisserie",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.9",
+      "reviews": "17.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 17.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://maslow-restaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9452558009354261089&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 11:15 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Such a great atmosphere and view here! Great place to come and split with friends, especially if you are meat free. Falafel patty was just ok, but the...",
+          "author": "Ella Holzhei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "As a long-time vegan, I was genuinely excited to try this new  restaurant with vegan offerings in Paris. Unfortunately, the concept seems designed mor...",
+          "author": "Max N.",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice casual bar/restaurant with friendly staff. Visited on our first day in Paris and it was a great introduction to Parisian food. We ordered the Por...",
+          "author": "Victoria S",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "reservation": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Crème de Paris Notre-Dame",
+      "cat": "Restaurant",
+      "lat": 48.853054799999995,
+      "lng": 2.3465361,
+      "buzz": 87,
+      "area": "1 Quai Saint-Michel",
+      "price": "€",
+      "rating": "4.8",
+      "reviews": "15.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 15.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Old-fashioned crêperie serving ice creams, pancakes & waffles, as well as gluten",
+      "summary": "Old-fashioned crêperie serving ice creams, pancakes & waffles, as well as gluten-free options.",
+      "websiteUri": "https://www.lacremedeparis.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7341988817271811784&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 26 16 37",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 1:30 AM",
+        "Saturday: 8:00 AM – 1:30 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an amazing breakfast here. We ate salmon and croissants, and everything was absolutely delicious. The food was very fresh, well prepared, and b...",
+          "author": "Rovshan Alimsoy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I didn’t have much time in Paris to try different crepes for comparison, but I found this one to be really good — and the portion was big!\n\nChilean To...",
+          "author": "Mich Cam",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "La Crème de Paris was exactly what we were looking for, authentic, delicious crepes in a prime location. The entire family enjoyed their meals, and th...",
+          "author": "Clarette",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "wheelchair": "no",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Felicità",
+      "cat": "Italian",
+      "lat": 48.8334295,
+      "lng": 2.3718736,
+      "buzz": 87,
+      "area": "5 Parv. Alan Turing",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "32.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 32.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 32.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Italian pastas & pizzas, plus cocktails & desserts, in a sprawling marke",
+      "summary": "Classic Italian pastas & pizzas, plus cocktails & desserts, in a sprawling market-style setting.",
+      "websiteUri": "https://www.lafelicita.fr/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=4890699243263458192&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:30 PM",
+        "Tuesday: 8:30 AM – 12:00 AM",
+        "Wednesday: 8:30 AM – 12:00 AM",
+        "Thursday: 8:30 AM – 12:00 AM",
+        "Friday: 8:30 AM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of my favorite spots in Paris. I loved the atmosphere so much that I went twice in two days, and I liked it even better at night. Mostly Italian f...",
+          "author": "hicham bouchmama",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A renovated train garage into a big Italian food court! It’s a nice place for friends or family meetings, huge tables are available. You cannot book i...",
+          "author": "Oriane Lena Vaultier Laurent",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Such a vibrant atmosphere specially at night ,perfect for hanging out with friends. We went as a group of six and it was a bit hard to find a spot ins...",
+          "author": "Hmandi Meriam",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Procope",
+      "cat": "French",
+      "lat": 48.852991300000006,
+      "lng": 2.3387975,
+      "buzz": 86,
+      "area": "13 Rue de l'Ancienne Comédie",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "24.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 24.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 24.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional coq au vin, snails & steaks at a 1600s brasserie with vintage decor ",
+      "summary": "Traditional coq au vin, snails & steaks at a 1600s brasserie with vintage decor & street tables.",
+      "websiteUri": "https://www.procope.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3253010436057311620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 46 79 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a wonderful dining experience at this restaurant.\n\nThe food was absolutely delicious especialy the Ravioli Duphine beautifully presented, and fu...",
+          "author": "Ellie Spanou",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "We were really excited to try food at the oldest restaurant in Paris but booking was quite a challenge and the only available option we got was a lunc...",
+          "author": "Olya",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent spot for dinner. It gets very busy and seems like a tourist trap but actually it was wonderful. This was recommended to us by some locals. W...",
+          "author": "Bav Mistry",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kozy",
+      "cat": "Brunch",
+      "lat": 48.8524077,
+      "lng": 2.3462799,
+      "buzz": 84,
+      "area": "6 Rue du Petit Pont",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.8",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 12.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.kozy.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=18029291340998194098&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 85 09 45 19",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 3:30 PM",
+        "Tuesday: 8:30 AM – 3:30 PM",
+        "Wednesday: 8:30 AM – 3:30 PM",
+        "Thursday: 8:30 AM – 3:30 PM",
+        "Friday: 8:30 AM – 3:30 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best decision ever to visit this place. We waited for 30 mins min. Decided to wait longer though and it turned out to be best. Absolutely loved it. Th...",
+          "author": "Khushboo Agrawal",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The queue is worth it!\n\nWe waited about 45 minutes to have a table for 3 people on a Sunday, I guess it was peak brunch time but still it was worth it...",
+          "author": "PerryElOrnitorrinco",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place was across the street from where I was staying and there was a line down the sidewalk most of the afternoon Sunday when I arrived. I went a...",
+          "author": "Christina Bonney",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Au Pied de Cochon",
+      "cat": "French",
+      "lat": 48.863517599999994,
+      "lng": 2.3437221,
+      "buzz": 83,
+      "area": "6 Rue Coquillière",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "22.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 22.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed brasserie serving breakfast, local dishes & charcuterie boards, plus dra",
+      "summary": "Relaxed brasserie serving breakfast, local dishes & charcuterie boards, plus draft beer & cocktails.",
+      "websiteUri": "https://www.pieddecochon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4241596888782436485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 13 77 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 4:00 AM",
+        "Tuesday: 8:30 AM – 4:00 AM",
+        "Wednesday: 8:30 AM – 4:00 AM",
+        "Thursday: 8:30 AM – 4:00 AM",
+        "Friday: 8:30 AM – 4:00 AM",
+        "Saturday: 8:30 AM – 4:00 AM",
+        "Sunday: 8:30 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Review – Au Pied de Cochon\n\nA true Parisian brasserie classic —open 24/7 since 1947— but choose your dishes wisely.\n\nLocated in the heart of Les Halle...",
+          "author": "Francisco Simón Verger",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a lovely time at this restaurant! The French onion soup was absolutely delicious, and they give you nice bread and butter as well, along with s...",
+          "author": "gabriella",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the best evening! Food was great and service even better! Frank in particular was so friendly and had us laughing a lot🥰 when in doubt of choi...",
+          "author": "Kate Conroy",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kodawari Ramen Yokochō",
+      "cat": "Japanese",
+      "lat": 48.854633899999996,
+      "lng": 2.3381035999999997,
+      "buzz": 83,
+      "area": "29 Rue Mazarine",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "16.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 16.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.kodawari-ramen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16662473853684625669&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 29 37 67",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 11:00 PM",
+        "Tuesday: 11:45 AM – 11:00 PM",
+        "Wednesday: 11:45 AM – 11:00 PM",
+        "Thursday: 11:45 AM – 11:00 PM",
+        "Friday: 11:45 AM – 11:00 PM",
+        "Saturday: 11:45 AM – 11:00 PM",
+        "Sunday: 11:45 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "To be fair I want to start that the flavor was not bad. But the wait is definitely not worth it. Good thing now there is an electronic line you have t...",
+          "author": "Carlos Olivo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nicely organized via vertical queue. The only downsize, if you come with dogs, you might need to wait additionally for a specific table. However ...",
+          "author": "Evguenia Kvistorf",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food: Outstanding!!\nService: 5 stars\nAtmosphere: Was in in Paris or Tokyo?!\n\nDid it live up to its hype, yes it did. The quality of the food and the a...",
+          "author": "Branton Williamson",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "Kodawari Ramen (Yokochō)",
+      "cuisine": "japanese;ramen",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bouillon Chartier Montparnasse",
+      "cat": "French",
+      "lat": 48.844290799999996,
+      "lng": 2.3233219,
+      "buzz": 83,
+      "area": "59 Bd du Montparnasse",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "20.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 20.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 20.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic French dishes served in a traditional Parisian brasserie with opulent ar",
+      "summary": "Classic French dishes served in a traditional Parisian brasserie with opulent art nouveau decor.",
+      "websiteUri": "https://www.bouillon-chartier.com/bouillon-chartier-montparnasse/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=11079798069525092004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 49 19 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A really interesting restaurant. We didn’t expect to wait at the door for an hour before getting in. While waiting in line, you can buy sangria in car...",
+          "author": "N. A.",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nice restaurant overall.\nVery large queues, however if you are 2 people like we were we only waited 30 minutes to get a seat but if you are larger gro...",
+          "author": "Lenaisabellaleo",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visited this restaurant on Saturday afternoon, on the day we arrived in Paris, and had an early dinner there. We had found it online beforehand bec...",
+          "author": "Thomas Ossig",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "reservation": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brasserie Dubillot",
+      "cat": "French",
+      "lat": 48.868079099999996,
+      "lng": 2.3519853,
+      "buzz": 80,
+      "area": "222 Rue St Denis",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 9.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorful brasserie offering seasonal menus, regional dishes & cocktails, plus a ",
+      "summary": "Colorful brasserie offering seasonal menus, regional dishes & cocktails, plus a street-side terrace.",
+      "websiteUri": "https://nouvellegardegroupe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3700682515556655165&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 88 61 51 24",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Brasserie Dubillot happened to be our first restaurant pick during our last trip to Paris, and what an excellent choice it was. It strikes me as the s...",
+          "author": "K",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Classic bistro, everything overall was very good. The onion soup was INCREDIBLE. The flank steak was perfectly done, the desserts were nice. When we a...",
+          "author": "Mark Gershman",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good French brasserie that features all the classics. The pie was absolutely fantastic.\nThe restaurant is beautiful and the atmosphere is nice. Howeve...",
+          "author": "Ximena AV",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french;traditional",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "payment_cards": "yes",
+      "payment_cash": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eataly",
+      "cat": "Italian",
+      "lat": 48.8585827,
+      "lng": 2.3546289,
+      "buzz": 80,
+      "area": "37 Rue Sainte-Croix de la Bretonnerie",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.3",
+      "reviews": "19.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 19.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Food center with Italian restaurants, cooking classes & a store selling cheeses,",
+      "summary": "Food center with Italian restaurants, cooking classes & a store selling cheeses, meats & wine.",
+      "websiteUri": "https://eataly.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=11304869842740273624&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 83 65 81 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I made a reservation for the Eataly Sunday Brunch and was not disappointed. There was some pleasant live music during the brunch which was a nice touc...",
+          "author": "Michael Foust",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Brunch was really tasty. And fresh!\nStaff super organized and all of them spoke Italian which for me was a big plus to the whole experience. Live Ital...",
+          "author": "Ninja K",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It is a place with reasonable prices and a wide variety of groceries and kitchen items. Although the store is smaller than the New York and London bra...",
+          "author": "Louise Louise",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "italian",
+      "wheelchair": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Angelina",
+      "cat": "French",
+      "lat": 48.8650898,
+      "lng": 2.3284434,
+      "buzz": 79,
+      "area": "226 Rue de Rivoli",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "18.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 18.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Legendary 1903 tea room offering refined pastries & hot chocolate in a belle epo",
+      "summary": "Legendary 1903 tea room offering refined pastries & hot chocolate in a belle epoque-style setting.",
+      "websiteUri": "https://www.angelina-paris.fr/adresses/paris-rivoli",
+      "googleMapsUri": "https://maps.google.com/?cid=1363937141080808774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 60 82 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 7:00 PM",
+        "Tuesday: 7:30 AM – 7:00 PM",
+        "Wednesday: 7:30 AM – 7:00 PM",
+        "Thursday: 7:30 AM – 7:00 PM",
+        "Friday: 7:30 AM – 7:30 PM",
+        "Saturday: 8:00 AM – 7:30 PM",
+        "Sunday: 8:00 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An elegant and truly Parisian experience. The interior is beautiful and refined, with a classic atmosphere that makes you feel like you’re part of old...",
+          "author": "arlinda nako",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The interior is great, and that's about it. The hot chocolate is nice, but nothing I haven't tried before. The cakes also underwelming - we tried thei...",
+          "author": "Marko Kovačević",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fun spot, perfect for pre/post Louvre! The salmon eggs benedict, eggs and pastries were very good. Obviously the star of the show is the hot sipping c...",
+          "author": "Melinda Hicks",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop;teahouse",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Bouillon Chartier Grands Boulevards",
+      "cat": "French",
+      "lat": 48.871922399999995,
+      "lng": 2.3430304,
+      "buzz": 78,
+      "area": "7 Rue du Faubourg Montmartre",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "31.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 31.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-standing restaurant offering regional fare, wine & desserts in an elegant, ",
+      "summary": "Long-standing restaurant offering regional fare, wine & desserts in an elegant, art nouveau space.",
+      "websiteUri": "https://www.bouillon-chartier.com/bouillon-chartier-grands-boulevards/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=17691421677029071208&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 47 70 86 29",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We came around dinner time, and there was already a long queue. Still, we decided to try and it was totally worth it.\n\nThey manage the line very well,...",
+          "author": "A Oki",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great place with affordable prices to try traditional french food. I love the friendliness of the waiter, he was like an old friend and we felt welcom...",
+          "author": "YourGranny",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food here was great! I ordered the Duck Confit with Potatoes and my friend ordered the Vegetarian Spaghetti, we ordered 6 escargot to share and 1 ...",
+          "author": "Esther Kim",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "reservation": "no",
+      "payment_cards": "yes",
+      "currency": "EUR"
+    },
+    {
+      "name": "Ground Control",
+      "cat": "Cafe",
+      "lat": 48.8438517,
+      "lng": 2.3816725,
+      "buzz": 77,
+      "area": "81 Rue du Charolais",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "13.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 13.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quirky, industrial venue with outdoor seating & shops, plus a food hall serving ",
+      "summary": "Quirky, industrial venue with outdoor seating & shops, plus a food hall serving local & global fare.",
+      "websiteUri": "https://www.groundcontrolparis.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15656559845704327655&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:30 AM",
+        "Saturday: 12:00 PM – 12:30 AM",
+        "Sunday: 12:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great venue for the street food, markets and vibes! I've visited for the event which was really fun! The space is massive, has a good hall, gaming all...",
+          "author": "kasia H.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "You have several options for bars and food. A beer here is around €7.5 euros and food will set you back around €15.\n\nI went on a Thursday night and it...",
+          "author": "Dilan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is super cool. It has everything. All kinds of cuisine, board games, arcade, outdoor seating, indoor seating. It’s the perfect place to han...",
+          "author": "Catherine Yang",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "L'As du Fallafel",
+      "cat": "Restaurant",
+      "lat": 48.8574067,
+      "lng": 2.3591962,
+      "buzz": 77,
+      "area": "34 Rue des Rosiers",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "14.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 14.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple Middle Eastern eatery for fast falafels, shawarma & kebabs washed down wi",
+      "summary": "Simple Middle Eastern eatery for fast falafels, shawarma & kebabs washed down with Israeli wines.",
+      "websiteUri": "https://asdufallafel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8143357663097373890&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 48 87 63 60",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:30 PM",
+        "Tuesday: 11:00 AM – 11:30 PM",
+        "Wednesday: 11:00 AM – 11:30 PM",
+        "Thursday: 11:00 AM – 11:30 PM",
+        "Friday: 11:00 AM – 3:30 PM",
+        "Saturday: Closed",
+        "Sunday: 11:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As a vegetarian spending ten days in Paris, I was spoilt for choice for patisserie and bonbons but was struggling to find flavourful veggie friendly s...",
+          "author": "adi upman",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The falafel special is absolutely amazing — the best I’ve ever had. I came on the recommendation of someone who told me it was essential to eat here w...",
+          "author": "Victoria Saab",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sometimes you wonder what all the hype is about and why people would stand in line just for food.\n\nLuckily today there was no line and we had an amazi...",
+          "author": "Kristine Hartman",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "falafel;israeli",
+      "wheelchair": "limited",
+      "currency": "EUR"
+    },
+    {
+      "name": "Kodawari Ramen Tsukiji",
+      "cat": "Japanese",
+      "lat": 48.864342099999995,
+      "lng": 2.3362452,
+      "buzz": 76,
+      "area": "12 Rue de Richelieu",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "11.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 11.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Ramen restaurant featuring fish-based broth, with decor reminiscent of the old T",
+      "summary": "Ramen restaurant featuring fish-based broth, with decor reminiscent of the old Tokyo fish market.",
+      "websiteUri": "https://kodawari-ramen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1727592373647959246&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 61 34 60",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 11:00 PM",
+        "Tuesday: 11:45 AM – 11:00 PM",
+        "Wednesday: 11:45 AM – 11:00 PM",
+        "Thursday: 11:45 AM – 11:00 PM",
+        "Friday: 11:45 AM – 11:00 PM",
+        "Saturday: 11:45 AM – 11:00 PM",
+        "Sunday: 11:45 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We discovered this little gem by chance, as our hotel was on the same street. On our first evening, the queue was incredibly long, so we decided to co...",
+          "author": "Andrea Adler-Neufels",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I’ve been to this place twice, so I can confidently share my opinion.\nThere are only one no-meat-ramen. Even the fish options are made with meat broth...",
+          "author": "Polina Shpak",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The line here is always so long but it's definitely worth the wait, for a table of two we waited for around 45 minutes at 7pm.\nThe ramen was phenomena...",
+          "author": "celia",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "Kodawari Ramen (Tsukiji)",
+      "cuisine": "japanese;ramen",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Grande Épicerie de Paris",
+      "cat": "Bakery",
+      "lat": 48.850295499999994,
+      "lng": 2.3240062999999997,
+      "buzz": 75,
+      "area": "38 Rue de Sèvres",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "8.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Landmark food hall housing grocers, pastry shops & delis, plus several restauran",
+      "summary": "Landmark food hall housing grocers, pastry shops & delis, plus several restaurants & a wine cellar.",
+      "websiteUri": "https://www.lagrandeepicerie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8437774687360517163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 44 39 81 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 9:00 PM",
+        "Tuesday: 8:30 AM – 9:00 PM",
+        "Wednesday: 8:30 AM – 9:00 PM",
+        "Thursday: 8:30 AM – 9:00 PM",
+        "Friday: 8:30 AM – 9:00 PM",
+        "Saturday: 8:30 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We made a special stop at La Grande Épicerie de Paris on our last night in the city, and it was the perfect way to wrap up our trip.\n\nThe store itself...",
+          "author": "Ahmed Kradi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This grocery store knows exactly what they are doing.   Not only can you get anything you're looking for, you have choices, especially for specialty i...",
+          "author": "T B",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of my favorite things to do while traveling in a new country is going to the grocery store so I can buy snacks and food I’ve ever tried. This groc...",
+          "author": "Bruna K",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Brasserie des Prés",
+      "cat": "French",
+      "lat": 48.8529451,
+      "lng": 2.3391987,
+      "buzz": 74,
+      "area": "6 Cr du Commerce Saint-André",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.7",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://lanouvellegarde.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12232674330008008055&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 03 44 13",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Without exaggerating, this was my favorite restaurant in Paris. What an incredible place. The food was SO good I almost cried — and I’m not even kiddi...",
+          "author": "Carolina Rosal",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was fantastic. I had the deviled eggs and the Pâté en Croûte for starters both were delicious. My main was the beef tartar which was incredib...",
+          "author": "Jordan Rantucci",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a 7:00pm reservation and were the first to be seated in a beautiful room with green velvet bench seating. Our server was friendly and helpful. ...",
+          "author": "Julia Heilman",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Au P'tit Grec",
+      "cat": "Takeout",
+      "lat": 48.8427933,
+      "lng": 2.3495547,
+      "buzz": 73,
+      "area": "68 Rue Mouffetard",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://auptitgrec.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10349607429051766291&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 6 50 24 69 34",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 2:00 AM",
+        "Tuesday: 10:30 AM – 2:00 AM",
+        "Wednesday: 10:30 AM – 2:00 AM",
+        "Thursday: 10:30 AM – 2:00 AM",
+        "Friday: 10:30 AM – 2:00 AM",
+        "Saturday: 10:30 AM – 2:00 AM",
+        "Sunday: 10:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Perfectly cooked and neatly wrapped, with generous fillings whether you go for savory cheese or a sweet chocolate option. They use fresh ingredients a...",
+          "author": "Mahmoud Frikha",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ingredients were super fresh and high-quality! They make the crepes right in front of you and serve them immediately, so nothing gets cold — which...",
+          "author": "Selin Çolak",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I loved the crepes here so so much, they're so generous with the quantites and the crepe is so filling! They use good quality ingredients we tried bot...",
+          "author": "Syrine Shell",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "crepe",
+      "outdoor_seating": "no",
+      "currency": "EUR"
+    },
+    {
+      "name": "Galeries Lafayette Le Gourmet",
+      "cat": "Bakery",
+      "lat": 48.873153699999996,
+      "lng": 2.3304052,
+      "buzz": 72,
+      "area": "35 Bd Haussmann",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Breads, pastries, deli fare & desserts offered in an expansive, renowned food co",
+      "summary": "Breads, pastries, deli fare & desserts offered in an expansive, renowned food court.",
+      "websiteUri": "https://gourmet.galerieslafayette.com/?utm_campaign=gmb&utm_content=Fiche_GLGourmet&utm_medium=seo&utm_source=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=11013723770035174018&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 23 52 67",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:30 AM – 9:30 PM",
+        "Tuesday: 9:30 AM – 9:30 PM",
+        "Wednesday: 9:30 AM – 9:30 PM",
+        "Thursday: 9:30 AM – 9:30 PM",
+        "Friday: 9:30 AM – 9:30 PM",
+        "Saturday: 9:30 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fantastic stop at Galeries Lafayette Gourmet. We had charcuterie, cheese and a glass of wine – all excellent quality, generous portions and nicely pre...",
+          "author": "A. Limpak",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Whenever I visit Paris, I find myself returning here—sometimes to pick up a new set of tableware or a unique cup, but mostly because the experience is...",
+          "author": "KEVIN",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Galeries Lafayette Le Gourmet is a spacious and well-organized food hall that brings together an impressive selection of French pastries, desserts, go...",
+          "author": "Yang T.C.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Galerie Vivienne",
+      "cat": "Restaurant",
+      "lat": 48.8663533,
+      "lng": 2.3394854,
+      "buzz": 72,
+      "area": "4 Rue des Petits Champs",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Covered mall built in 1823 to plans by architect François-Jean Delanno & now hou",
+      "summary": "Covered mall built in 1823 to plans by architect François-Jean Delanno & now housing luxury shops.",
+      "websiteUri": "http://www.galerie-vivienne.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2977335040268206399&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 8:00 PM",
+        "Tuesday: 8:30 AM – 8:00 PM",
+        "Wednesday: 8:30 AM – 8:00 PM",
+        "Thursday: 8:30 AM – 8:00 PM",
+        "Friday: 8:30 AM – 8:00 PM",
+        "Saturday: 8:30 AM – 8:00 PM",
+        "Sunday: 8:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Lovely shops of new and reuseable items. Be prepared for higher pricetags on the clothing for example but lots of original pieces for the person who i...",
+          "author": "Joanne Sunde",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The architecture stole the show! The renovation by Tadao Ando is stunning,  that smooth concrete cylinder inside the historic rotunda creates such a c...",
+          "author": "pps from land of smiles",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "beautiful historical covered passage full of Parisian charm. Located opposite the National Library, this elegant gallery dates back to 1823 and feels ...",
+          "author": "Mica Pictor",
+          "time": "2 months ago"
+        }
+      ],
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Les Deux Magots",
+      "cat": "French",
+      "lat": 48.854051999999996,
+      "lng": 2.3331062,
+      "buzz": 71,
+      "area": "6 Pl. Saint-Germain des Prés",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 11.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Opened in 1885, this iconic brasserie serves traditional French fare in an airy,",
+      "summary": "Opened in 1885, this iconic brasserie serves traditional French fare in an airy, charming space.",
+      "websiteUri": "https://lesdeuxmagots.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=18029711228931295926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 48 55 25",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 1:00 AM",
+        "Tuesday: 7:30 AM – 1:00 AM",
+        "Wednesday: 7:30 AM – 1:00 AM",
+        "Thursday: 7:30 AM – 1:00 AM",
+        "Friday: 7:30 AM – 1:00 AM",
+        "Saturday: 7:30 AM – 1:00 AM",
+        "Sunday: 7:30 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Enjoyed a lovely dinner here on our first night in Paris. We made the reservation the day prior. We chose Les Deux Magots for its historical significa...",
+          "author": "Sarah Childress",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant is great. The welcome was really lovely, and the waiters were very helpful and attentive. The place itself is cozy, and the overall atm...",
+          "author": "Saleem El Deek",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best place in Paris for a good meal, enjoying the sun and people watching! Even of you have to queue don’t hesitate, during a sunny day nothing beats ...",
+          "author": "Riri",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "La Jacobine",
+      "cat": "French",
+      "lat": 48.853381899999995,
+      "lng": 2.3389252,
+      "buzz": 70,
+      "area": "59-61 Rue Saint-André des Arts",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "4.6",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional French dishes like onion soup & coq au vin in a snug setting in a hi",
+      "summary": "Traditional French dishes like onion soup & coq au vin in a snug setting in a historic passageway.",
+      "websiteUri": "https://lajacobine.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=2832206728249268059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 46 34 15 95",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 – 4:30 PM, 7:00 – 10:30 PM",
+        "Wednesday: 12:00 – 4:30 PM, 7:00 – 10:30 PM",
+        "Thursday: 12:00 – 4:30 PM, 7:00 – 10:30 PM",
+        "Friday: 12:00 – 4:30 PM, 7:00 – 10:30 PM",
+        "Saturday: 12:00 – 4:30 PM, 7:00 – 10:30 PM",
+        "Sunday: 12:00 – 4:30 PM, 7:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wonderful lunch in Paris. Everything we had were tasty. The hot chocolate was rich and thick. The staff was very friendly and accommodating. Portions ...",
+          "author": "Kerry B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "THE BEST food in Paris!! -- We've been here 4 days and been to several places. Without question, La Jacobine was the the best. Not a single complaint ...",
+          "author": "Joel Schmidt",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our dinner here was hands down our favorite during our Paris trip. The ravioles du Royans in that truffle cheese sauce!! I will literally be dreaming ...",
+          "author": "Arlene",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café de Flore",
+      "cat": "Cafe",
+      "lat": 48.8541588,
+      "lng": 2.3326046,
+      "buzz": 69,
+      "area": "172 Bd Saint-Germain",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "3.9",
+      "reviews": "13.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 13.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running coffeehouse & celebrity haunt serving familiar French fare in a cha",
+      "summary": "Long-running coffeehouse & celebrity haunt serving familiar French fare in a charming corner locale.",
+      "websiteUri": "https://cafedeflore.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1782201546845549567&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 48 55 26",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 2:00 AM",
+        "Tuesday: 7:30 AM – 2:00 AM",
+        "Wednesday: 7:30 AM – 2:00 AM",
+        "Thursday: 7:30 AM – 2:00 AM",
+        "Friday: 7:30 AM – 2:00 AM",
+        "Saturday: 7:30 AM – 2:00 AM",
+        "Sunday: 7:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We really liked the atmosphere of the cafe in the morning as it was quiet and pleasant. The chocolate with cream was as good as anyone promotes on soc...",
+          "author": "Victor",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most beautiful cafés I’ve ever been to. I went to Café de Flore a couple of times, both in the evening and at midday. Each time, I really e...",
+          "author": "Lara",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was really looking forward to dining here as I had read it was one of Ina Garten's favorites. All in all it was fine. Onion soup seemed a bit watery, ...",
+          "author": "Mike Kass",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Chez Janou",
+      "cat": "French",
+      "lat": 48.8567159,
+      "lng": 2.3671983,
+      "buzz": 68,
+      "area": "2 Rue Roger Verlomme",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.3",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Mellow option serving Provençal-style dishes in a convivial setting, plus an ext",
+      "summary": "Mellow option serving Provençal-style dishes in a convivial setting, plus an extensive pastis list.",
+      "websiteUri": "http://www.chezjanou.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2909814959004247245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 72 28 41",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 2:00 AM",
+        "Tuesday: 8:30 AM – 2:00 AM",
+        "Wednesday: 8:30 AM – 2:00 AM",
+        "Thursday: 8:30 AM – 2:00 AM",
+        "Friday: 8:30 AM – 2:00 AM",
+        "Saturday: 8:30 AM – 2:00 AM",
+        "Sunday: 8:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I see the hype!\n\nGreat food, great service, amazing vibe. I love how gorgeous the restaurant looks. The service is quick and so incredibly friendly.\n\n...",
+          "author": "Artem Bakatov",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chez janou 100% lives up to its hype, best meal we had in Paris. Not crazy expensive and even though it's packed the service is good and they didn't r...",
+          "author": "Hannah L",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here after getting great reviews from online and friends.  Intimate yet energetic vibe and very cute French decor. Casual dining setting, but ...",
+          "author": "Frank Lam",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "regional;french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Paris",
+      "cat": "Cafe",
+      "lat": 48.878247599999995,
+      "lng": 2.3696032,
+      "buzz": 67,
+      "area": "9-11 Pl. du Colonel Fabien",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 9.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy hostel offering stylish rooms & streamlined dorms, plus a rooftop terrace",
+      "summary": "Trendy hostel offering stylish rooms & streamlined dorms, plus a rooftop terrace & a vibrant eatery.",
+      "websiteUri": "https://staygenerator.com/hostels/paris?lang=fr-FR",
+      "googleMapsUri": "https://maps.google.com/?cid=1295287798572481903&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 70 98 84 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The Generator Paris Hostel was very good! The room was spacious with a private bathroom and 2 showers in the 8 girls room. The check in process was ea...",
+          "author": "Mariana VanAgtmael",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing stay at Generator Hotel Paris, and a huge part of that was thanks to Hikmet. From the moment I arrived, Hikmet went above and beyond ...",
+          "author": "Arda Atılgan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a great experience at this accommodation and would definitely recommend it. The rooms and beds are very clean and well maintained.\n\nA special me...",
+          "author": "Roshan Kapilasena",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Berthillon",
+      "cat": "Restaurant",
+      "lat": 48.851723199999995,
+      "lng": 2.3567354,
+      "buzz": 66,
+      "area": "31 Rue Saint-Louis en l'Île",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Iconic tea room serving ice creams, sorbets & pastries amid quaint, wood-paneled",
+      "summary": "Iconic tea room serving ice creams, sorbets & pastries amid quaint, wood-paneled surroundings.",
+      "websiteUri": "http://www.berthillon.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=3697878718076448074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 54 31 61",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Famous for using only natural ingredients to create a wide variety of rich ice creams and refreshing sorbets that are full of intense flavor. The stra...",
+          "author": "Rae Zyon",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "There's a reason this place is so popular! Their flavors are so rich and unique and well worth the visit. It was so good, we went multiple times. Our ...",
+          "author": "Elizabeth Glessner",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best pistachio ice cream I’ve ever had with fresh pistachios mixed in. I loved the sundae with the chocolate sauce, whipped cream, and praline. My fia...",
+          "author": "Daniel Silver",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "ice_cream",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Maison d'Isabelle",
+      "cat": "Bakery",
+      "lat": 48.8498436,
+      "lng": 2.3482751,
+      "buzz": 66,
+      "area": "47ter Bd Saint-Germain",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13943011342094876664&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:00 AM – 8:00 PM",
+        "Wednesday: 6:00 AM – 8:00 PM",
+        "Thursday: 6:00 AM – 8:00 PM",
+        "Friday: 6:00 AM – 8:00 PM",
+        "Saturday: 6:00 AM – 8:00 PM",
+        "Sunday: 6:00 AM – 3:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The smell of butter from this small shop fills the air, enticing you with the smell and sights of an array of beautiful breads, pasties, luxurious des...",
+          "author": "Denise A.",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definitely worth the hype. Don’t be scared by the line as it moves really fast and they actually have a smaller line to the left of the big line that ...",
+          "author": "I Know Places",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I loved my pastries here! They ran out of the big butter croissants during my turn but they offered me the small ones instead, but i think it tasted g...",
+          "author": "Pei Rong",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Relais de l'Entrecôte",
+      "cat": "French",
+      "lat": 48.854620999999995,
+      "lng": 2.3328647,
+      "buzz": 66,
+      "area": "20 Rue Saint-Benoît",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "4.2",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 8.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.relaisentrecote.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15961505073561605271&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 49 16 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 2:30 PM, 6:30 – 11:00 PM",
+        "Tuesday: 12:00 – 2:30 PM, 6:30 – 11:00 PM",
+        "Wednesday: 12:00 – 2:30 PM, 6:30 – 11:00 PM",
+        "Thursday: 12:00 – 2:30 PM, 6:30 – 11:00 PM",
+        "Friday: 12:00 – 2:30 PM, 6:30 – 11:00 PM",
+        "Saturday: 12:00 – 3:00 PM, 6:30 – 11:00 PM",
+        "Sunday: 12:00 – 3:00 PM, 6:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Le Relais de l’Entrecôte is an absolute 5 star experience. From the moment we arrived the staff were genuinely friendly, welcoming, and impressively e...",
+          "author": "Ali Selman Burak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "the famous steak frites! my friends and i went on a wednesday, around 830 and were seated about an hour later. the wait in line was fine, but we were ...",
+          "author": "Lizzie McCauley",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re willing to wait in line, it’s absolutely worth going. If you’re in Paris, you really should come here at least once.\n\nThe standard menu incl...",
+          "author": "Buse Dastan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "UGC Cine Cite les Halles",
+      "cat": "Korean",
+      "lat": 48.8627791,
+      "lng": 2.3428139,
+      "buzz": 65,
+      "area": "7 place de la rotonde",
+      "price": "€",
+      "rating": "3.9",
+      "reviews": "10.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 10.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.ugc.fr/cinema.html?id=10",
+      "googleMapsUri": "https://maps.google.com/?cid=16105863628885510708&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 826 88 07 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The cine room we watched in was so nice, semi circular and unique. They had many snack options and the staff were nice. Definitely recommended for a n...",
+          "author": "Mike Aoun",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Big cinema, good screens, good seats.\nAnyone can sit anywhere in the cinema room (we don't book/choose the seat numbers when we bought the tickets).\nS...",
+          "author": "Marta D",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "So confusing. Arrive an hour before your film to make sure you take the right metro sortie - I actually recommend going out at 14 rue st denis and wal...",
+          "author": "Ella Altman",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Petit Bouillon Pharamond",
+      "cat": "French",
+      "lat": 48.8630418,
+      "lng": 2.3485454999999997,
+      "buzz": 64,
+      "area": "24 Rue de la Grande Truanderie",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 8.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional French cuisine served in an old-world dining room with flowery walls",
+      "summary": "Traditional French cuisine served in an old-world dining room with flowery walls & etched mirrors.",
+      "websiteUri": "http://www.petitbouillonpharamond.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7007874078264309140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 12:00 AM",
+        "Tuesday: 11:45 AM – 12:00 AM",
+        "Wednesday: 11:45 AM – 12:00 AM",
+        "Thursday: 11:45 AM – 12:00 AM",
+        "Friday: 11:45 AM – 12:00 AM",
+        "Saturday: 11:45 AM – 12:00 AM",
+        "Sunday: 11:45 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stunning. Despite the Bouillon value pricing the meal was superb. The Camembert with honey, just awesome. The Butchers Cut, whilst not expected to be ...",
+          "author": "Glyn Carre",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good experience. I arrived early to avoid crowds. By the time I finished my 2 course lunch, the place had totally filled up.\nHaving lived in Fran...",
+          "author": "D. at HostingAsia",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The experience was overall pleasant. The steak frites were good, and the sausage was also tasty, the sauce and potato purée were particularly nice. Th...",
+          "author": "Rebecca Tannous",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "limited",
+      "outdoor_seating": "pedestrian_zone",
+      "smoking": "outside",
+      "reservation": "no",
+      "phone": "+33 1 40 28 45 18",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "BO&MIE Louvre-Rivoli",
+      "cat": "Cafe",
+      "lat": 48.8607103,
+      "lng": 2.3409906,
+      "buzz": 63,
+      "area": "91 Rue de Rivoli",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.2",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end, handcrafted breads & pastries offered in a bright bake shop with a mez",
+      "summary": "High-end, handcrafted breads & pastries offered in a bright bake shop with a mezzanine.",
+      "websiteUri": "https://www.boetmie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11855237556483498226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 33 49 84",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 8:00 PM",
+        "Tuesday: 7:30 AM – 8:00 PM",
+        "Wednesday: 7:30 AM – 8:00 PM",
+        "Thursday: 7:30 AM – 8:00 PM",
+        "Friday: 7:30 AM – 8:00 PM",
+        "Saturday: 7:30 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The place has a great vibe and a wide selection of desserts and sweet treats. I ordered a butter croissant and a pistachio latte, and both were really...",
+          "author": "Pink_Muffin",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Incredible food, amazing coffee, very reasonably priced, and all served to you in a comfortable and welcoming setting filled with natural light. Came ...",
+          "author": "Jennifer van Bruinessen",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ordered mini croissant, mini pain au chocolat, and that mozzarella tomato pastry. All were absolutely perfect! The croissant and the pain au chocola...",
+          "author": "Selin Bozdemir",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cedric Grolet Opéra",
+      "cat": "Bakery",
+      "lat": 48.867852199999994,
+      "lng": 2.3332981999999998,
+      "buzz": 60,
+      "area": "35 Av. de l'Opéra",
+      "price": "€",
+      "rating": "3.4",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 8.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-concept cakes & pastries crafted in a chic, acclaimed bakery launched by Ce",
+      "summary": "High-concept cakes & pastries crafted in a chic, acclaimed bakery launched by Cedric Grolet.",
+      "websiteUri": "https://cedric-grolet.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17037326640025769829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 9:00 AM – 6:00 PM",
+        "Thursday: 9:00 AM – 6:00 PM",
+        "Friday: 9:00 AM – 6:00 PM",
+        "Saturday: 9:00 AM – 6:00 PM",
+        "Sunday: 9:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Instagram famous pastries at a premium price. It’s what you would expect, steeper prices than your neighborhood boulangerie but elite pastry chef qual...",
+          "author": "Vivian Lau",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cédric Grolet Opéra is one of those Paris addresses that feels both wildly popular and quietly serious about craft a rare balance.\n\nYes, it’s a specta...",
+          "author": "George Lagoudakis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here for the tea time experience and on another day to collect a vanilla bean and chocolate flower. We also went to the tea time experience in Lo...",
+          "author": "Marc",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameEn": "Cedric Grolet Cafe",
+      "currency": "EUR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Caveau de la Huchette",
+      "cat": "Bar",
+      "lat": 48.8527634,
+      "lng": 2.3462818,
+      "buzz": 59,
+      "area": "5 Rue de la Huchette",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Famed, compact basement jazz club with a midcentury vibe, with drinks & regular ",
+      "summary": "Famed, compact basement jazz club with a midcentury vibe, with drinks & regular live music sessions.",
+      "websiteUri": "http://www.caveaudelahuchette.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=6399405877439815158&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 26 65 05",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 PM – 2:00 AM",
+        "Tuesday: 9:00 PM – 2:00 AM",
+        "Wednesday: 9:00 PM – 2:00 AM",
+        "Thursday: 9:00 PM – 2:00 AM",
+        "Friday: 9:00 PM – 4:00 AM",
+        "Saturday: 9:00 PM – 4:00 AM",
+        "Sunday: 9:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The vibe after midnight was amazing!!\nStood outside in line for an hour. Totally worth it.\nIt was a bit slow to start but the live music gets on you a...",
+          "author": "Ahsan Khan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A great club, although the line was very very long. They were amazing with my accessibility needs (crutches, they helped us through the line and made ...",
+          "author": "Daisy Brewer",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you’re looking for a place to enjoy a drink after dinner, this venue is a great choice. It’s perfect for couples or friends who appreciate live jaz...",
+          "author": "Suzy",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Merci",
+      "cat": "Cafe",
+      "lat": 48.860721399999996,
+      "lng": 2.3668318999999998,
+      "buzz": 58,
+      "area": "111 Bd Beaumarchais",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Fashion items & design objects in a trendy 3-story boutique, with large spaces &",
+      "summary": "Fashion items & design objects in a trendy 3-story boutique, with large spaces & a glass roof.",
+      "websiteUri": "https://merci-merci.com/collections/toutes-les-nouveautes/?utm_source=GMB&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=2892717646480357157&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 77 00 33",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 7:30 PM",
+        "Tuesday: 10:30 AM – 7:30 PM",
+        "Wednesday: 10:30 AM – 7:30 PM",
+        "Thursday: 10:30 AM – 8:00 PM",
+        "Friday: 10:30 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A multi-storey, beautifully styled, and full of curated fashion, homeware, and random little design pieces you didn’t know you needed. It’s the kind o...",
+          "author": "pps from land of smiles",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Huge, diverse, trendy shop with lovely seasonal decorations that include a car in its courtyard. The store has two floors of gifts, clothes, shoes, ho...",
+          "author": "Josh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited to buy eco-bags. I bought two large eco-bags and three pouches, and I loved them. 😍 I used the large eco-bag as a shopping basket throughou...",
+          "author": "MJ Kim",
+          "time": "a month ago"
+        }
+      ],
+      "delivery": true,
+      "cuisine": "seasonal",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Starbucks",
+      "cat": "Brunch",
+      "lat": 48.8709,
+      "lng": 2.33378,
+      "buzz": 58,
+      "area": "3 Bd des Capucines",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.9",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 5.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15158410512185120301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 68 11 20",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 11:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Starbucks on Boulevard des Capucines is one of the prettiest Starbucks stores in Paris. It’s located inside a converted 17th-century courtyard, and th...",
+          "author": "Aaron",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Another ever so tlstarbucks ...starbucks! Menu currently set to all your fall favorites as it is October!\nThe drinks are nice and hot or cold if prefe...",
+          "author": "T Ecks",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Date 13/10/2025: This SB outlet is most beautiful Starbucks around the globe. 5 stars decoration. But the cafe Latte lacks the aromatic taste and Bari...",
+          "author": "ooi wh",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "wheelchair": "yes",
+      "outdoor_seating": "sidewalk",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Arab World Institute",
+      "cat": "Restaurant",
+      "lat": 48.848925699999995,
+      "lng": 2.3572313,
+      "buzz": 56,
+      "area": "1 Rue des Fossés Saint-Bernard",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Striking, 10-story building with latticed windows, housing Islamic cultural exhi",
+      "summary": "Striking, 10-story building with latticed windows, housing Islamic cultural exhibitions, plus cafe.",
+      "websiteUri": "http://www.imarabe.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=13750991344241872500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 51 38 38",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I recently visited the Arab World Institute with great interest in its cultural and historical offerings. While the exhibitions were insightful, I fou...",
+          "author": "Nawfal Siadi",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful building inside, and definitely one of the better (free) views across the Notre Dame, best towards sunset, maybe pair with the restaurant. T...",
+          "author": "1000Steps Photography",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went to the Gaza exhibition on a whim. The first room has interesting archeological finds from Egyptian, Greek, Roman, Christian and Muslim culture...",
+          "author": "ilja Grauls",
+          "time": "5 months ago"
+        }
+      ],
+      "cuisine": "arab",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Maxime Frédéric chez Louis Vuitton",
+      "cat": "Cafe",
+      "lat": 48.8584664,
+      "lng": 2.3432307999999997,
+      "buzz": 54,
+      "area": "2 Rue du Pont Neuf",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxury brand known for signature monogrammed handbags, luggage & more.",
+      "summary": "Luxury brand known for signature monogrammed handbags, luggage & more.",
+      "websiteUri": "https://fr.louisvuitton.com/fra-fr/magasin/france/louis-vuitton-cafe-maxime-frederic",
+      "googleMapsUri": "https://maps.google.com/?cid=18337378611809553557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 6 47 73 16 47",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 7:00 PM",
+        "Tuesday: 11:00 AM – 7:00 PM",
+        "Wednesday: 11:00 AM – 7:00 PM",
+        "Thursday: 11:00 AM – 7:00 PM",
+        "Friday: 11:00 AM – 7:00 PM",
+        "Saturday: 11:00 AM – 7:00 PM",
+        "Sunday: 11:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an exceptional experience at Maxime Frédéric at Louis Vuitton in Paris. The setting is absolutely stunning, elegant, refined, and perfectly in l...",
+          "author": "MOUSSABIH Doae",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The line was too long, so I couldn’t wait for my turn.\nI ended up buying some ready-made chocolate boxes.\n\nThe marshmallow chocolate — the milk chocol...",
+          "author": "Khulood",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Louis Vuitton Café in Paris offers a truly refined luxury experience in a stylish yet relaxed setting. The lobster ravioli was perfectly executed,...",
+          "author": "R. S.",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Loulou",
+      "cat": "Italian",
+      "lat": 48.8628946,
+      "lng": 2.333481,
+      "buzz": 54,
+      "area": "107 Rue de Rivoli",
+      "price": "€",
+      "rating": "4",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant restaurant within the Musée des Arts Décoratifs serving Italian & French",
+      "summary": "Elegant restaurant within the Musée des Arts Décoratifs serving Italian & French cuisine.",
+      "websiteUri": "http://loulou-paris.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3546945626225410611&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 60 41 96",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+        "Tuesday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+        "Wednesday: 12:00 – 3:00 PM, 7:00 – 11:00 PM",
+        "Thursday: 12:00 – 3:00 PM, 7:00 – 11:30 PM",
+        "Friday: 12:00 – 3:00 PM, 7:00 – 11:30 PM",
+        "Saturday: 12:00 – 3:30 PM, 7:00 – 11:30 PM",
+        "Sunday: 12:00 – 3:30 PM, 7:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I get the hype. Stunning location. Food is absolutely delicious, the vodka pasta is a must get. The perfect al dente bite and the tomato sauce is both...",
+          "author": "Bonnie Cheung",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Dinner at Loulou Paris was absolutely amazing. The atmosphere was chic and full of Parisian charm, and the service was attentive, warm, and profession...",
+          "author": "Aleksandra Dacko",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "LouLou Paris enjoys an exceptional location with a beautiful, direct view of the Eiffel Tower — the setting is truly impressive. However, the food and...",
+          "author": "Tunescu Ionut",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "italian",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Terra Nera",
+      "cat": "Italian",
+      "lat": 48.845401599999995,
+      "lng": 2.3442824,
+      "buzz": 53,
+      "area": "18 Rue des Fossés Saint-Jacques",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.2",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://terranera.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=4690526668540782970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 54 83 09",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Tuesday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Wednesday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Thursday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Friday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Saturday: 12:00 – 2:00 PM, 7:00 – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dining at Terra Nera truly feels like an Emily in Paris experience. The atmosphere is effortlessly chic and romantic, with a warm Italian charm that m...",
+          "author": "Aura Luca",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I first heard about this restaurant thanks to the show Emily in Paris, so of course I couldn’t miss the chance to try it. I was half-expecting a touri...",
+          "author": "Francesca M",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a big fan of Emily in Paris, I was really excited to eat at one of the filming spots.\nThe pasta and bread were great, and especially Luis was reall...",
+          "author": "小鹿",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "cuisine": "italian",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "reservation": "recommended",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Baguette du Relais",
+      "cat": "Restaurant",
+      "lat": 48.857567499999995,
+      "lng": 2.3544852,
+      "buzz": 52,
+      "area": "10 Rue des Archives",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.labaguette.relaisdevenise.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1095318649036982905&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 09 72 11",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had an amazing experience at La Baguette du Relais today. I ordered the classic steak XL with fries, and honestly it was exceptional. The steak was pe...",
+          "author": "Ahmad Alfilimbany",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Our first experience at this place was disappointing. They claimed to be open on January 1st, but when we arrived, there was already a crowd waiting. ...",
+          "author": "Ziad Dakroub",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We really enjoyed it. It's not the best food of my life but I think It's worth it. We were there on a Saturday afternoon, there was a line but it mied...",
+          "author": "Orly Heiblum",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french;sandwich",
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Carrefour Market",
+      "cat": "Bakery",
+      "lat": 48.85351,
+      "lng": 2.3371,
+      "buzz": 51,
+      "area": "79 Rue de Seine",
+      "price": "€",
+      "rating": "4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.carrefour.fr/magasin/market-paris-seine",
+      "googleMapsUri": "https://maps.google.com/?cid=2154276733802671779&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 25 65 03",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 1:00 PM, 1:15 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It’s a very nice and convenient grocery shop. Located in the heart of the city and it’s very well stocked with all that you would need on your trip to...",
+          "author": "Ruben Thomas",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was conveniently located like 7 minutes from our hotel. The store has a variety of products from raw meat to freshly baked baguettes. Everything we...",
+          "author": "Elena Heidt",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good supermarket with a wide variety of products.",
+          "author": "Andrea D'Orazio",
+          "time": "a month ago"
+        }
+      ],
+      "delivery": true,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Pâtisserie du Meurice par Cedric Grolet",
+      "cat": "Bakery",
+      "lat": 48.86566,
+      "lng": 2.3278399999999997,
+      "buzz": 51,
+      "area": "6 Rue de Castiglione",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "3.7",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dorchestercollection.com/paris/le-meurice/dining/la-patisserie-du-meurice-par-cedric-grolet?utm_source=google&utm_medium=lmp_local_profile&utm_campaign=cedric_grolet&utm_content=paris_dining",
+      "googleMapsUri": "https://maps.google.com/?cid=9985657198189949825&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 44 58 69 19",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 12:00 – 6:00 PM",
+        "Thursday: 12:00 – 6:00 PM",
+        "Friday: 12:00 – 6:00 PM",
+        "Saturday: 12:00 – 6:00 PM",
+        "Sunday: 12:00 – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cédric Grolet at Le Meurice feels like pastry in its most refined, grown-up form less about the buzz, more about quiet authority. Everything is elevat...",
+          "author": "George Lagoudakis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the finest pâtisserie experiences I’ve ever had\nCédric Grolet Le Meurice is, without exaggeration, one of the best pâtisseries I have ever trie...",
+          "author": "Tommaso GRIMALDI",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We'd previously placed our order using the click and collect option, specifying a time slot. We picked up our items in just five minutes without waiti...",
+          "author": "Mehmet Altan",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 4
+    }
+  ]
+}

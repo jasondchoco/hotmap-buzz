@@ -1,0 +1,80 @@
+name: Weekly Data Update
+
+on:
+  schedule:
+    # 매주 월요일 21:00 UTC (한국시간 화요일 06:00)
+    - cron: '0 21 * * 0'
+  workflow_dispatch: # 수동 실행 가능
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Collect data (Google Places)
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: |
+          echo "GOOGLE_PLACES_API_KEY=$GOOGLE_PLACES_API_KEY" > .env.local
+          npx tsx scripts/collect.ts --force --lang=ko
+          npx tsx scripts/collect.ts --force --lang=en
+
+      - name: Enrich with Overpass (OSM)
+        run: npx tsx scripts/enrich-overpass.ts
+        timeout-minutes: 30
+
+      - name: Enrich with Foursquare
+        env:
+          FSQ_SERVICE_KEY: ${{ secrets.FSQ_SERVICE_KEY }}
+        run: |
+          echo "FSQ_SERVICE_KEY=$FSQ_SERVICE_KEY" >> .env.local
+          npx tsx scripts/enrich-foursquare.ts
+        continue-on-error: true # FSQ 크레딧 소진 시 실패해도 계속
+
+      - name: Fix names
+        run: npx tsx scripts/fix-names.ts
+
+      - name: Fix prices
+        run: npx tsx scripts/fix-prices.ts
+
+      - name: Recalculate Buzz Scores
+        run: npx tsx scripts/recalculate-buzz.ts
+
+      - name: Regenerate AI Briefs
+        run: npx tsx scripts/regenerate-briefs.ts
+
+      - name: Check data integrity
+        run: |
+          echo "KO files: $(ls public/data/ko/*.json | wc -l)"
+          echo "EN files: $(ls public/data/en/*.json | wc -l)"
+          node --input-type=module -e "
+            import { readFileSync, readdirSync } from 'fs';
+            let errors = 0;
+            for (const lang of ['ko','en']) {
+              for (const f of readdirSync('public/data/'+lang).filter(f=>f.endsWith('.json'))) {
+                try { JSON.parse(readFileSync('public/data/'+lang+'/'+f,'utf8')); }
+                catch(e) { console.error('INVALID: '+lang+'/'+f); errors++; }
+              }
+            }
+            if(errors) { console.error(errors+' invalid files'); process.exit(1); }
+            console.log('All JSON files valid');
+          "
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "HotMap Bot"
+          git config user.email "hotmap-bot@users.noreply.github.com"
+          git add public/data/
+          git diff --staged --quiet && echo "No data changes" && exit 0
+          git commit -m "chore(data): weekly data update $(date +%Y-%m-%d)"
+          git push

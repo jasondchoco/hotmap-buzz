@@ -1,0 +1,1172 @@
+{
+  "id": "fukuoka",
+  "name": "Fukuoka",
+  "nameKo": "후쿠오카",
+  "lat": 33.5904,
+  "lng": 130.4017,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:14.789Z",
+  "brief": [
+    "<strong>요시즈카 우나기야</strong>이(가) 후쿠오카에서 Buzz 89으로 가장 뜨겁습니다. <strong>캐널시티 하카타</strong> (Buzz 88)과 <strong>이치란 본사 총본점</strong> (Buzz 85)이 뒤를 잇고 있습니다.",
+    "후쿠오카의 핫존: Hakata Ward, Chuo Ward 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "후쿠오카 인기 카테고리: <strong>일식</strong> (10곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "요시즈카 우나기야",
+      "cat": "일식",
+      "lat": 33.5926068,
+      "lng": 130.4089564,
+      "buzz": 89,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥7,000",
+      "rating": "4.4",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 8.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "밥과 국이 포함된 장어구이 정식을 제공하는 편안한 분위기의 오래된 레스토랑입니다.",
+      "summary": "밥과 국이 포함된 장어구이 정식을 제공하는 편안한 분위기의 오래된 레스토랑입니다.",
+      "websiteUri": "https://yoshizukaunagi.com/?utm_source=GBP&utm_medium=GBP&utm_term=GBP&utm_content=GBP&utm_campaign=GBP",
+      "googleMapsUri": "https://maps.google.com/?cid=18295488444069659604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-271-0700",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: 휴무일",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행 중 방문한 식당 중 1위였습니다. 가격이 비싸지만 그 값어치를 충분히 합니다. 인테리어, 청결도, 음식 전부 좋았어요. 아직도 기억에 남습니다.\n장어는 매우 촉촉하고 부드러워서 굉장히 맛있어요. 밥도 정말 맛있습니다. 밥만 먹어도 맛있어요.\n내부는 넓어서 대기없이...",
+          "author": "HYUNJAE YOU",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "기억 보존을 위한 리뷰작성\n\n오픈 시간 11시, 도착 시간 11시 35분\n\n번호표 80번대였고 내 앞에 20팀\n\n약 40분정도 대기한듯\n\n우나쥬 6조각 + 아사히생맥주 2잔\n\n장어 자체 소스도 맛있는데 따로 나오는 소스에 더 찍어도 맛있음\n\n그냥 맛있었음\n\n우나동보다 ...",
+          "author": "김명톨",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "전통을 믿고 들른 우나기전문점.\n\n대형으로 하다보니 엄청난 특색을 갖기는 힘들어보인다.\n이미 다른 곳 특히 한국에서의 실력자들이 많아져서 큰 차이를 모르겠다.\n\n가격만큼은 아주 비싸다. 2인분에 계란말이 하나로 10만원이 넘는다.\n\n여행이라 쓰겠지만 특별함을 기대하고 ...",
+          "author": "Woods Ryu",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "캐널시티 하카타",
+      "cat": "카페",
+      "lat": 33.5896305,
+      "lng": 130.41094780000003,
+      "buzz": 88,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "52.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 52.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 52.8K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "유명 브랜드와 전문 매장, 식당가가 입점한 대형 쇼핑몰로 분수 쇼가 펼쳐집니다.",
+      "summary": "유명 브랜드와 전문 매장, 식당가가 입점한 대형 쇼핑몰로 분수 쇼가 펼쳐집니다.",
+      "websiteUri": "https://canalcity.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16207815243977726417&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-282-2525",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이들 점프샵 방문으로가서 오래머물지는 않았지만 시간 마다 분수쇼도 있고 음식점과 쇼핑 할 만한 매장들이 많이 있습니다. 귀여운 것만 구경 해도 시간 가는 줄 모르겠는 곳이에요. 면세 창구는 따로 마련 되어 있구요. 아이들과 들르시게 된다면 두둑한 지갑을 가지고 가셔야...",
+          "author": "뽀야",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "캐널시티 방문해야죠.ᐟ\n\n낮에도 분수쇼가 열리는데 확실히 밤이 예뻐요오\n180m 길이의 운하가 있는 것으로 유명하고\n음악과 조명 연출이 분수쇼의 멋을 더하구요\n\n낮보다 확실히 밤에 분수쇼가 음향이랑 조명도 있어서 더 멋있어요오\n분수쇼 때문에 보러 올 정도는 아니지만\n저...",
+          "author": "JinYeong Eom",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "후쿠오카 가시기 전에 주목!\n\n후쿠오카 필수 코스인 캐널시티에서\n2026년 설날을 맞아\n1,000엔 할인 쿠폰 행사를 진행합니다.\n\n🗓️발행 기간: 26/2/13 (금)~26/2/22 (일)\n⏰발행 시간: 10:00 ~ 19:00\n📍발행 장소: 1층 인포메이션\n\n✅...",
+          "author": "taewon Park",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 본사 총본점",
+      "cat": "일식",
+      "lat": 33.5932405,
+      "lng": 130.4045974,
+      "buzz": 85,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 12.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.4K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kyushu/sohonten/",
+      "googleMapsUri": "https://maps.google.com/?cid=7524611293723795643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3733-2600",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "출국 전에 이치란라멘 한 그릇 먹고 가려고 일요일 새벽 5시에 갔어요.\n아침 6시에도 약간의 웨이팅이 있길래 놀랬네요 ㅎㅎ\n본점은 24시간 영업으로 이른 시간에도 오픈이라 좋았고, 캐리어도 맡겨주셔서 편하게 먹을 수 있었어요.\n여행 중에 다른 라멘 집에서도 라멘 한 그...",
+          "author": "우콩맘",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "주변에서 하도 이치란이치란 하길래 방문했다.\n평일 오전이었지만, 웨이팅은 30분정도. 모든 직원들이 굉장히 친절하다.\n이치란은 처음먹어보지만, 세부적인 맛을 디테일하게 조절할 수 있는것도 좋았고 전체적으로 그냥 맛있는 라멘이다.\n\n게다가 본점이기 때문에 웨이팅 30분정...",
+          "author": "Donghoé Heo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "본점이라서 우와 보다는 본점에서 볼수있는 20:00 쇼라던가 이런거?? 다른 지점이랑 크게 다르다 이런건 없고 후쿠오카 갔으니까? 이정도 다른 라멘집도 많음\n\n1. 진하게\n2. 맵기 6\n3. 차슈 계란추가\n4. 생맥 필수",
+          "author": "엄상무 먹방킹 채널",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "신신라멘 텐진본점",
+      "cat": "일식",
+      "lat": 33.5927497,
+      "lng": 130.39684459999998,
+      "buzz": 84,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hakata-shinshin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7588674618156966490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-732-4006",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 3:00",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: 휴무일",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 3:00",
+        "토요일: AM 11:00 ~ AM 3:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "느끼한 고기육수가 아닌 담백하고 깔끔한 맛이나서 누구나 먹기 좋은 맛입니다. 이치란보다 여기가 더 맛있어요!👍\n낮에 간다면 오픈 30분전에가는 걸 추천해요.\n맛있는 안주도 있어서 저녁에 술한잔 해도 좋을것 같아요",
+          "author": "김민철 (상도)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "✔️2024년 10월 중순 방문\n후쿠오카 가자마자 방문했던 곳!\n후쿠오카 돈코츠라멘 맛이 제대로였음🤍\n국물에서 느껴지는 진한 맛 크~~\n만두는 쏘쏘했는데 맥주가 미쳤더라고요?\n재방문하고 싶지만 웨이팅은 아찔하네요",
+          "author": "씬",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "숙소가 가까워서 아침일찍 가서 오픈런으로 줄서있다 오픈시간에 바로 먹었어요.\n음식은 아주 빠르게 나왔고\n토핑 모두넣은 라멘에 마늘 작은 티스푼 하나 넣어서 먹음 느끼함 없고 훨씬 풍미가 살아나요.\n국물이 진하고 면이 얇아서 맛있어요\n15분만에 먹고 나가시는 분들도 있었...",
+          "author": "Y.S P.",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "하카타 잇소우 본점",
+      "cat": "일식",
+      "lat": 33.586377999999996,
+      "lng": 130.4250999,
+      "buzz": 75,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 6.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "걸쭉한 돼지고기 육수와 소면으로 유명한 하카타식 면 요리와 교자 군만두를 맛볼 수 있는 레스토랑입니다.",
+      "summary": "걸쭉한 돼지고기 육수와 소면으로 유명한 하카타식 면 요리와 교자 군만두를 맛볼 수 있는 레스토랑입니다.",
+      "websiteUri": "https://tabelog.com/fukuoka/A4001/A400101/40032701/",
+      "googleMapsUri": "https://maps.google.com/?cid=14997510692567609889&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-472-7739",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "* 병맥주 (600엔)\n* 스페셜 라멘 토핑 올 (1,350엔)\n\n이 근처 돈코츠 향으로 뒤덮은 곳\n엄청난 돼지뼈 우리는 냄새가 장난 아닌데\n웨이팅도 상당합니다\n최강록 셰프님 맛집이라 하고\n숙소랑 가까워 방문했는데\n엄청난 인기가 이해 가는 업장입니다\n\n한번 방문하시는 ...",
+          "author": "김완호",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "느끼해서 평소 돈코츠라멘 잘안먹는 사람에게도 하카타 다시가도 한번쯤 다시 들려볼만한 라멘집.\n돈코츠 라멘이 느끼하고 무겁고 속이 더부룩한 느낌이 강해서 별로 안좋아하는데 이정도 맛과 깔끌함이면 다시가서 먹고 싶어요. 돼지기름을 걷어낸건지는 잘모르겠지만 돼지의 맛은 품고...",
+          "author": "남광식",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "후쿠오카에서의 마지막 밤! 그래도 귀국 전, 라멘은 먹어봐야 할 것 같아서 방문한  「博多一双本店」 ✨\n\n애매한 시간대에 방문해서 다행히 웨이팅 없이 입장!\n주문은 자판기에서 식권을 구매하는 방식으로 현금 필수 지참해야합니다!\n\n저는 계란과 김이 추가된 라멘을 주문하였...",
+          "author": "Kiyo Kim",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "파르코 후쿠오카",
+      "cat": "카페",
+      "lat": 33.5907445,
+      "lng": 130.39866519999998,
+      "buzz": 74,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 7.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://fukuoka.parco.jp/?utm_source=mybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=5083421680458460640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-235-7000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:30",
+        "화요일: AM 10:00 ~ PM 8:30",
+        "수요일: AM 10:00 ~ PM 8:30",
+        "목요일: AM 10:00 ~ PM 8:30",
+        "금요일: AM 10:00 ~ PM 8:30",
+        "토요일: AM 10:00 ~ PM 8:30",
+        "일요일: AM 10:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "본관과 신관이 있을 정도로 규모가 크고\n다양한 캐릭터들이 다 모여있다고 볼 수 있어요\n\n지하 1층에는 디즈니에 나오는 캐릭터 쇼핑몰부터\n7층에는 애니메이션 '원피스' 굿즈샵도 있구요오\n6층에는 만화 관련 잡화나 책 등 판매하는 서점이 있고\n요렇게 층마다 볼거리가 가득ᆢ...",
+          "author": "JinYeong Eom",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "파르코백화점은 텐진역과 연결되어있는 쇼핑몰 로 B1 Can☆Do 천엔샵부터 1,2층빔즈, 4층 프릭스스토어, 7층 Top of the hill 빈티지샵, 짱구, 원피스 등 다양한 물품들이 판매 되고 있습니다. 볼거리가 많으니 2~3시간정도 예상하시면 될것 같습니다. 텐...",
+          "author": "Teacher Kim",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "지하철과 연결되어 있고 층마다 다양한 제품을 판매합니다. 특히 애니관련 장남감이나 팬시가 많아서 좋았습니다.",
+          "author": "불타는구루마",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "멘야 카네토라 텐진 본점",
+      "cat": "일식",
+      "lat": 33.5872002,
+      "lng": 130.40120299999998,
+      "buzz": 71,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "쓰케멘 스타일의 국물과 굵은 면에 토핑을 얹은 든든한 국수로 유명한 인기 라면 바입니다.",
+      "summary": "쓰케멘 스타일의 국물과 굵은 면에 토핑을 얹은 든든한 국수로 유명한 인기 라면 바입니다.",
+      "websiteUri": "https://www.kanetora.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=1615588943183878116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-726-6700",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 9:45 ~ PM 10:00",
+        "일요일: AM 9:45 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "츠게멘으로 현지인에게도 유명한 집이라 일본분들도 많습니다. 라멘집이라 웨이팅은 길지 않고, 회전율이 좋아서 사람이 빨리 빠집니다.\n한국인 입맛에는 조금 짜지만 마늘 넣어 먹으면 먹을만 합니다.\n면의 식감과 소스의 꾸덕함이 맛있습니다.\n아침에 병맥주와 같이 먹으니 좋았습...",
+          "author": "C Kim",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "하카타 데이토스에서 카네토라 처음 먹고 츠케멘의 세계에 눈을 떴습니다. 텐진 쪽에 볼일이 있어서 이번에는 텐진 카네토라를 방문했습니다. 구글에 9:45 오픈이라고 나와있는데 오픈 시간에 가니까 제 앞에 10명입니다... 근데 매장 안에도 이미 손님들이 가득 차서 줄을 ...",
+          "author": "Wooyeong Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 오픈시간 30분 전에 갔음에도 이미 줄서있는 사람이 있을 정도로 인기만점이었습니다. 오픈도 게시한 시간보다 10분 정도 일찍 들여보내줘서 좋았습니다! 보통맛으로 시켰지만 앞에 고춧가루로 매운맛을 조절할 수 있어서 보통맛 추천드립니다! 면은 차갑고 쫄깃쫄깃하여 무척...",
+          "author": "제르냥",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "우오덴",
+      "cat": "일식",
+      "lat": 33.5917452,
+      "lng": 130.4050992,
+      "buzz": 70,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.3",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 분위기의 여유로운 레스토랑으로 신선한 회와 해산물 요리를 맛볼 수 있습니다.",
+      "summary": "세련된 분위기의 여유로운 레스토랑으로 신선한 회와 해산물 요리를 맛볼 수 있습니다.",
+      "websiteUri": "http://uoden092.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5329648831249614543&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-292-7444",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매장도 넓고 평일 아침 9시반에 갔는데 웨이팅도 없었어요! 일본 가정식 드시고 싶은 분들 추천입니다. 고등어구이도 맛있고 명란덮밥도 맛있고 오차츠케도 맛있는데 전 오차츠게 해먹는게 제일 맛있었어요!\n\n밥 위에 양념된 회랑 명란 올라간건데 저 양념된 회가 뜨거운 돌솥에 ...",
+          "author": "조윤서",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "작년 12월에 10시반정도에 방문했는데 웨이팅은 30분정도 했습니다.\n\n한국분들은 거의 없었고 대부분 현지 일본분들이었습니다.\n\n명란계란덮밥은 개인적으로는 조금 짜고 가격대비 저랑은 좀 안맞았네요 ㅠㅠ. 맥주는 진짜 맛있었고 가게도 이쁘고 엄청 쾌적했습니다 :)",
+          "author": "Sungwoo",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "📆 2024-11-19\n\n🏠 博多シーフード うお田\n(하카타 씨 푸드 우오덴)\n🗺️ 福岡県 福岡市 博多区\n🍽️ アサヒ スーパードライ\n(아사히 슈퍼드라이 생맥주)\n& 明太いくら玉子焼丼\n(명란젓 연어알 계란말이 덮밥)\n& 極上生本鮪雲丹いくら丼\n(극상 생 참다랑어 성게...",
+          "author": "더러운캔디",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "원조 하카타 멘타이쥬",
+      "cat": "일식",
+      "lat": 33.591250699999996,
+      "lng": 130.404067,
+      "buzz": 70,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "3.9",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 6.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "명란젓 대구알 요리와 라멘을 맛볼 수 있는 세련되고 스타일리시한 전문 레스토랑입니다.",
+      "summary": "명란젓 대구알 요리와 라멘을 맛볼 수 있는 세련되고 스타일리시한 전문 레스토랑입니다.",
+      "websiteUri": "http://www.mentaiju.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16000112296655436028&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-725-7220",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:30",
+        "화요일: AM 7:00 ~ PM 10:30",
+        "수요일: AM 7:00 ~ PM 10:30",
+        "목요일: AM 7:00 ~ PM 10:30",
+        "금요일: AM 7:00 ~ PM 10:30",
+        "토요일: AM 7:00 ~ PM 10:30",
+        "일요일: AM 7:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "\"멘타이쥬 1시간 웨이팅 후 맛본 명란 덮밥과 츠케멘\"\n워낙 핫플이라 그런지 1시간 정도 웨이팅 후 입장했습니다. 지칠 때쯤 들어갔지만 내부 분위기는 깔끔하고 조용해서 좋았습니다.\n\n덮밥이랑 츠케멘이 같이 나오는 세트 메뉴를 주문했고, 시원한 나마까지 한 잔 곁들였습니...",
+          "author": "Oishi-teru",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "후쿠오카에서 조식 먹을 수 있는 집 중 하나.\n명란을 메인 필두로 밥, 츠케맨 등을 내어준다.\n내부는 고급스럽다. 점원분들이 많아서 테이블정리 및 안내가 빠르고 메뉴 세팅 및 부르기도 용이하다.\n메뉴는 명란밥, 츠케맨 및 둘다 나오는 세트가 있고 명란 추가도 가능. 또...",
+          "author": "Sung Min Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "후쿠오카가 명란젓이 유명해서 한번은 먹고싶어서 아침식사로 하기위해 방문했습니다:)\n\n명란젓자체가 저렴한 식재료가 아니라 저렴한 편은 아니지만 츠케멘이 맛있습니다!\n명란올라간덮밥은 그야말로 밥과 김 명란이 올라간 맛이고 츠케멘은 눅진하게 감칠맛이 좋습니다\n츠케멘에 넣어먹...",
+          "author": "이한솔",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "후쿠오카 산팔레스 호텔 & 홀",
+      "cat": "레스토랑",
+      "lat": 33.6037889,
+      "lng": 130.4020344,
+      "buzz": 70,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 현대적인 비즈니스 호텔로 항구 전망이 보이는 프렌치 레스토랑이 있습니다.",
+      "summary": "깔끔한 객실을 갖춘 현대적인 비즈니스 호텔로 항구 전망이 보이는 프렌치 레스토랑이 있습니다.",
+      "websiteUri": "https://www.f-sunpalace.com/stay/",
+      "googleMapsUri": "https://maps.google.com/?cid=13107256567562465940&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-272-1123",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "넓은 주차시설과 친절한 스태프 가성비 좋은 시설 과 기분좋은 아침식사\n차량으로 후쿠오카 비지니스 방문할땐 여기를 추천합니다",
+          "author": "Ruma B",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "기대하지 않으면 먹을 만 한 조식, 수동식이지만 깔끔하고 좁지 않은 방. 조용하고 따뜻하게 묵고 갑니다. 직원들이 다 영어를 잘하는 건 아닌 것 같아요. 하카타항 터미널에서 가까운 거리. 대신 하카타역이나 텐진 갈때는 버스 안타면 좀 멀어요. 가격도 그렇게 비싼건 아니...",
+          "author": "NR Kim (duldul)",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "혼자 아니면 둘이 있기에 좋은호텔.\n같은가격대의 주변호텔들의 비해서 유난히 깨끗함.\n주변이 시끄럽지도 않고 아주조용한 동네라 쉬기도 적당할뿐더러 관광오면 많이들가는 나카스가 걸어서20분 하카타역이 25분정도 걸림.\n단점으로 하나꼽자면 체크인하는곳이 다른곳에있음.\n체크인...",
+          "author": "jang “현hyun”",
+          "time": "7년 전"
+        }
+      ],
+      "nameOriginal": "후쿠오카 산팔레스 호텔 & 홀 (Fukuoka Sunpalace)",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 하카타점",
+      "cat": "일식",
+      "lat": 33.5900609,
+      "lng": 130.4184004,
+      "buzz": 69,
+      "area": "Hakata Ekimae",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kyushu/hakata/",
+      "googleMapsUri": "https://maps.google.com/?cid=5172017730335996504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2058",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이치란라멘의 본고장이라 알려진 후쿠오카.\n본점은 나카스쪽에 있어요!\n하카타점은 도착한날 / 떠나기전 에가기 좋은 동선에 위치해 있습니다 :)\n\n마지막 날 식사 후, 공항까지 택시 이동해도\n돈도 얼마 안나오고 가까워서 좋으니 참고하세요🙌🏻\n\n개인적으로는 오사카점이 조...",
+          "author": "미니쓰",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "7년전 오사카에서 먹었던 이치란 라멘맛이 기억에 남아 방문했습니다.\n평일 한시쯤에 가니 15분 정도 기다리고 먹을수 있었습니다.\n예전에는 한국 메뉴판도 없고 티켓을 뽑아서 주문했었는데 요즘은 주문하기 참 편해졌네요.\n맛은 여전히 처음먹었던 맛과 비슷하게 맛있었습니다.\n...",
+          "author": "크림블",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 일본에 올때마다 이치란은 매번들르는데요 먹을때마다 너무맛있어요… 아침에 9시반쯤에 방문했고 대기는 거즘 없었습니다 무조건 계란 차슈 추가하세요…저는 매웃맛 3배 대파실파 다 추가해서 먹었습니다..밥도 같이먹으면 환상인데 배가 너무불러서 못먹었어요..지금생각해도 너...",
+          "author": "하하하하하하하",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "미나 텐진",
+      "cat": "카페",
+      "lat": 33.5927599,
+      "lng": 130.3985129,
+      "buzz": 68,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "여러 층으로 이루어진 백화점으로 의류, 음식, 공예품을 판매하며 루프톱에는 풋살 경기장이 있습니다.",
+      "summary": "여러 층으로 이루어진 백화점으로 의류, 음식, 공예품을 판매하며 루프톱에는 풋살 경기장이 있습니다.",
+      "websiteUri": "http://www.mina-tenjin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18036947488806088742&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유니클로 UTme! 사러 방문했음\n우리나라에서도 가능하지만 한국보다 더 저렴하고 다양하다고 했음. 10분 주어진 시간안에 만들면 되는데 미리 고민하고 가는걸추천! 택스프리된 가격으로 바로 결제하고 완성될때까지 시간은 1시간30분 정도 걸렸음. 여행 기념 티셔츠 만들기에...",
+          "author": "채채",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "근처에 있는 '미나 텐진(MINA Tenjin)'으로 향했습니다.\n\n이곳은 리뉴얼 오픈 후 유니클로, GU, 로프트(Loft), 세리아(Seria) 등 인기 브랜드가 한 건물에 다 모여 있어서 쇼핑 동선 짜기 최고인 곳입니다.\n\n🏢 쇼핑 브랜드 라인업 (눈으로만 봐도...",
+          "author": "産閑",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오!! 여기는 꼭 미나텐진 가야합니다\n유니클로, gu, loft 등등\n볼게 많아요 쇼핑 추천추천\nGu 옷 엄청 좋아해요 일본가면 필수",
+          "author": "Roaming KR",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "풀풀 하카타",
+      "cat": "베이커리",
+      "lat": 33.5898843,
+      "lng": 130.4125482,
+      "buzz": 65,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.full-full.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=2916074012331889391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-292-7838",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: 휴무일",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있다는 얘기 듣고 오픈런 했는데 살짝 늦어서 한시간이나 기다렸습니다 ㅠ 가게 들어가 보니 명란 바게트 주문은 계산대 앞에서 하는 거였어요. 다른 빵들도 맛있어 보였지만 명란 바게트를 먹으러 간 거라서 그걸로 2개 샀어요. 계산대 옆에서 바게트 써는 모습도 직관할 수 ...",
+          "author": "tte kke",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "월요일 12시 방문했으면 50분 정도 웨이팅후 입장가능했습니다.\n명란빵 구매시 꼭 한개정도는 가게안에서 먹는걸 추천드려요.\n가게에서 먹을땐 오븐에 구워서 먹으면 더 맛납니다. ㅎㅎ\n음료는 커피, 우유, 와인 3가지 종류 있어요.",
+          "author": "Jin Dragon",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "명란바게트가 1등인 빵집이라 다른 거 너무 많이 샀나 했는데\n세상에... 초코빵이랑 소금빵이 그냥 미친놈임 ㅜㅜ\n아니 솔직히 저 마카다미아빵도 미친놈이고 카레도 기가막힘\n\n마카다미아 빵 무슨 맛일지 너무 상상이 안 갔는데\n딱 모카빵에 마카다미아 가득 들은 느낌?\n근데 ...",
+          "author": "HyeRoo혜루기루",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "오리엔탈 호텔 후쿠오카 하카타스테이션",
+      "cat": "카페",
+      "lat": 33.5907383,
+      "lng": 130.4220933,
+      "buzz": 63,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 레스토랑 2곳, 라운지, 칵테일 바를 갖춘 깔끔한 숙박시설입니다.",
+      "summary": "편안한 레스토랑 2곳, 라운지, 칵테일 바를 갖춘 깔끔한 숙박시설입니다.",
+      "websiteUri": "https://fukuoka-orientalhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14768126831290939589&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-461-0170",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "위치가 너무 좋았습니다(공항선,터미널,택시등 교통수단이 편하고 공항에서도 가까움) ~\n다만 방음이 좀 안 좋아서 문 밖의 소리가 잘 들려요(다른호텔보다 좀 더 선명하게 들림)\n운나쁘면 욕조없고 넷플릭스 설치 안 된 방으로 당첨됩니다 ㅠ 짧은 투숙이었지만 티비가 노잼이었...",
+          "author": "jin ju",
+          "time": "2주 전"
+        },
+        {
+          "rating": 1,
+          "text": "한 직원의 불친절 때문에 연박 중인데 체크아웃하고 나갈 뻔했어요..\n서양분이신데 영어도 못하시고 분명 다른 직원은 된다고 한 사항을 안 된다고 빡빡 우기시며 저희를 마치 진상 취급하면서 사생활을 캐물었습니다\n제가 you guys yesterday said it is n...",
+          "author": "B Jang",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 좋았어요 깨끗해요. 뭘 시키면 까먹고 안가져와서 몇번 전화하게 만들긴하지만 데스크 직원이 너무너무 친절합니다. 감동받아사 선물드리고왔어요. 그 직원분때분에 이 호텔 꼭 다시 가고싶네요. 그리고 조식은 잘나온대서 기대했는데 너무 형편없어서 첫날만 먹고 이용안했습니다...",
+          "author": "MILLA KIM",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "나카스 포장마차거리",
+      "cat": "일식",
+      "lat": 33.590398199999996,
+      "lng": 130.4082999,
+      "buzz": 63,
+      "area": "Nakasu",
+      "price": "¥",
+      "rating": "3.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.4 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8299763336248263788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 12:00",
+        "화요일: PM 6:00 ~ AM 12:00",
+        "수요일: PM 6:00 ~ AM 12:00",
+        "목요일: PM 6:00 ~ AM 12:00",
+        "금요일: PM 6:00 ~ AM 12:00",
+        "토요일: PM 6:00 ~ AM 12:00",
+        "일요일: PM 6:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "10개 되지 않는 포장마차들이 문을 열고 있었다. 각 포장마차들은 라멘, 오뎅, 명란구이 등을 공통적으로 팔고 있었으며, 어떤 가게의 라멘은 기름지지 않고 담백했다. 회전률이 빨라 인당 한 메뉴에 마실 것을 한 종류씩 시켜서 먹고 다른 포장마차로 가는게 일반적인듯 싶었...",
+          "author": "WONJUN HONG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "캐널시티에서 분수쇼를 보고 나오니 어느덧 밤이 깊었습니다. 숙소로 바로 들어가긴 아쉽고, 저녁 먹은 것도 소화시킬 겸 나카스 강을 따라 조금 걷기로 했습니다. 목적지는 화려한 등불로 유명한 이치란 라멘 본점 건물!\n\n​🌃 물 위에 번지는 빛, 나카스 강의 야경\n\n​캐...",
+          "author": "産閑",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "후쿠오카 하카타가면 한번은 가봐야 하는곳 수많은 외국인 관광객이 있지만.. 내 생각에는 90%는 한국인만 있어보이네요. 우선 각 포차마다 파는게 다른데.. 저는 BBQ를 중점으로보고 오뎅. 그리고 꼬치구이를 찾다가 한집에 가서 요리를 맛보았네요. 오뎅. 꼬치구성 모듬부...",
+          "author": "Min Lee (잎새하나)",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "빵 스톡 텐진점",
+      "cat": "베이커리",
+      "lat": 33.5916517,
+      "lng": 130.40404189999998,
+      "buzz": 62,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "소박하면서도 세련된 분위기에서 다양한 제과류를 선보이는 고급 베이커리입니다.",
+      "summary": "소박하면서도 세련된 분위기에서 다양한 제과류를 선보이는 고급 베이커리입니다.",
+      "websiteUri": "https://stockonlineshop.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3506534535511288643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-406-5178",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 8:00 ~ PM 7:00",
+        "수요일: AM 8:00 ~ PM 7:00",
+        "목요일: AM 8:00 ~ PM 7:00",
+        "금요일: AM 8:00 ~ PM 7:00",
+        "토요일: AM 8:00 ~ PM 7:00",
+        "일요일: AM 8:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "7시 45분부터 줄 서서 8시 40분쯤에 먹었습니다, 빵 가격 저렴하면서도 정말 엄청나게 맛있지만, 커피의 경우 조그만하면서 비싼데다가 전부 콜롬비아 원두로 해달라고 하니 사장님으로 보이시는 분이 상당히 불쾌해하시더군요 (아마 개인에 따라 각자 취향에 맞는 원두를 각자...",
+          "author": "Mr. June",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "후쿠오카 도착하자마자 여자친구가 꼭 가보고 싶은 곳이라 해서 달려갔는데 오전 11시쯤 가자마자 줄이 이미 길었음. 한 2-30분 기다렸더니 금방 빠지긴함. 유명한 명란바게트랑 야끼소바빵 사서 먹었는데 맛있었음. 아쉬운점은 빵 전시된 쪽 조명이 너무 어두워서 잘 안보이는...",
+          "author": "동현뷰",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "토요일 오전 10시쯤 방문. 일본에서 귀국하는날에 들렀습니다. 현지인+관광객으로 붐볐어요. 커피도 맛있고 빵도 맛있었습니다. 빵이 특히 쫄깃!! 명란바게트는 그 자리에서 꼭 드셔보세요. 커피 알바분은 한국어 좀 하셔서 원두 추천받아 먹었습니다. 빵 설명이 전부 일본어라...",
+          "author": "sun young",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "하카타 버스터미널",
+      "cat": "테이크아웃",
+      "lat": 33.591346699999995,
+      "lng": 130.4191895,
+      "buzz": 61,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.h-bt.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16887012789156441814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-431-1441",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본어, 영어로 되어 있지만 한국인도 알기 쉽게 표지판이 구성되어 있습니다. 제가 원하는 장소로 가는 버스를 쉽게 찾을 수 있게 구성하고 있어 이용하기 정말 편리합니다. 바닥에 써 있는 표지판(색표시)을 확인해보세요.",
+          "author": "소소한한라봉 (소소)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "남코게센을 가기위해 들렀어요 안에는 다양한 리듬게임과 아케이드게임이 있어요 다만 영업시간이 짧은건 조금 아쉬웠습니다",
+          "author": "* ABA11",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "하카타역 서쪽출구로 나와서 북쪽으오 직진하면 있어요.\n히타 가는 버스 구매하려고 들렸어요\n에스컬레이터 타고 3층으로 가면 히타행 버스 타는 곳도 있고 중앙에 표 구매하는 곳 있는데 기계로도 구매 가능해요. 잘 모르겠으면 매표소 직원이 기계 사용방법을 잘 알려주시더라구요...",
+          "author": "Kim응듀",
+          "time": "12달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다코멧카",
+      "cat": "베이커리",
+      "lat": 33.5874397,
+      "lng": 130.4193439,
+      "buzz": 59,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://dacomecca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3049944856696640556&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 92-477-1050",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 7:00",
+        "화요일: AM 7:00 ~ PM 7:00",
+        "수요일: AM 7:00 ~ PM 7:00",
+        "목요일: AM 7:00 ~ PM 7:00",
+        "금요일: AM 7:00 ~ PM 7:00",
+        "토요일: AM 7:00 ~ PM 7:00",
+        "일요일: AM 7:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본답지 않은 빵집\n\n하카타역에서 호텔로 걸어가다보니\n줄서있는곳은 다코멧카 딱 한곳\n연남동에 있는 빵집 느낌이다\n\n소세지빵이 가장 유명\n빵보단 소세지가 정말 맛있었음\n소세지빵을 강추함\n\n외국인보단 현지인이 더 많은 곳.\n평일 오전 기준 대기는 25분정도 걸렸음\n\n크림빵...",
+          "author": "린돌",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "유명한 소시지빵은 8시30분이후로 나오는듯 난 7시반 오픈런을 했는데도 줄서서 20분을 기다렸다\n소시지, 명란바게트가 포함된 브런치 플레이트는 매장 취식만 가능하고 매장 취식 시 음료 주문 필수 (2인 1메뉴) 그렇다고 좌석을 맡을 수는 없고 무조건 쟁반 들고 가서 빈...",
+          "author": "SA Han",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "나는 웨이팅 없이 입장함. 지금 먹으면서 후기 쓰는 중ㅋㅋㅋㅋ소세지 빵이 유명한데 우선 종류가 너무 많아서 다 먹고 싶음! 식사빵 종류가 많아서 간단하게 먹기 좋고 까눌레도 맛있음 막 무조건 먹어야해! 이건 아니지만 우선 가격이 좋음. 내부 취식도 가능하지만 음료 주문...",
+          "author": "NARA",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "아임도넛",
+      "cat": "카페",
+      "lat": 33.588482899999995,
+      "lng": 130.4023833,
+      "buzz": 50,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "3.7",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/i.m.donut",
+      "googleMapsUri": "https://maps.google.com/?cid=918517573977431702&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "웨이팅은 힘들었지만, 가치 있는 웨이팅이었다 생각합니다.\n매장이 생각보다 좁았습니다. 매장 밖에서 입장을 도와주시는 직원분의 안내를 반드시 따라주세요.\n계산은 카드만 가능했습니다.\n도너츠는 정말 맛있게 먹었습니다. 반죽이 미쳤…밀가루 음식을 좋아하지 않는 엄마도 맛있다...",
+          "author": "Min Ha Hwang",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침부터 오픈런해도 30분대기 있어요\n도넛종류도 많고 줄설때부터 침고임\n일본분 한국분 손님 반반 한국손님들 거의 박스로 포장도 많이 하시네요.\n우리도 아즘마네명 네박스사서 한국가져감",
+          "author": "lala meeya",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "무조건 여기 너무맛있다고 해써 무조건 꼭 가보라고 추천을 많이 받았어요 대략 1~2시쯤에 방문했고 대기는 15~20분정도 걸렸어요! 도넛 천국이더라구요..!너무좋았어요..전 안에 크림들어간것보다 링도넛이 진짜 처음 느껴보는 신세계였어요..! 감동적인 이맛..저 후쿠오카...",
+          "author": "하하하하하하하",
+          "time": "3달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fukuoka nakasu Food Stalls Street",
+      "cat": "일식",
+      "lat": 33.5899407,
+      "lng": 130.4089399,
+      "buzz": 46,
+      "area": "Hakata Ward",
+      "price": "¥",
+      "rating": "3.7",
+      "reviews": "707",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 707건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6478615020334360372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "후쿠오카 나카스 강변에 위치한 포장마차 거리입니다. 예전에 방문했을때는 느낌이 좋았는데 지금은 너무 장사에만 집중하는듯 했습니다. 제가 먹은 집은 현금만 가능했고.\n옆손님과 애인인듯 붙어서 먹어 불편 주문은 1회만 가능 추가 주문 안되었습니다.\n맛은 좋은나 추천드리지는...",
+          "author": "쓰리가마 three_gama",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "북적북적. 카드 됨. 친절해요.\n주말은 19시에는 늦어요.",
+          "author": "jhonson kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "풍경, 음식, 분위기 다 좋음\n광장에 포장마차-포장해서 중간 테이블에서 먹는\n길거리 포장마차-포장마차안에서 먹는\n\n길거리 포장마차 하나에서 길게 여러가지 음식과 술 여러잔 하는 분위기x\n간단하게 먹고 빠지는 분위기\n오래 먹고 술마시고 얘기 나누려면 광장쪽 가는게 나음\n...",
+          "author": "Courageous전준배",
+          "time": "1년 전"
+        }
+      ],
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

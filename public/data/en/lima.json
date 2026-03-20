@@ -1,0 +1,2415 @@
+{
+  "id": "lima",
+  "name": "Lima",
+  "nameKo": "리마",
+  "lat": -12.0464,
+  "lng": -77.0428,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:05.813Z",
+  "brief": [
+    "<strong>Panchita - Miraflores</strong> is the hottest in Lima with Buzz 89. <strong>Punto Azul</strong> (Buzz 87) and <strong>Restaurante La Rosa Náutica</strong> (Buzz 85) follow closely.",
+    "Hot zones in Lima: C. 2 de Mayo 298, Ca. San Martín 595, Circuito de Playas. <strong>11</strong> places with Buzz 80+.",
+    "Top category in Lima: <strong>Restaurant</strong> (18 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Panchita - Miraflores",
+      "cat": "American",
+      "lat": -12.117754399999999,
+      "lng": -77.03121370000001,
+      "buzz": 89,
+      "area": "C. 2 de Mayo 298",
+      "price": "S/",
+      "rating": "4.6",
+      "reviews": "13.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 13.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://panchita.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=8923662332441684648&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 2425957",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Friendly and quick service. Colorful and cool design, fun ambiance.\n\nGreat food! The dishes are so big and rich that we could not eat more than half. ...",
+          "author": "Hannele Anita Piipari",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place. We had a good time there. The food was really tasty. My husband had octopus dish and it was really good. Highly recommend. Portions are...",
+          "author": "Olga Logacheva",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited La Panchita three times on this trip. The first visit wasn’t great due to poor customer service and undercooked potatoes, though some items ...",
+          "author": "Gigi C.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "Punto Azul",
+      "cat": "Seafood",
+      "lat": -12.1263861,
+      "lng": -77.0281278,
+      "buzz": 87,
+      "area": "Ca. San Martín 595",
+      "price": "S/",
+      "priceRange": "S/40~S/160",
+      "rating": "4.6",
+      "reviews": "11.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 11.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://puntoazulrestaurante.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14832447119192303207&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4458078",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place! The sea food was really good. Portions are big. The desserts were specially amazing I know it is hard but I recommend to save up some spa...",
+          "author": "Olga Logacheva",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent restaurant, friendly service, with a great menu there's a good atmosphere with both locals and tourists dining when we were there.\nThe porti...",
+          "author": "sean",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a very busy restaurant, but the service and quality here remained high. My wife and I shared a ceviche criolla mixed and a plate of grilled oc...",
+          "author": "Lou Kovacs",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurante La Rosa Náutica",
+      "cat": "Restaurant",
+      "lat": -12.131236699999999,
+      "lng": -77.0361846,
+      "buzz": 85,
+      "area": "Circuito de Playas",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Seafood delicacies served in an elegant restaurant set on a jetty with views of ",
+      "summary": "Seafood delicacies served in an elegant restaurant set on a jetty with views of the ocean & city.",
+      "websiteUri": "http://www.larosanautica.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16323827120539852893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4450149",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We just land to Peru for vacation and a good friend recommend this places.So, we reserve ahead of time, since is very hard to get a table on the weeke...",
+          "author": "Julian Ramirez Perez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an absolutely wonderful experience at La Rosa Náutica. Wilmer, our server, provided extraordinary service—attentive, warm, and professional fro...",
+          "author": "Geraldine Cortez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved this place! The food was really delicious and the service was super good. They did take a bit long to bring the food, but overall the experience...",
+          "author": "Isa Piérola",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "La Mar Cevichería Peruana",
+      "cat": "Seafood",
+      "lat": -12.1133171,
+      "lng": -77.04531560000001,
+      "buzz": 84,
+      "area": "Av. Mariscal La Mar 770",
+      "price": "S/",
+      "rating": "4.6",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 8.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lamarcebicheria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4154830994225219866&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4213365",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM",
+        "Tuesday: 12:00 – 5:00 PM",
+        "Wednesday: 12:00 – 5:00 PM",
+        "Thursday: 12:00 – 7:00 PM",
+        "Friday: 12:00 – 5:30 PM",
+        "Saturday: 11:30 AM – 5:30 PM",
+        "Sunday: 11:30 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "La Mar is one of the most established seafood restaurants in Lima, known for consistently well-executed Peruvian classics.\n\nThe menu focuses on cevich...",
+          "author": "Camille Select",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is easy to understand why people line up even before opening and why this restaurant is linked with Latin America’s Best.\n\nThey used really fresh s...",
+          "author": "Kingchoi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "There are truly no words for the experience at La Mar Lima, yet I’ll try.\n\nI’m a chef by trade, and after this meal, I honestly don’t want to go to an...",
+          "author": "ANTHONY ANDRADY",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "Siete Sopas Surquillo",
+      "cat": "Restaurant",
+      "lat": -12.1132758,
+      "lng": -77.0254321,
+      "buzz": 84,
+      "area": "Av. Angamos Este 609",
+      "price": "S/",
+      "priceRange": "S/20~S/140",
+      "rating": "4.4",
+      "reviews": "18.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 18.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/SieteSopas",
+      "googleMapsUri": "https://maps.google.com/?cid=4928692365232793954&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An absolute Peruvian must-have, 7 sopas has chosen the seven best soups of the country and serves them daily in a busy, spacious and clean floor plan ...",
+          "author": "L Z",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The menu features a variety of delicious soups, which are fresh and flavorful. The space is cozy with a relaxed vibe perfect for a quick eating. The s...",
+          "author": "Olga Maksimovich",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Branch of a chain of restaurants in Lima - famous for their seven different regional soups (a different one available each day, in rotation). The rest...",
+          "author": "Dan Perlman",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Swissotel Lima",
+      "cat": "Restaurant",
+      "lat": -12.0974807,
+      "lng": -77.03844699999999,
+      "buzz": 83,
+      "area": "Av. Santo Toribio 173",
+      "price": "S/",
+      "rating": "4.6",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale property featuring modern rooms, plus 5 restaurants, an indoor pool & a ",
+      "summary": "Upscale property featuring modern rooms, plus 5 restaurants, an indoor pool & a fitness center.",
+      "websiteUri": "https://www.swissotel.com/hotels/lima/?goto=fiche_hotel&code_hotel=A5B8&merchantid=seo-maps-PE-A5B8&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=16962858254274753709&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4214400",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I stayed here on February 18th and have very mixed feelings. On the positive side, the front desk staff are world-class. They were incredibly friendly...",
+          "author": "Jeff Sheehan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "The staff was friendly, but the quality of service has declined. It was very noisy, and there was a smell of waste in the bathrooms. I understand it's...",
+          "author": "Stephano Brescia",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best experiences I’ve had in a very long time. Efficient and friendly check-in. Rooms are a really good size, flawless cleanliness and one ...",
+          "author": "Mark Wood",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Maido",
+      "cat": "Restaurant",
+      "lat": -12.125420199999999,
+      "lng": -77.03057439999999,
+      "buzz": 82,
+      "area": "Ca. San Martín No. 399",
+      "price": "S/",
+      "rating": "4.7",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upmarket, contemporary restaurant featuring local cuisine with a Japanese twist.",
+      "summary": "Upmarket, contemporary restaurant featuring local cuisine with a Japanese twist.",
+      "websiteUri": "https://maido.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=814908386545305089&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 3135100",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 10:00 PM",
+        "Tuesday: 1:00 – 10:00 PM",
+        "Wednesday: 1:00 – 10:00 PM",
+        "Thursday: 1:00 – 10:00 PM",
+        "Friday: 1:00 – 10:00 PM",
+        "Saturday: 1:00 – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of, if not the, best restaurant experience I’ve ever had.\n\nIt’s one of those complete culinary experiences, curated and thoughtfully planned from ...",
+          "author": "Gustav Kulle",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The meal was absolutely phenomenal. My family and I chose to dine in for the full experience, and it did not disappoint. Each dish was clearly handcra...",
+          "author": "Calista Williams",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my second time at Maido, coming back after many years, and it was absolutely worth it.\nI returned mainly for the asado de tira, and it was sp...",
+          "author": "Diego",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 4
+    },
+    {
+      "name": "Brisas del Titicaca Asociación Cultural",
+      "cat": "Restaurant",
+      "lat": -12.0619684,
+      "lng": -77.0417238,
+      "buzz": 82,
+      "area": "Héroes de Tarapacá 168",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "10.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 10.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 10.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Venue for colorful live folk music & dancing, with traditional dishes served dur",
+      "summary": "Venue for colorful live folk music & dancing, with traditional dishes served during the performance.",
+      "websiteUri": "http://www.brisasdeltiticaca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4472607668164699491&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 948 487 140",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 4:00 AM",
+        "Tuesday: 12:00 PM – 4:00 AM",
+        "Wednesday: 12:00 PM – 4:00 AM",
+        "Thursday: 12:00 PM – 4:00 AM",
+        "Friday: 1:00 – 5:00 PM, 8:00 PM – 2:00 AM",
+        "Saturday: 1:00 – 5:00 PM, 8:00 PM – 2:00 AM",
+        "Sunday: 12:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fantastic place to visit for locals and tourists, the show is spectacular you can feel the lovely atmosphere.\nYou must do a reservation.\nThe food is g...",
+          "author": "Beatriz Carpio Guanilo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place with live and really nice typical peruvian dances. Many people from abroad come here and the hosts make them part of the show, which is ...",
+          "author": "J Alarcon",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice restaurant to have lunch or dinner with family or friends.\nPeruvian food was ok but our waitress was very busy with other tables and it was diffi...",
+          "author": "Cecilia Quichiz",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Astrid y Gastón",
+      "cat": "Bar",
+      "lat": -12.0965121,
+      "lng": -77.03490049999999,
+      "buzz": 82,
+      "area": "Av. Paz Soldán 290",
+      "price": "S/",
+      "rating": "4.6",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined restaurant specializing in regional seafood & meat dishes, plus cocktail",
+      "summary": "Refined restaurant specializing in regional seafood & meat dishes, plus cocktails & wine.",
+      "websiteUri": "http://www.astridygaston.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3430230164583439791&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4422777",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 10:45 PM",
+        "Tuesday: 1:00 – 10:45 PM",
+        "Wednesday: 1:00 – 10:45 PM",
+        "Thursday: 1:00 – 10:45 PM",
+        "Friday: 1:00 – 10:45 PM",
+        "Saturday: 1:00 – 10:45 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The godfather of modern Peruvian cuisine, Gastón Acurio presides over a restaurant empire spanning the globe, but it all started 20 years back with pa...",
+          "author": "bubbles",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We made a mistake with our booking, and even so, they received us very kindly, which we really appreciated. The place has a special kind of magic, and...",
+          "author": "Reuben",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our favorite dinner during our one-week Peruvian visit!\n\nBeautiful restaurant, we loved the design and ambiance.\n\nVery attentive service. We even met ...",
+          "author": "Hannele Anita Piipari",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 4
+    },
+    {
+      "name": "Mangos Restaurante",
+      "cat": "Restaurant",
+      "lat": -12.132098,
+      "lng": -77.0306319,
+      "buzz": 82,
+      "area": "Mal. de la Reserva 610",
+      "price": "S/",
+      "rating": "4.4",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 12.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mangosperu.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3422610500935523389&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 2428110",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 1:00 AM",
+        "Tuesday: 8:30 AM – 1:00 AM",
+        "Wednesday: 8:30 AM – 1:00 AM",
+        "Thursday: 8:30 AM – 1:00 AM",
+        "Friday: 8:30 AM – 2:00 AM",
+        "Saturday: 8:30 AM – 2:00 AM",
+        "Sunday: 8:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love this restaurant! There are many different seating areas.  The outdoor space is really spacious and beautiful.\nLots of menu choices.\nThe food wa...",
+          "author": "Sharon Olson",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely spot for brunch by the water. Amazing views. I am vegan and they kindly accommodated me by doing the avocado toast without the egg.",
+          "author": "Katie Todd",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "From the moment I arrived, everything was seamless — I was seated quickly and efficiently, and the attention to detail throughout the meal was outstan...",
+          "author": "Michael Berkowitz",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Osaka Pardo y Aliaga",
+      "cat": "Japanese",
+      "lat": -12.106057900000001,
+      "lng": -77.0387573,
+      "buzz": 80,
+      "area": "Av. Felipe Pardo y Aliaga 660",
+      "price": "S/",
+      "rating": "4.7",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end, fine dining chain outlet offering a fusion of Asian & Peruvian cuisine",
+      "summary": "High-end, fine dining chain outlet offering a fusion of Asian & Peruvian cuisine, plus cocktails.",
+      "websiteUri": "http://www.osakanikkei.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5309908037867710521&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 958 798 721",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:30 PM – 12:00 AM",
+        "Tuesday: 12:30 PM – 12:00 AM",
+        "Wednesday: 12:30 PM – 12:00 AM",
+        "Thursday: 12:30 PM – 12:00 AM",
+        "Friday: 12:30 PM – 12:00 AM",
+        "Saturday: 12:30 PM – 12:00 AM",
+        "Sunday: 12:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was my third time at Osaka San Isidro, and once again it was an excellent experience.\nThis time we ordered a meat dish served with mashed potatoe...",
+          "author": "Diego",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Exceptional dining experience - delicious seafood, sushi, and steak! This iconic restaurant is in the heart of San Isidro and offers an elegant dining...",
+          "author": "Kristian Peter",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was super super delicious!! We got different nigiris, the salad was super good ! My favorite was the scallop nigiri, Sol our waitress gave gr...",
+          "author": "Danni Chen",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 4
+    },
+    {
+      "name": "Sanguchería El Chinito",
+      "cat": "Restaurant",
+      "lat": -12.0491663,
+      "lng": -77.04084139999999,
+      "buzz": 79,
+      "area": "Jr. Chancay 894",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.4",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 9.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.elchinito.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=5642888673587518172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4232197",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 1:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I feel like my Peruvian food journey has not been on the right track yet.. I came here after (again) reading a long post which was recommended by Mark...",
+          "author": "Gece",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had jamon and abuelas turkey sammy at this busy lunch spot near the plaza. Pickled onions were delicious and they had a yummy sandwich sauce. Black co...",
+          "author": "Nibs",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Chicharron was good, but the bread was stale, and the pickled onions were old.\nService wasn't great, and they pretty much spilled coffee on our table.",
+          "author": "Jorge cremacampeon",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Estadio Fútbol Club",
+      "cat": "Bar",
+      "lat": -12.052904,
+      "lng": -77.0357981,
+      "buzz": 78,
+      "area": "Jirón de la Unión 1047",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.5",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quaint, soccer-themed bar & restaurant serving traditional Peruvian dishes, beer",
+      "summary": "Quaint, soccer-themed bar & restaurant serving traditional Peruvian dishes, beer & cocktails.",
+      "websiteUri": "http://www.estadio.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=18072202663966494372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 998 234 929",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 11:00 PM",
+        "Tuesday: 11:45 AM – 11:00 PM",
+        "Wednesday: 11:45 AM – 11:00 PM",
+        "Thursday: 11:45 AM – 12:00 AM",
+        "Friday: 11:45 AM – 3:00 AM",
+        "Saturday: 11:45 AM – 3:00 AM",
+        "Sunday: 11:45 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Was a fun place to have a late lunch! So much memorabilia and football props.\nOur meal came pretty quick and was good!",
+          "author": "fluffy755 Imani",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing restaurant! Football football football everywhere! They have life sized football players at the table and all sorts of memorabilia. Food was g...",
+          "author": "Shane Mattner",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "A great bar in Lima City center,a hidden gem that you have to visit while in Lima..Loads of different thematic rooms,great food,great cocktails, fanta...",
+          "author": "Carlos Silva",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vista Corona Lima",
+      "cat": "Bar",
+      "lat": -12.094269599999999,
+      "lng": -77.0573055,
+      "buzz": 76,
+      "area": "Flora Tristán 310",
+      "price": "S/",
+      "rating": "4.7",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11739251449114065924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 989 189 459",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:30 PM – 3:00 AM",
+        "Sunday: 12:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great late-night spot with a lively atmosphere and a fun energy. I stopped in later in the evening for tacos and drinks, and it was a solid choice. Th...",
+          "author": "Matthew Guillory",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "If I could give this restaurant 0 that would be, it was out last night in Lima and ee really wanted to have a nice peruvian food dinner with my partne...",
+          "author": "Paola Garcia",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is my second time at a Vista Corona and from the food to the ambiance and drinks, I could not recommend this place more. I hosted a 130 person pa...",
+          "author": "Raquelle Wilson",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "Casa Andina Premium Miraflores",
+      "cat": "Restaurant",
+      "lat": -12.121972099999999,
+      "lng": -77.0266168,
+      "buzz": 76,
+      "area": "Av. la Paz 463",
+      "price": "S/",
+      "rating": "4.6",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 4.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern hotel offering cozy rooms & suites, a restaurant & a cafe, plus a sauna &",
+      "summary": "Modern hotel offering cozy rooms & suites, a restaurant & a cafe, plus a sauna & an indoor pool.",
+      "websiteUri": "https://www.casa-andina.com/es/destinos/miraflores/hoteles/casa-andina-premium-miraflores?utm_source=google_my_business&utm_medium=gmb_premium_miraflores",
+      "googleMapsUri": "https://maps.google.com/?cid=14337284938238152022&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 2134300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Wanted to share my e experience. The staff very friendly, the breakfast was very good compared to other hotels. The only problem i had was the room we...",
+          "author": "Dina 58",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "A good hotel, but the rooms are a bit past their prime. The rooms and bathrooms are large, but dated and need renovation. Generally clean and well mai...",
+          "author": "Pramod Mahadevan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Th staff was wonderful!! Very friendly and accommodating. They could not have been more helpful in guiding us on activities that would be appropriate ...",
+          "author": "Anna Rose Marx",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Casa Tambo Restaurant",
+      "cat": "Restaurant",
+      "lat": -12.053035099999999,
+      "lng": -77.036627,
+      "buzz": 75,
+      "area": "Jirón de la Unión 1066",
+      "price": "S/",
+      "rating": "4.7",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://casatambo.com.pe/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20https://app.cloudpano.com/tours/g_-6VL89n",
+      "googleMapsUri": "https://maps.google.com/?cid=8581653857258617394&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 983 397 305",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:30 – 11:00 PM",
+        "Tuesday: 12:30 – 11:00 PM",
+        "Wednesday: 12:30 – 11:00 PM",
+        "Thursday: 12:30 – 11:00 PM",
+        "Friday: 12:30 – 11:00 PM",
+        "Saturday: 12:30 – 11:00 PM",
+        "Sunday: 12:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The restaurant, is on a old colonial has which makes th ambience really special and it has a great food and drink offer. The drink menu includes signa...",
+          "author": "Ana Mosquera",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a delightful place. I wanted authentic, high-quality Peruvian food but felt hyped places like Mayta, Merito, and Central might be a bit too much....",
+          "author": "Eric Barends",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you're in Lima looking for traditional Peruvian cuisine presented with style, this is the spot. All the food offerings are delicious and presented ...",
+          "author": "Armand",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "Buenavista Café.",
+      "cat": "Cafe",
+      "lat": -12.119007499999999,
+      "lng": -77.0452845,
+      "buzz": 74,
+      "area": "Mal. de la Marina",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.buenavistacafe.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=1478411840817988985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I Love Buena Vista Cafe!! ❤️ The best view from any restaurant in Lima you’ll ever get. I’ve been coming here since Covid-19 in 2020 when I lived in L...",
+          "author": "Dave",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a single diner I was able to sneak in a spot but there was a wait for larger parties. Service and food were attentive and friendly. My server spoke...",
+          "author": "Geoffrey Bishop",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "From a distance this place is the cutest and the view if you’re sitting by the vista is beautiful, but I don’t think the food is as much their special...",
+          "author": "Kim Fankhauser",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": -12.119613399999999,
+      "lng": -77.0294347,
+      "buzz": 74,
+      "area": "Av Diagonal 140",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.1",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 10.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "http://www.mcdonalds.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=14139013629643015804&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 7173487",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I recently visited McDonald's and was immediately impressed by how nice and clean the building was. It made for a very pleasant environment.\n\nI chose ...",
+          "author": "Shahram Asadi",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "First of all, thanks for offering the possibility for ordering in English. However, most of the steps in the ordering process are still in Spanish. If...",
+          "author": "Joep van der Weijden",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very busy spot, but was able to find a seat at 12pm. Food was fresh and made perfectly, following the special accommodations. Friendly team members an...",
+          "author": "Stephanie K",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN"
+    },
+    {
+      "name": "Siete Sopas Miraflores",
+      "cat": "Restaurant",
+      "lat": -12.118951299999999,
+      "lng": -77.0280263,
+      "buzz": 71,
+      "area": "Av. Ricardo Palma 205",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sietesopas/",
+      "googleMapsUri": "https://maps.google.com/?cid=17265133651936947126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Delicious soup. We ordered both daily soups (criolla and chicken noodle) as well as the Sanchochado. All the soups were delicious. Would recommend. Th...",
+          "author": "Jon Savage",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Truly exquisite. These people know how to cook.\n\nShambar soup: hearty, delicious, tender meat, came with delicious garlic bread and sauces.\n\nTacu tacu...",
+          "author": "Joseph Yasmeh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a cool experience  with delicious  professionally  cooked classic Peruvian  dishes  !\nI ate here atkeast once a day for the 2 weeks i was in lima...",
+          "author": "Scot Wanders",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pastelería San Antonio - Magdalena",
+      "cat": "Cafe",
+      "lat": -12.0949639,
+      "lng": -77.05845289999999,
+      "buzz": 69,
+      "area": "De La Roca De Vergallo 201",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.pasteleriasanantonio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8700709213872837600&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 7095000",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great pastelaría, with their own bakery! We got a creole sandwich combo, which came with a humita blanche con queso and a drink - we got orange juice;...",
+          "author": "Sunita Zach",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Oh my this bakery was amazing. One of the highlights of our stop in Lima. We could  stop eating - everything was delicious. This was a short walk from...",
+          "author": "Erin Andrews",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food was great and baking fresh bread always hence very crispy outer crust and soft inside. Sandwiches and patisseries must try. Nice vibe.",
+          "author": "Vijay Nambiar",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Villa Chicken",
+      "cat": "Restaurant",
+      "lat": -12.046716199999999,
+      "lng": -77.032753,
+      "buzz": 69,
+      "area": "Jirón Ica 157",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.villachicken.com.pe/villaweb/app/#/home",
+      "googleMapsUri": "https://maps.google.com/?cid=8965877872971374041&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4264242",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 9:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 9:00 PM",
+        "Thursday: 12:00 – 9:00 PM",
+        "Friday: 12:00 – 9:00 PM",
+        "Saturday: 12:00 – 9:00 PM",
+        "Sunday: 12:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place. Plenty of locals eating there. We were 6 people and took mix of meats for few ppl and a bowl of salad. Food was good, a mix of blood saus...",
+          "author": "Berta Burokaite",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great BBQ restaurant — the grilled chicken is fantastic. The place has a nice historical vibe, and pairing your meal with a traditional Pisco cocktail...",
+          "author": "Carpe Diem Pirate",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It’s always a good sign when you see both locals and tourists at a restaurant. There’s a really nice family vibe here.\n\nAs far as the food goes, their...",
+          "author": "Zach Vieira",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks",
+      "cat": "Cafe",
+      "lat": -12.0469989,
+      "lng": -77.0320589,
+      "buzz": 69,
+      "area": "Jirón de la Unión 498",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.3",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "http://www.starbucks.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=15726280147248775728&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 5050050",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:30 PM",
+        "Tuesday: 7:00 AM – 10:30 PM",
+        "Wednesday: 7:00 AM – 10:30 PM",
+        "Thursday: 7:00 AM – 10:30 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It's a little unassuming from the outside but this is a beautiful Starbucks. Food and drink are just like any other Starbucks in the world. Friendly s...",
+          "author": "Geoffrey Bishop",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Went to this location twice. Their hours on Google say they open at 8, but it must really be 9. There were people painting outside the first time. We ...",
+          "author": "Dominick Maone",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good service and nice staff. Great choices.",
+          "author": "Nataly Lorin",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chifa Wa Lok",
+      "cat": "Chinese",
+      "lat": -12.0522029,
+      "lng": -77.02513979999999,
+      "buzz": 68,
+      "area": "Jr. Paruro 878",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.3",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16309998577963558438&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4272750",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:30 AM – 9:15 PM",
+        "Tuesday: 9:30 AM – 9:15 PM",
+        "Wednesday: 9:30 AM – 9:15 PM",
+        "Thursday: 9:30 AM – 9:15 PM",
+        "Friday: 9:30 AM – 9:15 PM",
+        "Saturday: 9:30 AM – 9:15 PM",
+        "Sunday: 9:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Went there twice. The first experience was way much better than the second one. But still we are happy with the food. Positions are crazy big and one ...",
+          "author": "Elif Bozyılan",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Right in the heart of chinatown, this is a very good Chifa restaurant. The portions are enormous. Each dish enough to feed 2 people. They have a very ...",
+          "author": "Namita Chaudhary",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "🔥 ¡qué rico! 🤤\n\nWe got the crispy egg noodles with seafood gravy (aka tallarin frito) & half a peking duck. The duck was tepid and not crispy but th...",
+          "author": "Jenny",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amoramar",
+      "cat": "Restaurant",
+      "lat": -12.105625999999999,
+      "lng": -77.0389399,
+      "buzz": 67,
+      "area": "Av. Felipe Pardo y Aliaga 672",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.amoramar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7362862238606850934&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 955 372 225",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 PM – 12:30 AM",
+        "Friday: 12:00 PM – 12:30 AM",
+        "Saturday: 12:00 PM – 12:30 AM",
+        "Sunday: 12:00 – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Definetely one of the best restaurants in Lima.  The food is very very delicious, portions are not big not little either.  A little pricey but totally...",
+          "author": "Connush B",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were very well looked after by Ivan - a really elegant location, modern architecture - food was fantastic especially the ceviche! Don’t miss this p...",
+          "author": "Alasdair P",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Unbelievable experience. The food, the atmosphere, the service were all top notch.",
+          "author": "Carlos Veras",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 3
+    },
+    {
+      "name": "CHURROS SAN FRANCISCO S.A.C.",
+      "cat": "Bakery",
+      "lat": -12.0455592,
+      "lng": -77.0287328,
+      "buzz": 67,
+      "area": "Jr. Lampa 268",
+      "price": "S/",
+      "priceRange": "S/1~S/20",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/churros-san-francisco-sac-1608838512694547",
+      "googleMapsUri": "https://maps.google.com/?cid=8788750961703834303&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 992 791 087",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We LOVED these churros. Even if you don’t like churros anywhere else in the world, this is a must try! Perfect pastry, does not taste deep fried at al...",
+          "author": "Greta G",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Churros in town.\nThey have 3 different Churros with different fillings (chocolate, caramel, leche). I‘ve never had such good tasting Churros befo...",
+          "author": "Hyntie Cui",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "This place is super popular. We didn’t plan to eat, but we saw huge lines so we tried. The lines moved fast though. The line on the left is to purchas...",
+          "author": "WDannie",
+          "time": "6 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN"
+    },
+    {
+      "name": "La Casona de Camana",
+      "cat": "Bar",
+      "lat": -12.0523875,
+      "lng": -77.0371186,
+      "buzz": 64,
+      "area": "Jr. Camaná 975",
+      "price": "S/",
+      "priceRange": "S/20~S/140",
+      "rating": "3.9",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/lacasonadecamana",
+      "googleMapsUri": "https://maps.google.com/?cid=7346663258754700088&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4235317",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 5:00 AM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "La Casona de Camaná delivers one of the most entertaining and dynamic club experiences in Lima. The biggest highlight is the layout: every room offers...",
+          "author": "Filip Klosiewicz",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Very local, divey place. Not much of a dress code. Music is good if you're in to reggaeton. Several rooms, some of which are playing some wild 80s roc...",
+          "author": "Ali Haeri",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best place in town!!!! Absolutely love it here! Many rooms with different music! Nice to meet new people! 😍",
+          "author": "Romi Verhaeghe",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tori Pollería",
+      "cat": "Restaurant",
+      "lat": -12.1212241,
+      "lng": -77.0335889,
+      "buzz": 61,
+      "area": "Ca. José Gálvez 390",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.4",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.tori.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=14103543289272471522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 5006188",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "The front desk experience could be improved — she seemed a bit overwhelmed, and since I was dining solo, she initially suggested I sit at the bar even...",
+          "author": "Ali Can Cakiroglu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "When in Peru, you have to try pollo a la brasa - and that is Tori Polleria's speciality. This is a high end grilled chicken establishment with a littl...",
+          "author": "Ott Kaukver",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious roast chicken meal perfect for a group or a family. A whole chicken and two sides was more than enough for a family of four. There was a sho...",
+          "author": "Noeline Leong",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sangucheria El Chinito",
+      "cat": "Restaurant",
+      "lat": -12.0467464,
+      "lng": -77.03039319999999,
+      "buzz": 60,
+      "area": "Jirón Carabaya 318",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.3",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.elchinito.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=9790864488418701786&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 975 480 225",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:30 PM",
+        "Tuesday: 7:00 AM – 9:30 PM",
+        "Wednesday: 7:00 AM – 9:30 PM",
+        "Thursday: 7:00 AM – 9:30 PM",
+        "Friday: 7:00 AM – 9:30 PM",
+        "Saturday: 7:00 AM – 9:30 PM",
+        "Sunday: 7:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stopped here during a walking tour for lunch and was recommended the Chicharron - holy, what a tasty sandwich! Don’t forget to add the pickled onions ...",
+          "author": "Chloe P.",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "My friend and I went and ordered the combo for two — the portion was just right for both of us, and honestly, the price-to-quality ratio was pretty so...",
+          "author": "Anthony Barrera",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Is a great place if you want to eat something very affordable with local atmosphere. The portion are really big so you might want to shares.",
+          "author": "Jan Zambelli",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "RESTAURANTE CORDANO",
+      "cat": "American",
+      "lat": -12.044844099999999,
+      "lng": -77.0288978,
+      "buzz": 60,
+      "area": "Jr. Áncash 202",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.2",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=974314226354905938&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 4260072",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We went because it was highly recommended. They made the wrong dish for me but did exchange it when I brought it to their attention. We tried very tra...",
+          "author": "Lisa Waite",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Is not the best food in Lima but if you are visiting the Center of the City and want to.try authentic peruvian cuisine is ok.",
+          "author": "Jineht Garcia Morera",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious. The arroz con mariscos was stupendous with a risotto style. I enjoyed the classic pisco sour and the lomo saltado too. I hope I will return...",
+          "author": "Carlos Rodriguez",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Bolivar Bar",
+      "cat": "Bar",
+      "lat": -12.050949899999999,
+      "lng": -77.0353308,
+      "buzz": 59,
+      "area": "Av. Nicolás de Piérola 865",
+      "price": "S/",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=688853698124951906&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 PM – 12:00 AM",
+        "Tuesday: 3:00 PM – 12:00 AM",
+        "Wednesday: 3:00 PM – 12:00 AM",
+        "Thursday: 3:00 PM – 12:00 AM",
+        "Friday: 3:00 PM – 3:00 AM",
+        "Saturday: 3:00 PM – 3:00 AM",
+        "Sunday: 3:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We got there as they were opening up the outside patio. The place was packed but they made room for us and we were able to enjoy the seats by the glas...",
+          "author": "Nicholas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Terrible terrible hotel/bar/restaurant or whatever you want to call it.  The terrace is not a rooftop btw but a second floor with a balcony. Music is ...",
+          "author": "sandra chavez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Guys, I don’t enjoy to leave negative reviews, but after traveling for the past 5 years and dining in countless places this was unfortunate one I’ve b...",
+          "author": "Anastasiia Solovei",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pardos Chicken Salaverry",
+      "cat": "Restaurant",
+      "lat": -12.07185,
+      "lng": -77.0416207,
+      "buzz": 59,
+      "area": "Av. Gral. Felipe Salaverry 694",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.2",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.pardoschicken.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=18097956925300844377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 2198000",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The sitting was a bit crowded, but the food and service were great! Our server (Michael) was excellent.",
+          "author": "janeatte",
+          "time": "a year ago"
+        },
+        {
+          "rating": 1,
+          "text": "Who could so damn stupid to put those odor machine over the head of most people going inside a tiny bathroom. Place was really small and the waiters s...",
+          "author": "German",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was tasty, it is well-known when a chicken is from the day as it was here.\nThe service was excellent, the waitress were really preoccupied th...",
+          "author": "Deysi D. Rendon",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": -12.047983,
+      "lng": -77.0326418,
+      "buzz": 58,
+      "area": "Jirón de la Unión 599",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "http://www.mcdonalds.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=5365508820723931706&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 7173478",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:30 PM",
+        "Saturday: 9:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This is not a fast food place, we were five, our order was done for over 20min. One of five was forgotten...\nPlace is filthy, lack of workers. No one ...",
+          "author": "Berta Burokaite",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Clean space, friendly service. The standard quality food. The chicken tasted very bland.",
+          "author": "Jorge Gomes",
+          "time": "a year ago"
+        },
+        {
+          "rating": 2,
+          "text": "Worst McDonald's I have been too. Idk why but fries were awful, 1/4 pounder had strange taste of powdered milk lol. Maybe people only eat here ham/che...",
+          "author": "GIGA PARSEC",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN"
+    },
+    {
+      "name": "Kong Terraza Bar Rok",
+      "cat": "Bar",
+      "lat": -12.052575000000001,
+      "lng": -77.0358348,
+      "buzz": 55,
+      "area": "Jirón de la Unión 1042",
+      "price": "S/",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/kongterrazabar/",
+      "googleMapsUri": "https://maps.google.com/?cid=1466913107537396392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: 7:30 PM – 4:30 AM",
+        "Saturday: 7:30 PM – 4:30 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I don't like where this bar is located because at night that place is very  dangerous, also to get into the bar you have to up 5 floors using just the...",
+          "author": "Astrid Díaz Porras",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 1,
+          "text": "Terrible place.Poor coustumer service, staff unpleasant, they let every body smoke inside the rooms ( it's forbidden) there's an awful infrastructure,...",
+          "author": "Heydi Mori A",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "I came here with my cousin just to chill and relax the views very nice but I mean nothing that much to say to be honest, just a bunch of three roofs a...",
+          "author": "Julian Elcash",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Helarte",
+      "cat": "Cafe",
+      "lat": -12.125642599999999,
+      "lng": -77.0278642,
+      "buzz": 55,
+      "area": "Calle Bolívar 205",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.3",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.helarte.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=406081283204263567&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 908 900 896",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Helarte completely exceeded my expectations. The breakfasts are delicious, the service is 10/10, and all the natural juices are fresh and flavorful.\n\n...",
+          "author": "Maris H",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Everyone can have there opinion and here is mine. This place is more of a thematic eatery than a place to enjoy really good food. I went with my girlf...",
+          "author": "Jose Ricardo Vallejos",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Dropped by Helarte looking for a quick and casual meal and ended up pleasantly surprised. The place is visually striking—fun decor, colourful walls, a...",
+          "author": "Nuwan Malawara Arachchi",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "LA LEÑA, Jr. De La Unión",
+      "cat": "Restaurant",
+      "lat": -12.049596099999999,
+      "lng": -77.03365980000001,
+      "buzz": 54,
+      "area": "Jirón de la Unión 763",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4.2",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://lalena.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=10583992085113077920&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 5002550",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Excellent service, Excellent staff, Great food, Great Atmosphere. I’ve been to this restaurant most of the times on my travels  to Peru and it’s alway...",
+          "author": "sean francis",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came here by fluke looking among so many options of Pollo a la Brasa and I didn't regret it. I think the big difference here was that chicken was co...",
+          "author": "Fernando Vergel",
+          "time": "4 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "I LOVED THIS PLACE! The chicken, the staff, the drinks ! Everything perfect! Highly recommended!",
+          "author": "Sisa Willka Waylla",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "ValeTodo DownTown",
+      "cat": "Bar",
+      "lat": -12.123733999999999,
+      "lng": -77.0307308,
+      "buzz": 53,
+      "area": "Ca. los Pinos 172",
+      "price": "S/",
+      "rating": "4.1",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://valetodo.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=14599767330002492687&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 997 582 618",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Every time I visit Lima I would go to this club. They have added more dance floors and diverse music in the last year or so. It's a lot bigger than be...",
+          "author": "A New American Life ຊີວິດແບບອະເມຣິກາໃຫມ່",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I don’t know if they are scamming or if they can charge you whatever they want.\n\nA couple weeks ago I went with some friends on a Saturday, in total 1...",
+          "author": "Danny Kang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ok so previous poor reviews Are outdated cos I just came back from the club and it was AWESOME! We were unsure if we should go because of some of the ...",
+          "author": "Anthony Teh",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pancho Fierro Café Bar",
+      "cat": "Cafe",
+      "lat": -12.0531401,
+      "lng": -77.0360172,
+      "buzz": 52,
+      "area": "Jirón de la Unión 1066",
+      "price": "S/",
+      "priceRange": "S/40~S/60",
+      "rating": "4.3",
+      "reviews": "876",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 876 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4085592376104651278&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 953 237 397",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 2:00 AM",
+        "Saturday: 9:00 AM – 2:00 AM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best place in Lima to have breakfast or lunch. Wonderful atmosphere and very diverse menu. Really recommend the pork tamal and the beef emp...",
+          "author": "Renato Muñoz",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "tastefully and elegantly restored 210 year-old home . cafe bar restaurant . good service, cakes-pastries, sandwiches, meals … service could be improve...",
+          "author": "Paul C",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This new branch is absolutely beautiful! The service is A1, especially the waitre Marco, who gives you some advice and info of the drinks as well as t...",
+          "author": "Rocio Muñoz",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Centro de Convenciones Festiva",
+      "cat": "Bar",
+      "lat": -12.0588424,
+      "lng": -77.041401,
+      "buzz": 49,
+      "area": "Av. Alfonso Ugarte 1439",
+      "price": "S/",
+      "rating": "4.1",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/ccfestiva",
+      "googleMapsUri": "https://maps.google.com/?cid=9090580029396256617&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 908 666 214",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 6:00 PM",
+        "Tuesday: 11:00 AM – 6:00 PM",
+        "Wednesday: 11:00 AM – 6:00 PM",
+        "Thursday: 3:00 – 6:00 PM",
+        "Friday: 3:00 – 6:00 PM",
+        "Saturday: 3:00 – 6:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "It is okay. Fast access in entance, several portable restrooms and cashiers for buying the beverages.\nThe bad part is the smell of handmade cigarettes...",
+          "author": "César Terrones",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "It was a club night, no food offered. Drinks were overpriced. Environment was okay. Bathrooms were tiny and messy.",
+          "author": "Freddie C",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good place for Heavy Metal concerts",
+          "author": "Julio Farfan",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC Ingeniería",
+      "cat": "Restaurant",
+      "lat": -12.0239125,
+      "lng": -77.0504972,
+      "buzz": 49,
+      "area": "Av. Eduardo de Habich 119",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant chain known for its buckets of fried chicken, plus combo meals & side",
+      "summary": "Restaurant chain known for its buckets of fried chicken, plus combo meals & sides.",
+      "websiteUri": "https://www.kfc.com.pe/",
+      "googleMapsUri": "https://maps.google.com/?cid=10454501345021354425&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 1 5050505",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Awesome Place!!!! Loved it!!! Great Music!!\nGreat Atmosphere!!!",
+          "author": "Ildefonso López Jr.",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice",
+          "author": "Martín Suyón Sánchez",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Ok",
+          "author": "Edith Otoya",
+          "time": "5 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    },
+    {
+      "name": "Come comelon",
+      "cat": "Restaurant",
+      "lat": -12.0519953,
+      "lng": -77.0429625,
+      "buzz": 41,
+      "area": "Pomabamba 155",
+      "price": "S/",
+      "priceRange": "S/20~S/40",
+      "rating": "3.2",
+      "reviews": "125",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.2 · 125 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12667003431824051639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+51 912 828 186",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I went on a Saturday with high expectations, but unfortunately, it's a place to try and not return to. You go to support the guys, but if the experien...",
+          "author": "Usuario",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "It's quite hot, but the staff is very attentive. The food isn't amazing, but it's fine for the price. The day I went, some dishes like chicharrón, arr...",
+          "author": "lissett borja",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Don't go to this place. A few weeks ago, my boyfriend and I went to the Jesus Maria location because of the ads they were posting on Instagram, and th...",
+          "author": "Camila Romero",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PEN",
+      "priceLevel": 2
+    }
+  ]
+}

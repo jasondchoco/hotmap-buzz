@@ -1,0 +1,1676 @@
+{
+  "id": "buenosaires",
+  "name": "Buenos Aires",
+  "nameKo": "부에노스아이레스",
+  "lat": -34.6037,
+  "lng": -58.3816,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:24.839Z",
+  "brief": [
+    "<strong>Güerrín</strong>이(가) 부에노스아이레스에서 Buzz 94으로 가장 뜨겁습니다. <strong>Paseo La Plaza</strong> (Buzz 90)과 <strong>El Cuartito</strong> (Buzz 85)이 뒤를 잇고 있습니다.",
+    "부에노스아이레스의 핫존: Av. Corrientes 1368, C1042 AAP, Talcahuano 937 일대. Buzz 80 이상 <strong>8곳</strong>.",
+    "부에노스아이레스 인기 카테고리: <strong>레스토랑</strong> (8곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Güerrín",
+      "cat": "피자",
+      "lat": -34.6041209,
+      "lng": -58.385982,
+      "buzz": 94,
+      "area": "Av. Corrientes 1368",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.7",
+      "reviews": "201.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 201.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 201.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1932년에 시작한 활기찬 레스토랑으로 전통 아르헨티나식 피자와 엠파나다를 맛볼 수 있습니다.",
+      "summary": "1932년에 시작한 활기찬 레스토랑으로 전통 아르헨티나식 피자와 엠파나다를 맛볼 수 있습니다.",
+      "websiteUri": "https://guerrin.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=13448541608268272525&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "음식 별 3개에서 4개로 수정합니다 ㅎㅎ\n오늘 지나가다가 사람들이 많이 없길래 모짜렐라랑 나폴리타나 조각피자로 하나씩 시켰어요. 먹어보니 피자 한쪽에 이정도 가격이면 피자 맛집이 맞는 것 같아요..ㅎㅎ\n근데 양파피자는 정말 왜 유명한지 모르겠어요;; 개인적으로 모짜렐라...",
+          "author": "김민수",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "소피아로렌부터 메시까지 다녀간 오래된 피자집이라서 부에노스아이레스 관광명소에요.\n한국식 피자를 좋아하는 분이라면 간단하게 조각 피자 드세요. 이탈리아 피자맛이라서 토마토소스와 생치즈 순수한 맛\nSabe a pizza que comí en Italia. El sabor ...",
+          "author": "día",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "메시와 마라도나가 다녀간 집! 소문 답게 양파 올라간 피자가 맛있었고 치즈도 듬뿍 올라가 있었어요 😊😊 레트로하면서 화려한 인테리어와 친절한 직원이 인상적이었어요!",
+          "author": "루내 LUNA",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paseo La Plaza",
+      "cat": "바",
+      "lat": -34.6044559,
+      "lng": -58.3902082,
+      "buzz": 90,
+      "area": "C1042 AAP",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "61.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 61.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 61.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plays, concerts & comedy performances, plus a canopied patio with restaurants & ",
+      "summary": "Plays, concerts & comedy performances, plus a canopied patio with restaurants & a Beatles museum.",
+      "websiteUri": "http://www.paseolaplaza.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=11026158680304479369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 6320-5300",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 1:00",
+        "화요일: AM 10:00 ~ AM 1:00",
+        "수요일: AM 10:00 ~ AM 1:00",
+        "목요일: AM 10:00 ~ AM 3:00",
+        "금요일: AM 10:00 ~ AM 3:00",
+        "토요일: AM 10:00 ~ AM 3:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저희는 위층에 있는 피카소 룸에서 연극을 보러 갔습니다.\n그곳은 음료나 간단한 음식을 즐기기에 아주 좋은 곳입니다. 저희는 스위스 의료 보험이 있어서 티켓 할인을 받았고, 공연 시작 40분 전에 VIP 라운지에 입장할 수 있었습니다. 혜택을 받으려면 보험 카드와 신분증...",
+          "author": "Karina Aguirre",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "플라자 산책로는 극장과 바에서 펼쳐지는 다양한 공연과 다채롭고 흥미로운 음식 문화를 즐길 수 있는 산책로입니다.\n\n입구는 코리엔테스 거리에 있습니다.\n\n강력 추천합니다.",
+          "author": "Sebastián C.",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 아름다운 곳이에요. 산책로를 따라 걷다 보면 소박한 카페부터 비틀즈 기념품 가게까지 모든 취향을 만족시키는 수많은 레스토랑이 있어요. 예산에 맞는 식당이 분명히 있을 거예요. 저는 이름은 기억나지 않지만 낮에 커피를 마시러 갔던 곳이 있는데, 위치를 보여드리기 위...",
+          "author": "Ismelda Manzanilla",
+          "time": "2주 전"
+        }
+      ],
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Cuartito",
+      "cat": "피자",
+      "lat": -34.5978004,
+      "lng": -58.385417600000004,
+      "buzz": 85,
+      "area": "Talcahuano 937",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.5",
+      "reviews": "39.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 39.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 39.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 분위기의 깔끔한 피자 전문점으로 치즈가 가득한 푸짐한 요리를 선보입니다.",
+      "summary": "활기찬 분위기의 깔끔한 피자 전문점으로 치즈가 가득한 푸짐한 요리를 선보입니다.",
+      "websiteUri": "https://www.instagram.com/cuartito_paginaoficial/?hl=es",
+      "googleMapsUri": "https://maps.google.com/?cid=2901540200274937279&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4816-4331",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:30 ~ AM 12:00",
+        "수요일: PM 12:30 ~ AM 12:00",
+        "목요일: PM 12:30 ~ AM 12:00",
+        "금요일: PM 12:30 ~ AM 12:00",
+        "토요일: PM 12:30 ~ AM 12:00",
+        "일요일: PM 12:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "손님에 비해 종업원 수가 적어서 주문도 느리고 피자도 느리게 나왔어요 근데 충격적이게도 피자안쪽이 차갑게 나와서 다시 데우느라 또 늦었어요 맛은 평범합니다 모든게 늦어서 옆 주차장에서 주차비 2시간 비용을 냈어요..",
+          "author": "연근",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "피자를 안 좋아해서일 수도 있지만 특별한진 모르겠어요.\nA hot and cheesy pizza which is unique but didn't make me wanna come again. U might like it better than me if you're in...",
+          "author": "Jiyi Um",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "워낙 유명해서 들린곳\n맛있지만 두툼 바삭 도우와 양파의 씹히는 감이 치즈와 잘 어울림\n근데 한번 정도면 될듯ㅎ",
+          "author": "Tara Lee",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Tortoni",
+      "cat": "카페",
+      "lat": -34.6086531,
+      "lng": -58.3782121,
+      "buzz": 85,
+      "area": "Av. de Mayo 825",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.5",
+      "reviews": "39.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 39.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 39.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Iconic French-style cafe opened in 1858, favorite haunt of the cultural elite wi",
+      "summary": "Iconic French-style cafe opened in 1858, favorite haunt of the cultural elite with live tango.",
+      "websiteUri": "http://www.cafetortoni.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=5911962012960146477&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4342-4328",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "줄 섰다가 커피 마시기.\n11시 쯤 갔는데\n문 앞에 한 이십명 줄 서 있었다.\n기다리다  들어가니 상당히 좌석이 많은데도\n꽉 차 있고\n거의 관광객같았다.\n카페라기 보다 역사박물관 같은..\n저 안쪽으로는 여러 역사가 담긴 사연들을 담은 몇 개의 공간이 있었다.\n커피 두 ...",
+          "author": "큰언니",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한번 가볼만한 카페입니다. 맛보다는 역사적인 곳이기에 의미가 큽니다. 카페 안은 좀 시끄럽고 산만합니다. 커피맛에 중요도를 두지말고 그냥 가보세요.",
+          "author": "지아나쌜리",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "아르헨티나는 정말 실망스러운 곳입니다. 왜일까요?\n바로 이런 관광지 레스토랑의 어처구니없는 서비스 때문입니다. 식사를 마친 후 아무리 기다리고 눈을 마주치려 두리번거려도 오지않는 종업원. 가방을 챙기고, 카메라도 챙기고, 지갑을 뒤적거려도 오지 않아, 음식값만 테이블위...",
+          "author": "강병연",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Desarmadero Bar/Session",
+      "cat": "바",
+      "lat": -34.5942369,
+      "lng": -58.42443099999999,
+      "buzz": 83,
+      "area": "Gorriti 4295",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.6",
+      "reviews": "19.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 19.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.desarmadero.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=10853807526781890693&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 6737-6903",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 3:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 2:00",
+        "목요일: PM 12:00 ~ AM 2:00",
+        "금요일: PM 12:00 ~ AM 3:00",
+        "토요일: PM 12:00 ~ AM 3:00",
+        "일요일: PM 12:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 멋진 경험이었어요! 분위기도 좋고 서비스도 훌륭한 바였어요. 가장 놀라웠던 건 음식이었는데, 카바레와 스테이크를 주문했는데 정말 환상적이었어요.\n\n음식은 10분 정도 만에 나왔고, 직원분들도 정말 친절했어요. 가격도 합리적이었고, 스크린 몇 개로 볼거리도 풍성하고...",
+          "author": "Jim Celis",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "지난번 부에노스아이레스 여행에서 저희가 가장 자주 갔던 바입니다. 맥주 종류도 다양하고 품질도 정말 훌륭했어요. 저녁 식사를 하러 갔던 날에는 버거, 스테이크, 소꼬리 엠파나다를 시켰는데, 바 음식치고는 정말 최고였습니다. 서비스도 훌륭하고 분위기도 최고였어요. 너무 ...",
+          "author": "Fernando Damus",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기도 좋고, 음악 소리도 대화에 방해되지 않을 정도로 적당합니다. 서비스는 훌륭하고 신속하며, 맥주도 품질이 좋습니다. 샤퀴테리 보드는 식사 전에 가볍게 즐기기 좋고, 치즈와 콜드컷도 맛있습니다. 새로 나온 디저트도 추천해 주셨는데, 아주 부드럽고 맛있었습니다.",
+          "author": "Kevin Perez-Knees",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Conga",
+      "cat": "레스토랑",
+      "lat": -34.6108812,
+      "lng": -58.4090904,
+      "buzz": 82,
+      "area": "La Rioja 39",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.5",
+      "reviews": "29.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 29.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 29.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Peruvian comfort food, seafood & organic salads served in an easygoi",
+      "summary": "Traditional Peruvian comfort food, seafood & organic salads served in an easygoing restaurant.",
+      "websiteUri": "https://www.instagram.com/lacongaresto",
+      "googleMapsUri": "https://maps.google.com/?cid=9245157041483551038&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6150-9045",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ PM 11:45",
+        "화요일: AM 11:45 ~ PM 11:45",
+        "수요일: 휴무일",
+        "목요일: AM 11:45 ~ PM 11:45",
+        "금요일: AM 11:45 ~ PM 11:45",
+        "토요일: AM 11:45 ~ PM 11:45",
+        "일요일: AM 11:45 ~ PM 11:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "페루 음식을 좋아한다면 무조건 이곳으로 오세요. 최고의 페루 음식 레스토랑!!\n세비체와 튀김도 맛있지만 다른 메뉴도 전부 추천합니다. 서비스도 빠르고 유쾌합니다!!\n가격도 싸고 음식의 양도 많아요. 강력하게 추천합니다.",
+          "author": "Regina jy Shin",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "막대한 양과 괜찮은 맛",
+          "author": "이축구",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "페루음식 굿",
+          "author": "신방울",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS"
+    },
+    {
+      "name": "Rapanui",
+      "cat": "카페",
+      "lat": -34.594241,
+      "lng": -58.3997239,
+      "buzz": 80,
+      "area": "Arenales 2302",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "17.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 17.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 17.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rapanui.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=230040117900635800&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 810-888-7272",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 1:00",
+        "화요일: AM 10:00 ~ AM 1:00",
+        "수요일: AM 10:00 ~ AM 1:00",
+        "목요일: AM 10:00 ~ AM 1:00",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이스크림 초콜렛 다 맛있어요! :) 직원이 영어도 잘하고, 코코넛좋아하는 사람이면 Glaciar de coco 아이스크림 좋아요",
+          "author": "김수진",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "많이 안 달고 특이한 맛의 아이스크림.\n라즈베리맛이 유명하다고 합니다.\n제일 작은사이즈 맛 2개 고르는데 4000페소",
+          "author": "정유진",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "요즘 정말 핫하다고 들어서 helados를 먹기 위해 방문했습니다. 좋았어요! 사람이 많아서 길에서 그냥 막아도 좋았습니다.",
+          "author": "Jeonguk Park",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rapanui",
+      "cat": "카페",
+      "lat": -34.587996499999996,
+      "lng": -58.4231082,
+      "buzz": 80,
+      "area": "Malabia 2014",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "17.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 17.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 17.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rapanui.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=14920513700941290369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 810-888-7272",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "엄청나게 막 맛있진않지만 가볼만 해요\n젤라또가 크리미하고 진해요 !\n\n피스타치오는 생각보다 싱거워서?  별로 였음.\n분위기도 좋고 늦게까지 영업해요\n늘 사람들로 북적 거리고 많은종류의\n초코릿이나 커피등 음료도다양 하게\n주문할수있어서 인기 있는 이유를 알겠더라구요\n젤라또...",
+          "author": "Aki Aki",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이스크림 별로 안 좋아하는데 이 집 또간집이여요\n피스타치오랑 초콜릿+아몬드로 드세요\n아니면 이 조합 너무 달 거 같으면 패션후루츠+키위 맛이나 베리맛 드세요 상큼해서 입 정화시켜주기 딱입니다\nAlfajores 쿠키도 선물 사가려고 했는데 여러집들 중에 이 집 거가 제...",
+          "author": "말하는감자",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "요즘 핫한 수제 쵸코릿과 아이스크림,커피가 맛있는..옛집을 개조한 마당과 정원이 있는 분위기있는 카페테리아..",
+          "author": "종선이",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Ateneo",
+      "cat": "카페",
+      "lat": -34.604081799999996,
+      "lng": -58.3754171,
+      "buzz": 76,
+      "area": "C1005 AAH",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "12.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 12.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yenny-elateneo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5605936385099168384&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5420-2938",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "문닫는 시간에 방문하여 내부를 샅샅이 보지는 못했지만 세상에서 가장 아름다운 서점이라고 하기에는 턱없이 부족해 보였습니다.",
+          "author": "이혜숙",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "서점 안으로 들어가자미자 아름다운 공간에 탄성이 저절로 나온다! 자유롭게 책 읽는 사람들과 함께 공간을 둘러보면 예술적 영감이 우리를 얼마나 행복하게 해주는지 새삼 깨닫게된다!",
+          "author": "임소영I'msoyoung",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "뛰어난 아이디어와 좋은 써비스로 특별한 경험을 할수 있는 호텔입니다",
+          "author": "보물탐험대[숨겨진 여행 비법]Treasure hunter",
+          "time": "3년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Las cuartetas",
+      "cat": "피자",
+      "lat": -34.603636,
+      "lng": -58.3785832,
+      "buzz": 76,
+      "area": "Av. Corrientes 838",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.2",
+      "reviews": "32.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 32.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Substantial pizzas & a take-out option offered in a down-to-earth space with a t",
+      "summary": "Substantial pizzas & a take-out option offered in a down-to-earth space with a terrace.",
+      "websiteUri": "http://www.facebook.com/lascuartetas",
+      "googleMapsUri": "https://maps.google.com/?cid=9458007075236811819&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4326-0171",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: PM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "더 이상 찾아 헤맬 필요 없어요! 바로 여기 있습니다. 코리엔테스 거리에서, 아니 감히 부에노스아이레스 전체에서 최고의 모짜렐라 피자라고 감히 말할 수 있죠. 크리미한 식감, 노릇노릇한 겉면, 푸짐한 양, 은은한 소스, 그리고 폭신한 도우까지, 이 피자는 그 어떤 곳과...",
+          "author": "Thomas Veneciano",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "부에노스아이레스에서 가장 유명한 피자집 중 하나라는 점을 감안하면 기대치가 너무 높았던 것 같습니다.\n\n모짜렐라 피자는 독특하고 개성 있는 맛이 있어서 좋았습니다. 맛있긴 했지만, 특별히 훌륭하다고는 할 수 없었습니다. 파이나는 두껍고 바삭하지 않아서 별로였고, 게다가...",
+          "author": "Delfina Trani",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "가장 유명한 피자집들을 탐방하는 여정의 두 번째 목적지였던 이곳은, 경험 자체는 흠잡을 데 없었지만, 가장 중요한 요소인 피자 맛에 있어서는 다른 곳들에 비해 확실히 뒤처진다는 것을 느꼈습니다. 아늑하고 비교적 작은 공간에는 전형적인 부에노스아이레스 피자집 분위기가 물...",
+          "author": "Agus Mansilla",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Don Julio Parrilla",
+      "cat": "레스토랑",
+      "lat": -34.5863164,
+      "lng": -58.424268899999994,
+      "buzz": 75,
+      "area": "Guatemala 4699",
+      "price": "AR$",
+      "rating": "4.4",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 18.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular destination for classic steaks, local dishes & a long wine list in an in",
+      "summary": "Popular destination for classic steaks, local dishes & a long wine list in an intimate ambiance.",
+      "websiteUri": "https://www.parrilladonjulio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6868543431240214617&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4831-9564",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "화요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "수요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "목요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "금요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "토요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "일요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "워크인으로 예약은 쉬운듯 하나 예약을 해도 대기시간이 있고 음식 나오는데 까지 5억년 걸림..\n그리고 안심 스테이크는 생각보다 별로였고(아르헨티나 스테이크 첫 식당이었는데 여행끝난 지금, 더 맛있는곳이 많다고 생각함) 곱창은 처음에 받은게 못먹을 정도로 너무너무 오버쿡...",
+          "author": "はやし",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고에요\n모든게 완벽합니다.\n고기는 안심스테이크가제일맛있고 부드러운것같아요 어떤부위를 먹어도 너무맛있긴한데\n안심 외에 다른부위는\n약간 질겼던거같아요.\n너무 맛있고 서비스에감동받아 이틀연속으로갔었어요❤︎\n혼자와서 스테이크먹는 여성분도있더라구요.\n그래서 여행중에\n혼자라도 ...",
+          "author": "Aki Aki",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "평생 스테이크 먹어본게 몇개 없으면 “상징성”으로 먹어볼만함.. 여기저기 다니면서 스테이크 먹어본적이 많고 본인의 스테이크 단골집이 있고 하면 기대컨 세게하고 가야함.. 모예하/친출라-한국곱창이랑 특수부위가 너무 잘돼있어서 높은 확률로 실망할것임 립아이-맛있었음 근데 ...",
+          "author": "Amy",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Siga La Vaca",
+      "cat": "레스토랑",
+      "lat": -34.6186791,
+      "lng": -58.3651279,
+      "buzz": 75,
+      "area": "Av. Alicia Moreau de Justo 1714",
+      "price": "AR$",
+      "priceRange": "AR$40,000~AR$50,000",
+      "rating": "4.2",
+      "reviews": "29.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 29.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://sigalavaca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3219113111309737762&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4315-6801",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "음료나 술+부페+디저트가 총 595페소. 고기자체는 그렇게 질이 좋은 편은 아니었다. 굽기 상태도 너무 바싹 구워져있고. 본인이 많이 먹을 수 있다면 그냥 한번정도 와볼만한, 그정도 퀄리티.",
+          "author": "CKmom",
+          "time": "7년 전"
+        },
+        {
+          "rating": 1,
+          "text": "지갑 도난 사건이 많이 일어나는 것 같음. 가게는 가방을 케이블타이로 의자에 묶음. 도난 사고 발생 시 책임을 지지 않음.",
+          "author": "정용진",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식 질도 좋고 맛도 있어요. 무엇보다 1인 와인 한병 공짜",
+          "author": "백태인",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Teatro Picadero",
+      "cat": "바",
+      "lat": -34.6037757,
+      "lng": -58.3933812,
+      "buzz": 73,
+      "area": "Enrique Santos Discépolo 1857",
+      "price": "AR$",
+      "rating": "4.7",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 10.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.teatropicadero.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=15080159767500849523&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5199-5793",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:30~8:00",
+        "화요일: PM 4:30~8:00",
+        "수요일: PM 4:30~8:00",
+        "목요일: PM 4:30~10:00",
+        "금요일: PM 4:30~10:00",
+        "토요일: PM 4:30~10:00",
+        "일요일: PM 4:30~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저희는 마누 파네고의 1인극 'LE FRIGÓ by Copi'를 보러 갔는데, 정말 환상적이었어요! 마누의 다재다능함은 정말 놀라웠습니다!!!! 극장 객석에서 보는 풍경도 최고였어요. 자리가 없어서 높은 층에 앉았는데, 완벽한 시야를 확보할 수 있었죠!! 그리고 바/레...",
+          "author": "Nancy Molina KutiMayu Sanadora Chamánica",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "강당 외에도 극장에는 작은 레스토랑도 있습니다.\n입구에서는 다양한 연극 작품을 관람할 수 있습니다.\n극장은 깨끗하고, 레스토랑에서 식사를 하기 싫다면 앉아서 기다릴 수 있는 벤치도 있습니다.\n제가 연극을 관람한 강당은 깨끗하고 편안했습니다. 안내원들도 매우 친절했습니다...",
+          "author": "Andrea Lorusso",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "훌륭한 연극 '가족(여성 명사)'은 연말 가족 모임에서 흔히 벌어지는 가족 드라마와 갈등을 유쾌하게 그려냅니다. 좋은 메시지도 담고 있어요. 신선하고 재미있는 뮤지컬 코미디로, 배우들의 훌륭한 연기와 라이브 밴드의 연주가 돋보입니다.",
+          "author": "Marcelo Gimenez Natale",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Quotidiano Bar de Pasta Alto Palermo",
+      "cat": "레스토랑",
+      "lat": -34.5881465,
+      "lng": -58.409887000000005,
+      "buzz": 72,
+      "area": "Arenales 3360",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$60,000",
+      "rating": "4.4",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 15.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/il_quotidiano",
+      "googleMapsUri": "https://maps.google.com/?cid=1846236678118238490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 2157-7858",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "오늘 남편과 친구와 함께 저녁 식사를 하기 위해 방문했으나  도착했을때 부터 매우 실망스러운 경험을 했습니다.\n\n1.자리 배치 문제\n입구에서 10분 이상을 기다리고 매니저가 몇 명인지 물었을때, 저희 셋 모두 “세 명”이라고 동시에 대답했음에도 불구하고, 두 명으로 알...",
+          "author": "Seola Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식은 정말 훌륭하고 맛있었어요. 송아지 토르텔로니와 트러플 리코타 라비올리를 주문했는데 둘 다 아주 맛있었습니다. 다른 요리들도 꼭 먹어보고 싶어요. 레모네이드도 시켰는데 아주 맛있었습니다.\n\n직원분들도 친절했고 주문한 음식도 빨리 가져다주셨어요. 다음에 부에노스아이...",
+          "author": "Constanza",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이탈리아에서 먹는 것처럼 맛있는 파스타를 즐길 수 있는 최고의 장소예요. 더운 날씨에 딱 맞는 멋진 분위기에서 식사를 할 수 있었죠. 다양한 메뉴를 시도해 봤는데 모두 맛있었고, 서비스도 훌륭했어요. 모든 요리와 디저트를 강력 추천합니다. 특히 둘세 데 레체 크림이 들...",
+          "author": "Sandra Elis",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "McDonald's",
+      "cat": "아메리칸",
+      "lat": -34.611218099999995,
+      "lng": -58.3659105,
+      "buzz": 71,
+      "area": "Av. Alicia Moreau de Justo 1190",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.1",
+      "reviews": "20.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 20.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=10015770497630869656&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: AM 12:00~1:00, AM 6:00 ~ AM 1:00",
+        "수요일: AM 6:00 ~ AM 1:00",
+        "목요일: AM 6:00 ~ AM 1:00",
+        "금요일: AM 6:00 ~ AM 12:00",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "모든 종류의 카드가 다 에러가 나서 꼭 카운터로 가서 재결제 해야하고, 커피 맛 최악이고, 알바들이 절약정신이 아주 투철한지 아이스크림은 다른 매장들 대비 아주 조금만 줌.",
+          "author": "C.",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "매장이 지저분하고 30분째 번호를 부르지 않아서 물어보니 음료주문한 사람은 영수증 들고오면 바로 준다 함. 커피를 주문했는데 한입 먹고 안 먹음 너무 맛이 없어요!!",
+          "author": "vivianna",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 좋은 맥도날드.",
+          "author": "한강식",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Bistecca",
+      "cat": "일식",
+      "lat": -34.6206635,
+      "lng": -58.3649744,
+      "buzz": 71,
+      "area": "Av. Alicia Moreau de Justo 1890",
+      "price": "AR$",
+      "priceRange": "AR$50,000~AR$60,000",
+      "rating": "4.2",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 18.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://reservas.wokiapp.com/UocR",
+      "googleMapsUri": "https://maps.google.com/?cid=18209938418839698728&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5302-7617",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~4:00, PM 8:00 ~ AM 12:00",
+        "화요일: PM 12:00~4:00, PM 8:00 ~ AM 12:00",
+        "수요일: PM 12:00~4:00, PM 8:00 ~ AM 12:00",
+        "목요일: PM 12:00~4:00, PM 8:00 ~ AM 12:00",
+        "금요일: PM 12:00~4:00, PM 8:00 ~ AM 1:00",
+        "토요일: PM 12:00~4:00, PM 8:00 ~ AM 1:00",
+        "일요일: PM 12:00~4:00, PM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "\"소문난 잔치에 먹을 것 없다.\"\n\n값비싼 가격에 비해 터무니없이 부족한 음식 종류, 종업원의 인종차별(다른 테이블은 물 주문하면 잔에 따라줬으나 우리 테이블은 물병만 턱 놓고 가버림-겁나 어이없었음), 디저트가 그나마 먹을 만하다는 리뷰를 보고 갔으나 아무리 찾아도 ...",
+          "author": "Jiyoung Yoon",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "브라질 슈하스코보다 훨씬 낫다..",
+          "author": "Ahalan Kang",
+          "time": "9년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 만족스러웠어요. 규모가 좀 더 클 줄 알았는데, 그래도 괜찮았어요. 식당은 작은 편이라 토요일 저녁에는 사람이 많았지만, 오래 기다리지 않아도 돼서 좋았어요.\n\n가장 맛있었던 메뉴는 마탐브레 아 라 피자, 화덕 말파티, 그리고 칼라마리였어요. 스시는 아주 훌륭하진...",
+          "author": "Marcos Nome",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Confitería La Ideal",
+      "cat": "카페",
+      "lat": -34.603919,
+      "lng": -58.3795207,
+      "buzz": 69,
+      "area": "Suipacha 384",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$60,000",
+      "rating": "4.5",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 12.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://laideal.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=4224442118722690692&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6801-1519",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "멋진 분위기 속에서 앤티크한 부에노스 아이레스의 분위기를 느껴보세요! 애프터눈 티 세트는 보기에도 예쁘지만 맛도 아주 좋아요! 😆😆",
+          "author": "루내 LUNA",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "한번쯤 경험으로 괜찮습니다.\n호텔 가격,호화로운 과거의 잔재를 경험할수 있습니다.\n여성분들이 애프터눈 티를 즐기는 모습이\n이 나라 국민소득으로 볼때 이해가 되지 않는 모습을 볼수 있습니다.\n유럽의 화려한 카페를 상상하기엔 실망스러울수 있습니다",
+          "author": "Jane Choi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아름다운 장소이고 분위기도 너무 좋습니다.",
+          "author": "Xavi J",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Santos Manjares",
+      "cat": "스테이크",
+      "lat": -34.5979072,
+      "lng": -58.38032459999999,
+      "buzz": 67,
+      "area": "C1057 AAN",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.6",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4879165462438535817&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6050-2225",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4일 연속방문하여 맛있게 식사 했습니다. 스테이크 정말 맛있어요. 식전 빵과 소스가 입맛을 돋워주고 안심과 아사도 갈비부준 스테이크가 제일 맛있었어요. 기본이 350g이고 대용량도 있어요. 추천해주신 와인도 스테이크랑 아주 잘 어울렸어요. 직원분들이 매우 친철하고 유쾌...",
+          "author": "sukhee yoo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "가성비 가게에요.\n웨이팅 리스트가 있고 생각보다 줄이 빨리 빠져요.\n직원들이 친절했어요.\n현금 결제하면 15% 할인돼요. 유로도 사용이 가능하긴한데 환율을 1유로에 1430페소 밖에 안쳐줘서 비추천해요.",
+          "author": "한강식",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2번 째 리뷰남겨요. 이번에는 오조데뷔페랑 아사도 숏트립(LA갈비) 시켰어요~ 이번에는 미디움시켰는데, 딱 좋았어요~ 단면 참고하세요^^ 양이 역시 많은데 고기가 야들야들해서 꿀떡꿀떡 넘어갔습니다. 굽기도 딱 좋고, 레드와인도 듬뿍주시고, 현금할인도 있어서 개인적으로 ...",
+          "author": "김민수",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Mala Pub",
+      "cat": "바",
+      "lat": -34.5709011,
+      "lng": -58.422129,
+      "buzz": 67,
+      "area": "C1425 ABL",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.2",
+      "reviews": "15.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 15.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lamala.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=17498767496437616373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4033-3546",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: PM 7:00 ~ AM 3:00",
+        "목요일: PM 7:00 ~ AM 3:00",
+        "금요일: PM 8:00 ~ AM 4:00",
+        "토요일: PM 8:00 ~ AM 4:00",
+        "일요일: PM 7:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋은 장소와 분위기, 음식은 평범했고 특별할 게 없었어요. 저는 특제 소스를 곁들인 감자튀김을 주문했는데, 직원분이 3명이 나눠 먹을 수 있다고 하셨어요. 솔직히 직원분이 가져다주셨을 때는 한 사람 분량 정도로 양이 적었고, 그다음 치킨 롤이 나왔어요. 평범했지만 맛있...",
+          "author": "Nicolas Malysa",
+          "time": "5달 전"
+        },
+        {
+          "rating": 1,
+          "text": "지금 레스토랑에 있는데, 지금까지는 다 괜찮은데, 안에 들어가고 싶다고 요청했는데 바깥 테이블을 주셨다는 것만 빼고요. 제 별점은 따뜻한 맥주를 주문하고 정중하게 바꿔달라고 부탁했는데 거절당해서 별 하나 드립니다.\n\n참고로, 저희는 인원이 많아서 음식과 음료를 많이 먹...",
+          "author": "Daniel Roldan",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "웨이터들은 정말 엉망이에요. 손님이 많은 건 알지만, 서비스 개선이 정말 필요해요.\n주문한 음식이 나오기까지 한 시간이나 걸렸어요. 어떤 사람들은 먹고도 음료가 없었어요. 채식 버거를 주문했는데 치즈가 없어서 치즈가 들어간 버거를 사려고 가져갔는데, 치즈 없이 다시 왔...",
+          "author": "Lucia M. Garcia",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Madero Tango",
+      "cat": "레스토랑",
+      "lat": -34.623844999999996,
+      "lng": -58.3638165,
+      "buzz": 66,
+      "area": "C1107 C1107AFP",
+      "price": "AR$",
+      "rating": "4.3",
+      "reviews": "12.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 12.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious venue offering a dinner with Argentinian cuisine alongside tango & musi",
+      "summary": "Spacious venue offering a dinner with Argentinian cuisine alongside tango & musical performances.",
+      "websiteUri": "https://www.maderotango.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=11931821010733096468&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5239-3009",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:30 ~ AM 12:00",
+        "화요일: PM 7:30 ~ AM 12:00",
+        "수요일: PM 7:30 ~ AM 12:00",
+        "목요일: PM 7:30 ~ AM 12:00",
+        "금요일: PM 7:30 ~ AM 12:00",
+        "토요일: PM 7:30 ~ AM 12:00",
+        "일요일: PM 7:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "탱고가 이렇게 멋진 춤이구나 라는 생각이 들 정도로 환상적인 무대 입니다. ^^\n식사 포함된 가격인데, 음료는 무한 제공됩니다. ~~",
+          "author": "WS Lee",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "공연 재미 있습니다.",
+          "author": "배지현",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "Não indico pra quem paga somente para ver o show…\nCompramos a entrada para ver o show de tango, sem o jantar porque iríamos em outro restaurante após ...",
+          "author": "Natali Vieira",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Parrilla Peña",
+      "cat": "레스토랑",
+      "lat": -34.601032499999995,
+      "lng": -58.39158,
+      "buzz": 65,
+      "area": "Rodríguez Peña 682",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$80,000",
+      "rating": "4.5",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/parrillitapena?igsh=bXF1dHVvbGFuOXo4",
+      "googleMapsUri": "https://maps.google.com/?cid=9292897202349173970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4371-5643",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "화요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "수요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "목요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "금요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "토요일: PM 12:00~4:00, PM 7:00 ~ AM 12:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "고기 추천합니다.  엠빠나다도 엄청 맛있어요. 그러나 파스타를 시켰으나 절망적인 음식이었습니다. 절대 먹지 마세요.",
+          "author": "지아나쌜리",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "자리 앉자마자 빵과 엠빠나다 갖다주네요. 유명한 식당답게 서빙 속도가 빠릅니다. 미디움으로 주문한 고기는 매우 부드러웠고  육즙이 살아있습니다. 치미추리 샐러드 모두 맛있습니다. 손님들이 많아서 기다리게 될수도 있습니다. 일찍 가는걸 추천합니다.",
+          "author": "Xavi J",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "추천함 립아이 드세요. 제가 먹었을때 3만페소 정도 였음. Provoleta도 추천 ! 엠파나다 하나 공짜로 줌. 맛있음 저녁에만 열고 시작하는 시간에 가면 줄 안서도 됨.",
+          "author": "정규",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Preferido de Palermo",
+      "cat": "레스토랑",
+      "lat": -34.5854137,
+      "lng": -58.4253412,
+      "buzz": 63,
+      "area": "Jorge Luis Borges 2108",
+      "price": "AR$",
+      "rating": "4.4",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 9.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://elpreferido.meitre.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9615951134450332531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4774-6585",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "화요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "수요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "목요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "금요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "토요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00",
+        "일요일: AM 11:30 ~ PM 4:00, PM 7:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "분위기도좋고 서비스도 좋았어요 ! !\n이곳의\n시그니처 메뉴인\nMilanesa 를 먹기위해갔어요\n\nDon Julio Parrilla 같은 사업자가 오픈한\n가게라 해서 너무 기대했나봐요 ㅜ ㅜ\n무난하게 다 맛있긴 한데. . . .\n일본에서 흔히 먹는 1200~1300엔짜리...",
+          "author": "Aki Aki",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바 자리에 앉은 것은 행운입니다. 멋진 주방입니다. 양이 많아서 여러가지 시켜 먹을 수 없는게 아쉬워요. 모든 음식이 맛있습니다.",
+          "author": "멍멍뭉 (멍뭉)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "아르헨티나 온지 35일째다 그동안 여러번 밀라네사를 먹어 보았지만 역시 이곳이 밀라네사 로\n유명한 식당 답게 육질이나 고기의 향 신선도등 등\n친절한 종업원들 모두 최고의 식당 답다",
+          "author": "김종근",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Club del Progreso Restaurante",
+      "cat": "레스토랑",
+      "lat": -34.6053152,
+      "lng": -58.385479999999994,
+      "buzz": 61,
+      "area": "Sarmiento 1334",
+      "price": "AR$",
+      "rating": "3.9",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 12.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.clubdelprogresorestaurante.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18099471889947197287&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4372-3350",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식 품질이 훌륭하고 모든 재료가 신선하고 맛있습니다. 그릴 담당자는 정말 최고예요. 원하는 부위대로 고기를 정확하게 구워줍니다.\n\n그리고 알란 소사의 서비스 덕분에 더욱 만족스러운 경험이었어요. 그는 매우 세심하게 신경 써주었고, 한 번도 우리 테이블을 소홀히 하지 ...",
+          "author": "Agustina Ruiz",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "식사하기에 정말 아름다운 곳입니다. 겉모습은 소박해서 지나치기 쉽지만, 내부는 멋진 다이닝룸과 잘 꾸며진 바가 있어 매우 아름답습니다. 음식도 맛있었고, 음료도 훌륭했습니다. 특히 친절하고 세심한 서비스를 제공해준 이반 가브리엘에게 깊은 인상을 받았습니다. 청소 직원들...",
+          "author": "María Belén Repetto",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "건물과 내부 분위기는 정말 멋졌습니다. 역사 유적지답게 독특한 매력을 발산합니다. 주변 지역과 블록들은 기업과 주민들이 도심을 떠나면서 노후화되고 관리가 소홀해진 흔적이 보입니다. 저는 아래층 레스토랑에서 식사를 했는데, 식사 경험은 좋았습니다. 다만 아쉬운 점은 오후...",
+          "author": "Sergio Delgado",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pippo Paraná",
+      "cat": "이탈리안",
+      "lat": -34.6046968,
+      "lng": -58.388113000000004,
+      "buzz": 59,
+      "area": "Paraná 356",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.1",
+      "reviews": "11.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 11.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pippo.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=753617388106102906&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4374-6365",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "변함없는 맛!",
+          "author": "Favio Son",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 최고였어요! 몇 년 동안 가고 싶었는데 계속 미루기만 했거든요. 드디어 가보니 왜 진작 안 왔을까 후회되네요! 가게가 꽉 차 있었는데도 10분도 안 돼서 음식이 나왔어요! 양도 엄청 많았고요!! 토마토 소스와 페스토(소스에 고기가 들어있어요)를 곁들인 베르미첼리와...",
+          "author": "Diegote",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "줄을 서서 7분 정도 기다렸습니다. 서비스는 매우 신속했습니다. 빵은 갓 구워져 맛있었어요. 저는 시금치와 리코타 라비올리에 네 가지 치즈 소스를 곁들여 주문했는데, 소스가 약간 가벼운 편이었습니다. 라비올리 자체는 맛있었지만, 조금 더 따뜻했으면 좋았을 것 같아요. ...",
+          "author": "Cintia Orellana",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paulin",
+      "cat": "바",
+      "lat": -34.6044846,
+      "lng": -58.375713299999994,
+      "buzz": 58,
+      "area": "Sarmiento 635",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.4",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://paulin.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=13852106766400102342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 2691-6864",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절한 직원, 좋은 분위기. 빠른 서비스, 맛있는 샌드위치.\n최고의 샌드위치 가게라는 이름에 걸맞는 좋은 까페!!!\n좋은 가격에 푸짐한 음식, 이곳에 가면 만족할 겁니다 ^^ 추천",
+          "author": "Regina jy Shin",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "저희는 카페 폴린 본점 바로 옆에 있는 지점에 방문했습니다. 아늑한 바 분위기 대신, 아주 편안한 안락의자와 넓고 깔끔한 공간에 모던한 분위기가 물씬 풍겼습니다. 가장 좋았던 점은 본점 폴린 메뉴에 있는 샌드위치를 ​​대부분 주문할 수 있다는 것이었습니다. 물론, 크기...",
+          "author": "Alejandra Cigno",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "적어도 일생에 한 번은 경험해 볼 만한 곳입니다. 주방에서 나오기 전 샌드위치가 벨을 울리며 카운터 아래로 미끄러져 내려오는 독특한 경험을 할 수 있는 곳은 흔치 않으니까요. (감자칩, 양상추, 심지어 빵가루 입힌 치킨 커틀릿 조각까지 남겨두고 내려오기도 합니다. 물론...",
+          "author": "Fabian Guerreiro",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "아메리칸",
+      "lat": -34.5881841,
+      "lng": -58.4210906,
+      "buzz": 58,
+      "area": "Av. Raúl Scalabrini Ortiz 2034",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "3.8",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 12.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=17902833918174242991&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "그냥 맥도날드랑 다를 게 없어요. 그냥 그 자체로 괜찮은 것 같아요. 소스 디스펜서가 없는 건 좀 아쉬웠는데, 아르헨티나에서 처음 가보는 곳이라 여기서는 흔한지 잘 모르겠네요. 결제 수단에 따라 할인을 받을 수 있는 방법이 여러 가지 있다는 점은 좋았는데, 예산이 빠듯...",
+          "author": "Enrique De La Rosa",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 맥도날드에서의 경험은 정말 훌륭했습니다. 처음부터 끝까지 서비스가 완벽했어요. 계산대 직원은 정말 친절했고, 항상 웃는 얼굴로 포인트를 적립하기 위해 앱을 업데이트하는 방법을 친절하게 설명해 주었습니다 (다른 지점에서는 잘 알려주지 않는 부분이죠).\n\n서비스도 매우...",
+          "author": "Nazarena Touzet Spies",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맥도날드를 산 지 10년쯤 된 것 같았어요. 프렌즈 세트로 골랐죠.\n채식 메뉴가 있었으면 좋았을 텐데, 내용물을 전부 나눠줘야 했어요.\n아쉬운 건 제가 갔을 때 장난감이 다 있지 않았다는 거예요. 두세 개 정도만 보여줘서 나머지는 다른 데서 사야 했어요.",
+          "author": "Gabriela B.",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trade Sky Bar",
+      "cat": "바",
+      "lat": -34.603189199999996,
+      "lng": -58.370649500000006,
+      "buzz": 57,
+      "area": "Av. Corrientes 222 piso 19",
+      "price": "AR$",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary inside-outside rooftop bar & lounge offering tapas plates alongside",
+      "summary": "Contemporary inside-outside rooftop bar & lounge offering tapas plates alongside wine & cocktails.",
+      "websiteUri": "http://www.tradeskybar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15860443163526338522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 1:00",
+        "화요일: PM 6:00 ~ AM 1:00",
+        "수요일: PM 6:00 ~ AM 1:00",
+        "목요일: PM 6:00 ~ AM 1:00",
+        "금요일: PM 6:00 ~ AM 2:00",
+        "토요일: PM 6:00 ~ AM 2:00",
+        "일요일: PM 6:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "테라스도 아름답고, 레스토랑도 훌륭해요! 테라스는 좀 더 편안한 분위기라 가볍게 한잔하기에 좋고, 레스토랑은 좀 더 우아한 분위기라 데이트하기에 딱이에요.\n예약을 하고 테라스에서 간단히 음료를 마시다가 비가 올 것 같아서 레스토랑으로 내려갔어요.\n초밥 모듬과 로스트 비...",
+          "author": "Laila D'urso",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 커플에게 딱 맞고, 서비스도 훌륭하고, 모든 게 빠르게 진행됐어요. 목요일 저녁에 갔는데, 아마 좌석의 40% 정도만 차 있었던 것 같아요. 보통 분위기나 경험을 위해 가는 곳인데, 음식도 기대 이상으로 맛있어서 놀랐어요. 특히 초콜릿 잉곳은 정말 오랫만에 먹...",
+          "author": "Claudio Lista",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이곳의 비건 메뉴를 꼭 추천하고 싶어요! 맛있고 종류도 다양했으며, 플레이팅도 아름다웠습니다. 특별한 날을 기념하기 위해 가족과 함께 방문했는데, 메뉴에서 비건 메인 요리 세 가지를 주문해서 나눠 먹었어요.\n🍱 20조각 비건 스시 플래터\n🥟 구운 버섯 아뇰로티와 단...",
+          "author": "Fiorella Scigliotti",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    }
+  ]
+}

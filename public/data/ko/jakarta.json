@@ -1,0 +1,2402 @@
+{
+  "id": "jakarta",
+  "name": "Jakarta",
+  "nameKo": "자카르타",
+  "lat": -6.2088,
+  "lng": 106.8456,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:36.293Z",
+  "brief": [
+    "<strong>Waroeng Sambal Bakar Cempaka Putih</strong>이(가) 자카르타에서 Buzz 88으로 가장 뜨겁습니다. <strong>Wizzmie Matraman</strong> (Buzz 87)과 <strong>Mie Gacoan Jakarta - Cempaka Putih</strong> (Buzz 85)이 뒤를 잇고 있습니다.",
+    "자카르타의 핫존: Kec. Cemp, Kec. Matraman, Kec. Cemp. Putih 일대. Buzz 80 이상 <strong>7곳</strong>.",
+    "자카르타 인기 카테고리: <strong>레스토랑</strong> (24곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Waroeng Sambal Bakar Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.176374999999999,
+      "lng": 106.8687199,
+      "buzz": 88,
+      "area": "Kec. Cemp",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.8",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 8.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.waroengsambalbakar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3945550806767175114&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 897-8837-203",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "개점 시간 몇 분 전에 도착해서 다행히 주문을 기다리는 동안 자리에 앉을 수 있었습니다. 주문을 할 수 있게 되자 바로 주문을 했습니다. 하지만 주문부터 음식이 나오기까지 30분이나 걸렸습니다 (주변에 우리밖에 없었는데도 말이죠).\n\n나시 우둑(우둑밥)과 나시 세룬뎅(...",
+          "author": "George Alvino Putra Saddam",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "*삼발 바카르 첫 방문*\n\n첫인상: 꽤 편안하고, 서비스도 친절하고, 놀이터도 있어서 좋았어요. 처음 10분은 만족스러웠죠.\n\n그런데 20~30분이 지나자 음식이 안 나와서 이상하기 시작했어요. 35분쯤 지나서야 아이스티가 나왔는데, 아이스티 마시는 데 35분이나 걸리...",
+          "author": "Fuad Zulzaki Muhammad",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "첫인상은 사람이 많고 다소 지저분하다는 것이었습니다.\n테이블에는 기름때가 묻어 있었고, 의자에는 밥알이 남아 있었으며, 바닥도 더러웠습니다.\n물론 대부분의 지저분함은 청결을 유지하지 않은 손님들 때문에 발생한 것이지만, 식당 측에서도 위생 관리에 더 신경을 써야 할 것...",
+          "author": "Henry Zheng",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wizzmie Matraman",
+      "cat": "레스토랑",
+      "lat": -6.2025329,
+      "lng": 106.85763910000001,
+      "buzz": 87,
+      "area": "Kec. Matraman",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 11.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 11.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6674731743742364250&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "서비스는 꽤 좋았고, 분위기도 괜찮았고, 맛과 양도 적당했어요. 면발은 쫄깃쫄깃하고 약간 씹는 느낌이 있었지만 맛있었어요. 미에 고양 2단계를 주문했는데, 매콤한 삼색 맛은 없었어요. 면발이 좀 질척거렸고요.\n\n웨이터가 면을 테이블에 가져다줄 때 완탕이 접시에서 떨어졌...",
+          "author": "lrasatiputrii",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "여기 처음 왔는데, 저랑 친구 주문한 음식이 깜빡하고 안 나와서 거의 30분이나 기다렸어요. 미리 말해주지 않았으면 아마 안 나왔을 거예요. 토요일에 25번 테이블에 앉았는데, 사람이 그렇게 많지는 않았는데 딤섬을 추가로 주문했더니 안 나왔어요. 웨이터를 불렀더니 당황...",
+          "author": "Yuzuke",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "깨끗하고 좋은 서비스, 넓고 편안한 공간, 맛있는 음식",
+          "author": "fina mafaza28",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Gacoan Jakarta - Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.1765004999999995,
+      "lng": 106.870121,
+      "buzz": 85,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp1~Rp25,000",
+      "rating": "4.7",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 8.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2579157426875615715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "정말 최악의 경험이었어요. 거의 30분이나 기다렸는데, 매장에서 식사하려고 했지만 자리 위치를 알려주지 않았어요. 겨우 자리에 앉았는데, 테이블이 치워져 있지 않아서 치워달라고 부탁하려고 했더니 직원이 \"제 업무가 아니에요\"라고 하더군요. 만약 그게 자기 업무가 아니었...",
+          "author": "Kazara Febriany",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "지금까지 여기서 밥 먹는 동안 никаких 문제가 없었는데, 딱 한 가지 부탁이 있어요.\n티슈 좀 주세요 ㅎㅎ\n접시나 간식 용기에 기름기가 있어서 좀 불편했어요.\n그러니까 쟁반마다 티슈 한 장씩 주세요, 언니 🥰",
+          "author": "amandamachika viola",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 항상 붐빕니다. 좌석은 지정석이지만, 많은 사람들이 같은 자리에 앉아 있어서 제대로 작동하지 않는 것 같습니다. 따라서 음식이 잘못 나왔거나 테이블 번호와 일치하지 않는 경우를 대비한 일종의 알림 장치로 활용하는 것이 좋습니다. 팁을 드리자면, 면이 먼저 나왔다...",
+          "author": "Stevano NB",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tanatap Coffee Matraman",
+      "cat": "카페",
+      "lat": -6.2037322999999995,
+      "lng": 106.8509342,
+      "buzz": 84,
+      "area": "Kec. Menteng",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.9",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tanatapcoffee.id/tanatap-matraman/",
+      "googleMapsUri": "https://maps.google.com/?cid=2830683353636062667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 1:00",
+        "화요일: AM 10:00 ~ AM 1:00",
+        "수요일: AM 10:00 ~ AM 1:00",
+        "목요일: AM 10:00 ~ AM 1:00",
+        "금요일: AM 10:00 ~ AM 1:00",
+        "토요일: AM 10:00 ~ AM 1:00",
+        "일요일: AM 10:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일단 이 동네(마트라만) 이런 커피점이 들어선것이 놀랍고\n\n자카르타에는 따나땁 커피점이 총 3곳이 있는데 (브까시에 1군데 더 있음) 모두다 특이한 건축물로 입소문이 나 있다 (끄망점이 한때 소셜미디어에 엄청난 인기 몰이를 했었다)\n\n일단 건축물만 보러 와도 나쁘지 않...",
+          "author": "leo kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "넓고 특이해서 좋네요. 커피맛은 그냥 보통.",
+          "author": "Jay Gwon",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "놀랍게도, 꽤 작은 진입로에 정말 큰 커피숍이 있었어요. 실내 공간도 크다고 생각했는데, 반야외 공간은 훨씬 더 넓더라고요. 야자 설탕 커피를 꼭 드셔보세요. 정말 맛있고 단맛도 딱 적당해요. 나초도 맛있는데, 매운 고추가 뿌려져 있으니 조심해야 해요. 실내 에어컨도 ...",
+          "author": "Chimogmog",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Gacoan Jakarta - Tebet",
+      "cat": "레스토랑",
+      "lat": -6.2289639999999995,
+      "lng": 106.85377009999999,
+      "buzz": 84,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "priceRange": "Rp1~Rp25,000",
+      "rating": "4.6",
+      "reviews": "14.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 14.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16508592158319742860&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 보통 면 요리가 먹고 싶을 땐 배달을 시켜 먹어요. 솔직히 말하면 면 요리 자체보다 안주가 더 맛있어요.\n\n면 요리는 제 생각엔 그냥 그렇지만, 가격 대비 만족스러워요. 간단하게 뭐 좀 먹고 싶을 때 부담 없이 즐길 수 있는 메뉴예요.\n\n이 지점은 항상 사람이 너...",
+          "author": "Amelia Rahmi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "늘 북적이는 인기 맛집입니다. 화요일 저녁에 방문해서 테이블에 비치된 QR 코드로 주문해 보세요. 주차장이 꽉 차 있어도 온라인 오토바이 택시 기사들이 많고 손님도 꽤 많은데도 음식이 나오는 데 10분 정도밖에 걸리지 않습니다. 테이블과 의자도 사용 후 바로바로 치워줍...",
+          "author": "panda",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "테벳 지역에 있는 가코안 지점 중 한 곳은 훌륭한 서비스를 제공합니다. 메뉴와 음식 품질은 가코안의 기준에 부합합니다. 오토바이 주차 공간도 넉넉합니다.",
+          "author": "b t",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR"
+    },
+    {
+      "name": "Agreya Coffee Menteng",
+      "cat": "레스토랑",
+      "lat": -6.2017147,
+      "lng": 106.83267269999999,
+      "buzz": 83,
+      "area": "Kec. Menteng",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.9",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 4.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.agreyacoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14721771199065890163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-8800-0603",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 1:00",
+        "화요일: AM 6:00 ~ AM 1:00",
+        "수요일: AM 6:00 ~ AM 1:00",
+        "목요일: AM 6:00 ~ AM 1:00",
+        "금요일: AM 6:00 ~ AM 1:00",
+        "토요일: AM 6:00 ~ AM 1:00",
+        "일요일: AM 6:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "넓고 편안한 분위기의 이곳은 흡연 구역과 금연 구역이 분리되어 있습니다. 메뉴에는 다양한 현지 간식, 음식, 디저트가 준비되어 있습니다.\n\n특히 솔티드 카라멜 셰이크 커피는 꼭 드셔보시길 추천합니다. 정말 맛있고 풍미가 훌륭합니다. 커피 맛의 균형이 완벽합니다. 더티 ...",
+          "author": "M *",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "넓고 쾌적한 공간에 실내외 좌석이 모두 마련되어 있습니다. QR 코드를 스캔해서 간편하게 주문할 수 있어요. 커피 맛은 훌륭했지만, 라하유는 제 입맛에는 조금 달았습니다. 음식(페이스트리, 디저트, 스낵)은 만족스러웠습니다. 전반적으로 좋은 곳이에요.",
+          "author": "Alifia Miraza",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Untuk black coffee, menu kopi kaleng “Asih” bagi saya recomend untuk dicoba. Kopi manual brew dengan rasa asam yang tidak terlalu kuat dan sedikit aft...",
+          "author": "Rofie Darul Hilmawan",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Plataran Menteng",
+      "cat": "레스토랑",
+      "lat": -6.191901499999999,
+      "lng": 106.8285812,
+      "buzz": 80,
+      "area": "Kec. Menteng",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 5.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.plataran.com/plataran-menteng",
+      "googleMapsUri": "https://maps.google.com/?cid=685464459623750616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 29627771",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "·음식 최악입니다.\n인도네시아에서 괜찮은 인도네시아 음식을 먹어보고싶었는데 길거리 음식이 나아요.\n\n치킨 윙은 냉동인지 뼈가 까맣고 푸석푸석하고\n육즙은 전혀 없고\n브로콜리 조개관자요리는 아주 조그만 관자가 두조각 있네요.\n그리고 나시고렝, 맛없는 나시고렝은 태어나서 처...",
+          "author": "CINDY WE",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기 하나는 최고!!!! ☆\n\n음식 댓글 하나가 좀 부정적이라 걱정했는데..\n음..ㅎㅎ역시나 ...음식이 맛있진 않았어요.\n같이 온 현지인 분도 음식 맛이 없다고 많이 남겼어요.  왠만해선 맛없을 수없는 나시고랭이 맛이 없었으니 알겠죠?ㅎㅎ 요리사를 빨ㅈ리 바꿔야 할...",
+          "author": "Ryan Park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "자카르타 여행중 최고의 음식과 식당입니다.\n음식에대한 설명과 맛, 분위기, 인테리어 모두 흠잡을곳 없는 나이스한 Plataran Menteng\n아주아주 나이스 합니다....\n매니져(sam,rafi)님\n너무너무 감사드리구 프로패셔널한\n설명 감사 합니다.",
+          "author": "suckjung han",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "COSTESS Cafe & Bar",
+      "cat": "카페",
+      "lat": -6.226248699999999,
+      "lng": 106.8325278,
+      "buzz": 79,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10747788315068286418&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 57998268",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: 휴무일",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "일요일저녁에 방문했는데 좌석이 별로없기도하지만 한 반정도는 차있었음\n근데 2명이서 방문해서그런지 4좌석테이블이 몇개가 비어있었음에도 뭔 스피커 바로 옆자리를 주질않나 (귀터질뻔) 도저히 못앉겠어서 중간쪽으로 2좌석 테이블로 옮겼음\n\n거기서부터 약간 삔또 상했는데 한 2...",
+          "author": "이둠둠",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "맥주와 안주로 기대없이 칼라마리와 피자를 시켰는데 인도네시아 최고의 칼라마리 👍",
+          "author": "Juwon Park",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "마샤알라, 도시의 야경이 너무 아름다워요. 이 카페 & 바는 사이버 2 타워 17층에 있어요. 전망 때문에만 샀다고 생각했는데, 음식도 맛있어요 🥹 정말 맛있고 가격 대비 아주 저렴해요. 특히 이 아름다운 전망을 생각하면 더욱 그렇죠. Zuzur의 연어는 정말 맛있어...",
+          "author": "Kuliner by Aya",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pagi Sore Saharjo",
+      "cat": "레스토랑",
+      "lat": -6.2247224,
+      "lng": 106.8469858,
+      "buzz": 78,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pagisore.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=14000930551236661600&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 22901111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현지사람 가족식사에 초대받아 가봤지 아마도 혼자는 절대 못감. 패밀리 레스토랑 또는 비지니스 만찬이 주 인것 같은분위기 였음. 그래도 2인이상 이라면 가는걸 추천합니다. 그렇게도 있더라고요. 음식 다 맛있음 반은 뜻지도 못하고 포장해감 인도네시아 음식 다 먹어본듯 ㅋ ...",
+          "author": "Randon",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아늑한 공간. 깔끔한 내관.\n친절하고 빠른 서비스의 직원들.\n인도네시아를 배우기에 적당한 분위기와 밝음\n다시 자카르타를 찾는다면 꼭 다시 오겠다고 약속한다.",
+          "author": "김창래 (Haru_Yukimae)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "자카르타의 유명한 빠당 식당. 점심 12시전에 가길 추천. 자리가 없다.",
+          "author": "Sun Kyun Lee",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "해리스 호텔 뜨붓 자카르타",
+      "cat": "바",
+      "lat": -6.2228574,
+      "lng": 106.84806619999999,
+      "buzz": 76,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bright, unfussy rooms in a contemporary hotel offering a restaurant, an outdoor ",
+      "summary": "Bright, unfussy rooms in a contemporary hotel offering a restaurant, an outdoor pool & a gym.",
+      "websiteUri": "https://www.citylooghotels.com/tebet-jakarta",
+      "googleMapsUri": "https://maps.google.com/?cid=3359514559647324489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 8303355",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "숙소 좋아요! 저는 가격과 숙소를 생각할 때에 비율이 아주 좋다고 생각을 합니다.\nYes and Inas was so kind. She is a good service.",
+          "author": "주식회사샘물터",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가성비가 좋은 호텔이였음. 특히 사우나가 있어서 좋았음. 그외 시설도 좋았음.",
+          "author": "김재웅",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "좋습니다. 가까이  몰이 큰게 있고.\n방에 추가 간이 침대가 있어서 3명도 충분.",
+          "author": "Garrick Chung",
+          "time": "7년 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waroeng Steak & Shake Cempaka Putih",
+      "cat": "스테이크",
+      "lat": -6.1744169,
+      "lng": 106.86043339999999,
+      "buzz": 76,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "8.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 8.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.waroengsteakandshake.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15615550880002257418&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: PM 12:45~11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "밖에서 보기엔 좁아 보일 줄은 몰랐는데, 실제로는 뒤쪽이 정말 넓습니다. 문제는 주차장이 차가 많이 안 들어간다는 겁니다. 아마 오토바이를 노리는 것 같습니다.\n\n입장하는 순간부터 직원들이 친절합니다. 바코드나 메뉴판을 스캔하면 되고요. 식당은 깨끗합니다. 화장실에 세...",
+          "author": "deadyrizky",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 일반적인 웨스트버지니아 음식점 수준입니다. 매장은 넓고 테이블도 많으며 주차 공간도 넉넉합니다.\n\n서비스도 좋습니다. 다만 어린아이들은 잘 살펴봐 주세요. 아이들이 뛰어다니는 와중에 서버들이 뜨거운 접시와 음료를 나르는 모습은 안타깝습니다.",
+          "author": "Yaya",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "점심시간이라 사람이 많았음에도 불구하고 신속하고 친절하며 도움을 주신 직원분들께 감사드립니다.\n1. 오후 6시에 도착했는데 이미 자리가 없었습니다. 8시에 자리가 날 거라고 안내받았지만, 더 일찍 7시에 자리에 앉을 수 있었습니다.\n2. 계산대 직원이 친절하고 세심하게...",
+          "author": "Novia Dwi Amelia",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mattea Social Space - Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.182713199999999,
+      "lng": 106.86922140000001,
+      "buzz": 75,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp125,000",
+      "rating": "4.8",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 2.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/mattea.socialspace",
+      "googleMapsUri": "https://maps.google.com/?cid=5160598677686613466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 821-2409-2481",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 1:30",
+        "화요일: AM 10:00 ~ AM 1:30",
+        "수요일: AM 10:00 ~ AM 1:30",
+        "목요일: AM 10:00 ~ AM 1:30",
+        "금요일: AM 10:00 ~ AM 1:30",
+        "토요일: AM 10:00 ~ AM 1:30",
+        "일요일: AM 10:00 ~ AM 1:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "길가에 위치한 아늑한 식당이고, 직원들도 친절하며, 음식도 꽤 맛있습니다. 저는 똠얌을 시켰는데 밥이 좀 말라서 맛이 별로였어요. 두리안 찹쌀밥은 딱딱했지만, 츄러스와 독떡국수는 정말 맛있었으니 꼭 드셔보세요.",
+          "author": "Ferykasari",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음 보자마자 완전 반해버렸어요. 정말 스터디 공간과 휴식 공간이 완벽하게 어우러진 곳이에요. 분위기도 편안하고 조용하고, 콘센트도 넉넉해서 일하거나 쉬기에 딱 좋아요. 따뜻한 라떼나 말차 라떼도 꼭 드셔보세요. 정말 맛있어요.",
+          "author": "Arnolt Pakpahan",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기도 좋고 편안하고 인테리어도 정말 멋진 곳이에요. 하지만 커피랑 음식은 조금 아쉬운 것 같아요💔🥲",
+          "author": "siti saadah",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC",
+      "cat": "레스토랑",
+      "lat": -6.1766336,
+      "lng": 106.8732077,
+      "buzz": 74,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "통에 든 프라이드치킨으로 유명한 레스토랑 체인점으로 세트 메뉴와 사이드 메뉴도 맛볼 수 있습니다.",
+      "summary": "통에 든 프라이드치킨으로 유명한 레스토랑 체인점으로 세트 메뉴와 사이드 메뉴도 맛볼 수 있습니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=1925521415681629947&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 14022",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "그냥 KFC...",
+          "author": "H I",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 KFC는 쳄파카 푸티 거리(Cempaka Putih Street) 끝자락에 전략적으로 위치해 있으며, 차량과 오토바이 모두를 위한 넓은 주차 공간을 제공합니다. 대표 메뉴로는 맛있고 바삭한 푸짐한 크리스피 치킨을 추천합니다. 솔직히 말해서 오리지널은 좀 아쉬워서 크...",
+          "author": "teguh pambudi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "프라이드 치킨 두 조각, 코울슬로(마요네즈 포함), 콜라 중간 크기 한 잔, 감자튀김 큰 사이즈 한 봉지를 총 7만 루피아에 구매하세요. 프라이드 치킨은 꽤 크고 살이 꽉 차 있습니다. 코울슬로는 묽고 달콤한 소스가 뿌려져 있는데, 소스가 약간 묽습니다. 양배추와 당근...",
+          "author": "laidback.voyager",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kedai Mie Tjap Chili, Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.171045899999999,
+      "lng": 106.8678671,
+      "buzz": 73,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.8",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://taplink.cc/kedaimietjapchili",
+      "googleMapsUri": "https://maps.google.com/?cid=5813640612558111833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 852-8373-8791",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 11:00",
+        "화요일: AM 10:30 ~ PM 11:00",
+        "수요일: AM 10:30 ~ PM 11:00",
+        "목요일: AM 10:30 ~ PM 11:00",
+        "금요일: AM 10:30 ~ PM 11:00",
+        "토요일: AM 10:30 ~ PM 11:00",
+        "일요일: AM 10:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이 가게는 위치가 정말 좋고 분위기도 편안해요. 쳄파카 푸티흐(Cempaka Putih)의 주택가 바로 옆에 있어서 교통 소음이나 번잡함 없이 조용합니다. 길가 인도에 놓인 나무 아래 의자에 앉아 편안하게 음식과 음료를 즐길 수 있어요.\n\n식사 공간은 대부분 반야외 형...",
+          "author": "NBA 2013",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음 왔을 때부터 여기가 정말 마음에 들었어요. 분위기도 괜찮고, 서비스도 괜찮고, 가격도 괜찮았어요. 음식도 괜찮았는데, 한 달 동안 안 와보니 갑자기 제가 제일 좋아하는 메뉴가 없어졌네요😭 간장면 메뉴 다시 올려주세요. 저는 케다이 미에 잡채 칠리의 간장면 팬이에...",
+          "author": "Cook's Cigarettes",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "면은 꽤 맛있었어요. 식감도 쫄깃했어요. 다만 면이 너무 뻣뻣해지거나 서로 달라붙는 걸 방지하기 위해 뜨거운 물에 살짝 담가서 먹는 게 더 좋았을 것 같아요.\n\n특제 매콤한 국물에 담긴 완탕은 달콤하고 매콤한 소스와 함께 정말 맛있었어요.\n\n튀긴 완탕도 맛있었지만, 소...",
+          "author": "Sandra Suryadinata",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pagi Sore",
+      "cat": "레스토랑",
+      "lat": -6.1764743,
+      "lng": 106.87147379999999,
+      "buzz": 73,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished eatery with a refined modern interior turning out upmarket Padang dishe",
+      "summary": "Polished eatery with a refined modern interior turning out upmarket Padang dishes.",
+      "websiteUri": "http://pagisore.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=1826992204885424550&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 4266000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 5:00",
+        "화요일: PM 1:00 ~ AM 5:00",
+        "수요일: PM 1:00 ~ AM 5:00",
+        "목요일: PM 1:00 ~ AM 5:00",
+        "금요일: PM 1:00 ~ AM 5:00",
+        "토요일: PM 1:00 ~ AM 5:00",
+        "일요일: PM 1:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "남편 추천으로 처음 방문했는데, 단순한 점심 식사가 아닌 특별한 경험이었어요. 서비스는 정말 최고였습니다. 웨이터, 웨이트리스부터 청소 직원, 계산원, 심지어 비공식 주차 안내원까지 모두 친절하고 따뜻했으며, 세심하고 적극적으로 응대해 주셨어요. 특히 웨이터는 테이블에...",
+          "author": "Carolin Li",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "PIK보다 여기가 더 좋아요. 사람이 그렇게 많지 않아서 식사 분위기가 편안하거든요. 메뉴도 더 다양하고요. 웨이트리스분도 정말 친절하고 도움이 많이 됐어요. 최고예요!",
+          "author": "Nabilla Ali",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모닝 애프터눈 레드(Morning Afternoon Red)는 라와망군(Rawamangun) 지점과 거의 같은 시기에 문을 연 곳입니다.\n\n+점심시간에 방문했는데, 대기줄이 꽤 길었지만 서비스가 빨라서 오래 기다리지는 않았습니다.\n\n+기다리지 않고 바로 음식이 테이블에...",
+          "author": "Adi Pratomo (Tomo)",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chillax Sudirman",
+      "cat": "레스토랑",
+      "lat": -6.2114403,
+      "lng": 106.82146399999999,
+      "buzz": 72,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10212582241191327427&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9772-767",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "낮에와서 그런가 뭔가 휑하다. 저녁에 오면 조명이랑 연주도 할거같긴함",
+          "author": "맛있으면으아",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기는 일종의 야외 푸드코트예요. 저는 회의 때문에 점심 먹으러 잠깐 들렀어요. 전체적으로 괜찮아요. 다른 직장인들도 여기서 점심을 많이 먹어서 점심시간에는 꽤 붐벼요.\n\n음식 가격은 먹는 곳마다 다르지만, 다 저렴한 편이에요.",
+          "author": "Feng",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이들이 \"컵켓츠\"를 보고 싶어해서 같이 왔는데, 전시회 같은 소규모 행사를 위한 공간인 것 같더라고요. 마찬차를 마시면서 자카르타의 고층 빌딩들을 감상하고, 미카리와 꿀 바나나를 먹으며 시간을 보낼 수 있는 곳이에요. 주차 공간도 꽤 넓어서 좋았어요. 수디르만 지역에...",
+          "author": "triwidhi hastuti puspitasari",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 에이커",
+      "cat": "레스토랑",
+      "lat": -6.1985912,
+      "lng": 106.8282199,
+      "buzz": 71,
+      "area": "Kec. Menteng",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8290474265834800919&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3813-8138",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "내부 공간이 넓고 분위기가 좋아요.\n커피도 맛나고\n괜찮은 케이크 종류도 많답니다.",
+          "author": "김지은",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "주차장 넓은 게 최고 좋은 점입니다. 분위기도 좋고 서양식 음식을 조금 더 잘하는 것 같아요",
+          "author": "튀김",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "성의있는 음식들, 넓은 주차장(유료), 친절한 서비스, 여유로운 분위기, 아쉬운건 약간 높은 가격대",
+          "author": "JH Park",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lucky Cat Coffee & Kitchen",
+      "cat": "카페",
+      "lat": -6.2213856,
+      "lng": 106.8337835,
+      "buzz": 71,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp175,000",
+      "rating": "4.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Airy, bi-level cafe serving coffee, comfort fare & desserts in rustic-chic envir",
+      "summary": "Airy, bi-level cafe serving coffee, comfort fare & desserts in rustic-chic environs.",
+      "websiteUri": "https://www.instagram.com/luckycatcoffeekitchen/",
+      "googleMapsUri": "https://maps.google.com/?cid=5763897493929416695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 52961475",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "인테리어 예쁘고 근처에 온다면 들릴만한 카페.\n커피는 라떼아트 이쁘게해주고 맛도 괜찮아요. 알리오올리오는 살짝 맵고, 치킨 디쉬는 맛있었습니다. 아쉬운건 인테리어는 예쁜데 자리가 편하지는않아요. 간단히 뭐 먹고 커피마시기 괜찮아요.",
+          "author": "Kelly101",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "분위기 괜찮은것같아서, 들려보았어여..\n\n직원은 많은데, 음식나오기까지 45분넘게 걸리고.\n\n나시고랭, 해산물 스파게티는 매콤하니, 아이들이랑 같이 가시는분들은 참고하세요.\n생과일주스는 시럽을 많이 넣어서, 너무 달았고. 카푸치노는 그냥 평타였던..\n\n오늘이 첨이자 마...",
+          "author": "Jennie Park",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 괜찮은 카페. 커피가 맛있으며 아침메뉴는 보통이었음. 메뉴가 다양하지는 않지만 술도 팔고 다음에 다른 요리들도 먹어봐야겠음",
+          "author": "MJs Reisen",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakso Titoti Wonogiri Cempaka baru",
+      "cat": "레스토랑",
+      "lat": -6.173445,
+      "lng": 106.8589956,
+      "buzz": 70,
+      "area": "Kec. Kemayoran",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3701887222081244682&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 812-2562-5665",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: PM 12:30~9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바소 티토티는 유명하지만, 저는 이번에 처음 가봤어요. 큰 힘줄을 골랐는데, 바삭한 식감보다는 부드러웠어요. 하지만 작은 힘줄은 맛있더라고요.\n치킨 누들도 맛있었어요.\n\n#pipitelusperut 7/10",
+          "author": "Theresia Handayani",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "makan di bakso titoti cempaka putih kemarin pesen bakso urat, siomay goreng, sama menu barunya mie godog jawa.\n\nbakso uratnya of course enak, no doubt...",
+          "author": "alifa indrina",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바쁜 시간에도 서비스는 여전히 좋습니다.\n\n미트볼은 맛있고, 미트볼의 풍부한 맛 덕분에 국물도 깔끔합니다. 모든 테이블에 칠리소스가 준비되어 있어 국물의 풍미를 더해줍니다.\n\n다음에는 미트볼이 들어간 닭고기 국수를 먹어봐야겠습니다.\n\n주차 관리 직원에게 집중하고 있는데...",
+          "author": "Fie Gustiany",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kafe Gamat Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.1742482999999995,
+      "lng": 106.87213039999999,
+      "buzz": 68,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kafegamat.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1831825976984567091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-1030-1055",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이 카페는 친구들과 어울리거나 사무실 밖에서 일하기에 딱 좋은 곳 같아요. 넓고 깨끗하고 시원하면서도 아늑한 분위기입니다.\n\n메뉴도 다양하고, 지금까지 주문해 본 음식들은 모두 맛있었어요. 가격은 조금 비싼 편이지만, 그만한 가치가 있다고 생각합니다.\n\n서비스도 빠르고...",
+          "author": "Raden Diky Dermawan",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 정말 최고예요. 서비스도 최상급이고요. 음식과 음료도 가격 대비 훌륭합니다. 금식을 깨기에 완벽한 곳이에요. 꼭 다시 방문할 거예요 :)",
+          "author": "Nadia M",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 카페는 편안하고 아름다운 분위기를 자랑하며, 바쁜 하루를 보낸 후 휴식을 취하기에 더할 나위 없이 좋은 곳입니다. 들어서면 따뜻한 인테리어, 은은한 조명, 그리고 기분 좋은 커피 향이 방문객을 맞이합니다. 넉넉한 공간에는 푹신한 소파부터 작업하기 좋은 높은 테이블까...",
+          "author": "Yuna S R",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nustro - Tebet Skyline",
+      "cat": "레스토랑",
+      "lat": -6.2305692,
+      "lng": 106.84603489999999,
+      "buzz": 68,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16948747630796535400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-2422-4714",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 정말 훌륭합니다. 음식도 맛있고 가격도 저렴해요. 제가 갔을 때는 비바람이 몰아쳐서 도심 풍경을 감상하며 야외 테라스에서 식사를 즐기지 못한 게 아쉬웠습니다.",
+          "author": "Yanuar Rifai",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "Nustro에 처음 도착했을 때, 예약이 되어 있는지 아닌지 확신하지 못한 채 웨이터가 바로 다가왔습니다. 다행히 빈 테이블이 있었고 (주말에 방문했기 때문에), 야외 테이블이었습니다 (원래 야외 테이블을 선택할 예정이었죠). 메뉴는 다양하고 가격도 비교적 저렴하면서 ...",
+          "author": "Luthfi Fauziah Nur Ihsan",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁 6시쯤 갔는데, 다행히 7층 야외 루프탑에 빈 테이블이 몇 개 남아 있었어요. 경치가 정말 환상적이었어요. 아름다운 솜사탕 노을을 감상하시려면 그 시간에 오시는 걸 추천드려요.\n저희는 버섯 수프, 미디엄 누스트로비피 립아이, 웰던 누스트로비피 텐더로인을 주문했어요...",
+          "author": "Sarah N. Izzati",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kaizen Heritage 4.0 / Kaizen Heritage Cempaka Putih",
+      "cat": "카페",
+      "lat": -6.169374299999999,
+      "lng": 106.86788519999999,
+      "buzz": 67,
+      "area": "Kec. Kemayoran",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.5",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://instagram.com/kaizenheritage",
+      "googleMapsUri": "https://maps.google.com/?cid=1304232985127075090&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 857-1700-3194",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원분들이 친절합니다.커피도 맛있어요.",
+          "author": "[불]난집",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "24시 매장이라 밤늦게 갔는데도 사람 많았어요",
+          "author": "sh kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "케이젠 헤리티지 4.0 쳄파카 푸티에 들렀는데, 전반적으로 아주 만족스러운 경험이었어요. 가게는 붐볐지만 쾌적하고 답답하지 않았어요. 직원 수가 많아서 그런지 서비스도 빠르고 좋았어요. 게다가 라이브 음악이 있어서 분위기가 더 활기차고 즐거웠어요.\n\n저는 바나나 튀김,...",
+          "author": "Aditya Bayu",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ETERA",
+      "cat": "브런치",
+      "lat": -6.2275379,
+      "lng": 106.85660639999999,
+      "buzz": 66,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/houseofetera/",
+      "googleMapsUri": "https://maps.google.com/?cid=11843145658991099758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 895-3960-85050",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이곳은 친구들과 어울리거나 과제를 하기에 아주 좋은 곳이에요. 거의 모든 자리에 콘센트가 있어서 편리하거든요. 앞에서 보면 작아 보이지만, 실제로 안쪽까지 꽤 넓어요.\n단점은 몇 가지 있어요. 일부 테이블은 사용 후 정리가 좀 더디게 되고, 위층 일부는 비가 오면 물이...",
+          "author": "Afdhol Basil",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "저는 이 집 음식을 정말 좋아해요. 버섯 수프, 고추장 치킨, 나시고렝을 먹어봤는데 전부 맛있었어요. 음료도 괜찮은데, 탄산 오렌지 음료랑 탄산 블루 음료를 시켰는데 이름은 기억 안 나지만 정말 맛있었어요. 2인 세트 메뉴도 있는데, 음식 두 개랑 음료 두 개를 14만...",
+          "author": "Anissa A",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "꽤 넓고 다양한 공간이 있어서 친구들과 만나기에 좋아요. 어제 휴일 점심에 갔었는데 처음에는 조용했지만 밤이 되면서 점점 붐볐어요. 음식과 음료 종류도 다양해요. 치킨 볶음밥을 추천하는데 맛있고 양도 푸짐해요. 포토 부스도 있어요.",
+          "author": "Putriany N",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "샴록 - 키친 & 바",
+      "cat": "바",
+      "lat": -6.2252126,
+      "lng": 106.8469452,
+      "buzz": 66,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Roomy Irish pub offering a wide selection of beer & whiskey, plus live music & c",
+      "summary": "Roomy Irish pub offering a wide selection of beer & whiskey, plus live music & casual fare.",
+      "googleMapsUri": "https://maps.google.com/?cid=17766923424121183043&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 877-7566-7075",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 3:00",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: AM 11:00 ~ AM 3:00",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 4:00",
+        "토요일: AM 11:00 ~ AM 4:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "현지 컨츄리한 스타일, 음식은 평이하다.  담배 냄새가 실내는 너무나서 가족단위 조다는 친구끼리 어울리는 편이 좋겠다.  생맥주는 가격대비 맛이 떨어진다.  약간 물탄 맛.  한번쯤은 가볼만한 하다.  금요일에는 발렛 (주차비용) 2만 루피아를 받는 것이 정당한지???...",
+          "author": "이인철 (라자왈리)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "발서비스 여러분. Service jelek bgt. Gak kaya tempatnya.",
+          "author": "Rifka Anggraini",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "정말 실망했어요. 요리사인 사촌을 데리고 갔는데, 자카르타는 처음이라 \"서양식 메뉴가 맛있다\"는 말을 듣고 샴록에 데려갔거든요. 파스타를 시켰는데 소스가 눅눅하고 냄새가 너무 심했어요. 결국 바꿔주긴 했지만, 후회는 안 됐어요. 앞으로는 나아지길 바라요 :) 다른 음식...",
+          "author": "Niken Rizqila",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "WARKEN - Warung Kenyang",
+      "cat": "레스토랑",
+      "lat": -6.183067100000001,
+      "lng": 106.8600922,
+      "buzz": 64,
+      "area": "Kec. Johar Baru",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "754",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 754건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15755927030183801575&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 1:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 골목길 안쪽에 자리 잡은 작은 가게입니다. 좌석은 12석 정도로 한정되어 있습니다.\n\n하지만 음식은 정말 맛있고 양도 푸짐합니다. 저는 1kg짜리 나셰티를 사 먹었는데, 삼섹(인도식 볶음면)처럼 느껴지지 않을 정도로 양이 많았습니다. 가격도 양에 비해 상당히 합...",
+          "author": "Hilmi Tsabitul Azmi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "릴은 골목에 숨어 있어요.\n\n분위기가 정말 좋아요. 친구 집에 놀러 온 것 같으면서도, 레스토랑 같은 느낌이에요.\n\n카레 가츠 라이스(35k)는 처음 먹어봤는데, 보시다시피 밥이 완벽했어요. 밥, 가츠, 카레 양념의 조합이 딱 좋았고, 카레 매운맛을 선택할 수 있어서 ...",
+          "author": "Mutia Tiara",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "숨은 보석! 작은 골목에 정말 잘 숨어 있거든요. 오토바이 전용인 것 같아요.\n\n이름에서 알 수 있듯이 와룽 케냐앙(Warung Kenyang)입니다. 이곳을 나서면 정말 배부르게 드실 수 있을 거예요.\n메뉴는 독특하고 매우 다양해서, 요리와 양에 따라 다양하게 조합할...",
+          "author": "Chenny Hadi Nuryanti",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oakwood Suites Kuningan Jakarta",
+      "cat": "레스토랑",
+      "lat": -6.2074663999999995,
+      "lng": 106.8273445,
+      "buzz": 62,
+      "area": "Jakarta",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "637",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 637건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.discoverasr.com/en/oakwood/indonesia/oakwood-suites-kuningan-jakarta?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-id-id-oakwoodsuiteskuninganjakarta-OSUKJ-gbp&--&cid=map::gg::hq:ind:::all:en:id:id:oakwoodsuiteskuninganjakarta:OSUKJ:gbp:0:::",
+      "googleMapsUri": "https://maps.google.com/?cid=7014069986756957&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 5260260",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "업무차 방문",
+          "author": "차민정",
+          "time": "3주 전"
+        },
+        {
+          "rating": 2,
+          "text": "안녕하세요, 오크우드 매니지먼트 담당자님.\n어제 25-27호실에 묵었습니다.\n전반적으로는 만족스러웠습니다.\n\n몇 가지 건의사항이 있습니다.\n1. 저희가 묵었던 2호실의 청결 상태가 좋지 않아 보였습니다. 음식에서 바퀴벌레가 나왔습니다. 보통 좋은 호텔이나 아파트는 해충...",
+          "author": "Prabawa Yogaswara",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오크우드 호텔에 처음 묵었는데, 체크인 시 프런트 데스크에서 저를 응대해 주신 데비 씨께 특별히 감사드리고 싶습니다. 데비 씨는 처음부터 끝까지 매우 친절하고 전문적이셨습니다. 환한 미소로 저를 맞아주시고 편안하게 해주셨습니다.\n\n데비 씨는 체크인 과정 내내 많은 도움...",
+          "author": "Matthew Irjanto",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Glasmacher Coffee Cempaka Putih",
+      "cat": "카페",
+      "lat": -6.1711059,
+      "lng": 106.86851999999999,
+      "buzz": 62,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "636",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 636건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/glasmacher.coffee?igshid=YmMyMTA2M2Y=",
+      "googleMapsUri": "https://maps.google.com/?cid=14694904872111747731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9202-158",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "푸짐한 음식을 주문했어요. 토치 진저 볶음밥, 닭고기 버섯 볶음밥, 홍콩식 볶음밥이 있었는데, 매운맛으로 주문했는데도 별로 맵지 않았어요. 아마 매운맛이었으면 더 맛있었을 것 같아요 🤭😁. 서비스는 빠르고 친절했어요. 화장실과 기도실도 깨끗했어요. 라이브 음악은 저...",
+          "author": "neni aryani",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사람이 많아서 붐비고, 실내에서 잡담하는 소리가 좀 시끄러워요. 야외 공간이 실내 공간보다 넓어요. 야외 좌석이 있는 라이브 음악 무대도 있어요. 다만 라이브 음악이 언제 시작될지는 모르겠네요.\n\n8명 정도 들어갈 수 있는 작은 회의실이 있어요. 화면은 없고 24인치 ...",
+          "author": "Victorious Vivi En",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "넓고 쾌적한 공간에 에어컨이 설치된 곳과 없는 곳이 모두 마련되어 있습니다.\n음식은 꽤 맛있습니다. 불만 사항 처리도 잘 됩니다. 다만 재료와 조리 방법에 주의해야 합니다. 아주 작은 실수라도 곰팡이 냄새가 심하게 날 수 있습니다.\n커피 맛은 괜찮습니다.\n\n서비스는 좋...",
+          "author": "Etha Fole",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oemah Resto Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.1758191,
+      "lng": 106.8680742,
+      "buzz": 62,
+      "area": "Jakarta",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp200,000",
+      "rating": "4.6",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth restaurant preparing roasted chicken & seafood dishes, plus rice p",
+      "summary": "Down-to-earth restaurant preparing roasted chicken & seafood dishes, plus rice plates.",
+      "websiteUri": "http://instagram.com/OEMAH.JKT",
+      "googleMapsUri": "https://maps.google.com/?cid=4317499994048596415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-1567-710",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "쳄파카 푸티 거리 안쪽에 위치한 이 레스토랑은 주변에 다른 레스토랑들이 많아 꽤 붐빕니다.\n음식은 맛있고, 전통, 중식, 서양식 등 다양한 메뉴가 준비되어 있습니다. 저는 볶음밥과 야채 로데 세트를 주문했습니다. 와... 야채 로데는 정말 맛있었고, 칠리 소스도 푸짐하...",
+          "author": "Trampòliñ",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식은 그냥 그랬고 서비스도 괜찮았지만, 음식이 나오기까지 한 시간 넘게 기다려야 했다니 너무 심했어요! 😀 사진에서 보시다시피 식당은 전혀 붐비지 않았는데 말이죠. 우리가 도착했을 때는 테이블 두 개에 손님이 있었는데, 이미 음식이 나온 것 같았어요. 우리가 도착하...",
+          "author": "Ivy",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 다양한 인도네시아 음식을 맛볼 수 있었어요. 제 외국인 친구도 감탄했답니다! 새우가 없었던 게 아쉬웠지만, 소토 베타위는 정말 최고였어요! 꼭 다시 가고 싶어요.",
+          "author": "Ardia Khairunnisa",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kurasu Menteng",
+      "cat": "카페",
+      "lat": -6.204739600000001,
+      "lng": 106.8375476,
+      "buzz": 61,
+      "area": "Kec. Menteng",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "617",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 617건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1761403448671480868&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "멘탱에 있는 카페. 교토에서 시작한 카페 같은데 자카르타에도 여러지점이 있음. 분위기는 매우 좋고( 멘탱지점) 직원들도 매우 친절함.\n\n두 군데로 나뉘어져 있으며 ( 앉을 수 있는 장소) 흡연자들은 발코니에서 커피마시면서 흡연가능.\n교토지점은 어떨지 모르겠지만 매우 궁...",
+          "author": "MJs Reisen",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "뚤로동, 이스칸다르 지점에 이어 멘뗑에 생긴 꾸라수 커피 3호점이다.\n\n위치도 기차길 옆이라 생뚱 맞고 주변에 상권이 없는 곳임에도 요즘 밤 늦께까지 아주 핫하다.\n(커피숍 앞에 통근 기차가 주기적으로 지나가서 꼭 한국 또는 일본 기찻길 옆 동네 커피숍 느낌이 난다. ...",
+          "author": "leo kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "좋았어요 커피도 맛있고!\n직원분들 친절 !!\n토스트가 너무 맛있음☺️🩷",
+          "author": "Stella",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ARAH Coffee Cempaka Putih",
+      "cat": "카페",
+      "lat": -6.1790179,
+      "lng": 106.86574739999999,
+      "buzz": 61,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "574",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 574건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://arahcoffee.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=17960383447212395712&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-2851-2545",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제 생각에는 실내 공간이 특별히 넓지는 않고 좌석도 한정적이지만, 편하게 시간을 보내기에는 좋습니다. 메뉴 가격도 적당하고, 틱톡 쿠폰을 통한 프로모션도 있습니다. 24시간 영업하기 때문에 쳄파카 푸티, 살렘바 및 주변 지역에 계신 분들에게 좋은 선택입니다.",
+          "author": "Stevano NB",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "여기 WFC는 추천하지 않아요. 콘센트가 많지 않아서 두 테이블이 콘센트 하나를 공유해야 하거든요. 그래서 다른 손님들이랑 번갈아가며 써야 해요. 와이파이도 속도가 느려요. 줌 쓸 때 엄청 렉 걸리는 것 같아요.",
+          "author": "Yahya Pratama",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "늦은 시간이 될수록 점점 더 붐비고, 24시간 영업이라 대기자 명단이 생겨요. 커피(카페라떼와 카라멜 맥앤치즈)는 정말 맛있고, 빵도 시켰는데 이름은 기억이 안 나지만 맛있었어요. 토핑도 몇 개 없었고요.",
+          "author": "dian safitri",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "D' Bamboo Suites",
+      "cat": "카페",
+      "lat": -6.2186318,
+      "lng": 106.8260226,
+      "buzz": 61,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "심플한 객실이 마련되어 있는 캐주얼한 호텔로, 레스토랑, 헬스장, 지역 셔틀버스를 이용할 수 있으며 조식이 무료로 제공됩니다.",
+      "summary": "심플한 객실이 마련되어 있는 캐주얼한 호텔로, 레스토랑, 헬스장, 지역 셔틀버스를 이용할 수 있으며 조식이 무료로 제공됩니다.",
+      "websiteUri": "http://www.dbamboosuites.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4289718901052112116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9004-815",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "가격이 저렴해서 좋긴하지만 애매한위치에 있음",
+          "author": "태덜이",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "직원분들이 정말 친절하고 도움이 많이 됐어요. 로비와 레스토랑은 아늑하고 좋은 분위기였어요.\n\n객실은 가격 대비 넓고 깨끗했어요. 욕실과 화장실도 잘 관리되어 있었고, 샤워기는 여러 가지 설정이 가능해서 좋았어요. 편안했지만 특별히 뛰어난 점은 없었어요. 주차도 가능해...",
+          "author": "Trisna Pardede",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "4일 3박 동안 숙박했습니다. 전반적으로 시설과 서비스는 만족스러웠고, 앱을 통해 예약했기 때문에 객실도 깨끗했습니다. 하지만 둘째 날과 셋째 날 밤에는 주방 구역에서 직원들의 활동으로 인해 불편을 겪었습니다 (우연히 주방 근처 객실을 배정받았습니다). 둘째 날 밤에는...",
+          "author": "Ananda J",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ayam Joyo Cempaka Putih",
+      "cat": "레스토랑",
+      "lat": -6.1761422999999995,
+      "lng": 106.86531719999999,
+      "buzz": 59,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/ayamjoyo_?igsh=MWJhOWV2Y2UxZXh2OQ==",
+      "googleMapsUri": "https://maps.google.com/?cid=8802823498734764094&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 852-1387-6323",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 12:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "닭고기는 정말 맛있고, 양념도 잘 배어 있어요. 가격도 적당하고요. 양도 푸짐한데, 닭고기 조각도 크고 (방목 닭고기인데도 불구하고), 달콤한 아이스티와 닭껍질 사테도 넉넉하게 나와요. 길가 바로 옆에 있어서 주차는 좀 어려워요. 음식이 나오는 데 시간이 좀 걸리긴 하...",
+          "author": "Muhammad Nabil",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜, 구운 닭껍질 사테가 엄청 커요! 두 명이 나눠 먹어도 될 만큼 양이 많고, 땅콩 소스도 맛있어요! 전체적으로 괜찮았는데, 닭고기는 양념이 좀 부족한 것 같아요. 🥲 참, 흰쌀밥은 무제한 리필이에요.\n\n매장 안은 꽤 넓은 편인데, 오후 5시쯤 되면 줄이 엄청 길...",
+          "author": "Reina Nurfadhilah",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "이곳에서 식사하시려면 먼저 주문하고 계산대에서 결제하신 후 테이블 번호를 받으셔야 합니다.\n\n닭튀김(나시고렝)을 꼭 드셔보세요. 너무 익히지 않고 적당히 튀겨져 고기가 부드럽습니다.\n\n사유르 아셈(새콤달콤한 야채볶음)은 단맛과 신맛의 조화가 훌륭하고 따뜻하게 제공됩니다...",
+          "author": "Didi Musriadi",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "HAKON ETHNIC",
+      "cat": "카페",
+      "lat": -6.2093004999999994,
+      "lng": 106.8256742,
+      "buzz": 58,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp150,000",
+      "rating": "4.5",
+      "reviews": "926",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 926건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hakon.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=14101686828600981882&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 851-2111-8120",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "분위기가 녹색느낌남,\n다만...레몬차에서 개미가 2마리 발견됨.;;;\n식탁도 더럽고...바로 옆에서는 공사중이라 먼지날리고😮‍💨 분위기는 자연친화적이라 그런지 좀 비위생적임.",
+          "author": "Ryan Park",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "말차맛이 정말 강하고 무엇보다 분위기가 죽이네요.",
+          "author": "Jay Gwon",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "솔직히 말해서, 자카르타의 콘크리트 건물들 한가운데에 이런 카페가 있다는 게 정말 놀라웠어요. 마치 도심 속 정글 같았죠.\n\n문을 열고 들어서는 순간, 마치 숲속에 들어온 듯한 느낌이 들어요. 나무와 초록빛 식물들이 가득해서, 복잡한 도시 한가운데가 아니라 자연 속에서...",
+          "author": "Erwin",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tanjakan 13 - Kuningan City",
+      "cat": "카페",
+      "lat": -6.2243394,
+      "lng": 106.82850429999999,
+      "buzz": 56,
+      "area": "Kecamatan Setiabudi",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.5",
+      "reviews": "683",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 683건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8093100678171806517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 9:00",
+        "화요일: AM 6:00 ~ PM 9:00",
+        "수요일: AM 6:00 ~ PM 9:00",
+        "목요일: AM 6:00 ~ PM 9:00",
+        "금요일: AM 6:00 ~ PM 9:00",
+        "토요일: AM 6:00 ~ PM 9:00",
+        "일요일: AM 6:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "전망 때문에 오는 거라면 정말 괜찮지만, 음식과 음료는 너무 기대하지 마세요. 저는 커피 라떼와 초코 붐을 주문했는데, 실망스러웠어요. 라떼는 커피 10%, 물 50%, 우유 40% 정도 되는 맛이라 너무 밍밍했어요. 감자튀김도 양이 좀 적었고, 가격도 약간 비싼 편이...",
+          "author": "Afdhol Basil",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일에 처음 방문했는데, 사람이 그렇게 많지는 않았어요. 주말에는 어떨지 모르겠네요. 탄자칸 13은 마치 불빛으로 가득한 도시 같아서 밤에 오기 딱 좋아요. 위치는 쿠닝안 시티에 있어요. 오토바이를 가져오셨다면 쿠닝안 시티 몰에 주차하고 1층 로비로 가서 경비원에게 문...",
+          "author": "hadi luthfil",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "건물 꼭대기에서 자카르타의 탁 트인 전경을 감상하고 싶다면 이곳을 추천합니다.\n쿠닝안 시티(Kuningan City)에서 진입하여 엘리베이터 표지판을 따라 P6층으로 이동한 후, 건물 밖으로 나와 계단을 올라가세요.\n\n특히 밤에 건물 조명이 켜지면 멋진 전망을 감상할 ...",
+          "author": "Venny Septiani",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "아랑",
+      "cat": "레스토랑",
+      "lat": -6.1712682999999995,
+      "lng": 106.8670835,
+      "buzz": 55,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp100,000~Rp200,000",
+      "rating": "4.6",
+      "reviews": "488",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 488건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/oharangindonesia?fbclid=PAZXh0bgNhZW0CMTEAAaYwCqK4moarKFY5ymyE9QFCjOFOLFYC8rNqoEfaowyatkaO4auxRScVDOk_aem_qO232Lg9689iewXhdDbGHg",
+      "googleMapsUri": "https://maps.google.com/?cid=10952268510157362505&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-8887-6520",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Pertama nemuin hidden gem ayce ini di Lotte Semarang, dengan pembakaran menggunakan arang jadi aroma smokeynya kerasa banget.. sebelum hitam gosong bi...",
+          "author": "Reyhan M Farras",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "합리적인 가격으로 한국식 무제한 바비큐를 즐길 수 있는 레스토랑입니다. 마치 한국에 온 듯한 멋진 분위기를 자랑합니다.\n\n다양한 무제한 바비큐 패키지가 준비되어 있어 예산에 맞춰 고를 수 있습니다. 양지머리, 웍규, 앵거스, 등심 중에서 선택 가능하며, 소시지와 닭 날...",
+          "author": "ariefpokto",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "세마랑에서 가장 좋아했던 무제한 뷔페였는데, 드디어 자카르타 지점도 가봤어요. 전반적으로 세마랑 지점과 똑같았고 모든 면에서 만족스러웠어요. 고기 맛부터 최고의 서비스, 다양한 디저트, 음료, 샐러드까지 모두 그대로였어요. 특히 음료 종류가 더 많아진 게 차이점이었어요...",
+          "author": "Bagus Wisnu Nugroho",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "OHARANG BBQ (아랑)",
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "NoodleMan",
+      "cat": "레스토랑",
+      "lat": -6.1720182999999995,
+      "lng": 106.8695637,
+      "buzz": 53,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.6",
+      "reviews": "269",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 269건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://taplink.cc/noodleman",
+      "googleMapsUri": "https://maps.google.com/?cid=15321058519468181659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 851-1729-8208",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 9:00",
+        "토요일: AM 11:00 ~ PM 9:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "팬더 누들, 미트볼 누들, 볼리우드 누들을 먹어봤어요. 세 메뉴 모두 양이 푸짐했어요. 팬더 누들에는 반숙 계란과 삶은 만두가 함께 나왔고, 볼리우드 누들에는 버섯, 닭고기, 반숙 계란, 삶은 만두가 들어있었어요. 카레 소스는 담백한 편이었고, 팬더 누들의 소스는 굉장...",
+          "author": "Wulan Pratiwi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "온라인으로 미에 마니스 두아 알람을 주문해 보세요. 달콤한 야민 국수가 생각보다 훨씬 맛있어요. 면발도 아주 부드럽고, 달콤짭짤한 맛이 어우러져 반숙 계란과 함께 나옵니다. 버섯, 닭고기, 군만두 등의 고명도 모두 맛있고 조화로운 맛을 자랑합니다. 칠리 소스도 훌륭해요...",
+          "author": "Ursandnic JKT",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 여기서 좀 눈감고 쇼핑했어요. 결국 이렇게 골랐어요.\n- 매운 소고기 국수 > 후기에 따르면 약간 달지만 맛있다고 해요.\n- 매운 기랑 국수 > 좀 담백하고 기름진 편이에요.\n- 만두는 그저 그래요.\n- 고추는 테이블에서 직접 썰어주시는데, 고추값이 오를 때 좋은...",
+          "author": "febrina nikitaaa",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Ami",
+      "cat": "레스토랑",
+      "lat": -6.1763251,
+      "lng": 106.8694492,
+      "buzz": 51,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.2",
+      "reviews": "668",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 668건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://mieami.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=187231308747332579&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 821-2526-7649",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "여기 무슨 유명한 사람이 몇주전에 열었다길래 한번 와봤는데, 주차공간 협소함, 실내 분위기는 괜찮음, 밖에서 대기하면서 담배하나 피우고 나중에 들어와서 담배꽁초 버릴려고 어디에 버리면 되냐고 물어보니 이상하게 쳐다봄.\n\n가장 중요한 음식은 맛이 없음, 너무 맛이 없음,...",
+          "author": "Suan",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "면발은 쫄깃하면서도 너무 질기지 않고 맛있습니다. 딱 알맞게 익었어요. 달콤한 야민면은 지나치게 달지 않고요. 만두는 짭짤하고 바삭해서 맛있고, 미트볼은 깔끔하고 양도 푸짐해서 국물처럼 먹음직스럽습니다.\n35,000루피아에 미트볼까지 포함되어 있으니 정말 가성비 최고입...",
+          "author": "Tyasti Utami",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어제 갑자기 처리해야 할 일이 생겨서 (오랫동안 오고 싶었는데 집이 보고르에 있어서 너무 멀었거든요) 그리고 지난 생일을 맞은 분을 축하하기 위해 이곳에 왔습니다. 개인 메시지로 예약했는데 답장이 정말 빨랐어요. 주차장이 꽉 찼는데도 옆 인도에 빈자리가 있어서 주차 안...",
+          "author": "Nurita Chairina",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sate Taichan BANG YOYO",
+      "cat": "레스토랑",
+      "lat": -6.2327932,
+      "lng": 106.8506402,
+      "buzz": 49,
+      "area": "Kec. Tebet",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "3.4",
+      "reviews": "847",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.4 · 리뷰 847건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15135481383050022538&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "정말 형편없는 서비스였어요! Gojek으로 주문했는데, 바삭한 꼬치 13개가 빠져 있었고, 금액은 그대로 지불했어요! WhatsApp으로 문의했는데도 무시당하고, 처음에는 체크 표시 2개를 했다가 나중에는 1개로 줄였어요.\n\n배송 전에 품질 관리를 제대로 해주세요. 전...",
+          "author": "Nada Farhani",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "페니스가 정말 커요, 공룡처럼... 허벅지 살을 쓰면 자연스럽게 육즙이 팡팡 터지죠. 그냥 양념한 것처럼 안 보여요. 여기 왔을 때 튀긴 양파가 없어서 큰 단점이었고, 지금까지 정말 아쉬웠어요. 그리고 칠리 소스는 타이찬이 아니라, 지르 마늘 ​​칠리 소스 같아요. 마...",
+          "author": "Nisa Muthia",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있었어요! 🥹🥹 고기가 두툼하고 크고 정말 맛있었어요🌟🌟🌟 제가 먹어본 타이짱 중에 최고였어요. 아쉽게도 손님이 너무 많아서 주문하고 한 시간이나 걸렸어요😇 10시에 도착해서 1시에 다시 가서 먹었는데, 기다린 보람이 있었어요. 너무 맛있었거든요🥹\ud83e...",
+          "author": "Nuranisa Septiani",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Toko Kopi TUKU - Cempaka Putih",
+      "cat": "카페",
+      "lat": -6.176680999999999,
+      "lng": 106.8742345,
+      "buzz": 46,
+      "area": "Kec. Cemp. Putih",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4",
+      "reviews": "417",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 417건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://tuku.coffee/",
+      "googleMapsUri": "https://maps.google.com/?cid=17229754428362697459&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9001-4225",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00~11:50, PM 12:50~10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "자카르타 중심부 쳄파카 푸티 지역에 있을 때 잠시 들렀습니다. 다른 투쿠 커피숍들과 마찬가지로 인테리어는 깔끔하고, 직원들의 서비스는 친절하고 만족스러웠습니다. 에어컨도 시원했고, 좌석 공간도 괜찮았습니다. 오토바이 주차장도 넉넉했습니다. 주변은 꽤 번화한 편입니다 :...",
+          "author": "Clara V",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "아이스 라떼에 오트밀크, 흑설탕은 적게 넣어달라고 주문했는데, 계산원이 잘못 입력해서 따뜻한 라떼가 나왔어요. 처음에는 직원이 다시 만들어주겠다고 해서 괜찮다고 생각했는데, 또 실수할까 봐 걱정돼서 \"아이스 라떼에 우유를 넣어달라고 했는데...\"라고 말하려던 찰나, 직...",
+          "author": "della sebayang",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "시간이 오래 걸려요. 빨리 테이크아웃하고 싶으면 여기서는 안 돼요. 고젝 배달원 한 명이 온라인으로 최대 30개까지 주문하고, 배달원들은 테이크아웃 배달원과 함께 줄을 서요.\n롱블랙 하나를 주문하는 데 30분이 걸립니다. 그리고, 개별적으로 테이크아웃하고 싶으면 주유소...",
+          "author": "prayudhi ardiyanto",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bmart cempaka",
+      "cat": "바",
+      "lat": -6.173527,
+      "lng": 106.858532,
+      "buzz": 44,
+      "area": "Kec. Kemayoran",
+      "price": "Rp",
+      "rating": "3.6",
+      "reviews": "298",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 298건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=653639534262825835&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 882-1368-2755",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 4:00",
+        "화요일: PM 4:00 ~ AM 4:00",
+        "수요일: PM 4:00 ~ AM 4:00",
+        "목요일: PM 4:00 ~ AM 4:00",
+        "금요일: PM 4:00 ~ AM 4:00",
+        "토요일: PM 4:00 ~ AM 4:00",
+        "일요일: PM 4:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "새해 전날 밤에 Bmart Cempaka Putih에 처음 들렀는데, 정말 재밌었어요.",
+          "author": "Henhen Munandar",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁식사 정말 바빴어요, 술 주문 안하면 22시에 쫓겨났어요 하하하하",
+          "author": "Shabrina Sutrisno",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "BMART 쳄파카 푸티는 제가 가본 나이트라이프 장소 중 단연 최고였습니다. 새로 생긴 곳은 아니지만, 손님들이 끊이지 않고 항상 몰려드는 곳이죠! 정말 좋았습니다. 라이브 음악 공연이 있고, 그 후에는 DJ 공연도 있습니다. DJ의 신나는 리듬에 맞춰 춤을 추다 보면...",
+          "author": "koencrack skannibaL",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    }
+  ]
+}

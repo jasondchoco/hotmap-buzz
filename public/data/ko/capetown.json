@@ -1,0 +1,1381 @@
+{
+  "id": "capetown",
+  "name": "Cape Town",
+  "nameKo": "케이프타운",
+  "lat": -33.9249,
+  "lng": 18.4241,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:30.432Z",
+  "brief": [
+    "<strong>Mojo Market</strong>이(가) 케이프타운에서 Buzz 87으로 가장 뜨겁습니다. <strong>Truth Coffee Roasting</strong> (Buzz 82)과 <strong>타지 케이프 타운</strong> (Buzz 81)이 뒤를 잇고 있습니다.",
+    "케이프타운의 핫존: Sea Point, Cape Town City Centre 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "케이프타운 인기 카테고리: <strong>바</strong> (7곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Mojo Market",
+      "cat": "바",
+      "lat": -33.9192971,
+      "lng": 18.3858253,
+      "buzz": 87,
+      "area": "Sea Point",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "16.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 16.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 16.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant, modern indoor market featuring international food stalls, 4 bars, live ",
+      "summary": "Vibrant, modern indoor market featuring international food stalls, 4 bars, live music & boutiques.",
+      "websiteUri": "http://mojomarket.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9187217435825560095&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "공연도 흥겹고 분위기 좋고 음식도 맛있어요\n바다전망도 좋았어요",
+          "author": "Brandon Oh",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "현지의 활기 넘치는 분위기를 느낄 수 있는 곳입니다.\n다양한 안주와 맥주와 술을 사서\n빈자리에 앉거나 서서 즐기는 곳이고\n스포츠를 틀어놔서 토요일이면 자리가 없을 정도로 꽉찹니다.\n\n여기도 외국인은 거의 이용하지 않는 곳이라고 하니 치안에 주의하세요.",
+          "author": "김수빈Subin Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "다양한 음식과 술을 즐길 수 있는 술집들이 한 건물 안에 밀집된 곳입니다. 각종 스포츠를 보며 한 잔 하기 정말 좋은 곳입니다.",
+          "author": "national_jiographic",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Truth Coffee Roasting",
+      "cat": "카페",
+      "lat": -33.92819,
+      "lng": 18.4226889,
+      "buzz": 82,
+      "area": "Cape Town City Centre",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.5",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quirky cafe that's a steampunk world of pipes and old metal, with gourmet, home-",
+      "summary": "Quirky cafe that's a steampunk world of pipes and old metal, with gourmet, home-roasted coffee.",
+      "websiteUri": "https://www.truth.capetown/",
+      "googleMapsUri": "https://maps.google.com/?cid=18096512055230600182&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 201 7000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 완전 힙해요!\n메인 음료는 플랫화이트 커피 입니다!\n내가 먹은 버섯, 가지 토스트는 120랜드 였고 정말 맛있었음.\n종업원들 많아서 콜하면 빠르게 오고, 음식도 다른 음식점에 비해 빨리 나와요!\n브런치 먹기에 아주아주 완벽한 장소입니다!\n\n다양한 원두도 팔아요!...",
+          "author": "캡틴루피",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "원두구입과 커피를 마시고 왔는데  들릴만한 곳이에요",
+          "author": "Kim쭈야",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "아이스 커피 시켰는데 달달한 스타일로 나옵니다. 진하고 깊은맛이 있어요. 커피맛도 있지만 인테리어가 정말 멋진곳이네요. 그런데 카드결제가 잘 안되어서 좀 애먹었어요.  현금가지고 다니시는게 안전할것 같습니다.",
+          "author": "줄리아는 여행중",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "타지 케이프 타운",
+      "cat": "바",
+      "lat": -33.9244079,
+      "lng": 18.419795399999998,
+      "buzz": 81,
+      "area": "Cape Town City Centre",
+      "price": "R",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Opulent lodging spread over 3 striking buildings, offering 3 restaurants and an ",
+      "summary": "Opulent lodging spread over 3 striking buildings, offering 3 restaurants and an Ayurvedic spa.",
+      "websiteUri": "https://www.tajhotels.com/en-in/hotels/taj-cape-town/?utm_medium=local&utm_source=google&utm_campaign=taj-cape-town",
+      "googleMapsUri": "https://maps.google.com/?cid=8018597756905373280&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 819 2000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "케이프타운 시내에 있는 인도계 타지 호텔 은 굉장히 서비스가 좋고 방도 넓다 시내를 잘 몰라서 위치에 대해서는 딱히 좋다라고 평가하기 어려웠지만 전체적으로 숙박 경험은 준수한 편이다",
+          "author": "Sun Hong",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "방은 정말 깨끗하고 편함. 아침 조식도 맛있음. 다만 예약했던 방(twin room with mountain view-tower wing)의 풍경 사진과 실제 방의 풍경이 달라 당황스러울 수 있음.",
+          "author": "Yonggyun Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "룸, 조식, 직원 서비스 등 부족 함이 없는 좋은 호텔입니다.",
+          "author": "Dae Young Yoon",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "GOLD Restaurant",
+      "cat": "레스토랑",
+      "lat": -33.9128367,
+      "lng": 18.419109799999998,
+      "buzz": 79,
+      "area": "Green Point",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "African 14-course menu with live drumming and Mali puppets.",
+      "summary": "African 14-course menu with live drumming and Mali puppets.",
+      "websiteUri": "http://www.goldrestaurant.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=6123750949900509640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 4653",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:30~11:00",
+        "화요일: PM 6:30~11:00",
+        "수요일: PM 6:30~11:00",
+        "목요일: PM 6:30~11:00",
+        "금요일: PM 6:30~11:00",
+        "토요일: PM 6:30~11:00",
+        "일요일: PM 6:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아프리카 전통 요리를 코스로 먹을 수 있음. 식사 속도에 맞춰서 정해진 요리를 순서대로 서빙해 준다. 페이스 페인팅도 받을 수 있고 중간중간 즐거운 공연도 볼 수 있음. 음식도 맛있고 색다른 경험을 해 볼 수 있어 추천합니다!",
+          "author": "최새슬",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "케이프타운에서 꼭 가보기를 추천하는 전통 식당(?)입니다. 음식 괜찮고 분위기 즐기기에 이만한 장소가 없습니다. 전통 타악기 경험도 색 다릅니다.",
+          "author": "Jeongho An",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing experience. Best restaurant experience I have ever had. Great performance and you get to participate to play drum. Ostrich cuisine was the bes...",
+          "author": "HYEON MU JANG",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Grand Africa Café & Beach",
+      "cat": "레스토랑",
+      "lat": -33.901733199999995,
+      "lng": 18.4160233,
+      "buzz": 79,
+      "area": "Victoria & Alfred Waterfront",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bar, cafe and restaurant in historic waterfront warehouse with wooden deck and p",
+      "summary": "Bar, cafe and restaurant in historic waterfront warehouse with wooden deck and private beach.",
+      "websiteUri": "https://grandafrica.com/?utm_source=google_maps&utm_medium=website_button&utm_campaign=SP&utm_content=SP",
+      "googleMapsUri": "https://maps.google.com/?cid=15195587681535113137&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 425 0551",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "점심에 갔다왔는데 음식도 맛있고 칵테일이랑 맥주도 아주 맛있네요 해변가에 있어서 경치도 좋고 직원들도 친절합니다.",
+          "author": "Hello Young",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋져요!! 최고예요!!! 최고예요!!.... 장소가 너무 아름다워요!!!! 거기 있는 동안 모든 순간이 좋았어요.\n정말 놀라운 곳이에요.\n서비스도 훌륭하고 직원분들도 친절했어요. 바다가 보이는 소파에 앉을 수 있었어요.\n가격도 아주 합리적이에요. 음식도 맛있고 음...",
+          "author": "Louisa Langa",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "케이프타운에서 꼭 가봐야 할 곳일 거예요! 음식은 훌륭하고, 와인은 최고급이며, 특히 위치가 정말 최고입니다! 해변 바로 앞에 있어서 모래사장에 앉거나 여러 테라스 또는 수많은 바에서 멋진 저녁 시간을 보낼 수 있어요. 요청 시 비공식 댄스 강습도 제공되며, 환상적인 ...",
+          "author": "Dirk Bruhn",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Giovanni's",
+      "cat": "카페",
+      "lat": -33.9080128,
+      "lng": 18.4095782,
+      "buzz": 78,
+      "area": "Green Point",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.7",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 2.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Italian deli with meats, breads & pantry staples, plus a covered patio f",
+      "summary": "Classic Italian deli with meats, breads & pantry staples, plus a covered patio for sandwiches.",
+      "websiteUri": "http://www.giovannisdeliworld.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=16274109728337276877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 434 6893",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 8:30",
+        "화요일: AM 7:30 ~ PM 8:30",
+        "수요일: AM 7:30 ~ PM 8:30",
+        "목요일: AM 7:30 ~ PM 8:30",
+        "금요일: AM 7:30 ~ PM 8:30",
+        "토요일: AM 7:30 ~ PM 8:30",
+        "일요일: AM 7:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋아하는 장소\n친절한 사람들 맛난 음식.\n커피가 아주 진하고 맛남 얼음주문해어 아이스로먹기 딱 좋음",
+          "author": "Firaf K",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "동네 최고의 델리! 모든 게 완벽해요!! 분위기, 에너지, 서비스, 제품, 신선한 농산물까지… 흠잡을 데가 없어요.\n\n정말 붐벼서 서서 먹어야 할 정도지만, 인기 있는 곳은 다 그렇죠. 다른 사람들은 포장해서 가는 게 나을 수도 있지만, 여유롭게 즐기고 싶다면 기다릴 ...",
+          "author": "Buyisiwe Varenzakis",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제가 먹어본 샌드위치 중 최고였어요. 정말 맛있었어요. 가격도 저렴하고, 메리는 친절하고 실력도 뛰어나요. 와! 게다가 정말 재밌었어요. 강력 추천하고, 저는 이사 갈 때까지 매일 들를 거예요.",
+          "author": "Jack Gallant",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eastern Food Bazaar",
+      "cat": "중식",
+      "lat": -33.924579099999995,
+      "lng": 18.4224076,
+      "buzz": 78,
+      "area": "Cape Town City Centre",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.3",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Regional Indian, Chinese and Turkish street food from a string of bustling stall",
+      "summary": "Regional Indian, Chinese and Turkish street food from a string of bustling stalls with seating area.",
+      "websiteUri": "http://www.easternfoodbazaar.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=10258912329632644950&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 461 2458",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "싸고 먹을만 한 인도 요리.",
+          "author": "Yongmin Hong",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "관광객으로서 꼭 가봐야 할 곳이에요. 가격도 저렴하고 음식 양도 푸짐해요. 저희는 유명한 버니 차우를 시켰는데 양이 너무 많아서 다 못 먹었어요 😂 하나 시켜서 나눠 먹는 걸 추천해요. 분위기도 정말 좋고, 현지인들과 이야기도 나눌 수 있어서 좋았어요. 다음에 꼭 다...",
+          "author": "Nein Danke",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "닭고기 볶음밥과 사천식 국수를 시켰는데, 닭고기 볶음밥은 너무 짜서 결국 버려야 했습니다. 사천식 국수는 맵긴 했지만, 솔직히 특별한 맛은 아니었고 밍밍했습니다. 양은 두 메뉴 모두 많았지만, 음식이 전반적으로 맛이 없어서 소용없었습니다. 실망스러운 경험이었습니다.",
+          "author": "wize way",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR"
+    },
+    {
+      "name": "Kloof Street House",
+      "cat": "레스토랑",
+      "lat": -33.9282119,
+      "lng": 18.412091699999998,
+      "buzz": 76,
+      "area": "Gardens",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Richly furnished dining rooms in Victorian house with bar and leafy gardens, for",
+      "summary": "Richly furnished dining rooms in Victorian house with bar and leafy gardens, for eclectic cuisine.",
+      "websiteUri": "http://www.kloofstreethouse.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9423565060924060373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 423 4413",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기가 너무너무 좋은 곳입니다. 치즈 플레터만 주문했는데, 3명에서 와인을 2병이나 먹을 수 있었네요. 밤 늦게까지도 해서 케이프타운을 기분 좋게 즐길 수 있었습니다.",
+          "author": "national_jiographic",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 너무 좋은 와인바라 들렸습니다.\n와인 가격대가 조금 비싼 것들도 판매하고,\n일단 인테리어와 분위기가 좋아 만족스럽습니다.\n\n다만, 이쪽 거리가 외국인 관광객이 많은 곳으로 유명해\n밤 늦은 시간엔 위험할 수 있다고 하니\n꼭 치안에 신경쓰세요!\n(우버로 바로 앞에...",
+          "author": "김수빈Subin Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있는데 가성비 좋은 음식\n친절한 직원들과 좋은 분위기",
+          "author": "Lloyd Yi",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pepperclub Hotel",
+      "cat": "베이커리",
+      "lat": -33.924909899999996,
+      "lng": 18.41553,
+      "buzz": 73,
+      "area": "Cape Town City Centre",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish rooms in a luxury hotel, with sophisticated restaurant, spa, pool and sc",
+      "summary": "Stylish rooms in a luxury hotel, with sophisticated restaurant, spa, pool and screening room.",
+      "websiteUri": "https://www.pepperclub.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9397542872209047444&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 812 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 5개월 동안 해외에 있다가 동부 케이프에 있는 저희 농장으로 돌아가기 전, 아내와 함께 일주일 휴가를 보내기 위해 이곳에 왔습니다. 아내는 출장으로 이곳에 올 때마다 자주 묵는 곳이지만 저는 이번이 첫 방문이었습니다. 정말 멋진 호텔이었어요! 직원분들이 정말 최고...",
+          "author": "Joerg",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "너무 시끄러워서 잠을 자기 힘들었어요. 일요일 밤이었는데도 길 건너편 클럽에서 새벽까지 시끄러운 소리가 계속 들렸습니다. 저희는 11층에 있었는데도 소음이 너무 심했어요.\n\n조식은 정말 좋았습니다. 10점 만점에 10점!\n\n수영장은 동쪽을 향한 데크에 있어서 오후 3시...",
+          "author": "Emily Junck",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "페퍼클럽 호텔에서 정말 멋진 시간을 보냈습니다. 처음부터 끝까지 최고의 서비스를 받았고, 덕분에 더욱 특별한 경험을 할 수 있었습니다.\n\n프런트 데스크의 콜리스와 씨의 친절함과 전문성에 특별히 감사드립니다. 스파의 리앤 씨에게는 편안하고 기억에 남는 트리트먼트를 제공해...",
+          "author": "Lillies Terblanche",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Capital 15 On Orange Hotel & Spa Cape Town CBD",
+      "cat": "바",
+      "lat": -33.9285105,
+      "lng": 18.4138816,
+      "buzz": 72,
+      "area": "Gardens",
+      "price": "R",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hotel offering a chic restaurant and a bar, plus a pool on a mounta",
+      "summary": "Contemporary hotel offering a chic restaurant and a bar, plus a pool on a mountain-view terrace.",
+      "websiteUri": "https://thecapital.co.za/15-on-orange/",
+      "googleMapsUri": "https://maps.google.com/?cid=416229229200637203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 469 8000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋아요!~^^",
+          "author": "남궁은",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "저희는 이 호텔에서 4박 동안 정말 멋진 시간을 보냈습니다. 객실은 넓고 깨끗했으며 매우 편안해서 머무는 내내 편안한 분위기를 만끽할 수 있었습니다.\n\n무료로 객실 업그레이드를 받게 되어 더욱 특별한 경험이었습니다. 매일 아침 눈을 뜨면 보이는 아름다운 풍경은 정말 잊...",
+          "author": "LORRAINE RADZILANI",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어제 호텔에서 정말 멋진 경험을 했습니다. 호텔 직원분들도 너무 친절하셨고, 레스토랑 웨이터분들도 훌륭했습니다. 특히 안딜레 씨의 따뜻한 미소와 서비스에 감사드리고 싶습니다. 그는 정말 최고였고, 프로 정신도 뛰어났습니다. 음식도 정말 맛있었어요. 호텔 분위기도 환상적...",
+          "author": "LUVOLWETHU FANI",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Utopia Cape Town",
+      "cat": "해산물",
+      "lat": -33.9173932,
+      "lng": 18.417866,
+      "buzz": 70,
+      "area": "De Waterkant",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooftop eatery with a la carte & set menus highlighting seafood, meat & pla",
+      "summary": "Chic rooftop eatery with a la carte & set menus highlighting seafood, meat & plant-based provisions.",
+      "websiteUri": "http://www.utopiacapetown.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=18073299377335996551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 418 3065",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 11:00",
+        "화요일: AM 6:30 ~ PM 11:00",
+        "수요일: AM 6:30 ~ PM 11:00",
+        "목요일: AM 6:30 ~ PM 11:00",
+        "금요일: AM 6:30 ~ PM 11:00",
+        "토요일: AM 6:30 ~ PM 11:00",
+        "일요일: AM 6:30~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We ordered a steak with some side dishes and they both tasted amazing. The atmosphere is incredible and you really get a full 360 view of cpt. I’d rec...",
+          "author": "Mona Gutsche",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "가족들과 함께 유토피아에서 저녁 식사를 했는데 정말 만족스러웠습니다. 전망도 훌륭하고 서비스도 좋았으며 음식도 맛있었어요. 채식 메인 요리는 두 가지뿐인데 (아래 사진 참조 - 가지 스테이크와 리조또, 둘 다 주문했어요)\n\n특히 토마토 샐러드를 비롯한 전채 요리들이 정...",
+          "author": "Keval Dattani",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "We were very excited about visiting Utopia.\n\nWe had a beautiful table at the window overlooking the terrace and the sea.\nThe service was fantastic and...",
+          "author": "Ib En",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Iron Steak and Bar by PAN Collection",
+      "cat": "스테이크",
+      "lat": -33.9218306,
+      "lng": 18.4169943,
+      "buzz": 70,
+      "area": "Cape Town City Centre",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ironsteak.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=16225162344559234140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 422 1175",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:30",
+        "화요일: PM 12:00~10:30",
+        "수요일: PM 12:00~10:30",
+        "목요일: PM 12:00~10:30",
+        "금요일: PM 12:00~10:30",
+        "토요일: PM 12:00~10:30",
+        "일요일: PM 12:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "한국인이 먹기에 매-우 짭니다.\n우리는 ribeye 800g을 먹었습니다.\n힘줄이 제대로 처리되지 않아 물컹하고 질긴부분이 있었습니다.\n미디엄레어를 주문했으나 가장 두꺼운 부분은 레어에 가까웠습니다.\n후식으로 나오는 아이스크림 또한 매우 짭니다.\n분위기는 좋으나 서버들...",
+          "author": "0424 Smile",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "저희 투어 가이드 테오가 이 레스토랑을 추천해 줬어요. 금요일 밤에 신혼여행 첫날밤과 남편 생일을 기념하기 위해 방문했습니다. 직원분들이 정말 친절했고, 여러 번 저희 테이블을 확인해 주셨어요. 음료와 함께 나온 팝콘이 정말 독특하고 맛있었습니다. 웨이터분이 고기 종류...",
+          "author": "Yasmine Sergent",
+          "time": "1주 전"
+        },
+        {
+          "rating": 3,
+          "text": "국제적인 명성 때문에 높은 기대감을 가지고 이 레스토랑에 방문했습니다. 분위기는 매우 매력적이었고, 세련되게 꾸며져 있어 전반적으로 쾌적했습니다.\n\n하지만 스테이크 자체에 대해서는 한 가지 아쉬운 점이 있었습니다.\n\n스테이크를 썰어서 드릴까요? 하고 물어보더군요. 저는...",
+          "author": "Thomas Theuerzeit",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "tashas Waterfront",
+      "cat": "레스토랑",
+      "lat": -33.90224,
+      "lng": 18.421535,
+      "buzz": 69,
+      "area": "Victoria & Alfred Waterfront",
+      "price": "R",
+      "rating": "4.3",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tashascafe.com/locations/cape-town/waterfront/",
+      "googleMapsUri": "https://maps.google.com/?cid=7015251800753572453&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 4350",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 9:00",
+        "화요일: AM 8:30 ~ PM 10:00",
+        "수요일: AM 8:30 ~ PM 10:00",
+        "목요일: AM 8:30 ~ PM 10:00",
+        "금요일: AM 8:30 ~ PM 10:00",
+        "토요일: AM 8:30 ~ PM 10:00",
+        "일요일: AM 8:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "워터프런트에 있는 정말 훌륭한 음식점 입니다. 직원들이 너무 친절해 감동입니다. 특히 포크 나이프가 따스한게 인상적 입니다. 하나 기분이 나쁜 것은 계산서에 세금을 따로 추가해 달라고 해서 음식값을 오해하게 합니다.",
+          "author": "민병두",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 맛집\n손님이 많은 이유를 알겠네요\n특히 스파케티는 정말 맛있었어요",
+          "author": "NC KIM",
+          "time": "12달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아라비타 파스타, 크리미 페스토 너무 맛있어요!\n와인도 저렴하고 음식도 맛있고\n직원분도 친절합니다.",
+          "author": "김수빈Subin Kim",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Our Local Kloof Street",
+      "cat": "레스토랑",
+      "lat": -33.9325987,
+      "lng": 18.4085091,
+      "buzz": 67,
+      "area": "Gardens",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.5",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ourlocal.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=6055321315848099556&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 64 642 5004",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 3:30",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 3:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기가 좋아서 들어가본곳\n배불러서 커피만 마셨는데 음식들이 맛있어 보였어요\n커피도 맛있었구요",
+          "author": "Daya",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "We ordered fresh juice, shakshuka, and the Mr Ralphs (eggs with spinach, feta, and dukkah) and everything was really delicious. The atmosphere was ama...",
+          "author": "Hassan",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "붐비는 곳이지만, 화분과 꽃, 앤티크 가구로 구분된 예술적인 분위기의 아름다운 실내 공용 공간이 있습니다.\n아내와 아이들은 아침 빵을 맛있게 먹었고, 저는 연어와 수란을 얹은 아보카도 토스트를 주문했습니다. 병아리콩을 제외하고는 모두 맛있었는데, 병아리콩은 구운 것처럼...",
+          "author": "Errol M",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Winchester Boutique Hotel Cape Town",
+      "cat": "바",
+      "lat": -33.9106404,
+      "lng": 18.390715399999998,
+      "buzz": 66,
+      "area": "Sea Point",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plush quarters in a refined hotel with ocean views & courtyard dining, plus an o",
+      "summary": "Plush quarters in a refined hotel with ocean views & courtyard dining, plus an outdoor pool & a spa.",
+      "websiteUri": "https://newmarkhotels.com/accommodation/the-winchester-hotel/?utm_source=GMBlisting&utm_medium=organic&utm_content=hotel",
+      "googleMapsUri": "https://maps.google.com/?cid=16180748350799297071&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 434 2351",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "객실과 호텔 전체가 정말 마음에 들었습니다. 모든 것이 매우 깨끗하고 잘 관리되어 있었습니다. 객실은 넓고 필요한 모든 것이 갖춰져 있었습니다. 콜드 조식 뷔페는 부족함이 없었습니다. 따뜻한 요리는 별도 메뉴가 있었고, 가격은 별도였습니다. 레스토랑 음식은 맛있었고, ...",
+          "author": "Martina Schnabel",
+          "time": "1주 전"
+        },
+        {
+          "rating": 3,
+          "text": "오늘 아침 베란다에서 아침 식사를 할 생각에 들떠 있었습니다.\n우선, 바다가 보이는 전망은 정말 멋졌습니다! 하지만 좋은 점은 거기까지였습니다!\n\n주문을 받으러 웨이터를 두 번이나 직접 찾아가야 했습니다!\n\n아내는 수란을 시켰는데 그럭저럭 괜찮았습니다. 저는 파머스 브...",
+          "author": "Gavin April",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "산책로가 보이는 탁 트인 베란다에서 아침 식사를 했는데 분위기가 정말 좋았어요. 수란, 훈제 연어, 다양한 채소와 소스를 곁들인 푸짐한 아침 식사를 즐겼습니다. 안뜰에서 커피를 마셨는데 공간이 정말 아름다웠어요. 직원분들의 서비스도 훌륭했습니다.",
+          "author": "Bravespice",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Athletic Club & Social",
+      "cat": "바",
+      "lat": -33.9194999,
+      "lng": 18.4188692,
+      "buzz": 65,
+      "area": "CBD",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.theathletic.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=4372770204207961985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 84 087 5566",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00~11:00",
+        "화요일: PM 4:00~11:00",
+        "수요일: PM 4:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 2:00",
+        "금요일: PM 12:00 ~ AM 2:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "지하에서 재즈공연만 듣을경우 1인당 200zar 8시반경 시작하여 1시간 공연후 휴식시간후 다시 공연  색소폰 연주 넘 좋았고 현지인들의 추임새도 좋았다",
+          "author": "J MOON",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "멋지게 꾸며진 레스토랑에 훌륭한 칵테일 메뉴까지!\n저녁에 아래층에서 재즈 공연을 보려면 예약이 필수입니다.\n자리를 확보하려면 가능하면 미리 예약하세요!\n음식과 음료 모두 정말 맛있었어요! 여행 마지막에 발견하지 않았더라면 꼭 다시 오고 싶었을 거예요!",
+          "author": "Aaron Leong",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "Athletic Social의 분위기는 정말 멋졌어요. 아늑하고 스타일리시하며, 휴식을 취하기에도 더할 나위 없이 좋은 곳이죠. 내부는 좀 어둡긴 하지만, 그렇게 붐비는 분위기는 아니었어요.\n\n아쉽게도 음료는 분위기에 비해 좀 아쉬웠어요. 위스키 사워는 너무 묽어서 평...",
+          "author": "Afrika Lovers",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Strangers Club",
+      "cat": "카페",
+      "lat": -33.9110791,
+      "lng": 18.4136076,
+      "buzz": 62,
+      "area": "Green Point",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.6",
+      "reviews": "835",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 835건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thestrangersclub.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=7119362226914217492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 71 558 6186",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 4:00",
+        "화요일: AM 9:00 ~ PM 4:00",
+        "수요일: AM 9:00 ~ PM 4:00",
+        "목요일: AM 9:00 ~ PM 4:00",
+        "금요일: AM 9:00 ~ PM 4:00",
+        "토요일: AM 9:00 ~ PM 2:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기는 단순한 아침 식사 장소가 아니라, 특별한 경험을 선사하는 곳입니다.\n\n멋진 쇼핑을 즐길 수 있고, 정말 맛있는 음식을 맛볼 수 있어요. 커피는 최고이고, 베이커리의 모든 빵들이 정말 먹음직스러워 보였습니다. 전체적인 분위기와 인테리어가 환상적이에요. 서비스도 훌...",
+          "author": "Tatjana Kiessling-Wirth",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "스트레인저스 클럽은 입구부터 기분 좋은 분위기를 자아냅니다. 그린 포인트의 대로변에서 조금 떨어진 곳에 자리 잡고 있어 마치 숨겨진 보석처럼 느껴지며, 아기자기한 부티크 공간들이 곳곳에 숨어 있습니다. 아늑한 좌석과 탁 트인 공간이 조화롭게 어우러져 답답한 느낌 없이 ...",
+          "author": "Mark D",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 세련된 아침 식사 장소입니다.\n음식은 빠르고 맛있으며, 커피도 훌륭하고, 모든 재료가 신선합니다.\n넓은 공간 덕분에 단체로 방문하기에도 좋고, 지역 독립 디자이너들의 제품도 구매할 수 있습니다.\n정말 멋진 아침 식사 장소입니다.",
+          "author": "Olga Shvets",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baía Seafood Restaurant - V&A Waterfront",
+      "cat": "해산물",
+      "lat": -33.9021725,
+      "lng": 18.4215771,
+      "buzz": 58,
+      "area": "Victoria & Alfred Waterfront",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Portuguese-influenced seafood cuisine in elegant interior and covered terraces w",
+      "summary": "Portuguese-influenced seafood cuisine in elegant interior and covered terraces with harbour views.",
+      "websiteUri": "http://baiarestaurant.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=1140986091523450173&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 0935",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00~10:00",
+        "화요일: PM 6:00~10:00",
+        "수요일: PM 6:00~10:00",
+        "목요일: PM 12:00~3:30, PM 6:00~10:00",
+        "금요일: PM 12:00~3:30, PM 6:00~10:00",
+        "토요일: PM 12:00~3:30, PM 6:00~10:00",
+        "일요일: PM 12:00~3:30, PM 6:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "보는것과 다르게 아주 정신없는 레스토랑 너무 시끄러워서 대화가 불가능함. 음식은 맛있으나 특색은 없음. 이정도 가격의 식당에서 기대할수 있는 맛.",
+          "author": "E P",
+          "time": "8년 전"
+        },
+        {
+          "rating": 4,
+          "text": "금요일 저녁 분위기를 찾아 다 오는것 같습니다\n서비스 음식 모두 좋아요",
+          "author": "SJ CHOI (bravosj)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "해산물 요리 많이 잇으나 가격이 너무 비싸고 부담이 될 정도.  2충에서 보는 뷰는 너무 좋아요",
+          "author": "민병두",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Cabo Beach",
+      "cat": "레스토랑",
+      "lat": -33.9039308,
+      "lng": 18.4294708,
+      "buzz": 55,
+      "area": "Victoria & Alfred Waterfront",
+      "price": "R",
+      "rating": "4.1",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cabobeach.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=3914327181481950513&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 137 5401",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바다경치와 함께 여흥을 즐길 수 있는 곳입니다",
+          "author": "Young Kim",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "케이프타운 최고의 비치 클럽!!! 음료도 정말 맛있고 레스토랑 전체 분위기가 최고예요. 퀴노아 샐러드를 시켰는데 너무 맛있어서 또 갔어요. 다만 바람이 많이 부는 날에는 가지 마세요.",
+          "author": "Mona Gutsche",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "Food was good.\nCocktails decent.\nPool is tiny.\nWould give better review if the empty sofas didn’t have a pricey minimum spend (the place was empty whe...",
+          "author": "pepula",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Nines by Kove Collection",
+      "cat": "레스토랑",
+      "lat": -33.918891699999996,
+      "lng": 18.3874323,
+      "buzz": 52,
+      "area": "Sea Point",
+      "price": "R",
+      "rating": "4.2",
+      "reviews": "910",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 910건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thenines.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=8105460428094448273&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 745 6609",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "케이프타운에서의 첫날 저녁, 생일 기념으로 그곳에서 식사를 했습니다.\n경치가 정말 끝내줬어요.\n서비스는 괜찮았습니다.\n가격은 좀 비싸다고 생각했지만, 생일이라 마음껏 즐겼습니다.\n음식도 맛있었고, 칵테일도 훌륭하고 도수도 높았습니다.\n생일이라 특별한 아이스크림도 있어서...",
+          "author": "Louisa Langa",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 레스토랑은 건축적으로 정말 훌륭합니다. 내부는 아름답고 아늑하면서도 모던하고, 전망도 환상적입니다. 다만 서비스는 다소 아쉬웠고, 메인 요리가 나오기까지 30분 이상 기다려야 했습니다. 살팀보카는 너무 두껍게 썰려 나왔고, 세이지나 다른 사이드 메뉴도 함께 제공되지...",
+          "author": "Konstantinos Panagiotou",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "시 포인트 중심부에 위치한 정말 환상적인 위치! 9층에서 바라보는 멋진 전망… 특히 일몰은 정말 최고예요. 미리 예약을 하고 갔는데 창가 자리에 앉았더니 정말 좋았어요. 웨이터 투미는 정말 세심하게 배려해 주셨어요! 따뜻한 빵이 애피타이저로 나왔는데 정말 맛있었어요! ...",
+          "author": "Yin",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Checkers Kloof Street",
+      "cat": "카페",
+      "lat": -33.931999999999995,
+      "lng": 18.409,
+      "buzz": 52,
+      "area": "Gardens",
+      "price": "R",
+      "rating": "4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.checkers.co.za/store-directory-and-leaflets/store-details/1373",
+      "googleMapsUri": "https://maps.google.com/?cid=9168981410671137840&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 480 5680",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "부서마다 상황이 다릅니다. 관리자에게 건설적인 비판을 했지만 완전히 무시당했습니다. 레몬은 kg당 가격이 너무 높거나 손상되었거나 아예 재고가 없습니다. 마치 60/60 비율로 납품받는 창고처럼 느껴지고, 실제 고객은 신경 쓰지 않는 것 같습니다. 경영진 교체가 시급합...",
+          "author": "AZToirpyc",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 가게는 당신이 원하는 모든 것을 갖추고 있습니다. 제품은 항상 신선하고, 매장은 매우 깨끗하고 정돈되어 있습니다. 특히 편리한 점은 바로 옆에서 주류도 구매할 수 있다는 것입니다. 이 가게에서는 와인과 스파클링 와인을 판매합니다.",
+          "author": "Pascal B",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "집 바로 앞에서 필요한 모든 것을 누릴 수 있습니다. 빵집, 신선한 즉석식품, 다양한 종류의 치즈와 육류를 판매합니다. 인접한 상가에는 약국이 있어 슈퍼마켓에서 구할 수 없는 건강 관련 제품을 편리하게 구매할 수 있습니다.",
+          "author": "Jarryd James",
+          "time": "1달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Time Out Market Cape Town",
+      "cat": "바",
+      "lat": -33.9065173,
+      "lng": 18.4190808,
+      "buzz": 50,
+      "area": "Victoria & Alfred Waterfront",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.1",
+      "reviews": "886",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 886건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timeoutmarket.com/capetown",
+      "googleMapsUri": "https://maps.google.com/?cid=15861056498380006627&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 408 7688",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "타임 아웃 마켓에는 다양한 음식이 준비되어 있어 거의 모든 문화권의 음식을 맛볼 수 있습니다.\n\n첫 번째 사진의 새우 카레(Barakat)는 정말 형편없었어요. 카레 맛은 전혀 나지 않았고, 새우는 푸석푸석하고 간도 제대로 안 되어 있어서 처음 먹어봤습니다.\n\n두 번째...",
+          "author": "Mara Schäfer",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "재밌고 활기 넘치는 분위기에 한 지붕 아래 다양한 맛집들이 모여있는 곳이에요. 가볍게 식사하며 여러 가지 음식을 맛보기에 딱 좋은 곳입니다.\n\n데 비프 버거(De Vijf Burger)\n\n제대로 된 버거가 먹고 싶다면 이곳을 추천합니다. 감자튀김도 정말 맛있었어요. 간...",
+          "author": "BV",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Something for everyone! Make sure you walk around and try a little bit of all the restaurants. We had ceviche, oysters and dumplings. Great dessert op...",
+          "author": "Rene",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rockefeller Hotel & Residence",
+      "cat": "바",
+      "lat": -33.9204121,
+      "lng": 18.433806699999998,
+      "buzz": 44,
+      "area": "Foreshore",
+      "price": "R",
+      "rating": "3.9",
+      "reviews": "443",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 443건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & studios in a posh hotel with a sushi bar, a steakhouse & a 24/7 ",
+      "summary": "Refined rooms & studios in a posh hotel with a sushi bar, a steakhouse & a 24/7 deli, plus a gym.",
+      "websiteUri": "https://newmarkhotels.com/accommodation/the-rockefeller-hotel",
+      "googleMapsUri": "https://maps.google.com/?cid=11219962820314070030&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 054 8448",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "조식 좋고, 룸컨디션 좋고, 공항에서 멀지않은듯요\n2박예약으로 첫날 느낀 소감입니다~^^",
+          "author": "이수경",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "저희는 2026년 3월에 5명이 5박 동안 숙박했습니다. 아내와 저는 숙박에 만족하지 못했습니다. 소위 4성급 호텔이라고 하지만, 과대평가된 곳이었습니다. 이유는 다음과 같습니다.\n1. 얼리 체크인을 원했는데 두 곳에서 다른 견적을 받았습니다. 2. 저희는 예정보다 일...",
+          "author": "Hannes van Wyk",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 10/10점 만점에 10점입니다. 레지던스에서 4박을 묵었는데, 정말 환상적인 곳이었습니다. 리셉션, 고객 서비스, 객실과 기타 편의시설 이용의 편리함, 하우스키핑, Wi-Fi 연결까지 모두 완벽했습니다.\n조식 뷔페는 정말 끝내줍니다. 웨이터들이 항상 대기하고 있...",
+          "author": "Erika Owusu",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    }
+  ]
+}

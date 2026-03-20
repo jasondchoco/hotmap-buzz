@@ -1,0 +1,1854 @@
+{
+  "id": "kualalumpur",
+  "name": "Kuala Lumpur",
+  "nameKo": "쿠알라룸푸르",
+  "lat": 3.139,
+  "lng": 101.6869,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:29.202Z",
+  "brief": [
+    "<strong>KLCG Confectionery & Bakery, Jalan Ampang</strong>이(가) 쿠알라룸푸르에서 Buzz 93으로 가장 뜨겁습니다. <strong>쿠알라룸푸르 타워</strong> (Buzz 90)과 <strong>KLCG Confectionery & Bakery, Medan Pasar</strong> (Buzz 86)이 뒤를 잇고 있습니다.",
+    "쿠알라룸푸르의 핫존: 50450 Kuala Lumpur, 50250 Kuala Lumpur, 50050 Kuala Lumpur 일대. Buzz 80 이상 <strong>6곳</strong>.",
+    "쿠알라룸푸르 인기 카테고리: <strong>레스토랑</strong> (11곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "KLCG Confectionery & Bakery, Jalan Ampang",
+      "cat": "베이커리",
+      "lat": 3.1611172,
+      "lng": 101.7256122,
+      "buzz": 93,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.9",
+      "reviews": "12.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 12.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://klcg.online/",
+      "googleMapsUri": "https://maps.google.com/?cid=17391904289674036077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-389 3907",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "빵집이 되게 커요 주차장도 엄청 크고!\n여기가 쿠알 mz들 성지인가봐요 다들 사진찍고 정신 없어요\n저는 식사를 하고가서 디저트만 먹었는데, 여기 파스타랑 브런치 식사들 맛집인가봐용,,,, 옆에서 군침흘림🥲\n빵도 너무 맛있고 한국 빵들이랑 조금 다른 스탈이지만 맛있어요...",
+          "author": "miseung K",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 맛있어요~ 특히 바질파스타 맛있어서 두번이나 방문했어요 ~ 매장은 깨끗하고 주말에 대기시간 1시간 정도 기다렸지만 음식이 맛있어서 만족합니다 ~ 주중은 점심시간에 20분 정도 대기했어요~",
+          "author": "이유숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "여긴 진짜 MZ 성지인 것 같아요.\n잘 꾸미고 온 사람들이 바글바글하네요. 그냥 커피 한 잔 마시러 온 게 민망했어요.\n워낙에 인기가 많아서 대기줄도 어마어마해요.\n입구에서 핸드폰 번호를 입력하고 기다리면 호출을 합니다. 2층에 웨이팅 좌석이 있어요.\npain suis...",
+          "author": "Haena Yoo",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "쿠알라룸푸르 타워",
+      "cat": "레스토랑",
+      "lat": 3.1528761999999997,
+      "lng": 101.7038516,
+      "buzz": 90,
+      "area": "50250 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.5",
+      "reviews": "41.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 41.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 41.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세계에서 가장 높은 타워 중 하나인 이 랜드마크 타워에는 아름다운 도시 전망과 회전식 레스토랑이 있습니다.",
+      "summary": "세계에서 가장 높은 타워 중 하나인 이 랜드마크 타워에는 아름다운 도시 전망과 회전식 레스토랑이 있습니다.",
+      "websiteUri": "http://kltower.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1180040745160227514&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2630 3033",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "해외에나가면 전망대는 한두번올라가보고 실망한적이 많아서 입장하지는 않았습니다 각나라마다 전망대 야경구경 도시전체구경은 제입장에서는 거기서 거기인지라 그냥 밑에서 실컷 구경하규 야경도 감상하고\n그랬습니다 여기 쿠알라룸푸르 타워는 오전 10시전까지 오전 입장권 조조할인이있...",
+          "author": "Changyeong Yong",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "2026.02.04\n티켓이  너무 비싸다는 것을 제외하면 좋은 곳이에요\n가능하면 클룩 등에서 미리 예매하는것이 조금 더 저렴합니다.\n오픈데크를 가보는게 좋아요 탁트인 전망이 시원합니다.\n스카이 박스가 두 곳이 별도로있고 1인 10링깃씩 카드결제만 가능합니다,\n1인 45...",
+          "author": "Janice Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "30년이 된 곳이라 다소 낡았지만 일정이 바쁘다면 이곳 한군데를 올라가는것을 추천합니다. KLCC를 포함해 KL시내가 한눈에 내려다 보입니다. 내러오시면 forest echo park가 있는데 오히려 이곳이 더 가볼만합니다. 시내 한복판에 잘 가꿔진 트로피칼 숲이 있는...",
+          "author": "JOONHO MIN",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "KLCG Confectionery & Bakery, Medan Pasar",
+      "cat": "베이커리",
+      "lat": 3.147032,
+      "lng": 101.6956527,
+      "buzz": 86,
+      "area": "50050 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.9",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 8.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://klcg.online/",
+      "googleMapsUri": "https://maps.google.com/?cid=5949127276730989340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-689 6298",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최근에 먹은 크로와상 중 제일 맛있었어요👍🏻\n\n맛있는 페스트리와 커피. 짧은 시간이었지만 좋은 시간.\n\n근데 사람 너무 많아서 음식 나오는 속도가 좀 불편하네요",
+          "author": "HAHAE Awesome Studio Park Family",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "앤틱한 건물에 자리한 카페는 예쁘고 깔끔하다.\n음식또한 맛있고, 직원들의 서비스는  빠르고   친절하다.",
+          "author": "CHO KL Arirang",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 너무 좋았어요 🥰\n음료, 디저트 모두 맛있었습니다!\n무료로 폴라로이드 사진도 찍어주셨어요. ㅎㅎ\n방문 추천드립니다!!\nThe atmosphere was amazing! 🥰\nBoth the drinks and desserts were delicious.\nTh...",
+          "author": "이민주",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "만다린 오리엔탈, 쿠알라 룸푸르",
+      "cat": "바",
+      "lat": 3.1557926999999997,
+      "lng": 101.7119498,
+      "buzz": 85,
+      "area": "50088 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 9.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 5곳, 바 2곳, 야외 인피니티 풀, 스파, 스크린 골프장을 이용할 수 있는 고급 숙박시설입니다.",
+      "summary": "레스토랑 5곳, 바 2곳, 야외 인피니티 풀, 스파, 스크린 골프장을 이용할 수 있는 고급 숙박시설입니다.",
+      "websiteUri": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers?src=loc.yext.mokul.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=6609145493319949386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2380 8888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "역시 5성급은 다르네요. 작은 디테일들이\n아 이래서 5성급 호텔이구나라고 느끼게끔해요.\n바스락 이불이 좋았어요.\n문 열자마자 키나 핸드폰을 둘 수 있는 선반들이나\n구김없이 쫙 정리된 침구, 라이트 시스템, 직원들의\n친절한 서비스 모두 훌륭",
+          "author": "Sunny Lim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "리셉션이랑 컨시어지 직원들이 불친절하고 일처리도 능숙하지못하네요. 제 예약이 취소되었다고 그래서 예약번호 다시 불러주고 다 했는데 알고보니 예약은 취소되지 않았고 직원의 실수였습니다.\n조식에 먹을게 없어요. 서양식메뉴가 부족하고 인도식, 말레이시아식 음식 위주로 되어있...",
+          "author": "H",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "명성에 걸맞는 최고의 시설과 서비스\n도심속이지맘 숲속에 있는듯한 수영장 분의기가 인상적이며 사우나 시설도 습식 건식 모두 준비되어 있어 아주 훌륭했습니다\n호텔 입구부터 전통복장을 입은 도어맨도 인상적이고 체크인을 도와준 직원분들도 아주 친절했습니다\n클럽라운지는 전망이 ...",
+          "author": "경근수",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Damascus Bukit Bintang",
+      "cat": "한식",
+      "lat": 3.147299,
+      "lng": 101.71164429999999,
+      "buzz": 83,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM60",
+      "rating": "4.4",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 10.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://damascus.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8282257467054651818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-3717 2122",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 4:30",
+        "화요일: AM 8:00 ~ AM 4:30",
+        "수요일: AM 8:00 ~ AM 4:30",
+        "목요일: AM 8:00 ~ AM 4:30",
+        "금요일: AM 8:00 ~ AM 4:30",
+        "토요일: AM 8:00 ~ AM 4:30",
+        "일요일: AM 8:00 ~ AM 4:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "쿠알라룸푸르에서 이보다 더 나은 음식점을 찾기 어려울것같습니다.\n음식은 맛있고 가격은 낮고 서비스는 훌륭하며 음악이없는 조용한분위기에서 먹을수있습니다.\n정말 완벽한 식당입니다\n대기줄이 길어 20분 대기한것이 유일한 단점입니다.",
+          "author": "KEN Yoon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "후무스가 궁금했습니다. 그 뿐만아니라 후기도 좋고 음식도 맛있다 해서 찾아갔습니다. 후무스는 고소하고 맛있었습니다. 케밥도 맛있었고. 근데 전 한국인이 확실합니다. 맛있게 잘 먹었으나 진심으로 김치를 먹고 싶었습니다. ^^;;;; 뭔가 느끼했어요. 또한 가게 분위기 너...",
+          "author": "youngeun baik",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "기다릴만한거 같아요. 진짜맛있어요! 케밥정말 너무맛있어요!  줄너무길면 테이크아웃 줄 따로있으니까 그냥 케밥만 테이크아웃해서 드셔도 괜찮을것같아요! 말레이시아와서 딱히 맛있다고 생각한곳이없는데 여긴 인정!",
+          "author": "Irene_h",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Halab KL Arabic Restaurant",
+      "cat": "레스토랑",
+      "lat": 3.1476499,
+      "lng": 101.7086753,
+      "buzz": 80,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://halab.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=17201642847564309768&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 4146",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 5:00",
+        "화요일: AM 8:00 ~ AM 5:00",
+        "수요일: AM 8:00 ~ AM 5:00",
+        "목요일: AM 8:00 ~ AM 5:00",
+        "금요일: AM 8:00 ~ AM 5:00",
+        "토요일: AM 8:00 ~ AM 5:00",
+        "일요일: AM 8:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맥주를 안 팔아서 조금 아쉬웠어요\n안쪽에는 물담배 피울 수 있는\n테이블도 있는 거 같더라고요\n주문한 음식들은 다 매우 맛있었어요 양고기 존맛\n그리고 직원들이 굉장히 잘생겼더라고요 영화 보는 줄..",
+          "author": "Glass Bottle",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "열두시 넘어서 갈수있는 식당을 찾다가 알게된 곳. 가는 길은 완전 현지스러워서 조금 무서웠지만 먼길 온 보람이 있었다. 음식도 맛있고 서비스가 특급 호텔급 너무 친절하시다 서비스차지가 10프로 붙긴함. 특히 뭔지 모를 치킨요리를 시켰는데 쑥 같은 느낌의 맛이었는데 진짜...",
+          "author": "SOYOUNG SHIN",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원들이 정말정말 친절하고 유쾌해요\n둘이서 저 많은것들 다먹고 물담배도 경험할수 있는곳입니당\n음식이.엄청 존맛탱은 아니어도 맛있고 깔끔해요.\n잘란얄로의 비위생에.식겁하고 이곳에서 편히 잘 쉬고 먹고 했네요 ㅋ\n술은 안팔아요~",
+          "author": "soyoun kim",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Indian Empire",
+      "cat": "인도식",
+      "lat": 3.144694,
+      "lng": 101.70848640000001,
+      "buzz": 78,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "4.8",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 4.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://indianempire.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=2872085329566210597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-901 7696",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "치킨티카마살라와 치즈난을 먹었습니다.\n설 연휴기간 중이라 오후 9시가 넘은 시간에도 거의 만석이었는데, 이때문인지 음식을 받는데까지 거의 1시간이 걸렸습니다.\n솔직히 이때까지만 해도 짜증이 슬슬 올라왔었는데, 먹는 순간 다 풀리더라고요.\n인도커리 좋아해서 한국에서도 찾...",
+          "author": "will k",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 잘먹었어요. 여기 추천해요 ㄹㅎ컬음식집이라 아주 괜찮아요. 추천드립니당 여기 음식 되게 괜찮아용\n터밀 , 키슈널 아주 친절해요 .. Tamil and krishna",
+          "author": "hyeonjae kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 음식이 다 맛있었어요. 직원분들이 특히 매우 친절했습니다. 가격도 좋아요. 추천합니다!",
+          "author": "박소현",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Lemak Wanjo Kg Baru",
+      "cat": "레스토랑",
+      "lat": 3.1623698,
+      "lng": 101.7044279,
+      "buzz": 78,
+      "area": "50300 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "11.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 11.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오래 영업해온 쾌적한 식당으로 카페테리아 스타일로 전통 말레이시아 밥 요리를 선보입니다.",
+      "summary": "오래 영업해온 쾌적한 식당으로 카페테리아 스타일로 전통 말레이시아 밥 요리를 선보입니다.",
+      "websiteUri": "https://fuudey.com/nasilemakwanjo",
+      "googleMapsUri": "https://maps.google.com/?cid=3878575994591063837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-6336 1963",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 5:00",
+        "화요일: PM 3:00 ~ AM 5:00",
+        "수요일: PM 3:00 ~ AM 5:00",
+        "목요일: PM 3:00 ~ AM 5:00",
+        "금요일: PM 3:00 ~ AM 5:00",
+        "토요일: PM 3:00 ~ AM 5:00",
+        "일요일: PM 3:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2026.01.13\n누가 추천해줘서 초우킷 시장갔다오는 길에 들러봄.\n먹고가거나 포장 가능.\n부페처럼 되어 있는데 어렵지 않다\n밥과 삼발소스, 계란후라이, 멸치 오이는 기본이고 그 외에 추가 할 것을 고르고 계산하면된다\n에어컨은 없지만 실내가 많이 덥지는 않다\n후라이드...",
+          "author": "Janice Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "초우킷에서 과일사고 돌아가는 길에 들러 점심을 먹었어요. 이슬람 예배 시간이라 2시까지 기다렸어요.\n가격도 괜찮고 양도 많고 직원들도 활기차서 좋았어요. 주스도 저렴하고 맛있어요.",
+          "author": "gaeun kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "식당 깨끗하고 음식과 과일 음료 모두 카드결제됩니다. 치킨른당 중간맵기하고 감자고로케 추가했는데 맛있었습니다. 빨간게 삼발소스인데 살짝 되직하면서 달아요. 정수기 있어서 물도 마실수 있습니다. 망고 스무디 7링깃인데 맛있고 망고도 많이 올려줍니다. 빨대에 숟가락 꽂아줘...",
+          "author": "J",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Olympic Malaysia",
+      "cat": "카페",
+      "lat": 3.1428197,
+      "lng": 101.7024261,
+      "buzz": 78,
+      "area": "50150 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "캐주얼한 객실을 갖춘 깔끔한 호텔로 회의 공간, 바, 열대 우림 테마의 식당을 이용할 수 있습니다.",
+      "summary": "캐주얼한 객실을 갖춘 깔끔한 호텔로 회의 공간, 바, 열대 우림 테마의 식당을 이용할 수 있습니다.",
+      "websiteUri": "https://my.findhotel.club/joytrip/?route=hotel&p=hotelolympicmalaysia",
+      "googleMapsUri": "https://maps.google.com/?cid=2112294384778129966&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1106 4888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "호텔컨디션은 사진이 더 좋습니다.\n뜨거운물은 나오지 않아요. 1박만 예약하고 더이상 연장은 하지 않았어요. 다만 직원들이 너무너무 친절합니다. 위치는 차이나타운과 가깝고 지하철역과 매우 가까워요",
+          "author": "워니그램",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "60링깃도 안되는 호텔 치고는 괜찮습니다.\n침대 상태만.\n방 바닥은 청소를 하지 않습니다.\n다른 사람의 머리카락이 많이 있습니다.",
+          "author": "h.s Lee",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "차이나타운가까움 룸은 꾸리꾸리냄새남 에어컨 소리겁나큼  주변 전부 공사중",
+          "author": "신어둠의자식",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Nasi Kandar Pelita - KLCC",
+      "cat": "인도식",
+      "lat": 3.158004,
+      "lng": 101.7083621,
+      "buzz": 77,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 11.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pelita.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=11631383842283619460&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2162 5532",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "nasi kandar 쪽은 메뉴를 이야기 하면 하나씩 담아주는 시스템입니다. 오징어,새우는 RM20이 넘네요. 현지인들도 대부분 닭(ayam) 시키는것 같습니다. 추천해달라하니 비싼 새우 추천함;;\n밥, 야채하나, 닭 하나 정도가 무난할 듯 하네요. 짬뿌르 라고 하면 ...",
+          "author": "여행이좋아",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "💥This place is SCAM and DON'T RECOMMEND this place.\nThey increased the price on the card reader for example, from 63.5 to 64 before tapping the card....",
+          "author": "jenny",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "NZ커리와 비슷한 컨셉의 식당. 직원에게 먹고 싶은 메뉴를 손짓하면 접시를 꺼내서 담아준다. 선택이 끝나면 카드를 주는데 그걸 가지고 다 먹고 계산을 하는 시스템. 더 먹고 싶은 메뉴가 있으면 주문을 하고 아까 받은 카드를 주면 거기에 추가를 해줌. 가격 괜찮고 이것저...",
+          "author": "훈도사",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "쿠알라룸푸르",
+      "cat": "카페",
+      "lat": 3.1397195,
+      "lng": 101.72111319999999,
+      "buzz": 76,
+      "area": "50400 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.trec.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=5470418320358799382&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 5095",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 5:00",
+        "화요일: AM 8:00 ~ AM 5:00",
+        "수요일: AM 8:00 ~ AM 5:00",
+        "목요일: AM 8:00 ~ AM 5:00",
+        "금요일: AM 8:00 ~ AM 5:00",
+        "토요일: AM 8:00 ~ AM 5:00",
+        "일요일: AM 8:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "쿠알라룸푸르 에 있는 그어떤쇼핑몰보다 쿼적합니다\n입점한상점도 없는게 없지만 그보다 넓고 통로가 개방적이라\n너무좋네요\n애플 플래그샵도있고 유니클로 무지등 일본브랜드와 살로몬같은 찾기힘든 럭셔리들도 가득합니다\n식당가는 살짝 비싸지만 쉑쉑버거처럼 트랜디한 패스트푸드도있습니다...",
+          "author": "Phi BOB",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "친구들과 가서 술한잔하기 좋은 펍들은 많지만 춤 추는 클럽을 생각한다면 오산.. 또한 같은 인종끼리만 노는 경향이 너무 강해서 절대 혼자는 ㄴㄴ",
+          "author": "Junoh Lee",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "라이브바, 펍, 클럽, 술집이 모두 모여있는곳 저는 개인적으로 저의 취향이었습니다. 창킷이랑은 완전 다른 느낌이구요. 한번은 꼭 들려보세요.",
+          "author": "seung hyeon Lee",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "TREC 쿠알라룸푸르",
+      "currency": "MYR",
+      "priceLevel": 3
+    },
+    {
+      "name": "ICC Pudu",
+      "cat": "레스토랑",
+      "lat": 3.1380809,
+      "lng": 101.7143347,
+      "buzz": 74,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 9.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "넓지만 사람들로 붐비는 시장으로 전통 요리, 농산물, 기타 제품을 판매하는 가판대가 즐비합니다.",
+      "summary": "넓지만 사람들로 붐비는 시장으로 전통 요리, 농산물, 기타 제품을 판매하는 가판대가 즐비합니다.",
+      "websiteUri": "https://m.facebook.com/ICCPudu/",
+      "googleMapsUri": "https://maps.google.com/?cid=12377793000316511652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2111 1111",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 6:00 ~ PM 4:00",
+        "수요일: AM 6:00 ~ PM 2:00",
+        "목요일: AM 6:00 ~ PM 2:00",
+        "금요일: AM 6:00 ~ PM 2:00",
+        "토요일: AM 6:00 ~ PM 2:00",
+        "일요일: AM 6:00 ~ PM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아침은 여기서 드세요~ 로컬 푸드코트로 다양한 먹거리가 있습니다~",
+          "author": "Tiger Choi",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "로컬맛집 말레이시아음식과 로컬분위기에 빠져보고싶으시다면 적극추천해요~♡\n가성비 갑..KCC에서 차로 15분정도 떨어진곳이라 택시비가 나왔지만 가격착하고 말레이시아에도 이런 음식이 있었구나 하는 또 다른 맛경험을 해 보실수있어요~^^\n단점이라면 오후2시에 마감\n에어컨시설...",
+          "author": "백소정",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "타임스퀘어 근처에요..전 아침에 근처에서 빨래돌리는 동안 가서 먹고옴!! 음식도 많고 사람도 많고! 로컬식 다양하게 즐기고싶으면 푸드코트가 짱입니다👍🏻 포피아랑 커리미 다 맛있음요.. 만두도 먹었는데 하이난 밀크티까지!! 참고로 실내지만 안이 많이더워요",
+          "author": "Chloe “영” Yi",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "맥도날드",
+      "cat": "레스토랑",
+      "lat": 3.1468673,
+      "lng": 101.71088309999999,
+      "buzz": 74,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=14885408285020992501&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2142 7843",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이곳은 쿠알라룸푸르에서 가장 번화한 거리 중 한 곳인 부킷 빈탕(Bukit Bintang) 사거리에 위치하고 있는 맥도날드 매장입니다. 여기를 이용하지 않더라도 부킷 빈탕을 관광하는 분들이라면 도로의 신호대기를 기다리면서 한 번쯤 접할 수 있는 최고의 자리에 위치하고 ...",
+          "author": "Maestro (대한민국, Korea)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "메뉴 빅맥 더블치즈 치즈 불고기 이게 끝임\n내 베토디 어디감 개킹받네\n그렇게 늦은오후시간도 아닌데 탄산품절시키고 추가요금내고 망고랑 딸기음료시키게함ㅁㅊㅉㅈㄴ\n태어나서 첨으류 햄벅에 과일음료 머거봄\n다신안먹ㅡ\n입구쪽에서 계산 하는거 어떤 인도분이 도와주더니 지도 하나 사...",
+          "author": "Or zi",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쿠알라룸푸르에만 파는 메뉴 먹으러 왔는데\n엄청 맛있었음.\n두번 방문함",
+          "author": "김수경",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Niko Neko Matcha 2.0 / Chinatown",
+      "cat": "카페",
+      "lat": 3.1427981999999997,
+      "lng": 101.69639269999999,
+      "buzz": 72,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.nikonekomatcha.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2330729754241826416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-5649 8230",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "녹차의 씁쓸한 수준에 따라 음료가 있어서 좋았어요! 제일 대표 메뉴로 먹었는데, 제 입맛엔 좀 썼어요. (초딩입맛)\n디저트로 먹은 망고녹차롤? 은 겉면은 역시 좀 썼고, 안에 있는 망고는 맛있었습니당ㅎㅎ\n다만,, 가게 내부가 좀 작고 의자가 편한 건 아니라서 오래 머무...",
+          "author": "메이뚜이MAYTOUILLE",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "와이파이도 없고, 자리도 오래 앉아있을 그런 느낌은 아니었지만 마차맛 하나로 모든 것이 용서되는 곳. 다른 카페들이 괜히 니코네코 마차를 사용하는게 아니었다! The best matcha ever!",
+          "author": "yeonhee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 친절하세요\n말차는 말해뭐해 너무 맛있어요!!",
+          "author": "맛깔나는요거트",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "호 코우 하이남 코피티암",
+      "cat": "브런치",
+      "lat": 3.1413142,
+      "lng": 101.697722,
+      "buzz": 70,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/HoKowHainamKopitiam/",
+      "googleMapsUri": "https://maps.google.com/?cid=934493891418106604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 7:30 ~ PM 2:30",
+        "수요일: AM 7:30 ~ PM 2:30",
+        "목요일: AM 7:30 ~ PM 2:30",
+        "금요일: AM 7:30 ~ PM 2:30",
+        "토요일: AM 7:30 ~ PM 4:00",
+        "일요일: AM 7:30 ~ PM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2026.01.27\n평일 12시경 방문, 4인 그룹이었고 대기는 10분쯤 했어요\n총 3층까지 있어서 자리가 굉장히 많아요\n대기 있어도 금방 빠져요\n\n인원수에 맞게 대기표 뽑고 기다리면 차례가와요\n자리 안내받고 앉아서 큐알코드로 주문하면 됩니다 음식 금방 나와요\n\n나시르...",
+          "author": "Janice Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대체적으로 맛이 좋은 식당입니다.  아침에 두번방문했는데 만족스러웠어요. 웨이팅 시스템이 매우 잘 갖춰져있고 주문도 QR을통해 자기 핸드폰으로 할수있어 언어가 달라도 쉽게 주문이 가능합니다. 분위기도 매우괜찮고 서비스역시 훌륭합니다. 여행와서 아침으로 선택하기에 아주 ...",
+          "author": "Jade Shin",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "싱가포르엔 참 많은데\n오래된\nKL에선 줄서는 카야토스트 맛집 아닌가요?\n근데 가격이 안습입니다. ㅎ\n다양하게 시도했어요\n카야토스트가 젤 입에 맞았어요!!\n아침 첫끼로 갔어요 번호표뽑고\n주변구경하고 들어갔습니다~\n외국에서 온 친구랑 갔는데 그게 좋았던거 같아요\n로컬느낌나...",
+          "author": "KL_mango&Latte",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Grumpy Bagels",
+      "cat": "베이커리",
+      "lat": 3.1457067,
+      "lng": 101.7164868,
+      "buzz": 69,
+      "area": "55100 Wilayah Persekutuan",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/grumpybagels/",
+      "googleMapsUri": "https://maps.google.com/?cid=4565090157192772874&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1113 4985",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 5:00",
+        "화요일: AM 9:00 ~ PM 5:00",
+        "수요일: AM 9:00 ~ PM 5:00",
+        "목요일: AM 9:00 ~ PM 5:00",
+        "금요일: AM 9:00 ~ PM 5:00",
+        "토요일: AM 9:00 ~ PM 5:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "베이글로 승부 보는 줄 알았으나 각종 양념과 소스로 승부를 보는거 같음. 즉 인터넷에 있는 유명한 레시피로 집에서도 해 먹을 수 있는 맛? 베이글 빵 자체도 밀가루.. 맛밖에 안나요.  특히 트러블 스프는.. 물이 너무 많아 10초만 가만히 두면 물과 건더기가 분리되는...",
+          "author": "Apple Kim",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "자주 오는 곳인데 베이글이 촉촉하고 너무 맛있어요~ 분위기도 좋아요!",
+          "author": "정승민",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "KL 베이글 맛집으로 소문 나서 방문했지만, 사실 맛은 기대 이하였다. 포장이라고 하면 웨이팅 없이 바로 주문가능하고 결제 끝내고 밖에서 대기하면 번호 확인 후 포장 베이글을 받을 수 있다. 쫄깃한 베이글이 아니고 빵을 먹으면 목이 메이는 느낌(?)이 든다. 주문한 샌...",
+          "author": "Hu Series",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Upper View Regalia Hotel",
+      "cat": "카페",
+      "lat": 3.164323,
+      "lng": 101.69267889999999,
+      "buzz": 69,
+      "area": "50480 Kuala Lumpur",
+      "price": "RM",
+      "rating": "3.9",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 8.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 스튜디오와 아파트먼트를 갖춘 고급 숙박시설로 캐주얼한 레스토랑, 헬스장, 실외 수영장 2곳이 있습니다.",
+      "summary": "편안한 스튜디오와 아파트먼트를 갖춘 고급 숙박시설로 캐주얼한 레스토랑, 헬스장, 실외 수영장 2곳이 있습니다.",
+      "websiteUri": "https://www.upperview-regalia.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3788239385301135289&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2725 0735",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "숙소뒤에 쇼핑몰있는건 좋음! 근데 첫날 방 침구가 더러웠고. 화장실세면대는 잘 내려가지도 않고. 샤워도 찬물만 나와서 동남아인데 한국날씨를 느껴보게 해줬어여 ㅋㅋㅋ 그다음날 문제점을 말해서 개선되긴 했는데 샤워는 찬물만 여전히 나와서 그냥 냉수마찰 했습니다 ㅋㅋㅋㅋ 두...",
+          "author": "단딩",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "저렴한 가격대비는 괜찮았고요.\n이불,베개가 좀 더 깨끗하면 좋겠습니다.\n루프탑수영장은 무료로 이용가능이어서 그건 좋았어요. 수영장은 정말 좋아요.",
+          "author": "_sooki happy",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "루프탑 수영장 물 그닥 깨끗하진 않음. 2층인가 거기 수영장이 정말 수영하긴 편함. 물도 깨끗함. 수영 많이할라면 거기 가셈. 시설 좋음. 거기서 몇박을 묵어도 될 것 같음. 추천",
+          "author": "Jason Jo",
+          "time": "7년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Ayam Hainan Chee Meng (Bukit Bintang)",
+      "cat": "레스토랑",
+      "lat": 3.1452378999999997,
+      "lng": 101.709165,
+      "buzz": 68,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.3",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.cheemeng.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=13926975921020261557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 5663",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:30",
+        "화요일: AM 11:00 ~ PM 8:30",
+        "수요일: AM 11:00 ~ PM 8:30",
+        "목요일: AM 11:00 ~ PM 8:30",
+        "금요일: AM 11:00 ~ PM 9:30",
+        "토요일: AM 11:00 ~ PM 9:30",
+        "일요일: AM 11:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스팀 닭다리로 주문했습니다. 닭고기는 부드럽고 촉촉했습니다. 닭고기는 차갑게 제공되는데 따뜻한 닭국물과 닭국물이 베어 있는듯한 밥이 같이 옵니다. 14링깃이고 전체적으로 맛있었어요. 사진에는 없지만 수박에 다른 과일 섞인 10링깃 주스도 주문했는데 주스는 약간 밍밍한듯...",
+          "author": "J",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "나시고랭은 불맛이 좋아요. 메인 요리는 치킨과 스팀 라이스 같지만 아는 맛일 것 깉고, 그외의 메뉴도 맛있어요. 테이블마다 있는 생강 소스가 맛있어요 sambal 소스도 깉이 먹으면 맛나요",
+          "author": "김태훈",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "점심 저녁피크타임때 가면 줄이 길고, 나머지 시간에는 금방 들어감\n\n현지인들 많이 시키는걸로 따라시켜봄\n\n1. Nasi Ayam : 닭고기 간장 조림 + 쌀밥으로 생각보다 간이 슴슴함\n\n2. Sotong Telur Masin(오징어 소금장 튀김. 계란 노른자(salte...",
+          "author": "HAI Hayon",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "AnCasa Hotel Kuala Lumpur, Chinatown",
+      "cat": "레스토랑",
+      "lat": 3.1453689999999996,
+      "lng": 101.69928039999999,
+      "buzz": 67,
+      "area": "50050 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 분위기의 객실을 갖춘 현대적인 호텔로 레스토랑, 커피숍, 스파를 이용할 수 있습니다.",
+      "summary": "편안한 분위기의 객실을 갖춘 현대적인 호텔로 레스토랑, 커피숍, 스파를 이용할 수 있습니다.",
+      "websiteUri": "http://www.ancasahotels.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=2617446118764772964&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2026 6060",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "저렴하지만 깔끔하고 냉장고,헤어 드라이어, 기본 어매니티 등 있을건 갖춘 괜찮은 호텔.\n수영장을 이용할수 있어서 좋았고, 조식은 쏘쏘.\n접근성이 좀 문제인데, KLIA로 오고 가는 버스 터미널은 바로 옆에 있지만 KLCC나 부킷핀탕 등 으로 가는 교통이 좀 불편하다.\n...",
+          "author": "강진구",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "청소는 내가 본 호텔 중 최악이었으며, 핸드타올과 슬리퍼는 제공하지 않는다. 소음이 심해 잠자기 어려우며 화장실 휴지는 정말 조금만 제공된다. 남자 매니저 중 한명은 호텔에 대한 불만 사항에 대해 상당히 흥분해서 화가난 상태로 대처하는 모습이 보기 좋지 않았다. 이곳의...",
+          "author": "허일한",
+          "time": "4년 전"
+        },
+        {
+          "rating": 3,
+          "text": "3박 숙박동안 아침메뉴가 매일 조금씩 달랐음. 파스타 종류 맛있었음. 조식 중 나시 르막은 전문 식당에서 사먹는데 비할바는 아니지만 먹을만 했음. 조식까지 포함하더라도 가격이 싸서 좋음. Follows are only for Koreans. 이거슨 한쿸사람뫈 일글쑤이씀...",
+          "author": "김태훈",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LUCK BROS KOPI @ Petaling Street",
+      "cat": "카페",
+      "lat": 3.1413775,
+      "lng": 101.69738609999999,
+      "buzz": 64,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://luckbros.co/menu",
+      "googleMapsUri": "https://maps.google.com/?cid=936899195805015571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-610 8856",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 2:00",
+        "화요일: AM 8:00 ~ AM 2:00",
+        "수요일: AM 8:00 ~ AM 2:00",
+        "목요일: AM 8:00 ~ AM 2:00",
+        "금요일: AM 8:00 ~ AM 2:00",
+        "토요일: AM 8:00 ~ AM 2:00",
+        "일요일: AM 8:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "전반적으로 할랄음식인듯하여 간이 센 음식은 없다.\n맵다고 추천받은건 멥찔이인 나에게 살짝 매콤한 정도고 뭔가 건강한듯한 맛!\n개인적으론 이런종류 음식을 좋아하지만 매번 슴슴한 음식만 먹으면 그건 좀...",
+          "author": "Yuru KIM",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "맛. 가격대비 퀄리티누 좋아요.그런데 1시 20분에 들어왔는데 안되는 메뉴가 70%이상이였어요.  만들기 쉽거나 일부메뉴로 몰아놓은듯.. 그런데이럴꺼면 그냥 메뉴를 줄이는게 좋을것 같네요.\n또한 야에 테이블이 비어도 들어가는데 너무 오래 걸렸습니다.\n\n만약 바로 들어갈...",
+          "author": "SH L",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "생각했던것보다 커피 3in1 커피가 너무 달고 텁텁했어요ㅠ. 다른음식들, 롤 케이크는 맛있지만요. 직원들많고 친절합니다.",
+          "author": "민지연",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mee Tarik",
+      "cat": "레스토랑",
+      "lat": 3.1428922999999998,
+      "lng": 101.6986058,
+      "buzz": 62,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tinyurl.com/MeeTarikJalanSultan5",
+      "googleMapsUri": "https://maps.google.com/?cid=534351893711703046&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-700 3388",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 6:00",
+        "화요일: AM 9:00 ~ AM 6:00",
+        "수요일: AM 9:00 ~ AM 6:00",
+        "목요일: AM 9:00 ~ AM 6:00",
+        "금요일: AM 9:00 ~ AM 6:00",
+        "토요일: AM 9:00 ~ AM 6:00",
+        "일요일: AM 9:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Beef daoxiao noodle 14\nFried daoxiao noodle 21\nChicken dumplings 16\nChinese tea 1\n\n도삭면이 유명하다는 이야기를 듣고 갔는데 대부분 라면 국수를 먹었어요. 도삭면은 면이 두꺼워요. 국수는 국물이 맛있어요....",
+          "author": "Haena Yoo",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "주문한 음식이 전반적으로 나쁘지 않았습니다. 솔직히 향식료때문에 고민했습니다만 전혀없었으며 토마토 국수, 소고기 국수, 비빔국수 였습니다. 어린이가 비빔국수를",
+          "author": "시언튜브",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쿠알라룸푸르 첫날 저녁 맛집발견\n스캔찍으면 번역되어 주문하기 쉬움\n다만, 메뉴가 100가지가 넘는듯하여\n선택장애 있으신분은 주문하기 어려움\n육식, 채식, 해물등을 재료로 정말 다양한 메뉴를\n제공한다.",
+          "author": "유영철",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "선퐁 바쿠테",
+      "cat": "중식",
+      "lat": 3.1446110000000003,
+      "lng": 101.7145747,
+      "buzz": 62,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "3.8",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.sunfongbkt.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5622823799589635107&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 19-748 6787",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "규모도 크고(손님이 많아서 가게가 두 군데!) 복잡하고 어수선하지만 직원들이 많고 테이블 회전이 빠른편이에요. 대기해도 5분정도면 앉을수 있어요.  메뉴는 바쿠테 찜이랑 탕이랑 각각 하나씩 시켜먹기를 추천드립니다.국물도 맛있고 리필됩니다..사이드로 해물찜이나 나물볶음 ...",
+          "author": "Pedro Park",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "말레이시아로 이주한 중국계 이민자들의 음식으로 유명한 바쿠테(돼지갈비요리)로 유명했던 식당. 구글맵에 있는 곳이 본점이고 본점 입구에서 10시 방향에 실내 에어컨룸이 구비된 식당이 또 있다. 그곳에서 식사를 하게됨. 주문한 메뉴는 바쿠테(돼지갈비탕), 드라이바쿠테(돼지...",
+          "author": "EDDY KIM",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "규모는 넓으나 내부가 깨끗한 느낌은 아닙니다. 관광객 손님이 많아보였고 주문 받으시는 나이 지긋하신 여성분 퉁명스러워서 불편했어요. 그럼에도 서비스 차지 10% 청구되던데 서비스 수준과 맞지 않아 개선이 필요해보입니다.",
+          "author": "ESSAI LEE",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mon Chinese Beef Roti",
+      "cat": "테이크아웃",
+      "lat": 3.145917,
+      "lng": 101.709969,
+      "buzz": 61,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8503021688004326282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "부킷빈탕에 일주일 머물렀는데, 지나갈 때마다 길게 줄을 서서 너무 궁금했어요. 그래서 오늘 줄이 짧아서 포장했습니다. 간판에 1200년 중국 무슬림의 유산이라고 씌여 있었는데, 그 정도 깊은 맛은 아니지만 맛있었어요! 우리나라 호떡 먹듯 길에서 한 개 먹으면 정말 맛있...",
+          "author": "김선화",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우리 호떡반죽에  양념고기를 넣어 만든  만두같다\n향이 강하지 않아   맛있게  먹었습니다\n담날 후라이팬 살짝 구우면 겉은 바삭해서 더 좋은듯",
+          "author": "김날자",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "출장중 야시장에서 술한잔후 숙소로 가는길에  웨이팅이 길어 궁금해서 먹어보았는데 맛이 괜찮은편입니다. 치킨로티 보다는 비프로티가 개인적으로 더 맛있었네요.간식으로 먹기 좋습니다.포장 직원이 한명만 있던데 바뻐서 좋은 인상은 못 받았습니다. 개인적인 생각으로 한명은 비프...",
+          "author": "제희준 (뚜벅이 맛집 여행자)",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hai Kah Lang 海脚人 • TRX",
+      "cat": "해산물",
+      "lat": 3.1448405,
+      "lng": 101.71722609999999,
+      "buzz": 61,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/haikahlang",
+      "googleMapsUri": "https://maps.google.com/?cid=5973246960280360143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-415 9813",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 2:00",
+        "화요일: AM 8:00 ~ AM 2:00",
+        "수요일: AM 8:00 ~ AM 2:00",
+        "목요일: AM 8:00 ~ AM 2:00",
+        "금요일: AM 8:00 ~ AM 2:00",
+        "토요일: AM 8:00 ~ AM 2:00",
+        "일요일: AM 8:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "머 왠만한건 평타이상 하는 맛같아용\n굴전은 약간 실망;;\n직원들은 최대한 잘 서비스하려고\n노력해주는 집인것 같아욯ㅎ\n에어컨자리 달라그러면 젤 안쪽 방으로 안내해줘요\n배달도 되는 집",
+          "author": "AN kim",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 오전에 갔는데도 꽤 큰 규모의 식당이 거의 다 찼네요\n이 집은 진짜 쿠알라 최고의 국수집이에요. 해산물도 여러 종류 큼직하게 들어가있고, 맑은 국물 토마토 국물 전부 다 맛있어요. 사이드로 먹은 크랩튀김도 엄청 부드럽고 바삭해서 입에서 살살 녹아요\n심지어 가격도 ...",
+          "author": "Ashley Jang",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 맛있어요! 매장이 너무 더워요~^^ 각오하고 가서 식사를 해야할것같습니다 ! 음식은 매우 맛있어요~^^  맥주도 시원하게 해주셨고 , 에그소스 타이거새우는 정말 맛있습니다",
+          "author": "TK",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oriental Kopi • Pavilion Kuala Lumpur",
+      "cat": "레스토랑",
+      "lat": 3.1489607,
+      "lng": 101.71341249999999,
+      "buzz": 60,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.orientalkopi.asia/",
+      "googleMapsUri": "https://maps.google.com/?cid=10812580869640361004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "파빌리온에서 인생 에그타르트를 만났습니다 🥧\n\n128겹에 ​쿠키처럼 바삭한 타르트지 안에 푸딩처럼 탱글탱글한 커스터드가 가득해요!\n\n한 입 베어 물면 퍼지는 진한 계란 향과 적당한 단맛의 조화가 일품입니다.\n\n​따끈따끈할 때 먹으면 입안에서 사르르 녹는 그 식감을 잊...",
+          "author": "Love 5588",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쿠알라룸푸르에 왔다면 성지처럼 꼭 들러야 한다는 오리엔털 코피, 파빌리온에 온 김에 찾아가 보았습니다. 생각보다 매장이 넓어 처음에는 찾기가 쉽지 않았는데, 지하 푸드코트가 두 구역으로 나뉘어 있어 한쪽만 둘러보시면 놓치기 쉬우니 꼭 두 구역을 모두 살펴보시길 추천드립...",
+          "author": "연필",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있지만 가격은 조금 있음\n\n분명 메뉴판에선 블랙 커피처럼 생겼고 그냥 kopi라길래 시켰는데 프림과 설탕 맛이 느껴졌음 귀국하면 그리워질 듯 그 외 나시르막이나 면 종류도 괜찮았다\n\n에그타르트 필수 , 카야 토스트는 글쎄",
+          "author": "최정환",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "TG's Bistro",
+      "cat": "인도식",
+      "lat": 3.1456302,
+      "lng": 101.70691989999999,
+      "buzz": 60,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/tgsbistro/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=14941116474880315606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "네이버 카페 추천으로 한번 가봤는데 완전 만족했습니다.\n3명이 세트 B에 코코넛 쥬스와 콜라해서 91.50링긋.\n볶음밥은 평범하고 볶음국수는 이상하게 짜파게티맛이 나서 암튼 술술 넘어가요.  치즈 난도 너무 맛있고 특히 로티티슈는 재미있으면서 바삭 바삭 맛있어요.\n꼭 ...",
+          "author": "Jewel S.",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "Roti Tisu는 긴 원통모양이고, 우선 어른팔뚝만한 크기에 길이가 1m 이상입니다. 바싹하고, 담백,고소합니다. 많이 먹어도 배부르지 않아 심심풀이 간식으로 먹기에 딱 좋아요.\nPlain Naan 은  찐득진득한 느낌.\n아침에 인도식 분위기를 느끼기에는 괜찮음.",
+          "author": "SB J",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "독박투어에  나왔다하여  방문하여 보았습니다.  파빌리온에서  출발하여 야시장을 거쳐서  도착하였습니다.  생각보다  사람은 별로 없었고 방문하는 사람의 90%는  중국인 이었습니다. 저희는  직원이  추천해주  Set B(76링깃), 라씨 잠보사이즈 2개, 로티티슈는...",
+          "author": "Lucas James",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Wong Ah Wah Restaurant",
+      "cat": "중식",
+      "lat": 3.1449491999999997,
+      "lng": 101.7079835,
+      "buzz": 57,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM140",
+      "rating": "3.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.3 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "닭 날개 요리, 국수, 기타 말레이시아 및 중국 요리를 선보이는 활기찬 노천 식당입니다.",
+      "summary": "닭 날개 요리, 국수, 기타 말레이시아 및 중국 요리를 선보이는 활기찬 노천 식당입니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=3177093485246162117&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2144 2463",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 4:00 ~ AM 2:00",
+        "수요일: PM 4:00 ~ AM 2:00",
+        "목요일: PM 4:00 ~ AM 2:00",
+        "금요일: PM 4:00 ~ AM 2:00",
+        "토요일: PM 4:00 ~ AM 2:00",
+        "일요일: PM 4:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "물티슈 유료입니다\n저는 원래 개인 물티슈를 가지고 다녀요\n그런데 자연스럽게 사용할거냐고 묻지도 않고 올려놓더니 계산서를 바로 가지고 오는데 물티슈 포함된 가격\n\n그래서 안쓴다 빼라 이러니\n계산서 다시 가져오더라구요\n물티슈 있는 사람은 안사도 되요 퀄리티가 낮아요 물티슈...",
+          "author": "Ashley Jeon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "잘란 알로르 한참 안으로 걸어서 거의 끝에 있는 식당.\n닭날개 맛있었고 음식이 전반적으로 맛 좋은 편이었어요.\n빈 테이블 찾기가 힘들어서 겨우겨우 합석해서 앉았는데, 합석한 홍콩사람에 따르면 중화권에서 엄청 유명한 곳이라고 하네요.\n주문하거나 필요한게 있어 직원을 부르...",
+          "author": "Jianna Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "후기보고 찾아갔는데 ,쿠알라룸푸르 와서 먹은 음식중에는 가장 맛있음\n식당이 아주 깨끗하지는 않지만 맛있는 음식 먹으려면 감안해야함\n참고로 물티슈값 받음",
+          "author": "김초롱",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Wong Ah Wah Restaurant | Jalan Alor",
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kunafa Finger's branch 1",
+      "cat": "레스토랑",
+      "lat": 3.1458423,
+      "lng": 101.71131849999999,
+      "buzz": 53,
+      "area": "50250 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "531",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 531건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/kunafafingers",
+      "googleMapsUri": "https://maps.google.com/?cid=11197938617785962891&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1106 4777",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 3:00",
+        "화요일: AM 8:00 ~ AM 3:00",
+        "수요일: AM 8:00 ~ AM 3:00",
+        "목요일: AM 8:00 ~ AM 3:00",
+        "금요일: AM 8:00 ~ AM 3:00",
+        "토요일: AM 8:00 ~ AM 3:00",
+        "일요일: AM 8:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "낮에 두바이 피스타치오 초콜릿 두개 포장하고 밤에 확인했는데 하나밖에 안줌; 사기 제대로 치네요",
+          "author": "옹이",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "두바이 초콜릿 드시고 싶으신분 여기 오셔요 직원분들 짱 친절하시고 귀여우심!!\n다른데서 미니쉘 먹고 짜증났는데 여기서 치유됨🥰",
+          "author": "이지은",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바끌라바하고 두바이 초콜렛 포장해서 먹어봤는데 진짜 달아요\n\n두바이 초콜렛이 비싼 이유를 알았습니다\n진짜진짜 맛있어요\n\n피스타치오 소스와 카다이프 필링이 두껍게 들어가서 고소하고 크런치한 식감도 좋고\n두바이 초콜릿 한개만 사온게 아쉽네요\n다음에 가면 2-3개는 더 사오...",
+          "author": "Ciel Gemma",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Wong Mei Kee",
+      "cat": "중식",
+      "lat": 3.1392208,
+      "lng": 101.7110496,
+      "buzz": 53,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "3.8",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/pages/Wong-Kee%E7%8E%8B%E7%BE%8E%E8%A8%98%E6%B5%B7%E5%8D%97%E9%9B%9E%E9%A3%AF%E5%BA%97/160684057321203",
+      "googleMapsUri": "https://maps.google.com/?cid=89589825951338072&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-371 6799",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00~3:00",
+        "수요일: PM 12:00~3:00",
+        "목요일: PM 12:00~3:00",
+        "금요일: PM 12:00~3:00",
+        "토요일: PM 12:00~3:00",
+        "일요일: PM 12:00~3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오후 2시 쯤에 도착해서 30분 줄서서 기다렸는데 내 앞에서 돼지고기 재료 소진 됐다. 너무 속상해서 계산하는 아주머니께 한 입만이라도 맛 볼 수 없냐고 했더니 아주머니가 돼지고기 썰고 남은 부위라도 괜찮으면 주문할 수 있다했다.\n\n촉촉하고 부드럽다 너무 맛있다 흰쌀밥...",
+          "author": "전해정",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "말레이시아 여행왔던 베트남 친구가 극찬해서 들른 곳으로 현지인들 웨이팅이 있음.. 평일 2시 넘어서 와도 웨이팅해야하고(주문하는데 10분정도) 미리 자리 나면 한명은 꼭 가서 앉아있길 추천!\n\n뭣도 모르고 가서 뭐 파는지듀 몰랐어서 그냥 사람들 많이 시키는거 가르키면서...",
+          "author": "익명의P",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "12시 조금 넘어서 도착했고 30번 받았어요\n선주문 선결제 시스템이고 일부 자리는 해가 강하게 들어와서 기다리다 지칩니다 일행 있으시면 자리먼저 맡아두셔도 되고 두 메뉴 다 레스토랑 수준으로 부드러웠고 맛은 단짠하면서 아주 미세하게 오이향 올라옵니다 오이 안드시거나 못...",
+          "author": "Jina Park",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 3
+    },
+    {
+      "name": "NZ Curry House - KLCC",
+      "cat": "인도식",
+      "lat": 3.1593571999999996,
+      "lng": 101.70965939999999,
+      "buzz": 53,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.9",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.nzcurryhouse.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16688860504519983421&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-350 6857",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "KLCC의 최고 가성비 식당입니다.\n우리는 8개의 요리와 3개의 음료를 주문했는데도 100RM을 넘지않았습니다.\n주문한 탄두리치킨, 커리, 티슈 난, 치즈난 모두 맛있습니다.\n직원들은 친절합니다.\n다만 야외도아니고 실내도아닌, 그리고 조금 더운 공기가 있는 장소에서 청...",
+          "author": "KEN Yoon",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "밤 10시 30분에 로티티슈 먹으러 간 곳이에요. 티비에 나온 곳은 숙소에서 멀어서 가까운 곳으로 찾아갔는데 아이한테 이런게 있다~ 라는걸 보여주고 싶어서 왔어요. 아이가 신기해 하고 생각보다 달달해서 맛있게 먹었습니다. 로티는 바나나와 치즈가 맛있다곤 하던데 저는 바...",
+          "author": "youngeun baik",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분이 친절하게 주문하는거 도와주셨어요~^^\n포장이랑 홀 식사는 주문이 다르더라구요~\n맛도 좋고 가격도 저렴하고 아주 좋았습니다~",
+          "author": "이지원",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jalan Alor Night Market",
+      "cat": "레스토랑",
+      "lat": 3.1461791999999997,
+      "lng": 101.70900639999999,
+      "buzz": 47,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "rating": "3.9",
+      "reviews": "439",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 439건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13717024944249590025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 3:00",
+        "화요일: AM 10:00 ~ AM 3:00",
+        "수요일: AM 10:00 ~ AM 3:00",
+        "목요일: AM 10:00 ~ AM 3:00",
+        "금요일: AM 10:00 ~ AM 3:00",
+        "토요일: AM 10:00 ~ AM 3:00",
+        "일요일: AM 10:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일명 여행자의 거리로 다양한 먹거리와 쇼핑을 할 수 있어요. 가격도 저렴하고 말레이시아 분위기에 흠뻑 취해보시기를 투천합니다.\n1700시 이후에 영업하니 시간 잘 맞춰 가세요.",
+          "author": "신재민",
+          "time": "11달 전"
+        },
+        {
+          "rating": 3,
+          "text": "복잡하고 사람많아요 딱히 먹을건 없음 ㅋㅋ",
+          "author": "박정훈 (junghun 2263)",
+          "time": "11달 전"
+        },
+        {
+          "rating": 3,
+          "text": "북적이는 인파에 밀려 구경하고 여러 음식을 맛 볼 수 있는 야시장.\n거리 옆으로 맛사지 가게도 많고 사람들 정말 많네요.",
+          "author": "김예영",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    }
+  ]
+}

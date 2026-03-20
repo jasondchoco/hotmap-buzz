@@ -1,0 +1,1707 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "nameKo": "싱가포르",
+  "lat": 1.3521,
+  "lng": 103.8198,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:11.827Z",
+  "brief": [
+    "<strong>Marina Bay Sands Singapore</strong> is the hottest in Singapore with Buzz 94. <strong>Lau Pa Sat</strong> (Buzz 88) and <strong>Maxwell Food Centre</strong> (Buzz 87) follow closely.",
+    "Hot zones in Singapore: 10 Bayfront Ave, 18 Raffles Quay, 1 Kadayanallur St. <strong>5</strong> places with Buzz 80+.",
+    "Top category in Singapore: <strong>Restaurant</strong> (21 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Marina Bay Sands Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2837574999999999,
+      "lng": 103.8591065,
+      "buzz": 94,
+      "area": "10 Bayfront Ave",
+      "price": "S$",
+      "rating": "4.7",
+      "reviews": "62.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 62.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 62.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxe hotel offering multiple restaurants & bars, plus bay views, a spa & a rooft",
+      "summary": "Luxe hotel offering multiple restaurants & bars, plus bay views, a spa & a rooftop pool.",
+      "websiteUri": "https://www.marinabaysands.com/?utm_source=google&utm_medium=GMB&utm_campaign=hotel_info_main",
+      "googleMapsUri": "https://maps.google.com/?cid=174684905472875991&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6688 8868",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visured on 28 Nov 2025. Visiting the Marina Bay Sands SkyPark in the evening was an unforgettable experience, even though the weather had other plan...",
+          "author": "Ninad Joshi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Marina Bay Sands is truly an iconic destination in Singapore and a must-see for any visitor. The architecture is striking—the three towers connected b...",
+          "author": "Ayo Cordova",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a Hotel! You have to stay here at least once in your life, even tough it is definitely not cheap. However you really get something for your money...",
+          "author": "Alexander Eberle",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lau Pa Sat",
+      "cat": "Restaurant",
+      "lat": 1.2805121,
+      "lng": 103.8503809,
+      "buzz": 88,
+      "area": "18 Raffles Quay",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.4",
+      "reviews": "37.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 37.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 37.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rebuilt Victorian covered hawker centre in CBD with local delicacies & internati",
+      "summary": "Rebuilt Victorian covered hawker centre in CBD with local delicacies & international food stalls.",
+      "websiteUri": "https://laupasat.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=18296669017417104736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6220 2138",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great experience here! Plenty of food options and lots of seating available! We had the most amazing Mango Sticky Rice from this stall and all of the ...",
+          "author": "Xzaviyah Wong See",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a couple of meals here- one was the fish dish. Went for the hot and spicy sauce! Was so gorgeous. Another visit was the dumpling soup. Lovely to...",
+          "author": "Yvette Dorman",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lau Pa Sat is an absolute must-visit for anyone wanting to experience authentic Singaporean hawker culture in a beautiful historic setting. The stunni...",
+          "author": "Andy Rodriguez",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Maxwell Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.2803361,
+      "lng": 103.844767,
+      "buzz": 87,
+      "area": "1 Kadayanallur St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.4",
+      "reviews": "22.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 22.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chinatown hawker center with stands selling street food including famous chicken",
+      "summary": "Chinatown hawker center with stands selling street food including famous chicken rice & dim sum.",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview",
+      "googleMapsUri": "https://maps.google.com/?cid=14879639582559932586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It is a lovely food stall setup with multiple great options to choose from. I absolutely loved the food and quick turnaround of the service. During th...",
+          "author": "Amol Kamath",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "TLDR: The famous laksa and rojak are mid, but the tofu pudding is 🔥!\n(full review below)\n\nLaksa and rojak are overhyped. Both stalls had mainly touri...",
+          "author": "Joy Chen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved every minute here! Smaller hawker centre- and less overwhelming if it’s your first experience!\nSecure your table by leaving a pack of tissues or...",
+          "author": "MJLB",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Swissôtel The Stamford Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2936866,
+      "lng": 103.8533912,
+      "buzz": 82,
+      "area": "2 Stamford Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh lodging offering sleek rooms & refined restaurants, plus 2 pools, tennis & ",
+      "summary": "Posh lodging offering sleek rooms & refined restaurants, plus 2 pools, tennis & a spa.",
+      "websiteUri": "https://www.swissotel.com/hotels/singapore-stamford/?goto=fiche_hotel&code_hotel=A5D3&merchantid=seo-maps-SG-A5D3&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&y_source=1_MTIzNjEzNTQtNzE1LWxvY2F0aW9uLmdvb2dsZV93ZWJzaXRlX?goto=fiche_hotel&code_hotel=A5D3&merchantid=seo-maps-SG-A5D3&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=17523403895452040076&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6338 8585",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fantastic location above a shopping centre and MRT access. Plentiful food options within the vicinity. The lounge of Level 65 is fantastic, amazing vi...",
+          "author": "Mister Ming",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent hotel in Singapore with one of the best locations in the city. It’s directly connected to MRT stations, shopping malls, and many restaurants...",
+          "author": "Alex Di",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had such a pleasant stay! The hotel service was excellent from start to finish. A special thank you to Mr. Andik – he was incredibly friendly, helpful...",
+          "author": "Cikgu yuba",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mandarin Oriental, Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2913367999999998,
+      "lng": 103.85747459999999,
+      "buzz": 81,
+      "area": "5 Raffles Ave.",
+      "price": "S$",
+      "rating": "4.6",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated quarters in an upscale bayside property with a pool, a spa & refin",
+      "summary": "Sophisticated quarters in an upscale bayside property with a pool, a spa & refined dining.",
+      "websiteUri": "https://www.mandarinoriental.com/en/singapore/marina-bay?src=loc.yext.mosin.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=2319620118525988565&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6338 0066",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The hotel service has been exceptional throughout our stay. We were upgraded on arrival, and the team even left a cake in our room for our belated ann...",
+          "author": "Nikki B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was our first visit back after the refurbishment, and it did not disappoint. The check-in was flawless, super friendly, professional, and very we...",
+          "author": "Simon Livingston",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great hotel with recent renovations. All the staff are very polite and professional. Breakfast is great, although I would only recommend to add chicke...",
+          "author": "Jay Yuun",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Old Airport Road Food Centre",
+      "cat": "Bakery",
+      "lat": 1.3082405,
+      "lng": 103.88584449999999,
+      "buzz": 79,
+      "area": "51 Old Airport Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy indoor hawker center with stalls serving noodle soups, stir-fries, curries ",
+      "summary": "Busy indoor hawker center with stalls serving noodle soups, stir-fries, curries & dumplings.",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview#onemap",
+      "googleMapsUri": "https://maps.google.com/?cid=2965702216461135037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:30 PM",
+        "Tuesday: 6:00 AM – 10:30 PM",
+        "Wednesday: 6:00 AM – 10:30 PM",
+        "Thursday: 6:00 AM – 10:30 PM",
+        "Friday: 6:00 AM – 10:30 PM",
+        "Saturday: 6:00 AM – 10:30 PM",
+        "Sunday: 6:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Old Airport Road Food Center is one of popular places for breakfast and lunch.  There are many nice food around such as Lor Mee, Hokkien Mee, Prawn No...",
+          "author": "Louis",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Old Airport Road Food Centre exceeded my expectations with a great variety of Singapore heritage dishes. I also loved the creativity behind many stall...",
+          "author": "WanderWithWit",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of my favourite food centres. Great selection and food. Easy to get to via Bus 36 from Changi. Due for a nice power cleaning though.",
+          "author": "FTS",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Swee Choon Jalan Besar",
+      "cat": "Chinese",
+      "lat": 1.3081642,
+      "lng": 103.8569394,
+      "buzz": 78,
+      "area": "191 Jln Besar",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.3",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 11.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-standing eatery offering classic Cantonese mains & small plates in relaxed ",
+      "summary": "Long-standing eatery offering classic Cantonese mains & small plates in relaxed surroundings.",
+      "websiteUri": "http://www.sweechoon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2143376039435820926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:00 AM",
+        "Tuesday: 7:00 AM – 2:00 AM",
+        "Wednesday: 7:00 AM – 2:00 AM",
+        "Thursday: 7:00 AM – 2:00 AM",
+        "Friday: 7:00 AM – 4:00 AM",
+        "Saturday: 7:00 AM – 4:00 AM",
+        "Sunday: 7:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "maybe my favorite restaurant in the world.\nwish i could give more than 5 stars. i came back after 7 years just to have their szechuan dumplings and th...",
+          "author": "Alyssa Hartzell",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A local delicacy place well known for their snacks and dim sum. Heard a lot about this place from friends and decided to try it out.\n\nTried their carr...",
+          "author": "abijith munikannan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Last came here was many years back, mum wanted to eat so I bring her here, we reach around 4.30pm there was seat inside the air conditioning place, or...",
+          "author": "vin takahashi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tekka Centre",
+      "cat": "Indian",
+      "lat": 1.3063839,
+      "lng": 103.85070139999999,
+      "buzz": 77,
+      "area": "Tekka",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "22.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 22.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Mixed-use market building established in 1915 and located in this building since",
+      "summary": "Mixed-use market building established in 1915 and located in this building since 1982.",
+      "googleMapsUri": "https://maps.google.com/?cid=16670539394555039452&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very 1st time trying Pani Puri. Heard so much about it but never eaten before. Was Amazed 😮😲! found a stall here in Tekka Center selling it. My chan...",
+          "author": "Sophia Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have visited this place many times for its authentic Indian food with great taste at a reasonable price. It is always crowded, but that is the vibe ...",
+          "author": "Min Htun Zaw",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Did a market walk at Tekka Centre — a true slice of Singapore life! 🇸🇬\n\nFirst built in 1915 as Kandang Kerbau Market, this Little India landmark has...",
+          "author": "Josephine Tan",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Song Fa Bak Kut Teh 11 New Bridge Road",
+      "cat": "Chinese",
+      "lat": 1.2890099,
+      "lng": 103.84769829999999,
+      "buzz": 77,
+      "area": "11 New Bridge Rd",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.4",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Crowds line up at this cozy eatery known for its bak kut teh (pork ribs in broth",
+      "summary": "Crowds line up at this cozy eatery known for its bak kut teh (pork ribs in broth) & braised meats.",
+      "websiteUri": "http://www.songfa.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=14392686212514869493&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:15 PM",
+        "Tuesday: 10:00 AM – 9:15 PM",
+        "Wednesday: 10:00 AM – 9:15 PM",
+        "Thursday: 10:00 AM – 9:15 PM",
+        "Friday: 10:00 AM – 9:15 PM",
+        "Saturday: 10:00 AM – 9:15 PM",
+        "Sunday: 10:00 AM – 9:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The soup has a light color, but don’t let that fool you—the peppery kick is strong, and the stewed pork ribs are incredibly soft and tender. From the ...",
+          "author": "Wayne Star",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is amazing. Unlimited soup refill and it is boiling hot that warms up your stomach and your soul. Also ordered two other dishes and all cam...",
+          "author": "Xuan “Shawn” Li",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Something new and the meat is super tasty with pepper soup to go along . It was crowded long Q but the people at the restaurant were very understandin...",
+          "author": "Lance Koufman",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Song Fa Bak Kut Teh (11 New Bridge Road)",
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tiong Bahru Market",
+      "cat": "Restaurant",
+      "lat": 1.2850770999999999,
+      "lng": 103.83280719999999,
+      "buzz": 77,
+      "area": "30 Seng Poh Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "10.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 10.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lively food court with Singaporean hawker stalls & a \"wet market\" selling produc",
+      "summary": "Lively food court with Singaporean hawker stalls & a \"wet market\" selling produce, meat & fish.",
+      "googleMapsUri": "https://maps.google.com/?cid=4726285401114284914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Warm and old school vibe. Mainly chinese food. Cheap and good. Stalls that have been around for decades. This is a tourist spot and part of the Tiong ...",
+          "author": "Ying Yih Low",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best food centre here. Not only because of the sheer number of popular food stalls but also its comparatively comfortable environment with ...",
+          "author": "Mr Yang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hawker center has the best layout for stalls that we've seen. They are all in a row, so you can see them all at once, instead of there being rows...",
+          "author": "Dan Pieloch",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "JUMBO Seafood - Riverside Point",
+      "cat": "Seafood",
+      "lat": 1.2889217,
+      "lng": 103.84466139999999,
+      "buzz": 76,
+      "area": "30 Merchant Rd",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.jumboseafood.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=15842127738215567666&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6532 3435",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Nice view of Singapore River and lively atmosphere for a night out after a heaving pouring rain. The chilli crabs ( Sri Lanka) were really yummy. The ...",
+          "author": "Vicky Soo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Fresh Singapore chilli crabs with great flavour, though the crabs were on the smaller side (around 1 kg). The mini scallop yam rings were a highlight ...",
+          "author": "Susanna C",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Make reservations! View over the river is gorgeous. Service felt a little rushed, and the waiter tried pushing fried rice but neglected to recommend t...",
+          "author": "Dan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Newton Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.3119888,
+      "lng": 103.8395742,
+      "buzz": 76,
+      "area": "500 Clemenceau Ave N",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4.2",
+      "reviews": "14.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 14.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lively market with numerous stalls & hawkers offering seafood & local specialiti",
+      "summary": "Lively market with numerous stalls & hawkers offering seafood & local specialities.",
+      "websiteUri": "https://r.grab.com/o/b2eQfmau",
+      "googleMapsUri": "https://maps.google.com/?cid=15313617145150253769&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This hawker center was the first place I visited right after I landed in Singapore. Personally, I cannot say that this was the best in Singapore since...",
+          "author": "Mitchell Cody Torrejos",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of the most popular hawker centres among tourists and locals. Been visiting here on and off for 30 years for esp for oversea friends gathering. Mo...",
+          "author": "Asia Apparel",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Rite of Passage in the Singapore Food Scene\n\nOk,context first. Newton Circus is a food center that has been around for decades. It has been able to ...",
+          "author": "Jesus Franco",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fairmont Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2942639,
+      "lng": 103.8537619,
+      "buzz": 74,
+      "area": "80 Bras Basah Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end option offering relaxed rooms & suites, plus restaurants, indoor & outd",
+      "summary": "High-end option offering relaxed rooms & suites, plus restaurants, indoor & outdoor pools & a spa.",
+      "websiteUri": "https://www.fairmont.com/singapore/?goto=fiche_hotel&code_hotel=A5G8&merchantid=seo-maps-SG-A5G8&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=15606695681294378124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6339 7777",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a three day stopover in Singapore and stayed at the Fairmont. We treated ourselves to a Gold Club room and Wow! The whole experience from being...",
+          "author": "Karen Bongiorno",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a fantastic dinner buffet at Fairmount Singapore for my wife's birthday! 🍴 The chilli crab and pengat durian were highlights - seriously deliciou...",
+          "author": "Alim Zamrabi",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "James in the Fairmont Gold Lounge at Fairmont Singapore is an absolute standout. From the moment I arrived, he was warm, professional, and effortlessl...",
+          "author": "Wei N",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "JUMBO Seafood - The Riverwalk",
+      "cat": "Seafood",
+      "lat": 1.2893135,
+      "lng": 103.84829479999999,
+      "buzz": 72,
+      "area": "20 Upper Circular Rd",
+      "price": "S$",
+      "rating": "4.7",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.jumboseafood.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=17970142972322688673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6534 3435",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I was really looking forward to my Chili Crab experience, after hearing so much about it. As an FYI, I’ve had all types of cooked crab at many places ...",
+          "author": "Travel like there’s no tomorro",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Chilli Crab is fresh but the spicy source too sweety.\nScallops embedded in the Yam with deep fried lost the fresh tasty. And again the ngoh hiang sour...",
+          "author": "jian zhao",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here on a Wednesday for dinner. We were almost immediately seated, perhaps due to our early arrival (5pm), and thus the restaurant was not comple...",
+          "author": "Stefan Nugroho",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "ATLAS",
+      "cat": "Bar",
+      "lat": 1.3001137999999999,
+      "lng": 103.8577754,
+      "buzz": 71,
+      "area": "600 N Bridge Rd",
+      "price": "S$",
+      "rating": "4.5",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxurious 1920s-inspired venue for European cuisine, afternoon tea & cocktails, ",
+      "summary": "Luxurious 1920s-inspired venue for European cuisine, afternoon tea & cocktails, plus art deco decor.",
+      "websiteUri": "http://www.atlasbar.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=1910136169754153619&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6396 4466",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 3:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I first visited for cocktails, but it quickly became one of my favourite destinations — especially for gin. The collection is exceptional, and every d...",
+          "author": "Shrikant B Sonawane",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "ATLAS is without doubt one of the most impressive bars we have ever visited. From the moment you step inside, the scale and elegance of the room are b...",
+          "author": "Y M",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stunning art deco restaurant, really well appointed. Service was impeccable. I ate the lobster roll which was delicious and reasonably priced. I order...",
+          "author": "C JZ",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "SGD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Golden Mile Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.3030907999999999,
+      "lng": 103.86392990000002,
+      "buzz": 71,
+      "area": "505 Beach Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12471520734774353430&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This Halal stall next to Ashes Burnnit, fried delicious Kway Teow Goreng. The noodle is abit moist if anyone like it fried this way. The prawn is cut ...",
+          "author": "Thomas Saw",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Like most food centers in Singapore, Golden Mile food center doesn't disappoint given the abundance of choices they offer.\n\nIt's rather well ventilate...",
+          "author": "Lee Kah Lok",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A 40 minute treck to this place was well worth it! Please find this stall on the second level, the claypot gongpao was unbelievable. Friendly locals k...",
+          "author": "Ian M",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Chinatown Complex",
+      "cat": "Restaurant",
+      "lat": 1.2819186999999999,
+      "lng": 103.84334469999999,
+      "buzz": 70,
+      "area": "335 Smith St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 8.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Straightforward marketplace offering a range of retailers, plus a food court wit",
+      "summary": "Straightforward marketplace offering a range of retailers, plus a food court with various vendors.",
+      "googleMapsUri": "https://maps.google.com/?cid=12402707062307830442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This is one of the most historical old food center in Chinatown.  They have many good food such as famous soya sauce chicken, steamed fish head, beef ...",
+          "author": "Louis",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "20251120 - one of the nice hawker centres in singapore where you can get variety of local food and drinks in 1 place. Place is not air conditioned and...",
+          "author": "Frank P",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great experience exploring Chinatown! The Buddha Tooth Relic Temple is beautiful and definitely worth a visit. I also enjoyed walking around the neigh...",
+          "author": "komang adi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hong Lim Market & Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.2853948,
+      "lng": 103.8458272,
+      "buzz": 69,
+      "area": "531A Upper Cross St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy market with stalls selling Singaporean dishes including wonton soup, laksa ",
+      "summary": "Busy market with stalls selling Singaporean dishes including wonton soup, laksa & fried noodles.",
+      "websiteUri": "http://www.nea.gov.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=5035158222305761835&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 8:00 PM",
+        "Tuesday: 6:00 AM – 8:00 PM",
+        "Wednesday: 6:00 AM – 8:00 PM",
+        "Thursday: 6:00 AM – 8:00 PM",
+        "Friday: 6:00 AM – 8:00 PM",
+        "Saturday: 6:00 AM – 8:00 PM",
+        "Sunday: 6:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hong Lim market has an excellent Muslim store which is a must try! Most people come for the Chinese food which is known here. Char kway teow, hor fun,...",
+          "author": "Adrian",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Hong Lim Market & Food Center is quite popular at the Chinatown area.  Hong Lim building is pretty old and rundown but yet still attract many people. ...",
+          "author": "Louis",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re looking for great chicken curry noodles in Singapore, this Bib Gourmand hawker stall is it! (There are two side by side). The wait was about...",
+          "author": "Pete Klimek",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Paradox Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2884308,
+      "lng": 103.8458053,
+      "buzz": 68,
+      "area": "20 Merchant Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic property with river views, 2 restaurants & an outdoor pool, plus a 2-story ",
+      "summary": "Chic property with river views, 2 restaurants & an outdoor pool, plus a 2-story fitness center.",
+      "websiteUri": "https://www.paradoxhotels.com/singapore/?utm_source=local-directories&utm_medium=organic&utm_campaign=travelclick-localconnect",
+      "googleMapsUri": "https://maps.google.com/?cid=9318030435907614473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6337 2288",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Paradox Hotel is a paradox.\n\nWe had read that it’s a smaller hotel chain positioning itself as a boutique lifestyle experience — and in many ways that...",
+          "author": "callesteros kanal",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "A returning guest after 2 years.\nLocation is great, we love Clarke Quay.\nVery disappointed this year with this hotel.\nFirstly my family was downgraded...",
+          "author": "Chloe Wong",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an absolutely wonderful stay at this hotel! Everything was perfect from the moment we arrived until the moment we checked out.\n​The Staff: Ever...",
+          "author": "Mariann",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "JEN Singapore Tanglin by Shangri-La",
+      "cat": "Restaurant",
+      "lat": 1.3043259999999999,
+      "lng": 103.8239282,
+      "buzz": 68,
+      "area": "1A Cuscaden Rd",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hotel with refined quarters, eateries & a spa, plus a pool & a free",
+      "summary": "Contemporary hotel with refined quarters, eateries & a spa, plus a pool & a free area shuttle.",
+      "websiteUri": "https://www.hoteljen.com/tanglin",
+      "googleMapsUri": "https://maps.google.com/?cid=8441723661517196886&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6738 2222",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is an amazing hotel! The rooms, food, facilities, are all outstanding. But, the staff is even better! We were greeted at the front desk by Suzy, ...",
+          "author": "Doug Davis",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Booked via a third party service (Agoda). Hotel definitely caters for business traveling guests, but not limited to tourist. Great in terms of locatio...",
+          "author": "HYong Gan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "★★★★★ Excellent Stay – Highly Recommended for Club Members\nAs a club member, my stay at JEN Tanglin Singapore was consistently impressive and well wor...",
+          "author": "Czariiina Sison",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Royal Plaza on Scotts Singapore",
+      "cat": "Restaurant",
+      "lat": 1.3069695,
+      "lng": 103.83196670000001,
+      "buzz": 64,
+      "area": "25 Scotts Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & suites in a slick business lodging featuring a Halal restaurant ",
+      "summary": "Refined rooms & suites in a slick business lodging featuring a Halal restaurant & an outdoor pool.",
+      "websiteUri": "https://www.royalplaza.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=11189121388844722989&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6737 7966",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hospitality services that go beyond regular duty. Team at front desk helpful especially Sebastian. Royal Lounge team also friendly and attentive. Made...",
+          "author": "Alice Yong (AliceJomMakan)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Exceptional Family Hospitality – Truly a Home Away from Home!\n​We are currently halfway through our stay at Royal Plaza on Scotts (Jan 24–28, 2026) wi...",
+          "author": "I Goh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hotel room is clean though it has aged a little. Location is A+ and Staff service has to be A++++. I checked out and realised that I left an important...",
+          "author": "Andrew Lau",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Satay by the Bay",
+      "cat": "Restaurant",
+      "lat": 1.2821346,
+      "lng": 103.86887279999999,
+      "buzz": 63,
+      "area": "18 Marina Gardens Dr",
+      "price": "S$",
+      "priceRange": "S$10~S$20",
+      "rating": "4",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 6.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling open-air food court offering satay & international cuisine in a lush g",
+      "summary": "Sprawling open-air food court offering satay & international cuisine in a lush garden setting.",
+      "websiteUri": "http://sataybythebay.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=1744317702721498302&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6538 9956",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Satay by the Bay offers a lively open-air dining experience with a wide variety of local hawker food options. The satay was nicely grilled with a good...",
+          "author": "ivan T Teo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Stopped here for a quick snack on our way to Gardens by the Bay. The dumplings were okay, but nothing special in terms of flavor. The prices are quite...",
+          "author": "Shurrlian Yog Sototh",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Satay by the Bay is an absolute gem! Located in the heart of Singapore, this vibrant food court offers an unforgettable dining experience. The atmosph...",
+          "author": "Zackery Goh",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whampoa Food Block 91 Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.3234135999999999,
+      "lng": 103.85408369999999,
+      "buzz": 62,
+      "area": "91 Whampoa Dr",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.2",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.nea.gov.sg/our-services/hawker-management/overview",
+      "googleMapsUri": "https://maps.google.com/?cid=8625277717344965093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:00 PM",
+        "Tuesday: 6:00 AM – 10:00 PM",
+        "Wednesday: 6:00 AM – 10:00 PM",
+        "Thursday: 6:00 AM – 10:00 PM",
+        "Friday: 6:00 AM – 10:00 PM",
+        "Saturday: 6:00 AM – 10:00 PM",
+        "Sunday: 6:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Another over-rated food centre. Contrary to many reviews posted here, I have yet to have something decent at this food centre. The only reason I come ...",
+          "author": "Hatsune Miku",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This market is a treasure trove of authentic local fare, brimming with vibrant, down-to-earth charm. Two standout gems are Xin Ji Congee and its adjac...",
+          "author": "Jessica CHEN",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Went for Chuan Kee fried kway teow and it brought back old school taste, yumm. Went for Hoover Rojak as well and the fresh ingredients, coupled with c...",
+          "author": "Mera Saga",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "PARKROYAL on Beach Road",
+      "cat": "Chinese",
+      "lat": 1.3000319999999999,
+      "lng": 103.8605722,
+      "buzz": 62,
+      "area": "7500 Beach Rd",
+      "price": "S$",
+      "rating": "4.4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale property offering outdoor pools with city views, plus refined dining, a ",
+      "summary": "Upscale property offering outdoor pools with city views, plus refined dining, a spa & a gym.",
+      "websiteUri": "https://www.panpacific.com/en/hotels-and-resorts/pr-beach-road.html?utm_source=google&utm_medium=business_listing&utm_campaign=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=15853081489694988100&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6505 5666",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The hotel is wonderful, clean, and very well maintained. The customer service is excellent, and all the staff in the reception, lobby, and restaurant ...",
+          "author": "M",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A great hotel that is only 15min drive from the airport. We stayed for 5 nights and had a great time - the hotel is right opposite  little India where...",
+          "author": "Afnan Khokhar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very modern and sleek hotel in a great location, with excellent public transport links straight outside the door to anywhere in the city.  Wonderful...",
+          "author": "David Whitty",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tian Tian Hainanese Chicken Rice",
+      "cat": "Restaurant",
+      "lat": 1.2804528,
+      "lng": 103.8447987,
+      "buzz": 60,
+      "area": "1 Kadayanallur St",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "3.9",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 6.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chicken rice is the specialty of this bustling hawker stall in Maxwell Food Cent",
+      "summary": "Chicken rice is the specialty of this bustling hawker stall in Maxwell Food Centre.",
+      "websiteUri": "https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.instagram.com/tiantianchicken/&ved=2ahUKEwiImqz2hrviAhXSAxAIHcUdDckQjjgwA3oECAUQAQ&usg=AOvVaw1jLyB6PVYK2YdkdvTwhVBu",
+      "googleMapsUri": "https://maps.google.com/?cid=15725009434388808285&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 9691 4852",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Fantastic meal! Fame well earned! The MOST fragrant and delicious chicken rice, with great chicken (not ayam kampung though as an Indonesian). The who...",
+          "author": "jkus eats",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Popular with both tourists and locals, and well known for its Michelin recognition. This Hainanese chicken rice stall is located inside Maxwell Food C...",
+          "author": "Rinny Hafid",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had Tian Tian Hainanese Chicken Rice at Maxwell Food Centre.\nWe visited on a weekend around 4:00 pm, and there were only about 10 people in line, s...",
+          "author": "TooGood",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "SGD"
+    },
+    {
+      "name": "Amoy Street Food Centre",
+      "cat": "Restaurant",
+      "lat": 1.2794273999999999,
+      "lng": 103.8467957,
+      "buzz": 59,
+      "area": "7 Maxwell Rd",
+      "price": "S$",
+      "priceRange": "S$1~S$10",
+      "rating": "4.3",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hawker center whose endless stalls offer Singaporean fare & more; tables fill up",
+      "summary": "Hawker center whose endless stalls offer Singaporean fare & more; tables fill up fast at lunchtime.",
+      "websiteUri": "http://www.nea.gov.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=14179387312410727983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6225 5632",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 9:00 PM",
+        "Tuesday: 6:30 AM – 9:00 PM",
+        "Wednesday: 6:30 AM – 9:00 PM",
+        "Thursday: 6:30 AM – 9:00 PM",
+        "Friday: 6:30 AM – 9:00 PM",
+        "Saturday: 6:30 AM – 9:00 PM",
+        "Sunday: 6:30 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lots of good food here but you have to come during the day as most stalls do not operate at night and also during the weekend. This shorter than usual...",
+          "author": "Mr Yang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Wah it's like a warzone during the office lunch hours. Can't get a seat, gotta line up for 15 minutes to get mediocre food and then for them to tell y...",
+          "author": "Kit Teguh",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "Very disappointed with this experience. The stall displayed the CDC voucher logo, which clearly indicates that CDC vouchers are accepted. Based on tha...",
+          "author": "Shirley Ng",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD"
+    },
+    {
+      "name": "Concorde Hotel Singapore",
+      "cat": "Restaurant",
+      "lat": 1.3007654,
+      "lng": 103.84153599999999,
+      "buzz": 57,
+      "area": "100 Orchard Rd",
+      "price": "S$",
+      "rating": "4.2",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed quarters, some with balconies, in a high-end hotel offering restaurants ",
+      "summary": "Relaxed quarters, some with balconies, in a high-end hotel offering restaurants & an outdoor pool.",
+      "websiteUri": "http://singapore.concordehotelsresorts.com/?utm_source=gmb&utm_medium=link&utm_campaign=gmb_hotel_listing",
+      "googleMapsUri": "https://maps.google.com/?cid=12654608137996577510&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6733 8855",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This my second time stay in this hotel. The location is good.\nThe staff are friendly, joyful and their service is excellent.\nSpecially every morning w...",
+          "author": "Jackie Taylor",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall we had pleasant time staying at this hotel. The food, room, and services are great with very strategic location in Orchard area.\n\nThere is a b...",
+          "author": "Rafael Rakyan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "I experienced a series of unacceptable issues during my stay at\nConcorde Hotel Singapore.\n\nFirst room:\n•\tThe room had a spider,\n•\tAnd a strong fresh r...",
+          "author": "Steve Leung",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "SAFRA Toa Payoh",
+      "cat": "Restaurant",
+      "lat": 1.3302722,
+      "lng": 103.85467159999999,
+      "buzz": 57,
+      "area": "293 Lor 6 Toa Payoh",
+      "price": "S$",
+      "rating": "4.3",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.safra.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=2762523386271297004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6259 4000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Several good eateries, bustling at the weekend. Convenient location across the road from the dragon playground. We enjoyed the family fun day.\nQuite n...",
+          "author": "Jean Seah",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very big and spacious safra with many facilities. 1 Olympic sized pool with 2 baby pools. On a weekday, the pool is relatively empty as there are not ...",
+          "author": "Truth Fairy",
+          "time": "a year ago"
+        },
+        {
+          "rating": 1,
+          "text": "I would like to share some feedback about my recent visit to the billiard room. When we first entered, the staff who attended to us very unfriendly an...",
+          "author": "Johnny TK",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amara Singapore",
+      "cat": "Restaurant",
+      "lat": 1.2752457,
+      "lng": 103.8434106,
+      "buzz": 54,
+      "area": "165 Tg Pagar Rd",
+      "price": "S$",
+      "rating": "4.1",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms and amenities in a posh hotel with varied fine dining, a Bali-insp",
+      "summary": "Refined rooms and amenities in a posh hotel with varied fine dining, a Bali-inspired pool and a spa.",
+      "websiteUri": "https://singapore.amarahotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8088526205979366261&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 6879 2555",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We had a pleasant stay at Amara Singapore from check in to check out.\nIt is located in what we were told was the CBD area so there are lots of busines...",
+          "author": "J E",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed at Amara for 3 nights with my 71 year old father and kids (5 and 3 years). We arrived at 8 am because our flight came in super early and the ...",
+          "author": "Charles Chiang",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful experience.  Most importantly a staff went out of his way to help with conversion of money through a kiosk in the hotel. Taxi was waiting to...",
+          "author": "Rajkiran Kanagala",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "SGD",
+      "priceLevel": 2
+    },
+    {
+      "name": "queic by Olivia",
+      "cat": "Bakery",
+      "lat": 1.2809099,
+      "lng": 103.842174,
+      "buzz": 48,
+      "area": "41 Kreta Ayer Rd",
+      "price": "S$",
+      "rating": "4.1",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://queic.com.sg/",
+      "googleMapsUri": "https://maps.google.com/?cid=12239981800989224177&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+65 8068 5525",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had such a wonderful experience at Queic by Olivia – truly the best cheesecake in Singapore! Every bite was rich, creamy, and absolutely unforgettab...",
+          "author": "Christine Regala",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is hands down the best cheesecake I've ever had in my life! The slices are huge and the price is very reasonable. We received amazing service fro...",
+          "author": "Suwiwat Bunnag",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The cheese is almost liquid and pairs well with the crust. The cheese flavour is mild, with a slight salty taste. Texture is very soft and creamy. It’...",
+          "author": "Dry Gin",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "SGD",
+      "priceLevel": 2
+    }
+  ]
+}

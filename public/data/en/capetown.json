@@ -1,0 +1,1381 @@
+{
+  "id": "capetown",
+  "name": "Cape Town",
+  "nameKo": "케이프타운",
+  "lat": -33.9249,
+  "lng": 18.4241,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:11.523Z",
+  "brief": [
+    "<strong>Mojo Market</strong> is the hottest in Cape Town with Buzz 87. <strong>Truth Coffee Roasting</strong> (Buzz 82) and <strong>Taj Cape Town, South Africa</strong> (Buzz 81) follow closely.",
+    "Hot zones in Cape Town: Cape Town. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Cape Town: <strong>Bar</strong> (7 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Mojo Market",
+      "cat": "Bar",
+      "lat": -33.9192971,
+      "lng": 18.3858253,
+      "buzz": 87,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "16.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 16.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant, modern indoor market featuring international food stalls, 4 bars, live ",
+      "summary": "Vibrant, modern indoor market featuring international food stalls, 4 bars, live music & boutiques.",
+      "websiteUri": "http://mojomarket.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9187217435825560095&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "MOJO MARKET IS INCREDIBLE!!!\nWe are returning visitors from Australia and wish we had a MOJO market back in Perth!\nGreat food, incredible entertainmen...",
+          "author": "Devlyn Stockton",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Mojo market is an awesome spot with 30 food stalls and 3 bars. It is a great place to sit back, grab a bite to eat and enjoy the view of the ocean.\nTh...",
+          "author": "Avesh Sundarlal",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited the Mojo Market for the first time on a weekday evening, and what a fantastic experience it was!\n\nWe were lucky enough to be there during a co...",
+          "author": "Marisa Botes",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Truth Coffee Roasting",
+      "cat": "Cafe",
+      "lat": -33.92819,
+      "lng": 18.4226889,
+      "buzz": 82,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.5",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Quirky cafe that's a steampunk world of pipes and old metal, with gourmet, home-",
+      "summary": "Quirky cafe that's a steampunk world of pipes and old metal, with gourmet, home-roasted coffee.",
+      "websiteUri": "https://www.truth.capetown/",
+      "googleMapsUri": "https://maps.google.com/?cid=18096512055230600182&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 201 7000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had an amazing experience here! Not only was the coffee great, but the staff was also next-level. They actually noticed I didn't love one of my drinks...",
+          "author": "eason song",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place really stands out with its architecture and overall aesthetics — super stylish, well thought out, and just a really nice space to be in. Yo...",
+          "author": "Giorgi Hanna",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Truth Coffee is an absolute must-visit. The place itself is incredibly cool with a unique, steampunk-inspired atmosphere, and the coffee is hands down...",
+          "author": "Matthew Naugle",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taj Cape Town, South Africa",
+      "cat": "Bar",
+      "lat": -33.9244079,
+      "lng": 18.419795399999998,
+      "buzz": 81,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Opulent lodging spread over 3 striking buildings, offering 3 restaurants and an ",
+      "summary": "Opulent lodging spread over 3 striking buildings, offering 3 restaurants and an Ayurvedic spa.",
+      "websiteUri": "https://www.tajhotels.com/en-in/hotels/taj-cape-town/?utm_medium=local&utm_source=google&utm_campaign=taj-cape-town",
+      "googleMapsUri": "https://maps.google.com/?cid=8018597756905373280&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 819 2000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I'm not one to leave reviews, but sharing so that people can make an informed decision and understand the risk when booking with Taj Cape Town. My wif...",
+          "author": "Marvin Igbins",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our stay at the Taj Cape Town was a wonderful experience. The hotel is ideally located, with everything easily accessible, making it a perfect base fo...",
+          "author": "C de Fegal",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I cannot recommend this hotel enough! We travelled with a 3 and 4 year old and the hotel went over and beyond to accommodate us all. Children absolute...",
+          "author": "Gabby sandhu",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grand Africa Café & Beach",
+      "cat": "Restaurant",
+      "lat": -33.901733199999995,
+      "lng": 18.4160233,
+      "buzz": 79,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bar, cafe and restaurant in historic waterfront warehouse with wooden deck and p",
+      "summary": "Bar, cafe and restaurant in historic waterfront warehouse with wooden deck and private beach.",
+      "websiteUri": "https://grandafrica.com/?utm_source=google_maps&utm_medium=website_button&utm_campaign=SP&utm_content=SP",
+      "googleMapsUri": "https://maps.google.com/?cid=15195587681535113137&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 425 0551",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stunning!!Stunning!!!stunning!!.... The place looks so stunning goshhh!!!!loved every moment when i was there.\nThe place is amaizing man.\nThe service ...",
+          "author": "Louisa Langa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The meal portions were generous and definitely worth the price. I enjoyed hake and chips with greens, while my companion had rotisserie chicken. The f...",
+          "author": "Jamie-Lee van Wyk",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stunning location, beautiful spaces, from couches right at the ocean to dining areas in the sand, on the wooden terrace to inside areas. Tasteful, sop...",
+          "author": "Silvia Raninger",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "GOLD Restaurant",
+      "cat": "Restaurant",
+      "lat": -33.9128367,
+      "lng": 18.419109799999998,
+      "buzz": 79,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "African 14-course menu with live drumming and Mali puppets.",
+      "summary": "African 14-course menu with live drumming and Mali puppets.",
+      "websiteUri": "http://www.goldrestaurant.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=6123750949900509640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 4653",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:30 – 11:00 PM",
+        "Tuesday: 6:30 – 11:00 PM",
+        "Wednesday: 6:30 – 11:00 PM",
+        "Thursday: 6:30 – 11:00 PM",
+        "Friday: 6:30 – 11:00 PM",
+        "Saturday: 6:30 – 11:00 PM",
+        "Sunday: 6:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What an incredible experience!!\n\nThis is an absolute must when visiting Cape Town! This is the best service, food and entertainment all in one place.\n...",
+          "author": "Ib En",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was on my to do list for a while, so when the opportunity arose to arrange our office year end function, I grabbed it with both hands. A group of...",
+          "author": "Anita de Souza",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I heard lots of good things about this place and many people recommended it to me; however, I think that GOLD Restaurant is a little bit overrated. Th...",
+          "author": "Mona Gutsche",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Giovanni's",
+      "cat": "Cafe",
+      "lat": -33.9080128,
+      "lng": 18.4095782,
+      "buzz": 78,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.7",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Italian deli with meats, breads & pantry staples, plus a covered patio f",
+      "summary": "Classic Italian deli with meats, breads & pantry staples, plus a covered patio for sandwiches.",
+      "websiteUri": "http://www.giovannisdeliworld.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=16274109728337276877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 434 6893",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 8:30 PM",
+        "Tuesday: 7:30 AM – 8:30 PM",
+        "Wednesday: 7:30 AM – 8:30 PM",
+        "Thursday: 7:30 AM – 8:30 PM",
+        "Friday: 7:30 AM – 8:30 PM",
+        "Saturday: 7:30 AM – 8:30 PM",
+        "Sunday: 7:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great neighborhood deli with absolutely nothing missing!! The vibe, the energy, the service, the products and produce… all of it faultless.\n\nGets supe...",
+          "author": "Buyisiwe Varenzakis",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best sandwich I've ever had. Amazing. Great prices and Mary is lovely, and she knows what she's doing. Wow! Very funny too. Highly recommend coming an...",
+          "author": "Jack Gallant",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great deli to get a sandwich here in CPT. Get a basket from the counter, grab a bread you like, and then tell them the fixings. Such a good variety of...",
+          "author": "Benni",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eastern Food Bazaar",
+      "cat": "Chinese",
+      "lat": -33.924579099999995,
+      "lng": 18.4224076,
+      "buzz": 78,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R100~R200",
+      "rating": "4.3",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Regional Indian, Chinese and Turkish street food from a string of bustling stall",
+      "summary": "Regional Indian, Chinese and Turkish street food from a string of bustling stalls with seating area.",
+      "websiteUri": "http://www.easternfoodbazaar.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=10258912329632644950&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 461 2458",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It's a happening to go there as a tourist. It's very affordable and huge portions of food. We tried the famous bunny chow and couldn't even fully fini...",
+          "author": "Nein Danke",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Bought the chicken fried rice and the Szechuan noodles with rice. The chicken fried rice was extremely salty—so much that I had to throw it away. The ...",
+          "author": "wize way",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Different delicious cuisines are available. Moderate price and quantity is good for more than a person like me!\nKebab, wraps and little indian dishes ...",
+          "author": "ABU SAYEED GOLAM MOULA",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR"
+    },
+    {
+      "name": "Kloof Street House",
+      "cat": "Restaurant",
+      "lat": -33.9282119,
+      "lng": 18.412091699999998,
+      "buzz": 76,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Richly furnished dining rooms in Victorian house with bar and leafy gardens, for",
+      "summary": "Richly furnished dining rooms in Victorian house with bar and leafy gardens, for eclectic cuisine.",
+      "websiteUri": "http://www.kloofstreethouse.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9423565060924060373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 423 4413",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Not blown away by Kloof Street House.\nMade the mistake of going on Valentine's Day and expect things to go wrong, but it's not the best place to go fo...",
+          "author": "George",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food here was outstanding. I ordered the ostrich which had this subtle rosemary flavour without the astringency (order the sauce on the side for t...",
+          "author": "Sebastian Forrester",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I visited this restaurant on Valentine’s Day and unfortunately had a very disappointing experience from start to finish. (After my wife insisted we tr...",
+          "author": "Xavier Ariel R",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pepperclub Hotel",
+      "cat": "Bakery",
+      "lat": -33.924909899999996,
+      "lng": 18.41553,
+      "buzz": 73,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish rooms in a luxury hotel, with sophisticated restaurant, spa, pool and sc",
+      "summary": "Stylish rooms in a luxury hotel, with sophisticated restaurant, spa, pool and screening room.",
+      "websiteUri": "https://www.pepperclub.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=9397542872209047444&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 812 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was abroad for 5 months and reunited with my wife here for a week holiday before we go back to our farm in Eastern Cape. She is a frequent guest whe...",
+          "author": "Joerg",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Very loud, making it hard to sleep. Even on a Sunday night, the club across the street was pounding until the wee hours of the morning. And we were on...",
+          "author": "Emily Junck",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a truly wonderful stay at the Pepperclub Hotel and were spoiled from start to finish. The service was exceptional and made our experience so sp...",
+          "author": "Lillies Terblanche",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Capital 15 On Orange Hotel & Spa Cape Town CBD",
+      "cat": "Bar",
+      "lat": -33.9285105,
+      "lng": 18.4138816,
+      "buzz": 72,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary hotel offering a chic restaurant and a bar, plus a pool on a mounta",
+      "summary": "Contemporary hotel offering a chic restaurant and a bar, plus a pool on a mountain-view terrace.",
+      "websiteUri": "https://thecapital.co.za/15-on-orange/",
+      "googleMapsUri": "https://maps.google.com/?cid=416229229200637203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 469 8000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an excellent 4-night stay at this hotel and truly enjoyed every moment. The room was spacious, clean, and very comfortable, creating a relaxing...",
+          "author": "LORRAINE RADZILANI",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What an amazing experience at your hotel yesterday.  I had an amazing experience at your hotel and the front office staff where very welcoming and the...",
+          "author": "LUVOLWETHU FANI",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A perfect location to explore the city and visit museums, with everything easily accessible on foot.\nThe service and welcome were excellent — attentiv...",
+          "author": "Sail me away Around the world",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Utopia Cape Town",
+      "cat": "Seafood",
+      "lat": -33.9173932,
+      "lng": 18.417866,
+      "buzz": 70,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooftop eatery with a la carte & set menus highlighting seafood, meat & pla",
+      "summary": "Chic rooftop eatery with a la carte & set menus highlighting seafood, meat & plant-based provisions.",
+      "websiteUri": "http://www.utopiacapetown.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=18073299377335996551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 418 3065",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 11:00 PM",
+        "Tuesday: 6:30 AM – 11:00 PM",
+        "Wednesday: 6:30 AM – 11:00 PM",
+        "Thursday: 6:30 AM – 11:00 PM",
+        "Friday: 6:30 AM – 11:00 PM",
+        "Saturday: 6:30 AM – 11:00 PM",
+        "Sunday: 6:30 – 10:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We ordered a steak with some side dishes and they both tasted amazing. The atmosphere is incredible and you really get a full 360 view of cpt. I’d rec...",
+          "author": "Mona Gutsche",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came for family dinner at Utopia and was not disappointed. The view is great, the service was very good and the food tasty. There are only two vegetar...",
+          "author": "Keval Dattani",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We were very excited about visiting Utopia.\n\nWe had a beautiful table at the window overlooking the terrace and the sea.\nThe service was fantastic and...",
+          "author": "Ib En",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Iron Steak and Bar by PAN Collection",
+      "cat": "Steak",
+      "lat": -33.9218306,
+      "lng": 18.4169943,
+      "buzz": 70,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ironsteak.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=16225162344559234140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 422 1175",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our tour guide theo recommended this restaurant. We came on a Friday night to celebrate our 1st night honeymoon and my husbands birthday. Staff were v...",
+          "author": "Yasmine Sergent",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent experience overall.\nThe food was great — I ordered the picanha and it was perfectly cooked, tender, and full of flavor. Easily one of the hi...",
+          "author": "Mohammad Almoqhim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The restaurant was around 25°C inside, but there was no cool air flowing, so it felt quite stuffy and my wife and I had to step outside three times ju...",
+          "author": "Raymond Yung",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "tashas Waterfront",
+      "cat": "Restaurant",
+      "lat": -33.90224,
+      "lng": 18.421535,
+      "buzz": 69,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.3",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tashascafe.com/locations/cape-town/waterfront/",
+      "googleMapsUri": "https://maps.google.com/?cid=7015251800753572453&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 4350",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 9:00 PM",
+        "Tuesday: 8:30 AM – 10:00 PM",
+        "Wednesday: 8:30 AM – 10:00 PM",
+        "Thursday: 8:30 AM – 10:00 PM",
+        "Friday: 8:30 AM – 10:00 PM",
+        "Saturday: 8:30 AM – 10:00 PM",
+        "Sunday: 8:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A firm fav. Always a great go to where ever you are! Love Natasha and what’s she has created in her restaurants so I am a lover of it all. Menu is var...",
+          "author": "Nicole Cadiz",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I think this is a 4 star establishment. I reduced the star rating for service because quite a number of items on the menu were unavailable. The wait s...",
+          "author": "Travel Enthusiazt",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is one of the nice restaurant in V&A waterfront mall. The interior design is stunning and the staff are so energetic and warm welcoming their cus...",
+          "author": "Sanjayan Sharma",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Our Local Kloof Street",
+      "cat": "Restaurant",
+      "lat": -33.9325987,
+      "lng": 18.4085091,
+      "buzz": 67,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.5",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ourlocal.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=6055321315848099556&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 64 642 5004",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:30 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 3:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We ordered fresh juice, shakshuka, and the Mr Ralphs (eggs with spinach, feta, and dukkah) and everything was really delicious. The atmosphere was ama...",
+          "author": "Hassan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Busy place, lovely artsy indoor open communal setting separated by potted plants, flowers and pieces of antique furniture.\nThe wife and kids enjoyed t...",
+          "author": "Errol M",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went for lunch with some friends, and really enjoyed the atmosphere, service, and food. The vibes were good, and every staff member we interacted with...",
+          "author": "Star Scribe",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Winchester Boutique Hotel Cape Town",
+      "cat": "Bar",
+      "lat": -33.9106404,
+      "lng": 18.390715399999998,
+      "buzz": 66,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plush quarters in a refined hotel with ocean views & courtyard dining, plus an o",
+      "summary": "Plush quarters in a refined hotel with ocean views & courtyard dining, plus an outdoor pool & a spa.",
+      "websiteUri": "https://newmarkhotels.com/accommodation/the-winchester-hotel/?utm_source=GMBlisting&utm_medium=organic&utm_content=hotel",
+      "googleMapsUri": "https://maps.google.com/?cid=16180748350799297071&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 434 2351",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We looked forward to breakfast on the verandah earlier this morning.\nFirstly our view over the ocean was stunning! But that is where the good part of ...",
+          "author": "Gavin April",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had breakfast on the open verandah facing the promenade & what a great vibe. Tucking into a decadent poached eggs, smoked salmon and with a blend of v...",
+          "author": "Bravespice",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had such a lovely stay at The Winchester Hotel. The staff were incredibly friendly and welcoming - you can really tell they care about their guests....",
+          "author": "Natalia S.",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Athletic Club & Social",
+      "cat": "Bar",
+      "lat": -33.9194999,
+      "lng": 18.4188692,
+      "buzz": 65,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.theathletic.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=4372770204207961985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 84 087 5566",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 – 11:00 PM",
+        "Tuesday: 4:00 – 11:00 PM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nicely decorated restaurant with a great cocktail list.\nTo go downstairs in the evening to watch the Jazz shows you’ll need to book.\nAlso book in...",
+          "author": "Aaron Leong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The atmosphere at Athletic Social is really lovely — cozy, stylish, and a great place to unwind. It’s a little dark inside but it’s not a train smash....",
+          "author": "Afrika Lovers",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went for a drink before closing. Beautiful two floor venue with bars on each floor. The selections was great and the barman let me try some of locally...",
+          "author": "Piotrek P",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Strangers Club",
+      "cat": "Cafe",
+      "lat": -33.9110791,
+      "lng": 18.4136076,
+      "buzz": 62,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.6",
+      "reviews": "835",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 835 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thestrangersclub.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=7119362226914217492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 71 558 6186",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 4:00 PM",
+        "Tuesday: 9:00 AM – 4:00 PM",
+        "Wednesday: 9:00 AM – 4:00 PM",
+        "Thursday: 9:00 AM – 4:00 PM",
+        "Friday: 9:00 AM – 4:00 PM",
+        "Saturday: 9:00 AM – 2:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Strangers Club has a lovely vibe right from the entrance. Tucked away from the main road in Green point, it feels like a hidden gem with lots of littl...",
+          "author": "Mark D",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very stylish spot for breakfast.\nFast and tasty food service, amazing coffee, and everything is made with fresh ingredients.\nThe place is spacious, ...",
+          "author": "Olga Shvets",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great breakfast and brunch spot! Excellent teas!! I’m usually a coffee drinker but the teas here, although not a big selection, were spectacular! Tren...",
+          "author": "Buyisiwe Varenzakis",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baía Seafood Restaurant - V&A Waterfront",
+      "cat": "Seafood",
+      "lat": -33.9021725,
+      "lng": 18.4215771,
+      "buzz": 58,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Portuguese-influenced seafood cuisine in elegant interior and covered terraces w",
+      "summary": "Portuguese-influenced seafood cuisine in elegant interior and covered terraces with harbour views.",
+      "websiteUri": "http://baiarestaurant.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=1140986091523450173&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 421 0935",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 – 10:00 PM",
+        "Tuesday: 6:00 – 10:00 PM",
+        "Wednesday: 6:00 – 10:00 PM",
+        "Thursday: 12:00 – 3:30 PM, 6:00 – 10:00 PM",
+        "Friday: 12:00 – 3:30 PM, 6:00 – 10:00 PM",
+        "Saturday: 12:00 – 3:30 PM, 6:00 – 10:00 PM",
+        "Sunday: 12:00 – 3:30 PM, 6:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It's probably one of very few restaurants in Cape Town that has Abalone menus, and they do it quite well in a Western style of cooking. The atmosphere...",
+          "author": "Preeyakorn Palm",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great restaurant. Deborah was our server and she was A-Mazing!!!! The food was phenomenal with 1 exception but the rest REALLY delivered. I was so bus...",
+          "author": "RaferSean",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "The food was flavourful and I enjoyed my meal, but unfortunately I became severely ill that night. Service was adequate, though I did notice we were s...",
+          "author": "Verushka Naidoo",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Cabo Beach",
+      "cat": "Restaurant",
+      "lat": -33.9039308,
+      "lng": 18.4294708,
+      "buzz": 55,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.1",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cabobeach.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=3914327181481950513&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 137 5401",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best beach club in Cape Town!!! The drinks are incredible and the whole restaurant is a vibe. I ordered the quinoa salad and came back again because i...",
+          "author": "Mona Gutsche",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food was good.\nCocktails decent.\nPool is tiny.\nWould give better review if the empty sofas didn’t have a pricey minimum spend (the place was empty whe...",
+          "author": "pepula",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful scenery with an incredible atmosphere. The restaurant serves family-style meals, which wasn’t my first choice but it was for our company Chr...",
+          "author": "Jeanette Mohai",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Nines by Kove Collection",
+      "cat": "Restaurant",
+      "lat": -33.918891699999996,
+      "lng": 18.3874323,
+      "buzz": 52,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4.2",
+      "reviews": "910",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 910 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thenines.co.za/",
+      "googleMapsUri": "https://maps.google.com/?cid=8105460428094448273&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 745 6609",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had my birthday dinner there, first night in cape town.\nThe place is breath taking with the views.\nThe service is okay really.\ni found the place expen...",
+          "author": "Louisa Langa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Nines – Cape Town\n\nAn exceptional experience from start to finish. The Nines delivers on every level—atmosphere, service, and cuisine—set against ...",
+          "author": "preba moodley",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Still thinking about our incredible meal at The Nines! Between the divine food and that stunning open-air sea view, the atmosphere is 10/10. Huge shou...",
+          "author": "The KAALVOET Photographer",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ZAR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Checkers Kloof Street",
+      "cat": "Cafe",
+      "lat": -33.931999999999995,
+      "lng": 18.409,
+      "buzz": 52,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.checkers.co.za/store-directory-and-leaflets/store-details/1373",
+      "googleMapsUri": "https://maps.google.com/?cid=9168981410671137840&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 480 5680",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Some departments are better than others. Constructive criticism to the manager was totally ignored. Per kg lemons are basically either old and damaged...",
+          "author": "AZToirpyc",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything you need right on your doorstop. Bakery, fresh ready meals, huge selection of cheese and meats. Adjoining centre has a Chemist which is han...",
+          "author": "Jarryd James",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Clean store. Fresh produce. Friendly staff... Only big issue.. One line to the tills... Obstructing the isle. Please improve?!.. People have to physic...",
+          "author": "Giovanni",
+          "time": "a month ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Time Out Market Cape Town",
+      "cat": "Bar",
+      "lat": -33.9065173,
+      "lng": 18.4190808,
+      "buzz": 50,
+      "area": "Cape Town",
+      "price": "R",
+      "priceRange": "R200~R300",
+      "rating": "4.1",
+      "reviews": "886",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 886 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timeoutmarket.com/capetown",
+      "googleMapsUri": "https://maps.google.com/?cid=15861056498380006627&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 408 7688",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fun, lively spot with lots of good options under one roof. Perfect for a casual meal and trying a few different things in one place.\n\nDe Vijf Burger\n\n...",
+          "author": "BV",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Something for everyone! Make sure you walk around and try a little bit of all the restaurants. We had ceviche, oysters and dumplings. Great dessert op...",
+          "author": "Rene",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Went to Sushiya. Sashimi was good but the ceviche was terrible. Not even made with lemon or lime and so little actual ceviche. The nori seaweed was di...",
+          "author": "xantsouldestroyer",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "ZAR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rockefeller Hotel & Residence",
+      "cat": "Bar",
+      "lat": -33.9204121,
+      "lng": 18.433806699999998,
+      "buzz": 44,
+      "area": "Cape Town",
+      "price": "R",
+      "rating": "3.9",
+      "reviews": "443",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 443 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & studios in a posh hotel with a sushi bar, a steakhouse & a 24/7 ",
+      "summary": "Refined rooms & studios in a posh hotel with a sushi bar, a steakhouse & a 24/7 deli, plus a gym.",
+      "websiteUri": "https://newmarkhotels.com/accommodation/the-rockefeller-hotel",
+      "googleMapsUri": "https://maps.google.com/?cid=11219962820314070030&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+27 21 054 8448",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "We were a group of 5 staying for 5 nights in March 2026.  My wife and I did not enjoy the stay.  As a so-called 4 star very overrated. The reasons are...",
+          "author": "Hannes van Wyk",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "10/10 experience for me. I spent 4 nights at the residence, and it is a fantastic place to stay. Reception, Customer Service, Easy access to your room...",
+          "author": "Erika Owusu",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had dinner and really enjoyed it! Food was good but nostly, service was great! Our waiter Andrew made sure all the time we were attended and comfor...",
+          "author": "Javier costa henere",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "ZAR",
+      "priceLevel": 2
+    }
+  ]
+}

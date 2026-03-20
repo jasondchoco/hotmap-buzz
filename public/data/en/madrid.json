@@ -1,0 +1,1850 @@
+{
+  "id": "madrid",
+  "name": "Madrid",
+  "nameKo": "마드리드",
+  "lat": 40.4168,
+  "lng": -3.7038,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:58.665Z",
+  "brief": [
+    "<strong>Restaurante Bel Mondo</strong> is the hottest in Madrid with Buzz 91. <strong>Movistar Arena Madrid</strong> (Buzz 90) and <strong>La Taberna de Peñalver</strong> (Buzz 89) follow closely.",
+    "Hot zones in Madrid: Salamanca, Centro. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Madrid: <strong>Bar</strong> (7 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Restaurante Bel Mondo",
+      "cat": "Italian",
+      "lat": 40.4260628,
+      "lng": -3.6843203999999994,
+      "buzz": 91,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.7",
+      "reviews": "48.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 48.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 48.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bright, whimsical eatery offering classic Italian provisions, a robust wine list",
+      "summary": "Bright, whimsical eatery offering classic Italian provisions, a robust wine list & terrace seating.",
+      "websiteUri": "https://www.bigmammagroup.com/es/restaurantes-italianos/bel-mondo?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=6049174831561927061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 919 01 03 69",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 4:00 PM, 7:30 – 11:00 PM",
+        "Tuesday: 1:00 – 4:00 PM, 7:30 – 11:00 PM",
+        "Wednesday: 1:00 – 4:00 PM, 7:30 – 11:00 PM",
+        "Thursday: 1:00 – 4:00 PM, 7:30 – 11:00 PM",
+        "Friday: 1:00 – 4:30 PM, 7:30 – 11:30 PM",
+        "Saturday: 12:45 – 4:30 PM, 7:30 – 11:30 PM",
+        "Sunday: 12:45 – 4:30 PM, 7:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Title: Great dessert, but the pasta, seating, and cleanliness were disappointing\n\nI had a very mixed experience at Bel Mondo. On the bright side, the ...",
+          "author": "Clara L",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice authentic experience with extravagant chic environment. The meals were delicious, especially pizza. Our service lady Maria was super nice an...",
+          "author": "Natália Antošíková",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is amazing. It is in the top 3 Italian restaurants I tried in Spain. It has also an English menu which is suitable for tourists as well. The ...",
+          "author": "Ahmed Fawzy Elaraby",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Movistar Arena Madrid",
+      "cat": "Restaurant",
+      "lat": 40.423878599999995,
+      "lng": -3.6717511999999997,
+      "buzz": 90,
+      "area": "Salamanca",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "67.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 67.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 67.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.movistararena.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=9389978079153685987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 914 44 99 49",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 PM, 3:00 – 6:00 PM",
+        "Tuesday: 9:00 AM – 2:00 PM, 3:00 – 6:00 PM",
+        "Wednesday: 9:00 AM – 2:00 PM, 3:00 – 6:00 PM",
+        "Thursday: 9:00 AM – 2:00 PM, 3:00 – 6:00 PM",
+        "Friday: 9:00 AM – 2:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went with my daughter and her two friends to see Radiohead. We were in the seats quite high up, but how the stage was set up (circular and in the midd...",
+          "author": "James",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very good venue for concerts. The acoustics seem to be really good in the arena, and special effects are also possible. You can leave your jacket at...",
+          "author": "Marta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Second time going and loved it. Great arena with fantastic atmosphere. Outside the arena there are a number of bars to enjoy pre/post match drinks.",
+          "author": "Mark K",
+          "time": "4 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Taberna de Peñalver",
+      "cat": "Korean",
+      "lat": 40.4337811,
+      "lng": -3.6747194999999997,
+      "buzz": 89,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.8",
+      "reviews": "17.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 17.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upbeat, easygoing tavern offering classic, Alicante-style paella & tapas, plus T",
+      "summary": "Upbeat, easygoing tavern offering classic, Alicante-style paella & tapas, plus TVs for sports.",
+      "websiteUri": "https://www.latabernadepenalver.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1319558044211032724&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 608 45 05 51",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everything was perfect. The octopus and shrimp were especially amazing! Izamar’s service was excellent and she was very kind to us. Highly recommend i...",
+          "author": "Cem Özuğur",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place truly lives up to its reviews 🤗\n\nThe staff were especially thoughtful — they brought us lemon and spices without us even having to ask, an...",
+          "author": "Hodu",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We got the seafood and steak paella. The rice was crispy and SO flavorful. Sea food paella was a favorite without being to sea foody in flavor. Shouto...",
+          "author": "Ada Wang",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rosi La Loca",
+      "cat": "Bar",
+      "lat": 40.4158037,
+      "lng": -3.7029837000000003,
+      "buzz": 89,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€20~€60",
+      "rating": "4.7",
+      "reviews": "23.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 23.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 23.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Maximalist, multicolored venue serving cocktails & tapas, plus Spanish dishes li",
+      "summary": "Maximalist, multicolored venue serving cocktails & tapas, plus Spanish dishes like paellas.",
+      "websiteUri": "http://www.rosilaloca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7112650868937611535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 32 66 81",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:30 PM – 1:30 AM",
+        "Tuesday: 12:30 PM – 1:30 AM",
+        "Wednesday: 12:30 PM – 1:30 AM",
+        "Thursday: 12:30 PM – 1:30 AM",
+        "Friday: 12:30 PM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Highly recommend reservations. This place was incredible! Definitely “la loca” because the atmosphere, decorations, and wild drinks! Food was deliciou...",
+          "author": "Matthew Kehling",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Right.. this pops up as one of the best restaurants in Madrid. It’s great for aesthetic photos and presentation - the food is good but not wow.\n\nFood ...",
+          "author": "Nisha Gohil",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a dreamy spot in Madrid! The vibes make you feel like you stepped into a colorful little escape — almost like taking a break from the city rain a...",
+          "author": "Huss Suli",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Bar La Campana",
+      "cat": "Spanish",
+      "lat": 40.4149117,
+      "lng": -3.7068219,
+      "buzz": 83,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "19.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 19.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "No-frills urban tavern known for fried calamari sandwiches, plus classic tapas d",
+      "summary": "No-frills urban tavern known for fried calamari sandwiches, plus classic tapas dishes & sangria.",
+      "websiteUri": "https://www.instagram.com/lacampana.oficial/?hl=es",
+      "googleMapsUri": "https://maps.google.com/?cid=14844424724010047350&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 911 03 49 32",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best calamari sandwich in Madrid! It’s cheap 4.50 Euros and is a great snack or quick lunch.\n\nThe lineup to get a spot inside is usually pretty lo...",
+          "author": "stewart woo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Bar La Campana's bocadillo calamares is a must-try! The calamari rings are juicy, freshly made, crispy and tender, fried to perfection with a light an...",
+          "author": "Rae Zyon",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best fried calamari I've ever had. Simple, and delicious!\n100% recommended 👌\nThe lines were insane but I took it to go and I ate in the st...",
+          "author": "NAC",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Chocolatería San Ginés",
+      "cat": "Cafe",
+      "lat": 40.4169335,
+      "lng": -3.7069517,
+      "buzz": 82,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "69.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 69.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 69.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Founded in 1894, this cafe is known for its chocolate with churros.",
+      "summary": "Founded in 1894, this cafe is known for its chocolate with churros.",
+      "websiteUri": "https://chocolateriasangines.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7536165071040463829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 65 65 46",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What an epic experience to be watching so many people from around the world enjoying chocolate dipped churros at this historic site for so many months...",
+          "author": "DR. ALVIN TUNG",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Churros with chocolate dip were amazing. The perfect way to start the morning with a boost of energy. The churros were crispy and not greasy at all. H...",
+          "author": "I'm bear",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "This place was wildly busy and we came with a lot of excitement and eagerness as we were told churros are really good here... however the atmosphere i...",
+          "author": "Marlon",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Takos Al Pastor",
+      "cat": "Mexican",
+      "lat": 40.4192816,
+      "lng": -3.7034366,
+      "buzz": 81,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "14.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 14.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 14.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Meat-filled tortillas & other Mexican fare served with margaritas & beer at a la",
+      "summary": "Meat-filled tortillas & other Mexican fare served with margaritas & beer at a late-night hot spot.",
+      "websiteUri": "https://takos-al-pastor.site/",
+      "googleMapsUri": "https://maps.google.com/?cid=5861125246067077258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 636 63 21 77",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 1:00 PM – 12:00 AM",
+        "Wednesday: 1:00 PM – 12:00 AM",
+        "Thursday: 1:00 PM – 12:00 AM",
+        "Friday: 1:00 PM – 12:00 AM",
+        "Saturday: 1:00 PM – 12:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had to try this spot out since I have gotten so many recommendations. It definitely was super good, I got the steak quesadilla, a suadero, tinga de ...",
+          "author": "Danielle Raiche",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were a group of 4 for a late lunch around 2.00pm  on a Friday. You can only take a table after you have placed your order and paid . It took us nea...",
+          "author": "Amit Mehra",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "You have to queue to place an order (today on Friday afternoon it took us 15 minutes). But once it's done, the rest of it is super fast. You get your ...",
+          "author": "Mariia Frolova",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "La Cabaña Argentina",
+      "cat": "BBQ",
+      "lat": 40.415637499999995,
+      "lng": -3.6988589999999997,
+      "buzz": 79,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€30~€90",
+      "rating": "4.7",
+      "reviews": "11.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 11.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Laid-back steakhouse with exposed-brick walls, serving grilled meats & South Ame",
+      "summary": "Laid-back steakhouse with exposed-brick walls, serving grilled meats & South American wines.",
+      "websiteUri": "https://lacabanaargentina.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=13578834006534102005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 69 72 02",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:30 – 11:30 PM",
+        "Tuesday: 1:30 – 11:30 PM",
+        "Wednesday: 1:30 – 11:30 PM",
+        "Thursday: 1:30 – 11:30 PM",
+        "Friday: 1:30 – 11:30 PM",
+        "Saturday: 1:30 – 11:30 PM",
+        "Sunday: 1:30 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Errrehh ladies and gents! I was told Argentina is known for their meats and this restaurant did not disappoint! They were cooked perfectly to our pref...",
+          "author": "Hamilton",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We loved the friendly service and the great atmosphere—it’s a beautiful place to spend an evening. The food looked impressive, but the taste didn’t qu...",
+          "author": "Jackie zhoa",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "La Cabaña Argentina in Madrid is an outstanding place for anyone who appreciates high-quality Argentine cuisine and warm hospitality. From the moment ...",
+          "author": "José Luis Pérez Méndez",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "El Tigre Sidra Bar",
+      "cat": "Bar",
+      "lat": 40.4203579,
+      "lng": -3.6978537,
+      "buzz": 77,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.2",
+      "reviews": "26.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 26.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual watering hole with a nostalgic feel serving traditional small plates & co",
+      "summary": "Casual watering hole with a nostalgic feel serving traditional small plates & cocktails.",
+      "websiteUri": "https://www.facebook.com/Restaurante-Sidreria-El-Tigre-158330920891550/",
+      "googleMapsUri": "https://maps.google.com/?cid=16362172023008307186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 32 02 59",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:30 AM",
+        "Tuesday: 12:00 PM – 12:30 AM",
+        "Wednesday: 12:00 PM – 12:30 AM",
+        "Thursday: 12:00 PM – 12:30 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "If you want a real and authentic local experience, this is the place to go. It is always super crowded and you usually end up eating with your friends...",
+          "author": "Alice Ferrari",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best experiences in Madrid!  These are the real Tapas!  By a drink and you will be served a plate of mixed tapas at their choice.  Avoid ot...",
+          "author": "Laurence Cachia",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "El Tigre Sidra Bar is one of the most famous spots in Madrid for tapas, so I wanted to give it a try. When I arrived, a staff member immediately asked...",
+          "author": "Humberto Dapelo",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Casa Dani",
+      "cat": "Spanish",
+      "lat": 40.4270238,
+      "lng": -3.6856625999999997,
+      "buzz": 76,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 11.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular, long-running counter in a covered market serving tortillas de patatas &",
+      "summary": "Popular, long-running counter in a covered market serving tortillas de patatas & other tapas.",
+      "websiteUri": "https://www.casadani.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=15220245183242151038&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 75 59 25",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 5:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We first lined up for their dining area but you have to order their main dishes. Then we just went to their bar since we just wanted to try the food (...",
+          "author": "N",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Dining at Casa Dani feels like a quick trip to the Mediterranean coast, but with a refined, metropolitan edge. The menu is a brilliant interplay of tr...",
+          "author": "Can Gürsu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I went about a year ago- I just got too busy to post and forgot, until I ran across a photo of my visit, recently. I'd been wanting to come here for y...",
+          "author": "Kristi Emmons",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Mercado de San Fernando",
+      "cat": "Chinese",
+      "lat": 40.407523499999996,
+      "lng": -3.7039824,
+      "buzz": 76,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "13.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 13.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling market with stands selling everything from produce & butchered meats to",
+      "summary": "Bustling market with stands selling everything from produce & butchered meats to clothes & books.",
+      "websiteUri": "https://mercadodesanfernando.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=8500813972094019400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 27 25 12",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you want to enjoy the atmosphere of a local market, this is the place, not San Miguel Market. Seeing people chatting while sharing tapas and drinks...",
+          "author": "Samurai K",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very crowded, delicious food and unique atmosphere. I recommend everyone to visit this place but not to expect high level of service. The toilets are ...",
+          "author": "Milica Pericin",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place made me feel more like experiencing Madrid than any of the other tourist locations. Incredible food, incredible atmosphere and the prices a...",
+          "author": "Kang Ko",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "BOTIN",
+      "cat": "Spanish",
+      "lat": 40.4141933,
+      "lng": -3.7079761,
+      "buzz": 75,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 15.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spanish fixture open since 1725, famous for its roast suckling pig mentioned in ",
+      "summary": "Spanish fixture open since 1725, famous for its roast suckling pig mentioned in a Hemingway novel.",
+      "websiteUri": "http://www.botin.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=9051087664710865358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 66 42 17",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Tuesday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Wednesday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Thursday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Friday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Saturday: 1:00 – 4:00 PM, 8:00 – 11:30 PM",
+        "Sunday: 1:00 – 4:00 PM, 8:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We didn't have a reservation, but luckily we've found a place around lunch time. The atmosphere is great and the service is exceptional, the waiters a...",
+          "author": "Raluca Chirita",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We didn’t have a reservation and decided to take the risk by asking for a free table and luckily, they had one.\n\nWe started with a salad, which was fi...",
+          "author": "Teodora Ninkov",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Casa Bolton is a legendary historic institution in Madrid, and is fame means It’s always packed with tourist and nearly impossible to book. Pro tip, a...",
+          "author": "Carl",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Mercado de la Paz",
+      "cat": "Italian",
+      "lat": 40.427372399999996,
+      "lng": -3.6857317,
+      "buzz": 75,
+      "area": "Salamanca",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 11.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "This popular indoor marketplace established in 1882 has stalls for produce, meat",
+      "summary": "This popular indoor marketplace established in 1882 has stalls for produce, meat & gourmet fare.",
+      "websiteUri": "https://www.mercadodelapaz.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13125232114724369265&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 914 35 07 43",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 2:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mercado de la Paz is a great market—good size, easy to walk around, and full of quality stalls. The products are super fresh, and you have plenty of d...",
+          "author": "Cecilia Davis - Realtor - Sewell Electric & HVAC",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lively market includes fish, meat, produce vendors plus the wonderful Casa Dani, home of the best Spanish Tortillas. Entrances on both streets flankin...",
+          "author": "Martha Hale",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The market was not that crowded on a weekday afternoon. The whole place was clearly renovated and was clean just like a supermarket selling fresh prod...",
+          "author": "Kero Chan",
+          "time": "11 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Riu Plaza España",
+      "cat": "Bar",
+      "lat": 40.4240286,
+      "lng": -3.7111637,
+      "buzz": 74,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek property featuring dining, a rooftop bar & a seasonal outdoor pool, plus c",
+      "summary": "Sleek property featuring dining, a rooftop bar & a seasonal outdoor pool, plus chic quarters.",
+      "websiteUri": "https://www.riu.com/en/hotel/spain/madrid/hotel-riu-plaza-espana?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=ZES",
+      "googleMapsUri": "https://maps.google.com/?cid=6892285573350841980&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 919 19 33 93",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an absolutely fantastic two night stay as a couple, and it exceeded all our expectations.\n\nThe location is perfect, right in the heart of Madri...",
+          "author": "Teo Kapo",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an excellent stay at Riu Plaza España. The location is unbeatable, right in Plaza de España with easy access to public transportation and many o...",
+          "author": "Nicolas Lopes",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel is worth every penny! It's in the heart of Madrid. La Gran Via provides access to all major attractions, restaurants, shopping stores, and ...",
+          "author": "Dory Polanco",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pez Tortilla",
+      "cat": "Spanish",
+      "lat": 40.4242754,
+      "lng": -3.7065235000000003,
+      "buzz": 73,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://peztortilla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4500053299138944749&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really yummy tortillas. The flavour was so good and it was just divine. The place was very busy though (understandably) so we had to stand at the bar ...",
+          "author": "Kayla Mallinson",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Perfect spot for drinks and tapas. We got the classic Spanish tortilla and it was delicious. We tried a few others and all of them were top notch. Usu...",
+          "author": "Janine Negrin",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A lovely small place with good food. The atmosphere was very pleasant, and we especially liked the Spanish omelettes.\n\nHowever, our table was still di...",
+          "author": "Sienna Wanders",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Vinitus Gran Via Restaurant",
+      "cat": "Spanish",
+      "lat": 40.4193514,
+      "lng": -3.697675099999999,
+      "buzz": 72,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.6",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Mediterranean sharing plates & mains are complemented by wine at this cool, indu",
+      "summary": "Mediterranean sharing plates & mains are complemented by wine at this cool, industrial restaurant.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18272757206109390709&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 916 14 44 21",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I’ve had Vinitus in Barcelona before and the taste was as top-notch as I can remember. At this branch, there might be space to be improved such as the...",
+          "author": "M P",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A great place for dinner! It's very comfortable and offers excellent value for money.\nI highly recommend trying the solomillo montadito (sirloin steak...",
+          "author": "isis. pol",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "It was a very unpleasant experience overall. The waiter repeatedly asked whether we had finished our dishes, which made us feel rushed rather than rel...",
+          "author": "Sally",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Arrocería Marina Ventura",
+      "cat": "Korean",
+      "lat": 40.4153679,
+      "lng": -3.6988654,
+      "buzz": 70,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€20~€80",
+      "rating": "4.5",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "A range of paellas, plus Spanish seafood & meat dishes, in a rustic-modern space",
+      "summary": "A range of paellas, plus Spanish seafood & meat dishes, in a rustic-modern space with wooden beams.",
+      "websiteUri": "https://arroceriaventura.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7663295297789762546&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 914 29 38 10",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 11:30 PM",
+        "Tuesday: 1:00 – 11:30 PM",
+        "Wednesday: 1:00 – 11:30 PM",
+        "Thursday: 1:00 – 11:30 PM",
+        "Friday: 1:00 – 11:30 PM",
+        "Saturday: 1:00 – 11:30 PM",
+        "Sunday: 1:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely loved this place. The setting is beautiful, with a wonderful atmosphere. The black ink paella was delicious - flavorful but not overpowerin...",
+          "author": "John de Souza",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "the seafood paella was so so so good! it even had a thin socarrat crust on the edges/bottom. we ordered a 2-person portion but it was definitely enoug...",
+          "author": "Clare",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great interesting food. First time experience with Argentinian cuisine and we were very happy. With we tried the arroz dishes, since they seemed to be...",
+          "author": "Chewie",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 40.4199,
+      "lng": -3.70164,
+      "buzz": 68,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.9",
+      "reviews": "13.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 13.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds-mcdelivery.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=3152283770557296235&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 31 37 11",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Service team is super busy but very nice and helpful.  Simply excellent, thank you 👍. The location is amazingly classy and beautiful.  There is a sec...",
+          "author": "H M",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ve been there only once in the middle of the night, great stop if u need food at 3 am. few people there at this time with security guy making sure i...",
+          "author": "Wojciech Nadolski",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "McDonald’s is honestly one of the best McDonald’s branches I have tried.\n\nThe food was very tasty and well prepared, better than many other branches. ...",
+          "author": "Boss",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "SALA EQUIS",
+      "cat": "Bar",
+      "lat": 40.4119879,
+      "lng": -3.7058726,
+      "buzz": 66,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy bar & art-house movie theater in the remains of an old-world cinema, with",
+      "summary": "Trendy bar & art-house movie theater in the remains of an old-world cinema, with events & concerts.",
+      "websiteUri": "http://www.salaequis.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=17477045954970439440&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:30 PM – 1:00 AM",
+        "Tuesday: 5:30 PM – 1:00 AM",
+        "Wednesday: 5:30 PM – 1:00 AM",
+        "Thursday: 5:30 PM – 1:00 AM",
+        "Friday: 5:30 PM – 2:00 AM",
+        "Saturday: 12:30 PM – 2:00 AM",
+        "Sunday: 12:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Stunning atmosphere and great tunes, but wear comfortable shoes!\n\nIf you are looking for one of the coolest, most unique spots in the city, Sala Equis...",
+          "author": "Balthazar diaz",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very cool bar with a nice vibe. They have the best type of patatas bravas, they're so yummy and we always get them here. I definitely recommend. We al...",
+          "author": "Maya",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I loved the vibe here. It’s more like a cool bar with a movie theatre than a cinema with a bar. I did have a few drinks at the bar and watched a movie...",
+          "author": "Viviane Alcaide",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Casa Lucio",
+      "cat": "Spanish",
+      "lat": 40.4120839,
+      "lng": -3.7096355999999995,
+      "buzz": 66,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€20~€80",
+      "rating": "4.2",
+      "reviews": "10.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 10.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rustic Spanish cuisine, including egg dishes & bull's tail stew, in a quaint spo",
+      "summary": "Rustic Spanish cuisine, including egg dishes & bull's tail stew, in a quaint spot opened in 1974.",
+      "websiteUri": "http://www.casalucio.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=16967322963016588772&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 65 32 52",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Tuesday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Wednesday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Thursday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Friday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Saturday: 1:00 – 4:00 PM, 8:00 – 11:00 PM",
+        "Sunday: 1:00 – 4:00 PM, 8:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "🍅 We rolled up at Casa Lucio with no reservation, which in Madrid is like showing up at a sacred site after last rites — risky, thrilling, unnecessar...",
+          "author": "TOMAS A. FERNANDEZ G.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Proper food and friendly staff. We were lucky to find two seats at the bar without reservations during the lunchtime, very popular and busy restaurant...",
+          "author": "Marvin Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is a highly praised restaurant in Spain, located in Latina in a street that is full of restaurants. We had a shrimps-on-heated -olive-oil-plate, as...",
+          "author": "JC ZHANG",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Florida Park Bar & Restaurant",
+      "cat": "Cafe",
+      "lat": 40.4182294,
+      "lng": -3.6802075,
+      "buzz": 66,
+      "area": "Retiro",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "3.9",
+      "reviews": "11.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 11.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Destination featuring a Mediterranean restaurant, a tapas bar, a terrace & a nig",
+      "summary": "Destination featuring a Mediterranean restaurant, a tapas bar, a terrace & a nightclub.",
+      "websiteUri": "http://www.floridapark.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=12919816064121558820&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 918 27 52 75",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:30 AM",
+        "Tuesday: 12:00 PM – 2:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 6:00 AM",
+        "Saturday: 12:00 PM – 6:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The restaurant is stunning! You have the park view outside and beautiful green garden like decoration inside. Perfect to have a drink and a bite in na...",
+          "author": "Dalia kishek",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The place itself is beautiful. Great location in Retiro and a very nice interior/ exterior. Sadly, the service was not good. The staff were unfriendly...",
+          "author": "Hend Aburamadan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful food and lovely environment. It is not cheap, but the quality you are paying for is worth it. A wonderful Pitstone if you are exploring the ...",
+          "author": "Christopher Standley",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Teatros Luchana",
+      "cat": "Bar",
+      "lat": 40.431871799999996,
+      "lng": -3.6982594,
+      "buzz": 65,
+      "area": "Chamberí",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "A cafe marks the entrance to this 2-story performance space with plays & shows f",
+      "summary": "A cafe marks the entrance to this 2-story performance space with plays & shows for kids & adults.",
+      "websiteUri": "https://teatrosluchana.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=3104084988705923304&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 917 67 78 78",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 7:30 – 11:00 PM",
+        "Thursday: 7:30 – 11:00 PM",
+        "Friday: 7:30 – 11:00 PM",
+        "Saturday: 10:30 AM – 1:30 PM, 4:30 – 11:00 PM",
+        "Sunday: 10:30 AM – 1:30 PM, 4:30 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I found a charming two-floor theatre with a welcoming cafe right at the entrance. Warm staff, comfy seats and a varied program for both kids and adult...",
+          "author": "Jhon Kensington",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "This theater offers an interesting proposition bringing the audience into the stage to experience up close the play -worthy experience. Light & sound ...",
+          "author": "M. H.",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was a good experience for taking our little one to their first theater play. Almost 3-year old and we saw plenty younger. All seemed delighted. Very n...",
+          "author": "Roberto M. Alvarez Bucholska",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Honest Greens Gran Via 7",
+      "cat": "Vegan",
+      "lat": 40.4192969,
+      "lng": -3.6988632000000004,
+      "buzz": 62,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2049219807902205305&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 12:00 AM",
+        "Saturday: 9:30 AM – 12:00 AM",
+        "Sunday: 9:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tasty and healthy alternative to fast foods. We tried it for the first time and liked the idea. The interior was also stunning and the atmosphere was ...",
+          "author": "Dominik Wroblewski",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "First ever been here while on a business trip have never heard of it before. Hit me in the face with intention.\n\nClean produce, strong seasoning, noth...",
+          "author": "Robert Wonneberger",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Comfort food? I’m not sure that’s the right word, but it’s hands down one of the best healthy and clean food spots I’ve been to. Incredible flavours, ...",
+          "author": "Nari Al Thawadi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Azotea Cibeles",
+      "cat": "Spanish",
+      "lat": 40.4189339,
+      "lng": -3.6921521,
+      "buzz": 62,
+      "area": "Retiro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 9.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant spot for upscale, creative Spanish cuisine, plus a roof terrace for city",
+      "summary": "Elegant spot for upscale, creative Spanish cuisine, plus a roof terrace for city views & cocktails.",
+      "websiteUri": "https://azoteacibeles.azoteagrupo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4559607244507682398&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 911 08 35 50",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:30 AM",
+        "Tuesday: 11:00 AM – 1:30 AM",
+        "Wednesday: 11:00 AM – 12:30 AM",
+        "Thursday: 11:00 AM – 12:30 AM",
+        "Friday: 11:00 AM – 1:30 AM",
+        "Saturday: 11:00 AM – 1:30 AM",
+        "Sunday: 11:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a delightful rooftop bar and restaurant in the heart of Madrid! 🌟 With its stunning view overlooking the iconic fountain, it truly offers a magi...",
+          "author": "YAFEA ALYAFEI",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Azotea Cibeles is one of Madrid’s most elegant rooftops. We celebrated a special evening with friends, enjoying champagne and caviar while taking in s...",
+          "author": "Dr Fady Hachem",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A great roof top bar with a great view. Only minus was that the bartender did not speak english when we ordered cocktails we had to wait about 15 min ...",
+          "author": "Marijus Kučinskas",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Generator Madrid",
+      "cat": "Bar",
+      "lat": 40.4208022,
+      "lng": -3.7081026999999995,
+      "buzz": 59,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary rooms & dorms in a trendy hostel with a rooftop terrace & a bar, pl",
+      "summary": "Contemporary rooms & dorms in a trendy hostel with a rooftop terrace & a bar, plus free Wi-Fi.",
+      "websiteUri": "https://staygenerator.com/hostels/madrid?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Madrid",
+      "googleMapsUri": "https://maps.google.com/?cid=13386467961805511270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 910 47 98 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Generator is a lively and cheerful place. It   worth every penny you spend . The staff is also fabulous. Jesús is one of a kind! He  helped me find th...",
+          "author": "Sophia Lin",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went in inexspen and was met warmly by Ricky. Renalyn served us drinks and gave us recommends for where to go the following day. Service was fast and ...",
+          "author": "Alix Paterson",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My stay at this hotel was excellent in every way. I would like to give a very special thanks to Maria, who was extremely kind and professional. Her sm...",
+          "author": "Younes Lakhdari",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bodega de la Ardosa",
+      "cat": "Bar",
+      "lat": 40.4237683,
+      "lng": -3.7017596000000004,
+      "buzz": 59,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.2",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, time-tested tapas bar featuring a selection of sharing plates, drinks & ",
+      "summary": "Casual, time-tested tapas bar featuring a selection of sharing plates, drinks & beer on tap.",
+      "websiteUri": "http://www.laardosa.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=9621959801930236433&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 21 49 79",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 AM",
+        "Tuesday: 9:00 AM – 2:00 AM",
+        "Wednesday: 9:00 AM – 2:00 AM",
+        "Thursday: 9:00 AM – 2:00 AM",
+        "Friday: 9:00 AM – 2:30 AM",
+        "Saturday: 9:00 AM – 2:30 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bodega de la Ardosa is less about going for tapas and more about stepping into Madrid’s heart and letting it feed you. Established in 1892, it still w...",
+          "author": "RayTarantino",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Old Bar, looks fabulous and gives a great old bar vibe.\nService was really bad.\nWhile the bar was kind of empty there were still no places to sit.\nAlc...",
+          "author": "Ekta Saran",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Anchovies were not that great, but the grilled artichokes and the tortillas were extremely good! The staff can’t speak English but please ask for an e...",
+          "author": "Asli Deniz Senol",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alcampo",
+      "cat": "Bakery",
+      "lat": 40.4120436,
+      "lng": -3.6606454999999998,
+      "buzz": 59,
+      "area": "Moratalaz",
+      "price": "€",
+      "rating": "4",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 8.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Food, clothing, electronics and household products in a hypermarket chain with p",
+      "summary": "Food, clothing, electronics and household products in a hypermarket chain with parking.",
+      "websiteUri": "https://www.compraonline.alcampo.es/?utm_campaign=GMB&utm_content=home&utm_medium=organic&utm_source=google&utm_term=sitio_web",
+      "googleMapsUri": "https://maps.google.com/?cid=6563628614741642898&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 68 78 57",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "This is a standard large supermarket that gets the job done, but it’s nothing extraordinary. The store has a wide selection of groceries and household...",
+          "author": "Tracey Johnson",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Well! Now, I understand what \"hypermarket\" means.  Alcampo is an almost overwhelming example of one-stop shopping.  Entire aisles for single product c...",
+          "author": "Jamie O'Donnell",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favourite hyperstore to do my shopping. Its has absolutely everything you could need under one roof: from appliances and furniture, to food and gro...",
+          "author": "Linton Nightingale",
+          "time": "8 years ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Honest Greens Serrano",
+      "cat": "Vegan",
+      "lat": 40.4286477,
+      "lng": -3.6875894000000002,
+      "buzz": 57,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6415336395008529537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 12:00 AM",
+        "Saturday: 9:30 AM – 12:00 AM",
+        "Sunday: 9:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The food was great. Loved the sweet potato fries. My mom loved her caesar salad. The chicken was good and the tuna tataki was also good. We’ve eaten b...",
+          "author": "Elise SL",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing concept. We ate here twice. Fast food but healthy. I loved it, everything was fresh and tasteful. We came here Saturday noon and the place was...",
+          "author": "Michal Hershkovitz",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was my first time having Honest Greens as a tourist and I really enjoyed the meal I had here. There were so many enticing options to choose from an...",
+          "author": "shannen lim",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Álex Cordobés",
+      "cat": "Bakery",
+      "lat": 40.42799110000001,
+      "lng": -3.6836580000000003,
+      "buzz": 56,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://alexcordobes.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=2642459187324273273&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 900 999 159",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As I was searching TikTok, they highly recommended this viral cheesecake spot in Madrid and I decided to try it out. There was a long line outside, bu...",
+          "author": "Dr.Reem K",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was our first time in Madrid, so we were looking forward to trying some great cheesecake. The line was long, but it moved fairly quickly.\n\nWe got...",
+          "author": "Jerry",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited Alex Cordobés in Madrid to try their famous cheesecake, and it did not disappoint! Although it’s more of a dessert shop than a restaurant, a...",
+          "author": "Kiko Visda",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Álex Cordobés | Velázquez",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 40.421735,
+      "lng": -3.708315,
+      "buzz": 55,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.8",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 7.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds-mcdelivery.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=13955793713437341139&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 917 23 62 44",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 AM",
+        "Tuesday: 7:00 AM – 5:00 AM",
+        "Wednesday: 7:00 AM – 5:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: 7:00 AM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I don't know, why an order is getting a number and why they don't use the system to call the people. The guys in the shop close up the orders to get b...",
+          "author": "Alex Z",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fast service, clean place, and exactly what you expect from McDonald’s. Burgers and fries were fresh, and the order came quickly. Good option for a qu...",
+          "author": "Taras Sam",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had to try MacDonald in every country and so we did, nuggets were good, on par with what we are used to - the best ones I had in Europe so far.\n\nThey ...",
+          "author": "YY",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    }
+  ]
+}

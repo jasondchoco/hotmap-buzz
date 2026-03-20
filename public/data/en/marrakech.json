@@ -1,0 +1,1190 @@
+{
+  "id": "marrakech",
+  "name": "Marrakech",
+  "nameKo": "마라케시",
+  "lat": 31.6295,
+  "lng": -7.9811,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:12.000Z",
+  "brief": [
+    "<strong>La Pergola & Le bistro Arabe</strong> is the hottest in Marrakech with Buzz 95. <strong>Safran by Kôya</strong> (Buzz 91) and <strong>Comptoir Darna</strong> (Buzz 89) follow closely.",
+    "Hot zones in Marrakech: 8 Riad Zitoun Lakdim, Rue Jbel Lakhdar, Av. Echouhada. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Marrakech: <strong>Restaurant</strong> (10 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "La Pergola & Le bistro Arabe",
+      "cat": "American",
+      "lat": 31.624477100000004,
+      "lng": -7.9870135,
+      "buzz": 95,
+      "area": "8 Riad Zitoun Lakdim",
+      "price": "MAD",
+      "rating": "4.8",
+      "reviews": "36.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 36.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 36.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.riad-monceau.com/la-pergola/",
+      "googleMapsUri": "https://maps.google.com/?cid=4623439308259192419&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 42 96 46",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nice place in the heart of the medina. A little more pricey than the other restaurants i‘ve been to in the city but well worth it because the foo...",
+          "author": "Mantra More",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shout out Nasser, he handled everything we needed before we even knew we needed it! Best server anyone can ask for. Appreciate the service, attentiven...",
+          "author": "kamryn prevost",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the pleasure of discovering this remarkable jazz bar in Marrakech — a true hidden oasis set atop the terrace of Riad Monceau, overlooking the c...",
+          "author": "Sonnia",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Safran by Kôya",
+      "cat": "Restaurant",
+      "lat": 31.6276032,
+      "lng": -7.994585000000001,
+      "buzz": 91,
+      "area": "Rue Jbel Lakhdar",
+      "price": "MAD",
+      "rating": "4.7",
+      "reviews": "15.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 15.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://safranmarrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16978953807293655422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 10 50 99 02",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 2:00 AM",
+        "Tuesday: 5:00 PM – 2:00 AM",
+        "Wednesday: 5:00 PM – 2:00 AM",
+        "Thursday: 5:00 PM – 2:00 AM",
+        "Friday: 5:00 PM – 2:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I recently visited Safran by Koya and unfortunately, the overall experience did not justify the price point or expectations.\n\nTo begin with, the staff...",
+          "author": "Siddhesh Dahatonde",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very vibrant and eventful restaurant, full of music, dance and happiness.\nVery busy despite the fact that it was in Ramadan.\nFood was great, service...",
+          "author": "Kia Fatemi",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Despite of the long queue and wait to be seated, Nourdine one of the staff made it possible for us to enjoy the experience and make sure out needs are...",
+          "author": "Mary Villanueva",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Comptoir Darna",
+      "cat": "Bar",
+      "lat": 31.623878599999994,
+      "lng": -8.0031521,
+      "buzz": 89,
+      "area": "Av. Echouhada",
+      "price": "MAD",
+      "rating": "4.7",
+      "reviews": "13.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 13.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic, 2-story place with exotic decor & belly dancing shows offering Moroccan & ",
+      "summary": "Chic, 2-story place with exotic decor & belly dancing shows offering Moroccan & global cuisine.",
+      "websiteUri": "http://www.comptoirmarrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9686510566377602634&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 43 77 02",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 PM – 1:00 AM",
+        "Tuesday: 7:00 PM – 1:00 AM",
+        "Wednesday: 7:00 PM – 1:00 AM",
+        "Thursday: 7:00 PM – 1:00 AM",
+        "Friday: 7:00 PM – 1:00 AM",
+        "Saturday: 7:00 PM – 1:00 AM",
+        "Sunday: 7:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a truly wonderful dining experience at Comptoir Darna. From the moment we arrived, the Bahija team made us feel warmly welcomed. Their attentio...",
+          "author": "Carmine Monetta",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "AMAZING ATMOSPHERE! It’s absolutely gorgeous inside and the service was amazing. Ayoub was helpful in helping me pick something for my first time. The...",
+          "author": "dk Harris",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a fantastic time at Comptoir Darna! Siffediene was a lovely server and made our night with his attentive and friendly service!! The food was gr...",
+          "author": "Holly Holloway",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Le Grand Bazar Marrakech",
+      "cat": "Restaurant",
+      "lat": 31.6268964,
+      "lng": -7.986875700000001,
+      "buzz": 84,
+      "area": "Place Jemaa El Fna",
+      "price": "MAD",
+      "rating": "4.7",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 6.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://legrandbazarmarrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1048671783082590775&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 82 54 25 13",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of our favorite restaurants! The service, food, drinks, and atmosphere were absolutely wonderful. We truly enjoyed our time here.\n\nYou really can’...",
+          "author": "Sofia Veizi",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Thé place to be if you want to combine great views outside with a vibrant party inside! We had dinner outside and it was okay. The tagine was simple, ...",
+          "author": "Henk Ritmeester",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This review will be full of praise — be warned 😁\nLe Grand Bazar in Marrakech is simply amazing. We spent three days in the city, and every single day...",
+          "author": "Natalia Grigoryeva",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café des Épices",
+      "cat": "Cafe",
+      "lat": 31.629056,
+      "lng": -7.987336399999999,
+      "buzz": 79,
+      "area": "75 Derb Rahba Lakdima",
+      "price": "MAD",
+      "priceRange": "MAD1~MAD250",
+      "rating": "4.3",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cafedesepices.ma/",
+      "googleMapsUri": "https://maps.google.com/?cid=14740295332473798397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 62 56 41 34",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Service is warm and attentive, and everything arrives with genuine care. The balance between traditional Moroccan hospitality and modern quality is ex...",
+          "author": "Mihail Musat",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "What’s more difficult to have a seat for a large group but we managed it as we came just a few minutes before way more people arrived. The selection o...",
+          "author": "Elisar Khattab",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We found out about this place on TikTok 😅 and at first we thought it might be a tourist trap, but it turned out to be a wonderful experience. The loc...",
+          "author": "Patricia-Loredana Ana",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MAD"
+    },
+    {
+      "name": "KABANA ROOFTOP FOOD & COCKTAILS",
+      "cat": "Restaurant",
+      "lat": 31.6261794,
+      "lng": -7.993098600000001,
+      "buzz": 76,
+      "area": "1 Rue Fatima Zahra",
+      "price": "MAD",
+      "rating": "4.4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Ceviches, poke bowls & Mediterranean classics, plus creative cocktails, in a lea",
+      "summary": "Ceviches, poke bowls & Mediterranean classics, plus creative cocktails, in a leafy rooftop setting.",
+      "websiteUri": "http://www.kabana-marrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8443695336674491283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 64 46 44 50",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 3:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Such an amazing rooftop, our fave in Marrakech (and we visited a lot), it is a bit pricier but the food is great quality, the staff is very attentive ...",
+          "author": "Lenka Vasić",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "From the moment we arrived, Hossni made us feel genuinely welcomed. His service was attentive, warm, and effortlessly professional without ever feelin...",
+          "author": "Dominika Prausová",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "Utterly disappointing.\nThe place is beautiful, with a very original cocktail menu. The spot itself is stunning and the decor is cosy. On paper, everyt...",
+          "author": "Marine Vaxelaire",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Dardar Rooftop Marrakech",
+      "cat": "Bar",
+      "lat": 31.622236700000002,
+      "lng": -7.986396900000001,
+      "buzz": 75,
+      "area": "4 Riad Zitoun Lakdim",
+      "price": "MAD",
+      "rating": "4.4",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.rooftopdardar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9187980080850350659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 23 61 11 21",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 2:00 AM",
+        "Tuesday: 12:00 PM – 2:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the moment we made the online reservation, everything was perfectly organized and smooth. The gentleman who welcomed us at the entrance was extre...",
+          "author": "GHIZLANE BENZI",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "¡Qué diferencia! Solo con ver las fotos de la terraza de Dardar y el colorido de los platos ya se nota que aquí hay vida, hay cocina y hay respeto por...",
+          "author": "Alonso Martin Serrano",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My girlfriend and I had dinner at the rooftop! What a beautiful setting, specially since we had dinner during the sunset. They even had the staff sing...",
+          "author": "Eva Dobilas",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nomad Marrakech",
+      "cat": "Restaurant",
+      "lat": 31.6285931,
+      "lng": -7.9875304,
+      "buzz": 75,
+      "area": "1 Derb Aarjane",
+      "price": "MAD",
+      "rating": "4",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 7.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://nomadmarrakech.com/fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15508501402070158928&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 38 16 09",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Beautiful sunset at Nomad — the atmosphere and rooftop view alone make it worth it.\n\nThe sardine tart was very good and full of flavor. The zucchini f...",
+          "author": "Nikunj Verma",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "We visited Nomad rooftop in Marrakech for dinner & unfortunately there were very limited vegan options, basically only one choice per course and it fe...",
+          "author": "Ellie Myra Macdonald",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lunch here on a breezy February day. The sun was out so seated us on the top terrace which wasn’t warm but some shelter from the wind and great views....",
+          "author": "Michelle ROBERTS",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "L'mida Marrakech",
+      "cat": "Restaurant",
+      "lat": 31.629224299999997,
+      "lng": -7.986433599999999,
+      "buzz": 73,
+      "area": "78 Rahba Lakdima",
+      "price": "MAD",
+      "priceRange": "MAD100~MAD400",
+      "rating": "4.6",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://lmidamarrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1022399431039962219&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 44 36 62",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "L’mida is a great restaurant with amazing food. We came here for dinner after a long day of excursions and it was very relaxing and enjoyable. The sta...",
+          "author": "Emily Schrader",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing dinner with my family yesterday. The ambience was incredible at night at the roof top. The food we ordered were top notch and tasted ...",
+          "author": "Samreen Mariyam",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful restaurant, had two meals here during our time one inside and one on the rooftop. Recommend the rooftop for the views and the atmosphere but...",
+          "author": "Daniel Gray",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Terrasse des épices",
+      "cat": "Bar",
+      "lat": 31.631224599999996,
+      "lng": -7.9888194,
+      "buzz": 73,
+      "area": "Sidi Abdel Aziz، 15 souk cherifia، Marrakech 40000",
+      "price": "MAD",
+      "rating": "4.4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.terrassedesepices.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17880210303231722279&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 37 59 04",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Tuesday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Wednesday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Thursday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Friday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Saturday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM",
+        "Sunday: 12:00 – 5:00 PM, 6:30 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a beautiful place. From the moment we walked in, we were welcomed by Sabir, who genuinely couldn’t have done more for us. Attentive without being...",
+          "author": "Graphic Kitchen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Too Place. The setting is very nice. There was a live band with very good music. The service is very professional. Our waiter was Fakhira and she was ...",
+          "author": "Michel Boulad",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Excellent food and service and a remarkable terrace. The best food I've tried so far in Marrakech and cheaper than plenty of other places. The staff w...",
+          "author": "Stuart Saint",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MAD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Le Jardin Restaurant Marrakech Medina",
+      "cat": "Cafe",
+      "lat": 31.6320938,
+      "lng": -7.9888219,
+      "buzz": 72,
+      "area": "32 Souk Jeld Sidi Abdelaziz",
+      "price": "MAD",
+      "rating": "4.1",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Moroccan restaurant in a 16th-century building with breezy, open-air dining area",
+      "summary": "Moroccan restaurant in a 16th-century building with breezy, open-air dining areas lined with trees.",
+      "websiteUri": "https://lejardinmarrakech.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=537035923266917660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 37 82 95",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I went here on my last day in Marrakesh. We stopped by for lunch before our spa treatment and absolutely loved the tranquility of their patio. The spa...",
+          "author": "Candace",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Le Jardin Restaurant Marrakech Medina is regarded as one of the distinctive dining venues within the historic Medina of Marrakech, offering an atmosph...",
+          "author": "yassine hadda",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Beautiful little peace oasis in the middle of the hustle and bustle. Great spot to reset and enjoy some lovely food and the ambiance. The photos tell ...",
+          "author": "Merili Padilla",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bacha Coffee",
+      "cat": "Cafe",
+      "lat": 31.6310693,
+      "lng": -7.9924865,
+      "buzz": 63,
+      "area": "Rte Sidi Abdelaziz",
+      "price": "MAD",
+      "rating": "4.2",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://bachacoffee.com/en",
+      "googleMapsUri": "https://maps.google.com/?cid=1902625136715513468&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 38 12 93",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 4:00 PM",
+        "Wednesday: 10:00 AM – 4:00 PM",
+        "Thursday: 10:00 AM – 4:00 PM",
+        "Friday: 10:00 AM – 4:00 PM",
+        "Saturday: 10:00 AM – 4:00 PM",
+        "Sunday: 10:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A great breakfast at Dar el Bacha. Really friendly service, delicious coffee and tremendously delicious food.\n\nHaving attempted to visit on previous o...",
+          "author": "Cameron Sys",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The café is worth a visit and long wait. Make sure youre in line before 9:30 to be seated in the morning. We arrived at 9:15, waited in line till 10:0...",
+          "author": "Ellen Schepens",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is a wonderful, atmospheric place with a rich history. It features a beautiful garden inside, a vast selection of coffee beans, and is generally ...",
+          "author": "Land Owl (LandO)",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Argana",
+      "cat": "Cafe",
+      "lat": 31.626541699999994,
+      "lng": -7.988898600000001,
+      "buzz": 63,
+      "area": "Znikat Rahba",
+      "price": "MAD",
+      "rating": "3.7",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3568808154886855394&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 28 26 54 79",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I popped in for a coffee and watched the world pass me by as I soaked up the atmosphere of the square in front of me with all its sites sounds and sme...",
+          "author": "jon-paul bradshaw",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I went to this restaurant on the first night I stayed in Marrakech because it has a calm and peaceful atmosphere, which allowed us to relax without be...",
+          "author": "Edgar Vasconcelos",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "It is located in a perfect spot right in the heart of Jemaa el-Fna square in Marrakech. The location is its biggest advantage, offering a great view o...",
+          "author": "Hani Hazza",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Fenn Hotel, Restaurant and Rooftop Bar",
+      "cat": "Bar",
+      "lat": 31.626952499999998,
+      "lng": -7.9931709,
+      "buzz": 60,
+      "area": "2",
+      "price": "MAD",
+      "rating": "4.2",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Ornate rooms in a luxe riad featuring a spa, 2 courtyard pools & a roof terrace ",
+      "summary": "Ornate rooms in a luxe riad featuring a spa, 2 courtyard pools & a roof terrace with a plunge pool.",
+      "websiteUri": "https://el-fenn.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5516023557524302676&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 44 12 10",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "We came for a drink at the rooftop bar. Overpriced (9eur for a juice cocktail) et view on not much. The cushions and seating were not super clean, we ...",
+          "author": "L D",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "What can I say 🤷🏻‍♂️😌 This was one of my top hotel stays of all time. The place itself is an absolute work of art that's quite hard to express in w...",
+          "author": "Anton",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Be aware: the welcome you receive here may depend on how you look.\n\nI went to El Fenn with my husband to show him what a traditional riad looks like b...",
+          "author": "Mounia Sellami",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Les Jardins Du Lotus",
+      "cat": "Restaurant",
+      "lat": 31.633073999999997,
+      "lng": -7.991278800000001,
+      "buzz": 59,
+      "area": "9 Derb Sidi Ali Ben Hamdouch",
+      "price": "MAD",
+      "rating": "4.1",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/lesjardinsdulotus/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=9534112139951081128&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 38 73 18",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 2:00 AM",
+        "Tuesday: 12:00 PM – 2:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Had the harissa prawns, if you are a fish lover these our the BEST prawns I have ever tasted. The bread with olives is also served as an entree with n...",
+          "author": "Rebecca Daly",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful culinary escape at TikTok favorite Le Jardin du Lotus in Marrakech\n\nHidden within the Medina, Le Jardin Secret du Lotus offers a beautiful...",
+          "author": "Emese Agoston",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "What a vibe, this place is beautiful and a spectacle on its own. From the help to the service everything is top notch.\n\nThe cocktails are delicious an...",
+          "author": "Mahak Kala",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Chez Lamine Hadj Mustapha Jemaa El Fna",
+      "cat": "Restaurant",
+      "lat": 31.627094600000003,
+      "lng": -7.987591599999999,
+      "buzz": 59,
+      "area": "Derb Semmarine",
+      "price": "MAD",
+      "priceRange": "MAD50~MAD350",
+      "rating": "3.8",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/restaurantchezlamine?igsh=OGI5dGc5OXNrbzZy",
+      "googleMapsUri": "https://maps.google.com/?cid=7673498411543962286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 6 62 02 20 80",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Tasty Moroccan food, and the famous lamb/mechoui is really good when it’s available. Just note: on Fridays they don’t do the lamb, so you’ll need to c...",
+          "author": "Kawtar Laariche",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were super confused at the ordering format, but it all worked out and the food was awesome!\n\n1 - Get a numbered ticket in front of the chopping sta...",
+          "author": "Christian",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lamb...nice a bit bland, but you can dip the lamb at the powder given. The powder taste salty and have spices...\n\nThe place a bit crowded and you must...",
+          "author": "MinNir",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nobu Hotel Marrakech, an SLH Hotel",
+      "cat": "Restaurant",
+      "lat": 31.622343500000003,
+      "lng": -8.0007004,
+      "buzz": 58,
+      "area": "Rue du Temple",
+      "price": "MAD",
+      "rating": "4.3",
+      "reviews": "941",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 941 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooms & suites in a luxe hotel with a posh spa, plus a restaurant & a night",
+      "summary": "Chic rooms & suites in a luxe hotel with a posh spa, plus a restaurant & a nightclub.",
+      "websiteUri": "https://marrakech.nobuhotels.com/?utm_source=google&utm_medium=local&utm_campaign=nobu-hotel-marrakech",
+      "googleMapsUri": "https://maps.google.com/?cid=1177033793504765719&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 42 42 42",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\n\nMy stay at Nobu Hotel was absolutely exceptional — a truly luxurious experience from start to finish! The moment I arrived, the service was war...",
+          "author": "Valentin Hanganu",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The rooms are amazing and the cleaning staff are very thorough. The breakfast is great definitely get that included. If you're into fine dining then g...",
+          "author": "Seyi Agboola",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came from Japan.\n\nNobu Hotel met all of our expectations. The interior design and our room were both very clean and beautifully maintained.\n\nOn our...",
+          "author": "s k",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 31.6331343,
+      "lng": -8.008944099999999,
+      "buzz": 50,
+      "area": "Av. Mohammed V",
+      "price": "MAD",
+      "priceRange": "MAD50~MAD100",
+      "rating": "3.4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.ma/nos-restaurants/r%C3%A9seau-maroc/marrakech-gueliz",
+      "googleMapsUri": "https://maps.google.com/?cid=1788635653627732998&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 6:00 AM",
+        "Thursday: 10:00 AM – 6:00 AM",
+        "Friday: 10:00 AM – 6:00 AM",
+        "Saturday: 11:00 AM – 4:30 AM",
+        "Sunday: 10:00 AM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Pure chaos. Instead of using the actual receipt/order numbers system, the numbers are bumped from the screen immediately when they show up before they...",
+          "author": "Matt",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I waited for my order for an hour. Then I spoke to the manager. I told three different staff members that my order included a decaf cappuccino (among ...",
+          "author": "vitriolvm",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious! Note for my international friends; if you’re looking for Sweet n Sour sauce for your nugs, it’s called ‘Chinese Sauce’ 😂",
+          "author": "Ant Wirjoprawiro",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Islane",
+      "cat": "Restaurant",
+      "lat": 31.625331299999996,
+      "lng": -7.9932956,
+      "buzz": 46,
+      "area": "279 Av. Mohammed V",
+      "price": "MAD",
+      "rating": "3.6",
+      "reviews": "862",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 862 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed hotel offering vibrant rooms, plus a Mediterranean restaurant, a cafe & ",
+      "summary": "Relaxed hotel offering vibrant rooms, plus a Mediterranean restaurant, a cafe & a day spa.",
+      "websiteUri": "https://islanehotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17591825102815419062&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+212 5 24 44 00 81",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A rather enchanting rooftop escape in the heart of Marrakech.\nPerched above the lively Medina, the terrace of Hotel Islane offers a truly captivating ...",
+          "author": "Adalbertus von Malapane",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recommend this place...based on a timing of Sunday 12pm, and eating here not staying here.\n\nThe Outlook is great and the terrace clean and tidy. The...",
+          "author": "Old School Caretaker",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place, amazing food. I got the spaghetti arrabica.\nThank you to Dunya and Kawtar, very kind ladies and welcoming.\nWill definitely come back!",
+          "author": "Aqif Hussain",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MAD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café de France",
+      "cat": "Cafe",
+      "lat": 31.626357199999998,
+      "lng": -7.9873801,
+      "buzz": 43,
+      "area": "72 Rue des Banques",
+      "price": "MAD",
+      "priceRange": "MAD1~MAD50",
+      "rating": "2.7",
+      "reviews": "902",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 2.7 · 902 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5542952021676696752&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Worst service in town. First we saw a menu that looked gopd, went up to the rooftop terrace, only to hear that they have a different menu up there. We...",
+          "author": "Ellen Schepens",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s impossible to miss sitting like a grand old observer over Jemaa el Fna, watching the madness unfold below. Snake charmers, orange juice sellers, ...",
+          "author": "Duncan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Food: Had to get the omelette fromage (cheese) off the bill because I cant believe they would serve it with large dust particles on the food and hair....",
+          "author": "ArnieTheBeta",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MAD",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,1306 @@
+{
+  "id": "lisbon",
+  "name": "Lisbon",
+  "nameKo": "리스본",
+  "lat": 38.7223,
+  "lng": -9.1393,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:53.916Z",
+  "brief": [
+    "<strong>Manteigaria</strong> is the hottest in Lisbon with Buzz 88. <strong>Uma Marisqueira</strong> (Buzz 87) and <strong>Hygge Kaffe</strong> (Buzz 86) follow closely.",
+    "Hot zones in Lisbon: Rua do Loreto 2, R. dos Sapateiros 177, R. Tomás Ribeiro 95B. <strong>6</strong> places with Buzz 80+.",
+    "Top category in Lisbon: <strong>Bar</strong> (5 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Manteigaria",
+      "cat": "Bakery",
+      "lat": 38.7108394,
+      "lng": -9.1440551,
+      "buzz": 88,
+      "area": "Rua do Loreto 2",
+      "price": "€",
+      "priceRange": "€1~€5",
+      "rating": "4.8",
+      "reviews": "10.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 10.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 10.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy specialist spotlighting tarts filled with egg custard & topped with cinnamo",
+      "summary": "Cozy specialist spotlighting tarts filled with egg custard & topped with cinnamon, plus coffee.",
+      "websiteUri": "https://manteigaria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16766755549636354399&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 347 1492",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We stopped at Manteigaria after dinner on the recommendation of a friendly waiter at a restaurant we really liked. It was definitely worth the walk up...",
+          "author": "Dennis Jones",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely loved the Pastel de nata at Manteigaria in Lisbon! The crust is perfectly crispy and flaky, while the custard is rich, creamy, and melts ...",
+          "author": "Damian Holeksa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "What else could I say about the pastéis de nata ? Only that you have to eat them in Lisbon\nI step in to this Manteigaria after having lunch looking fo...",
+          "author": "Maria Infante",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Uma Marisqueira",
+      "cat": "Korean",
+      "lat": 38.7120295,
+      "lng": -9.1386951,
+      "buzz": 87,
+      "area": "R. dos Sapateiros 177",
+      "price": "€",
+      "priceRange": "€15~€40",
+      "rating": "4.6",
+      "reviews": "20.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 20.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 20.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://marisqueirauma.eatbu.com/?lang=en",
+      "googleMapsUri": "https://maps.google.com/?cid=1570386326821491736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 962 379 399",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "we did not make a reservation but managed to get a table (had an early dinner around 6.30pm) it was a 30 min wait for our pot of seafood rice but it w...",
+          "author": "Charissa Gurvinder",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a charming and cozy little restaurant. You definitely need to come early — otherwise, there’s usually a line.\n\nWe ordered the bread as an appetiz...",
+          "author": "JUNE SMITH",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely loved it! Highly recommend pairing it with the little Gallo chili oil on the side. They’re generous with the seafood, the rice is perfect...",
+          "author": "Jing Liu",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Hygge Kaffe",
+      "cat": "Brunch",
+      "lat": 38.731541299999996,
+      "lng": -9.149072499999999,
+      "buzz": 86,
+      "area": "R. Tomás Ribeiro 95B",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.8",
+      "reviews": "10.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 10.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 10.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee & light meals are served at this casual, bohemian eatery that also offers",
+      "summary": "Coffee & light meals are served at this casual, bohemian eatery that also offers specialty cakes.",
+      "websiteUri": "https://hyggekaffe.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=3782930500993252073&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 931 329 691",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 7:00 PM",
+        "Tuesday: 8:00 AM – 7:00 PM",
+        "Wednesday: 8:00 AM – 7:00 PM",
+        "Thursday: 8:00 AM – 7:00 PM",
+        "Friday: 8:00 AM – 7:00 PM",
+        "Saturday: 8:00 AM – 7:00 PM",
+        "Sunday: 8:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was an excellent choice for our late breakfast/brunch. A small and narrow place, the small tables are fairly close together in this very popular ...",
+          "author": "Brian Spain",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nice vibe, but the experience was lacking!\n\nThe atmosphere here is generally quite nice, but the seating is a bit of a gamble. Some spots in the build...",
+          "author": "Max Flieger",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Immediately upon entering the cafe we were greeted and seated by an attentive staff. The service here is of high quality. We ordered just two latte so...",
+          "author": "Dominik Wroblewski",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Time Out Market",
+      "cat": "Bar",
+      "lat": 38.7070608,
+      "lng": -9.1456691,
+      "buzz": 85,
+      "area": "Av. 24 de Julho",
+      "price": "€",
+      "priceRange": "€10~€35",
+      "rating": "4.4",
+      "reviews": "72.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 72.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 72.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timeout.pt/time-out-market-lisboa/pt",
+      "googleMapsUri": "https://maps.google.com/?cid=1409592934746217618&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 060 7403",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Time Out Market Lisboa is definitely worth a visit. It gets very busy in the evening, and finding a seat can take a bit of patience.\n\nThe variety of f...",
+          "author": "Yo Lo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Time Out Market is a fantastic place to experience the diversity and energy of Lisbon’s food culture all in one space. The concept works brilliantly, ...",
+          "author": "Reece Oakes",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is not just a food market. It’s a controlled chaos of flavors.\nYou can find everything here: seafood, traditional Portuguese dishes, desserts, wi...",
+          "author": "dimitris poulis",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe",
+      "cat": "American",
+      "lat": 38.716656799999996,
+      "lng": -9.1417668,
+      "buzz": 83,
+      "area": "Av. da Liberdade 2",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "22.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 22.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American cl",
+      "summary": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+      "websiteUri": "https://cafe.hardrock.com/lisbon/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=17972330968302346541&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 324 5280",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 AM",
+        "Tuesday: 11:30 AM – 2:00 AM",
+        "Wednesday: 11:30 AM – 2:00 AM",
+        "Thursday: 11:30 AM – 2:00 AM",
+        "Friday: 11:30 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The atmosphere was incredible, great music, friendly staff, and an authentic rock vibe all around. The food was delicious, especially the burgers and ...",
+          "author": "Thomas Schauli",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best pub in Lisbon. It is famous by the name of the worldwide brand. It is located in the center of the town. You can sit inside and enjoy ...",
+          "author": "peter kaiser",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "It was a shame… I’ve had such good experiences in HRCs around the world. This one was really downer. The service did try hard but failed. It took ages...",
+          "author": "Aki Lehto",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Hard Rock Cafe | Lisboa",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant - Cervejaria Ramiro",
+      "cat": "Seafood",
+      "lat": 38.720257,
+      "lng": -9.1357429,
+      "buzz": 81,
+      "area": "Av. Alm. Reis 1 H",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "19.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 19.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed, informal 3-floor seafood and beer drinking eatery established in the 19",
+      "summary": "Relaxed, informal 3-floor seafood and beer drinking eatery established in the 1950s.",
+      "websiteUri": "http://www.cervejariaramiro.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2131959473918823519&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 969 839 472",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great seafood restaurant with very high-quality and fresh ingredients. I highly recommend the pink shrimp, black tiger prawns, and the local specialty...",
+          "author": "Yucong Chen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant truly lived up to its reputation. I was grateful for how professionally they prepared such fresh seafood. It was impressive that they ...",
+          "author": "perle75nyc",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here for dinner and we were met with excellent service and a generous plate of garlic bread. Ordered the clams in garlic, Al Ajillo Especial (mus...",
+          "author": "Charissa Gurvinder",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Fábrica da Nata - Pastéis de Nata",
+      "cat": "Cafe",
+      "lat": 38.7157911,
+      "lng": -9.1411032,
+      "buzz": 79,
+      "area": "Praça dos Restauradores 62 -68",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 8.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://fabricadanata.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=10972987016392226298&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 132 5435",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The pastéis de nata were absolutely delicious. They were perfectly crispy on the outside and wonderfully creamy on the inside. At €1.50 for the classi...",
+          "author": "Mathe Zorro",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Quite busy in the morning, which speaks for its popularity. Despite the crowd, the service was friendly and well organized. You can place your order e...",
+          "author": "Yo Lo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "First breakfast in Lisbon at this place .The pastéis were delicious and crispy, though a little too sweet for our taste. The washroom access code is p...",
+          "author": "Alex Kiki",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Manteigaria - Cream Pastry Factory",
+      "cat": "Bakery",
+      "lat": 38.7115206,
+      "lng": -9.1381154,
+      "buzz": 73,
+      "area": "Baixa",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://manteigaria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10077499167635720458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 347 0631",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "i’ve only tried the pastel de nata here and a smaller local bakery and i have to say i preferred the one i got here!! the custard was creamy but firm,...",
+          "author": "selena",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pastel de nata is Portugal’s national dessert, and Manteigaria is often said to make the best ones—after visiting, I can confidently say that the hype...",
+          "author": "Salome Hint",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best pastel de nata I’ve ever tried maybe even the best so far! I’ve tried many before, but none were worth recommending until this one. Mr...",
+          "author": "Sultan AlJunaidel",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "A Brasileira",
+      "cat": "Cafe",
+      "lat": 38.7107003,
+      "lng": -9.142031700000002,
+      "buzz": 73,
+      "area": "R. Garrett 120 122",
+      "price": "€",
+      "priceRange": "€5~€30",
+      "rating": "4.2",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 9.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.abrasileira.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=17622184140982228307&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 346 9541",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "The restaurant is in a nice location, close to everything. I think the higher prices may be because it is near Hermès. For example, a box of 6 pieces ...",
+          "author": "MCD",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an incredible time here and tried three different traditional desserts: the Pavlova Morango (strawberry), the Pão de Ló de Chocolate, and anoth...",
+          "author": "Güray Vatan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "While it is a touristy place and touristy prices, it brings locals and anyone for a great historic and beautiful atmosphere. The food and drinks were ...",
+          "author": "Gabrielle Musacchio",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "As Bifanas do Afonso",
+      "cat": "Bar",
+      "lat": 38.7115249,
+      "lng": -9.135691999999999,
+      "buzz": 72,
+      "area": "R. da Madalena 146",
+      "price": "€",
+      "priceRange": "€1~€5",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tripadvisor.pt/Restaurant_Review-g189158-d12125778-Reviews-As_bifanas_do_Afonso-Lisbon_Lisbon_District_Central_Portugal.html",
+      "googleMapsUri": "https://maps.google.com/?cid=15345654787627030876&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:30 PM",
+        "Tuesday: 8:00 AM – 6:30 PM",
+        "Wednesday: 8:00 AM – 6:30 PM",
+        "Thursday: 8:00 AM – 6:30 PM",
+        "Friday: 8:00 AM – 6:30 PM",
+        "Saturday: 9:00 AM – 1:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Honestly, worth every bit of the hype and more. Great pork sandwiches, and the price is even better. The meat is perfectly tender, has just a bit of t...",
+          "author": "Ros B",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Worth the queue but be aware you may be waiting 30-40 minutes.\n\nEnjoyed the classic bifana option, white wine flavour comes through nicely and the rol...",
+          "author": "Elba Mannes-Abbott",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The bifana is super tasty, maybe even better without the cheese.\nThe service was super quick; however, the fact that they only accept cash can be disa...",
+          "author": "Noemi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Solar dos Presuntos",
+      "cat": "Restaurant",
+      "lat": 38.7178208,
+      "lng": -9.141697899999999,
+      "buzz": 71,
+      "area": "R. das Portas de Santo Antão 150",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end Portuguese cuisine, rich with fish & seafood but with meat too, in a fa",
+      "summary": "High-end Portuguese cuisine, rich with fish & seafood but with meat too, in a family-style setting.",
+      "websiteUri": "http://www.solardospresuntos.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6887572243664963168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 342 4253",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Tuesday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Wednesday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Thursday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Friday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Saturday: 12:00 – 3:30 PM, 6:30 – 11:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The service was excellent from start to finish: the staff were very friendly, attentive and always available.\n\nAt the end of the meal, a flower was of...",
+          "author": "DeeDee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most amazing restaurants I visited… as anything in Portugal, it’s not decor but substance of food and service… any dish you order , it will...",
+          "author": "Boris Twersky",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely food and perfect place for special occasions. Service was great and prompt despite being packed. Dishes were also generous, so bring an appetit...",
+          "author": "Christopher Chew",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Casa do Alentejo",
+      "cat": "Restaurant",
+      "lat": 38.7158971,
+      "lng": -9.140089399999999,
+      "buzz": 69,
+      "area": "R. das Portas de Santo Antão 58",
+      "price": "€",
+      "priceRange": "€10~€40",
+      "rating": "4.2",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Perennial restaurant with ornate Moroccan & European influences, serving local c",
+      "summary": "Perennial restaurant with ornate Moroccan & European influences, serving local cuisine & wine.",
+      "websiteUri": "https://casadoalentejo.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=14547073434668153683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 340 5140",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Tuesday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Wednesday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Thursday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Friday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Saturday: 12:00 – 4:00 PM, 7:00 – 11:00 PM",
+        "Sunday: 12:00 – 4:00 PM, 7:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A truely beautiful old house which is like a museum.  Every inch of the interior is deliberately curated.\n\nWe didn't go to the bar or restaurant. Rath...",
+          "author": "Charlotte Yuk Yung LI",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tasty authentic Portuguese food, great hospitality with English speaking hosts. A beautiful surprise opens up when you go through the door to the \"cas...",
+          "author": "Jenny Aucamp",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A hidden gem that we stumbled into from the high street, buried deep in the building up a few sets of stairs is the restaurant with incredible decor. ...",
+          "author": "Steven Batchelor-Manning",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Rossio",
+      "cat": "American",
+      "lat": 38.714329299999996,
+      "lng": -9.1389523,
+      "buzz": 66,
+      "area": "Praça Dom Pedro IV 81 83",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "3.7",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 9.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.pt/restaurantes/rossio?utm_campaign=7&utm_medium=organic&utm_source=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=9478195189457446534&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 321 1277",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 7:00 AM",
+        "Tuesday: 8:00 AM – 7:00 AM",
+        "Wednesday: 8:00 AM – 7:00 AM",
+        "Thursday: 8:00 AM – 7:00 AM",
+        "Friday: 8:00 AM – 7:00 AM",
+        "Saturday: 8:00 AM – 7:00 AM",
+        "Sunday: 8:00 AM – 7:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Incredible to wait more than 2 hours for my delivery without any update. To receive in the last 5min that the currier is arriving and see that guy in ...",
+          "author": "Kendall Ramírez",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "ATTENTION: FOOD POSINIONING! I ate meat burger and chicken box together yesterday night. After eating I felt very disturbing, in the morning, I felt e...",
+          "author": "Vasif Abdullayev",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We were in Lisbon for 5 days in November while waiting g for our cruise. We found this McDonalds just off the side of Rossio Square.  We were looking ...",
+          "author": "THE EXPLORER",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Bonjardim",
+      "cat": "Restaurant",
+      "lat": 38.71592400000001,
+      "lng": -9.1406113,
+      "buzz": 64,
+      "area": "Tv. de Santo Antão 11",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.1",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 6.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple decor & roadside seating at a restaurant known for spit-roasted chicken w",
+      "summary": "Simple decor & roadside seating at a restaurant known for spit-roasted chicken with piri-piri sauce.",
+      "websiteUri": "https://www.tripadvisor.pt/Restaurant_Review-g189158-d1045670-Reviews-Bonjardim-Lisbon_Lisbon_District_Central_Portugal.html",
+      "googleMapsUri": "https://maps.google.com/?cid=17036967864113087774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 342 4389",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "You definitely come here to enjoy the chicken. Was a bit worried about the overhype but was glad it met expectations. Chicken was delicious and moist ...",
+          "author": "Caryl Tan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Their roasted chicken is one of the best things I have in Portugal!\nCame to Europe several times I always considered there’s nothing good enough about...",
+          "author": "黃鴨子",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "went here twice in the same week, completely different experiences.\n\nwhen i went on a wednesday, around 6:30 pm, i was seated immediately when i walke...",
+          "author": "toby",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": 38.7354768,
+      "lng": -9.144860699999999,
+      "buzz": 64,
+      "area": "Av. República 10F",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 7.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=16493416994339817087&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 315 3126",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 7:00 AM",
+        "Tuesday: 8:00 AM – 7:00 AM",
+        "Wednesday: 8:00 AM – 7:00 AM",
+        "Thursday: 8:00 AM – 7:00 AM",
+        "Friday: 8:00 AM – 7:00 AM",
+        "Saturday: 8:00 AM – 7:00 AM",
+        "Sunday: 8:00 AM – 7:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This is the worst McDonald’s I have ever experienced.\nI visited with my gf late at night - around 2am - we were in transit and waited for our plane.\n\n...",
+          "author": "Em",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A centrally located McDonald’s that’s convenient, quick, and usually efficient. The ordering kiosks make the process easy, and most staff speak Englis...",
+          "author": "Nicolas",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great team very helpful\nClean",
+          "author": "patrick walsh",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Corinthia Lisbon",
+      "cat": "Bar",
+      "lat": 38.7388319,
+      "lng": -9.1664022,
+      "buzz": 62,
+      "area": "Av. Columbano Bordalo Pinheiro 105",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished hotel offering a heated indoor pool, a spa & a restaurant, plus a seaso",
+      "summary": "Polished hotel offering a heated indoor pool, a spa & a restaurant, plus a seasonal terrace.",
+      "websiteUri": "https://www.corinthia.com/lisbon/?utm_source=gmb&utm_medium=seo&utm_campaign=lisbonlisting",
+      "googleMapsUri": "https://maps.google.com/?cid=8441797425033745106&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 723 6300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I love this hotel. It's fairly big. The rooms are very nice. I had a sweet Setup is good with a nice bathtub. They have a large swimming pool which is...",
+          "author": "Mike Supholla",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed at Corinthia Lisbon, and it was simply exceptional — truly an unforgettable experience. Everything about this hotel was flawless: the pool, ...",
+          "author": "B Krks",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing accommodations...beds were super comfortable,  and they thought of everything.  The complimentary breakfast was incredible. Fresh delicious an...",
+          "author": "Lisa Reinhart",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Javá",
+      "cat": "Restaurant",
+      "lat": 38.7076621,
+      "lng": -9.1468819,
+      "buzz": 61,
+      "area": "Praça Dom Luís I 30",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy rooftop bar & restaurant with panoramic city views, offering global dishe",
+      "summary": "Trendy rooftop bar & restaurant with panoramic city views, offering global dishes & cocktails.",
+      "websiteUri": "http://reservation.umai.io/en/widget/Java",
+      "googleMapsUri": "https://maps.google.com/?cid=16490426474132133053&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 935 945 545",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very pleasant experience! Octopus was the best I’ve ever tried! Thanks for such a good evening, and especially thanks for the waiter Arthur, the wine ...",
+          "author": "Valeria Metelska",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a beautiful meal at Javá while in Lisboa. Arthur and the entire staff were beyond kind, accommodating, and professional. If you’re looking for a g...",
+          "author": "Charles Papagiannopoulos",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was one of my favorite spots in Lisbon. The food was phenomenal, and the staff was very nice and very accommodating. We had a special request for...",
+          "author": "Rabia Altaf",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seventh Brunch Lisboa",
+      "cat": "Brunch",
+      "lat": 38.7172282,
+      "lng": -9.145125,
+      "buzz": 61,
+      "area": "R. da Conceição da Glória 49",
+      "price": "€",
+      "priceRange": "€10~€35",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.seventhbrunch.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2473489590210720515&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 910 503 442",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 4:00 PM",
+        "Wednesday: 8:00 AM – 4:00 PM",
+        "Thursday: 8:00 AM – 4:00 PM",
+        "Friday: 8:00 AM – 4:00 PM",
+        "Saturday: 8:00 AM – 5:00 PM",
+        "Sunday: 8:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I had such a great experience at this brunch spot. The food was absolutely delicious — every dish was fresh, flavorful, and beautifully presented. The...",
+          "author": "Shaifa Hirji",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The vibe was definitely there. The music had me singing every lyric and the aesthetic was super cute. It’s a great looking spot, very Instagram worthy...",
+          "author": "Lissette Gama",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food here was so good! Everything we ordered was fresh, flavorful, and came in big, satisfying portions. The place itself has such a cool vibe and...",
+          "author": "Neta P",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Park Rooftop",
+      "cat": "Bar",
+      "lat": 38.7111904,
+      "lng": -9.147734,
+      "buzz": 54,
+      "area": "Calçada do Combro 58",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/parklisboaofficial/",
+      "googleMapsUri": "https://maps.google.com/?cid=8635606603508500092&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 591 4011",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 2:00 AM",
+        "Tuesday: 4:00 PM – 2:00 AM",
+        "Wednesday: 4:00 PM – 2:00 AM",
+        "Thursday: 4:00 PM – 2:00 AM",
+        "Friday: 2:00 PM – 2:00 AM",
+        "Saturday: 2:00 PM – 2:00 AM",
+        "Sunday: 12:00 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Unbeatable view of the sunset. Recommend coming 20-30mins before sunset for better seats. While going up the parking lot you can take pictures before ...",
+          "author": "Ankush Raju",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "really cool views of the city of lisbon. this rooftop bar has cocktails options and a variety of food and small bites. the staff were super friendly a...",
+          "author": "Michael Tayo",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Unique and different bar. Came with my Bf for a lovely chill evening drink. Beautiful view and great vibes. Alex the server was brilliant - super frie...",
+          "author": "Josephine Gilmartin",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "K Urban Beach Club",
+      "cat": "Bar",
+      "lat": 38.7038144,
+      "lng": -9.1554334,
+      "buzz": 52,
+      "area": "Cais da Viscondessa",
+      "price": "€",
+      "rating": "3.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.2 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://urbanbeach.pt/",
+      "googleMapsUri": "https://maps.google.com/?cid=7489446420679223563&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 961 312 719",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 PM – 5:00 AM",
+        "Wednesday: 11:00 PM – 5:00 AM",
+        "Thursday: 11:00 PM – 6:00 AM",
+        "Friday: 11:00 PM – 6:00 AM",
+        "Saturday: 11:00 PM – 6:00 AM",
+        "Sunday: 11:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "BEWARE IF YOU ARE OVER 25! This is basically a school disco vibe. Without the school. I haven’t heard One Direction or Gadjo since 2012 and clearly th...",
+          "author": "Kheira Bey",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Fantastic music !!! Entry is €10 which is okay i guess. Only a bit weird that the security doesn’t check IDs… some people looked a bit young. Staff at...",
+          "author": "Karolien",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "Terrible against turists. The security wasn’t disrespectful but they denied entry just cuz we didn’t had tickets. Im sure even if we had tickets they ...",
+          "author": "Omid A",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café da Garagem",
+      "cat": "Cafe",
+      "lat": 38.7148373,
+      "lng": -9.1328792,
+      "buzz": 51,
+      "area": "Costa do Castelo 75",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.2",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee & cakes at a relaxed cafe/bar with views of city rooftops through ceiling",
+      "summary": "Coffee & cakes at a relaxed cafe/bar with views of city rooftops through ceiling-high windows.",
+      "websiteUri": "https://teatrodagaragem.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11333848607729169037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+351 21 885 4190",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 10:30 AM – 8:00 PM",
+        "Thursday: 10:30 AM – 8:00 PM",
+        "Friday: 10:30 AM – 8:00 PM",
+        "Saturday: 10:30 AM – 8:00 PM",
+        "Sunday: 10:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We stopped by Café da Garagem primarily for the views, which are often mentioned in other reviews. While the views are decent, they are not anything s...",
+          "author": "William Zheng",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "We decided to try this café after seeing it frequently on Instagram. As it is quite popular, we had to wait about 15 minutes for a table; however, the...",
+          "author": "Kája Horská",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I was excited for this place because of the view told by many. Definately the view is fantastic, even the walk up to the place was great. I did hear l...",
+          "author": "Jihye P",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

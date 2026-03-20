@@ -1,0 +1,2680 @@
+{
+  "id": "beijing",
+  "name": "Beijing",
+  "nameKo": "베이징",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:37.072Z",
+  "brief": [
+    "<strong>Siji Minfu</strong> is the hottest in Beijing with Buzz 78. <strong>Liu's Family And Restaurant</strong> (Buzz 78) and <strong>Xinjiang Flavor Yidecun Stretched Noodle Restaurant</strong> (Buzz 78) follow closely.",
+    "Top category in Beijing: <strong>Chinese</strong> (27 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Siji Minfu",
+      "cat": "Chinese",
+      "lat": 39.918247199999996,
+      "lng": 116.40888209999999,
+      "buzz": 78,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "672",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 672 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12172508579251551914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6513 5141",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I tried the Peking duck at Siji Minfu Roast Duck, and it absolutely lived up to the hype.\n\nThe duck skin was perfectly crispy and golden, while the me...",
+          "author": "Mary Jane Bacsafra",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here mainly for the Peking Duck and it did not disappoint at all. We ordered the duck along with a few other dishes and wine—everything was ab...",
+          "author": "Ladyz Buatong",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is definitely the place to go for Peking duck in Beijing. We visited on a Saturday evening, and it was absolute chaos—in the best way. The restau...",
+          "author": "Li Nh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Liu's Family And Restaurant",
+      "cat": "Chinese",
+      "lat": 39.926220699999995,
+      "lng": 116.41005109999998,
+      "buzz": 78,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "131",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 131 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=789700123196767747&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6400 5912",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The most authentic Peking duck restaurant! Located in a Dutong and this tells already how authentic this restaurant is. Good atmosphere and extremely ...",
+          "author": "Zo L",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Authentic Chinese family run restaurant with huge crowd patronizing to eat due to food quality though the restaurant is small in a narrow lane shall g...",
+          "author": "Vijay Nambiar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried 7 best dishes from the restaurant. Very nice and special. Owner Mr Liu is the 8th generation rasing and roasting ducks. Good Beijing food. Anton...",
+          "author": "Alan Ng",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xinjiang Flavor Yidecun Stretched Noodle Restaurant",
+      "cat": "Chinese",
+      "lat": 39.914207,
+      "lng": 116.408908,
+      "buzz": 78,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "78",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 78 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9360819825591817560&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff were friendly, welcoming, and patient even though I don’t speak much Mandarin. The restaurant was clean, comfortable, and had a warm atmosph...",
+          "author": "Space Cop",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "As you enter, there isn’t any confirmation on Halal. Until i opened the door and give Salam. The reply and atmosphere inside was it! Not kidding its t...",
+          "author": "Shazzy Wawan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was simply amazing. It was a lot and really tasty. Besides that the staff helped us with a smile and was very friendly. Would recommend 100%",
+          "author": "Angela van Delft",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Beijing Da Dong",
+      "cat": "Chinese",
+      "lat": 39.915462,
+      "lng": 116.42124899999999,
+      "buzz": 74,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "393",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 393 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.dadongdadong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3816686996785249652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 8522 1234",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best meals I had in Beijing. The roast duck is iconic for a reason. It’s crisp and well-balanced. Don’t stop there though. The other dishes...",
+          "author": "Sang Ly",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best peking duck experience I've tasted. The duck skin was crispy it literally melts in your mouth. The duck slice was juicy paired with th...",
+          "author": "Nelson Gan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "In Mandarin, there’s a saying “you get what you paid for”. And I must express that the price tag on the Alaskan King Crab was worth every cent. A 4.5k...",
+          "author": "Dennis Wong",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Little Yunnan",
+      "cat": "Chinese",
+      "lat": 39.9269155,
+      "lng": 116.40679300000001,
+      "buzz": 74,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "122",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 122 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.thebeijinger.com/directory/little-yunnan",
+      "googleMapsUri": "https://maps.google.com/?cid=1126369210876989132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6401 9498",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The restaurant is in a new location: No. 25, Dafosi East Street, Dongcheng District 2nd floor, Zhao Jun Sheng Market, Beijing 100010. We only found it...",
+          "author": "Ana Carla Cardozo",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "first time eating yunnan food! if you’ve never had yunnan style crispy fried green beans and red beans, this is a sign for you to! it was so delicious...",
+          "author": "Natalie Ong",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Some of the best food I had in Beijing, it was so delicious. NOTE: the Google maps location is wrong so make sure to look up on another map software t...",
+          "author": "Melissa Eisner",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Siji Mingfu Roasted Duck Restaurant",
+      "cat": "Chinese",
+      "lat": 39.9146,
+      "lng": 116.40285000000002,
+      "buzz": 74,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "141",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 141 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15145813146569934787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6526 7369",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "When thinking about visiting any of the restaurant from this chain, come 1 hour before, take your waiting number, enjoy Beijing and come back, when is...",
+          "author": "Romana Dubenová",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautifully crisp skin with good flavour. The atmosphere and waiter service are great, making the whole experience memorable.\n\nHowever, the queue is h...",
+          "author": "Kevin Goh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Siji Minfu  located on Top 漢光百货 on Xidan. Take number to wait for 15 mins.\nFriendly services and Delicious Duck. Very well executed. The cold ...",
+          "author": "Kathy Cheng",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pangmei Noodle Restaurant",
+      "cat": "Chinese",
+      "lat": 39.939364,
+      "lng": 116.41637899999999,
+      "buzz": 72,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "54",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 54 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7393743769885426453&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good Food. Had tsingtao and Angus beef steak with veg noodles. Ofcourse like china you can smoke inside.",
+          "author": "Varun Sapra",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the mixed beef noodles, customised to less spicy and no mala. The meats and noodles were perfect. The flavour was smokey and savoury. So good. ...",
+          "author": "Mihwa Lee",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We waited for about 5 minutes to get in. Scanned the menu through WeChat and ordered through there too. Food was delicious and you can pick level of s...",
+          "author": "Sara",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Li Qun Roast Duck Restaurant",
+      "cat": "Chinese",
+      "lat": 39.898295999999995,
+      "lng": 116.40639000000002,
+      "buzz": 71,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "429",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 429 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.thebeijinger.com/directory/liqun-roast-duck-restaurant",
+      "googleMapsUri": "https://maps.google.com/?cid=9114651088517268943&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6705 5578",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I visited Liquan Roast Duck alone and immediately ran into an unusual restriction: solo diners are limited to a fixed set menu, with no opportunity to...",
+          "author": "Raffaele Rega",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Located at the entrance of one of the hutongs, its one of the peking duck establishments with more reviews. Located in sorta a traditional house + cou...",
+          "author": "SM A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Old Peking roast duck shop in Beijing. Nothing to say, but It’s so delicious and must try! Advice to Book the table in advance and don’t expect a fanc...",
+          "author": "Good Human",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Beijing Dawanju Restaurant",
+      "cat": "Chinese",
+      "lat": 39.91544,
+      "lng": 116.40599799999998,
+      "buzz": 71,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "52",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 52 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12073848540103996912&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6525 0986",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a fantastic restaurant. We ordered 3 dishes. The Peking duck. It was moist and melted in your mouth. The skin was a beautiful crispy. Deep fried ...",
+          "author": "Dave",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant has changed its name but is still running. It was recommended by a Chinese friend, and I’m glad I tried it. The place is simple but we...",
+          "author": "J VMS",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Tasty food but terrible service.\n\nThe waitress laughed at me when I asked if they had coffee and said sth to her coworkers, so they laughed together.\n...",
+          "author": "Forever16teen",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alley Cafe",
+      "cat": "Cafe",
+      "lat": 39.925405,
+      "lng": 116.399709,
+      "buzz": 71,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "74",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 74 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14080272427704085923&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely amazing and lovely place! Perfect and super helpful stuff (many thanks to the young lady in service who helped me with taxi, wish I could h...",
+          "author": "Karolína Sulanová",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super atmospheric place with friendly personal and absolutely great interior! By the way, they have familiar tasty meal for european people!",
+          "author": "Артем Малко",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cool cafe/restaurant with a super cozy and funky vibe. This place is like a pop-culture explosion, full of movie memorabilia, toys, posters and other ...",
+          "author": "Satchel Cowles",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Siji Minfu",
+      "cat": "Chinese",
+      "lat": 39.897062,
+      "lng": 116.39716999999999,
+      "buzz": 71,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "67",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 67 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=322135316455104945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6301 4493",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Food was really good. Just that with baby stroller not so accessible. Other than Duck its a must try. The beef was really good too!",
+          "author": "Chee Mun Chan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommend coming during off-peak hours — you can get a seat right away without queuing. If you come during meal times, be prepared for a long w...",
+          "author": "VKXK",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Peking Duck is nice but everything else is okay to poor. So, just eat Peking Duck and nothing else is the recommendation.",
+          "author": "E K",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Quanjude Roast Duck Restaurant",
+      "cat": "Chinese",
+      "lat": 39.912234999999995,
+      "lng": 116.41192400000001,
+      "buzz": 70,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "570",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 570 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7028048863931730824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6525 3310",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really good restaurant to visit in Beijing! For me, this Peking duck is much better than others! The way the duck meat and fat melt in your mouth… omg...",
+          "author": "David Nugroho",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Amongst all the roast duck shops that i have eaten at, this would probably be the most average one. The roast duck starts off strong as I feel that th...",
+          "author": "SL Wong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A lot of ppl queue up and great services from the waitress and they give the kids some activities with prizes. The food was taste good 😍 The place is...",
+          "author": "MeiMei Lee",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Siji Mingfu Roasted Duck Restaurant Dashanlan Branch",
+      "cat": "Chinese",
+      "lat": 39.89577,
+      "lng": 116.39653999999999,
+      "buzz": 70,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "42",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 42 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10564570071688906513&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6301 5912",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited Four Seasons Minfu Roast Duck 四季民福烤鸭（前门大栅栏店） on our first night in Beijing, but the staff informed us that the wait would be 2–3 hours. Kno...",
+          "author": "Crumpled Nomad",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant serves tasty Peking duck with soft, juicy meat & crispy skin. After slicing the duck, the leftover meat & bones are cooked into a warm ...",
+          "author": "Wei Meng Lim",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went around 11:00 and was seated straight away. Duck was delicious and other dishes were good too. We came back twice after that.",
+          "author": "Denna Lee",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bianyifang Roast Duck",
+      "cat": "Chinese",
+      "lat": 39.896477999999995,
+      "lng": 116.400911,
+      "buzz": 70,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "76",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 76 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15372519294332854286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6713 2536",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 9:30 PM",
+        "Tuesday: 10:30 AM – 9:30 PM",
+        "Wednesday: 10:30 AM – 9:30 PM",
+        "Thursday: 10:30 AM – 9:30 PM",
+        "Friday: 10:30 AM – 9:30 PM",
+        "Saturday: 10:30 AM – 9:30 PM",
+        "Sunday: 10:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The waitstaff were very attentive. The Peking duck skin was kept warm over steam the whole time, so it never turned tough – the duck meat was juicy an...",
+          "author": "Doris Ho",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What an amazing place to enjoy Peking Duck, conveniently close to Tiananmen Square! The restaurant is located on the B1 underground level of a hotel, ...",
+          "author": "Felipe Augé",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A historic legend using the traditional \"closed-oven\" roasting method. This results in skin that is exceptionally crispy without being overly oily, an...",
+          "author": "Arief Ramon",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TRB Hutong",
+      "cat": "French",
+      "lat": 39.925275,
+      "lng": 116.40353899999998,
+      "buzz": 69,
+      "area": "China",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "40",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 40 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.trbhutong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11956184027520581049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 8400 2232",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Tuesday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Wednesday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Thursday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Friday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Incredible restaurant located in a beautiful part of Beijing. The service was impeccable, especially from the head server, and the atmosphere was both...",
+          "author": "A K",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Indulging here was a highlight of my Beijing visit. The experience was simply awesome - from the exquisite dishes to the attentive service. Every cour...",
+          "author": "CP",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We both\nBoth had a great time at TRB Hutong. If you are a fan of fine-dining and Michelin Star precision, then you will not be disappointed.\n\nMarks gi...",
+          "author": "Dion Spikes",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xianlaoman",
+      "cat": "Chinese",
+      "lat": 39.930309,
+      "lng": 116.41747899999999,
+      "buzz": 69,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "53",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 53 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://timesofindia.indiatimes.com/travel/beijing/xian-lao-man/ps56115223.cms",
+      "googleMapsUri": "https://maps.google.com/?cid=9135856145526151648&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 8402 5779",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A true delight especially after eating too much traditional roasted duck, hot pot, and BBQ. We ate here two times and ordered delivery one time during...",
+          "author": "Daniel Yeung",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "10/10\nOne of the best Xiaolongbaos I had so far. Soup is very rich. Also pan fried dumplings are very good.\nVery friendly!",
+          "author": "Frank Joseph",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lots of vegan options & the staff can explain what dishes can be made vegan. They dont speak English so if you dont speak Mandarin then you'll need a ...",
+          "author": "Lilly",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "海底捞火锅王府井店",
+      "cat": "Chinese",
+      "lat": 39.916149999999995,
+      "lng": 116.41196199999999,
+      "buzz": 69,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "129",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 129 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9346260853803576834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 5762 0153",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dining at Haidilao Hotpot (海底捞火锅) is almost a must-do when visiting China, and we chose the Wangfujing Yintai in88 branch for dinner. As expected, the...",
+          "author": "Crumpled Nomad",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The servers were great. The atmosphere is nice. Not really the fault of the restaurant but maybe hot pot is not for me. Happy to have tried it. But a ...",
+          "author": "Dave",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommended.\nService was wonderful, food was great and cleanly environmental.",
+          "author": "J R",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holiland",
+      "cat": "Bakery",
+      "lat": 39.924043,
+      "lng": 116.417313,
+      "buzz": 68,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.7",
+      "reviews": "24",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 24 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.holiland.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5789104697403537882&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6522 3343",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "1 star to this bakery is super brand mall. The two cashier charged us 2 high price products to fool us. That two girls think we're traveler and charge...",
+          "author": "Chloe N",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Got the pistachio lemon cake and it was so good. Not sweet at all.  CNY32.00.",
+          "author": "Joey Ong",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best green tea roll .... ever 😜",
+          "author": "Paul Ma",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "cat": "Restaurant",
+      "lat": 39.9122626,
+      "lng": 116.40920179999999,
+      "buzz": 68,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "44",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 44 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cn.thecheesecakefactory.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5631434326012306543&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6525 1238",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love The Cheesecake Factory back home in the USA, but the Beijing location at WF Central is second to none—hospitality here exceeded our expectation...",
+          "author": "Peter McCann",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Delightful Dining Experience at The Cheesecake Factory, Beijing\nI recently had the pleasure of dining at The Cheesecake Factory in Beijing, and I mu...",
+          "author": "Maria Soukkar",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best original cheesecake in the world! Loved it from when I had it in Chicago decades ago and it’s still amazing 🤩\nHad 2 meals here and it was great ...",
+          "author": "Raphael Too",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "The Cheesecake Factory 芝乐坊餐厅",
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "QUANJUDE",
+      "cat": "Restaurant",
+      "lat": 39.914206,
+      "lng": 116.41043099999999,
+      "buzz": 68,
+      "area": "Wangfujing",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "77",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 77 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15848842988920768613&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Went here around 2PM just right on time before their afternoon break. Wasn't too crowded but still the service is a bit slow.\n\nFood was just okay, the...",
+          "author": "Carrot gyuu",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "​I had very high expectations for this restaurant initially, as it is a long-established venue. However, upon tasting the food, I found it to be rathe...",
+          "author": "T.S.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "1 duck, 3 of us... does that seem like a fair fight!?\nYou'd be surprised... the duck won! :)))\nPeking ducks are kung-fu trained :) you can't beat them...",
+          "author": "Dan Vintila",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Xinjiang Crescent Moon Uighur Muslim Restaurant",
+      "cat": "Chinese",
+      "lat": 39.929972,
+      "lng": 116.42329,
+      "buzz": 68,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "141",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 141 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://timesofindia.indiatimes.com/travel/beijing/crescent-moon-muslim-restaurant/ps44858449.cms",
+      "googleMapsUri": "https://maps.google.com/?cid=11244775406424904911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6400 5281",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I tried the rice with beef, the noodles with veggies and beef, and the beef kebab  everything was delicious! The flavors were rich and authentic, and ...",
+          "author": "Sinem Eisslr",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "We went here because it was recommended for their lamb skewers. There's zero ambience - there was no one there, it's like a lit mosque inside and thei...",
+          "author": "Xanyar Kamangar",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I don't understand how happened exactly, to see such a big difference between the reviews and realty, I join the recent reviews and I should have paid...",
+          "author": "Karim Klein",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY"
+    },
+    {
+      "name": "QUANJUDE",
+      "cat": "Chinese",
+      "lat": 39.896535,
+      "lng": 116.39824999999999,
+      "buzz": 68,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "251",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 251 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10669529238367438950&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6511 2418",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "So call Michelin restaurants, but disappointed. I went few Peking duck restaurants in Beijing. This one I personally think totally not worth it. Maybe...",
+          "author": "catherine Voo",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Recommended restaurant for Peking ducks. They sliced the duck in the middle of restaurant, served it in flower design. Duck itself very crispy and mea...",
+          "author": "William Lu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "The roast duck taste are ok but probably too oily for me\nThe atmosphere is abit crowded and long waiting list\nThe price are at the high side",
+          "author": "Jinchoon",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Northwest Muslim Restaurant",
+      "cat": "Restaurant",
+      "lat": 39.885211999999996,
+      "lng": 116.42406299999999,
+      "buzz": 67,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "27",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 27 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2964214700418363352&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "In our journey to find halal food in Beijing, we stumbled upon this restaurant—and what a great discovery it was. The food here feels truly authentic ...",
+          "author": "Muzhafar Ahzan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a chance to have a dinner here with my family and the food was authentic & tasty. Service was incredible the girl on counter help me in translat...",
+          "author": "Yousaf Khan",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had our lunch here after exploring Temple of Heaven as it’s the nearest halal joint. Might need to wait briefly for table during peak hours but not...",
+          "author": "H. Z.",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Manmanxiang Xinjiang Flavor Lanzhou Noodles Home Cooking",
+      "cat": "Restaurant",
+      "lat": 39.927427,
+      "lng": 116.410911,
+      "buzz": 66,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "13",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 13 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10986699743207978426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Perfect pecking duck. Its carved in front of you and is juicy and sweet. Must try for pecking duck in particular. Noodles were good as well.",
+          "author": "Varun Sapra",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Bought delicious takeaways from this halal restaurant and we received a warm welcome the moment we entered the establishment. The lady who served us m...",
+          "author": "NUR DIANA ABD KADIR",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Halal restaurant, with variety of meals.  Serving is fast, and the menu is very informative. Get free drink warm water.  Very well.",
+          "author": "Andi Yosh",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Manjie Dumplings Ping'an Ave Dian",
+      "cat": "Chinese",
+      "lat": 39.93345,
+      "lng": 116.42764,
+      "buzz": 64,
+      "area": "Dongsi Subdistrict",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "12",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 12 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15507746282926788159&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6401 1167",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The most delicious food I ever had in Beijing!!! They hand make their dumplings and everything we ordered was freshly prepared. SO full of flavor!! I ...",
+          "author": "Friendly Notary",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Baos are excellent ! We tested 4 plates for two people, it was a lot but manageable. Definetly recommends",
+          "author": "Benjamin Amsellem",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good and tasty. Clean place",
+          "author": "Joanna Christian (Joan)",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Susu Longfu Temple Branch",
+      "cat": "Restaurant",
+      "lat": 39.927617,
+      "lng": 116.41383099999999,
+      "buzz": 64,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "12",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 12 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17758492839854524703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 186 0116 1811",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very good Vietnamese cuisine in a modern setting. We ordered spring rolls, fried beef ho fan, “train head” pho (they even served with Chinese doughnut...",
+          "author": "Daniel Yeung",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent food, one of the tastiest meals I’ve ever had, and I had three different dishes. Service was also excellent. The place is super clean.",
+          "author": "Bogdan Tsupryk",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is an unsolicited review. I have lived in Beijing for over a decade, and currently live near Susu. I’ve eaten here 4 times now and have tried nea...",
+          "author": "Lauren",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Susu (Longfu Temple Branch)",
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee",
+      "cat": "Cafe",
+      "lat": 39.9143202,
+      "lng": 116.41179959999998,
+      "buzz": 64,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "38",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 38 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "googleMapsUri": "https://maps.google.com/?cid=5894853502255873730&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6525 5710",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As always a great place to have your regular coffee away from home",
+          "author": "Brett Beetge",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Are you a foreigner and want something that’s open at this hour and takes most Credit Cards. It’s thronged by everyone this Starbucks. Normally not a ...",
+          "author": "Taniameter",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Your usual Starbucks. Has the regular comfortable but not too comfortable seating. Is usually busy so hard to get one of these seats from time to time...",
+          "author": "Hillary Murphy",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wangfujing Snack Street",
+      "cat": "Chinese",
+      "lat": 39.911235999999995,
+      "lng": 116.411129,
+      "buzz": 64,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.4",
+      "reviews": "230",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 230 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling marketplace known for unusual snack foods like scorpions & grasshopper ",
+      "summary": "Bustling marketplace known for unusual snack foods like scorpions & grasshopper kebabs.",
+      "googleMapsUri": "https://maps.google.com/?cid=6022017292572469792&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Seems street is undergoing renovation or a face lift, but virtually nothing there at time of visit (June 2025), except some sit-down restaurants. Cert...",
+          "author": "J",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great place to see and taste lots of local street food. It's a night market and is usually very crowded. Most stalls let you take photos even if you'r...",
+          "author": "Parvathi Menon",
+          "time": "8 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sharing a review only because guides do not mentioned that this market is PERMANENTLY CLOSED, Beijing has done a major cleanup during covid and you wo...",
+          "author": "Jasmin",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY"
+    },
+    {
+      "name": "Zengshengkui Snack Bar",
+      "cat": "Restaurant",
+      "lat": 39.9276427,
+      "lng": 116.41091650000001,
+      "buzz": 63,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "11",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 11 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10294784765469722412&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 10:00 PM",
+        "Tuesday: 9:30 AM – 10:00 PM",
+        "Wednesday: 9:30 AM – 10:00 PM",
+        "Thursday: 9:30 AM – 10:00 PM",
+        "Friday: 9:30 AM – 10:00 PM",
+        "Saturday: 9:30 AM – 10:00 PM",
+        "Sunday: 9:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I ordered 糖油饼and 牛肉肉饼。younger kid and I love sweet so we prefer the sweet and crispy coated 糖油饼 while the hubby and elder boy prefer savoury 牛肉肉饼。it's...",
+          "author": "jessica lin",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is a very popular famous breakfast stop with long queues of chinese tourists. It offers excellent value and authentic dishes. It's worth a visit ...",
+          "author": "Vince Vinnyp",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's delicious and cheap! And the portions are huge! \nIt's crowded, but the turnover is fast. The staff seem busy, but they're kind. The quickest way ...",
+          "author": "コミ",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jianghu",
+      "cat": "Bar",
+      "lat": 39.935747,
+      "lng": 116.407584,
+      "buzz": 63,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "59",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 59 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://site.douban.com/jianghujiubar/",
+      "googleMapsUri": "https://maps.google.com/?cid=7985811781226072085&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fantastic live music venue, you can see they are super dedicated to getting the sound right, with some great gear.  Service is good, staff friendly an...",
+          "author": "Gr8Food Club",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome bar with live music and super welcoming and friendly staff.\nThey had a folk music session the evening I was there. Thoroughly enjoyed myself a...",
+          "author": "Neel Mitra",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Epic live music bar! It’s down a hutong so a little hard to find but it’s at the exact location on Google Maps. We went on a Thursday night and they p...",
+          "author": "Julie Qiu",
+          "time": "4 months ago"
+        }
+      ],
+      "delivery": false,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shan He Wan Duo",
+      "cat": "Chinese",
+      "lat": 39.9126,
+      "lng": 116.40867999999998,
+      "buzz": 62,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 4 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16785335039215978658&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6888 8798",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Vege Wonder 山河万朵 is a 1 Michelin star restaurant ⭐️ and one of the most high–end vegetarian restaurants in Beijing.\n\nDon’t think that vegetarian dishe...",
+          "author": "Doan Thai Hoa Tran",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Another super high end 999 set menu vegetarian restaurant in Beijing. You must be ultra rich to be vegetarian in Beijing.",
+          "author": "WynTon Lollipop drum :: 棒棒糖小鼓手",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a real surprise. The quality of the restaurant is excellent.",
+          "author": "Evan Wang",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "故宫博物院餐饮服务部",
+      "cat": "Restaurant",
+      "lat": 39.915603,
+      "lng": 116.39700200000001,
+      "buzz": 62,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13096063306491628266&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "5",
+          "author": "叶瑄",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Heyan Meat Pie",
+      "cat": "Chinese",
+      "lat": 39.916,
+      "lng": 116.40637000000001,
+      "buzz": 62,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "15",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 15 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11929963394897496754&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:30 PM",
+        "Tuesday: 10:00 AM – 9:30 PM",
+        "Wednesday: 10:00 AM – 9:30 PM",
+        "Thursday: 10:00 AM – 9:30 PM",
+        "Friday: 10:00 AM – 9:30 PM",
+        "Saturday: 10:00 AM – 9:30 PM",
+        "Sunday: 10:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Perfect restaurant after out from Forbidden City walk. It is just a straight from donghuamen exit. It is quite a big inside. Didn't order the pie sinc...",
+          "author": "William Lu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant that I went to was ar the Donghuamen Branch. The beef pancake was amazingly filled with succulent beef and gravy. The stir fry intestin...",
+          "author": "Zach Wong",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tasty and filling meat pie. Had some problem with the scan payment but staff was able to resolve it.",
+          "author": "Rachel Choo",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 39.91072,
+      "lng": 116.41169000000001,
+      "buzz": 62,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.6",
+      "reviews": "91",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 91 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "http://www.mcdonalds.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=13743521589575014587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6512 0499",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Disgusting. Salad was brown, not fresh at all. The meat thing or idk what was that was terrible also. Avoid this place... more than half of my food la...",
+          "author": "Yoruよる",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Pretty cool spot and the options on the menu was very unique! The only downside there were a lot of homeless / displace individuals....sleeping there,...",
+          "author": "Nikkinosbest",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "My first experance of McDonalds outside of the states. This was incredible. It was like a high class restaurant with a cafe attached and so many optio...",
+          "author": "Justin Thurman",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dawanju Restaurant Dongsi Shop",
+      "cat": "Chinese",
+      "lat": 39.9285341,
+      "lng": 116.41713329999999,
+      "buzz": 61,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "29",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 29 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15703524435261869675&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6402 2800",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 9:30 PM",
+        "Tuesday: 10:30 AM – 9:30 PM",
+        "Wednesday: 10:30 AM – 9:30 PM",
+        "Thursday: 10:30 AM – 9:30 PM",
+        "Friday: 10:30 AM – 9:30 PM",
+        "Saturday: 10:30 AM – 9:30 PM",
+        "Sunday: 10:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had the peking duck, grilled beef, scallion pancakes, and a variety of vegetable dishes, all of which were amazing. The dishes came out quickly (al...",
+          "author": "Astrid Nordlund Taylor",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mixed Chinese and tourist place. Great food with local ambience. Food and service were amazing. We had full set of Peking duck, it costs 168cny, it wa...",
+          "author": "Sonja Ivanovic",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Peking Duck in town, highly recommended",
+          "author": "jose fowler",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fuchunju",
+      "cat": "Chinese",
+      "lat": 39.92385,
+      "lng": 116.41008,
+      "buzz": 60,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "11",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 11 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17904057464384762297&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 5280 6418",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Situated inside the serene and elegant Pu Xuan Hotel is Fu Chun Ju Restaurant established in 2019 has obtained honors of One star Michelin awards for ...",
+          "author": "Clara Poh",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Superb Chinese Dishes! The signature drunken Shrimp dish is stunning (provided that you can resist strong Chinese wine taste!) Dim Sum is gorgeous and...",
+          "author": "Savet Savetsomphob",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Good cooking nothing standout except for the soup. Service was attentive. Comfortable ambience, lighting a bit overly orangey.",
+          "author": "VL Kong",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 39.924721,
+      "lng": 116.41783900000001,
+      "buzz": 60,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "30",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 30 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "http://www.mcdonalds.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=7154103592643191652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6401 8838",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 11:00 PM",
+        "Tuesday: 6:30 AM – 11:00 PM",
+        "Wednesday: 6:30 AM – 11:00 PM",
+        "Thursday: 6:30 AM – 11:00 PM",
+        "Friday: 6:30 AM – 11:00 PM",
+        "Saturday: 6:30 AM – 11:00 PM",
+        "Sunday: 6:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Yes I ate here while in Beijing. Sue me.  Sometimes you just need a sausage McMuffin between eating scorpions and dumplings.  Also, they got cheap ice...",
+          "author": "Bruno Schwizer",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Conveniently located next to dongsi station, providing fast food comfort for those who have craving for it.\n\nThe breakfast and lunch/dinner menu are q...",
+          "author": "Neo Wei Siang",
+          "time": "8 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "clean and cheap.\nIt have porridge and Chinese oil stick.\n24 hour service.",
+          "author": "Bernard Watterson",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 39.914645,
+      "lng": 116.411524,
+      "buzz": 59,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.6",
+      "reviews": "66",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 66 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=4738367019372506048&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6528 0665",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 11:00 PM",
+        "Tuesday: 5:00 AM – 11:00 PM",
+        "Wednesday: 5:00 AM – 11:00 PM",
+        "Thursday: 5:00 AM – 11:00 PM",
+        "Friday: 5:00 AM – 11:00 PM",
+        "Saturday: 5:00 AM – 11:00 PM",
+        "Sunday: 5:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "McDonald is not popular in China. Had breakfast - expected taste and standard. Don’t expect much service in fast food or in China.",
+          "author": "Melvin Ang",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Product no good! I very disappoint. Buy this, expect high quality, but get bad. Look nice in picture, but real life... no match! Material feel cheap, ...",
+          "author": "Justin Lumino",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "It is amazing how they captured the Western experience here. My French fries were as cold as they are in Los Angeles !",
+          "author": "Jeff Ragan",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 39.918925,
+      "lng": 116.41488400000001,
+      "buzz": 58,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "47",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 47 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "http://www.mcdonalds.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=4243740814758937365&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6559 5466",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 11:00 PM",
+        "Tuesday: 5:00 AM – 11:00 PM",
+        "Wednesday: 5:00 AM – 11:00 PM",
+        "Thursday: 5:00 AM – 11:00 PM",
+        "Friday: 5:00 AM – 11:00 PM",
+        "Saturday: 5:00 AM – 11:00 PM",
+        "Sunday: 5:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Kids were craving this ao we patronised. Tried the angus beef burger - very dry. The macha mc flurry was interesting. Fries, well, were fries. Prices ...",
+          "author": "Thong Kurus",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nearest fast food to my hotel. Ate my breakfast here but the food in general is not as nice as what I had in KFC. Maybe their lunch menu is better? Pr...",
+          "author": "Adrick Loh",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you're an expat or traveller like me, this might be an easy choice for food. By easy, I mean something familiar. The staff spoke decent English or ...",
+          "author": "Albert",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Namoc Coffee",
+      "cat": "Cafe",
+      "lat": 39.92519000000001,
+      "lng": 116.40996999999999,
+      "buzz": 56,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "6",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11754550460477110188&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6401 4987",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "„Namoc Coffe“ is located on the territory of National Art Museum of China. Interior is beautiful and atmosphere is very friendly. Here you can buy cof...",
+          "author": "Igor Vavilin",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice place to stop after museum visit.\nVery good bamboo cake!",
+          "author": "Grzegorz P.",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice place, good coffee and tasty croissants",
+          "author": "Sholpan Makhmudova",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Beijing Fangshan Restaurant",
+      "cat": "Chinese",
+      "lat": 39.922908,
+      "lng": 116.390041,
+      "buzz": 56,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "23",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 23 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12010882714466109258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6401 1889",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "There’s a Chinese café called 仿膳茶社 beside this restaurant. They provide very high quality traditional Chinese desserts and tea. The decoration is so b...",
+          "author": "Mia Xing",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Maybe I could provide something credible about this restaurant f I would be ablecto find it. The Google Maps address is wrong, so I was not able to fi...",
+          "author": "Claudius Wahl",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely loved this place, the food was so creatively presented. And the story behind the restaurant makes it all more fascinating",
+          "author": "Haley Friary - Schenk",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "星巴克",
+      "cat": "Cafe",
+      "lat": 39.913777599999996,
+      "lng": 116.41066090000001,
+      "buzz": 55,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "13",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 13 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=2871060626206890405&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6512 7818",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It was quiet, had power outlets, and was a nice Starbucks.",
+          "author": "Socio Tourism",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "A latte is essentially a milk coffee; it's made by adding hot milk (about 80% hot) to an espresso base and then topping it with a spoonful of milk foa...",
+          "author": "xiuxiu jiang",
+          "time": "10 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "It gets very crowded on holidays.",
+          "author": "スタバカ（SUTABAKA）",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wanli Chinese Restaurant",
+      "cat": "Restaurant",
+      "lat": 39.921203,
+      "lng": 116.41008300000001,
+      "buzz": 55,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "12",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2130365817794424434&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I thought the food was ok. Nothing outstanding. I ordered the prawns, mushroom plate with vegetables and steamed rice. The prawns still had the heads ...",
+          "author": "Cari Williamson",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Really enjoyed my dinner here with my friends :)\nThey have great quality of duck and fish.\nBut you won’t get a feeling of very welcomed because they j...",
+          "author": "akakxq",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good",
+          "author": "조용범",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hutong Restaurant",
+      "cat": "Chinese",
+      "lat": 39.928802,
+      "lng": 116.418697,
+      "buzz": 54,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "5",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8932128612406988549&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a great dining experience! There were 4 of us for lunch (with one being local). We wanted Peking duck and the local person told us that this was ...",
+          "author": "Steve Ingalsbe",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Is either no longer at this location or was never at this precise location, this led us to a barbershop and a tiny convenience store. If a few doors a...",
+          "author": "Rory Ross",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "This little restaurant has truly exceptional food! The roast duck has crispy skin and fragrant meat! The service is superb! The waiters are incredibly...",
+          "author": "Alan Tang",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Duofu Dumplings",
+      "cat": "Chinese",
+      "lat": 39.9228719,
+      "lng": 116.41152009999999,
+      "buzz": 54,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "22",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 22 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18158091106650457961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 10 6523 9165",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great food, cheap prices, authentic Chinese dumplings.\nDuofu Dumplings is a little hard to find. It is the first door that you come to when you walk d...",
+          "author": "Erin Stewart",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great homemade dumplings... don't need to know Chinese; the owner has a book with the translations. As soon as I ordered I heard her go in the back an...",
+          "author": "Joel Kern",
+          "time": "8 years ago"
+        },
+        {
+          "rating": 1,
+          "text": "I think the restaurant is closed. I walked the whole street but I didn't see a single restaurant.",
+          "author": "Peter Tan",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Northwest Muslim Restaurant",
+      "cat": "Chinese",
+      "lat": 39.928241,
+      "lng": 116.417537,
+      "buzz": 53,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "13",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 13 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15098724194550386453&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This is not the muslim restaurant. I went in and asked if the food was halal. They said it is not. The muslim restaurant is next to it (see the pictur...",
+          "author": "Mahri Latif",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "restaurant already closed. new one not halal",
+          "author": "Zed Zulkafli",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Order the grilled bread on skewers (no idea of the name) ... incredibly delicious!  One of the best things I’ve eaten!!",
+          "author": "Lucy Clyde",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC",
+      "cat": "Restaurant",
+      "lat": 39.9137834,
+      "lng": 116.41095569999997,
+      "buzz": 52,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "11",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 11 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant chain known for its buckets of fried chicken, plus combo meals & side",
+      "summary": "Restaurant chain known for its buckets of fried chicken, plus combo meals & sides.",
+      "googleMapsUri": "https://maps.google.com/?cid=2982635004254857537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It’s been a year since I ate the wagyu burger. Still taste the best and delicious 8.7. Service here is amazing and quick. Overall I will come again wi...",
+          "author": "Michael Mah",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My friends have to eat halal food so we ended up here, out of so many famous restaurants and food street in Wangfujing😌 Some difference i notice are:...",
+          "author": "Novy Cendian",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "When nothing can rest a while, the taste would not have said",
+          "author": "云海",
+          "time": "9 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Roof Garden Bar",
+      "cat": "Bar",
+      "lat": 39.909876,
+      "lng": 116.40706000000002,
+      "buzz": 52,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "3.8",
+      "reviews": "20",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 20 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17873282874005107049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Worth the wait/drive/price.",
+          "author": "ศรัณย์ บุญญาจันทร์",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Not cool, only hyatt hotel guest can get in!!",
+          "author": "drones way",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Hit every mark.",
+          "author": "Chorthicha Chaonhee",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "鼎泰丰",
+      "cat": "Restaurant",
+      "lat": 39.914606899999995,
+      "lng": 116.41141689999999,
+      "buzz": 51,
+      "area": "Dong Cheng Qu",
+      "price": "¥",
+      "rating": "3.4",
+      "reviews": "27",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 27 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8204248366557539122&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Must try these dumplings if you're a dumpling lover. Heard it's a Taiwanese brand,and they have it across all famous places.\nVery mild taste, tender, ...",
+          "author": "Pallavi Pradhan",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 1,
+          "text": "No more Din Tai Fung at APM branch, it closed.",
+          "author": "Dimitri M",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is absolutely good and delicious, service staff is very good here as well, love the awesome food and atmosphere! Fried rice and xiao long bao...",
+          "author": "Cheryl Lee",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "东华门美食坊夜市",
+      "cat": "Restaurant",
+      "lat": 39.9153508,
+      "lng": 116.4089647,
+      "buzz": 48,
+      "area": "Bei Jing Shi",
+      "price": "¥",
+      "rating": "3.4",
+      "reviews": "14",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 14 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=282672057236513988&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Was searching for this place but apparently it's looks like permeant closed .  However I checked out the nearby restaurants nearby .",
+          "author": "Bill 77",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Lots of local finger food vendors, good place for tourist",
+          "author": "Brian Yang",
+          "time": "9 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "I passed by this place about three years ago. They sold pretty much the same snacks. The fried \"bugs\" were just fried shrimp.",
+          "author": "Calvin Chen",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    }
+  ]
+}

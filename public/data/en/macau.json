@@ -1,0 +1,2300 @@
+{
+  "id": "macau",
+  "name": "Macau",
+  "nameKo": "마카오",
+  "lat": 22.1987,
+  "lng": 113.5439,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:33.526Z",
+  "brief": [
+    "<strong>ALBERGUE 1601</strong> is the hottest in Macau with Buzz 84. <strong>North</strong> (Buzz 84) and <strong>Portucau</strong> (Buzz 82) follow closely.",
+    "Hot zones in Macau: 8 Calçada da Igreja de São Lázaro, s/n, Edificio Pak Hou. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Macau: <strong>Restaurant</strong> (16 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "ALBERGUE 1601",
+      "cat": "Restaurant",
+      "lat": 22.1973397,
+      "lng": 113.5444184,
+      "buzz": 84,
+      "area": "8 Calçada da Igreja de São Lázaro",
+      "price": "MOP$",
+      "rating": "4.6",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://prrc-locsel-prrcgroup.manus.space/",
+      "googleMapsUri": "https://maps.google.com/?cid=9257729238947179272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6386 3796",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Tuesday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Wednesday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Thursday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Friday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The crab paste was excellent, we couldn’t stop eating and were greatly disappointed when looking at the empty bowl. The chicken was also fantastically...",
+          "author": "Alex Hu",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This establishment offers an exceptional dining experience. Following my wife's arrival at the airport, we decided to explore the local culinary offer...",
+          "author": "harvey & colleen",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Couldn't enjoy much of the photoesque courtyard at night. The interior was reasonably cozy. Service was good.\n\nThe complimentary bread was pretty good...",
+          "author": "Adrian",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 3
+    },
+    {
+      "name": "North",
+      "cat": "Restaurant",
+      "lat": 22.1484167,
+      "lng": 113.56242069999999,
+      "buzz": 84,
+      "area": "s/n",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hk.venetianmacao.com/restaurants/signature/north.html",
+      "googleMapsUri": "https://maps.google.com/?cid=16439838980378035686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8118 9980",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Northern Pavilion, highly recommended by Koreans. In their reviews, Koreans praised the taste of the eggplant fries and the kindness of the ...",
+          "author": "alex seo",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pretty cool experience with a different take on Chinese food.  Hands down the best dish was the fried eggplant.  Crispy, fluffy like a cloud, but stil...",
+          "author": "Wenjay Sung",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited North after hearing so many Korean people highly recommend their famous fried eggplant.\n\nI asked a server named Kola for a menu recommendati...",
+          "author": "JB Seo",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Portucau",
+      "cat": "Restaurant",
+      "lat": 22.1939811,
+      "lng": 113.5406773,
+      "buzz": 82,
+      "area": "Edificio Pak Hou",
+      "price": "MOP$",
+      "rating": "4.7",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual option whipping up traditional Portuguese dishes in a retro-style dining ",
+      "summary": "Casual option whipping up traditional Portuguese dishes in a retro-style dining room.",
+      "websiteUri": "https://prrc-locsel-prrcgroup.manus.space/",
+      "googleMapsUri": "https://maps.google.com/?cid=14472384794566936083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2859 6336",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Tuesday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Wednesday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Thursday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Friday: 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Thanks to a glowing recommendation from a friend, I recently visited Portucau and was thoroughly impressed by the authenticity and quality of every di...",
+          "author": "Bob Cheng",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a mom, frequent traveler, and someone who plans entire trips around good food, I can confidently say Portucau 澳葡坊 is one of Macau’s most memorable ...",
+          "author": "JuJu Antony",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We celebrated our anniversary with a dinner here, and it was also our first time trying Portuguese cuisine — and wow, it was amazing. Everything was s...",
+          "author": "Artee Kittisarn",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "nameOriginal": "Portucau 澳葡坊",
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lord Stow's Bakery Taipa Store",
+      "cat": "Bakery",
+      "lat": 22.1533959,
+      "lng": 113.5571238,
+      "buzz": 82,
+      "area": "MacaoRua do Cunha",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 1.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/lord-stows-bakery-taipa/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=15560514411312147240&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2857 6580",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 7:00 PM",
+        "Tuesday: 9:00 AM – 7:00 PM",
+        "Wednesday: 9:00 AM – 7:00 PM",
+        "Thursday: 9:00 AM – 7:00 PM",
+        "Friday: 9:00 AM – 7:00 PM",
+        "Saturday: 9:00 AM – 7:00 PM",
+        "Sunday: 9:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Delicious. The pastry is very crispy. The sweetness is normal of egg tart. The piece I kept for eating the next day was still good, but the pastry was...",
+          "author": "Jeab Jeab",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Literally came by here just for their famous egg tart and they didn’t not disappoint. This is a popular store in Macau and there was quite a queue. We...",
+          "author": "MegAgatha",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best egg tarts I’ve ever had — creamy, milky, and perfectly balanced in sweetness. I tried the classic egg tart, and it was so good that I ...",
+          "author": "Evie Hart",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Macau Fisherman's Wharf",
+      "cat": "Italian",
+      "lat": 22.192707799999997,
+      "lng": 113.5562757,
+      "buzz": 78,
+      "area": "Av. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 6.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Harborfront entertainment complex with hotels, casinos, rides, shops & restauran",
+      "summary": "Harborfront entertainment complex with hotels, casinos, rides, shops & restaurants.",
+      "websiteUri": "http://www.fishermanswharf.com.mo/",
+      "googleMapsUri": "https://maps.google.com/?cid=2736825847335040577&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8299 3300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Macau Fisherman’s Wharf is best enjoyed as a leisurely evening stop for dining and drinks, or a photo walk through its European‑style facades. It’s no...",
+          "author": "Ralph John Aviles Raras",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Macau Fisherman’s Wharf has a lot of Instagrammable spots. It’s not advisable to visit during summer because it can get extremely hot. It’s better to ...",
+          "author": "Isa German",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is a place that surprisingly only has a few people visiting it. We were able to walk leisurely and take photos without too much people in the backg...",
+          "author": "Corinne",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pastelaria Chui Heong",
+      "cat": "Bakery",
+      "lat": 22.1937234,
+      "lng": 113.5370765,
+      "buzz": 77,
+      "area": "Edificio Mang Fat",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://chuiheong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9043678430152353134&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2838 3858",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 6:30 PM",
+        "Tuesday: 11:00 AM – 6:30 PM",
+        "Wednesday: Closed",
+        "Thursday: 11:00 AM – 6:30 PM",
+        "Friday: 11:00 AM – 6:30 PM",
+        "Saturday: 11:00 AM – 6:30 PM",
+        "Sunday: 11:00 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best fragrant Almond biscuits since they are using charcoal to bake. It is a hidden old street so only old local taxi driver will know. Old small shop...",
+          "author": "YongML “Mee”",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stopped by on Tuesday 2 December 2025, and is now back in Singapore. Bought almond biscuits, and peanut and chicken cookies. Must drop by if you're ...",
+          "author": "Harry Leong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Visited Pastelaria Chui Heong for their famous almond biscuits. This small shop gets quite busy, so expect a queue, but seeing the biscuits handmade i...",
+          "author": "Arthur Kusumadjaja",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lord Stow's Bakery & Cafe Cotai Shop",
+      "cat": "Cafe",
+      "lat": 22.1483918,
+      "lng": 113.56199749999999,
+      "buzz": 77,
+      "area": "Macao臉譜街870號威尼斯人度假村大運河購物中心號舖",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/lord-stows-bakery-cafe/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=8096263774188482254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2886 6889",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I went on a Tuesday around 4pm and there was already a line. It did move fairly quickly, but the crowd of customers waiting and hovering for tables ma...",
+          "author": "Jennifer Lee",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Despite having a long line, the queue moved quite fast. The egg tarts are freshly made and the sales is impressive. I only bought a box of 6 egg tarts...",
+          "author": "Donovan Leong",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great place to have egg tarts. We got it packed as well, box or 6.\nWe had the Mocha Cake roll and the British Scones and both were fresh and delicious...",
+          "author": "Shubham Gupta",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Portugália",
+      "cat": "Restaurant",
+      "lat": 22.1532707,
+      "lng": 113.5568966,
+      "buzz": 76,
+      "area": "Taipa Village",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "972",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 972 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.portugalia.com.mo/",
+      "googleMapsUri": "https://maps.google.com/?cid=13842614593665740914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6280 3992",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were greeted at the door by our wonderful waitress, Cheryl. She knew we had a 4-month-old with us, and she put us at a table with more space. We gr...",
+          "author": "Mark Villamor",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Staffs are friendly and vibe is good. Both garlic prawn and suckling pig are good, while cod fish is a bit dried for my taste. Overall good food and r...",
+          "author": "C W",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "This place has Michelin stickers plastered all over so expectation was high going in. The food we ordered were good but not great. Unfortunately, the ...",
+          "author": "Roy Ho",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Portugália 葡多利正宗葡國菜",
+      "currency": "MOP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Yeng Dou Jok",
+      "cat": "Chinese",
+      "lat": 22.188221199999997,
+      "lng": 113.5312819,
+      "buzz": 74,
+      "area": "Fong Son San Chun Iii",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://facebook.com/yengdoujok",
+      "googleMapsUri": "https://maps.google.com/?cid=5959822277691221422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2896 7899",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 1:00 AM",
+        "Tuesday: 4:00 PM – 1:00 AM",
+        "Wednesday: 4:00 PM – 1:00 AM",
+        "Thursday: 4:00 PM – 1:00 AM",
+        "Friday: 4:00 PM – 1:00 AM",
+        "Saturday: 4:00 PM – 1:00 AM",
+        "Sunday: 4:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Only 2 of us dinning so we couldn’t order more. But, we’d thoroughly enjoyed the freshness of the clams in our clam hot pot. The baby Chinese cabbage ...",
+          "author": "Je T",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Absolutely loved the hotpot experience at this restaurant! The selection of fresh, high-quality ingredients was incredible - from the tender slices of...",
+          "author": "Wakaka Nam",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Clam Hotpot in Macau\n\nThe broth is so flavorful and rich in garlic. The clams are huge and juicy. Portion wise, there are too many shells! I actu...",
+          "author": "Potandlid Eat",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Altira Macau",
+      "cat": "Restaurant",
+      "lat": 22.161886,
+      "lng": 113.5550964,
+      "buzz": 73,
+      "area": "MacaoAv. de Kwong Tung",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "610",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 610 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh quarters with sea views in a sleek high-rise hotel offering a spa, an infin",
+      "summary": "Posh quarters with sea views in a sleek high-rise hotel offering a spa, an infinity pool & a casino.",
+      "websiteUri": "https://www.altiramacau.com/?utm_source=google_GMB&utm_medium=organic&utm_campaign=GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=13945112955961873812&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2886 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stayed at Altira Macau on my birthday and had a fantastic experience. The room was well prepared, and check-in was smooth. Special thanks to the front...",
+          "author": "anna lo",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Altira Macau, this is a picture i took when i just enter the room on 20F, a pair of slippers on the floor, there is an empty glass and a bottle of wat...",
+          "author": "Gary Cheng",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I can understand why they were part of the forbes list.\nThe space and the view, the immaculate and top service provided by the staffs, and uniqueness,...",
+          "author": "Michelle",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Margaret's Café e Nata",
+      "cat": "Bakery",
+      "lat": 22.191803399999998,
+      "lng": 113.5418541,
+      "buzz": 72,
+      "area": "66號 Patio do Cmte. Mata e Oliveira",
+      "price": "MOP$",
+      "rating": "3.9",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Fixture for Portuguese-style custard tarts that attracts queues throughout the d",
+      "summary": "Fixture for Portuguese-style custard tarts that attracts queues throughout the day.",
+      "websiteUri": "http://www.yp.mo/margaret/",
+      "googleMapsUri": "https://maps.google.com/?cid=3931884725836713897&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2871 0032",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 4:30 PM",
+        "Tuesday: 8:30 AM – 4:30 PM",
+        "Wednesday: Closed",
+        "Thursday: 8:30 AM – 4:30 PM",
+        "Friday: 8:30 AM – 4:30 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I had built up a mountain of expectations for 瑪嘉烈葡撻, especially after indulging in Andrew's egg tarts countless times. So, you can imagine my exciteme...",
+          "author": "D C",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is delicious Even through the pastry isn't as crispy as other shops when I ate it suddenly from shop and It's not as sweet as other shops. Even pie...",
+          "author": "Jeab Jeab",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I went around 10 a.m. and was able to buy right away.\nI ordered an egg tart and milk tea.\nThe egg tart was just 1 MOP, and I paid in Hong Kong dollars...",
+          "author": "TooGood",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP"
+    },
+    {
+      "name": "Sei Kee Cafe",
+      "cat": "Cafe",
+      "lat": 22.154721799999997,
+      "lng": 113.55629859999999,
+      "buzz": 70,
+      "area": "1 Largo dos Bombeiros",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "961",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 961 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/seikeecafe",
+      "googleMapsUri": "https://maps.google.com/?cid=11654418999970023461&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6569 1214",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 6:30 PM",
+        "Tuesday: 10:30 AM – 6:30 PM",
+        "Wednesday: 10:30 AM – 6:30 PM",
+        "Thursday: 10:30 AM – 6:30 PM",
+        "Friday: 10:30 AM – 6:30 PM",
+        "Saturday: 10:30 AM – 6:30 PM",
+        "Sunday: 10:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "For this place, we came specifically for the pork chop bun, and honestly, that’s the only thing you really need to get. Compared to pork chop burgers ...",
+          "author": "Katherine Lau",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "❤️ Food sharing IG @ jkgourmets\n😋 美食分享尽在 IG @ jkgourmets\n\nOriginal Macau Porkchop bun was the best. Miss this unique gourmet street food since my fir...",
+          "author": "Josh Kuek (#jkgourmets)",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Pork chop is just ordinary but think egg is something might return for if no queue. Coffee cannot to choices level of sugar, and it’s a bit too sweet…...",
+          "author": "C W",
+          "time": "2 weeks ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Wong Chi Kei Largo do Senado",
+      "cat": "Chinese",
+      "lat": 22.1942037,
+      "lng": 113.54021189999999,
+      "buzz": 69,
+      "area": "17 Largo do Senado",
+      "price": "MOP$",
+      "rating": "3.8",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yp.mo/wongchikei",
+      "googleMapsUri": "https://maps.google.com/?cid=13377562128491847975&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2833 1313",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 9:30 PM",
+        "Tuesday: 9:30 AM – 9:30 PM",
+        "Wednesday: 9:30 AM – 9:30 PM",
+        "Thursday: 9:30 AM – 9:30 PM",
+        "Friday: 9:30 AM – 9:30 PM",
+        "Saturday: 9:30 AM – 9:30 PM",
+        "Sunday: 9:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wong Chi Kei at Senado Square is one of those classic Macao eateries that combines comfort, speed, and authentic Cantonese flavors. The moment you wal...",
+          "author": "Wisanu Tuntawiroon",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best noodle in Macau! It’s a must try for tourist while they’re in Macau! The fried dumplings were crispy, noodles were chewy and the soup was really ...",
+          "author": "Rainie Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good place to have a quick meal before go exploring Macau. The Food is good and quick. The service is not bad espacially for HK and Macau standard. Hi...",
+          "author": "T Tangkoskul",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Wong Chi Kei (Largo do Senado)",
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hei Lin Cafe",
+      "cat": "Chinese",
+      "lat": 22.1562889,
+      "lng": 113.5595788,
+      "buzz": 68,
+      "area": "84號花園地下 Edificio Nam Long",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "648",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 648 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/heilincafe1988/",
+      "googleMapsUri": "https://maps.google.com/?cid=7784265778382054135&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 7733",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 7:30 AM – 8:30 PM",
+        "Wednesday: 7:30 AM – 8:30 PM",
+        "Thursday: 7:30 AM – 8:30 PM",
+        "Friday: 7:30 AM – 8:30 PM",
+        "Saturday: 7:30 AM – 8:30 PM",
+        "Sunday: 7:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "MincedMinced beef with potatoes and egg is one of their famous dishes. I forgot to add the pepper oil this time — I’m sure it would taste even better ...",
+          "author": "Ditto",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must-try if you’re visiting Macau. The mince meat stir fry is something I don’t think you can find outside of the country. The fried rice was good, ...",
+          "author": "Selene Lorraine",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food is good and reasonable price. Staff lady always smiles even we have language barriers. That make everything better 😊",
+          "author": "Pada's Channel",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurante Litoral Taipa",
+      "cat": "Restaurant",
+      "lat": 22.1515596,
+      "lng": 113.55491819999999,
+      "buzz": 68,
+      "area": "MacaoR. do Regedor",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "690",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 690 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.restaurantelitoral-taipa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15157286205906531909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 5255",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Friday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Saturday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM",
+        "Sunday: 11:30 AM – 3:00 PM, 6:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I discovered this restaurant through the Michelin Guide’s **Bib Gourmand** section, and it absolutely lived up to the recognition. Dining solo, I unde...",
+          "author": "Li Nh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The service team led by Alan was very accommodating. It was our first and we will be definitely back for more. The squid vinegar was perfect together ...",
+          "author": "Thres L",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I made a reservation in advance through the website. I had bacalhau cake, grilled octopus, and a glass of wine. The server was so friendly, I enjoyed ...",
+          "author": "JunHyuk Sung",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chan Kwong Kei BBQ Shop",
+      "cat": "BBQ",
+      "lat": 22.1921096,
+      "lng": 113.5415486,
+      "buzz": 67,
+      "area": "Edificio Milionario",
+      "price": "MOP$",
+      "rating": "3.9",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11601643894091928659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2831 4116",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Black pepper goose, goose blood with veggies and their rice noodles (lai fun 瀨粉) are my favorites here, better visit before 7pm as the goose would be ...",
+          "author": "TaiwanWalker",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I should believe the other reviews. Very expensive , I ordered Roasted duck leg on the rice 78 MOP. Huge white rice with duck bones , very little duck...",
+          "author": "PP PP",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Roast duck was very tasty. Perhaps it was towards the end of the day so the meat lacked some warmth. It was above average but not phenomenal to warran...",
+          "author": "Rachel C",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "一哥美食 - 水蟹粥",
+      "cat": "Chinese",
+      "lat": 22.209387,
+      "lng": 113.54962599999999,
+      "buzz": 66,
+      "area": "MacaoR. Sete do Bairro da Areia Preta",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "388",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 388 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5490942039333449031&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2841 3336",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 3:00 AM",
+        "Tuesday: 6:00 PM – 3:00 AM",
+        "Wednesday: 6:00 PM – 3:00 AM",
+        "Thursday: 6:00 PM – 3:00 AM",
+        "Friday: 6:00 PM – 3:00 AM",
+        "Saturday: 6:00 PM – 3:00 AM",
+        "Sunday: 6:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Recommended by XiaoHongShu.\nTried & really 👍🏼👍🏼\nGoing over by taxi as too late\n1 of the restaurants that I will recommend for people if they comin...",
+          "author": "Jin Xiong, Javier Goh",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food is super delicious, loved all the dishes ordered.\nWas lucky to meet the boss and lady boss, super friendly and humble people. Offered to help me ...",
+          "author": "Jeremy Wong",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came on a weekday around 8pm to skip the dinner crowd. It was crowded in the restaurant but there was no queue.\n\nFood we ordered:\n1. Crab Congee 水蟹...",
+          "author": "Panda J.",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bamu Bakery",
+      "cat": "Bakery",
+      "lat": 22.197524899999998,
+      "lng": 113.53893649999999,
+      "buzz": 66,
+      "area": "Macao果欄街25號德富大廈地下B舖",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "293",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 293 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15238563801822846489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2835 0735",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Mmmm... its ok for me, the taste is quite good, looks fantastic and sometimes feels pity to eat it (in a good way)...\nThey have a lot of variants... o...",
+          "author": "albert limanto",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very delicious pastries. And very satisfied. Seems to be a “hidden gem” location.\nThe only downside was paying using overseas CC was a bit difficult",
+          "author": "Sap Sap",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The egg tart was perfectly baked with a flaky, buttery crust and a smooth, creamy custard. Lightly sweet and not overpowering.",
+          "author": "Luna Nyc",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lord Stow's Bakery and Café The Londoner Store",
+      "cat": "Cafe",
+      "lat": 22.144449899999998,
+      "lng": 113.5650581,
+      "buzz": 66,
+      "area": "2/F The Londoner Macao",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "264",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 264 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/%E5%AE%89%E5%BE%B7%E9%AD%AF%E9%A4%85%E5%BA%97%E5%8F%8A%E5%92%96%E5%95%A1%E5%BA%97%E5%80%AB%E6%95%A6%E4%BA%BA/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=2239110888829811922&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 4685",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lord Stow's now has a palace in the Shoppes at Londoner on the Cotai Strip. They have two sections, one is a restaurant where they serve western break...",
+          "author": "BradinHK",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If there’s one thing you must eat in Macau, it’s the legendary Lord Stow’s egg tarts—and the Venetian branch makes it incredibly convenient to get you...",
+          "author": "Wisanu Tuntawiroon",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The egg tarts....oh so lovely egg tarts. I'm reminiscing the taste while I write this review. It was so exceptional, so soft and delicious. And the ro...",
+          "author": "Food&travel",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "新武二廣潮福粉麵食館（氹仔花城店）",
+      "cat": "Restaurant",
+      "lat": 22.157421400000004,
+      "lng": 113.5566613,
+      "buzz": 66,
+      "area": "Macao哥英布拉街105號175 R",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "903",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 903 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6456269221797933341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 3946",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:30 PM",
+        "Tuesday: 7:00 AM – 6:30 PM",
+        "Wednesday: 7:00 AM – 6:30 PM",
+        "Thursday: 7:00 AM – 6:30 PM",
+        "Friday: 7:00 AM – 6:30 PM",
+        "Saturday: 7:00 AM – 6:30 PM",
+        "Sunday: 7:00 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "a must visit every single time we’re in Macau!! it’s so simple yet hearty. i’ve only tried the cuttlefishball toppings, but they’re best known for the...",
+          "author": "Floofy Eats",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food is good. Love the oysters noodles. The Korean side dishes also great with noodles. Total bill MOT 333.",
+          "author": "Alain B",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "ㅎㅎ very good, delicious.\nThe owner is super kind. There’s lots of korean appearances.\nI will come back soon!",
+          "author": "Michelle",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Sun Hung Fat",
+      "cat": "Chinese",
+      "lat": 22.2006561,
+      "lng": 113.54668629999999,
+      "buzz": 65,
+      "area": "Macao賈伯樂提督街55號富明樓A號",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "573",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 573 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4171798543372427195&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2853 0452",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 6:00 PM",
+        "Tuesday: 6:00 AM – 6:00 PM",
+        "Wednesday: 6:00 AM – 6:00 PM",
+        "Thursday: 6:00 AM – 6:00 PM",
+        "Friday: 6:00 AM – 6:00 PM",
+        "Saturday: 6:30 AM – 6:00 PM",
+        "Sunday: 6:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The pork chop, egg and cheese pineapple bun is one of the best sandwiches I have ever had in my life. The pork chop is tender and delicious, and is fr...",
+          "author": "Hong Lou",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Tried their signature French toast, not bad. The stir-fry macaroni with sadan pork tasted good but slightly oily for us. Mostly locals frequent this c...",
+          "author": "YC Khong",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Like the food at here so much.. Go twice when we at macau.. First for afternoon tea.. 2nd time for breakfast.. Like the fry food there.. Toast also ni...",
+          "author": "KF",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Sei Kee Café",
+      "cat": "Chinese",
+      "lat": 22.1951043,
+      "lng": 113.54054660000001,
+      "buzz": 64,
+      "area": "15 Patio da Palha",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "442",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 442 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=750086944579129536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6377 9664",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A must-try in Macau. The pork chop bun is delicious and huge, enough for two people. The pork noodles are also delicious. The milk tea is also a must-...",
+          "author": "daily eat & wanderlust",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was a bit hard to find this cafe using GMaps. Located in an alley and doesn't have seating except for a bench that fits around 5 people. Their egg toa...",
+          "author": "M D'Silva",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "WARNING: IT'S A BIG DISH\n\nCame here as an intro to Macau cuisine and I was not let down. Within five minutes of ordered, I had a juicy, very warm, fre...",
+          "author": "Benji Appleby",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Suan La Fen",
+      "cat": "Chinese",
+      "lat": 22.1921507,
+      "lng": 113.5480578,
+      "buzz": 64,
+      "area": "Macao",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "452",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 452 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/pages/category/Deli/%E6%BE%B3%E9%96%80%E9%85%B8%E8%BE%A3%E7%B2%89-357483407772998/",
+      "googleMapsUri": "https://maps.google.com/?cid=3738248400915151667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2870 0077",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 5:00 AM",
+        "Wednesday: 8:00 AM – 5:00 AM",
+        "Thursday: 8:00 AM – 5:00 AM",
+        "Friday: 8:00 AM – 5:00 AM",
+        "Saturday: 8:00 AM – 5:00 AM",
+        "Sunday: 8:00 AM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This was by far the worst food and dinning experience I’ve had in Macau. We tried to place a takeaway order and waited in line for around 15 minutes, ...",
+          "author": "Wei N",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "it’s very local place. i was worried what if i suffer from ordering, but thankfully there was a very patient, nice staff who helped us🥹 the food was ...",
+          "author": "Hayoung",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We loved the food! Staff workers were blunt and unkind, though. The food rocks!! It was worth trying!! Local people love the place and we enjoyed it a...",
+          "author": "Andy Choi",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurante Litoral",
+      "cat": "Restaurant",
+      "lat": 22.1879924,
+      "lng": 113.5318571,
+      "buzz": 63,
+      "area": "MacaoR. do Alm. Sergio",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "429",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 429 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://restaurantelitoralmacau.com/?&uid=30403",
+      "googleMapsUri": "https://maps.google.com/?cid=16170635915065015393&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2896 7878",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 2:45 PM, 5:30 – 9:30 PM",
+        "Tuesday: 12:00 – 2:45 PM, 5:30 – 9:30 PM",
+        "Wednesday: 12:00 – 2:45 PM, 5:30 – 9:30 PM",
+        "Thursday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+        "Friday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+        "Saturday: 12:00 – 2:45 PM, 5:30 – 9:30 PM",
+        "Sunday: 12:00 – 2:45 PM, 5:30 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A local guide introduced this Portuguese restaurant to us. Authentic Portuguese food as you can name…. Roasted pork, cod fish cakes, ox-tailed braised...",
+          "author": "Sharon Lee",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "Ordered codfish as it’s a popular Portuguese dish that I wanted to try but it was too salty that I couldn’t even eat and enjoy it. I told the staff I ...",
+          "author": "J",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food tasted so amazing we went to eat there twice! The crab curry shrimp is to die for. Litoral spaghetti was also nice. You can request for addit...",
+          "author": "Marga Paramita",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Porto Restaurante",
+      "cat": "Restaurant",
+      "lat": 22.1534177,
+      "lng": 113.5555722,
+      "buzz": 63,
+      "area": "18號",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "774",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 774 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8937476389849610635&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 3318",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food here is absolutely delectable. Authentic Macanese and Portuguese food! The atmosphere was lovely, and the waiters were extremely friendly and...",
+          "author": "Kiu Kiu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our first ever Portuguese meal. Not sure about authenticity but flavours are definitely there. Not overpowering, pretty balanced and some dishes hit d...",
+          "author": "Lai Jian Shin",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Due to the limited seating, we had to wait almost 40 minutes outside, but it was absolutely worth it. The mushroom soup as a starter was surprisingly ...",
+          "author": "Han M.",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Grand Buffet",
+      "cat": "Restaurant",
+      "lat": 22.144648,
+      "lng": 113.5738789,
+      "buzz": 62,
+      "area": "Level 3",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "428",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 428 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.grandlisboapalace.com/en/restaurants-n-bars/the-grand-buffet",
+      "googleMapsUri": "https://maps.google.com/?cid=10522735977944271610&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8881 1800",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 6:00 – 10:00 PM",
+        "Tuesday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 6:00 – 10:00 PM",
+        "Wednesday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 6:00 – 10:00 PM",
+        "Thursday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 6:00 – 10:00 PM",
+        "Friday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 6:00 – 10:00 PM",
+        "Saturday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 5:30 – 10:00 PM",
+        "Sunday: 7:00 – 10:30 AM, 12:00 – 3:00 PM, 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lunch buffet perfection 🌟 — booking, service, food, and ambiance all top‑notch!\nBig thanks to Maricel, Filipa, and Jasper for making lunch extra spec...",
+          "author": "Mars Santiago",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "We chose to have lunch here before leaving for home. The taste of food is just normal and nothing is special. Won’t recommend to anyone who has high s...",
+          "author": "John Lin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Stayed here for 3 nights and with breakfast. Breakfast price is 268 hk per pax. Food, ambience and service not bad, recommended! Saw a person doing da...",
+          "author": "Littlefish17",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fei Chaiman",
+      "cat": "Restaurant",
+      "lat": 22.1602718,
+      "lng": 113.55723449999999,
+      "buzz": 61,
+      "area": "MacaoAv. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "335",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 335 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11164317267111772973&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 4079",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 3:00 AM",
+        "Tuesday: 5:00 PM – 3:00 AM",
+        "Wednesday: 5:00 PM – 3:00 AM",
+        "Thursday: 5:00 PM – 3:00 AM",
+        "Friday: 5:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ordered the stirred noodles with signature shrimp wanton and the crab congee.\nThe noodles are very springy and chewy. The shrimp powder adds a strong,...",
+          "author": "Wai Yee Leong",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "a must-visit place in macau! ordered the top recommendations, crab congee,shrimp roe wanton mee and fried squid balls.\n\nhighly recommendin the squid b...",
+          "author": "Bimbles",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "When it comes to satisfying those late-night cravings after a wild party, this iconic spot is an absolute must-visit. While the prices may lean toward...",
+          "author": "Luis Rosendo",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lok Kei Noodle",
+      "cat": "Restaurant",
+      "lat": 22.2010479,
+      "lng": 113.53721619999999,
+      "buzz": 61,
+      "area": "1-D",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "636",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 636 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6223924002122010048&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2855 9627",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:30 – 11:00 PM",
+        "Tuesday: 12:30 – 11:00 PM",
+        "Wednesday: 12:30 – 11:00 PM",
+        "Thursday: 12:30 – 11:00 PM",
+        "Friday: 12:30 – 11:00 PM",
+        "Saturday: 12:30 – 11:00 PM",
+        "Sunday: 12:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Went there to taste the famous noodles. The management and staff are very welcoming. Noodles are made fresh to order and one can see them being made, ...",
+          "author": "Amrutha Varshini",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is a place with long history in Macau and it is a staple in the area.Food quality is quite good and consistent. Space is quite limited and it is ...",
+          "author": "J Kou",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "We tried Lok Kei Noodle tonight.  We walked into the first stall that had its doors open but found out later the restaurant has two seating areas and ...",
+          "author": "Spike Luk",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Sei Kee Cafe",
+      "cat": "Cafe",
+      "lat": 22.153479300000004,
+      "lng": 113.5574546,
+      "buzz": 60,
+      "area": "37號 R. de Horta e Sousa",
+      "price": "MOP$",
+      "rating": "4.3",
+      "reviews": "201",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 201 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6557132111252939434&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 8815",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Came here to try the famous pork chop bun but did not realise that it only sells chicken chop buns.\n\nCame in the evening. Not many customers. Order an...",
+          "author": "Annie Chuie",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here mainly to try their milk tea, and it was absolutely worth the stop. For someone who doesn’t like overly sweet drinks (especially Cantones...",
+          "author": "Katherine Lau",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ordered fried chicken and bun. The fried chicken is very tasty. Sandwich with beef and egg is also good.\nMilk tea is the highlight one - strong tast...",
+          "author": "Krisanat K.",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goat Bakers - Taipa",
+      "cat": "Bakery",
+      "lat": 22.151454899999997,
+      "lng": 113.5555357,
+      "buzz": 59,
+      "area": "Edificio Kam Sau Court",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "179",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 179 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15277043075137025105&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6345 2064",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 7:00 PM",
+        "Tuesday: 11:00 AM – 7:00 PM",
+        "Wednesday: 11:00 AM – 7:00 PM",
+        "Thursday: 11:00 AM – 7:00 PM",
+        "Friday: 11:00 AM – 7:00 PM",
+        "Saturday: 11:00 AM – 7:00 PM",
+        "Sunday: 11:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best pastry’s in Taipa. Unique goods you can’t find anywhere in Macau. Recommend to come at opening cuz after that it might get crowded",
+          "author": "Путешествующий нищеблог",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Decided to visit for coffee and pastry.\nshop was very quiet with no crowds..if your lucky there might be a seat or two to enjoy the food and drinks in...",
+          "author": "Effie C",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Look delicious that why bought one to try.\n\nThe original taste is cost MOP 38 （SGD6.60/RM22). The skin like super crispy croissant type, the texture f...",
+          "author": "Jasminelcf",
+          "time": "a year ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "澤賢記 (官也街店)",
+      "cat": "Takeout",
+      "lat": 22.153558,
+      "lng": 113.5571655,
+      "buzz": 59,
+      "area": "13-15號 R. do Retiro",
+      "price": "MOP$",
+      "rating": "4.3",
+      "reviews": "192",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 192 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100071393614119",
+      "googleMapsUri": "https://maps.google.com/?cid=17436837057167218939&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6300 8583",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 9:00 PM",
+        "Tuesday: 10:30 AM – 9:00 PM",
+        "Wednesday: 10:30 AM – 9:00 PM",
+        "Thursday: 10:30 AM – 9:00 PM",
+        "Friday: 10:30 AM – 9:00 PM",
+        "Saturday: 10:30 AM – 9:00 PM",
+        "Sunday: 10:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "super popular so after the order, a wait of 30-40mins at least that's unpleasant. the egg pancake is tasty with soft chocolate inside (i tried the egg...",
+          "author": "Giami Lee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A popular waffle store in Macau and it was not disappointed. We had a signature egg tart waffle (waffle with egg tart filling) and it was really good....",
+          "author": "T Tangkoskul",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "2025 August 4.5★\nGreat tasting egg waffles that don't break the bank. The egg custard inside is simply amazing and melt in your mouth. Crispy on the o...",
+          "author": "K W",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Golden Mix Dessert",
+      "cat": "Restaurant",
+      "lat": 22.161480599999997,
+      "lng": 113.55611209999999,
+      "buzz": 58,
+      "area": "606 Av. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "155",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 155 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://goldenmixdesserts.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5130863374799102386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2856 3080",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It is very hot place for korean. Coz korean gagman? Singer?Visit there that is why.",
+          "author": "Kyoung Hong Kim",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very very delicious delicate desserts!",
+          "author": "One Monad",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Honestly the worst dessert ever. Don't let yourself fooled by other reviews.\nWe tried 3 of them but they were all so bad and tasted chemical.\n0/10",
+          "author": "Francesco Rubino",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "楊枝金撈甜品 (氹仔泉澧店) Golden Mix Dessert",
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Soda Bing Sat Café",
+      "cat": "Chinese",
+      "lat": 22.1522847,
+      "lng": 113.5553312,
+      "buzz": 57,
+      "area": "18號 R. Gov. Tamagnini Barbosa",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "357",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 357 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/SodaBingsat",
+      "googleMapsUri": "https://maps.google.com/?cid=12655771028732352802&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2888 9963",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 9:00 PM",
+        "Tuesday: 8:30 AM – 9:00 PM",
+        "Wednesday: 8:30 AM – 9:00 PM",
+        "Thursday: 8:30 AM – 9:00 PM",
+        "Friday: 8:30 AM – 9:00 PM",
+        "Saturday: 8:30 AM – 10:00 PM",
+        "Sunday: 8:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Our first visit after landing in Macau.\nQuite spacious.\n\nOrdered the signature baked pork chop rice. 2 of us shared it as big portion to us.\nCafe did ...",
+          "author": "Annie Chuie",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Short bus ride from Senado Square. Comfortable place for lunch break. Served wide variety of food and service was satisfactory. The 新洲米粉Wok-fried Verm...",
+          "author": "Cindy Lim",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food was better than expected. The food really has the wok hey taste and well seasoned too. It really has the authentic Hong Kong char chan teng conce...",
+          "author": "Rainie Tan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tai Lei Loi Kei",
+      "cat": "Restaurant",
+      "lat": 22.1524711,
+      "lng": 113.5558535,
+      "buzz": 57,
+      "area": "Macao告利雅施利華街號",
+      "price": "MOP$",
+      "rating": "3.7",
+      "reviews": "615",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 615 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=616021184585050184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 6:30 PM",
+        "Tuesday: 9:00 AM – 6:30 PM",
+        "Wednesday: 9:00 AM – 6:30 PM",
+        "Thursday: 9:00 AM – 6:30 PM",
+        "Friday: 9:00 AM – 6:30 PM",
+        "Saturday: 9:00 AM – 6:30 PM",
+        "Sunday: 9:00 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wanted to order their signature pork chop bun but sold out. So ordered their pork chop polo bun and pork chop croissant. Both types are good.\nThe firs...",
+          "author": "Sean Ng",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I came here to have the famous pork chop bao in Macau. I definitely enjoyed the pineapple pork chop bao more. The regular one was a bit dry, but the p...",
+          "author": "Jason Yu",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best soft and tender juicy pork chop I have ever taste in my whole life!! Too good to really describe! This is a pork chop that must really try before...",
+          "author": "YongML “Mee”",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "馬慶康南天咖啡室",
+      "cat": "Chinese",
+      "lat": 22.2018248,
+      "lng": 113.54590259999999,
+      "buzz": 56,
+      "area": "Macao俾利喇街65號威達大廈A",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "313",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 313 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/mo28590161/",
+      "googleMapsUri": "https://maps.google.com/?cid=3279406780291193463&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2859 0161",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 7:00 AM – 6:00 PM",
+        "Sunday: 7:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Layout is typically small for Macau and it’s always full with long lines outside the shop. There’s plenty of similar shops offering similar foods and ...",
+          "author": "Yoong Yoong",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "Very ordinary tasting fare. Ordered their 'signature' dishes as recommended by little red book. Unfortunately wasn't wowed over.\n\nHad better, exact sa...",
+          "author": "Matthew Lee",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food is pretty good but it is too expensive. For that same price you can get much better in other places. There was a long queue and it was all to...",
+          "author": "黃海雲kloud",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "文記咖啡美食",
+      "cat": "Chinese",
+      "lat": 22.195767399999998,
+      "lng": 113.5387231,
+      "buzz": 52,
+      "area": "號地下",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "242",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 242 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2657116695839320358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2892 3099",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 7:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Loved the milk tea here smooth, fragrant, and perfectly balanced. It’s packed in such a cute bottle that you can even bring home as a little souvenir....",
+          "author": "Eileen T",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Order their signature. Tomato macaroni,polo bun with pork and peanut butter. Milktea is bitter and nice too. Recommended. Started queing after 12. Ver...",
+          "author": "J T",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Their pork chop is tender and flavourful! The tomato scrambled egg macaroni was a surprise, so comforting and the flavours go well with one another. H...",
+          "author": "Jo",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "澤賢記 (天神巷店)",
+      "cat": "Bakery",
+      "lat": 22.1939319,
+      "lng": 113.5425506,
+      "buzz": 52,
+      "area": "Edificio Hap Yiek",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "190",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 190 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3762389537598979504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 8:30 PM",
+        "Tuesday: 11:30 AM – 8:30 PM",
+        "Wednesday: Closed",
+        "Thursday: 11:30 AM – 8:30 PM",
+        "Friday: 11:30 AM – 8:30 PM",
+        "Saturday: 11:30 AM – 8:30 PM",
+        "Sunday: 11:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "famous for its egg pancake, especially the portugese style egg tart filling. it's nice indeed, soft and creamy inside and crispy outside! but it's qui...",
+          "author": "Giami Lee",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very popular store with a super long wait. We waited around 30 minutes for our egg waffles. There's no screen so you have to listen intently for when ...",
+          "author": "Adrian",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "2025 August 4★\nLiked their egg waffles which have a soft interior and hard crispy outer shell. Very good. Worth trying.\nThis location doesn't have the...",
+          "author": "K W",
+          "time": "6 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "金利食店 （氹仔店）",
+      "cat": "Restaurant",
+      "lat": 22.159462599999998,
+      "lng": 113.55703059999999,
+      "buzz": 51,
+      "area": "氹仔 基 馬 拉 斯 大 馬路 463 號 帝 庭 軒 地下",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "183",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 183 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6446600680007533005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 1029",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 5:00 PM",
+        "Friday: 7:00 AM – 5:00 PM",
+        "Saturday: 7:00 AM – 5:00 PM",
+        "Sunday: 7:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Food is very nice and worthy the penny.\nIt is very crowded and we have to queue for 15 minutes.\n\nCurry chicken noodles is a must-try item.",
+          "author": "Mike Lau",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "A disappointing lunch. The curry sauce/soup look intense but the curry flavour is actually subtle. Chickem thigh is kind of sweet. Ths shop's famous c...",
+          "author": "Boo C",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Curry Chicken Rice noodles is a must-try dish that combines curry with tender chicken. The sauce is thick and flavorful, striking a perfect balance wi...",
+          "author": "Louis Chan",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goat Bakers",
+      "cat": "Bakery",
+      "lat": 22.2010595,
+      "lng": 113.5473669,
+      "buzz": 49,
+      "area": "46 Patio da Eterna Uniao",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "183",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 183 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/goat.bakers?igshid=NTdlMDg3MTY=",
+      "googleMapsUri": "https://maps.google.com/?cid=17743951746684345845&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6552 7902",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 7:00 PM",
+        "Tuesday: 11:00 AM – 7:00 PM",
+        "Wednesday: 11:00 AM – 7:00 PM",
+        "Thursday: 11:00 AM – 7:00 PM",
+        "Friday: 11:00 AM – 7:00 PM",
+        "Saturday: 11:00 AM – 7:00 PM",
+        "Sunday: 11:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is the best egg tart I have ever had. The shop is called GOAT, which stands for “Greatest of All Time”—and I couldn’t agree more. Their signature...",
+          "author": "Supakunlaya Sariphan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A popular bakery shop in Macau. It was a weekday afternoon without a lengthy queue. Quickly grabbed an egg tart. Its crust was very crispy and the egg...",
+          "author": "Patrick Li",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice little take-out-only  spot for pastries.\nTried the egg tart and pistachio tart — both delicious and not overly sweet.\nGreat service and fair pric...",
+          "author": "Kevin Pupat",
+          "time": "7 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "百樂門粉麵店",
+      "cat": "Restaurant",
+      "lat": 22.2107232,
+      "lng": 113.5495038,
+      "buzz": 49,
+      "area": "Macao祐漢新村第一街16號祐漢",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "67",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 67 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3804587936045167032&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2837 1138",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Bee’s review - 4.5 Stars\nI recently dined at Pak Lok Mon Coffee Shop in Macau, and I’m giving it a well-deserved 4.5 stars! This noodle shop truly sta...",
+          "author": "bee thomas",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "pretty yummy pork chop noodles, having really tender meat texture and the taste is good haha\n\nfinding this popular noodles shop online and it didn’t d...",
+          "author": "mandyGoTravelling",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a tourist from SE Asia, they were very friendly to us, unlike other shops where they racist sometimes. I personally like this place very much, thei...",
+          "author": "Jet",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    }
+  ]
+}

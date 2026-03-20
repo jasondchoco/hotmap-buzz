@@ -1,0 +1,1190 @@
+{
+  "id": "milan",
+  "name": "Milan",
+  "nameKo": "밀라노",
+  "lat": 45.4642,
+  "lng": 9.19,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:57.554Z",
+  "brief": [
+    "<strong>Starbucks Reserve Roastery</strong> is the hottest in Milan with Buzz 88. <strong>Panzerotti Luini</strong> (Buzz 87) and <strong>Rinascente Milano</strong> (Buzz 87) follow closely.",
+    "Hot zones in Milan: 1, 16, P.za del Duomo. <strong>5</strong> places with Buzz 80+.",
+    "Top category in Milan: <strong>Bar</strong> (8 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Starbucks Reserve Roastery",
+      "cat": "Cafe",
+      "lat": 45.4649459,
+      "lng": 9.1861863,
+      "buzz": 88,
+      "area": "1",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "29.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 29.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 29.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.roastery.starbucks.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=1327862978886626277&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 9197 0326",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 10:00 PM",
+        "Tuesday: 7:30 AM – 10:00 PM",
+        "Wednesday: 7:30 AM – 10:00 PM",
+        "Thursday: 7:30 AM – 10:00 PM",
+        "Friday: 7:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very atmospheric place with excellent service at the restaurant on the second floor. I would especially like to highlight Carlos, who was on shift on ...",
+          "author": "Дархан Жаншин",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We visited the Starbucks Reserve Roastery in Milan and really enjoyed the overall experience. The space itself is impressive, and the coffee and food ...",
+          "author": "Sharon Gabriel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the coolest Starbucks I’ve visited - more experience than coffee stop. The Roastery is huge, with beans being roasted and bagged on site, which...",
+          "author": "Becky T",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Panzerotti Luini",
+      "cat": "Bakery",
+      "lat": 45.465828599999995,
+      "lng": 9.1915578,
+      "buzz": 87,
+      "area": "16",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "16.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 16.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular, decades-old bakery selling panzerotti turnovers with sweet & savory fil",
+      "summary": "Popular, decades-old bakery selling panzerotti turnovers with sweet & savory fillings.",
+      "websiteUri": "http://www.luini.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=8537063605461802531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 8646 1917",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Right at the entrance there was a short line - around 10 minutes of waiting. Behind the counter, super friendly ladies taking orders with a smile. I g...",
+          "author": "Kacper Nadolski",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely loved this place! Don’t let the long lines scare you, it’s definitely worth the wait! I visited a couple of times, trying different panze...",
+          "author": "Katerina Dishkova",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Historic, fast and perfect for a no-frills lunch. Luini has been serving its famous panzerotti since the 1940s and remains one of Milan’s classic quic...",
+          "author": "Becky T",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Rinascente Milano",
+      "cat": "Bar",
+      "lat": 45.4649368,
+      "lng": 9.191822799999999,
+      "buzz": 87,
+      "area": "P.za del Duomo",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "24.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 24.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 24.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rinascente.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=11611806535064570536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 9138 7388",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Headed straight to the 7th floor food hall to look for pistachio cream. Ended up spending €180 on chocolates, truffle salsa and balsamic vinegar. Glob...",
+          "author": "Grace Tan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great shopping mall with many high end famous d signers but also with cool Italian not so famous ones to get to know. Their perfumery department is qu...",
+          "author": "Zara Gemilyan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is every shoppers dream come true. Lots of different brands, accessories, fashion, fragrances with a coffeeshop, bar and food restaurant on...",
+          "author": "Saül Dickson",
+          "time": "5 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercato Centrale Milano",
+      "cat": "Pizza",
+      "lat": 45.4866698,
+      "lng": 9.203519199999999,
+      "buzz": 85,
+      "area": "2",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "16.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 16.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.mercatocentrale.it/milano/",
+      "googleMapsUri": "https://maps.google.com/?cid=17787699140629297342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 3792 8400",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 11:00 PM",
+        "Tuesday: 6:30 AM – 11:00 PM",
+        "Wednesday: 6:30 AM – 11:00 PM",
+        "Thursday: 6:30 AM – 12:00 AM",
+        "Friday: 6:30 AM – 12:00 AM",
+        "Saturday: 6:30 AM – 12:00 AM",
+        "Sunday: 6:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Huge indoor food market with plenty of choice. Il Mercato Centrale brings together lots of individual vendors under one roof - often meat-focused opti...",
+          "author": "Becky T",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the nicest places you can unquestionably visit with family or friends in terms of concept, flavor, interior design, atmosphere, and service. Lo...",
+          "author": "ASLIHAN KUZU",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A solid and pleasant dining option for travelers looking for a good meal near the train station.\nJust be aware that access is slightly counter-intuiti...",
+          "author": "Thyme Traveller",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gloria Osteria Milano",
+      "cat": "Italian",
+      "lat": 45.471816,
+      "lng": 9.1834434,
+      "buzz": 83,
+      "area": "3",
+      "price": "€",
+      "rating": "4.8",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 9.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://gloria-osteria.com/it/gloria-osteria-milano?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=11490771054574287878&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 344 073 9345",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 2:30 PM, 6:30 – 10:15 PM",
+        "Tuesday: 12:00 – 2:30 PM, 6:30 – 10:15 PM",
+        "Wednesday: 12:00 – 2:30 PM, 6:30 – 10:15 PM",
+        "Thursday: 12:00 – 2:30 PM, 6:30 – 10:45 PM",
+        "Friday: 12:00 – 2:30 PM, 6:30 – 10:45 PM",
+        "Saturday: 12:00 – 2:45 PM, 6:30 – 10:45 PM",
+        "Sunday: 12:00 – 2:45 PM, 6:30 – 10:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A few months late in posting. Great overall experience. Gloria is the epitome of modern Italian luxury. The restaurant is absolutely beautiful, with s...",
+          "author": "Betty B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We had a really nice dinner overall. While I wouldn’t say it was the best food I’ve ever had, the experience was enjoyable and pleasant. The desserts ...",
+          "author": "Rana Khoury",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A truly lovely restaurant.\nThe interior is fun and genuinely beautiful and vibrant.\n\nThe service is excellent! Special compliments to our waiter (Ital...",
+          "author": "Irena Peric",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fabbrica del Vapore",
+      "cat": "Bar",
+      "lat": 45.4848469,
+      "lng": 9.175348399999999,
+      "buzz": 79,
+      "area": "4",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "14.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 14.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Train/tram factory converted into an art complex embracing music, theater & danc",
+      "summary": "Train/tram factory converted into an art complex embracing music, theater & dance, plus a cinema.",
+      "websiteUri": "https://www.fabbricadelvapore.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=16014699603532509924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 380 386 6490",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 7:30 PM",
+        "Tuesday: 8:00 AM – 7:30 PM",
+        "Wednesday: 8:00 AM – 7:30 PM",
+        "Thursday: 8:00 AM – 7:30 PM",
+        "Friday: 8:00 AM – 7:30 PM",
+        "Saturday: 8:00 AM – 7:30 PM",
+        "Sunday: 8:00 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went to the temporary exhibition about Picasso, Dali, and Miro. The collection was really really good! 15 euro is not affordable for all people unf...",
+          "author": "Ekin",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the chance to visit The Labyrinth by Tim Burton, and it was an incredible experience from start to finish. Every detail and object on display w...",
+          "author": "Elisabetta Di Leo",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Saw an amazing Shepard Fairey show here. A large beautifully laid out space with an extensive collection of Shepard's work. There is a dry erase wall ...",
+          "author": "Descartes",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "All'Antico Vinaio",
+      "cat": "Takeout",
+      "lat": 45.4612993,
+      "lng": 9.1864016,
+      "buzz": 75,
+      "area": "12",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.allanticovinaio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4185230965501880408&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 4244 8984",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The focaccia is incredibly fresh and flavorful—easily the best I’ve ever had. The staff were very friendly and gave us great recommendations. Compared...",
+          "author": "Tai-Ngon Dang",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are in love with Italian tastes you will definitely enjoy these huge and fresh sandwiches. Im not really a fan of smelly cheese but in my speci...",
+          "author": "Katerina",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "So good we had to go twice during our stay! The focaccia is fresh and warm, there are A LOT of options to choose from (even for picky eaters btw!!). T...",
+          "author": "Aloïs Thylane",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Eataly Milano Smeraldo",
+      "cat": "Italian",
+      "lat": 45.480624899999995,
+      "lng": 9.1878807,
+      "buzz": 74,
+      "area": "10",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "14.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 14.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.eataly.net/it_it/negozi/milano-smeraldo?utm_source=gmb&utm_medium=listing&utm_campaign=organic-search",
+      "googleMapsUri": "https://maps.google.com/?cid=10567211890185386741&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 800 975 880",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A well-stocked and refined supermarket with a very comfortable atmosphere. I found so many great items here—pasta, sauces, olive oil, and more. You ca...",
+          "author": "Kaira Chan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Eataly Milano, in the northern part of the city, is a fantastic destination for anyone who loves Italian food and wants a true gourmet experience. Thi...",
+          "author": "Gisela Holmgren",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Eataly Milan: Perfect for Italian Gifts & Gourmet Goodies 🇮🇹🧀🍝\n\nEataly in Milan is a must-visit for food lovers and a great stop if you’re looking...",
+          "author": "That’s How We Feast",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Spontini",
+      "cat": "Pizza",
+      "lat": 45.4657451,
+      "lng": 9.1912058,
+      "buzz": 71,
+      "area": "11",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.2",
+      "reviews": "10.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 10.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.spontinimilano.com/pizzerie/MILANO-DUOMO/",
+      "googleMapsUri": "https://maps.google.com/?cid=5232349505720497257&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 8909 2621",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My favourite pizza spot in Milan! It’s deep pan style rather than traditional Italian pizza. Great tomato base and the cheese pull was excellent. Good...",
+          "author": "Leila Uwais",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The Margherita pizza slice was absolutely delicious so fresh, flavorful, and the crust was perfect. Truly a yummy\n\nHowever, I was a little put off whi...",
+          "author": "Fatima Mohammed",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall, the experience at Spontini was good. I was impressed by how well the staff managed the constant queues — there were plenty of team members av...",
+          "author": "Mansour Zawahreh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "QC Termemilano",
+      "cat": "Bar",
+      "lat": 45.4517364,
+      "lng": 9.2017142,
+      "buzz": 70,
+      "area": "2",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "13.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 13.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Tranquil day spa in lush garden surrounds offering thermal baths, saunas, massag",
+      "summary": "Tranquil day spa in lush garden surrounds offering thermal baths, saunas, massage & a cafe.",
+      "websiteUri": "https://www.qcterme.com/it/destinazioni/milano/qc-spa-milano",
+      "googleMapsUri": "https://maps.google.com/?cid=2792552107503791556&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 8974 7205",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a wonderful Spa. We really enjoyed our visit here. We were there for the full day and whilst it was busy, there was still plenty of room and spac...",
+          "author": "Gemma Allen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall, this was a genuinely relaxing and positive experience. The atmosphere is very pleasant and calming, making it easy to unwind.\nSome of the sau...",
+          "author": "Thyme Traveller",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful experience at the QC TERMEMILANO several times  The atmosphere is calm, well-maintained, and impeccably clean. The  pools, each with...",
+          "author": "aekyeong choi",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Domò Sushi Milano",
+      "cat": "Japanese",
+      "lat": 45.478325399999996,
+      "lng": 9.1892002,
+      "buzz": 68,
+      "area": "40",
+      "price": "€",
+      "priceRange": "€40~€50",
+      "rating": "4.6",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://domosushi-milano.myrestoo.net/it/reservar",
+      "googleMapsUri": "https://maps.google.com/?cid=4431624978889708139&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 331 809 3018",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 PM – 12:30 AM",
+        "Tuesday: 7:30 PM – 12:30 AM",
+        "Wednesday: 7:30 PM – 12:30 AM",
+        "Thursday: 12:30 – 4:30 PM, 7:30 PM – 12:30 AM",
+        "Friday: 12:30 – 4:30 PM, 7:30 PM – 12:30 AM",
+        "Saturday: 12:30 – 4:30 PM, 7:30 PM – 12:30 AM",
+        "Sunday: 12:30 – 4:30 PM, 7:30 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fabulous restaurant! The interior design is incredibly aesthetic, with thoughtful details that create a stylish yet welcoming atmosphere. The food is ...",
+          "author": "Lydia Papadaki",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Bad experience — well below standard!\n\nI visited on 30 September and had a completely disappointing experience. The place seems to promise a luxurious...",
+          "author": "Tnk. in Milan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing ! It's been a year and i still can't forget about it.\nThe service was top notch, the food was high-quality, the ambience was romantic. I went ...",
+          "author": "Nadazzling",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Spun Tiramisu",
+      "cat": "Bakery",
+      "lat": 45.4637229,
+      "lng": 9.1872327,
+      "buzz": 66,
+      "area": "3",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://spuntiramisu.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8401317980602209326&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 4936 9422",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:30 PM",
+        "Tuesday: 10:00 AM – 11:30 PM",
+        "Wednesday: 10:00 AM – 11:30 PM",
+        "Thursday: 10:00 AM – 11:30 PM",
+        "Friday: 10:00 AM – 11:30 PM",
+        "Saturday: 10:00 AM – 11:30 PM",
+        "Sunday: 10:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely loved Spùn Tiramisù. Tried both the classic tiramisu and the pistachio tiramisu, and honestly, they were outstanding.\n\nThe classic was perf...",
+          "author": "Sohil Gupta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a classic tiramisu from Spun and it was absolutely spot on.\n\nBeautifully creamy with a rich mascarpone layer, perfectly soaked coffee sponge, an...",
+          "author": "Lee Williams",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently visited Spun, a lovely tiramisu shop😋 with a great selection of flavors to choose from.\n\nWhat I really liked is that they don’t just stick...",
+          "author": "parisa mohammadi",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Osteria Da Fortunata - Brera",
+      "cat": "Italian",
+      "lat": 45.4719224,
+      "lng": 9.185331,
+      "buzz": 66,
+      "area": "13",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.2",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy, down-to-earth restaurant specializing in homemade pasta dishes & desserts.",
+      "summary": "Cozy, down-to-earth restaurant specializing in homemade pasta dishes & desserts.",
+      "websiteUri": "https://www.osteriadafortunata.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=18222311118240171504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 3652 3774",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hands down, some of the best pasta I’ve ever had in my life! I’m still dreaming about it to this day. It’s an authentic Italian gem. 🍝✨\nKeep in mind:...",
+          "author": "Huda A",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definite must visit at either Brera or their other location. This place is all about the fresh pasta but also a great selection of appetisers especial...",
+          "author": "James Young",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I can confidently say this is by far the best pasta place in Milano. The pasta was absolutely amazing, perfectly cooked, and full of flavor with chees...",
+          "author": "Lara Akoum",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel ibis Milano Centro",
+      "cat": "Restaurant",
+      "lat": 45.47839,
+      "lng": 9.2016908,
+      "buzz": 63,
+      "area": "2",
+      "price": "€",
+      "rating": "3.9",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 8.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unassuming hotel with a restaurant, a terrace & a casual bar/lounge, plus free W",
+      "summary": "Unassuming hotel with a restaurant, a terrace & a casual bar/lounge, plus free Wi-Fi.",
+      "websiteUri": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=0933&merchantid=seo-maps-IT-0933&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=8261807053464821446&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 63151",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "You know what you get with Ibis. This building had a big spacious lobby, with a bar where you could get something to eat and drink. The staff was supe...",
+          "author": "Netty D",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Excellent location for exploring Milan. Bright modern entrance and public areas but thats where modern finishes. Poor welcome at reception  . Room was...",
+          "author": "Phil Barlow",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent location. You can go to all parts of the city from here. Lobby space is so welcoming and vibrant. Friendly and helpful staffs. Musical instr...",
+          "author": "Khalid Bin Kabir",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rosa Grand",
+      "cat": "Restaurant",
+      "lat": 45.4638223,
+      "lng": 9.1940273,
+      "buzz": 61,
+      "area": "3",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooms & suites in an upmarket hotel featuring a refined restaurant, a wine ",
+      "summary": "Chic rooms & suites in an upmarket hotel featuring a refined restaurant, a wine bar & a gym.",
+      "websiteUri": "https://collezione.starhotels.com/en/our-hotels/rosa-grand-milan/",
+      "googleMapsUri": "https://maps.google.com/?cid=12009103241427597824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 88311",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I recently stayed at the Rosa Grand Milano, and it was an absolutely fantastic experience. The location is unbeatable—literally steps away from the Du...",
+          "author": "dhe candra dhe",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Exceptional service and truly heartfelt hospitality\nEven though I couldn’t be in Milan myself, the hotel made sure my partner felt completely celebrat...",
+          "author": "Haim Ostrizki",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently visited this restaurant and I really enjoyed my time there, especially at the bar area. The place looks even nicer now with the new furnitu...",
+          "author": "Ela Mt",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Santeria Toscana 31",
+      "cat": "Bar",
+      "lat": 45.445744,
+      "lng": 9.1884588,
+      "buzz": 61,
+      "area": "31",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.santeria.milano.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=16254596860398122314&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 2219 9381",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:00 PM – 1:00 AM",
+        "Wednesday: 6:00 PM – 1:00 AM",
+        "Thursday: 6:00 PM – 1:00 AM",
+        "Friday: 6:00 PM – 2:00 AM",
+        "Saturday: 6:00 PM – 2:00 AM",
+        "Sunday: 11:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "If you are visiting this venue then it’s better not to eat there. The staff are extremely busy and offer almost zero service, the food is a disaster, ...",
+          "author": "Sam",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "A place in Milan where you can have a drink and nibble on some quick dishes, both inside and outside... which hides a real theater inside where events...",
+          "author": "Edward Voskerichian",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "We came here for a bite, drink and a live concert (ticket bought much in advance) and we were impressed by how cozy this place is. Couples, families, ...",
+          "author": "Roberto Chiaveri",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LùBar",
+      "cat": "Bar",
+      "lat": 45.472704,
+      "lng": 9.200151,
+      "buzz": 59,
+      "area": "16",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lubar.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=638431635185314086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 02 8352 7769",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Got a seat in the garden, which is lovely in a sunny day :D\n\nDaily flower iced tea - €5.00\nIt is called iced tea, but it is not sweet! Which was a sur...",
+          "author": "Vikki Huang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very cute place close to the center of the city with excellent food, a lovely atmosphere and some exquisite drinks\ndrinks.\n\nThe food is up to par wi...",
+          "author": "Eli Maksoudian (Eli)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The atmosphere was PERFECT ! So beautifully created… Staff is lovely but make sure to make a reservation. We went for breakfast- menu is rather a very...",
+          "author": "Ozge CY",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mom Cafè",
+      "cat": "Bar",
+      "lat": 45.458798599999994,
+      "lng": 9.206095399999999,
+      "buzz": 58,
+      "area": "51",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant, intimate space offering cocktails & a buffet with finger foods, plus ve",
+      "summary": "Vibrant, intimate space offering cocktails & a buffet with finger foods, plus vegetarian options.",
+      "websiteUri": "http://www.facebook.com/MOM-Caf%C3%A8-40690217701",
+      "googleMapsUri": "https://maps.google.com/?cid=10088262865814151203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 12:00 AM",
+        "Tuesday: 6:00 PM – 12:00 AM",
+        "Wednesday: 6:00 PM – 12:00 AM",
+        "Thursday: 6:00 PM – 2:00 AM",
+        "Friday: 6:00 PM – 2:00 AM",
+        "Saturday: 6:00 PM – 2:00 AM",
+        "Sunday: 6:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It is a nice cocktail bar in the Porta Romana. Mostly the choice of youth as I have observed. The atmosphere is nice, chilled with Italian and modern ...",
+          "author": "Pelin Kahveci",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Incredible, probably one of the best bars in Italy and full of locals. Great drinks (€7-8) and free food/pizza/chips for hours. Brilliant service too....",
+          "author": "Alex",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent vibe and place to meet new people. Great beer. They will get you snacks and keep them coming, very friendly staff. Súper recommended",
+          "author": "Colombian Global Citizen",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garibaldi",
+      "cat": "Bar",
+      "lat": 45.463431899999996,
+      "lng": 9.188364199999999,
+      "buzz": 56,
+      "area": "2",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "148",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 148 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ristorantegaribaldi.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=8713920848317309569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+39 351 011 9994",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It's a very nice place and a wonderful place. We two boys go there and enjoy ourselves every day and I swear it's a lot of fun, man. We feel very rela...",
+          "author": "Noor Khan",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Service is top-notch, cuisin is very refined and the place is luxurious. I strongly recommend",
+          "author": "Nicolas de Maubeuge",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice place mashallah",
+          "author": "Amin Tune Official",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "BASE Milano",
+      "cat": "Bar",
+      "lat": 45.452422399999996,
+      "lng": 9.164232199999999,
+      "buzz": 53,
+      "area": "34",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://base.milano.it/",
+      "googleMapsUri": "https://maps.google.com/?cid=11855957408690502113&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Interesting modern spot with a big range of event activities. I can't put 5 stars because there was dirty almost everywhere and the security was stari...",
+          "author": "A. K.",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's an interactive and informative design week I have been to and mainly to the base Milano where I got to meet some amazing designer with some cool ...",
+          "author": "manikanta gutha",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Superb space, a bit disorganized at times (couldn’t find someone at reception or cloakroom, long queues at the bar at peak times etc), but still very ...",
+          "author": "George Ilias",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

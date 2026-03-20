@@ -1,0 +1,1187 @@
+{
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "nameKo": "암스테르담",
+  "lat": 52.3676,
+  "lng": 4.9041,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:08.041Z",
+  "brief": [
+    "<strong>Van Stapele Koekmakerij</strong>이(가) 암스테르담에서 Buzz 91으로 가장 뜨겁습니다. <strong>Winkel 43</strong> (Buzz 87)과 <strong>The Pantry</strong> (Buzz 83)이 뒤를 잇고 있습니다.",
+    "암스테르담의 핫존: Rokin 17, Noordermarkt 43, Leidsekruisstraat 21 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "암스테르담 인기 카테고리: <strong>바</strong> (6곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Van Stapele Koekmakerij",
+      "cat": "베이커리",
+      "lat": 52.371969799999995,
+      "lng": 4.8933504,
+      "buzz": 91,
+      "area": "Rokin 17",
+      "price": "€",
+      "rating": "4.8",
+      "reviews": "14.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 14.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "아늑하면서도 활기찬 분위기의 지역 제과점으로 특징적인 초콜릿 쿠키로 유명합니다.",
+      "summary": "아늑하면서도 활기찬 분위기의 지역 제과점으로 특징적인 초콜릿 쿠키로 유명합니다.",
+      "websiteUri": "http://www.vanstapele.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15200072436387562803&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 777 9327",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "줄 서는 쿠키 맛집. 충분히 그럴만한 맛집. 바로 구운 쿠키를 입에 넣으면 입안 가득 진한 초콜릿 풍미가 퍼지고 바삭하면서 부드러운 쿠키 식감에 놀라고 화이트 초콜릿의 달달함에 고개를 끄덕이게 된다. 쓴 커피 한잔이 생각난다. 달달한 쿠키와 커피와 먹으면 너무 좋겠다....",
+          "author": "손호영",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛잇어요. 처음 일요일에 갔을땐 줄이 너무 길어서 다른 일정 때문에 포기했고 다음날은 평일 오전 11시쯤 갔는데도 꽤 사람들이 모여있었지만 그래도 전날보단 훨씬 적어서 10분 정도 기다린것 같다. 4명이서 하얀 초콜렛을 까만 쿠키반죽 가운데 넣어 동그랗게 만드는 과정도...",
+          "author": "Ella",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "초코쿠키를..웨이팅해서 산다고...? 하면서 갔는데 wow 돈과 시간이 하나도 아깝지 않은 맛!!!!!!\n한국에서 먹어본적 없는 식감과 맛이에요🥹\n하나당 3유로 비싸다고 생각했는데 그만한 값어치가 있는 경험이었습니다. 또먹고싶어요...매장이 예뻐서 기다리는동안 구경하...",
+          "author": "Hajeong Cho",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Winkel 43",
+      "cat": "카페",
+      "lat": 52.3790944,
+      "lng": 4.8862844999999995,
+      "buzz": 87,
+      "area": "Noordermarkt 43",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "15.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 15.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "애플파이로 유명한 이 활기찬 카페 겸 바는 푸짐한 유럽식 스낵, 점심 및 저녁 식사를 제공합니다.",
+      "summary": "애플파이로 유명한 이 활기찬 카페 겸 바는 푸짐한 유럽식 스낵, 점심 및 저녁 식사를 제공합니다.",
+      "websiteUri": "http://www.winkel43.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=16418887331371252674&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 623 0223",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 1:00",
+        "화요일: AM 8:00 ~ AM 1:00",
+        "수요일: AM 8:00 ~ AM 1:00",
+        "목요일: AM 8:00 ~ AM 1:00",
+        "금요일: AM 8:00 ~ AM 2:00",
+        "토요일: AM 7:00 ~ AM 2:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "새해 첫날.\n우박과 비와 바람을 뚫고 걸어서 드디어 도착했어요. 어두운 길 저편에 반짝반짝 불빛이 켜진 눈에 띄게 예쁜 집. 우산을 쓰고 기다리는 사람들. 이 날씨에 이렇게 줄을 서서 기다릴만할까? 비를 맞으며 기다리기 힘들어 포장해왔어요.\n진짜진짜 바삭한 과자같은 식...",
+          "author": "손호영",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "네덜란드 여행 중에 3번이나 방문할 만큼 저에겐 맛있었어요~! 아메리카노 말고 그냥 커피가 더 맛있구요. 애플파이가 이렇게 맛있는지 처음 알았어요. 계속 먹고 싶은 맛입니다. 👍",
+          "author": "YOUNGCHAE KIM",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "포장해 왔어요~ 매장이 바쁠때에 따라서 포장 시간은 달라진다고 해요\n주말 밤에 갔는데 금방 받았어요!\n\n찐 사과가 그대로 살아있어요\n사과 본연에 맛이 잘 살아 있고\n시나몬과 크럼블이 잘 어울러져 있고\n많이 달지 않아서 담백하고 좋았어요!\n생크림이랑 잘 어울렸고, 전 느...",
+          "author": "Emill Eder",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Pantry",
+      "cat": "레스토랑",
+      "lat": 52.3634845,
+      "lng": 4.8849427,
+      "buzz": 83,
+      "area": "Leidsekruisstraat 21",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 9.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "테라스가 딸린 아늑한 분위기의 식당에서 직접 만든 푸짐한 전통 요리를 선보입니다.",
+      "summary": "테라스가 딸린 아늑한 분위기의 식당에서 직접 만든 푸짐한 전통 요리를 선보입니다.",
+      "websiteUri": "https://www.thepantry.nl/?redirect=yes",
+      "googleMapsUri": "https://maps.google.com/?cid=12767831181282150353&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 620 0922",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "서비스는 좋아요. 근데 음식은... 비슷한데 조금 다른 감자 3덩이에 미트볼 줍니다. 진심 맛이 없고 짠데 비싸요. 네덜란드 음식이 원래 그런건가봐요. 끝에 나오는 디저트도 진짜.. 달지도 않고 시큼한 애매한 맛.. 돈아깝습니다^^..",
+          "author": "Suejin “turtle” Han",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "블로그 보고 예약하고 갔는데 살짝 좁지만 분위기가 너무 아늑해서 좋았어요 :) 한국어 메뉴도 웹사이트에서 볼 수 있고 음식 하나하나 입맛에 딱 맞고 다 맛있어서 감동♥︎ 직원분들도 너무 쾌활하고 친절하셔서 기분 좋은 저녁 식사하고 왔네요 다음에도 오게 되면 꼭 다시 찾...",
+          "author": "SJ HONG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "완두콩스프와 비터발렌 극찬 평을 듣고 갔는데\n저는 네델란드 가정식에는 맞지 않은 것 같아요 ㅜㅜ\n절인 청어도 새로운 시도였다고 스스로를 칭찬합니다.\n그래도 친절하고 장식품이 많은 네델란드가 느껴지는 분위기에서 스테이크 배부르게 먹어서 좋았습니다.",
+          "author": "Hyun",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe Amsterdam",
+      "cat": "아메리칸",
+      "lat": 52.3620587,
+      "lng": 4.8829907,
+      "buzz": 82,
+      "area": "Max Euweplein 57-61",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "25.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 25.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 25.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "summary": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://cafe.hardrock.com/amsterdam/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=9758339633093310426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 888 1358",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:30",
+        "화요일: AM 9:00 ~ PM 10:30",
+        "수요일: AM 9:00 ~ PM 10:30",
+        "목요일: AM 9:00 ~ PM 10:30",
+        "금요일: AM 9:00 ~ PM 11:30",
+        "토요일: AM 9:00 ~ PM 11:30",
+        "일요일: AM 9:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "점심식사를 먹으러 갔습니다. 점원은 매우 친절합니다. 햄버거 , 립아이 매우 맛있습니다. 나초도 맛있는데 양이 매우 많습니다. 감자튀김음 미국 스타일입니다!",
+          "author": "hohopapa",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 맛있어요! 직원들도 친절하고 가격에 비해 양도 많고 퀄리티 좋아요! Ada라는 이름을 가진 여직원은 정말 친절해요",
+          "author": "메롱",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "살짝 비싸지만 친절하고 맛있었어요. 레전더리 베이컨치즈버거는 진짜 레전드입니다..",
+          "author": "사사",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Eye Filmmuseum",
+      "cat": "레스토랑",
+      "lat": 52.384347999999996,
+      "lng": 4.901276,
+      "buzz": 79,
+      "area": "IJpromenade 1",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 11.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "해안가에 있는 현대적인 문화 센터로, 방대한 네덜란드와 외국의 영화 및 영화 포스터 컬렉션을 볼 수 있습니다.",
+      "summary": "해안가에 있는 현대적인 문화 센터로, 방대한 네덜란드와 외국의 영화 및 영화 포스터 컬렉션을 볼 수 있습니다.",
+      "websiteUri": "https://www.eyefilm.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=12908095405107003065&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 589 1400",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00~10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "안에서 운하에 페리 다니는 걸 보면서 여유롭게 차나 맥주 한 잔 할 수 있는 카페가 있어요. 평일 낮이어서인지 많이 북적이지도 않고 넘 좋았습니다.",
+          "author": "Kyung Kim",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "한 큰 공간에서 영상 2편 나옵니다.\n이것때문에 방문하기에는 그렇고\n근처갔다가 편안하게 앉아서 즐기기에는 괜찮습니다.",
+          "author": "Hyun",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "거대한 흰색 우주선이나 파도를 형상화한 듯한 독특한 건축 디자인이다. 오스트리아의 건축 사무소 '델루간 마이슬(Delugan Meissl)'이 설계한 이 건물은 빛의 각도에 따라 그 모습이 시시각각 변하며, 강 건너편에서도 뚜렷하게 보일 정도로 강렬한 존재감을 뽐낸다....",
+          "author": "manul 마늘",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fabel Friet Runstraat",
+      "cat": "테이크아웃",
+      "lat": 52.3688273,
+      "lng": 4.8840617,
+      "buzz": 77,
+      "area": "Runstraat 1",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed outpost producing fried potatoes & croquettes, plus locally sourced & ho",
+      "summary": "Relaxed outpost producing fried potatoes & croquettes, plus locally sourced & homemade toppings.",
+      "websiteUri": "https://fabelfriet.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=5796399719670204058&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 303 1422",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 9:00",
+        "토요일: AM 11:00 ~ PM 9:00",
+        "일요일: AM 11:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "대기 줄이 길긴 한데 금방 빠지니까 한번 드셔보세요. 갓 튀긴 감자튀김이니까 맛이 없을 수가 없지요. 다만 솔직히 특별한 감자튀김은 아닌데 다들 먹으니까 먹는 느낌입니다.",
+          "author": "Woo - jun Park",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "파마산에 트러플 마요 추가했고, 대기는 5분 정도 걸렸어요. 음식은 상당히 빨리 나오는 편이고 맛도 나쁘지는 않지만 살짝 느끼하긴 합니다. 굳이 찾아갈 필요는 없는 것 같고, 주변이라면 방문 해볼만합니다:)",
+          "author": "JIHO KIM",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "매장내에 먹을 곳은 없고\n투고만 가능\n장소가 협소한데 사람도많고 줄도 길어서\n정신없어요..근데 일하는 친구들이 착하고 친절함\n감튀는 벨기에에서 먹은거랑 비슷하게 담백?하고\n엄청난 맛은 아님",
+          "author": "Iris",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Prix d'Ami.",
+      "cat": "카페",
+      "lat": 52.3768702,
+      "lng": 4.897145699999999,
+      "buzz": 77,
+      "area": "Haringpakkerssteeg 3",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 10.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Breakfast, toasted sandwiches & milkshakes served in a vast, easygoing hangout w",
+      "summary": "Breakfast, toasted sandwiches & milkshakes served in a vast, easygoing hangout with a cinema.",
+      "websiteUri": "https://www.prixdami.nl/?utm_source=GMB&utm_medium=organic&utm_campaign=website",
+      "googleMapsUri": "https://maps.google.com/?cid=6838805495389945681&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 1:00",
+        "화요일: AM 7:00 ~ AM 1:00",
+        "수요일: AM 7:00 ~ AM 1:00",
+        "목요일: AM 7:00 ~ AM 1:00",
+        "금요일: AM 7:00 ~ AM 1:00",
+        "토요일: AM 7:00 ~ AM 1:00",
+        "일요일: AM 7:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 완벽해요!\nPrix d’Ami는 모든 것이 완벽하게 돌아가는 곳 중 하나입니다. 흠잡을 데 없는 서비스, 친절하고 상냥한 직원, 편안하면서도 세심하게 만들어진 분위기까지.\n빵과 함께 계란 요리를 주문했는데, 간단한 요리처럼 보였지만 최고급 재료로 만든 요리는 정말...",
+          "author": "Elena Coppola",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 커피숍은 일찍 문을 열었을 뿐만 아니라 고객 서비스도 훌륭합니다. 음식은 물론 다양한 간자 제품, 액세서리도 판매하고 있습니다. 미국에서 암스테르담에 온 저에게는 정말 멋진 경험이었고, 커피숍을 고르신다면 꼭 한번 들러보시길 강력 추천합니다. 게다가 멋진 쇼핑 장소...",
+          "author": "Rani",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "안으로 들어서자마자 따뜻한 환영 인사를 받습니다. 아래층에서 다양한 메뉴를 주문할 수 있지만, 제 생각에는 일반적인 메뉴가 너무 적은 것 같습니다.\n\n세 개의 방으로 나뉘어 있는 이 컨셉은 정말 멋집니다. 한 방에서는 시끄러운 음악과 시끄러운 대화가 들리고, 다른 방에...",
+          "author": "Edz263",
+          "time": "4달 전"
+        }
+      ],
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xtracold Icebar Amsterdam",
+      "cat": "카페",
+      "lat": 52.3664368,
+      "lng": 4.8999302,
+      "buzz": 75,
+      "area": "Amstel 194",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 12.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorfully-lit bar where everything from the walls to the glasses are made out o",
+      "summary": "Colorfully-lit bar where everything from the walls to the glasses are made out of ice.",
+      "websiteUri": "https://www.xtracold.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3860678788094793762&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 320 5700",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:45~10:45",
+        "화요일: PM 3:45~10:45",
+        "수요일: PM 3:45~10:45",
+        "목요일: AM 11:45 ~ AM 1:00",
+        "금요일: AM 11:45 ~ AM 1:00",
+        "토요일: AM 11:45 ~ AM 1:00",
+        "일요일: AM 11:45 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "나쁘지 않지만 혹시나 술을 즐기지 않으시는 분이라면 절대 비추 혼자도 가지마세요 연인 혹은 친구 끼리 잠깐의 포토와 저녁후 아주 간단한 한잔을 위해서 라면 강추! 밖에서 술을 먹어야하는 분들이라면 나쁘지 않은 바 선택!",
+          "author": "김정현",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "입장권 사면 입구 바에서 칵테일한잔\n내부에서 맥주또는 보드카 두잔 마실수 있습니다\n솔직히 혼자가면 재미없네요 춥기만하고",
+          "author": "Sonagi",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "완전 헛소리였어. 알았더라면 절대 안 했을 거야. 그냥 호기심에 해본 건데, 굳이 추천해야 한다면 절대 안 할걸. 마지막에 들어가면 온갖 얼음 조각들이 있는 거대한 냉동고가 있고, 그게 전부야. 얼음으로 만든 잔에 담긴 차가운 맥주 한 잔을 마시는 게 다지. 솔직히 다...",
+          "author": "Giovanni Ragosta",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "더블트리 바이 힐튼 호텔 암스테르담 센트랄 스테이션",
+      "cat": "바",
+      "lat": 52.376571600000005,
+      "lng": 4.905489,
+      "buzz": 72,
+      "area": "Oosterdoksstraat 4",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 8.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed quarters in a high-end riverside property with a rooftop lounge, a resta",
+      "summary": "Relaxed quarters in a high-end riverside property with a rooftop lounge, a restaurant & a gym.",
+      "websiteUri": "https://www.hilton.com/en/hotels/amscsdi-doubletree-amsterdam-centraal-station/?SEO_id=GMB-EMEA-DI-AMSCSDI",
+      "googleMapsUri": "https://maps.google.com/?cid=5290486066160925256&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 530 0800",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약하고 나서 안좋은 얘기가 보여서 취소할까 고민을 했는데 불편한 점이 없어요. 위치는 최상이고 소음도 없고요. 직원분들도 친절합니다. 다만 둘째날 외출하고 와보니 청소가 안되어 있어서 실망은 했지만 따로 요청해서 수건만 바꿔주셨어요.\n장점에 비해 큰 문제는 아니었어요...",
+          "author": "이희숙",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부모님과 함께 방문한 더블트리 바이 힐튼호텔 암스테르담센트럴스테이션!\n로비 층고도 높고 가장 큰 장점은 중앙역에서 아주 가까워요! 루프탑에  바도 있어서 저녁에 야경즐기기도 좋습니다!\n조식도 훌륭하고 다만 주차는 투숙객도 유료입니다.",
+          "author": "제노스피노",
+          "time": "5달 전"
+        },
+        {
+          "rating": 1,
+          "text": "플래티넘 멤머로서 더블트리 많이 다녔지만\n이렇게 지하철 다니고 시끄럽고 좁고 최악의 호텔입니다.  직원은 불친절하고 정신업시 바빠보이며 대응도 잘 안됩니다",
+          "author": "JohnJohn",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 카사 암스테르담",
+      "cat": "바",
+      "lat": 52.3499527,
+      "lng": 4.9186039,
+      "buzz": 71,
+      "area": "Eerste Ringdijkstraat 4",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔하고 다채로운 객실을 갖춘 운하 인근 호텔로 캐주얼한 레스토랑, 루프탑 바, 카페를 이용할 수 있습니다.",
+      "summary": "깔끔하고 다채로운 객실을 갖춘 운하 인근 호텔로 캐주얼한 레스토랑, 루프탑 바, 카페를 이용할 수 있습니다.",
+      "websiteUri": "http://www.hotelcasa.nl/?utm_source=GMB&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=6558817380194148651&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 665 1171",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절한 스태프와 깨끗하고 넓은 객실, 그리고 작은 요청에도 빠르고 확실하게 응답하는 훌륭한 서비스가 돋보인 호텔. 건물 한 편이 학생들 하우징이어서 전반적으로 활기찬 분위기까지 좋았음. 할로윈 기간이어서 늦게까지 약간 시끄러웠지만 이것 또한 여행의 묘미!",
+          "author": "Dongwhan Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "객실도 깔끔하고 위치도 괜찮아요. 직원들도 친절하고 방도 넓었는데 물은 없습니다. 암스텔역에서 중앙역으로 바로 갈 수 있고 호텔에서 암스텔역까지 도보로 5분정도 걸려요. 조식도 종류가 많고 나쁘지 않았어요.",
+          "author": "김두현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "굉장히 높은 수준의 서비스와 좋은 Bedding의 호텔. 비행기가 캔슬되어 하루 늦게 도착했더니 예쁜 Amsterdam 와플통과 와플을 선물로 주셨음.\n\nAmstel 역이 바로 5분거리에 있어 Central까지 거리도 가깝고 정말 좋은 stay였음.\n\n호텔 staff의...",
+          "author": "Daniel Lim",
+          "time": "7년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Volkshotel",
+      "cat": "카페",
+      "lat": 52.353840899999994,
+      "lng": 4.911496,
+      "buzz": 71,
+      "area": "Wibautstraat 150",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish hotel offering modern rooms with free Wi-Fi, plus a restaurant, a bar & ",
+      "summary": "Stylish hotel offering modern rooms with free Wi-Fi, plus a restaurant, a bar & a rooftop terrace.",
+      "websiteUri": "https://www.volkshotel.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=3718753829332162652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 261 2100",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "그냥 구색 맞추기식이 아닌 제대로 된, 1층 카페와 공유 오피스, 7층은 루프탑바가 있는 식당 (아침, 점심, 저녁, 바 다 운영), 8층 루프탑엔 사우나 시설! 특히 이 노천탕이 있는 사우나가 너무 좋았습니다. 수영복 필수로 챙기셔야 하고 투숙객은 무료로 이용할 수 ...",
+          "author": "Unee An",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "호텔아닙니다. 모텔수준 인테리어를 나무로 만들었는데 청소도 재대로 하지 않아 벌레가 나와요. 총 4번 벌레를 발견했으나 지들 잘못이 아니라 도시가 원래 이렇다면서 헛소리 합니다.\n\n암스테르담 유명호스텔 갔는데 훨 깨끗하고 좋아요. 다만 여기는 예술하는 사람이 만들어서 ...",
+          "author": "ᄂᄂᄂᄃᄀᄋᄅᄂᄃᄋ (킹갓진)",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "공부하기 괜찮은데 음식 초이스는 많이 없어요",
+          "author": "유유",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LAB111",
+      "cat": "바",
+      "lat": 52.363589399999995,
+      "lng": 4.8673630999999995,
+      "buzz": 64,
+      "area": "Arie Biemondstraat 111",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lab111.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=6548101870624861687&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 616 9994",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:45 ~ AM 12:00",
+        "화요일: AM 9:45 ~ AM 12:00",
+        "수요일: AM 9:45 ~ AM 12:00",
+        "목요일: AM 9:45 ~ AM 12:00",
+        "금요일: AM 9:45 ~ AM 12:00",
+        "토요일: AM 9:45 ~ AM 12:00",
+        "일요일: AM 9:45 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "영화 제작사 형태의 맛있는 술집. 피자가 특히 맛있습니다.",
+          "author": "Hyun Taek Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 영화관과 레스토랑 모두 정말 좋았어요. 덕분에 아주 즐거운 시간을 보냈습니다. 영화 보기 전에 피자도 먹고 음료도 마셨어요. 분위기도 정말 좋았고, 특히 인테리어가 마음에 들었어요. 조용하고 편안한 분위기에서 영화 보기 전에 대화를 나누거나 저녁 식사를 할 수도 있...",
+          "author": "Arturo Santos",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁 시간을 즐기기에 정말 좋은 곳! 멋진 복고풍 분위기. 펑키한 영화도 많고, 자판기에서 무알콜 맥주도 다양하게 즐길 수 있어요.",
+          "author": "Veronika Hniličková",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Banketbakkerij Het Koekemannetje",
+      "cat": "베이커리",
+      "lat": 52.3688213,
+      "lng": 4.8839941,
+      "buzz": 63,
+      "area": "Runstraat 3",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "White-chocolate cookies served warm or sold in souvenir tins at a longstanding b",
+      "summary": "White-chocolate cookies served warm or sold in souvenir tins at a longstanding bakery/confectionery.",
+      "websiteUri": "http://www.hetkoekemannetje.nl/?utm_source=GMB&utm_medium=GMB&utm_campaign=GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=4157502304480148342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 775 0510",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 6:30",
+        "화요일: AM 10:30 ~ PM 6:30",
+        "수요일: AM 10:30 ~ PM 6:30",
+        "목요일: AM 10:30 ~ PM 6:30",
+        "금요일: AM 10:30 ~ PM 6:30",
+        "토요일: AM 10:30 ~ PM 6:30",
+        "일요일: AM 10:30 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 맛있는 쿠키예요! 암스테르담에서 스페인까지 비행기로 가져오곤 하죠. 너무 맛있어서 오븐에 데워 먹으면 더욱 맛있어요.\n\n갓 사온 쿠키는 5일 정도 보관할 수 있어요. 더 오래 보관하고 싶다면 냉동실에 최대 2개월까지 보관 가능하며, 먹고 싶을 때 오븐에 4분 정도...",
+          "author": "Frederique De Sousa",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "거부할 수 없을 만큼 맛있는 쿠키!\n\n저는 Banketbakkerij Het Koekemannetje의 쿠키에 완전히 반했어요. 정말 최고예요! 부드러우면서도 살짝 바삭한 완벽한 식감에 초콜릿 조각도 듬뿍 들어있거든요.\n진하고 풍부한 맛은 한 입 한 입이 마치 작은 선...",
+          "author": "sandrine armand",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "매장은 정말 잘 정돈되어 있지만, 주문은 하지 마세요! 몇십 유로나 주고 쿠키 한 상자를 주문했는데, 오래된 쿠키가 왔어요. 배송된 쿠키는 최소 나흘은 된 것 같았습니다. 전에 여기서 쿠키를 사면 며칠은 보관할 수 있었는데, 이번에 받은 건 정말 실망스러웠어요. 게다가...",
+          "author": "marleen bak",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Hoxton, Amsterdam",
+      "cat": "바",
+      "lat": 52.3718724,
+      "lng": 4.8874276,
+      "buzz": 62,
+      "area": "Herengracht 255",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "옛 운하 주택에 자리한 트렌디한 숙박 시설로 스타일리시한 객실, 캐주얼한 식당, 트렌디한 바를 이용할 수 있습니다.",
+      "summary": "옛 운하 주택에 자리한 트렌디한 숙박 시설로 스타일리시한 객실, 캐주얼한 식당, 트렌디한 바를 이용할 수 있습니다.",
+      "websiteUri": "https://thehoxton.com/amsterdam/herengracht/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonamsterdam",
+      "googleMapsUri": "https://maps.google.com/?cid=13445019940647713965&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 888 5555",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "나는 트립비토즈를 통하여 Roomy with canal view를 예약했다 그러나 카운터의 잘생긴 직원은 나에게 그것보다 밑의 등급의 작은 cozy with canal view 를 주었다  그 위치도 가장 구석에 있는 (엘레베이터를 내려 총 20개정도의 계단을  28k...",
+          "author": "JINJU YOO",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "친절하고 접근성 좋습니다",
+          "author": "SalSal Song",
+          "time": "9년 전"
+        },
+        {
+          "rating": 5,
+          "text": "저희는 혹스턴 호텔에서 며칠간 멋진 시간을 보냈습니다. 편안한 침대 덕분에 숙면을 취할 수 있었습니다.\n여자친구 생일을 맞아 호텔에서 세심한 선물과 손편지를 보내주셔서 더욱 특별한 추억이 되었습니다.\n객실은 아름답고 깨끗하며 세련된 빈티지 분위기를 자아냅니다. 또한, ...",
+          "author": "Peter Hazenberg",
+          "time": "2주 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holland Casino",
+      "cat": "레스토랑",
+      "lat": 52.3626138,
+      "lng": 4.8823020999999995,
+      "buzz": 62,
+      "area": "Max Euweplein 62",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "룰렛, 포커, 슬롯머신을 즐길 수 있고 밤에는 DJ 라이브 공연이 펼쳐지는 세련되고 현대적인 카지노입니다.",
+      "summary": "룰렛, 포커, 슬롯머신을 즐길 수 있고 밤에는 DJ 라이브 공연이 펼쳐지는 세련되고 현대적인 카지노입니다.",
+      "websiteUri": "https://hc.nl/vestigingen/amsterdam-centrum",
+      "googleMapsUri": "https://maps.google.com/?cid=8600040317836762737&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 88 090 0500",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ AM 4:00",
+        "화요일: AM 10:30 ~ AM 4:00",
+        "수요일: AM 10:30 ~ AM 4:00",
+        "목요일: AM 10:30 ~ AM 4:00",
+        "금요일: AM 10:30 ~ AM 4:00",
+        "토요일: AM 10:30 ~ AM 4:00",
+        "일요일: AM 10:30 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "5유로의 입장료가 있으며, 내부에서는 슬롯과 블랙잭 등 기본적인 게임을 할 수 있습니다. 주변에는 간단히 맥주를 마실 수 있는 바도 있으며, 이 곳에 입장하기 위해서는 드레스코드가 중요합니다.",
+          "author": "Kino",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "입장료 5유로.\n100유로 잃어서 슬픔.\n시설은 좋고 지하는 펍분위기...\n시간만 있었으면 더 놀았을텐데...",
+          "author": "김종민",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "200유로로 돈 좀 벌은듯 ㅋ",
+          "author": "천안서기",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "SAINT-JEAN Bakery",
+      "cat": "비건",
+      "lat": 52.3803056,
+      "lng": 4.884282400000001,
+      "buzz": 60,
+      "area": "Lindengracht 158h",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.saintjean.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=1072463508424207136&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 5:00",
+        "화요일: AM 8:00 ~ PM 5:00",
+        "수요일: AM 8:00 ~ PM 5:00",
+        "목요일: AM 8:00 ~ PM 5:00",
+        "금요일: AM 8:00 ~ PM 5:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: AM 8:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매장이 크지 않아서 빵을 주문하기 위해 기다렸습니다. 피스타치오 크루핀과\n딸기 바닐라 요거트 크림이 올라간 토스트, 커피 두 잔 주문했어요. 라떼도 괜찮았지만 아메리카노가 더 맛있었어요. 라떼는 오트, 아몬드, 코코넛 등 고를 수 있어요.\n매장내에 좌석은 3-4테이블이...",
+          "author": "이경하",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "생쟝 피스타치오크러핀에 빠져서 질식하고싶을 정도 매장 2번 방문해서 먹고 하나 포장해서 또 먹음 안에 피스타치오 스프레드가 정말 낭창하게 들어있고, 크로와상 겉에 발린 설탕까지 조화가 완벽함. 베리 올라간 커스타드 데니쉬도 맛있게 먹은 걸 보니 다른 패스츄리들도 기본 ...",
+          "author": "육민지",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "여기서 피스타치오 크로핀(?)이 유명해서 드디어 먹어봤습니다. 제가 갔을때는 직원분 뒤에 피스타치오 크로핀이 숨겨져있어서 혹시리도 안 보이시면 꼭 물어보는걸 추천드립니다. 맛은 정말 있습니다! 꾸덕하고 찐한 피스터치로 크림이 정말 예술입니다. 저는 계인적으로는 ‘솔티드...",
+          "author": "y g",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "제너레이터 암스테르담",
+      "cat": "카페",
+      "lat": 52.3608673,
+      "lng": 4.919017600000001,
+      "buzz": 58,
+      "area": "Mauritskade 57",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "전 대학 건물에 자리한 숙박시설로, 현대적인 객실과 도미토리, 개성 있는 카페와 지하 바가 있습니다.",
+      "summary": "전 대학 건물에 자리한 숙박시설로, 현대적인 객실과 도미토리, 개성 있는 카페와 지하 바가 있습니다.",
+      "websiteUri": "https://staygenerator.com/hostels/amsterdam?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Amsterdam",
+      "googleMapsUri": "https://maps.google.com/?cid=6578058689886109369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 708 5600",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "보안과 친절 청결 최고\n호스텔 입구, 엘베, 룸 복도, 룸 총 4번 카드키를 찍어야 방에 들어갈 수 있음\n직원 친절\n공원이랑 붙어있어서 산책하거나 낮잠자기 좋음\n혼자 여행와서 대만족한 숙소\n요리할 수 있는 부엌 없는 것만 아쉽지만 또올듯",
+          "author": "Sara Park",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "19년 5월에 이용했었습니다.\n너무 좋은 기억이 있어 늦게나마 리뷰 남깁니다.\n\n직원은 아주 친절했습니다. 제 생각에 네덜란드 사람은 모두 친절하다고 생각되요.\n이 호텔의 직원은 영어를 못하는 나에게도 책임을 다했어요. 심지어 내가 어느정도 이해를 했는데도요.\n저는 그...",
+          "author": "359",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "3층 침대 배정받았는데, 꽤 높았어요\n도미토리치고 굉장히 깨끗하고 여러 사람들과 어울리기 좋은 분위기였습니다\n바로 앞에 엄청 큰 공원도 있어서 산책하기도 좋아요",
+          "author": "rang lee",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Aloha",
+      "cat": "바",
+      "lat": 52.3777847,
+      "lng": 4.9096384,
+      "buzz": 58,
+      "area": "De Ruijterkade 151",
+      "price": "€",
+      "rating": "4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hawaiian-themed play center with 10-pin bowling, UV minigolf & laser tag, plus a",
+      "summary": "Hawaiian-themed play center with 10-pin bowling, UV minigolf & laser tag, plus a cocktail bar.",
+      "websiteUri": "https://www.aloha.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=8484685651093652112&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 760 7600",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "알로하 야광 미니 골프는 정말 놀라웠습니다. 코스는 깨끗하고 현대적이며, 블랙라이트 디자인 덕분에 일반 미니 골프보다 라운드 전체가 훨씬 더 흥미진진했습니다. 홀들은 다양하고 창의적으로 디자인되었으며, 약간의 페인트칠이 된 일반적인 장애물만이 아니었습니다.\n\n운영은 간...",
+          "author": "Kevin Hodapp",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 즐거운 저녁 시간을 보냈어요. 볼링은 괜찮았지만 (경쟁적인 레인을 기대하지는 마세요). 저희 일행은 메인 메뉴로 모듬 그릴을 시켰는데, 나쁘지는 않았지만 특별히 맛있지는 않았어요. 그 후에는 레이저 태그를 했는데, 정말 재밌고 체계적으로 잘 운영되고 있었어요. 세...",
+          "author": "Wouter Keesom",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저희는 주말에 암스테르담에 갔다가 이틀 밤 모두 이곳에 들렀습니다. 볼링은 정말 재밌었고, 골프도 해봤는데 그것도 못지않게 즐거웠습니다. 암스테르담 물가에 비해 가격도 비싸지 않아서 좋았습니다.\n\n볼링도 치고, 재밌게 놀면서 쉬고 싶다면 강력 추천합니다. 직원분들도 친...",
+          "author": "Alexander Ford",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chun Café Berenstraat",
+      "cat": "레스토랑",
+      "lat": 52.3704688,
+      "lng": 4.8839422,
+      "buzz": 57,
+      "area": "Berenstraat 8",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Petite bubble tea shop offering a variety of creative milk teas, plus coffee & s",
+      "summary": "Petite bubble tea shop offering a variety of creative milk teas, plus coffee & specialty drinks.",
+      "websiteUri": "https://chun-amsterdam.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6954035114121923986&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: AM 10:00 ~ PM 5:00",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "타로 밀크티 맛있음 전반적으로 가격대 높음. 카페 안은 매우 깔끔, 요즘 유행하는 한남동 스타일 카페 느낌. 안에 앉을 자리가 별로 없고 사람 많음",
+          "author": "Jasmine",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "암스테르담에서 한국식 음료를 원한다면 추천 하지만 30분 이상 줄서야 합니다 ㅎㅎㅎㅎ",
+          "author": "Sungwook Su",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "최근에 정말 특별한 샌드위치를 ​​먹어봤어요! 립아이 불고기 샌드위치는 제가 전에 먹어본 어떤 것과도 비교할 수 없을 정도로 훌륭했고, 진심으로 누구에게나 추천하고 싶어요. 풍미도 풍부하고 식감도 완벽했어요. 음식도 훌륭했지만, 샤리사라는 서버분의 서비스도 정말 최고였...",
+          "author": "King Vlogs",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "에덴 호텔 암스테르담",
+      "cat": "바",
+      "lat": 52.3668376,
+      "lng": 4.8986899,
+      "buzz": 57,
+      "area": "Amstel 144",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "아늑한 객실을 갖춘 강변호텔로 여유로운 분위기의 로비 바, 브라세리, 무료 Wi-Fi를 이용할 수 있습니다.",
+      "summary": "아늑한 객실을 갖춘 강변호텔로 여유로운 분위기의 로비 바, 브라세리, 무료 Wi-Fi를 이용할 수 있습니다.",
+      "websiteUri": "https://www.leonardo-hotels.com/amsterdam/leonardo-eden-hotel-amsterdam-city-center",
+      "googleMapsUri": "https://maps.google.com/?cid=11105840629229533852&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 530 7878",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "근처에 알버트하인 마트도 가까이 있고 베이커리, 트램정류소도 가깝다. 주변에 식당과 바가 많아 소음을 우려했으나 거의 소음은 없었다.냉장고가 없고 환경보호를 위해 3일에 한번 청소를 하는것에 동의함. 그러나 새수건과 물을 매번 요청해야해서 오히려 불편했다. 정소한 날 ...",
+          "author": "JH SONG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "편리함",
+          "author": "Dongsub Yi",
+          "time": "9년 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치가 좋아서 여러 곳을 걸어서 쉽게 갈 수 있었어요.\n제가 묵었던 방은 더블룸이었는데, 공간 활용도가 뛰어나면서도 실용적이었어요.\n수납공간이 제한적이라 짐은 가볍게 싸는 게 좋을 것 같아요.\n최소한의 인원만 숙박할 수 있도록 설계된 것 같아요.\n창문을 열어 환기할 수...",
+          "author": "Rick Browne",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

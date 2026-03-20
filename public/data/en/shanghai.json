@@ -1,0 +1,2580 @@
+{
+  "id": "shanghai",
+  "name": "Shanghai",
+  "nameKo": "상하이",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:35.477Z",
+  "brief": [
+    "<strong>Starbucks Reserve Roastery</strong> is the hottest in Shanghai with Buzz 77. <strong>Cejerdary</strong> (Buzz 76) and <strong>Xiejia Courtyard</strong> (Buzz 76) follow closely.",
+    "Top category in Shanghai: <strong>Chinese</strong> (19 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Starbucks Reserve Roastery",
+      "cat": "Cafe",
+      "lat": 31.2305679,
+      "lng": 121.4614034,
+      "buzz": 77,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "676",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 676 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://roastery.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=2024586190124213720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Starbucks Reserve Roastery Shanghai is a must-visit for any Starbucks fan, but even beyond that, it is an impressive experience for anyone who appreci...",
+          "author": "daddydrives",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Starbucks Reserve Roastery Shanghai is a two-story, 30,000-square-foot coffee destination that offers an immersive and theatrical experience. It i...",
+          "author": "Doug Ho",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Although it is no longer the biggest Starbucks Reserve Roastery in the world.  The massiveness of this place cannot be deny.  It unique designs, food,...",
+          "author": "Wilko Jack",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Starbucks Reserve Roastery 星巴克臻选上海烘焙工坊",
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cejerdary",
+      "cat": "Restaurant",
+      "lat": 31.233940299999997,
+      "lng": 121.4899597,
+      "buzz": 76,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "164",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 164 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=704557026448222961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cejerdary is a dream for crab lovers, especially those who crave rich, creamy hairy crab roe. Every dish was full of depth and perfectly balanced. The...",
+          "author": "Makara Thanva",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Of all the crab noodle places in Shanghai downtown, this place had the richest flavour. The rice dish was also excellent. The crab was overpriced give...",
+          "author": "ERIC LEE",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "The social media hype surrounding this place borders on hysteria - a global feeding frenzy of filters, hashtags, and overexposed crab roe. Naturally, ...",
+          "author": "eddie chan",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xiejia Courtyard",
+      "cat": "Chinese",
+      "lat": 31.233919999999994,
+      "lng": 121.48995000000001,
+      "buzz": 76,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "164",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 164 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5393555840280527554&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6969 7777",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Personally I like Rice more than Noodles here. But both are special. We should try once. They have more menu but we just hace two persons.. so we can ...",
+          "author": "Silvia Van",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The crab roe noodles were absolutely delicious. The sauce was rich and creamy, with a deep, savory crab flavor that felt very authentic. The crab roe ...",
+          "author": "Daniel",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I keep coming back here for few times during my short trip because the food is amazing, especially the crab noodles and the drunken crab which the cra...",
+          "author": "Thao Ho",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Fellas",
+      "cat": "Restaurant",
+      "lat": 31.23247,
+      "lng": 121.49128,
+      "buzz": 74,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 193 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3993443004035399025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6316 9119",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I had so many amazing, memorable meals in Shanghai, every single one picked by my sister, who lives there and clearly knows where to eat. Then I took ...",
+          "author": "Linda C.",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The Fellas Terrace is one of those places that instantly wins you over with its setting. Perched above the Bund, it offers a stunning outdoor terrace ...",
+          "author": "JC",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visiting Shanghai we enjoyed delicious innovative cocktails at The Fellas rooftop Bar. A very friendly and elegant place. We only had drinks but they ...",
+          "author": "Rosileia",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Qingmeiju Muslim Restaurant",
+      "cat": "Chinese",
+      "lat": 31.233617,
+      "lng": 121.47002099999999,
+      "buzz": 74,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "135",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 135 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15423943080162567649&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6358 2969",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I ate at Qingmeiju Muslim Restaurant, and my experience was excellent. I tried the beef fried rice and kebabs, and the taste was delicious and full of...",
+          "author": "The Explorer",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Halal Lanzhou beef noodles and beef dumplings with huge portions. The braised beef was better than the pickled cabbage noodles. The cucumber salad was...",
+          "author": "Mana Jalali",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing halal Chinese food, we ordered the beef Noodles and beef dumplings. Both were very good. We don't speak Chinese but managed to order and commu...",
+          "author": "Rayhaan Moughal",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jia Jia Tang Bao",
+      "cat": "Chinese",
+      "lat": 31.234576999999998,
+      "lng": 121.47082099999999,
+      "buzz": 73,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4297225289912619030&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6327 6878",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:30 PM",
+        "Tuesday: 9:00 AM – 9:30 PM",
+        "Wednesday: 9:00 AM – 9:30 PM",
+        "Thursday: 9:00 AM – 9:30 PM",
+        "Friday: 9:00 AM – 9:30 PM",
+        "Saturday: 9:00 AM – 9:30 PM",
+        "Sunday: 9:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The xiao long bao (soup dumplings) were one of the best things I've had in life!!! It's been a year since I had them and still every time I think of t...",
+          "author": "Shaguna Dhall",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The crab noodles are a standout dish—rich, flavorful, and generously coated in sauce. However, since the dish is quite rich and contains seafood, thos...",
+          "author": "Ngọc Đoànn",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Must try in Shanghai, this might be the best meal i have during my 5 days in this city. Signature dish is crab noodle and xiao long bao.\nI tried the p...",
+          "author": "Duy Thái Ngô",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY"
+    },
+    {
+      "name": "Speak Low",
+      "cat": "Restaurant",
+      "lat": 31.214838999999998,
+      "lng": 121.465899,
+      "buzz": 73,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "168",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 168 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1053824712565143297&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Was recommended this bar from a friend, and decided to find it! Didn't expect it to be a hidden bar, and the roadworks there made it even harder!\n\nYou...",
+          "author": "Jeremy Teng",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Enter the shop, go behind the library and then click where you are.\nUnfortunately there was some queue, as the place was quite crowded, but we waited ...",
+          "author": "Matteo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had the privilege to visit both levels here, drinks are mostly classics with a small twist, the negroni here had a touch of chinese tea giving a flora...",
+          "author": "Afterglow",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "CAPTAIN BAR",
+      "cat": "Bar",
+      "lat": 31.235313,
+      "lng": 121.48944999999999,
+      "buzz": 72,
+      "area": "福州路37号",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "209",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 209 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15938323592789770625&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 5053",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 6:00 AM",
+        "Tuesday: 5:00 PM – 6:00 AM",
+        "Wednesday: 5:00 PM – 6:00 AM",
+        "Thursday: 5:00 PM – 6:00 AM",
+        "Friday: 5:00 PM – 6:00 AM",
+        "Saturday: 5:00 PM – 6:00 AM",
+        "Sunday: 5:00 PM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "a great rooftop bar mainly known for its impressive views over Pudong, and it delivers on that promise. It is easy to find, clearly signposted, and lo...",
+          "author": "Mindful Cooking",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It’s located at the rooftop of an old building and the staircase walking up there will really make you feel you’re coming to the wrong place. But once...",
+          "author": "siauhwa tew",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Amazing view of the skyline and casual vibes.\nToo hot sit outside in July -Aug even after sunset  but there is a big fan helping a bit. The western fo...",
+          "author": "HANE Xxxx",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lailai Snack Dumpling",
+      "cat": "Chinese",
+      "lat": 31.236185000000003,
+      "lng": 121.47731299999998,
+      "buzz": 71,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "374",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 374 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17297651906908957208&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:30 PM",
+        "Tuesday: 8:00 AM – 9:30 PM",
+        "Wednesday: 8:00 AM – 9:30 PM",
+        "Thursday: 8:00 AM – 9:30 PM",
+        "Friday: 8:00 AM – 9:30 PM",
+        "Saturday: 8:00 AM – 9:30 PM",
+        "Sunday: 8:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here after seeing many great reviews, and it definitely lived up to the hype.\nI ordered the crab xiaolongbao and a bowl of shrimp and crab wonton...",
+          "author": "Yulia Esterlita",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐2024 Michelin⭐\nCrab Xiao Long Bao(8pac) ¥46/NT$209\nLittle Crab & Pork Wonton(10pac) ¥32/NT$145\nDuck Blood Soup ¥15/NT$68\nFried Pork Steak ¥25/NT$114\n...",
+          "author": "Xi Ling",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Arrived @ 4:50pm on a Sunday to avoid the peak rush. Queue was quick to move, waited about 20 minutes.\n\nFried pork cutlet (10/10) - Meat was juicy,  t...",
+          "author": "Eric K",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hakkasan",
+      "cat": "Chinese",
+      "lat": 31.2383985,
+      "lng": 121.48969169999998,
+      "buzz": 70,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "234",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 234 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hakkasan.com/shanghai/",
+      "googleMapsUri": "https://maps.google.com/?cid=7027879537208080111&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 5888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 5:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Hakkasan Shanghai — A Disappointing Experience\n\nOur experience at Hakkasan Shanghai was, unfortunately, below average overall and quite disappointing ...",
+          "author": "Alya",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hakkasan (外滩18号店)\n\n📍 Excellent location — right across from the Bund with postcard-worthy views. Managed to get a window seat, though the windows are...",
+          "author": "L Chan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hakkasan Shanghai is an absolute gem that delivers on every front. The restaurant’s interior design is stunning, a perfect blend of modern elegance an...",
+          "author": "JC",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Mr&Mrs Bund",
+      "cat": "Restaurant",
+      "lat": 31.23844,
+      "lng": 121.48979000000001,
+      "buzz": 70,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "125",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 125 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10753692364766140349&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 9898",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here in Xmas day with only a 30m ahead booking. Dining room was opulent with a nice ambience with staff in jeans to offset the strictly fine dini...",
+          "author": "Dr Clarence Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful restaurant in the Bund district of Shanghai.  I came for a late Saturday brunch.  Ordered 3 course set menu.  Superb Caesar salad, lamb chop...",
+          "author": "Tom Barber",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mr & Mrs Bund is a renowned modern French eatery in Shanghai by 3-Michelin-star chef Paul Pairet, located on the 6th floor of the historic Bund 18 bui...",
+          "author": "Drama Queen",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lost Heaven Bar",
+      "cat": "Chinese",
+      "lat": 31.2324333,
+      "lng": 121.4906521,
+      "buzz": 69,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "512",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 512 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15652975185761125642&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6330 0967",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Tuesday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Wednesday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Thursday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Friday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Saturday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM",
+        "Sunday: 11:00 AM – 1:30 PM, 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lost Heaven is a beautiful and memorable dining experience. Tucked away near the Bund, the entrance is discreet, but once inside, the atmosphere is st...",
+          "author": "Mindful Cooking",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very nice place for dinner for just the 2 of us. The lighting was on darker side so it felt very cosy on a cold Feb 2026 night… the food was really ...",
+          "author": "David G Chew",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hidden little gem was a great find ,as a visitor to this great city and to find an amazing restaurant near our hotel was just great, the service ...",
+          "author": "Papa",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bella Napoli",
+      "cat": "Italian",
+      "lat": 31.230081,
+      "lng": 121.456704,
+      "buzz": 69,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 203 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bellanapoli-sh.com/?a=Gallery",
+      "googleMapsUri": "https://maps.google.com/?cid=16162906190510717926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 5289 0806",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Italian oasis in Shanghai! Italian manager, Italian patrons, authentic Italian cuisine. Spaghetti Puttanesca is one of my guilty pleasures - easy to m...",
+          "author": "Will Gant",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Dianping ratings were pretty high and my expectations were raised the moment I stepped into the restaurant, seeing the whole European vibes in the dec...",
+          "author": "Daphne Yeo",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Quite surprised by the lack luster of the dishes that I ordered. (Napoli Salad, Salmon with Capers & Lasagna)  I was really expecting much more flavor...",
+          "author": "Monika Evans",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Weixiangzhai",
+      "cat": "Chinese",
+      "lat": 31.220724999999995,
+      "lng": 121.46987499999999,
+      "buzz": 68,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "339",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 339 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.timeoutshanghai.com/venue/Restaurants-Chinese-Chinese/56716/Wei-Xiang-Zhai.html",
+      "googleMapsUri": "https://maps.google.com/?cid=3149463789255130782&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6482 8236",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:30 PM",
+        "Tuesday: 10:00 AM – 9:30 PM",
+        "Wednesday: 10:00 AM – 9:30 PM",
+        "Thursday: 10:00 AM – 9:30 PM",
+        "Friday: 10:00 AM – 9:30 PM",
+        "Saturday: 10:00 AM – 9:30 PM",
+        "Sunday: 10:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "麻酱面 really is top notch. its one of the best if not the best. the sauce is really balance, i order the set that comes with the soup and the meat cube....",
+          "author": "AriesAffair Loki",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "**Review:**\n\nThis Chinese restaurant was a pleasant surprise! For just 100 yuan, we ordered five dishes, and while not everything was perfect, some we...",
+          "author": "М М",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was the best meal we had in Shanghai, Michelin bib gourmand 5 years in a row for a reason. Super good sesame noodles and dumplings, curry beef soup...",
+          "author": "krszmc",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Di Shui Dong",
+      "cat": "Chinese",
+      "lat": 31.221214300000003,
+      "lng": 121.4601398,
+      "buzz": 68,
+      "area": "卢湾区 Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "185",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 185 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7259603311533757686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6253 2689",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were advised by a friend that this was the go-to place for traditional Hunan food in Shanghai. It was both good and cheap.\nHe was right. There were...",
+          "author": "Patrick Khaw",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Back in 2006 till 2026, the taste still the same…. All time favorite place in shanghai… semua nya enak enak",
+          "author": "Lil miss dragon",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place gets a solid \"5\". Certainly order the dry rub ribs... suggest ordering 2 per person at the start & again near the end of your dinner so the...",
+          "author": "AZ Dave",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "海底捞",
+      "cat": "Restaurant",
+      "lat": 31.235577900000003,
+      "lng": 121.4747182,
+      "buzz": 68,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "142",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 142 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.haidilao.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13040316310122253969&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6361 7188",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited Haidilao Hotpot on Nanjing Road in central Shanghai. We came across the restaurant by chance and had no problem getting a table.\nThe staff ...",
+          "author": "Li Nh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good food with the best so far in Shanghai. All were courteous and helpful. The meat selection is great and the soup bases are tasty. You can make you...",
+          "author": "C Cleary",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I eat haidilao in China for the first time. Because I used to ate in Indonesia.\nI enjoy this dinner. Order 2 soups. Tomato and chicken n pork soups. A...",
+          "author": "Aries Susanto",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shanghai Grandmother Restaurant",
+      "cat": "Chinese",
+      "lat": 31.235477,
+      "lng": 121.489036,
+      "buzz": 68,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "813",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 813 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://citynotes.me/2017/shanghaigrandmother",
+      "googleMapsUri": "https://maps.google.com/?cid=14598701782296057142&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 6613",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Shanghai Grandmother Restaurant on Fuzhou Road is a genuine local gem that we found ourselves returning to multiple evenings during our stay at the ne...",
+          "author": "D Frolov",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great place for classic Shanghainese comfort food at very good prices. Simple, home-style dishes full of flavor. Friendly, quick service and a very lo...",
+          "author": "Gustavo Moure",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Dropped by for a simple dinner after walking the Bund. It was 8pm and there was no lineup. We were seated promptly and service was quick and attentive...",
+          "author": "J C",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nanjing Dumpling Spicy Hot Pot",
+      "cat": "Chinese",
+      "lat": 31.200901999999996,
+      "lng": 121.44647400000001,
+      "buzz": 66,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "63",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 63 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5162686740278679622&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6473 5648",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:30 PM",
+        "Tuesday: 10:00 AM – 9:30 PM",
+        "Wednesday: 10:00 AM – 9:30 PM",
+        "Thursday: 10:00 AM – 9:30 PM",
+        "Friday: 10:00 AM – 9:30 PM",
+        "Saturday: 10:00 AM – 9:30 PM",
+        "Sunday: 10:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dumplings are delicious. The best we've had. Don't worry if it looks busy at the front we got escorted through the kitchen to a back room to dine. Men...",
+          "author": "Liam Corrigan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Easily the best dumplings I’ve ever had. Absolutely adorable and tiny shop. Mostly full with local people. Wonderful owner. Just go and check it out.",
+          "author": "Nic Hallberg",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Xiao Long Bao of the city (and the best ones I’ve ever had 🫶🏻） try the meat soup dumplings and the crab dumplings ! So amazing",
+          "author": "Lucie Van Damme",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercato",
+      "cat": "Restaurant",
+      "lat": 31.23417,
+      "lng": 121.49076000000001,
+      "buzz": 66,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.7",
+      "reviews": "78",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 78 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6263213587228080897&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 9922",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fine dining. We liked pizza, burata, pan seared snapper. Arrive early to get a window table for a great view of the Bund light up. Thanks to manager E...",
+          "author": "Eric Quah",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sooo yummy!!! An authentic italian fine dining overlooking the Bund. The ambiance is amazing. Food is sooo good too. My favorite was the octopus start...",
+          "author": "Maryam The Traveller",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Italian cuisine here is top-notch, and the service is highly professional. I tried the nine-course menu, and every dish was beautifully presented ...",
+          "author": "Thang Do",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bar Rouge",
+      "cat": "Bar",
+      "lat": 31.238421999999996,
+      "lng": 121.48966899999999,
+      "buzz": 66,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "389",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 389 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12135261876874236519&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6339 1199",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 1:00 AM",
+        "Tuesday: 5:00 PM – 1:00 AM",
+        "Wednesday: 5:00 PM – 2:00 AM",
+        "Thursday: 5:00 PM – 2:00 AM",
+        "Friday: 5:00 PM – 2:00 AM",
+        "Saturday: 5:00 PM – 1:00 AM",
+        "Sunday: 4:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nice club n bar in Shanghai The Bund area, with a great view of Shanghai city in the night from the roof top.\nLots of drinks options by skilled barten...",
+          "author": "Yulia Esterlita",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A refined nightlife venue. Bar Rouge offers a stylish evening atmosphere with well-prepared, flavorful drinks. Prices are slightly higher, but in line...",
+          "author": "M. Linden",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Cool place on the bund, but the lights of the buildings on the other side of the river were turned off, so the view wasn't as great as previously.\nThe...",
+          "author": "Christine Andrews",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 4
+    },
+    {
+      "name": "Polux by Paul Pairet",
+      "cat": "French",
+      "lat": 31.220902000000002,
+      "lng": 121.475109,
+      "buzz": 65,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "112",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 112 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.poluxbypp.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5537133814252139612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6333 9897",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Polux by Paul Pairet is fuss-free French cuisine at its best in Shanghai. I’ve been here many times and it has never disappointed. The lamb racks are ...",
+          "author": "Eric Chan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Be careful with shady service here. We had 3 meat dishes that should come with 3 sides. We ordered fries, mash potatoes and spinach. Got 2 fries and a...",
+          "author": "Somphon Potisophon",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was in Shanghai for only three days. In those three days, I managed to eat at this restaurant three times. It’s the most delicious restaurant with t...",
+          "author": "Sohrab Ibrahimov",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bread N Butter",
+      "cat": "Bakery",
+      "lat": 31.217914,
+      "lng": 121.46211100000001,
+      "buzz": 65,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "66",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 66 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3503956967400716361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Commonly referred to as \"the bakery with the green bags,\" this brand has become a viral sensation across China and Korea for its French-inspired luxur...",
+          "author": "Arief Ramon",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Butterful & Creamorous stands out in Shanghai for pastries that feel unapologetically indulgent yet technically precise. The beef wellington pastry is...",
+          "author": "Paul Leong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great bakery! Lots of pastry, bread, and cake choices. The shop looks amazing, prices are reasonable. I bought basque cheesecake and truffle puff past...",
+          "author": "Rann Rito",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taotaoju",
+      "cat": "Chinese",
+      "lat": 31.234530000000003,
+      "lng": 121.47326,
+      "buzz": 65,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "82",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 82 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11360901797246104218&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "On our last night in Shanghai, my family and I decided to have dimsum and tried Taotaoju.\n\nThe restaurant is in a nice mall. Although the staff didn't...",
+          "author": "Joseph Tan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Iconic Cantonese Dim Sum at Tao Tao Ju! 🥢 Their giant Har Gow is 10/10—thin skin and bursting with shrimp. The Red Shrimp Rice Roll looks great but w...",
+          "author": "Chay N.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tao tao Ju was famous in Guang Zhou.. so I decided to try this in Shang hai for their dim sum and roast goose.\n\nThe dim sum standard is really good, p...",
+          "author": "joe fong",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Masala Art",
+      "cat": "Indian",
+      "lat": 31.225444999999997,
+      "lng": 121.46677,
+      "buzz": 65,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "426",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 426 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16873314706121735061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6327 3571",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nice place, the meats and the fishes are awesome. Cool cheesecake. The staff is serious and competent. Superb experience. Service is a bit slow, mediu...",
+          "author": "Johnny Jean",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food taste is great. I tried butter naan, paneer butter masala and alugobhi curry. But prices felt to be too expensive. Recommend their Mango Lassi. A...",
+          "author": "S Mendis",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice décor and pleasant ambiance. The staff , a team of Chinese ladies and an Indian gentleman 0 are generally courteous and professional. Prices are ...",
+          "author": "rohan nag",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goodfellas",
+      "cat": "Restaurant",
+      "lat": 31.232580000000002,
+      "lng": 121.49143000000001,
+      "buzz": 65,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "116",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 116 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18141389773191315348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 2188",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went twice. First time seated downstairs and second time, we took the upstairs view. The service at the lower floor was exceptional. Must try - tir...",
+          "author": "EMilY",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We always eat here whenever we are in Shanghai!\n\nThe food is always good as is the service and the host: Claudio is really friendly and knowledgeable!...",
+          "author": "Christopher O'Connor",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "We were very much looking forward to the dinner at your restaurant, unfortunately we were totally disappointed. We ordered the lasagne and the 600gm t...",
+          "author": "Andrew Chew",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chongqing Gaolaojiu Hot Pot",
+      "cat": "Restaurant",
+      "lat": 31.235719000000003,
+      "lng": 121.48246799999998,
+      "buzz": 65,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "113",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 113 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15828204027816703142&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6330 9993",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We waited for an hour and a half to get a table. We ordered the Level 1 Spicy broth and the Tomato broth.\n​I don’t usually eat Malatang, but the flavo...",
+          "author": "Steve Son",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chongqing Gaolaojiu Hot Pot in Shanghai offers an authentic and flavorful Chongqing-style hot pot experience. The restaurant is praised for its fresh ...",
+          "author": "Brandon Ho",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "First hotpot experience in Shanghai and it surely didn't disappoint! We ordered the chicken & mala broth. For mala, you could choose different levels ...",
+          "author": "YY",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xibo",
+      "cat": "Chinese",
+      "lat": 31.217208600000003,
+      "lng": 121.4478702,
+      "buzz": 64,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "109",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 109 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12975093594234032164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 5403 8330",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Tuesday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Wednesday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Thursday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Friday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Saturday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+        "Sunday: 12:00 – 2:30 PM, 6:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My favorite restaurant in Shanghai!!!! The food is absolutely delicious, the cocktails are divine and the owner is the best! She is from the region he...",
+          "author": "Julia Naastepad",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Superb Halal option in Shanghai, serving tasty xinjiang cuisine. Highly recommend the Xibonese stew and the milk tea (salty option was great). Lamb ch...",
+          "author": "Jean Y",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tasty west Chinese food with a lot of variety.\nPortions are good for the price.\nService was nice and friendly.\nWe didn't have to wait long for our foo...",
+          "author": "TheHentaiCookie",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Latina Brazil Barbecue Music Restaurant",
+      "cat": "Restaurant",
+      "lat": 31.223373000000002,
+      "lng": 121.45133,
+      "buzz": 64,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "61",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 61 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6268203981559793677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I recently had the pleasure of dining at Latina Brazilian Steakhouse in Shenzhen, and it was truly an unforgettable experience. From the moment I walk...",
+          "author": "Ronny Oliveira",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good service, the restaurant was full but the the service as still prompt.\nFood was delicious and freshly prepared.\nWe enjoyed our time there and will...",
+          "author": "Shinta J",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommended for anyone who wants to eat meat, Brazilian style barbecue. Quite pricey though if you’re big eater it’s worth it",
+          "author": "Saruul Bay",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The House of Roosevelt",
+      "cat": "Chinese",
+      "lat": 31.240389999999998,
+      "lng": 121.489972,
+      "buzz": 64,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "78",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 78 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://27bund.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14456014193795215472&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 2322 0800",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We recently discovered and visited this skybar and we loved the view. The music was great too. Also we tried a signature cocktail which is called the ...",
+          "author": "Ozan Sezen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Shanghai in the roaring 1920s. The Bund is full of swagger, colonial architecture, horse-drawn carriages (or something like that), and Jardine Matheso...",
+          "author": "The Wandering Tofu",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "As someone who enjoys Michelin-starred restaurants, fine dining, and high-end sushi experiences, every visit to Shanghai is a thrill for me.\nDuring th...",
+          "author": "YockSamDong KIM",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tajine Morocco Restaurant & Lounge",
+      "cat": "Restaurant",
+      "lat": 31.23247,
+      "lng": 121.49128,
+      "buzz": 64,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "231",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 231 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7297097590444542059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6339 0957",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A Wonderful Moroccan Halal Dining Experience in Shanghai😋👍\nMy friend took me to Shanghai’s only Moroccan restaurant, and it was amazing! This 11-yea...",
+          "author": "Jin Yu",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Very welcome staff and the place has Moroccan ambience to it.\n\nThe food however is average at best but being way too overpriced makes me harsh with th...",
+          "author": "Suhail Alablam",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried this Moroccan spot and it was amazing! The food was full of flavor—especially the Tajine, which was super tender, and the couscous was so light ...",
+          "author": "Muneeb Ahmed",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lillian Cake Shop",
+      "cat": "Bakery",
+      "lat": 31.2349037,
+      "lng": 121.47364719999999,
+      "buzz": 63,
+      "area": "People's Square",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "99",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 99 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8136056416060742086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6359 1678",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tarts that are baked to perfection!\n🔸Portuguese egg tarts are creamy egg custard filled in a basket like croissant! It found its way to China through...",
+          "author": "Ashwini U K",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great egg tarts (tan-tha). Tried the original flavor and they certainly rank as one of the best that I’ve tried in several countries. Would love to tr...",
+          "author": "J C",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Quite nice bakery also for westerners. Has a mix of Chinese and western pastries.",
+          "author": "Random Engineer - photographer",
+          "time": "a year ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garlic Turkish Restaurant",
+      "cat": "Restaurant",
+      "lat": 31.204154099999997,
+      "lng": 121.4475087,
+      "buzz": 63,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "120",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 120 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.garlicshanghai.com/index.php",
+      "googleMapsUri": "https://maps.google.com/?cid=2422844264165271331&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:30 PM",
+        "Tuesday: 10:30 AM – 10:30 PM",
+        "Wednesday: 10:30 AM – 10:30 PM",
+        "Thursday: 10:30 AM – 10:30 PM",
+        "Friday: 10:30 AM – 10:30 PM",
+        "Saturday: 10:30 AM – 10:30 PM",
+        "Sunday: 10:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place has a really nice vibe, the food is delicious, and the portions are generous, and the staff are friendly",
+          "author": "Noura Safar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "An elevated Mediterranean restaurant with great selection of wines (including some Turkish options) and unique dishes beyond your usual hummus and keb...",
+          "author": "HANE Xxxx",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Garlic is one of the best restaurants in Shanghai! Delicious food, great service, and the Turkish owner is extremely polite and friendly. Highly recom...",
+          "author": "Ohoud Aziz",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "弄堂面馆",
+      "cat": "Restaurant",
+      "lat": 31.226445,
+      "lng": 121.45895800000001,
+      "buzz": 63,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "55",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 55 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14994062956404798421&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My friends wanted to visit here because they said it’s really popular & yummy. We visited on Wednesday at around 7.45pm. There was still quite a lot o...",
+          "author": "lydia bae",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "There was a huge line when we arrived but luckily it goes quickly. You order at the counter and then an auntie will help you find a seat. We got a bow...",
+          "author": "Stephanie",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's not a trip to Shanghai without stopping here. One of the best noodles in town! They even gave us a free drink!",
+          "author": "Paul Ling Sing Zan",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "卡露东北四季饺子王",
+      "cat": "Chinese",
+      "lat": 31.205070000000003,
+      "lng": 121.44005999999999,
+      "buzz": 62,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "27",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 27 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2199652891211690047&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6433 0349",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hey, there's this small restaurant that's not really known by foreigners. Most of the customers are Chinese. I stumbled upon it by accident after taki...",
+          "author": "Beam Ssp",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing service, very tourist friendly, we tried salad, pork and noodles - all was amazing.",
+          "author": "Valeriya Serdyukova",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Simple Chinese restaurant that very much caters to locals. Ideal for big groups so you can order many small dishes in a dim sum setting. In the heart ...",
+          "author": "Narek Dshkhunyan",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taier Old Jar Fish With Chinese Sauerkraut",
+      "cat": "Chinese",
+      "lat": 31.19336,
+      "lng": 121.43972,
+      "buzz": 62,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "16",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 16 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8697563446525424269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best Sauerkraut Fish chains in China. Their dishes are made with consistency and super flavourful. The fish is tender and there is a lot of...",
+          "author": "E Y",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m here at the TaiKoo branch. Their sauerkraut fish is super good n it’s not super affordable for a whole fish. Mapo tofu is just as good n u must re...",
+          "author": "Tadd Wun",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Everything was excellent. The overall flavor was delicious, and the fish was tender and smooth. The stir-fried beef perfectly captured the spicy flavo...",
+          "author": "MY T",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pasha Turkish Restaurant",
+      "cat": "Restaurant",
+      "lat": 31.21728,
+      "lng": 121.46360000000001,
+      "buzz": 61,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "142",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 142 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9009730563569140871&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6473 8113",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Pasha Turkish Restaurant delivers a solid experience. I stopped by for lunch last week and left satisfied.\nThe service is prompt. You won't be waiting...",
+          "author": "Shafiq Chowdhury",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very tasty Halal Turkish food.\nLocation is nice in a beautiful street.\nIs a butcher as well.\nUnfortunately they offer alcohol which doesn’t fit with t...",
+          "author": "Husam Khanji",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Never in my life had this experience of Steak.\nIndians who say we don’t get good food In Shanghai please visit here!!!",
+          "author": "aaru chowhan",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vue Bar",
+      "cat": "Bar",
+      "lat": 31.2455237,
+      "lng": 121.4933637,
+      "buzz": 61,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "155",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 155 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shanghaithebund.hyatt.com/zh-Hans/hotel/dining/VueBar.html",
+      "googleMapsUri": "https://maps.google.com/?cid=14794650205234449673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6393 1234 ext. 6348",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:30 PM – 1:00 AM",
+        "Tuesday: 5:30 PM – 1:00 AM",
+        "Wednesday: 5:30 PM – 1:00 AM",
+        "Thursday: 5:30 PM – 1:00 AM",
+        "Friday: 5:30 PM – 1:00 AM",
+        "Saturday: 5:30 PM – 1:00 AM",
+        "Sunday: 2:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best rooftop bar in Shanghai\neasy to get to from the Hyatt.\nThe views are amazing!\nWill charge a cover to get in but includes a drink.",
+          "author": "Manuel Barrios",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Arguably the best view of the shanghai skyline and the bud. Chilled atmosphere during the week. Perfect for a romantic date or catch-up with mates.",
+          "author": "Greg Yiannatzis",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Amazing views over the Bund, but not so impressed by the staff or drinks. My virgin piña colada was nothing to write home about - nothing special at a...",
+          "author": "Adam Newbold",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xinjiang Pamir Restaurant",
+      "cat": "Chinese",
+      "lat": 31.233217000000003,
+      "lng": 121.479203,
+      "buzz": 60,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "77",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 77 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5066315552841807075&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6322 5664",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nice food but need at least to write the rest.name in either English or Arabic since we are a foreigner so easier to be seen from the distance.",
+          "author": "Wahi Taroha",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Name of this restaurant is Midina. Located very near to Nanjing Road Pedestrian Street (East). Delicious selections of BBQ and really good egg fried r...",
+          "author": "Syakirah AJ",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best 羊肉串in Shanghai.\nDuring my business trip I literally ate here every night and every lunch time.\n\nI gotta come back here again.",
+          "author": "お肉ちゃん",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thai Gallery Restaurant",
+      "cat": "Restaurant",
+      "lat": 31.22163,
+      "lng": 121.44614999999999,
+      "buzz": 59,
+      "area": "久光 Jing An Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "48",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 48 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9548323426477005589&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6217 9797",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Update Feb 2026: it is closed now due to the whole area renvation project.\n\nAuthentic Thai food in an atmospheric environment: elevated design, bold i...",
+          "author": "HANE Xxxx",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Me and my family been there twice for dinner. Our absolute favorite thai dishes were made to perfection. Their tom yum, pad thai, basil prawn, crab ri...",
+          "author": "Maryam The Traveller",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pretty location and environment.\n\nThe food is excellent — fresh ingredients, bold flavors, and a menu that offers a wide variety of traditional Thai d...",
+          "author": "Ksana",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café del Volcán",
+      "cat": "Cafe",
+      "lat": 31.210922,
+      "lng": 121.45784700000002,
+      "buzz": 59,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "95",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 95 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cn.cafevolcan.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6396775390419039355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 156 1866 9291",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely small café in the French Concession with a warm, rustic atmosphere. The space is compact, mostly suited for solo visitors or couples, with char...",
+          "author": "Mindful Cooking",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was totally worth coming to this awesome place to try a completely different kind of coffee. I'm a coffee seeker and connoisseur and I love discove...",
+          "author": "Renia Yoga",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A charming little café tucked away in a quaint, European-style street in the heart of Shanghai.\n\nThe coffee is great, and although the space is small,...",
+          "author": "Khue Ho",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yuxing Ji Noodle Restaurant People's Square Branch",
+      "cat": "Chinese",
+      "lat": 31.23311,
+      "lng": 121.48088,
+      "buzz": 58,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "110",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 110 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13632719952700205996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 186 0166 8883",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tried the roe crab noodles and xiaolongbao at 欲兴记 in the Tianzifang branch inside a building opposite the Tianzifang Old Street and it was a very sati...",
+          "author": "J C",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came here for breakfast at around 9am, there wasn't much people. We could walk in. 5 of us, we followed google reviews and ordered the set of 2x no...",
+          "author": "Kase Zheng",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Recommend by a local.  One of the best crab roe noodle restaurants in the area.  We dined in for lunch and dinner several times because it was flavorf...",
+          "author": "Jan Voo",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Yuxing Ji Noodle Restaurant (People's Square Branch)",
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "New Sukiyaki",
+      "cat": "Restaurant",
+      "lat": 31.192033,
+      "lng": 121.442419,
+      "buzz": 58,
+      "area": "Xujiahui",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "40",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 40 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9544337063426484866&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Perfect place to have buffet! There are 3 prices you can choose. We go for 148¥, we can eat everything on the buffet line including sweet, soft drinks...",
+          "author": "Korn Wirun",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A supreme quality hotpot experience awaits you with an all-you-can-eat buffet. With wide array of meats, seafood, soups, desserts, and drinks, all pre...",
+          "author": "Thee Theerapat",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The waiting queue at around 6 pm is crazy, but it's worthy to wait. With its price and meat quality, I just know why it's quite popular. Malatang is t...",
+          "author": "May Choo",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Makan Arabic Restaurant",
+      "cat": "Restaurant",
+      "lat": 31.1918994,
+      "lng": 121.439973,
+      "buzz": 58,
+      "area": "Xujiahui",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "119",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 119 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7819321786349414236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:30 PM",
+        "Tuesday: 10:30 AM – 10:30 PM",
+        "Wednesday: 10:30 AM – 10:30 PM",
+        "Thursday: 10:30 AM – 10:30 PM",
+        "Friday: 10:30 AM – 10:30 PM",
+        "Saturday: 10:30 AM – 10:30 PM",
+        "Sunday: 10:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Makan Arabic Restaurant in Shanghai is a very good place for anyone looking for authentic Arabic food. The restaurant is easily accessible.\n\nThe ambia...",
+          "author": "Aamir Rauf",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "From the moment you step in, the Arabian-inspired décor sets the mood for a unique dining experience. The lamb dishes are outstanding—especially the y...",
+          "author": "Ksana",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We have been with our friend from Morocco 🇲🇦; the food is delicious , good atmosphere service a little bit too slow.\nIf you like libanese , you can ...",
+          "author": "luca damato",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Club Light",
+      "cat": "Bar",
+      "lat": 31.205598,
+      "lng": 121.446928,
+      "buzz": 58,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.7",
+      "reviews": "12",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 12 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8189126545552103715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely the best night club experience I have ever had. We were VERY well looked after",
+          "author": "Philip Cherry",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "was here for 1 night to see an awesome performance by DJ MIU MIU. cool place for tourists and the locals were friendly.",
+          "author": "Corbin P",
+          "time": "8 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "Now closed.",
+          "author": "Manuel Bernhard",
+          "time": "6 years ago"
+        }
+      ],
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goose Island Brew House",
+      "cat": "Bar",
+      "lat": 31.227400000000003,
+      "lng": 121.45956,
+      "buzz": 57,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "56",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 56 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4027864793463151222&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6219 0268",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "First off, I really enjoyed the Duck Duck Session IPA and the Fresh hops Parallel 31 IPA.\nProblems though are as follows:-\nIncredibly hard to order a ...",
+          "author": "Charles Kilvington",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The bar are beautiful, the atmosphere is great\nAnd the food is delicious, the prices are a bit high, but the service is not very impressive. There are...",
+          "author": "妮妮 NINI Nethiyapha",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Just like Chicago. If you expected to have some legit goose island beers. Then good news. This goose island is the real thing. They have plenty of bee...",
+          "author": "Joey Domagala",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Din Tai Fung",
+      "cat": "Chinese",
+      "lat": 31.234948000000003,
+      "lng": 121.50767399999998,
+      "buzz": 57,
+      "area": "Lujiazui",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "98",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 98 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18033981326825174985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6877 6886",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Saturday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM",
+        "Sunday: 11:30 AM – 2:30 PM, 5:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited for dinner. Food was very nice but several plates were out of stock.\nGood price point compared to other Din Tai Fung around the world.\n\nStaff ...",
+          "author": "El. P.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were looking for the place to eat. I am usually going only somewhere with the good reviews. But this time we were very hungry. My husband needed qu...",
+          "author": "Anna Shtatskaya",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Wrong location on google maps. It’s on LG floor of IFC Mall just out of doors next to La Boulangerie Robuchon. It is NOT in Shanghai Financial Centre ...",
+          "author": "Neo Blanco",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zhuangshi Longxing Xiaolongxia Noodle Restaurant",
+      "cat": "Chinese",
+      "lat": 31.2367736,
+      "lng": 121.47748030000001,
+      "buzz": 56,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "72",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 72 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5564364800821653238&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Totally not worth it, overpriced, overhyped. Our worst-spend on our first arrival. This restaurant is Michelin-badged, but I don't get any must-visit ...",
+          "author": "Felita Gutana",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome crab noodles, rice and pork chop. Only a short walk from Nanjing shopping street. Bought the voucher from Mei tuan and cost only 198RMB for th...",
+          "author": "Eugene Yang",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic dishes!! We had the popular crab noodle, streamed bun, fried pork, and shrimp wonton. Five stars. Fast service. You can just ordered from Al...",
+          "author": "DOLLAPORN RATTANAJARIYA",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sober Company",
+      "cat": "Bar",
+      "lat": 31.218912000000003,
+      "lng": 121.46981099999999,
+      "buzz": 54,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "72",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 72 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=130812921410480988&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cocktails were really nice, loved them, but here I had the best Wagyu katsu sando I have ever had.\nAmazing pairing of very good food at a reasonable p...",
+          "author": "Matteo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved this bar! It's very unique and classy. The drinks are carefully crafted and the atmosphere is simple amazing. I highly recommend visiting at lea...",
+          "author": "Yulia Kosharych",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a night in Shanghai to check out just one cocktail bar and I chose Sober Company, where I had nothing short of an amazing time. The location fro...",
+          "author": "Jamie W",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "海底捞 外滩店（上海三十八店）",
+      "cat": "Restaurant",
+      "lat": 31.238302,
+      "lng": 121.48747999999999,
+      "buzz": 52,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "42",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 42 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9065712679033741338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This really is prime entertainment hot pot. You'll enjoy your time here for sure. Make sure to make a reservation, though you can have your nails done...",
+          "author": "S S",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great service and atmosphere as always definitely ingredients were fresh and staff are very attentive though I went on new years with a super long wai...",
+          "author": "Lyon .L",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best hotpot restaurant, in my opinion. Their service was extra nice. The waiter were all attentive. They won't even let us refill our own w...",
+          "author": "Hendrik Feraldy",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Found 158 West Gate",
+      "cat": "Restaurant",
+      "lat": 31.22303,
+      "lng": 121.46426,
+      "buzz": 52,
+      "area": "Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "41",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 41 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17995942494682876955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lots of small shops are located here. Many cuisines to choose from. Can get crowded, but that makes this place a lot of fun. They have tons of menu op...",
+          "author": "Chelsea Coles",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very pleased to be able to watch the 2024 AFL Grand Final here. Very nice Guinea, JD and Frozen Cocktail. We tried to chicken and duck.",
+          "author": "Rodney Carter",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best place for night hangout. Many bar, club, restaurant in this place. Young local and expat visit here every night.\nPrice start 20rmb for food, 25-3...",
+          "author": "nguyen huu uoc",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    }
+  ]
+}

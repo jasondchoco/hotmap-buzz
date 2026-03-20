@@ -1,0 +1,1219 @@
+{
+  "id": "vienna",
+  "name": "Vienna",
+  "nameKo": "빈",
+  "lat": 48.2082,
+  "lng": 16.3738,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:55.443Z",
+  "brief": [
+    "<strong>Prater</strong> is the hottest in Vienna with Buzz 94. <strong>Figlmüller – Restaurant Bäckerstraße</strong> (Buzz 84) and <strong>Schweizerhaus</strong> (Buzz 83) follow closely.",
+    "Hot zones in Vienna: 1020 Vienna, Bäckerstraße 6, Prater 116. <strong>5</strong> places with Buzz 80+.",
+    "Top category in Vienna: <strong>Cafe</strong> (9 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Prater",
+      "cat": "Restaurant",
+      "lat": 48.2154648,
+      "lng": 16.4001739,
+      "buzz": 94,
+      "area": "1020 Vienna",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "135.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 135.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 135.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Large park with old-time amusements, including a landmark giant wheel dating fro",
+      "summary": "Large park with old-time amusements, including a landmark giant wheel dating from 1897.",
+      "websiteUri": "https://www.praterwien.com/startseite/",
+      "googleMapsUri": "https://maps.google.com/?cid=18223650539833962996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 7292000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I didn’t imagine this place was going to be so amazing — it really surprised me! I loved the atmosphere, the energy, and the overall vibe. We went on ...",
+          "author": "Amira Bittar",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The ferris wheel is slow and you do one circuit. It's about 15 euro per person ,so it's not cheap.  The views of course are lovely. We went on a weekd...",
+          "author": "Herve Mamane",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most beautiful amusement parks we visited around the world. We enjoyed every ride, no long lines on weekdays, very kids friendly of all age...",
+          "author": "Faten Al Kadiri",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Figlmüller – Restaurant Bäckerstraße",
+      "cat": "Restaurant",
+      "lat": 48.209311899999996,
+      "lng": 16.375577,
+      "buzz": 84,
+      "area": "Bäckerstraße 6",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "31.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 31.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 31.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Dining rooms with wood paneling, exposed bricks & wrought iron, serving classic ",
+      "summary": "Dining rooms with wood paneling, exposed bricks & wrought iron, serving classic Viennese cuisine.",
+      "websiteUri": "https://figlmueller.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=9105058943811297037&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5121760",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:30 PM",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Booking and ordering were seamless. The staff was incredibly helpful, answering all our questions with genuine smiles and great recommendations.\nThe p...",
+          "author": "정지현",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We’re legit. We went here on Wed 18 Feb 😊 The food was delicious & the service was exquisite without any flaws (I’m not exaggerating). We did not bot...",
+          "author": "Bernadette Megawati",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Figlmüller Bäckerstraße is my all-time favorite schnitzel place in Vienna. Every time I visit the city, coming here is a ritual for me. The atmosphere...",
+          "author": "Disha Lahiri",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Schweizerhaus",
+      "cat": "Bar",
+      "lat": 48.2140973,
+      "lng": 16.401712700000004,
+      "buzz": 83,
+      "area": "Prater 116",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "30.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 30.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 30.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rustic beer garden & restaurant with 19th-century origins, also serving Viennese",
+      "summary": "Rustic beer garden & restaurant with 19th-century origins, also serving Viennese dishes.",
+      "websiteUri": "https://www.schweizerhaus.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=14138573734914828746&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 72801520",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We were happy to have a try tasty pork Nuckel and a variety kinds of beer in a traditional Vienna style here. The pork Nuckel is visually pleasing and...",
+          "author": "早晨的寧檬",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything was perfect. Schweizerhaus special was really big and can easily be for 2-3 persons. We didn't had the reservation but the guy's who work t...",
+          "author": "Ognjen",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Its really good but dont make our mistake and dont order pork knuckle for 1 person its way too much food, the staff dont care for reserved tables and ...",
+          "author": "Никола Димитров",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Landtmann",
+      "cat": "Cafe",
+      "lat": 48.211546899999995,
+      "lng": 16.3615167,
+      "buzz": 83,
+      "area": "Universitätsring 4",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "19.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 19.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic cafe-restaurant with an illustrious clientele from Freud to McCartney, p",
+      "summary": "Classic cafe-restaurant with an illustrious clientele from Freud to McCartney, plus shaded terrace.",
+      "websiteUri": "http://www.landtmann.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=12855465545644978351&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 24100120",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 11:00 PM",
+        "Tuesday: 7:30 AM – 11:00 PM",
+        "Wednesday: 7:30 AM – 11:00 PM",
+        "Thursday: 7:30 AM – 11:00 PM",
+        "Friday: 7:30 AM – 11:00 PM",
+        "Saturday: 7:30 AM – 11:00 PM",
+        "Sunday: 7:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We visited Café Landtmann because of its reputation and the food did live up to expectations. However, our experience at the registration desk was ver...",
+          "author": "Renu N",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very pretty restaurant with great service staff. The food is pretty good but be prepared to splurge a little.\n\nFound out about this cafe through multi...",
+          "author": "Hann Lam Woo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Café Landtmann is a classic Viennese café and a lovely stop for visitors wanting to experience traditional coffeehouse culture. The interior is elegan...",
+          "author": "Minions",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Café Central",
+      "cat": "Cafe",
+      "lat": 48.21042740000001,
+      "lng": 16.3654339,
+      "buzz": 81,
+      "area": "Herrengasse 14",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "30.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 30.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 30.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-standing venue for Viennese cuisine, with famous historic links including t",
+      "summary": "Long-standing venue for Viennese cuisine, with famous historic links including to Freud & Trotsky.",
+      "websiteUri": "https://www.cafecentral.wien/",
+      "googleMapsUri": "https://maps.google.com/?cid=6627758510497214025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5333763",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Worth the wait. We waited about 40 min to get in. No reservations available but we took our chance on getting a walk in. It is worth waiting in line t...",
+          "author": "Lorrie Dobni",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was our first visit to Café Central. We hadn’t made a reservation, as it was showing fully booked, but we decided to try our luck and arrived in ...",
+          "author": "Roberts Molotanovs",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you’d like to try desserts just go for trio of petite fours. That is by far the best-tasting and freshest one. After I tried the petite fours and b...",
+          "author": "Matt",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Schnitzelwirt",
+      "cat": "Restaurant",
+      "lat": 48.2025369,
+      "lng": 16.3491982,
+      "buzz": 78,
+      "area": "Neubaugasse 52",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 11.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-standing, cozy venue serving Viennese specialties, including around 15 schn",
+      "summary": "Long-standing, cozy venue serving Viennese specialties, including around 15 schnitzel dishes.",
+      "websiteUri": "http://www.schnitzelwirt.co.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=15180236517316571003&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5233771",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a delicious Schnitzel, a dish we didn't know the name of, and potato salad. The service was quite fast. Since we arrived a little early, we did...",
+          "author": "Buse Telli",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Schnitzel paradise, as simple as it is or with different extras. It is thin pork meat, very tasty, very crispy with either sauerkraut or patatoes ...",
+          "author": "Frederic Orcival",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food was delicious and served in extremely large portions. Most of the patrons from what I saw couldn't finish their two slices of schnitzel. The pric...",
+          "author": "Eric Han",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Reinthaler's Beisl",
+      "cat": "Restaurant",
+      "lat": 48.2079768,
+      "lng": 16.3699139,
+      "buzz": 75,
+      "area": "Dorotheergasse 2-4",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.reinthalersbeisl.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10780228040599838896&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5131249",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The restaurant is very popular, waited a bit for a table. The food came out quickly, had to wait a little to pay because there were many people. The d...",
+          "author": "oiz",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's a typical traditional Wien restaurant. Inside is nice and original; many people, and waiters are very fast, running around. Our waitress was very...",
+          "author": "Kris T",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "My experience was dining on a Sunday night.\nI started with Veganer Schnitzel. It was factory manufactured food, with a rubbery texture and flavourless...",
+          "author": "Karl Schaffarczyk",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Demel Vienna cafe",
+      "cat": "Cafe",
+      "lat": 48.208596199999995,
+      "lng": 16.3672185,
+      "buzz": 75,
+      "area": "Kohlmarkt 14",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "20.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 20.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Graceful 1888 salon serving specialties such as cream cakes, scones & strudels, ",
+      "summary": "Graceful 1888 salon serving specialties such as cream cakes, scones & strudels, with shady terrace.",
+      "websiteUri": "https://www.demel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8527852790156567128&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5351717",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I tried the Einspänner, the traditional Viennese coffee, and it was really good, rich and classic in flavor.\n\nHowever, the cheesecake and another cake...",
+          "author": "Day Dreamer",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The Demel Kaiserschmarrn was absolutely stunning, served with plum jam and they were perfectly matched!!! However I don't like the cheesecake, it was ...",
+          "author": "Giang Anh Dang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lives up to the hype!\n\nFrom finger licking croissants to indulgent pastries, Demel has it all.\n\nTheir Einspanner is the best coffee I’ve ever had. Whi...",
+          "author": "Parth Chopra",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Ribs of Vienna",
+      "cat": "Bar",
+      "lat": 48.2057765,
+      "lng": 16.375004800000003,
+      "buzz": 75,
+      "area": "Weihburggasse 22",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 9.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Atmospheric underground eatery with a barrel-vaulted ceiling specializing in cla",
+      "summary": "Atmospheric underground eatery with a barrel-vaulted ceiling specializing in classic meat dishes.",
+      "websiteUri": "http://ribsofvienna.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=4385636850449971703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5138519",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Tuesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Wednesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Thursday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Friday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Make sure you book ahead before coming. The ribs are excellent, very tender, with the meat falling off the bone effortlessly. The side mixed green sal...",
+          "author": "κεηηγsκ",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Just finished a performance at the Vienna State Opera and came straight here – great location!\nRecommend booking in advance (though we got seated as w...",
+          "author": "Kelvin TK To",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "🍖 Ribs of Vienna *** We actually came the day before for dinner, but the restaurant was fully booked. Managed to secure a table for lunch the next da...",
+          "author": "EG CHEW",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café & Restaurant Motto am Fluss",
+      "cat": "Cafe",
+      "lat": 48.212007199999995,
+      "lng": 16.3780011,
+      "buzz": 72,
+      "area": "Franz-Josefs-Kai 2",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish, all-day venue for local & global cuisine in an iconic boat-like buildin",
+      "summary": "Stylish, all-day venue for local & global cuisine in an iconic boat-like building, with canal views.",
+      "websiteUri": "https://www.mottoamfluss.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=9807653500725744159&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 2525510",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 1:00 AM",
+        "Friday: 8:00 AM – 1:00 AM",
+        "Saturday: 8:00 AM – 1:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "This is a tough one. I had good times in Motto but those times happened some time ago...\nIn short, here are my impressions:\nAtmosphere - amazing! The ...",
+          "author": "Dan R",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great food that tasted exquisitely and was presented immaculately. €165 for 2 people spent. Was a little too warm by the window but it is summer. Nice...",
+          "author": "Samsher Singh",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Probably the best restaurant around!  Service was incredible and the food was just divine\n\nFrom the minute we arrived they made us feel welcomed right...",
+          "author": "Kef Ka",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Plachutta Wollzeile",
+      "cat": "Restaurant",
+      "lat": 48.207521,
+      "lng": 16.378671999999998,
+      "buzz": 71,
+      "area": "Wollzeile 38",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "12.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Smart venue for Tafelspitz boiled beef & other classics of Viennese cuisine, wit",
+      "summary": "Smart venue for Tafelspitz boiled beef & other classics of Viennese cuisine, with outdoor seating.",
+      "websiteUri": "https://www.plachutta.at/de/wollzeile.html",
+      "googleMapsUri": "https://maps.google.com/?cid=13475423238775576813&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5121577",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:30 PM",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Overall rating: ⭐⭐⭐⭐☆ (4/5)\n\nWe visited Plachutta in Vienna and overall had a very enjoyable experience. The food was excellent and clearly lives up t...",
+          "author": "Stefanos Zois Tilas",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came here specifically for the beef soup. On a cold day, a bowl of clear beef soup instantly warms you up. The soup is on the salty side, but for an a...",
+          "author": "Tiffany Yan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best of the best Austrian dining experience. Famous for their boiled beef (Tafelspatz) which is a ritual in itself. The boiled beef is really exquisit...",
+          "author": "Keng Cheong Tan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Café Sacher",
+      "cat": "Cafe",
+      "lat": 48.2039459,
+      "lng": 16.3698418,
+      "buzz": 69,
+      "area": "Philharmoniker Str. 4",
+      "price": "€",
+      "rating": "3.9",
+      "reviews": "19.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 19.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Corner bar with views of shopping street, serving drinks & snacks including the ",
+      "summary": "Corner bar with views of shopping street, serving drinks & snacks including the house Sacher-Torte.",
+      "websiteUri": "https://www.sacher.com/en/restaurants/cafe-sacher-wien/?utm_source=google&utm_medium=organic&utm_campaign=google_local_cafe_sacher_wien",
+      "googleMapsUri": "https://maps.google.com/?cid=15817750527769278938&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 514560",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Café Sacher is an iconic Viennese experience. While the famous cake is quite a simple, dry chocolate cake with jam, the ambiance is unbeatable. It is ...",
+          "author": "Fadi Tannoury",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "Edit: my husband been several times to this place before and it is not the matter of different taste but he agrees with me that the quality was way do...",
+          "author": "Bana Alani",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "🔥After reading many other reviews, it’s clear that this is a recurring problem, not just a one-time mistake. I am leaving this review because I stron...",
+          "author": "정지현",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "25hours Hotel Vienna at MuseumsQuartier",
+      "cat": "Bar",
+      "lat": 48.2064947,
+      "lng": 16.354699099999998,
+      "buzz": 68,
+      "area": "Lerchenfelder Str. 1/3",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorful hotel with circus-inspired rooms, plus a restaurant, a rooftop bar & a ",
+      "summary": "Colorful hotel with circus-inspired rooms, plus a restaurant, a rooftop bar & a seasonal food truck.",
+      "websiteUri": "http://www.25hours-hotels.com/wien-museumsquartier",
+      "googleMapsUri": "https://maps.google.com/?cid=6091294662210667889&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 521510",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Great location in the Museums Quartier, right by the Ringstraße encircling the Innere Stadt with all the must-see places in Vienna. Public transport w...",
+          "author": "Pach Welna",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a great hotel! Location is superb - steps from a metro stop and very close to museum quarter and hip Neubau neighborhood. Staff was friendly, qui...",
+          "author": "Henry Hilken",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really quirky hotel! Lovely rooms and great shower! Breakfast was amazing!! Be sure to order an omelette! Chefs kiss! We also had mimosas to finish wh...",
+          "author": "MICHELLE TOWNSEND",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Figlmüller at Wollzeile",
+      "cat": "Restaurant",
+      "lat": 48.209366900000006,
+      "lng": 16.374633799999998,
+      "buzz": 67,
+      "area": "Wollzeile 5",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://figlmueller.at/wollzeile/",
+      "googleMapsUri": "https://maps.google.com/?cid=5255285582868612217&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5126177",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very touristy and busy spot so expect queues! I recommend making a reservation if you can and you skip most the queue. It’s a huge restaurant so the q...",
+          "author": "Jon W",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "the OG figlmüller. We tried the chicken breast schnitzel and that was perfect. But the potato salad was incredible!! The best I have ever tried!! Also...",
+          "author": "Sudenaz Yüksel",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve been to Figlmüller at Wollzeile several times, and it never disappoints. Their schnitzel is absolutely delicious: incredibly thin, wonderfully ge...",
+          "author": "Thibault Montoroi",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brasserie Palmenhaus Wien",
+      "cat": "Cafe",
+      "lat": 48.2051035,
+      "lng": 16.3667287,
+      "buzz": 65,
+      "area": "Burggarten 1",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.2",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 8.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Former tropical house overlooking a large pond with upscale dining & drinking op",
+      "summary": "Former tropical house overlooking a large pond with upscale dining & drinking options.",
+      "websiteUri": "http://www.palmenhaus.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=1681345955889580957&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5331033",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Beautiful cafe in a really special location. The staff were friendly and helpful. The breakfast menu is a little limited but very much what you would ...",
+          "author": "Lizzie Phillimore",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I really wanted to love this place. The space itself is very cool – stylish, atmospheric, and clearly well thought out. The staff were also genuinely ...",
+          "author": "Iveta Tupá",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is such a nice place to have breakfast or a coffee. We were on our way to the museum, so we decided to stop here first, and I have to say, the se...",
+          "author": "Miriam Isaac",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Wombat's City Hostel Vienna Naschmarkt",
+      "cat": "Cafe",
+      "lat": 48.196894799999995,
+      "lng": 16.3608168,
+      "buzz": 63,
+      "area": "Rechte Wienzeile 35",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Basic dorms & private rooms with free Wi-Fi, plus a communal kitchen & a relaxed",
+      "summary": "Basic dorms & private rooms with free Wi-Fi, plus a communal kitchen & a relaxed bar.",
+      "websiteUri": "https://www.wombats-hostels.com/vienna",
+      "googleMapsUri": "https://maps.google.com/?cid=8547982935026328533&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 8972336310",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the moment we arrived, the atmosphere felt warm and welcoming. The hostel has a cozy, friendly vibe that immediately makes you feel comfortable.\n...",
+          "author": "Mogoltay Morgul",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice and clean hostel. Pretty and well kept rooms (the bathroom could use some ventilation though). The shared spaces were clean and there were p...",
+          "author": "Arwen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I stayed here for 1 night back in June.  I chose it because it was very central, and also because it suited my super low budget!\n\nPros: Very friendly ...",
+          "author": "Ryan Friel",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Meissl & Schadn Wien",
+      "cat": "Restaurant",
+      "lat": 48.2022415,
+      "lng": 16.3749336,
+      "buzz": 61,
+      "area": "Schubertring 10-12",
+      "price": "€",
+      "priceRange": "€30~€80",
+      "rating": "4.2",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hearty Austrian fare & an ample wine list on offer in a warm venue with outdoor ",
+      "summary": "Hearty Austrian fare & an ample wine list on offer in a warm venue with outdoor tables.",
+      "websiteUri": "https://meisslundschadn.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=2836117205685232976&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 90212",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 – 11:30 PM",
+        "Saturday: 12:00 – 11:30 PM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very good Austrian and Viennese restaurant. You can choose in what fat you want your schnitzel to be prepared. We had all 3 different kinds on the tab...",
+          "author": "Fabian V",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Despite arriving late on Friday night, the warm and helpful staff at Meissl & Schadn were outstanding. After a short wait at the Roof Limon Bar, we we...",
+          "author": "Cem John S",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was the restaurant we chose for our 2nd anniversary dinner during our Vienna trip. Being listed in the Michelin Guide played a big role in our ch...",
+          "author": "Ahmet Özerli",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Leonardo Hotel Vienna Hauptbahnhof",
+      "cat": "Bar",
+      "lat": 48.1836214,
+      "lng": 16.3793664,
+      "buzz": 57,
+      "area": "Gerhard-Bronner-Straße 5",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished hotel in a contemporary building offering stylish rooms, a bar & compli",
+      "summary": "Polished hotel in a contemporary building offering stylish rooms, a bar & complimentary Wi-Fi.",
+      "websiteUri": "https://www.leonardo-hotels.de/vienna/leonardo-hotel-vienna-hauptbahnhof?utm_source=gmb&utm_medium=link_site_gmb&utm_campaign=leonardo-hotel-vienna-hauptbahnhof",
+      "googleMapsUri": "https://maps.google.com/?cid=11518839144028948722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 2359009",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Our stay at the Leonardo Hotel Vienna Hauptbahnhof was good overall, though it had a few quirks. On the positive side, the hotel is very nice inside a...",
+          "author": "Eric Flesher",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice clean rooms. Breakfast area is big. The breakfast buffet spread was adequate. Near main train station is an advantage if you're traveling via tra...",
+          "author": "Alfred Uy",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed at the hotel on December 25–26 with our dog and were very satisfied with our experience.\n\nPros:\n•\tUnderground parking is available (€22 per ...",
+          "author": "Kristina O",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Sperl",
+      "cat": "Cafe",
+      "lat": 48.1998326,
+      "lng": 16.3611306,
+      "buzz": 56,
+      "area": "Gumpendorfer Str. 11",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "1880 coffeehouse for Viennese fare including homemade pastries, with regular liv",
+      "summary": "1880 coffeehouse for Viennese fare including homemade pastries, with regular live music & a garden.",
+      "websiteUri": "https://www.cafesperl.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=2263644902848451996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 5864158",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As a fan of Before Sunrise I've been looking forward to visiting this place for years, decades actually, and it did not disappoint.\nSpent a couple of ...",
+          "author": "NE24 MAG",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Charming traditional Viennese cafe will plenty of old world charm. Sadly this is where the charm ended.\n\nWe agree with many of the reviews, the front ...",
+          "author": "Pesh",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely brilliant experience.\nI came here from a review to enjoy \"classic Vienna cafe experience\". And I think I got exactly that!\nThe place was ni...",
+          "author": "Ha Vu",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sigmund Freud Museum",
+      "cat": "Cafe",
+      "lat": 48.2186272,
+      "lng": 16.3630759,
+      "buzz": 54,
+      "area": "Berggasse 19",
+      "price": "€",
+      "rating": "3.9",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 5.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Museum dedicated to the life & works of the father of psychoanalysis, housed in ",
+      "summary": "Museum dedicated to the life & works of the father of psychoanalysis, housed in an elegant building.",
+      "websiteUri": "http://www.freud-museum.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=6892188814948747863&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+43 1 3191596",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Sigmund Freud Museum is a deeply enriching and reflective experience, especially for adults and those interested in Freud, psychology, or history....",
+          "author": "Kee Leong Wang",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was a specific visit, I grew up knowing about Sigmund Freud because my Mom is a Psycologist and she talks a lot abot him. So, my very first visit...",
+          "author": "María Bárbara Mora García",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really enjoyed the time being in the museum. Nicely kept and described. Was interesting to know and read some facts about Mr. Freud and his family. Th...",
+          "author": "Engineer Gone Hungry",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

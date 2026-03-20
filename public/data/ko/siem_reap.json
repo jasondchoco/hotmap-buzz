@@ -1,0 +1,1199 @@
+{
+  "id": "siem_reap",
+  "name": "Siem Reap",
+  "nameKo": "시엠립",
+  "lat": 13.3671,
+  "lng": 103.8448,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:37.926Z",
+  "brief": [
+    "<strong>Mesa - Restaurant</strong>이(가) 시엠립에서 Buzz 86으로 가장 뜨겁습니다. <strong>Phare, The Cambodian Circus</strong> (Buzz 85)과 <strong>Wild</strong> (Buzz 82)이 뒤를 잇고 있습니다.",
+    "시엠립의 핫존: 9V33+WRF, Sok San Rd, Wat Damnak 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "시엠립 인기 카테고리: <strong>레스토랑</strong> (12곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Mesa - Restaurant",
+      "cat": "레스토랑",
+      "lat": 13.354753599999999,
+      "lng": 103.8544251,
+      "buzz": 86,
+      "area": "9V33+WRF",
+      "price": "$",
+      "priceRange": "$5~$30",
+      "rating": "4.9",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 3.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/mesarestaurantpubsteet",
+      "googleMapsUri": "https://maps.google.com/?cid=425721676614542587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 389 966",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "앙코르 스몰투어의 피로를 한방에 날려주는 맛과 서비스!\n웰컴드링크와 물수건으로 우리 맞아주는 친절함에 식당에 들어오자마자 행복해졌어요.\n직원분은 친절함과 기분좋은 미소를 머금고 주문을 받았고 음식도 모두 맛있었어요.\n최고네요.\n까르보나라, 파인애플 볶음밥, 치킨사태, ...",
+          "author": "방상희",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "2,795명의 평점 4.9점에 해당하는 높은 점수로 찾아갔어요. 위치는 펍스트리트 레드피아노옆에 위치합니다. 꽤 괜찮은 분위기로 내부에서 식사했습니다. T-bone 스테이크, LokLak, 공심채볶음, 야채구이, 패션후르츠스무디, 망고스무디 총 6개 주문했습니다. 스무...",
+          "author": "Ja Young Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "세트메뉴 먹었고 기분내기 좋은 레스토랑이에요!\n로컬 식당보다 가격이 있긴 한데 여전히 한국에 비하면 저렴합니다 ㅎㅎ 세트메뉴 20달러 (요리 6개) 생각보다 괜찮아요. 식전빵 같은거랑 디저트도 줍니다! 직원이 친절하고 계속 와서 음식 괜찮은지 물어봐줍니다!",
+          "author": "Seogyoung Han",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Phare, The Cambodian Circus",
+      "cat": "레스토랑",
+      "lat": 13.353881099999999,
+      "lng": 103.8392442,
+      "buzz": 85,
+      "area": "Sok San Rd",
+      "price": "$",
+      "rating": "4.8",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Circus-style entertainment featuring high-flying acrobatics with live music, plu",
+      "summary": "Circus-style entertainment featuring high-flying acrobatics with live music, plus on-site dining.",
+      "websiteUri": "https://pharecircus.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=7653447697038874034&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 92 225 320",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "시엠립 오면 꼭 가볼만한 곳입니다.\n식당, 바, 기념품샵도 함께 있어서 여러모로 좋아요. 공연은 단순한 서커스가 아니라 하나의 감동적인 종합 예술입니다. 정말 멋집니다. 가족끼리 오기에도 정말 추천합니다💪",
+          "author": "SooMin Lim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "요즘 미국이나 한국 혹은 중국에서 하는 서커스를 생각하몀 안됨.\n취지가 너무 좋고 열심히 하는 배우들에게\n큰 박수를 보낸다.\n좋은경험이 될만한 곳.\n좋은 예술가들이 캄보디아에서 많이 배출되길 진심으로 기원한다.!!!\n\nklook에서. 한국돈 22000원구매",
+          "author": "Galaxy Cho",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행 첫 날 부모님이 아주 만족하셨어요.\n공연이 끝나고 학교 아이들을 예술적 전문가로 양육하기위한 모금활동을 하는데 자발적으로 모금하실만큼 인상깊고 재밋으시다 했어요.\n\n외발자전거 묘기하시는 분과 할아버지역을 맡으신분 까불이 역할을 맡으신분 연기가 너무 재밋고 잘하십니...",
+          "author": "여행",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wild",
+      "cat": "바",
+      "lat": 13.3515812,
+      "lng": 103.85462199999999,
+      "buzz": 82,
+      "area": "Wat Damnak",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.9",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 2.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.wild-restaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9894472257397334539&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 99 360 579",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:30",
+        "화요일: AM 11:00 ~ PM 10:30",
+        "수요일: AM 11:00 ~ PM 10:30",
+        "목요일: AM 11:00 ~ PM 10:30",
+        "금요일: AM 11:00 ~ PM 10:30",
+        "토요일: AM 11:00 ~ PM 10:30",
+        "일요일: AM 11:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "캄보디아 여행 중 먹은 것 중 탑티어입니다. 스프링롤 전문점을 본 것 자체가 처음이었고 기본적인 춘권들 외에 치즈바질이 들어간 치즈스틱 같은 것이나, 시나몬 파인애플 조합처럼 디저트 느낌이 나는 것도 있습니다. 스프링롤을 요리처럼 내놓는 다는 것에서 한국에서도 이런 데...",
+          "author": "정진형",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "스프링롤 전문점이라니 처음 들어봐서 가봤습니다. 예쁜 음료에 예술적인 플레이팅 스프링롤. 맛이 특별할 건 없었지만 깔끔하고, 직원들이 친절해요.",
+          "author": "우동작가",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "인스타용 사진을 위해 방문한다면 추천하지만 메뉴도 스프링롤과 감튀뿐이고, 특별히 맛있다는 느낌도 받지 못했으며, 시내에 위치한 로컬 식당보다 비싸기 때문에 정말 사진 한장을 위해서 맥주 한잔과 프라이드 스프링롤 하나 주문해서 간단히 2차로 즐기러 가시길 바랍니다. 야외...",
+          "author": "쑨SOON",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Bean Embassy Roastery & Specialty Coffee",
+      "cat": "카페",
+      "lat": 13.349896600000001,
+      "lng": 103.86102249999999,
+      "buzz": 77,
+      "area": "52 Chocolate Rd",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.9",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/The-Bean-Embassy-112117457207961",
+      "googleMapsUri": "https://maps.google.com/?cid=17592424141721829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 99 899 048",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 9:00",
+        "화요일: AM 6:00 ~ PM 9:00",
+        "수요일: AM 6:00 ~ PM 9:00",
+        "목요일: AM 6:00 ~ PM 9:00",
+        "금요일: AM 6:00 ~ PM 9:00",
+        "토요일: AM 6:00 ~ PM 9:00",
+        "일요일: AM 6:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "캄보디아에서 가장 커피를 제대로 하는 집 아닐까 싶습니다.\n로스팅도 같이 하며 장비가 어마무시합니다.\n전 블랙만 마셔서 라떼나 다른 류들은 모르겠지만 훌륭합니다.\n특히나 지역의 한계로 로부스타만 생산되는데 그 로부스타의 질을 높이기위해 굉장한 노력과 연구를 하는 곳이네...",
+          "author": "changmin Oh",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "자주 오는곳인데 커피맛이 참 좋습니다\n라떼랑 핸드드립 커피 진짜진짜 강추!!\n분위기도 좋고 친절하고 커피맛도 좋고~\n나만 알고 싶은곳이에요 ^^",
+          "author": "명탐정코난",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "창가자리 분위기가 너무 좋아요. 빵도 쥬스도 너무 맛있습니다. 커피 드신 분들께서도 너무 맛있다고 하시네요~ㅎㅎ 특히 아포가토 진짜 맛있습니다☺️",
+          "author": "황수빈",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mealea Watbo",
+      "cat": "레스토랑",
+      "lat": 13.352948,
+      "lng": 103.86278,
+      "buzz": 75,
+      "area": "Street 26",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.9",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61558037062916",
+      "googleMapsUri": "https://maps.google.com/?cid=2871398149498491377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 892 999",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식은 전반적으로 깔끔하고 정갈한편 입니다\n분위기도  고즈넉하다고 해야할 듯..\n가족과 지인과 편안하게 식사할수 있어요\n룸도 구비되어 있고  주차가능~~\n가격도 부담없어요   강추~~",
+          "author": "김영진",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전통적인 캄보디아 음식을 즐길수 있는 장소",
+          "author": "Rainbow cam",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원 이름인 Noun Tola는 Melea 레스토랑에서 최고의 서비스를 제공합니다. 그는 우리에게 정말 세심하게 신경 써 주고 친절합니다. 저는 그와 음식, 그리고 분위기가 최고라고 생각합니다. 🤩",
+          "author": "AtomyThida Love",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "매드 몽키 호스텔 시엠",
+      "cat": "바",
+      "lat": 13.356866,
+      "lng": 103.8484551,
+      "buzz": 73,
+      "area": "Rose Apple Rd",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 도미토리와 개인용 객실을 갖춘 활기찬 호스텔로 식당, 야외 수영장, 풀 바를 이용할 수 있습니다.",
+      "summary": "깔끔한 도미토리와 개인용 객실을 갖춘 활기찬 호스텔로 식당, 야외 수영장, 풀 바를 이용할 수 있습니다.",
+      "websiteUri": "http://www.madmonkeyhostels.com/siem-reap/",
+      "googleMapsUri": "https://maps.google.com/?cid=7459915188547404802&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 93 888 203",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "나이트마켓과 가깝습니다.\n공유숙박과 개인실사용이 머두 가능하며 개인실 사용은 20달러 이상입니다. 하지만 방을 보면 상당히 괜찮은 퀄리티 입니다.\n직원들은 친절하며 영어로 의사소통을 상당히 잘합니다.\n2024년 3월 예약없이 현장에서 5달러로 결제했습니다.\n열쇠 분실 ...",
+          "author": "송다훈",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "펍스트리트까지 도보로 10분 거리에 위치\n수영장도 좋고 내부에 펍도 좋다\n그러나 나는 이곳의 에어컨을 쐬고 감기에 걸렸다\n나의 2층에 있던 친구도 기침을 하는 걸 보니\n에어컨 문제가 확실하다\n에어컨의 필터 청소를 강력하게 요청하는 바이다",
+          "author": "Jaengbae",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳 정말 좋았어요! 매드 몽키 시엠립은 야시장과 사원들이 가까워서 걸어서 금방 갈 수 있는 훌륭한 위치에 있어요. 수영장도 정말 예쁘고 낮에 휴식을 취하기에 딱이에요. 무엇보다 좋았던 건 직원분들이었어요. 모두 너무 친절하고 따뜻하게 맞아주시고 재밌었어요. 분위기가 ...",
+          "author": "Juju Miano",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Old Maison Eatery",
+      "cat": "레스토랑",
+      "lat": 13.349778,
+      "lng": 103.85518959999999,
+      "buzz": 72,
+      "area": "Wat Damnak",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.9",
+      "reviews": "898",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 898건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.oldmaisoneatery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15105892514305066823&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 95 555 677",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00~10:30",
+        "화요일: PM 3:00~10:30",
+        "수요일: PM 3:00~10:30",
+        "목요일: PM 3:00~10:30",
+        "금요일: PM 3:00~10:30",
+        "토요일: PM 3:00~10:30",
+        "일요일: PM 3:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 조용하고 가격도 좋아서 편한 마음으로 식사하기 좋습니다. 한국인의 입맛에도 잘 맞아서 메뉴들 모두 맛있네요. 특히 볶음밥이 아주 맛있네요. 잘 먹었습니다. ^^",
+          "author": "임재현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "튀긴 밥과 고기, 생선 등이 제공되는데 소스는 각각 1개씩만 제공 된다.\n각각의 요리에 3개의 소스를 조금씩 주면 고객들이 취향에 맞게 먹을 수 있겠다.\n아내는 캄보디아에서 최고의 음식이라 했지만 내겐 약간 느끼하여 매운 고추로 느끼함을 대신했다\n분위기는 매우 좋으며 ...",
+          "author": "만재",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기 좋고 친절하며 조용하고 서비스로 준 디저트도 맛났다.",
+          "author": "이은경",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Khmer Taste Restaurant",
+      "cat": "레스토랑",
+      "lat": 13.3541347,
+      "lng": 103.8527003,
+      "buzz": 72,
+      "area": "Sok San Rd",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3877282856609238862&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 70 222 264",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "시엠립 최고의 식당입니다\n가격 저렴하고 너무 맛있었습니다\n음식 빨리 나오고 서비스 좋습니다\n사장님이 달러 환전이나 잔돈도 많이 바꿔 줄 정도로 친절합니다\n너무 맛있어서 여기서 4끼를 먹었습니다\n볶음밥과 아목을 추천합니다\n강력히 추천",
+          "author": "BLUE BUWAN",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "물과 땅콩 무료제공. 가격 착하고 맛도 괜찮음. 대부분 하트모양 밥한공기 나오니 양도 적지 않음. 치킨버거 단품 $1.",
+          "author": "Ellen. S.",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행객들이 반드시 방문해야 하는 로컬 식당입니다. 싸고, 맛있고, 분위기 좋다.",
+          "author": "Min-Suk Kang",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Chanrey Tree",
+      "cat": "레스토랑",
+      "lat": 13.3561176,
+      "lng": 103.85761029999999,
+      "buzz": 71,
+      "area": "Svay Dangkum Commune",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.chanreytree.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17246259385998678475&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 17 799 587",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "화요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "수요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "목요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "금요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "토요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30",
+        "일요일: AM 11:00 ~ PM 2:30, PM 5:30~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "공간도 좋고\n직원들도 친절하고\n음식 메뉴도 다양하고\n쉽게 사진으로 되어 있어서\n고르기 편합니다\n크메르 음식을 좋은 환경에서 먹을 수 있는 곳.\n비슷 비슷한 수준의 식당을 많이 고민했는데 여기 잘 온 것 같습니다\n여러명이 오면 다양하게 주문해서 먹으면\n참 좋을 것 같아요...",
+          "author": "Galaxy Cho",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "직원 분들이 특히 친절하셨던 곳! 식당 분위기도 좋고 맛있게 잘 먹었습니다. 이국적인 맛을 기대했는데 전반적으로 친숙한 맛이었던 것 같아요. 개구리 요리 처음 먹었는데 만두 같은 맛이더군요 ㅎㅎ 그리고 역시 캄보디아는 어딜 가도 망고 스무디가 맛있었습니다",
+          "author": "­한지윤",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "It was good fine restaurant. The interior, customers, dish were all good enough. The price is quiet more expensive than other local restaurants but th...",
+          "author": "ohyes ohyes",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "BROWN Roastery",
+      "cat": "카페",
+      "lat": 13.3634954,
+      "lng": 103.8548993,
+      "buzz": 68,
+      "area": "National Road No. 6 Ta Phul Village",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, contemporary-chic coffeehouse offering java, baked goods, burgers & ot",
+      "summary": "Spacious, contemporary-chic coffeehouse offering java, baked goods, burgers & other cafe grub.",
+      "websiteUri": "https://www.browncoffee.com.kh/page/Location/420161422856602542i0c0s0t1/17",
+      "googleMapsUri": "https://maps.google.com/?cid=13614382490184541458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 98 999 818",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 9:00",
+        "화요일: AM 6:30 ~ PM 9:00",
+        "수요일: AM 6:30 ~ PM 9:00",
+        "목요일: AM 6:30 ~ PM 9:00",
+        "금요일: AM 6:30 ~ PM 9:00",
+        "토요일: AM 6:30 ~ PM 9:00",
+        "일요일: AM 6:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "시엠립에서 카페를 찾다가 가게 되었는데 엄청 쾌적하고 넓고 평화로운 곳이었다. 커피나 빵, 간단한 식사를 파는데 가격은 물가에 비해서 좀 비싼 편. 아메리카노와 스무디, 빵 3개 주문하니 15달러 정도였다.\n\n달러를 내면 달러 + 리엘로 거슬러 준다. 카드결제도 가능한...",
+          "author": "been KIM",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "앙코르와트 관람 전후에 한국인들 많이 방문하는 고급커피숍입니다. 씨엠립에서 제일 고급져보이긴하네요. 커피도 맛있고 큐브 간식들과 음식들도 맛나네요. 단, 가격이 좀 비싸서 감안하고 가야합니다. ^^",
+          "author": "임재현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음료와 음식이 맛있었습니다. 매장이 넓은 편이고 천장이 높아서 탁 트인 느낌이고 아늑한 느낌은 별로 없었어요. 음료와 음식 메뉴도 다양하면서 맛있고 가격도 괜찮은 편이라 좋습니다. 매장 앞에 주차 자리가 많이 있고 카페 옆 도로에도 주차 가능하여 주차 관리 해주시는 분...",
+          "author": "널빛",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "BROWN Roastery | Siem Reap",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Embassy by Chef Kimsan",
+      "cat": "레스토랑",
+      "lat": 13.3589805,
+      "lng": 103.8575475,
+      "buzz": 66,
+      "area": "Corner Street 05",
+      "price": "$",
+      "rating": "4.8",
+      "reviews": "830",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 830건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.embassy-restaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17626263730374725979&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 89 282 911",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00~11:00",
+        "화요일: PM 6:00~11:00",
+        "수요일: PM 6:00~11:00",
+        "목요일: PM 6:00~11:00",
+        "금요일: PM 6:00~11:00",
+        "토요일: PM 6:00~11:00",
+        "일요일: PM 6:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이 생일 선물로 멋진 곳에서 근사한 시간을 보냈습니다. 한국에서 이 정도의 식사를 하려면 적어도 4배 정도 비용이 들지 않을까 해요. 지역 내 식재료를 이용한 음식이 훌륭했고, 특히 저는 술을 못마셔서 허벌티 페어링을 선택했는데 아주 좋은 선택이었다고 생각합니다. 음...",
+          "author": "Sulki Hwang",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "크메르 음식의 현대화를 이끄는 캄보디아 쉐프 Kimsan Twins가 마스터쉐프로 있는 씨엠립의 Embassy 레스토랑입니다. 프놈펜에는 근래에 Sombok 레스토랑을 열었는데, 두곳을 다 경험한 바로는 Sombok이 조금더 캐주얼한 식당이 아닌가 싶습니다.\n\n개인적인...",
+          "author": "Eun Huh",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "The worst restuarant. tbh service was good. but think about to food, is it really worth to use 4 hours for dinner time? specially for traveler? i woul...",
+          "author": "Butter Peanut",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chubby Gonzo's Siem Reap",
+      "cat": "레스토랑",
+      "lat": 13.3544485,
+      "lng": 103.8547825,
+      "buzz": 65,
+      "area": "Alley E",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.8",
+      "reviews": "749",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 749건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://facebook.com/chubbygonzos",
+      "googleMapsUri": "https://maps.google.com/?cid=17865227508023087000&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 93 898 220",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "골목에 위치한 오픈형 가게인데,\n냄새부터 아주 기가 막힙니다!\n메뉴는 다 먹어봤는데 제 입에는 채식이랑 돼지고기가 맛있었어요😋\n맥주 시키면 차가운 컵이랑 같이 내줍니다\n메뉴가 간단해서 한잔 홀짝거리면서 가볍게 마시기 좋아요!\n재방문의사 있습니다 :)",
+          "author": "The roro station",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맥주+타코 3개 콤보 추천 (Lok Lak 3개 고르고 나머지 개별 추가)\n6불짜리 콤보라면 가성비 괜찮음\n막 엄청나게 맛있는 건 아닌데 먹을만함\n내부가 더움",
+          "author": "민태일",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "타코가 1달러라 양이 꽤 적을 줄 알았는데 생각보다 괜찮아서 놀랐어요! 맛있어용\n데낄라도 1달러지만 충분히 맛있네요 ㅎㅎ\n그치만 시장 안에 있고 에어컨도 없어서 많이 더웠어요!",
+          "author": "Sung Won",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "앙코어 파라다이스 호텔",
+      "cat": "레스토랑",
+      "lat": 13.364704999999999,
+      "lng": 103.8526275,
+      "buzz": 61,
+      "area": "NR6",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "970",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 970건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh quarters with balconies in an upscale hotel offering dining, a spa area & a",
+      "summary": "Posh quarters with balconies in an upscale hotel offering dining, a spa area & an outdoor pool.",
+      "websiteUri": "http://www.angkorparadise.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=11901244237756192692&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 98 760 690",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2.2미터 깊이의 깨끗한 수영장이 가장 맘에 들었습니다. 지름도 25 m 이상 되는 것 같애요. 직원들도 대체적으로 친절합니다. 방도 크기가 큰 편이고 쾌적합니다. 뜨거운 물이 펑펑 나오는 샤워도 맘에 들었습니다. 다만 아침 조식은 과일도 빵도 국수도 맛이 없었고, 오...",
+          "author": "코알라",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "객실은 굉장히 오래되서 가성비 호텔로 적합함.\n조식 괜찮은 편이나 종류가 적음.\n위치 좋음. 툭툭이로 거의 5~10분 거리, 수영장이 좋음.\n가성비로 추천하는 호텔.",
+          "author": "purple feather",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "전반적으로 가성비는 좋으나 절대 5성급은 아닙고 다소 오래되었습니다만 불만족스러운 정도는 아닙니다. 조용한 느낌이 좋았습니다. 다만 동남아 리조트 느낌을 원하시면 돈을 더 쓰셔야겠습니다... 조식은 가짓수가 나쁘진 않지만 엄청 맛있지는 않습니다. 더운 날이었고 1시간정...",
+          "author": "정진형",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "SAMURAI: Sushi, Ramen, Dumpling, Yakitori BBQ",
+      "cat": "한식",
+      "lat": 13.3536608,
+      "lng": 103.852137,
+      "buzz": 60,
+      "area": "캄보디아 17252 Krong Siem Reap",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.6",
+      "reviews": "482",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 482건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100080588280236&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=16310227520435890234&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 76 555 7770",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "화요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "수요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "목요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "금요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "토요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00",
+        "일요일: AM 11:00 ~ PM 2:00, PM 4:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본 음식점.\n\n메뉴가 상당히 많음. 이걸 저 주방에서 어떻게 다 조리하는지 궁금할 정도로 많음.\n\n평소 돈코츠 라멘을 좋아해서 시켜봤는데, 기대보다는 맛이 좋음. 육수 맛이나 주방 크기 대비 메뉴의 종류를 보면 팩 육수를 쓰는거 같지만, 여기가 캄보디아라는 사실을 고...",
+          "author": "임원균",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "야키토리와 사케 그리고 하이볼을 주문 했습니다\n\n술은 빨리 나오나 야키토리 2p를 4종류를 주문 했는데 다 나오는데 1시간 20분 정도 걸렸습니다.\n\n인내심을 가지고 주문하시길 바랍니다",
+          "author": "MR.kingkukongku",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "메뉴가 정말많아요 ㅋㅋㅋ\n정말 맛있다는 아니구요\n그냥 갠챦아요 정도입니다\n그리고 더워여ㅜ",
+          "author": "캔디",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "로열 크라운 호텔",
+      "cat": "레스토랑",
+      "lat": 13.3528726,
+      "lng": 103.8577368,
+      "buzz": 58,
+      "area": "29 7 Makara St",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "890",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 890건",
+          "time": "1d"
+        }
+      ],
+      "menu": "야외 수영장, 스파, 레스토랑, Wi-Fi를 이용할 수 있으며 조식이 무료로 제공되는 세련된 호텔입니다.",
+      "summary": "야외 수영장, 스파, 레스토랑, Wi-Fi를 이용할 수 있으며 조식이 무료로 제공되는 세련된 호텔입니다.",
+      "websiteUri": "http://www.royalcrownhotelspa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13627568569007305050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 63 760 212",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "앙코르와트 여행에 숙박하기 좋은 호텔입니다. 미리 주문하면 일출투어갈때 도시락 싸서 갈 수 있구요. 수영장 이용 가능해서 좋네요. 건물은 좀 오래된 감이 있지만 컨디션이 깨끗해서 숙박하는 동안 깔끔한 느낌이 들어서 좋네요. 하지만 오래되서 그런지 엘리베이터 고장, 욕조...",
+          "author": "임재현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "시엠리엡에 왔을때 몇번 이곳을 이용했는데요. 가격대비 객실도 나쁘지 않고 특히 위치 때문에 좋았습니다. 펍 스트리트가 걸어서 갈수 있을정도로 가깝습니다. 아침 식사도 좋았습니다. 숙소 이용시 마사지 할인이 되는데 이용해 보질 못했습니다. 대체로 좋은 숙소 인것 같습니다...",
+          "author": "Kumi Kumi",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "연식이있는 건물이지만 관리는 잘되어 있다.\n직원들은 친절하고 조식도 나쁘지 않았다.\n위치도 좋아서 저녁 시간은 펍 스트릿에서 시간을 보냈다.\n5박 하는동안 2일은 자면서 모기와의 투쟁에 잠을 설쳤고 금요일 토요일 밤에는 길건너 운동화를 파는 가계에서 새벽까지 음악을 시...",
+          "author": "Do Seong Kim",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "កាំមឹ កាហ្វេ KANMU #かんむ",
+      "cat": "카페",
+      "lat": 13.347717399999999,
+      "lng": 103.8574213,
+      "buzz": 56,
+      "area": "캄보디아 시엠레아프 8VX4+2VH",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.5",
+      "reviews": "474",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 474건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16042835362424518630&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:30",
+        "화요일: AM 7:00 ~ PM 6:30",
+        "수요일: AM 7:00 ~ PM 6:30",
+        "목요일: AM 7:00 ~ PM 6:30",
+        "금요일: AM 7:00 ~ PM 6:30",
+        "토요일: AM 7:00 ~ PM 6:30",
+        "일요일: AM 7:00 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 씨엡림에 거주하는데 이곳을 지나가다\n찾은이쁜카페입니다\n작은카페인데 정말 일본 오사카에서 본\n길거리 카페처럼  인테리어가 잘되어있어요\n커피도 정말맛있어요❤️❤️",
+          "author": "캔디",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "분위기는 일본 스타일, 커피 기대이하의 맛.\n돈이 아까운 곳.ㅜㅠ",
+          "author": "Peter Bae",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 커피숍은 정말 보석 같은 곳이에요. 다양한 커피 메뉴가 있고, 특히 식물성 우유를 여러 종류 제공하는 점이 마음에 들어요. 공간 자체도 정말 멋져요. 아름답게 꾸며져 있고, 아늑하면서도 세련된 분위기예요. 편안한 소파 덕분에 친구들과 담소를 나누거나 맛있는 커피 한...",
+          "author": "Jem",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sbov café",
+      "cat": "카페",
+      "lat": 13.353635599999999,
+      "lng": 103.85758059999999,
+      "buzz": 56,
+      "area": "Street 27",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.6",
+      "reviews": "199",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 199건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13864733110364404593&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 15 886 608",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 6:00",
+        "화요일: AM 6:30 ~ PM 6:00",
+        "수요일: AM 6:30 ~ PM 6:00",
+        "목요일: AM 6:30 ~ PM 6:00",
+        "금요일: AM 6:30 ~ PM 6:00",
+        "토요일: AM 6:30 ~ PM 6:00",
+        "일요일: AM 6:30 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "시엠립에 살고 있는데, 가끔 조용히 쉬고 싶을 때 종종 들르는 카페예요.\n동네 분위기도 좋고, Sbov 커피는 여기서만 맛볼 수 있어서 자주 찾게 돼요.\n\n‘마차 두리안’도 생각보다 잘 어울리고,\n차 종류도 마차, 코코넛, 팜차 등 다양해서 골라 마시는 재미가 있어요....",
+          "author": "Shin",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "약간 숲 속에서 마시는 느낌의 카페였고 조용해서 좋았다. 꽤 앉아 있으니 대나무 잔(?)에 음료도 담아 주셨다 :)",
+          "author": "Gael in Korea",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "시그니처 라떼는 100% 로부스타 원두로 만들어서 맛있었어요! 간식이나 음식은 없고 커피와 말차만 판매하고 있었어요.\n\n컵 홀더와 무료로 제공되는 대나무 컵이 정말 마음에 들었어요.\n\n카페는 생각보다 작았어요. 현지 분위기가 물씬 풍기는 인테리어와 유명한 현지 음악 플...",
+          "author": "Atikah Mahdzir",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "បាយមាន់ វត្តពោធិលង្កា",
+      "cat": "레스토랑",
+      "lat": 13.364592799999999,
+      "lng": 103.86289599999999,
+      "buzz": 55,
+      "area": "6 Heritage Rd",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.5",
+      "reviews": "274",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 274건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=22665556859106886&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00~11:00",
+        "화요일: AM 7:00~11:00",
+        "수요일: AM 7:00~11:00",
+        "목요일: AM 7:00~11:00",
+        "금요일: AM 7:00~11:00",
+        "토요일: AM 7:00~11:00",
+        "일요일: AM 7:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "캄보디아 최고의 치킨 맛집입니다. 재료가 소진될 때까지 영업하는데, 보통 9시나 10시쯤까지 영업해요. 현지인들만 아는 숨겨진 맛집이죠. 하이난식 밥과 블랙ened 치킨을 꼭 드셔보세요!",
+          "author": "Srey",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우리는 그냥 들어가서 치킨 라이스를 주문했어요. 그러자 얼음 한 컵을 가져다주었고, 테이블 위에는 얼음에 부어 마실 수 있는 뜨거운 차 주전자가 있었어요. 치킨 라이스와 함께 각자 국도 한 그릇씩 나왔어요.",
+          "author": "Devon H",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "훌륭한 치킨 라이스 레스토랑입니다. 피클도 정말 맛있어요. 아침 식사도 아주 만족스러웠습니다. 닭 간은 꼭 드셔보세요. 곧 다시 방문할 예정입니다.",
+          "author": "Aк. Ак.",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Ptes Kbeung Siem Reap ( ផ្ទះក្បឿងសៀមរាប )",
+      "cat": "레스토랑",
+      "lat": 13.365607299999999,
+      "lng": 103.854503,
+      "buzz": 46,
+      "area": "캄보디아 시엠레아프",
+      "price": "$",
+      "priceRange": "$1~$25",
+      "rating": "4.3",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 193건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17959419738459419476&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 12 660 367",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:00",
+        "화요일: PM 5:00 ~ AM 12:00",
+        "수요일: PM 5:00 ~ AM 12:00",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 12:00",
+        "토요일: PM 5:00 ~ AM 12:00",
+        "일요일: PM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "처음 가본 곳이라서 잘 모르겠다.",
+          "author": "Peter Bae",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "씨엠립 최고의 로컬 음식 중 하나라고 할 수 있습니다. 다양하고 창의적인 메뉴와 잘 알려진 바비큐가 있습니다. 대부분의 음식이 맛있고, 특히 시그니처 소스는 꼭 드셔 보세요.",
+          "author": "Davann Vuth",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "씨엠립의 숨은 보석! 이 로컬 바비큐 맛집은 정말 인상적이었어요. 고기는 신선하고 풍미가 좋았고, 완벽하게 재워진 후 전통 옹기 팬에 바로 구워냈어요. 채소는 아삭하고 깔끔했고, 디핑 소스는 풍미가 가득했어요.\n\n직원들은 매우 친절하고 세심하게 배려해 주었고, 항상 확...",
+          "author": "Ketya",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Matcha Atelier",
+      "cat": "카페",
+      "lat": 13.3622255,
+      "lng": 103.8440308,
+      "buzz": 44,
+      "area": "Bakheng Rd",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.2",
+      "reviews": "112",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 112건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/MatchaAtelier",
+      "googleMapsUri": "https://maps.google.com/?cid=1990751732811758143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 96 533 3366",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 6:00",
+        "화요일: AM 7:30 ~ PM 6:00",
+        "수요일: AM 7:30 ~ PM 6:00",
+        "목요일: AM 7:30 ~ PM 6:00",
+        "금요일: AM 7:00 ~ PM 6:00",
+        "토요일: AM 7:30 ~ PM 6:30",
+        "일요일: AM 7:30 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 말차 전문점입니다. 말차를 좋아하신다면 절대 놓치지 마세요. 다양한 말차 종류 중에서 고르는 즐거움을 만끽하실 수 있을 거예요. 씨엠립에서 말차를 맛보고 싶다면 강력 추천합니다.",
+          "author": "Hay Sokboromey",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "카페는 매력적이고 분위기 있지만, 내부는 좀 더 새롭게 단장할 필요가 있습니다. 다소 낡아 보이는 게 분명합니다. 사진으로는 잘 안 보이지만, 직접 보면 좀 방치된 느낌이 듭니다.\n말차, 특히 딸기 말차는 정말 맛있었어요. 꼭 드셔보시길 추천합니다. 손님은 많지 않지만...",
+          "author": "Michelle_Moa",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "단언컨대, 제가 경험해 본 최고의 말차 중 하나였어요! 🍵 진하고 크리미하면서 풍부한 감칠맛까지 – 솔직히 마루큐 코야마엔 의례용 말차를 쓰는 줄 알았어요.\n\n하지만 아니었어요. 그들만의 비법 레시피라고 하더라고요. 정말이에요… 색다른 맛이었는데, 정말 최고였어요. ...",
+          "author": "ranina radzi",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

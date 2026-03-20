@@ -1,0 +1,1588 @@
+{
+  "id": "sanfrancisco",
+  "name": "San Francisco",
+  "nameKo": "샌프란시스코",
+  "lat": 37.7749,
+  "lng": -122.4194,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:20.900Z",
+  "brief": [
+    "<strong>House of Prime Rib</strong>이(가) 샌프란시스코에서 Buzz 87으로 가장 뜨겁습니다. <strong>The Buena Vista</strong> (Buzz 86)과 <strong>Tony's Pizza Napoletana</strong> (Buzz 83)이 뒤를 잇고 있습니다.",
+    "샌프란시스코의 핫존: 1906 Van Ness Ave, 2765 Hyde St, 1570 Stockton St 일대. Buzz 80 이상 <strong>5곳</strong>.",
+    "샌프란시스코 인기 카테고리: <strong>아메리칸</strong> (6곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "House of Prime Rib",
+      "cat": "프렌치",
+      "lat": 37.7934329,
+      "lng": -122.42273200000001,
+      "buzz": 87,
+      "area": "1906 Van Ness Ave",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1940년에 세워진 오래된 영국풍 레스토랑으로 대표 메뉴는 유명한 프라임 립과 마티니입니다.",
+      "summary": "1940년에 세워진 오래된 영국풍 레스토랑으로 대표 메뉴는 유명한 프라임 립과 마티니입니다.",
+      "websiteUri": "http://houseofprimerib.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=4535787543201006809&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-885-4605",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~10:00",
+        "화요일: PM 5:00~10:00",
+        "수요일: PM 5:00~10:00",
+        "목요일: PM 5:00~10:00",
+        "금요일: PM 5:00~10:00",
+        "토요일: PM 4:00~10:00",
+        "일요일: PM 4:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "샌 프란시스코에서 유명한 스테이크 가게라고 하여 예약은 못하였지만 일단 방문해보았으며, 예약을 안 했었기에 약간의 대기 후에 바 석으로 안내받았다.\nHouse of Prime Rip을 미디움으로 주문하고, 메쉬 포테이토, 옥수수로 주문하였으며 나온 음식을 먹었을때는 정...",
+          "author": "고슴땃쥐",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "메뉴 스테이크 종류 다시켜봤는데, 개인적으로 House of prime rib cut 추천. 안심부위로 부드럽고 두께감있고 맛있음.\n다른부위는 너무 얇게 나오고 지방층이 다소 많았음.",
+          "author": "J J",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "여성 2명이서 하나 나눠 먹었는데 적당했어요. 일반 스테이크가 아니라 찐소고기 같은 느낌이에요. 한번쯤 와보는것도 괜찮긴 하겠다만 두번은 안 올것 같아요. 추천 해주신 와인은 좋았어요",
+          "author": "Seowon Hong",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Buena Vista",
+      "cat": "아메리칸",
+      "lat": 37.8065338,
+      "lng": -122.42071849999999,
+      "buzz": 86,
+      "area": "2765 Hyde St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 8.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1916년에 문을 연 모퉁이에 위치한 식당으로 미국식 요리와 함께 대표적인 아이리시 커피를 판매합니다.",
+      "summary": "1916년에 문을 연 모퉁이에 위치한 식당으로 미국식 요리와 함께 대표적인 아이리시 커피를 판매합니다.",
+      "websiteUri": "http://www.thebuenavista.com/home/home.html",
+      "googleMapsUri": "https://maps.google.com/?cid=14927879775871877059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-474-5044",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이리쉬 커피가 유명한 곳이라 하여 방문했어요!\n당일 원데이투어로 배고프고 지쳐있었는데 고구마튀김, 미트볼 스파게티, 아이리쉬 커피 시켜서 먹었는데 너무 좋았습니다!\n바 테이블에 일하시는 직원분이 너무 친절했어요ㅎㅎ\n한국인에 대해 관심도 많고 노스냐 사우스냐 가지고 잠...",
+          "author": "k kk",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "케이블카 종점에 있는 유명한 곳입니다. 변덕스런 샌프란시스코 날씨와 어울리는 아이리쉬 커피가 도움이 되었습니다. 도수가 좀 있는듯합니다. 일행 중 우유 못먹는 사람이 있어 크림을 제외했는데... 크림이 필요한 이유가 있더군요. 좋은 경험이었습니다",
+          "author": "KY Kim",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아이리쉬 커피에는 위스키가 정말 많이 들어가네요ㅠㅠ 커피보단 칵테일이지 않나 싶어요.. 아침에 마시러가서 좀 힘들었는데 다음에 가면 기네스 생맥주를 마셔보려구요.",
+          "author": "김송은",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tony's Pizza Napoletana",
+      "cat": "이탈리안",
+      "lat": 37.8003815,
+      "lng": -122.4090457,
+      "buzz": 83,
+      "area": "1570 Stockton St",
+      "price": "$",
+      "priceRange": "$10~$60",
+      "rating": "4.5",
+      "reviews": "9.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "화덕 피자부터 로마식 피자까지 다양한 종류의 피자와 생맥주를 즐길 수 있는 활기찬 이탈리아 음식점입니다.",
+      "summary": "화덕 피자부터 로마식 피자까지 다양한 종류의 피자와 생맥주를 즐길 수 있는 활기찬 이탈리아 음식점입니다.",
+      "websiteUri": "http://tonyspizzanapoletana.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13813662513369709376&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-835-9888",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "샌프란시스코 왔는데 이 피자집을 안들릴 순 없지.\n소스 부터 도우까지 거를 것이 없다.\n여행자라면 노천에서 사거리 바라보면 먹는 피맥 강추. 꼭 포장이 아닌 매장에서 먹어라. 김이 모락모낙 나는 마르게리따피자",
+          "author": "beard_anpanman",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "샌프란 현지에서 먹은 음식 중 탑1입니다.\n마르게리따 피자와 맨해튼 깔조네(직원 추천)를 시켰는데 피자도 맛있고 깔조네가 대존맛입니다.\n약간 느끼하다 싶을때 페퍼론치노와 핫오일을 뿌려 드시면 한국인의 입맛에 맞을거에요!\n맥주도 넘 맛있고 배터지게 둘이 먹어도 100 이...",
+          "author": "k kk",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "깔라마리, 고기피자, 마르게리타 주문했습니다. 고기피자는 좀 짜고 마르게리타는 맛있었습니다. 깔라마리는 튀김옷이 조금 두껍다는 느낌이 들어서 아쉬웠지만 스파이시 깔라마리는 추천 할만 합니다.\n\n보통 웨이팅이 매우 긴 편이라 이 곳에 오기 전 Yelp 로 미리 웨이팅 걸...",
+          "author": "Andy Cho",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sotto Mare",
+      "cat": "이탈리안",
+      "lat": 37.7997503,
+      "lng": -122.40834489999999,
+      "buzz": 80,
+      "area": "552 Green St",
+      "price": "$",
+      "priceRange": "$30~$50",
+      "rating": "4.6",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "파스타, 초피노, 기타 이탈리아 스타일 해산물 요리를 선보이고 항해 테마 인테리어가 눈에 띄는 지역 레스토랑입니다.",
+      "summary": "파스타, 초피노, 기타 이탈리아 스타일 해산물 요리를 선보이고 항해 테마 인테리어가 눈에 띄는 지역 레스토랑입니다.",
+      "websiteUri": "http://sottomaresf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11842344414635121701&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-398-3181",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "앞치마가 귀엽고 음식이 개맛있음. 부댕 클램차우더 먹고 클램차우더는 맛없는 음식이구나 싶었는데 여기 클램차우더가 내가 상상한 맛있눈 클램차우더 맛이였고 다른 음식 다 맛있었음 서버분들도 넘 친절하시고 워크인으로 방문했는데 안내 찹찹 잘해주심 다들 예약하고 가는것 같던데...",
+          "author": "혜빙구",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치 찾기 쉽고요, 대기석도 따로이 마련되어 있으니 피셔맨스워프쪽보다 전 여기 해산물 음식이 더 맘에 들었어요. 저 짬뽕국물같이 생긴 치오피노인가요? 저 탕 매운맛은 부족하지만 한국사람들 맘에 들게 짬뽕탕 상상하며 먹기에 아주 좋아요, 식전빵 맛있고요, 하우스 와인 별...",
+          "author": "Emma Lee",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "작년에 갔을 땐 오래 기다려야 했었다.\n오늘은 가자말자 입장하였다.\n요즘 미국에서도 오래 기다리지 않아도 식사가 가능하였다.\n그러니 식사도 빠른 시간에 나왔다.\n맛 있게 잘 먹었습니다.",
+          "author": "차마고도",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "페어몬트 샌프란시스코",
+      "cat": "레스토랑",
+      "lat": 37.7923897,
+      "lng": -122.41044429999998,
+      "buzz": 80,
+      "area": "950 Mason St",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "호화로운 객실 중 일부에서 만이 보이는 유명 고급 숙박시설로 세련된 레스토랑, 스파를 이용할 수 있습니다.",
+      "summary": "호화로운 객실 중 일부에서 만이 보이는 유명 고급 숙박시설로 세련된 레스토랑, 스파를 이용할 수 있습니다.",
+      "websiteUri": "https://www.fairmont.com/san-francisco/?goto=fiche_hotel&code_hotel=A576&merchantid=seo-maps-US-A576&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=932337608444387060&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-772-5000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오래된역사적인 호텔이지만 친절함과 위치성이너무좋습니다",
+          "author": "Ceo Im",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "페어몬트  오래돼고  위치가 다운타운가 멀어서  고민했는데  오래되었지만 고풍스럽고  요즘호텔처럼  현대적이지는 않지만 아날로그 감성을 일으키고  위치는  다운타운가 멀었지만\n캐이블카를 타고 다니니  다운타운시위\n소음과 어수선한분위기 보단 조용하고 좋았습니다 조식 맛있...",
+          "author": "stella C",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "너무나 멋지고 고풍스러우며 우아한 호텔. 위치도 적당히 좋다.  하지만  서비스는 그에 못한듯 하다. 유료로 wi-fi를 써야했으며 그 속도는 30년전 모뎀 수준이여서 너무 놀랐다. 정말 엄청나게 느리다.  개선이 필요하다. 원래 미국이 그런가 했는데 지금  피스모비치...",
+          "author": "Kyle",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "인앤아웃 버거",
+      "cat": "아메리칸",
+      "lat": 37.8077951,
+      "lng": -122.41851189999998,
+      "buzz": 79,
+      "area": "333 Jefferson St",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 12.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "정통 햄버거 체인점으로 입맛에 맞게 선택할 수 있는 햄버거와 직접 자른 감자튀김, 쉐이크를 판매합니다.",
+      "summary": "정통 햄버거 체인점으로 입맛에 맞게 선택할 수 있는 햄버거와 직접 자른 감자튀김, 쉐이크를 판매합니다.",
+      "websiteUri": "https://locations.in-n-out.com/154",
+      "googleMapsUri": "https://maps.google.com/?cid=10373071729987273145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 800-786-1000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ AM 1:00",
+        "화요일: AM 10:30 ~ AM 1:00",
+        "수요일: AM 10:30 ~ AM 1:00",
+        "목요일: AM 10:30 ~ AM 1:00",
+        "금요일: AM 10:30 ~ AM 1:30",
+        "토요일: AM 10:30 ~ AM 1:30",
+        "일요일: AM 10:30 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "미국의 대표적인 패스트푸드 체인점인 듯 하지만, 정말 ‘싸다’그 이상의 감상은 불필요한 것 같다. 그나마 샌 프란시스코에서 먹을 수 있는 버거중에서는 정말 싼 버거가게이며, 맛은 롯데리아의 클래식 치즈버거보다 아래라고 생각할 정도로 평범하게 그지없다. 딱 한가지 후회되...",
+          "author": "고슴땃쥐",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "밤늦은 시간인데도 사람이 엄청 많네요\n치즈버거는 딱 먹기좋은 아담한 사이즈에 패티가 바삭하게 맛있었고, 감튀도 짜지 않아 좋았어요",
+          "author": "Ashley Jang",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "피셔맨스 워프에 있는 숙소와 불과 200m 밖에 안되는 거리에 있어서 접근성이 좋았던 인앤아웃 버거.\n샌프란시스코의 다운타운 내에는 이곳이 유일한 매장으로, 프랜차이즈인데 생각보다 매장 수가 적어서 신기했음.\n관광지라 그런 건지 평일 낮 시간대인데도 항상 사람들이 많아...",
+          "author": "Kunsup S",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD"
+    },
+    {
+      "name": "La Taqueria",
+      "cat": "멕시칸",
+      "lat": 37.7508961,
+      "lng": -122.41808669999999,
+      "buzz": 78,
+      "area": "2889 Mission St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "This no-frills taqueria serves Mexican eats, including famed traditional-style, ",
+      "summary": "This no-frills taqueria serves Mexican eats, including famed traditional-style, rice-free burritos.",
+      "websiteUri": "https://lataqueriasf.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=2449088951294747765&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-285-7117",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 8:45",
+        "목요일: AM 11:00 ~ PM 8:45",
+        "금요일: AM 11:00 ~ PM 8:15",
+        "토요일: AM 11:00 ~ PM 8:15",
+        "일요일: AM 11:00 ~ PM 7:15"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "세상에서 가장 맛있는 타코! 고수랑 아보카도를 싫어하는데, 여기서 먹은 음식들 덕분에 아보카도와 고수가 맛있을 수 있는지를 처음 알았어요. 좌석간 간격은 넓지 않고 로컬분들이 많은 정겨운 분위기라서 빠르게 먹고 일어나는 분들에게 추천해요.",
+          "author": "민준기",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글맛집정도로 생각하고 방문했지만 찐으로 현지인에게 유명한 식당인 듯?🤔\n\n점심시간대 웨이팅이 상당히 길지만 금방 줄어듦\n\num.. 맛은 로스타코스가 더 맛있..",
+          "author": "빵길",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기는 현지 찐맛집임\n미션스트릿이 멕시코음식이 특화되있어서 다른 2군데도가보았는데 현재까진 여기가 1위\n두번이나 방문했음\n브리또는 super로 드시고, 타코는 regular로 드시길\n아 퀘사디아도 꼭 드세요\n주문실수로 no meat only cheese로 시켰는데 존맛...",
+          "author": "SJ",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Tartine Bakery",
+      "cat": "카페",
+      "lat": 37.761434699999995,
+      "lng": -122.42408209999999,
+      "buzz": 77,
+      "area": "600 Guerrero St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유기농 재료로 만든 아침 식사용 페이스트리, 팬으로 눌러 구운 샌드위치, 커피를 즐길 수 있습니다.",
+      "summary": "유기농 재료로 만든 아침 식사용 페이스트리, 팬으로 눌러 구운 샌드위치, 커피를 즐길 수 있습니다.",
+      "websiteUri": "http://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6926389544917822571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-487-2600",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 6:00",
+        "화요일: AM 7:30 ~ PM 6:00",
+        "수요일: AM 7:30 ~ PM 6:00",
+        "목요일: AM 7:30 ~ PM 6:00",
+        "금요일: AM 7:30 ~ PM 6:00",
+        "토요일: AM 7:30 ~ PM 6:00",
+        "일요일: AM 7:30 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "모닝번과 오렌지 패션푸르츠 잼 번을 포장해서 먹었어요! 명성에 비해서는 꽤나 평범한 맛이었어요 !!\n\n맛있긴 했지만 샌프란시스코에 맛있는 베이커리가 많이 생겨서 엄청 특별한 맛은 아니었어요 ~! 그래도 주변에 오신다면 한 번쯤 들러서 빵 사고 돌로레스 공원가면 좋을 듯...",
+          "author": "Sukyung sonya Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국에 오픈한 가게와는 달리 허름하게 보이는 본점입니다. 샌프란 들릴때 아침에 한번씩 찾는 곳인데, 시그니쳐는 딸기, 바나나, 복숭아 등 계절 과일의 brioche bread pudding, morning bun..아침에 좀 붐비지만 커피 향 맡으며 줄 서서 기다리는 ...",
+          "author": "Erich",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "한국에도 몇 개 지점이 서울에 있다고 하는 유명한 베이커리라서 방문해봤습니다. 6 달러 초콜릿 크로아상를 사며 기대를 많이 했지만 한국 파리바게트와 크게 다르지 않더라고요. 엄청 유명한 빵집이라 관광객도 많이 모이지만 지역 주민들도 많이 와요. 샌드위치류 식사도 인기가...",
+          "author": "Juhyeon Park",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alamo Drafthouse Cinema New Mission",
+      "cat": "바",
+      "lat": 37.7562178,
+      "lng": -122.4191225,
+      "buzz": 76,
+      "area": "2550 Mission St",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "최신 및 고전 영화를 상영하는 세련된 극장 체인점으로 좌석에서 칵테일과 독특한 음식을 즐길 수 있습니다.",
+      "summary": "최신 및 고전 영화를 상영하는 세련된 극장 체인점으로 좌석에서 칵테일과 독특한 음식을 즐길 수 있습니다.",
+      "websiteUri": "https://drafthouse.com/sf/theater/new-mission",
+      "googleMapsUri": "https://maps.google.com/?cid=15224872426782469719&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-549-5959",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "알라모 드래프트하우스에 별점 5개를 주고 싶어요. 영화관에서 영화 보는 걸 정말 좋아하고, 뉴 미션 극장은 오리지널 영화들을 그대로 간직한 상징적인 영화관이거든요. 극장 자체만 평가한다면 당연히 별 5개를 줄 거예요. 직원들도 정말 친절하고 도움이 많이 됐어요.\n\n이 ...",
+          "author": "Gina LoBuglio",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "최근 영화관 경험이 많이 떨어졌습니다. 2021년부터 꾸준히 이용해 왔는데, 영화 상영 중에도 모든 주문을 휴대폰으로 해야 하는 새로운 정책에 대해 모두가 알아야 합니다. 처음에는 이것만 불편하다고 생각했는데, 최근 경험을 통해 상황이 훨씬 더 악화되었다는 것을 알게 ...",
+          "author": "Rechee J",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 극장에서 영화를 보는 건 처음이었는데, 정말 재밌었어요. 좌석에서 간단한 음식과 음료를 주문할 수 있었어요. 주문할 메뉴를 적고 호출 버튼을 누르면 직원이 와서 주문을 받아주더라고요.\n\n다른 분들이 말씀하셨듯이 좌석이 그렇게 편하지는 않았어요. 저는 괜찮다고 생각했...",
+          "author": "Alice Hou",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "USD"
+    },
+    {
+      "name": "La Mar Cocina Peruana San Francisco",
+      "cat": "해산물",
+      "lat": 37.797239,
+      "lng": -122.39539219999999,
+      "buzz": 73,
+      "area": "PIER 1 1/2 The Embarcadero N",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "항구에 위치한 대규모 반야외 공간에서 유명 쉐프 가스통 아쿠리오가 페루식 해산물을 선보입니다.",
+      "summary": "항구에 위치한 대규모 반야외 공간에서 유명 쉐프 가스통 아쿠리오가 페루식 해산물을 선보입니다.",
+      "websiteUri": "https://lamarcebicheria.com/san-francisco/",
+      "googleMapsUri": "https://maps.google.com/?cid=12288100453195726903&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-397-8880",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:00~9:00",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:00~9:00",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:00~9:00",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:00~9:00",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:00~9:30",
+        "토요일: AM 11:30 ~ PM 2:30, PM 5:00~9:30",
+        "일요일: AM 11:30 ~ PM 2:30, PM 5:00~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "연어구이 피쉬앤칩스 굴 클램차우더 시켰는데 너무 맛있고 가격도 좋았습니다.\n\n직원분들도 나이 있으신분들이었는데 웃으시면서 정말친절하게 서비스 해주셨습니다.\n\n인테리어도 너무 이쁘고 넓고 테이블도 좋았습니다 ㅎ",
+          "author": "박상준",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "페루 요리는 처음 먹어봤는데, 정말 맛있었습니다. 해산물도 신선하고, 볶음밥도 간이 정말 잘 맞아서 맛있었어요! 분위기가 좋은 것은 덤 입니다.",
+          "author": "national_jiographic",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "편안하고, 교통도 나쁘지 않은곳입니다. 다만 \"이것이다\" 라는 매뉴는 없어 보여, 함께 여행온 분들과 시끌벅적 즐겁게 저녁을 즐기기엔 무리 없지만, 맛집으로 추천은 어려울듯 합니다.",
+          "author": "K",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Golden Gate Fortune Cookie Factory",
+      "cat": "베이커리",
+      "lat": 37.7957222,
+      "lng": -122.4073361,
+      "buzz": 73,
+      "area": "56 Ross Alley",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Landmark bakery preparing homemade fortune cookies in a tiny open kitchen, with ",
+      "summary": "Landmark bakery preparing homemade fortune cookies in a tiny open kitchen, with tours available.",
+      "websiteUri": "https://www.goldengatefortunecookies.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16930207791946126224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-806-8243",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 7:00",
+        "화요일: AM 9:00 ~ PM 7:00",
+        "수요일: AM 9:00 ~ PM 7:00",
+        "목요일: AM 9:00 ~ PM 7:00",
+        "금요일: AM 9:00 ~ PM 7:00",
+        "토요일: AM 9:00 ~ PM 7:00",
+        "일요일: AM 9:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "가격이 저렴하진 않다. 근데 쿠키가 맛은 있네요. 그냥저냥 할일 없으면 들러볼만 한듯. 일단 차이나타운 자체는 다시 방문하고 싶진 않네요.",
+          "author": "진호씨TV",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "유명하고 구글 리뷰가 많아서 가봤습니다.\n번잡하고 복잡한 차이나타운 내에 위치해있고\n맛은 한국에서 파는 센베이과자를 얇게 펴서 만든 맛입니다. 예상되는 맛. 안에 써있는 종이문구는 사실 큰 감흥은 없네요.ㅎㅎ\n로또 번호도 같이 써놨네요.\n일부러 찾아갈만한 곳은 아니라 ...",
+          "author": "박승기",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이들이 포춘쿠키 좋아해서 갔는데 기대보단 너무 짧게 있어서 아쉬웠지만 쿠키 자체는 맛있어서 좋았습니다. 골목에 있어 찾기 살짝 어려울수도있으나 대기 타는 분들 있어서 잘 찾으실거예요.\n미국에 머무는 동안 다 먹을 수 없어서 한국 가족들도 주려고 가져왔습니다",
+          "author": "김지수",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Kokkari Estiatorio",
+      "cat": "테이크아웃",
+      "lat": 37.7970323,
+      "lng": -122.3997559,
+      "buzz": 71,
+      "area": "200 Jackson St",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 사람들이 즐겨 찾는 촛불과 나무 골조 장식의 식당으로 타베르나풍 요리를 즐길 수 있습니다.",
+      "summary": "세련된 사람들이 즐겨 찾는 촛불과 나무 골조 장식의 식당으로 타베르나풍 요리를 즐길 수 있습니다.",
+      "websiteUri": "https://kokkari.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12957869814535908416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-981-0983",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:00~10:00",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:00~10:00",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:00~10:00",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:00~10:00",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:00~10:00",
+        "토요일: PM 5:00~10:00",
+        "일요일: PM 5:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "샌프란 자주 오는데 제가 샌프란에서 먹어본 음식 중에 제일 맛있었어요. 문어랑 치킨은 놀라울 정도로 부드러웠고 전반적으로 짜거나 느끼하지 않아요. 올리브오일은 병째로 사고 싶을만큼 신선하고 향이 좋았습니다. 디저트로는 커스타드 파이를 먹었는데 그것도 대박이었어요. 강추...",
+          "author": "Nathalie Shin",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음 먹어본 그리스 식당이었는데 정말 맛있었습니다. 직원도 친절하고 분위기도 좋고 서비스도 대만족이었습니다.",
+          "author": "Sang-Oun Lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "일부러 평일 점심 11시반에 맞춰갔는데도 줄을 서 있습니다! 일행이랑 같이 오시는 분들은 예약을 하고 오시는 것 같았어요 저는 혼자라 예약이 안되서..그래도 빨리 가서 바로 앉아서 맛있게 먹었습니다",
+          "author": "킴바이블",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 4
+    },
+    {
+      "name": "SPARK Social SF",
+      "cat": "바",
+      "lat": 37.7707793,
+      "lng": -122.39143070000002,
+      "buzz": 70,
+      "area": "601 Mission Bay Blvd North",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rotating menu of local food trucks plus beer & sangria in a festive outdoor sett",
+      "summary": "Rotating menu of local food trucks plus beer & sangria in a festive outdoor setting.",
+      "websiteUri": "http://sparksocialsf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13058251630736931626&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "화요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 4:00~9:00",
+        "토요일: AM 11:00 ~ PM 9:00",
+        "일요일: AM 11:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 정말 좋아요!! 맛있는 음식이 다양한 푸드트럭도 항상 있고 앉아서 먹을 공간도 많아요. 완전 추천!!",
+          "author": "박상화",
+          "time": "8년 전"
+        },
+        {
+          "rating": 4,
+          "text": "타코집이랑 아시안 퓨전? 같은 트럭 맛있어요. 규모 작습니다. 큰 푸드마켓 생각하고 가시면 실망해요!",
+          "author": "Sooyoung Moon",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "풋살 경기장 옆으로 푸드트럭이 모여있어서 운동하고 즐기기 좋은장소",
+          "author": "윤준경",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "The Grove Restaurant & Bar",
+      "cat": "아메리칸",
+      "lat": 37.786542399999995,
+      "lng": -122.40198620000001,
+      "buzz": 69,
+      "area": "690 Mission St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "공용 좌석이 있는 산장 스타일의 공간에서 미국 가정식 요리를 맛볼 수 있는 인기 레스토랑입니다.",
+      "summary": "공용 좌석이 있는 산장 스타일의 공간에서 미국 가정식 요리를 맛볼 수 있는 인기 레스토랑입니다.",
+      "websiteUri": "https://www.thegrovesf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8426102553862613404&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-655-9194",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: AM 7:30 ~ PM 10:00",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "분위기는 옛날 미국느낌 음식은 짜지않아서 좋았고 서비스랄건 없고 주문하고 번호를 가지고 테이ㅡㄹ네 앉으면 직원이 음식을 닺다주는 시스템\n아침으로 괜찮음\n프렌치토스트 에그베네딕트 콜라 이렇게먹으면 45$정도",
+          "author": "Jessica",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "직원들이 너무 퉁명스러움. 먼저 주문 및 계산을 하는데…팁은 왜 미리 계산하는지 정당한 서비스를 받고 얼마를 줄지 결정 해야하는데…주문한거 가져다 주고 빨리 먹고 가라는 듯이 다 먹었냐고 재촉 하듯이 묻는거 제외하는고는 ㅎㅎㅎ… 맛이 어떠냐고 묻는 식당은 봤어도…이건 ...",
+          "author": "Erich",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "음~ 막 그렇게 맛있어서 꼭 찾아가야 할 곳은 아닌 것 같은데 어쨌든 사람은 많은 것 같습니다 ^^;;;  SF MOMA에서 가까워서 미술관 갔다가 들르기에 좋은 것 같습니다만....!\n\n사진 속의 프렌치 토스트는 정말 시키지 마셔요 ㅠ ㅠ 계란이 충분히 적셔지지 않아...",
+          "author": "Jihye Park",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tartine Manufactory",
+      "cat": "아메리칸",
+      "lat": 37.7618278,
+      "lng": -122.41189720000001,
+      "buzz": 68,
+      "area": "595 Alabama St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "빵이 맛있기로 유명한 베이커리로 스테디셀러인 곡물 빵, 달콤한 페이스트리, 소박한 샌드위치를 맛볼 수 있습니다.",
+      "summary": "빵이 맛있기로 유명한 베이커리로 스테디셀러인 곡물 빵, 달콤한 페이스트리, 소박한 샌드위치를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9860582280079748003&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-757-0007",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 4:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "줄서서 먹는 좋은 브런치 집입니다.\n모닝번 꽈배기같은데 더 풍미가좋네요 맛있습니다. 브레드 앤 버터를 먹어보고싶어지는 맛이었습니다",
+          "author": "Justin",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "내가 좋아하는 타르틴에 방문했다\n포카치아도 맛있었고 머슈룸 스프도 맛났다",
+          "author": "sojung",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "자리에서 qr코드 찍어서 주문하는 방식.\n\n아메리카노 4.5달러, 플레인 크로아상 5.5달러, 바나나 크림 타르트 10.75달러\n\n택스+팁 10프로로 찍으니 25.85달러...\n가격 정말 사악해요ㅠ 바나나크림타르트보다는 크로아상을 더 맛있게 먹었어요! 가격 생각하면 엄...",
+          "author": "킴셀키",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waterbar Restaurant",
+      "cat": "해산물",
+      "lat": 37.7904926,
+      "lng": -122.3890417,
+      "buzz": 68,
+      "area": "399 The Embarcadero",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "베이 브리지를 가까이에서 볼 수 있는 발코니와 말굽 모양 바가 있는 굴 요리와 해산물을 파는 세련된 레스토랑입니다.",
+      "summary": "베이 브리지를 가까이에서 볼 수 있는 발코니와 말굽 모양 바가 있는 굴 요리와 해산물을 파는 세련된 레스토랑입니다.",
+      "websiteUri": "https://www.waterbarsf.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12626790939350947437&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-284-9922",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 9:30",
+        "토요일: AM 11:30 ~ PM 9:30",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이 레스토랑에 대한 첫인상은 인원수도 다르게 예약 받고 의자가 부족한 것에 대해 묻자 퉁명스럽게 응대하는 매니저급? 직원 때문에 좋지 않았어요. 그러나 그 이후 우리를 담당했던 Amy 의 친절함과 미소 덕분에 식당에 대한 좋은 경험을 남길 수 있었어요. 굴은 신선했고 ...",
+          "author": "Natalie Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "This is our go to place for a good drink and bar food. Lovely atmosphere. Service is good.\n주차비 20불 선불. 프로페셔널 서버. 전망이 매우 아름다운 씨푸드 레스토랑. 여러지역의 굴을 꼭 맛봐야 ...",
+          "author": "J C",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "가격은 비싸지만, 맛있는 오이스터와 나파벨리 와인을 베이 브릿지 바로 아래서 즐길 수 있다는 것만으로도 행복합니다. 해피아워엔 굴 하나당 1.55달러로, 지갑에게 용서를 조금 구하면 충분히 즐길 수 있어요.",
+          "author": "Cho Seong_Jin",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Dumpling Home",
+      "cat": "중식",
+      "lat": 37.7758205,
+      "lng": -122.42263609999998,
+      "buzz": 62,
+      "area": "298 Gough St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, colorful eatery dishing up fried, steamed, or boiled dumplings, plus noo",
+      "summary": "Casual, colorful eatery dishing up fried, steamed, or boiled dumplings, plus noodles and small plates.",
+      "websiteUri": "http://www.dumplinghome.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18262744718463610406&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-503-1666",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:15, PM 5:00~8:15",
+        "화요일: AM 11:30 ~ PM 2:15, PM 5:00~8:15",
+        "수요일: AM 11:30 ~ PM 2:15, PM 5:00~8:15",
+        "목요일: AM 11:30 ~ PM 2:15, PM 5:00~8:15",
+        "금요일: AM 11:30 ~ PM 2:15, PM 5:00~8:45",
+        "토요일: AM 11:30 ~ PM 2:15, PM 5:00~8:45",
+        "일요일: AM 11:30 ~ PM 2:15, PM 5:00~8:15"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "재료가 신선하고 모든 메뉴 맛있어요.\n다소 간이 세서(짜서)나중에 갈증이 좀 났지만 샌프란\n맛집으로 추천합니다. 대기줄이 길지만 그리 오래 걸리진 않아요.",
+          "author": "Jooweon Lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있었고 친절한 음식점이었습니다 부모님 모두 좋아하고 특히 샤오룽바오가 되게 맛있었습니다",
+          "author": "Derrick LEE",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "저희는 소고기 샤오롱바오(8개)를 시켰습니다. 중국 음식에 익숙하지는 않지만 정말 맛있게 먹었어요. 만두피는 부드럽고 풍미가 좋았고, 아주 뜨겁게 나오니 혀를 데지 않도록 조심해야 합니다. 가격 대비 정말 만족스러웠습니다.",
+          "author": "Azadeh Dadgar",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mensho Tokyo SF",
+      "cat": "일식",
+      "lat": 37.7867348,
+      "lng": -122.41434309999998,
+      "buzz": 62,
+      "area": "672 Geary St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "도쿄 유명 라면 브랜드의 미국 지점으로 아담하고 현대적인 공간에서 다양한 조합의 메뉴를 즐길 수 있습니다.",
+      "summary": "도쿄 유명 라면 브랜드의 미국 지점으로 아담하고 현대적인 공간에서 다양한 조합의 메뉴를 즐길 수 있습니다.",
+      "websiteUri": "https://mensho.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17252469779755439990&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~10:00",
+        "화요일: PM 5:00~10:00",
+        "수요일: PM 5:00~10:00",
+        "목요일: PM 5:00~10:00",
+        "금요일: PM 4:00~11:00",
+        "토요일: PM 4:00~11:00",
+        "일요일: PM 4:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "숙소와 가까워서 갔는데 동네 인기맛집인듯\n줄이 항상 기네요\n약간 퓨전 일본 라멘 느낌이라 생각하면 될 듯요\n줄이 겁나 긴 것에 비해 맛은 그냥..흠\n리뷰에 있던 라면은 이제 없는 메뉴라 못먹고 ㅠㅠ\n미소 버터콘인가 맨쇼오가닉스파이시스타일인가 먹었는데 마라향 좀 나고 매...",
+          "author": "민경하",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "I am the founder of World Naengmyeon Day, hoping naengmyeon will be loved globally just like ramen. To learn how ramen became a worldwide favorite, I’...",
+          "author": "iHouse ChinChin",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있다 맛있어 !!!!!\n\n국물이 진해서 조금 짜게 느껴질 수도 있는데, 정말 짱짱 맛있습니당 🫢 진한 너구리라면 느낌인데 훨씬 더 맛있음!\n\n면도 맛있고 육수도 맛있어용! 오픈 전부터 줄서서 기다렸는데, 일찍와서 오픈 직후 먹는게 가장 좋아용 애매하게 왔다가 오래 ...",
+          "author": "Sukyung sonya Kim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wayfare Tavern",
+      "cat": "아메리칸",
+      "lat": 37.7921097,
+      "lng": -122.3999688,
+      "buzz": 60,
+      "area": "201 Pine St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명한 고급 레스토랑으로 영국 펍 스타일의 공간에서 타일러 플로렌스의 미국식 요리를 즐길 수 있습니다.",
+      "summary": "유명한 고급 레스토랑으로 영국 펍 스타일의 공간에서 타일러 플로렌스의 미국식 요리를 즐길 수 있습니다.",
+      "websiteUri": "https://www.wayfaretavern.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3987028339363157431&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-772-9060",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "스타터로 찬 오징어볶음같은걸 먹었는데 엄청맛있었다. 식전빵도 찰빵으로 나와서 몹시 맛있음.\n본식(pei mussels?)오히려 스타터나 빵이 너무 뛰어나서 오히려 덜맛있게 느껴진다. (그래도 중간이상 함) 간도 아시아인 입맛에 적당함.\n\n와인이나 세팅해주시는 스탭매너도...",
+          "author": "Rena YJ",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "발렌타인데이에 예약할 수 있어서 정말 다행이었어요! 조카가 전화했는데 한 시간 안에 저희 일행(7명) 자리를 마련해 주셨어요. 서비스도 훌륭했고 음식도 맛있었어요. 특히 팝오버, 클램 차우더, 그리고 제가 시킨 프라이드 치킨이 정말 맛있었어요. 분위기도 로맨틱하면서도 ...",
+          "author": "Aimee Arreygue",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 정말 훌륭했고 완벽했어요. 양도 푸짐해서 나눠 먹기 좋았고, 특히 부라타 매쉬드 포테이토가 정말 맛있었어요. 모든 메뉴의 양이 정말 많았어요.\n\n서비스는 스위스 스타일로 훌륭했고, 직원들은 친절하고 세심하게 신경 써주셨어요. 서로 도우며 서비스를 제공하는 모습이...",
+          "author": "MH Apin",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Arsicault Bakery",
+      "cat": "베이커리",
+      "lat": 37.7808373,
+      "lng": -122.4133492,
+      "buzz": 60,
+      "area": "87 McAllister St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy bakeshop with modern decor offering typical French fare like croissants &",
+      "summary": "Trendy bakeshop with modern decor offering typical French fare like croissants & quiche.",
+      "websiteUri": "https://arsicault-bakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12431703149500480606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-926-5155",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 3:00",
+        "화요일: AM 8:00 ~ PM 3:00",
+        "수요일: AM 8:00 ~ PM 3:00",
+        "목요일: AM 8:00 ~ PM 3:00",
+        "금요일: AM 8:00 ~ PM 3:00",
+        "토요일: AM 8:00 ~ PM 3:00",
+        "일요일: AM 8:00 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "햄앤치즈 크로와상이 정말 맛있습니다. 다른 종류는 못 먹어봤지만 다 맛있을 것 같아요. 다들 꼭 한번 방문해보세요! 포장해서 근처 공원에서 먹기에 정말 좋아요ㅎㅎ",
+          "author": "김송은",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침에 일어나 첫 식사로 이곳의 크로와상을 먹었습니다.\n정말 맛있는 빵입니다. 버터의 풍미와 페스츄리의 바삭함이 어우러져 완벽합니다. 평소 크로와상을 가장 좋아하기 때문에 기대했었는데, 역시나 기대를 져버리지 않았습니다.\n아침임에도 사람이 많았습니다. 매장은 꽤 넓어 ...",
+          "author": "서은아",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "햄치즈크로와상 퀸아망 물론 맛있다 그치만 아몬드크로와상이 더 맛있다 미친 존맛이니까 두개세개다섯개 포장해오라 아니면 나처럼 후회하니까 😭😭 커피도 맛있었다 나 왜 또 못가? 퓨ㅠㅠㅠㅠㅠㅠ 너무 슬퍼ㅠㅠㅠㅠㅠㅠ\n근데 주변에 홈리스 많고 동네가 무서워서 오줌쌀뻔했다 매...",
+          "author": "최풀때기",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "세이프웨이",
+      "cat": "베이커리",
+      "lat": 37.769175499999996,
+      "lng": -122.4278748,
+      "buzz": 60,
+      "area": "2020 Market St",
+      "price": "$",
+      "rating": "3.8",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명 브랜드 및 자체 브랜드 식료품, 델리, 베이커리 등을 판매하는 유서 깊은 슈퍼마켓 체인점입니다.",
+      "summary": "유명 브랜드 및 자체 브랜드 식료품, 델리, 베이커리 등을 판매하는 유서 깊은 슈퍼마켓 체인점입니다.",
+      "websiteUri": "https://local.safeway.com/safeway/ca/san-francisco/2020-market-st.html",
+      "googleMapsUri": "https://maps.google.com/?cid=13147609849703900207&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-861-7660",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 9:00",
+        "화요일: AM 6:00 ~ PM 9:00",
+        "수요일: AM 6:00 ~ PM 9:00",
+        "목요일: AM 6:00 ~ PM 9:00",
+        "금요일: AM 6:00 ~ PM 9:00",
+        "토요일: AM 6:00 ~ PM 9:00",
+        "일요일: AM 6:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오 이런곳에 이런대형마트가!! 주차장 넓고 늦게까지 해서 좋음 아시아컵라면 팔아서 좋음!",
+          "author": "sujin",
+          "time": "8년 전"
+        },
+        {
+          "rating": 1,
+          "text": "사용하지못함 화장실25분 기다림",
+          "author": "이종",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "샌프란시스코 다운타운에서 마켓 스트리트 바로 옆 대중교통 이용로에 위치해 있어서 위치가 정말 좋습니다. 갓 구운 페이스트리, 베이글, 도넛을 어떻게 만드는지 정말 잘 아는 베이커리예요! 정말 맛있었어요! 직원들에게 따뜻한 인사와 미소로 응원해주세요.",
+          "author": "Art USA",
+          "time": "7달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Cheesecake Factory",
+      "cat": "아메리칸",
+      "lat": 37.7872434,
+      "lng": -122.4074588,
+      "buzz": 60,
+      "area": "251 Geary St 8th Floor",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "3.8",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "시그니처 치즈케이크를 포함해 다양한 메뉴를 푸짐한 양으로 제공하는 미국식 체인 레스토랑입니다.",
+      "summary": "시그니처 치즈케이크를 포함해 다양한 메뉴를 푸짐한 양으로 제공하는 미국식 체인 레스토랑입니다.",
+      "websiteUri": "https://locations.thecheesecakefactory.com/ca/san-francisco-34.html?utm_source=Google&utm_medium=Maps&utm_campaign=Google+Places",
+      "googleMapsUri": "https://maps.google.com/?cid=2634884257418276549&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-391-4444",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "야외테이블은 완전 뷰맛집이에요~\n자리마다 전기히터 틀어주는데 충분히 따뜻하더라고요 겨울이어도 야외에서 식사하는거 추천합니다\n음식이랑 치즈케이크야 뭐 말모 말모~\n서빙이 좀 느린거 말고는 만족스러운 식사였어요",
+          "author": "Ashley Jang",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "점원분들의 응대는 좋았지만 음식 나오는 텀도 너무 길고, 사람이 너무 많아서 서버가 더 필요할듯합니다. 맛은 그럭저럭 괜찮았어요! 야외 자리는 비둘기가 좀 많긴 했지만 분위기가 좋았습니다 ㅎㅎ",
+          "author": "영진",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "두 번 갔어요.\n한번은 점심 먹으러. 한번은 조각케익 사러 ㅎㅎ\n피자는 좀 많이 짰어요. 샐러드 양도 정말 많았구요. 직원분들 너무 친절했어요.\n파스타는 한국인 입맛에 잘 맞았습니다!\n메뉴명이 잠발라야 파스타였던 것 같아요.\n케익은 한 조각도 커요 ㅎㅎ 두 조각 사서 ...",
+          "author": "Yuna J",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "R & G Lounge",
+      "cat": "중식",
+      "lat": 37.794115,
+      "lng": -122.40494199999999,
+      "buzz": 59,
+      "area": "631 Kearny St",
+      "price": "$",
+      "priceRange": "$30~$50",
+      "rating": "4.3",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Celebrated Cantonese grub, dished out in a basic downstairs space & more formal ",
+      "summary": "Celebrated Cantonese grub, dished out in a basic downstairs space & more formal upstairs room.",
+      "websiteUri": "https://www.rnglounge.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9919333893051552971&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-982-7877",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 9:30",
+        "토요일: AM 11:00 ~ PM 9:30",
+        "일요일: AM 11:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미슐랭 recommended 👌\nFood was really delicious so I want to invite my family and eat every menus!\nServers wear neat suit and service was  so nice and fa...",
+          "author": "J Shin",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "미슐랭 recommended 다운 내공이 느껴졌던 집인것같아요~ 중국인, 백인 등 가리지 않고 거의 만석이었고 음식 맛있고 가격 가성비 좋습니다. (웬만한 음식 대부분이 18-25불 사이고 2인이 나눠먹기에는 2-3개 정도가 적당)\n크랩은 제외하고 요리2개, 차우미엔과...",
+          "author": "Yoori",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "크랩이랑 랍스터 종류 음식 가격은 마켓가격에 따라 바껴요. 저는 67달러였는데 크랩만 먹기엔 2명이서 먹기엔 약간 모자란 양이였어요ㅠㅠ 갈릭 페퍼 프라이로 먹었는데 시즈닝맛이 네네치킨 스노잉 치킨 맛이랑 비슷하더군여 ㅋㅋㅋ 맥주 한벙씩 마시니까 100달러 나오더라구영 ...",
+          "author": "Nakyeong Park",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "홀리데이 인 샌프란시스코 - 골든 게이트웨이",
+      "cat": "바",
+      "lat": 37.7898079,
+      "lng": -122.42194710000001,
+      "buzz": 58,
+      "area": "1500 Van Ness Ave",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "여유로운 분위기의 레스토랑과 바, 헬스장, 실외 수영장이 있는 깔끔한 고층 숙박 시설입니다.",
+      "summary": "여유로운 분위기의 레스토랑과 바, 헬스장, 실외 수영장이 있는 깔끔한 고층 숙박 시설입니다.",
+      "websiteUri": "https://www.ihg.com/holidayinn/hotels/us/en/san-francisco/sfogg/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-US-_-SFOGG",
+      "googleMapsUri": "https://maps.google.com/?cid=17873551672904412049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-441-4000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유니온 스퀘어에서 조금 떨어져 있어서 그 부분만 빼면 만족스러웠습니다. 뷰가 정말 좋았고 호텔 사용도 편리했습니다. 다만 주변에 노숙자들이 보여서 아이가 조금 무서워했습니다. 하지만 버스 정류장이 가까워 이동시 편하게 할 수 있었어요",
+          "author": "장진경",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바로 근처에 홀푸드마트가 있어서, 저녁에도 간식꺼리를 걸어서 사올수 있어요. 또한, 버스나 걸어서 이동하기에도 좋아요.",
+          "author": "Dongsoo Sohn",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "서비스는 좋았어요! 조식도 나쁘지 않았고 그냥 평범한 정도였어요. 하지만 방에 에어컨이 고장나서 온도를 아무리 낮춰도 온도가 안내려가더라구요ㅠㅠ 다른 방 들어보니까 다른 방은 잘 되었다고 했습니다! 복불복인듯이요",
+          "author": "KongAR",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "세이프웨이",
+      "cat": "베이커리",
+      "lat": 37.8044671,
+      "lng": -122.4328651,
+      "buzz": 53,
+      "area": "15 Marina Blvd",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명 브랜드 및 자체 브랜드 식료품, 델리, 베이커리 등을 판매하는 유서 깊은 슈퍼마켓 체인점입니다.",
+      "summary": "유명 브랜드 및 자체 브랜드 식료품, 델리, 베이커리 등을 판매하는 유서 깊은 슈퍼마켓 체인점입니다.",
+      "websiteUri": "https://local.safeway.com/safeway/ca/san-francisco/15-marina-blvd.html",
+      "googleMapsUri": "https://maps.google.com/?cid=2918524568391085250&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-563-4946",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:00 ~ AM 12:00",
+        "화요일: AM 5:00 ~ AM 12:00",
+        "수요일: AM 5:00 ~ AM 12:00",
+        "목요일: AM 5:00 ~ AM 12:00",
+        "금요일: AM 5:00 ~ AM 12:00",
+        "토요일: AM 5:00 ~ AM 12:00",
+        "일요일: AM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "규모가 커서 좋다. 직원들이 적당히 친절하고 매우 전문적.",
+          "author": "구운회",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "Safeway 강력 추천이에요 ㅎㅎ\n특히 와인 사시는 분들 강강추입니다 ㅎㅎ\n\n와인 종류가 엄청 많고\n할인이 엄청 많이 돼서 저렴해요 ㅎㅎ\n\n할인 받는 방법은 미국 번호만 있으시면 되는데,\n계산 하실때 번호 입력 칸이 뜨고 거기 입력하시면 됩니다\n\n엄청 큰 마켓이라 한...",
+          "author": "허러도듀유구루야도누마더로",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "과일종류,샐러드종류도 많고 바로 조리해 먹을 수있는 밀키트, 연어, 새우나 게는 바로 먹을 수있게 소포장된\n밀키트가 많아서 좋음",
+          "author": "Su Jin",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 37.7687595,
+      "lng": -122.42705249999997,
+      "buzz": 51,
+      "area": "2001 Market St",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/2001marketstreet?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=6353588238324409422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 415-626-1430",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 일반적인 마트가 아니다. 미국에 살고 싶\n은 생각을 들게 하는 장소 중 하나이며 유기농부\n터 생활에 필요한 모든 물품과 좋은 품질을 자랑\n한다.  미국방문 시 반드시 가는 마켓이며 캐리어\n가득히 구매해서 가져오곤 한다.  항상 사오는\n버터부터 비품들까지 한국으로...",
+          "author": "남자박재현",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여러 물품이 많고 과일 사먹기 좋은 곳.\n사진이 없네요.\n미국의 체리는 많이 먹고 가세요.",
+          "author": "Ga Yang",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "역시 미국마트는 홀푸드",
+          "author": "쏘쏘",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    }
+  ]
+}

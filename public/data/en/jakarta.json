@@ -1,0 +1,2401 @@
+{
+  "id": "jakarta",
+  "name": "Jakarta",
+  "nameKo": "자카르타",
+  "lat": -6.2088,
+  "lng": 106.8456,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:25.224Z",
+  "brief": [
+    "<strong>Waroeng Sambal Bakar Cempaka Putih</strong> is the hottest in Jakarta with Buzz 88. <strong>Wizzmie Matraman</strong> (Buzz 87) and <strong>Mie Gacoan Jakarta - Cempaka Putih</strong> (Buzz 85) follow closely.",
+    "Hot zones in Jakarta: Kota Jakarta Pusat, Kota Jakarta Timur, Kota Jakarta Selatan. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Jakarta: <strong>Restaurant</strong> (24 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Waroeng Sambal Bakar Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.176374999999999,
+      "lng": 106.8687199,
+      "buzz": 88,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.8",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 8.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.waroengsambalbakar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3945550806767175114&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 897-8837-203",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nice Indonesian dining in Cempaka Putih. Service is quite good although non-QR payment method us a bit uncomfortable. Overall food and beverage i...",
+          "author": "Stephen Santosa",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Staff quite friendly\n\nFood:\n- Cumi, a bit fishy\n- chicken , kangkung, standard but ok\n- nila, ok\n\nSambal? The best of all. The sambal basically covers...",
+          "author": "Wibisono Handoko",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Almost perfect! Keep it up",
+          "author": "E Chairil Anshari",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wizzmie Matraman",
+      "cat": "Restaurant",
+      "lat": -6.2025329,
+      "lng": 106.85763910000001,
+      "buzz": 87,
+      "area": "Kota Jakarta Timur",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 11.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6674731743742364250&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I visited for the first time after a friend recommended the place. The food offers good value for the price, though the portions can be a bit inconsis...",
+          "author": "Anova Fatimah",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I've been here for a lot of time. The food is very suitable for the price, but the portion is often not consistent.. which irritates me somehow. The P...",
+          "author": "Callysta Game",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious spicy mie goyang and friendly staff! A must try if you love spicy food and noodles!",
+          "author": "Brandon",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Gacoan Jakarta - Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.1765004999999995,
+      "lng": 106.870121,
+      "buzz": 85,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp1~Rp25,000",
+      "rating": "4.7",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 8.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2579157426875615715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Crowded on weekend. Nice place. Cheap too.",
+          "author": "Sonta Sirait",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Unique noodle taste, I like the cheese shrimp the most. Worth to buy guys....",
+          "author": "Puput",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "taste good and place comfy! tks",
+          "author": "Nasution Ericka",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Gacoan Jakarta - Tebet",
+      "cat": "Restaurant",
+      "lat": -6.2289639999999995,
+      "lng": 106.85377009999999,
+      "buzz": 84,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp1~Rp25,000",
+      "rating": "4.6",
+      "reviews": "14.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 14.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 14.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16508592158319742860&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I usually order delivery whenever I’m craving noodles. Honestly, I love their snacks more than the noodles themselves.\n\nThe noodles are so-so in my op...",
+          "author": "Amelia Rahmi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the place to have something noodly and SPICY.\n\nGreat price, great food, great drinks!\n\nYou need to order at the counter and pay straight away....",
+          "author": "Mohamad Ainan Mohamad Anual",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food was great, even though the noodle is not my favourite but the side dish especially the shumai was the best. The service is just meh. Was tryi...",
+          "author": "Edward",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR"
+    },
+    {
+      "name": "Tanatap Coffee Matraman",
+      "cat": "Cafe",
+      "lat": -6.2037322999999995,
+      "lng": 106.8509342,
+      "buzz": 84,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.9",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tanatapcoffee.id/tanatap-matraman/",
+      "googleMapsUri": "https://maps.google.com/?cid=2830683353636062667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 1:00 AM",
+        "Friday: 10:00 AM – 1:00 AM",
+        "Saturday: 10:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The place was good, plenty of seats, especially individual tables. But the AC was too cold in the indoor seating.\nFood:\n1. Tanatap Beef Burger: was go...",
+          "author": "Karen G",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tanatap Coffee was one of the places me and my gf visited to work on our assignments that weekend. The place is quite unique from the outside, the des...",
+          "author": "Belcutt’s abangg",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "i tried their pasta cakalang rica without high expectations, but it turned out to be really good. it’s very spicy though, so be careful. i also tried ...",
+          "author": "diva",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Agreya Coffee Menteng",
+      "cat": "Restaurant",
+      "lat": -6.2017147,
+      "lng": 106.83267269999999,
+      "buzz": 83,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.9",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.agreyacoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14721771199065890163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-8800-0603",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 AM – 1:00 AM",
+        "Tuesday: 6:00 AM – 1:00 AM",
+        "Wednesday: 6:00 AM – 1:00 AM",
+        "Thursday: 6:00 AM – 1:00 AM",
+        "Friday: 6:00 AM – 1:00 AM",
+        "Saturday: 6:00 AM – 1:00 AM",
+        "Sunday: 6:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This spacious and relaxing place offers separate smoking and non-smoking areas. Their menu boasts a diverse selection of local snacks, food, and desse...",
+          "author": "M *",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place is spacious, with both indoor and outdoor seating available. Ordering is easy by scanning the QR code. The coffee tastes great, although the...",
+          "author": "Alifia Miraza",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the nicest places for working from a cafe in Menteng. And honestly, this place has a special place in our heart because… this was my first date...",
+          "author": "Belcutt’s abangg",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Plataran Menteng",
+      "cat": "Restaurant",
+      "lat": -6.191901499999999,
+      "lng": 106.8285812,
+      "buzz": 80,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.plataran.com/plataran-menteng",
+      "googleMapsUri": "https://maps.google.com/?cid=685464459623750616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 29627771",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Top solo dining experience at a historic gem!\nThe colonial architecture is stunning, and the atmosphere was made even more magical by the beautiful li...",
+          "author": "Xinyun Huang",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Plataran Menteng is a delightful discovery despite my over 3 decades of transversing Jakarta. The deco, the atmosphere, the food and the service makes...",
+          "author": "Albert Yeo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a gem of a restaurant in Jakarta. We had a big table of 10. The service was on point, the decor was very tastefully done and immaculately restore...",
+          "author": "Joey “Joey123” Y",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "COSTESS Cafe & Bar",
+      "cat": "Cafe",
+      "lat": -6.226248699999999,
+      "lng": 106.8325278,
+      "buzz": 79,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10747788315068286418&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 57998268",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:00 AM",
+        "Tuesday: 11:00 AM – 1:00 AM",
+        "Wednesday: 11:00 AM – 1:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: Closed",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very great service , very kind working people. The person that serviced us was Yana, he had a great personality , always had time to service us and al...",
+          "author": "Marvell Thoms",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tempted to come because the building manager suggested us to.\nWe liked the place because although many people smoked at the outdoor space, we were not...",
+          "author": "Dian O",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Costess Cafe & Bar is a gem in Jakarta, offering an unforgettable experience with its stunning city views, delicious food, and service. Located on the...",
+          "author": "purnama isti",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pagi Sore Saharjo",
+      "cat": "Restaurant",
+      "lat": -6.2247224,
+      "lng": 106.8469858,
+      "buzz": 78,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pagisore.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=14000930551236661600&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 22901111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you are visiting Jakarta, you must visit this place at least for the experience. Thr food was great and so was the service. They put all the differ...",
+          "author": "Kunal Biswas",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Famous not for nothing. The foods are delicious. Services are very courteous and fast. An efficiently managed restaurant even though it’s always packe...",
+          "author": "Lyn Nolan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "A unique dining experience. 🤗\n\nHave you tried eating at a restaurant where they literally bring the menu (ready cooked dishes) out on the table and y...",
+          "author": "Tiramisooo Tiramisooo",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cityloog Hotel Tebet - Jakarta",
+      "cat": "Bar",
+      "lat": -6.2228574,
+      "lng": 106.84806619999999,
+      "buzz": 76,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bright, unfussy rooms in a contemporary hotel offering a restaurant, an outdoor ",
+      "summary": "Bright, unfussy rooms in a contemporary hotel offering a restaurant, an outdoor pool & a gym.",
+      "websiteUri": "https://www.citylooghotels.com/tebet-jakarta",
+      "googleMapsUri": "https://maps.google.com/?cid=3359514559647324489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 8303355",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My first stay here for a couple days at the hotel impressed me a lot.\nThe staff were so friendly and their service was excellent. The room is so clean...",
+          "author": "Rivai",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Decided to spent New Year's Eve at Cityloog Tebet. I just LOVE the atmosphere, the staffs are so friendly and helpful. The room is just soo clean, nic...",
+          "author": "Indri Yani",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "stayed here with my family for new year’s eve and had a great time. the room is clean, neat, and well prepared, which made the experience even better....",
+          "author": "Sarah Naela Lajuna",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waroeng Steak & Shake Cempaka Putih",
+      "cat": "Steak",
+      "lat": -6.1744169,
+      "lng": 106.86043339999999,
+      "buzz": 76,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "8.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 8.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.waroengsteakandshake.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15615550880002257418&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 12:45 – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "For this type of cheap-and-so-crowded-restaurant, i am glad that they have no queue service by only scan qr and online payment, and voila the food com...",
+          "author": "Nathania Carissa",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have a dinner with my beloved family. The food was good, the restaurant open until 11.00 pm at weekend. I'd love to bring my family again next time.",
+          "author": "randy wijaya",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "good foods, good services. been there for the first time and satisfied. me and 3 other families and we had a nice dinner. a prayer room on the second ...",
+          "author": "frau rohman",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mattea Social Space - Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.182713199999999,
+      "lng": 106.86922140000001,
+      "buzz": 75,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp125,000",
+      "rating": "4.8",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/mattea.socialspace",
+      "googleMapsUri": "https://maps.google.com/?cid=5160598677686613466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 821-2409-2481",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:30 AM",
+        "Tuesday: 10:00 AM – 1:30 AM",
+        "Wednesday: 10:00 AM – 1:30 AM",
+        "Thursday: 10:00 AM – 1:30 AM",
+        "Friday: 10:00 AM – 1:30 AM",
+        "Saturday: 10:00 AM – 1:30 AM",
+        "Sunday: 10:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Such a cozy place for working! The food taste are great, thankyou for the good experience✨",
+          "author": "Meira Utami",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good ambience, good service, good food. Was assisted by Mba Lili, very helpful 👌👍🏻 will definitely come back",
+          "author": "Gede Yoga",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Coffee, beer, and that salted chicken hit just right 😋☕🍻 Mattea’s got the vibe — chill, tasty, and hard to leave!",
+          "author": "Martyrdoom Illustrations",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC",
+      "cat": "Restaurant",
+      "lat": -6.1766336,
+      "lng": 106.8732077,
+      "buzz": 74,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant chain known for its buckets of fried chicken, plus combo meals & side",
+      "summary": "Restaurant chain known for its buckets of fried chicken, plus combo meals & sides.",
+      "googleMapsUri": "https://maps.google.com/?cid=1925521415681629947&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 14022",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "KFC Cempaka Putih located at Jl.Cempaka Putih Raya - Jakarta Pusat\nDining area are spacious ( 2 floors ) , have smoking  and non smoking area .\nParkin...",
+          "author": "Arief",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "A good place to have a meal in Central Jakarta. You can bring your family and friends. But it is a rather difficult to park a car in this place. It's ...",
+          "author": "Wisnu Canal",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice place for lunch. I was there for take away order. I came at the lunch hour and didn't find a long line up here.  I was the first order of the lon...",
+          "author": "Ismiyati Michan",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kedai Mie Tjap Chili, Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.171045899999999,
+      "lng": 106.8678671,
+      "buzz": 73,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.8",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://taplink.cc/kedaimietjapchili",
+      "googleMapsUri": "https://maps.google.com/?cid=5813640612558111833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 852-8373-8791",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good place and cozy. Makanan nya enak & worth it to try !!!!",
+          "author": "Fatma Anggreini",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Comfort food Comfort Place.\nThe noodle is so soft entering your stomach.\nRecommend menu Kari And Siram. Yumm!! Come and enjoy it yourself!✨\n\nPs: for r...",
+          "author": "Deppy Simarmata",
+          "time": "12 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "They are collaborate the tjap chili noodle restaurant and sushi mate...\nThe sushi is quite affordable and had some packages which I think the taste qu...",
+          "author": "Akino Wahanamulia",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pagi Sore",
+      "cat": "Restaurant",
+      "lat": -6.1764743,
+      "lng": 106.87147379999999,
+      "buzz": 73,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 4.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished eatery with a refined modern interior turning out upmarket Padang dishe",
+      "summary": "Polished eatery with a refined modern interior turning out upmarket Padang dishes.",
+      "websiteUri": "http://pagisore.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=1826992204885424550&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 4266000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 1:00 PM – 5:00 AM",
+        "Tuesday: 1:00 PM – 5:00 AM",
+        "Wednesday: 1:00 PM – 5:00 AM",
+        "Thursday: 1:00 PM – 5:00 AM",
+        "Friday: 1:00 PM – 5:00 AM",
+        "Saturday: 1:00 PM – 5:00 AM",
+        "Sunday: 1:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "First-timer, recommended by husband. It was more of an experience for me than a lunch. Service was absolutely stellar: all staffs from waiters and wai...",
+          "author": "Carolin Li",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great Padang food with authentic taste. The dishes are fresh and flavorful, perfect for lunch. Friendly service and reasonable prices. A solid spot fo...",
+          "author": "oryca jasmine",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "While many Padang restaurants seem to blend together, Pagi Sore really does seem to stand out.\nFirstly, I know they’re only boiled eggs, but they leav...",
+          "author": "Mr. Ambiance",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chillax Sudirman",
+      "cat": "Restaurant",
+      "lat": -6.2114403,
+      "lng": 106.82146399999999,
+      "buzz": 72,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10212582241191327427&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9772-767",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited on Aug 1, written on Sep 14, 2025.\n\nAn outdoor food court with dozens of F & B tenants and a stage for live music or entertainment. A good spo...",
+          "author": "Pramuaji Pramono",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Chillax has a pleasant outdoor food court with comfortable seating, a modern urban office vibe, and a canopy that keeps things cool on sunny days. It’...",
+          "author": "Rini Astrianif",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice view in that place. You can get aesthetic photos, look like teenagers even adults. The lamp at night is very helpful to get an aesthetic view.\nI ...",
+          "author": "Oktaviana D I Prasiwi",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Acre",
+      "cat": "Restaurant",
+      "lat": -6.1985912,
+      "lng": 106.8282199,
+      "buzz": 71,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8290474265834800919&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3813-8138",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really nice place for relaxing Sunday brunch or work meetings. The Acre Menteng has plenty of tables and the place is huge! Which explains the rather ...",
+          "author": "Lusman Yunarto",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Acre is a lovely hidden gem in Jakarta. The atmosphere is calm, green, and cozy—perfect for relaxing or having a quiet conversation. The space fee...",
+          "author": "J. Lepianda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "My friend and I came here for a much-needed lunch catch-up and were looking for something warm, delicious, and a place with a quiet ambiance. The food...",
+          "author": "riemaca",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lucky Cat Coffee & Kitchen",
+      "cat": "Cafe",
+      "lat": -6.2213856,
+      "lng": 106.8337835,
+      "buzz": 71,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp175,000",
+      "rating": "4.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Airy, bi-level cafe serving coffee, comfort fare & desserts in rustic-chic envir",
+      "summary": "Airy, bi-level cafe serving coffee, comfort fare & desserts in rustic-chic environs.",
+      "websiteUri": "https://www.instagram.com/luckycatcoffeekitchen/",
+      "googleMapsUri": "https://maps.google.com/?cid=5763897493929416695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 52961475",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Beautiful café, but it was very packed when I visited. Of course, that’s probably because the food is good! I had to wait in the queue before getting ...",
+          "author": "Muhammad Akmal Syahid",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "While service and atmosphere was great my last food tonight was a failure. A simple ceaser salad with a chicken egg was replaced with quail egg. Nothi...",
+          "author": "Ardi Suardi Rosli",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "this place is AWESOME! Amazing ambience, food, coffee and also the service especially kak Caca! she’s soooo helpful. overall nice experience and def w...",
+          "author": "Nadya Kurnia",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakso Titoti Wonogiri Cempaka baru",
+      "cat": "Restaurant",
+      "lat": -6.173445,
+      "lng": 106.8589956,
+      "buzz": 70,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3701887222081244682&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 812-2562-5665",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 12:30 – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Smooth and clean type of bakso. Portion is decent, they even have rice if you think a bowl of bakso still needs some fillings. The taste is jus right,...",
+          "author": "Galih D. Putranto",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I think if you claim as bakso lovers, you will know Bakso Titoti. I have tried this bakso from online delivery but this is the first time I eat on loc...",
+          "author": "Ami Savitri",
+          "time": "4 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good bakso and Indonesian food such as mie ayam, soto daging, fried chickend, siomay, batagor. The bakso provided with tahu and kikil. There are vario...",
+          "author": "Sifera Feriskila",
+          "time": "4 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kafe Gamat Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.1742482999999995,
+      "lng": 106.87213039999999,
+      "buzz": 68,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kafegamat.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1831825976984567091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-1030-1055",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Food & Beverages:\n- Not a big fans of “Soto Mie Bogor”, but this one was delicious (at least for me). It’s kinda surprised me because I didn’t exp...",
+          "author": "Siti Fitriyani",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "staff and customer support are very helpful.\nGood service, good ambiance, good place",
+          "author": "Rishela Yoanita",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The place was nice, the food especially the Mia Ayam and chicken Cordon Blue was good. They have a ive music on Friday nite but I think the sound was ...",
+          "author": "Ino Iljas",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nustro - Tebet Skyline",
+      "cat": "Restaurant",
+      "lat": -6.2305692,
+      "lng": 106.84603489999999,
+      "buzz": 68,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16948747630796535400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-2422-4714",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place is excellent. The dish is delicious with affordable price. When i was there, it was rainy and windy. Unfortunately i could not enjoy the dis...",
+          "author": "Yanuar Rifai",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came around 6PM and luckily there still had some empty tables for us on outdoor rooftop 7th floor. The view was mesmerizing, I recommend you to com...",
+          "author": "Sarah N. Izzati",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I am writing to share a service complaint regarding my recent visit to NUSTRO Tebet Skyline on Thursday, 25 December around 20:00, in the VIP (7th flo...",
+          "author": "Alya Puspita Maynar",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kaizen Heritage 4.0 / Kaizen Heritage Cempaka Putih",
+      "cat": "Cafe",
+      "lat": -6.169374299999999,
+      "lng": 106.86788519999999,
+      "buzz": 67,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.5",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://instagram.com/kaizenheritage",
+      "googleMapsUri": "https://maps.google.com/?cid=1304232985127075090&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 857-1700-3194",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Kaizen Heritage in Cempaka Putih delivers a memorable dining experience with its superb ambience. The moment you enter, the interior feels warm, styli...",
+          "author": "Zainal Mubarak",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A cozy place to hangout with your family, friends, lovey dovey (uhuuy) and others! Many thanks to Zen team who works and serves us with the best foodi...",
+          "author": "Ranita Sari",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Kaizen Heritage 4.0 is a comfortable place to hang out, especially at night when the weather is nice and it’s not raining. The atmosphere is relaxing ...",
+          "author": "Senior Gadget",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shamrock - Kitchen & Bar",
+      "cat": "Bar",
+      "lat": -6.2252126,
+      "lng": 106.8469452,
+      "buzz": 66,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Roomy Irish pub offering a wide selection of beer & whiskey, plus live music & c",
+      "summary": "Roomy Irish pub offering a wide selection of beer & whiskey, plus live music & casual fare.",
+      "googleMapsUri": "https://maps.google.com/?cid=17766923424121183043&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 877-7566-7075",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 AM",
+        "Tuesday: 11:00 AM – 3:00 AM",
+        "Wednesday: 11:00 AM – 3:00 AM",
+        "Thursday: 11:00 AM – 3:00 AM",
+        "Friday: 11:00 AM – 4:00 AM",
+        "Saturday: 11:00 AM – 4:00 AM",
+        "Sunday: 11:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I love hanging out with my friends here! It’s a fun place to grab drinks with lots of options for cocktails and other alcoholic drinks. I’d recommend ...",
+          "author": "Nicholas",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The bar in Jakarta offers a reasonable price point. The food and cocktails were great. The music in the indoor area is quite loud, but the outdoor are...",
+          "author": "Ignatius Kusworo Narendra Sulistiyo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "the place is old and cramped, but staf is helpful. reasonable price",
+          "author": "Rles Cha",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ETERA",
+      "cat": "Brunch",
+      "lat": -6.2275379,
+      "lng": 106.85660639999999,
+      "buzz": 66,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp150,000",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/houseofetera/",
+      "googleMapsUri": "https://maps.google.com/?cid=11843145658991099758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 895-3960-85050",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "i love the food at this place, i've tried their mushroom soup, gocujang chicken, one of their nasi goreng and it's all delicious.. their drinks are go...",
+          "author": "Anissa A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It was Friday evening and quite hard to find a table. We got a table at the smoking area with low table that was not suitable to work on laptop but it...",
+          "author": "Frida",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food here is super tasty, very Indonesian in flavor ☺️ Prices are quite affordable for a café in Tebet.\n\nThe ambience is nice, and it’s a great sp...",
+          "author": "Pricilia Chika Alexandra",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "WARKEN - Warung Kenyang",
+      "cat": "Restaurant",
+      "lat": -6.183067100000001,
+      "lng": 106.8600922,
+      "buzz": 64,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "754",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 754 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15755927030183801575&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 1:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is such a hidden Gem in Jakarta for japanese Theme Food mixed with a local Cuisine. My first time being here is absolutely Amazing. I would recom...",
+          "author": "Jen able",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best place for dinner but have cheap price, so for anyone Yo should come to here and taste the delicious food",
+          "author": "Eka Mega",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Warung Kenyang is honestly top tier. Absolute comfort food champion, elite Japanese vibes, and crazy worth the price. Every visit feels like a win the...",
+          "author": "Nakano Miku",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oemah Resto Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.1758191,
+      "lng": 106.8680742,
+      "buzz": 62,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp200,000",
+      "rating": "4.6",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth restaurant preparing roasted chicken & seafood dishes, plus rice p",
+      "summary": "Down-to-earth restaurant preparing roasted chicken & seafood dishes, plus rice plates.",
+      "websiteUri": "http://instagram.com/OEMAH.JKT",
+      "googleMapsUri": "https://maps.google.com/?cid=4317499994048596415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-1567-710",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Such a good spread of Indonesian food. My foreign friend was impressed! The one lacking is only the shrimp, but the soto betawi is AHMAXINGGG. Want to...",
+          "author": "Ardia Khairunnisa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We arrived in the late afternoon for lunch at the restaurant.\nParking is limited, but the restaurant is spacious and has a second floor accessible by ...",
+          "author": "Endang Norma Indah",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Oemah restaurant is one of the finest restaurant in Cempaka Putih...\nThe beef Rica Rica is tasty and not spicy...\nThe oemah fried noodles is tasty and...",
+          "author": "Akino Wahanamulia",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Glasmacher Coffee Cempaka Putih",
+      "cat": "Cafe",
+      "lat": -6.1711059,
+      "lng": 106.86851999999999,
+      "buzz": 62,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "636",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 636 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/glasmacher.coffee?igshid=YmMyMTA2M2Y=",
+      "googleMapsUri": "https://maps.google.com/?cid=14694904872111747731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9202-158",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Come here at June 2024\n1. For their coffee its a bit too sweet for my taste\n2. Food tas was okay, nasi goreng kecombrang taste was good, pasta carbona...",
+          "author": "GR F",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best spot Cafe for hang out, meet up, nongki, celebration, meeting, party etc. at Central Jakarta with many facility (Wifi, Clean toilet, Mushola,...",
+          "author": "NOVGUN",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Another aesthetic, spacious, and neat environment coffee shop in Cempaka Putih.\n\nThis place is strategic, located near Islamic Hospital and Yarsi Univ...",
+          "author": "Andi Mochammad Fadhil",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oakwood Suites Kuningan Jakarta",
+      "cat": "Restaurant",
+      "lat": -6.2074663999999995,
+      "lng": 106.8273445,
+      "buzz": 62,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "637",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 637 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.discoverasr.com/en/oakwood/indonesia/oakwood-suites-kuningan-jakarta?utm_source=google&utm_medium=maps&utm_campaign=hq-google-maps-alwayson--all-en-id-id-oakwoodsuiteskuninganjakarta-OSUKJ-gbp&--&cid=map::gg::hq:ind:::all:en:id:id:oakwoodsuiteskuninganjakarta:OSUKJ:gbp:0:::",
+      "googleMapsUri": "https://maps.google.com/?cid=7014069986756957&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 21 5260260",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Pastis bar and pool is such a cozy place to have gathering with friends, family or colleagues. Strategic location. The parking lot can be improved.",
+          "author": "Dian Saragih",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The suite itself was spacious, beautifully maintained, and felt like a true home away from home, especially with the convenient kitchenette.\n\nWhat tru...",
+          "author": "Suraj G",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best value for money. Killer staff and a pretty decent gym for the rates! So close to get places like, Vagabond, Hause, St. Regis Bar.\n\nPRO TIP: get t...",
+          "author": "Michael Callahan",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ARAH Coffee Cempaka Putih",
+      "cat": "Cafe",
+      "lat": -6.1790179,
+      "lng": 106.86574739999999,
+      "buzz": 61,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "574",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 574 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://arahcoffee.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=17960383447212395712&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-2851-2545",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "small but comfortable place to do your work with good coffee and surprisingly spacious parking lot. there are several options of specialty drinks and ...",
+          "author": "Bayu Ubay",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 2,
+          "text": "Saturday (18 Jan 25), despite the gloomy weather, my wife and I were excited to try ARAH KOPI, a café highly recommended by a friend. Unfortunately, o...",
+          "author": "ferdi firdaus",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice place, they have indoor and outdoor seat. Ordered matcha and tasted good.",
+          "author": "Puspa Almas",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kurasu Menteng",
+      "cat": "Cafe",
+      "lat": -6.204739600000001,
+      "lng": 106.8375476,
+      "buzz": 61,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.7",
+      "reviews": "617",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 617 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1761403448671480868&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Kurasu Menteng is a very comfortable coffee shop, especially great for WFC. The overall vibe is calm and cool, making it easy to focus and relax at th...",
+          "author": "fadhillah sahad (Dhil)",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This cozy cafe offers ample indoor and outdoor seating. The service is friendly and attentive. The vibe is oldiest retro style.\n\nTheir specialty is co...",
+          "author": "M *",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was here to takeaway their long black and brought it to scarlett’s just next door. As soon as I entered the shop, the ambiance was chill and laid ba...",
+          "author": "Cindy C Rahardjo",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "D' Bamboo Suites",
+      "cat": "Cafe",
+      "lat": -6.2186318,
+      "lng": 106.8260226,
+      "buzz": 61,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple rooms in a casual hotel with a restaurant & a gym, plus free breakfast & ",
+      "summary": "Simple rooms in a casual hotel with a restaurant & a gym, plus free breakfast & area shuttle.",
+      "websiteUri": "http://www.dbamboosuites.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4289718901052112116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9004-815",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Really liked the staff; very friendly and helpful. The lobby and restaurant have a nice, cozy vibe.\n\nThe room was spacious for the price and clean. Ba...",
+          "author": "Trisna Pardede",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Room was great, but kinda outdated. Need further attention to detail to earn a five star, but it is worth the price tag.\n\nService was excellent! The r...",
+          "author": "Jeremy Putra",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Pretty decent place, a big one for the price. Has separated shower and toilet, which I like. Has a big fridge as well. AC is pretty cold, which is com...",
+          "author": "Amelia Castor",
+          "time": "8 months ago"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ayam Joyo Cempaka Putih",
+      "cat": "Restaurant",
+      "lat": -6.1761422999999995,
+      "lng": 106.86531719999999,
+      "buzz": 59,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.4",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/ayamjoyo_?igsh=MWJhOWV2Y2UxZXh2OQ==",
+      "googleMapsUri": "https://maps.google.com/?cid=8802823498734764094&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 852-1387-6323",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 12:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Big no recommendation. The worst chicken skin ever a.k.a gosong. Slippery floor and worst services.",
+          "author": "sahala simbolon",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The fried chicken skin and chicken skin satay were just okay, nothing special. The food was served cold, not even warm. I suspect they cook everything...",
+          "author": "yudha duy",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Their taste & price are worth to try. Free rice except for liwet. I recommend this restauramt for fried & grillled non broiler chicken. You should try...",
+          "author": "Ardhana S",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "HAKON ETHNIC",
+      "cat": "Cafe",
+      "lat": -6.2093004999999994,
+      "lng": 106.8256742,
+      "buzz": 58,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp150,000",
+      "rating": "4.5",
+      "reviews": "926",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 926 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hakon.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=14101686828600981882&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 851-2111-8120",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I was honestly surprised to find a café like this in Jakarta — a real urban jungle in the middle of all the concrete.\n\nFrom the moment you step inside...",
+          "author": "Erwin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "This gallery restaurant has a unique and vibrant ambience that feels like dining in a lush garden, with plenty of plants adding a fresh touch. The thi...",
+          "author": "Lina J",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This place is undeniably aesthetic. There are indoor and outdoor seating areas. For indoor most seating is at one long communal table. It might feel u...",
+          "author": "Henny K",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tanjakan 13 - Kuningan City",
+      "cat": "Cafe",
+      "lat": -6.2243394,
+      "lng": 106.82850429999999,
+      "buzz": 56,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.5",
+      "reviews": "683",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 683 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8093100678171806517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:00 PM",
+        "Tuesday: 6:00 AM – 9:00 PM",
+        "Wednesday: 6:00 AM – 9:00 PM",
+        "Thursday: 6:00 AM – 9:00 PM",
+        "Friday: 6:00 AM – 9:00 PM",
+        "Saturday: 6:00 AM – 9:00 PM",
+        "Sunday: 6:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tanjakan 13 Kuningan City offers a relaxed spot to sit quietly and take photos. The best time to visit is from late afternoon to evening. You get the ...",
+          "author": "An-dhien benington",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's actually at P7. You can freely enjoy the scenery from here. Skycrapers of Jakarta and sunset time. There is a cafe where you can find drinsk and ...",
+          "author": "Mo's",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sooo crowded, it'll be hard to find a place to sit. The food was fine but they're so expensive 🤏🏻",
+          "author": "Restia Yuniarti",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "OHARANG BBQ (아랑)",
+      "cat": "Restaurant",
+      "lat": -6.1712682999999995,
+      "lng": 106.8670835,
+      "buzz": 55,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp100,000~Rp200,000",
+      "rating": "4.6",
+      "reviews": "488",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 488 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/oharangindonesia?fbclid=PAZXh0bgNhZW0CMTEAAaYwCqK4moarKFY5ymyE9QFCjOFOLFYC8rNqoEfaowyatkaO4auxRScVDOk_aem_qO232Lg9689iewXhdDbGHg",
+      "googleMapsUri": "https://maps.google.com/?cid=10952268510157362505&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-8887-6520",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place was much better than my expectation. For 115K/pax after tax for premium package, this was totally worth the price. The highlight of the dis...",
+          "author": "sally",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "i have been to the bandung branch before and i decided to try it on jakarta with a family member!\n\nfirst of all always impressed with their quality of...",
+          "author": "kleo",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "this is the 2nd time i try Oharang BBQ. the 1st time while i was in Bandung. overall, this is one of the best affordable korean bbq i’ve tried in Jaka...",
+          "author": "Michelle Faradina",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "NoodleMan",
+      "cat": "Restaurant",
+      "lat": -6.1720182999999995,
+      "lng": 106.8695637,
+      "buzz": 53,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.6",
+      "reviews": "269",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 269 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://taplink.cc/noodleman",
+      "googleMapsUri": "https://maps.google.com/?cid=15321058519468181659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 851-1729-8208",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:00 PM",
+        "Saturday: 11:00 AM – 9:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "this restaurant mainly sells noodles, but they also have some side dishes to complement the noodles. all prices shown in the menu are before 10 percen...",
+          "author": "Bramanto Wijaya",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "all variants I tried, though not all we ordered I have tried, are delicious! I tried the curry soup. good! I tried kungfu panda soup, chili oil, also ...",
+          "author": "Fachri Reza",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had quite a big feast here!\nA new noodle place. The place is small but cozy. Not so strategic but still has a few parking spots.\n\nTried their Bollywoo...",
+          "author": "Karen",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mie Ami",
+      "cat": "Restaurant",
+      "lat": -6.1763251,
+      "lng": 106.8694492,
+      "buzz": 51,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.2",
+      "reviews": "668",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 668 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://mieami.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=187231308747332579&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 821-2526-7649",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Mie Amie surprises you in the best possible way. Not quietly, but with the kind of warm energy that greets you the moment you step inside. Before you ...",
+          "author": "ferdi firdaus",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pretty sure im in love with the vibes, venue & food. Not only noodle, they do have burger place in the same place\n\nWill be coming back for lunch next ...",
+          "author": "Chalton Ciptadi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "- delicious food, big portion\n- affordable price offered\n- clean and amazing environment\n- the service as super fast\n- the staff are friendly and help...",
+          "author": "Ms.Asyh Sait",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sate Taichan BANG YOYO",
+      "cat": "Restaurant",
+      "lat": -6.2327932,
+      "lng": 106.8506402,
+      "buzz": 49,
+      "area": "Kota Jakarta Selatan",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "3.4",
+      "reviews": "847",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 847 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15135481383050022538&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "a very nice sate taichan, super juicy and the portion was big enough for the price. Ordered also the nasimura tasted just okay (need improvement in th...",
+          "author": "Adelia Pramesti Hanggoro",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chicken Taichan Satay is bigger than usual, tasty, tender, and juicy. Middle-level spiciness of sambal. Fried Chicken Taichan Satay, crunchy outside j...",
+          "author": "chintya ananda",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "You'll eat in a cafe setting with sate ayam taichan, pretty cosy. The grilled chicken satay was so good dipped un a basic auam gepuk sauce.",
+          "author": "Tunku Muhammad Tunku Farahat",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Toko Kopi TUKU - Cempaka Putih",
+      "cat": "Cafe",
+      "lat": -6.176680999999999,
+      "lng": 106.8742345,
+      "buzz": 46,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4",
+      "reviews": "417",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 417 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://tuku.coffee/",
+      "googleMapsUri": "https://maps.google.com/?cid=17229754428362697459&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-9001-4225",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 – 11:50 AM, 12:50 – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "There is a distinct joy in discovering a trendy coffee shop that eschews unnecessary gimmicks, focusing solely on delivering an exceptional cup of cof...",
+          "author": "ferdi firdaus",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Well this is one of mine and my husbands choice for morning coffee before starting our daily acrivities in Yarsi. Best 💙",
+          "author": "Farah Kaurow",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "not always crowded spot of kopituku. comfy queueing",
+          "author": "Pandhu Nareswara",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bmart cempaka",
+      "cat": "Bar",
+      "lat": -6.173527,
+      "lng": 106.858532,
+      "buzz": 44,
+      "area": "Kota Jakarta Pusat",
+      "price": "Rp",
+      "rating": "3.6",
+      "reviews": "298",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 298 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=653639534262825835&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 882-1368-2755",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 4:00 AM",
+        "Tuesday: 4:00 PM – 4:00 AM",
+        "Wednesday: 4:00 PM – 4:00 AM",
+        "Thursday: 4:00 PM – 4:00 AM",
+        "Friday: 4:00 PM – 4:00 AM",
+        "Saturday: 4:00 PM – 4:00 AM",
+        "Sunday: 4:00 PM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Visited on a weekday around 7 p.m., and the place was pleasantly quiet, cozy and comfortable. After 9 p.m., it started to get a bit busier, and since ...",
+          "author": "Masrida Utari",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "The staff are unfriendly. They don't smile at all. Do you think I'm spending money here just to see that grumpy expression? I don't think so. You all ...",
+          "author": "damn husein",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good vibe",
+          "author": "Ramadhan Ramli",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    }
+  ]
+}

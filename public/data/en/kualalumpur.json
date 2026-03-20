@@ -1,0 +1,1855 @@
+{
+  "id": "kualalumpur",
+  "name": "Kuala Lumpur",
+  "nameKo": "쿠알라룸푸르",
+  "lat": 3.139,
+  "lng": 101.6869,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:17.551Z",
+  "brief": [
+    "<strong>KLCG Confectionery & Bakery, Jalan Ampang</strong> is the hottest in Kuala Lumpur with Buzz 93. <strong>Menara Kuala Lumpur</strong> (Buzz 90) and <strong>KLCG Confectionery & Bakery, Medan Pasar</strong> (Buzz 86) follow closely.",
+    "Hot zones in Kuala Lumpur: 50450 Kuala Lumpur, 50250 Kuala Lumpur, 50050 Kuala Lumpur. <strong>6</strong> places with Buzz 80+.",
+    "Top category in Kuala Lumpur: <strong>Restaurant</strong> (11 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "KLCG Confectionery & Bakery, Jalan Ampang",
+      "cat": "Bakery",
+      "lat": 3.1611172,
+      "lng": 101.7256122,
+      "buzz": 93,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.9",
+      "reviews": "12.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 12.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://klcg.online/",
+      "googleMapsUri": "https://maps.google.com/?cid=17391904289674036077&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-389 3907",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Yeah l’m in love with this place. You can count it as love at the first sight!\n\nLocated at Jalan Ampang, it was very easy to access, just use your Waz...",
+          "author": "Rose Mokhtar",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The wait time is insane. But the pastries are more insane, super yummy food and nice ambiance.\n\nIf you plan to order pastries, I would recommend shari...",
+          "author": "chesney",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here for buka puasa & the food was surprisingly good (all I’ve heard of are their pastries).\n\nWe had pesto, roasted chicken and raspberry soda al...",
+          "author": "Hani Kamaruld",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Menara Kuala Lumpur",
+      "cat": "Restaurant",
+      "lat": 3.1528761999999997,
+      "lng": 101.7038516,
+      "buzz": 90,
+      "area": "50250 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.5",
+      "reviews": "41.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 41.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 41.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "One of the world's tallest, this landmark tower offers scenic city views & a rev",
+      "summary": "One of the world's tallest, this landmark tower offers scenic city views & a revolving restaurant.",
+      "websiteUri": "http://kltower.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1180040745160227514&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2630 3033",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited midweek  end of Feb, no queues for entry or lifts, the combo ticket is worth purchasing to get the open air sky deck as well as the observatio...",
+          "author": "Jamie Palliser",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My visit to Menara Kuala Lumpur was absolutely amazing! The view from the observation deck is simply breathtaking — you can see the entire city skylin...",
+          "author": "Jay Movaliya",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The view from sky terrace was amazing! You can even see Genting Highland like a floating city from here! Staff were all very friendly. Overall experie...",
+          "author": "Lee Yoong Yoong",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "KLCG Confectionery & Bakery, Medan Pasar",
+      "cat": "Bakery",
+      "lat": 3.147032,
+      "lng": 101.6956527,
+      "buzz": 86,
+      "area": "50050 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.9",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 8.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://klcg.online/",
+      "googleMapsUri": "https://maps.google.com/?cid=5949127276730989340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-689 6298",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The main dishes are served in large portions, so you'll feel that the price is worth it after you finish eating.\n\nEvery item in the Pastry section was...",
+          "author": "Kenji Aiba",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "KLCG Coffee & Bakery is amazing! The service is excellent and the staff are very friendly and attentive. The food is delicious, fresh, and beautifully...",
+          "author": "Nam Nguyen Ngoc Linh",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "All are good. Clean and comfortable overall. However, ordering pastries are separated by you ordering from the beepit app hence will need to walk to t...",
+          "author": "LEE TS",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mandarin Oriental, Kuala Lumpur",
+      "cat": "Bar",
+      "lat": 3.1557926999999997,
+      "lng": 101.7119498,
+      "buzz": 85,
+      "area": "50088 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 9.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end lodging featuring 5 eateries, 2 bars & an outdoor infinity pool, plus a",
+      "summary": "High-end lodging featuring 5 eateries, 2 bars & an outdoor infinity pool, plus a spa & virtual golf.",
+      "websiteUri": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers?src=loc.yext.mokul.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=6609145493319949386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2380 8888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a wonderful experience at this hotel, everything was very satisfying from start to finish. The customer service was truly outstanding. The staf...",
+          "author": "Sogol Hosseini",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Stayed here for three nights over CNY and had booked the stay through AMEX FHR.\n\nHotel is nice but a bit dated. E.g. the power sockets in the room onl...",
+          "author": "Tim Ulmer",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The hotel is AMAZING!!!! Beautiful grand entrance. Large, spotless room. Wonderful breakfast, especially the freshly made roti! We were fortunate to g...",
+          "author": "Julie Boyd",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Damascus Bukit Bintang",
+      "cat": "Korean",
+      "lat": 3.147299,
+      "lng": 101.71164429999999,
+      "buzz": 83,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM60",
+      "rating": "4.4",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 10.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://damascus.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8282257467054651818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-3717 2122",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:30 AM",
+        "Tuesday: 8:00 AM – 4:30 AM",
+        "Wednesday: 8:00 AM – 4:30 AM",
+        "Thursday: 8:00 AM – 4:30 AM",
+        "Friday: 8:00 AM – 4:30 AM",
+        "Saturday: 8:00 AM – 4:30 AM",
+        "Sunday: 8:00 AM – 4:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I’ve been wanting to visit Damascus Restaurant for quite some time, but the queue has always been incredibly long. This time, we decided to drop by ar...",
+          "author": "MiLaa",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We tried this highly popular Syrian restaurant over the Chinese new year holiday. Tried their Kabsa rice. It was delicious. The rice was flavourful an...",
+          "author": "Aminah Hussien",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We ordered shawarma(arabi plate), mix grill(chicken & lamb), cheesy kunafa, chicken kabsa Saudi, Turkish coffee and tea teapot. It was very tasty, I l...",
+          "author": "Puva Sam",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Halab KL Arabic Restaurant",
+      "cat": "Restaurant",
+      "lat": 3.1476499,
+      "lng": 101.7086753,
+      "buzz": 80,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://halab.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=17201642847564309768&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 4146",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 5:00 AM",
+        "Tuesday: 8:00 AM – 5:00 AM",
+        "Wednesday: 8:00 AM – 5:00 AM",
+        "Thursday: 8:00 AM – 5:00 AM",
+        "Friday: 8:00 AM – 5:00 AM",
+        "Saturday: 8:00 AM – 5:00 AM",
+        "Sunday: 8:00 AM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had dinner here and oh my—everything we ordered was absolutely delicious! We were served by Tahshin, and every dish we tried was based on his recom...",
+          "author": "FC",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here for lunch on a Friday around 11:30 AM, about a 10-minute walk from our hotel, and it was a great choice for our first meal in Malaysia. W...",
+          "author": "Arman Mottaghi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I tried three Arabic restaurants in Kuala Lumpur, and I believe Halab is the best among them for Syrian Arabic food. The food was amazing, the service...",
+          "author": "Mohamed Juha",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Indian Empire",
+      "cat": "Indian",
+      "lat": 3.144694,
+      "lng": 101.70848640000001,
+      "buzz": 78,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "4.8",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://indianempire.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=2872085329566210597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-901 7696",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a wonderful Iftar experience at Indian Empire. The food was absolutely delicious! I ordered the butter chicken and briyani, and both dishes were...",
+          "author": "NUR AKMA",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful dining experience at here! The Butter Chicken was incredibly creamy and flavorful—definitely a must-try. The Crab Soup was also del...",
+          "author": "Qi Lin",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is food paradise! The most delicious Indian food I had so far. From the starters to the main courses - everything was so flavourful! I highly rec...",
+          "author": "Jasmin",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Olympic Malaysia",
+      "cat": "Cafe",
+      "lat": 3.1428197,
+      "lng": 101.7024261,
+      "buzz": 78,
+      "area": "50150 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual rooms in a simple hotel offering meeting space, a bar & a rainforest-them",
+      "summary": "Casual rooms in a simple hotel offering meeting space, a bar & a rainforest-themed eatery.",
+      "websiteUri": "https://my.findhotel.club/joytrip/?route=hotel&p=hotelolympicmalaysia",
+      "googleMapsUri": "https://maps.google.com/?cid=2112294384778129966&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1106 4888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The hotel is located right next to the MRT station, which makes transportation very convenient. It’s about a 10-minute walk to Petaling Street, and ar...",
+          "author": "selene s",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "All of the amenities are great at this hotel and the staff are very friendly. In your room, you get towels, water, coffee plus a huge SMART tv and mor...",
+          "author": "Alexa Sasha",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Its a good hotel with easy access for public transportation, a lot tourist spot nearby, also its suit for family with kids. dont expect a calm relax v...",
+          "author": "Orked Family",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Lemak Wanjo Kg Baru",
+      "cat": "Restaurant",
+      "lat": 3.1623698,
+      "lng": 101.7044279,
+      "buzz": 78,
+      "area": "50300 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "11.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 11.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Malaysian rice plates served cafeteria-style in an airy, long-standi",
+      "summary": "Traditional Malaysian rice plates served cafeteria-style in an airy, long-standing space.",
+      "websiteUri": "https://fuudey.com/nasilemakwanjo",
+      "googleMapsUri": "https://maps.google.com/?cid=3878575994591063837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-6336 1963",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 PM – 5:00 AM",
+        "Tuesday: 3:00 PM – 5:00 AM",
+        "Wednesday: 3:00 PM – 5:00 AM",
+        "Thursday: 3:00 PM – 5:00 AM",
+        "Friday: 3:00 PM – 5:00 AM",
+        "Saturday: 3:00 PM – 5:00 AM",
+        "Sunday: 3:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A great spot for authentic nasi lemak in Kampung Baru. You can choose your favourite dishes and build your own plate, which makes the experience fun a...",
+          "author": "Haruka Ueda",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "A place that is clearly popular with locals and tourists. The plan is simple - a production line style purchase. Line-up and then point to the items i...",
+          "author": "L T",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wide array of lauk (dishes) to choose from however the sambal is a tad too sweet for my preference. Arrived early around 730am and very little crowd. ...",
+          "author": "Alvin Kei",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Nasi Kandar Pelita - KLCC",
+      "cat": "Indian",
+      "lat": 3.158004,
+      "lng": 101.7083621,
+      "buzz": 77,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 11.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pelita.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=11631383842283619460&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2162 5532",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We have a late breakfast for 3 here on a Friday late morning. Ordered Roti Canai, Nasi Lemak Ayam & Mee Goreng Mamak Telur mata. The Mee Goreng taste ...",
+          "author": "zamri idris",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are in kl city center, then thisnis the nearest mamak for you. The problemiaonly theparking especially if you are lazy to walk like me lol\n\nIt ...",
+          "author": "Linda Hassan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Located near MRT station Butik Nanas and walking distance from Petronas Twin Towers, you will get decent Malaysian and South Indian food at affordable...",
+          "author": "Saket Dharamshahare",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "TREC Kuala Lumpur",
+      "cat": "Cafe",
+      "lat": 3.1397195,
+      "lng": 101.72111319999999,
+      "buzz": 76,
+      "area": "50400 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.trec.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=5470418320358799382&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 5095",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 5:00 AM",
+        "Tuesday: 8:00 AM – 5:00 AM",
+        "Wednesday: 8:00 AM – 5:00 AM",
+        "Thursday: 8:00 AM – 5:00 AM",
+        "Friday: 8:00 AM – 5:00 AM",
+        "Saturday: 8:00 AM – 5:00 AM",
+        "Sunday: 8:00 AM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Place with huge potential, but marketing people forgot about the authenticity of the place like this. Very commercial, and profit oriented. With a goo...",
+          "author": "Lukasz Nowosielski",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Pretty subpar; the music was okay with a few decent songs, but the vibe was not it. It doesn't help that there's no dance floor, so you are just danci...",
+          "author": "Chris Harvey",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pretty few Chinese clubbing in this area. Mainly in hip hop music. Suitable for China and any Chineses",
+          "author": "Ryan Lee",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MYR",
+      "priceLevel": 3
+    },
+    {
+      "name": "McDonald's Bukit Bintang",
+      "cat": "Restaurant",
+      "lat": 3.1468673,
+      "lng": 101.71088309999999,
+      "buzz": 74,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 9.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=14885408285020992501&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2142 7843",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great service experience at McDonald’s Bukit Bintang. A friendly staff came over to ask for feedback on the food, and when we were about to clear our ...",
+          "author": "Daixy Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I ordered a 4-piece chicken meal. Unfortunately, the chicken was tough, not well-fried, and had blood on it. I told the employee, and to be fair, he o...",
+          "author": "zouher taeeseer",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I received my McDonald’s delivery today and discovered that the fried chicken was raw inside. This is a serious food safety violation that poses a hea...",
+          "author": "Kelvin ser",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICC Pudu",
+      "cat": "Restaurant",
+      "lat": 3.1380809,
+      "lng": 101.7143347,
+      "buzz": 74,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 9.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy, spacious market with many stalls selling traditional cooked food, produce ",
+      "summary": "Busy, spacious market with many stalls selling traditional cooked food, produce & other offerings.",
+      "websiteUri": "https://m.facebook.com/ICCPudu/",
+      "googleMapsUri": "https://maps.google.com/?cid=12377793000316511652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2111 1111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:00 AM – 4:00 PM",
+        "Wednesday: 6:00 AM – 2:00 PM",
+        "Thursday: 6:00 AM – 2:00 PM",
+        "Friday: 6:00 AM – 2:00 PM",
+        "Saturday: 6:00 AM – 2:00 PM",
+        "Sunday: 6:00 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We arrived at this market-like local food court in the early morning, around 6:00am. I had been intrigued by the enticing stalls I had seen on tiktok,...",
+          "author": "Felita Gutana",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "One thing that immediately comes to mind about this place is that it is super hot. A word of caution, try to find a seat nearer to the open area facin...",
+          "author": "Evan L",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place offers great local foods and an amazing place for having breakfast. Clean,\nOrganised, spacious and good ventilation, ample parking.\n\nMy fav...",
+          "author": "Ghivan Christine",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Niko Neko Matcha 2.0 / Chinatown",
+      "cat": "Cafe",
+      "lat": 3.1427981999999997,
+      "lng": 101.69639269999999,
+      "buzz": 72,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.nikonekomatcha.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2330729754241826416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-5649 8230",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Super good matcha! The matcha flavour is very kaw (strong and rich). I ordered a hot matcha with no milk and no sugar, and the taste was still very sm...",
+          "author": "Ming Syuen Chong",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "🍵 A truly authentic matcha café — straight from Japan (yes, we did our investigation with the staff 🤪).\nWe ended up with the Tsuyuhikari M1 Matcha (...",
+          "author": "Piter Halim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We ordered a Kiyone matcha latte with fresh milk no sugar hot, tsubaki houjicha with oat milk no sugar iced, a yuri matcha strawberry rouladr and a aj...",
+          "author": "Jasper Tan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ho Kow Hainam Kopitiam",
+      "cat": "Brunch",
+      "lat": 3.1413142,
+      "lng": 101.697722,
+      "buzz": 70,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/HoKowHainamKopitiam/",
+      "googleMapsUri": "https://maps.google.com/?cid=934493891418106604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 7:30 AM – 2:30 PM",
+        "Wednesday: 7:30 AM – 2:30 PM",
+        "Thursday: 7:30 AM – 2:30 PM",
+        "Friday: 7:30 AM – 2:30 PM",
+        "Saturday: 7:30 AM – 4:00 PM",
+        "Sunday: 7:30 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From kaya toast to nasi lemak, this place gave us a great first impression of Malaysian cuisine. Overhyped? A little. Tourist-y? Yes. But still very d...",
+          "author": "Tinning Around",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Although the queue may look daunting, this place offers quick, efficient, and thoughtful service. It is best to come early, as the wait can be a test ...",
+          "author": "daezjn",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Impressive service!  This is a super crowded place, you would think you have to queue very long, but because of their efficient way managing the queue...",
+          "author": "Sean Sean",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Upper View Regalia Hotel",
+      "cat": "Cafe",
+      "lat": 3.164323,
+      "lng": 101.69267889999999,
+      "buzz": 69,
+      "area": "50480 Kuala Lumpur",
+      "price": "RM",
+      "rating": "3.9",
+      "reviews": "8.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 8.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed studios & apartments in an upmarket lodging offering casual dining, a gy",
+      "summary": "Relaxed studios & apartments in an upmarket lodging offering casual dining, a gym & 2 outdoor pools.",
+      "websiteUri": "https://www.upperview-regalia.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3788239385301135289&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2725 0735",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a very pleasant stay at this hotel. From the moment we arrived, everything was smooth and well organized. The room was clean, comfortable, and ...",
+          "author": "Ramdan Badri",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "TERRIBLE!!\nWe had stayed at the hotel for 13 nights. And at first we thought it wouldn’t be that bad. The rooms.! Oh my goodness they aren’t even well...",
+          "author": "Span Ossy",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "The Hotel is at a bad location. It can't be accessed via foot since the lobby is on the fourth floor. The only access is through the carpark. There ar...",
+          "author": "Roman",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grumpy Bagels",
+      "cat": "Bakery",
+      "lat": 3.1457067,
+      "lng": 101.7164868,
+      "buzz": 68,
+      "area": "55100 Wilayah Persekutuan",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/grumpybagels/",
+      "googleMapsUri": "https://maps.google.com/?cid=4565090157192772874&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1113 4985",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:00 PM",
+        "Tuesday: 9:00 AM – 5:00 PM",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 5:00 PM",
+        "Friday: 9:00 AM – 5:00 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Finally visited Grumpy Bagels and it definitely lived up to the hype! The bagels are freshly made, soft, chewy, and perfectly toasted. You can really ...",
+          "author": "Nina Hoa Zoey",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Dropped by on a weekday afternoon for a quick snack. The place was about 70% full, but there was no wait and we were seated quite quickly. A few two s...",
+          "author": "Evan L",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Finally tried the Grumpy Bagel near Pavilion and wow.. so good. Met up with a friend I hadn’t seen in 5 years and it was the perfect brunch spot for a...",
+          "author": "Ed",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Ayam Hainan Chee Meng Bukit Bintang",
+      "cat": "Restaurant",
+      "lat": 3.1452378999999997,
+      "lng": 101.709165,
+      "buzz": 68,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.3",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.cheemeng.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=13926975921020261557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2110 5663",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 8:30 PM",
+        "Tuesday: 11:00 AM – 8:30 PM",
+        "Wednesday: 11:00 AM – 8:30 PM",
+        "Thursday: 11:00 AM – 8:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I visited Chee Meng Restaurant after seeing it highly recommended all over social media, so my expectations were quite high. I came around 6pm and was...",
+          "author": "eleonoraciyinta",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great meal at Nasi Hainan Chee Meng in Bukit Bintang! The Hainanese chicken rice was super fragrant and delicious — the rice itself was aromatic...",
+          "author": "Meina Rusda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Indoor and outdoor seatings available.  Indoor space is tight.  Shared table.\nChicken was delicious.  Rice was even better.  Peppery soup.\nWe came her...",
+          "author": "isabella cheng",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Nasi Ayam Hainan Chee Meng (Bukit Bintang)",
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "AnCasa Hotel Kuala Lumpur, Chinatown",
+      "cat": "Restaurant",
+      "lat": 3.1453689999999996,
+      "lng": 101.69928039999999,
+      "buzz": 67,
+      "area": "50050 Kuala Lumpur",
+      "price": "RM",
+      "rating": "4.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal rooms in a modern hotel featuring a restaurant & a coffee shop, as well",
+      "summary": "Informal rooms in a modern hotel featuring a restaurant & a coffee shop, as well as a spa.",
+      "websiteUri": "http://www.ancasahotels.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=2617446118764772964&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2026 6060",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This was my first time staying here for 2 days 1 night, and I bought the RM338 iftar & sahur promotion.\nRoom: Clean, comfortable, and cool.\nIftar: Whe...",
+          "author": "IRIN ELEENA ISMAIL",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "BERBUKA 2026 - fooodd was soo goood. everything was very tasteful and amazing spread of local malay choices. they had, Satay, soups, curry me, asam la...",
+          "author": "Farrah Abdullah",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "We arrived in the hotel and got checked in. After entering the room we felt unpleasant odor inside the room. Seems to be not proper room treatment is ...",
+          "author": "Poulose John",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LUCK BROS KOPI @ Petaling Street",
+      "cat": "Cafe",
+      "lat": 3.1413775,
+      "lng": 101.69738609999999,
+      "buzz": 64,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://luckbros.co/menu",
+      "googleMapsUri": "https://maps.google.com/?cid=936899195805015571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-610 8856",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 2:00 AM",
+        "Tuesday: 8:00 AM – 2:00 AM",
+        "Wednesday: 8:00 AM – 2:00 AM",
+        "Thursday: 8:00 AM – 2:00 AM",
+        "Friday: 8:00 AM – 2:00 AM",
+        "Saturday: 8:00 AM – 2:00 AM",
+        "Sunday: 8:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Revisiting the cafe at its new location. Lucky indeed to get seats almost immediately despite the big crowd for dinner. The Curry Mee was huge and tan...",
+          "author": "Vincent Hor",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I have been a fan of LUCK BROS KOPI at Petaling Street for a while now. I visited three times throughout 2023 and 2024 and always had a great experien...",
+          "author": "Kai ce Yap",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nasi lemak is the greatest.I'm so excited to share my love for nasi lemak with you all today! 🍚 It's truly a culinary masterpiece, a symphony of flav...",
+          "author": "david wong",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mee Tarik",
+      "cat": "Restaurant",
+      "lat": 3.1428922999999998,
+      "lng": 101.6986058,
+      "buzz": 62,
+      "area": "50000 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tinyurl.com/MeeTarikJalanSultan5",
+      "googleMapsUri": "https://maps.google.com/?cid=534351893711703046&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-700 3388",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 6:00 AM",
+        "Tuesday: 9:00 AM – 6:00 AM",
+        "Wednesday: 9:00 AM – 6:00 AM",
+        "Thursday: 9:00 AM – 6:00 AM",
+        "Friday: 9:00 AM – 6:00 AM",
+        "Saturday: 9:00 AM – 6:00 AM",
+        "Sunday: 9:00 AM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a great experience at Restoran Mee Tarik. The freshly hand-pulled noodles are definitely the highlight — you can really taste the difference in te...",
+          "author": "Ismail Faseeh",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very good food. The chicken soup is very nice and can be comforting. The beef pie is recommended, specially with some chilly oil. Fried noodles are al...",
+          "author": "Claudio Zanotti",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Stopped by Mee Tarik Warisan at Pasar Seni for dinner and really enjoyed it! The hand-pulled noodles were fresh and chewy, while their fried and steam...",
+          "author": "Moon",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sun Fong Bak Kut Teh",
+      "cat": "Chinese",
+      "lat": 3.1446110000000003,
+      "lng": 101.7145747,
+      "buzz": 62,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "3.8",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.sunfongbkt.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5622823799589635107&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 19-748 6787",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Came for dinner in the evening around 7+ so it was not too hot and we sat at the non-aircon area with no issues.\nOrdered the traditional and pork rib ...",
+          "author": "HZ Chen",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "You don't have to take a wild guess that this place caters to tourists so go in with that thought in mind. We went in the morning as it was nearby and...",
+          "author": "elby",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food is fairly ordinary, not quite as hyped as people say, but their chicken and omelette are wonderful! The Bak Kut Teh was a bit chewy, not as s...",
+          "author": "Sarina Artniyom",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mon Chinese Beef Roti",
+      "cat": "Takeout",
+      "lat": 3.145917,
+      "lng": 101.709969,
+      "buzz": 61,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8503021688004326282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:00 AM",
+        "Tuesday: 7:00 AM – 12:00 AM",
+        "Wednesday: 7:00 AM – 12:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 12:00 AM",
+        "Saturday: 7:00 AM – 12:00 AM",
+        "Sunday: 7:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The queue was incredibly long and slow, taking 15-30 minutes for my turn to get my roti. But the wait was worth it, the roti was delicious and worth t...",
+          "author": "Felita Gutana",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried both the chicken and beef roti and they were absolutely delicious! Served piping hot, the outer layer was perfectly crispy while the filling ins...",
+          "author": "Jason Sim Hong Teck",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The long queue definitely catches attention - make us so curious to try despite 😂\n\nAnd we're so glad we try! ✨\nBecause even it's long, our eyes are v...",
+          "author": "Chrisella Sella",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hai Kah Lang • TRX",
+      "cat": "Seafood",
+      "lat": 3.1448405,
+      "lng": 101.71722609999999,
+      "buzz": 61,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/haikahlang",
+      "googleMapsUri": "https://maps.google.com/?cid=5973246960280360143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-415 9813",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 2:00 AM",
+        "Tuesday: 8:00 AM – 2:00 AM",
+        "Wednesday: 8:00 AM – 2:00 AM",
+        "Thursday: 8:00 AM – 2:00 AM",
+        "Friday: 8:00 AM – 2:00 AM",
+        "Saturday: 8:00 AM – 2:00 AM",
+        "Sunday: 8:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Ordered the leopard coral grouper fillet porridge and common parrotfish vermicelli. The porridge was definitely a great choice—the soup base was rich ...",
+          "author": "Thersa Thersa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "The restaurant was packed with mainly tourists (Chinese in particular). I was seated in the centre of the hall - right underneath the big fan. It was ...",
+          "author": "A Hawaiian Foodie",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️⭐️⭐️⭐️⭐️ / 5 stars\n\nHai Kah Lang has been on my list for restaurants to try out. The location in Taman Cheras has a michelin mention.\n\nThe food is g...",
+          "author": "James Coenraad",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Hai Kah Lang 海脚人 • TRX",
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oriental Kopi • Pavilion Kuala Lumpur",
+      "cat": "Restaurant",
+      "lat": 3.1489607,
+      "lng": 101.71341249999999,
+      "buzz": 60,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.orientalkopi.asia/",
+      "googleMapsUri": "https://maps.google.com/?cid=10812580869640361004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I waited almost an hour just to dine in. The place is extremely small and cramped, so it can’t accommodate many people.\n\nThat said, I was fortunate th...",
+          "author": "Raden Diky Dermawan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The queue was so long but the dine in area wasn't big enough. So we decided to take away the food and ate at food court.\n- Signature Oriental Kopi (Ic...",
+          "author": "Cherryberry",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A local recommended me this place for nasi lemak. The Size of the portion was quite large and the food was delicious. I had to wait in the queue for m...",
+          "author": "Mehmet Burak Yazıcı",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "TG's Bistro",
+      "cat": "Indian",
+      "lat": 3.1456302,
+      "lng": 101.70691989999999,
+      "buzz": 60,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/tgsbistro/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=14941116474880315606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best 24/7 restaurant that provides the same consistency regardless the time of the day. The teh here is something to write home about for sure, wh...",
+          "author": "Tim Chu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ordered the paneer butter masala and chicken masala with butter naan at TGS Bistro, and the food was absolutely delicious. The paneer butter masala ...",
+          "author": "Krithika Krithi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I came here to try the famous giant roti tissue with sweet condensed milk sauce, and it was pretty good. However, I recommend coming with at least one...",
+          "author": "Tâm Như Trần Nhật",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Wong Ah Wah Restaurant",
+      "cat": "Chinese",
+      "lat": 3.1449491999999997,
+      "lng": 101.7079835,
+      "buzz": 57,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM140",
+      "rating": "3.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.3 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy streetside joint making chicken wings, noodles & other Malaysian & Chinese ",
+      "summary": "Busy streetside joint making chicken wings, noodles & other Malaysian & Chinese eats.",
+      "googleMapsUri": "https://maps.google.com/?cid=3177093485246162117&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 3-2144 2463",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 4:00 PM – 2:00 AM",
+        "Wednesday: 4:00 PM – 2:00 AM",
+        "Thursday: 4:00 PM – 2:00 AM",
+        "Friday: 4:00 PM – 2:00 AM",
+        "Saturday: 4:00 PM – 2:00 AM",
+        "Sunday: 4:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "If you speak Chinese, you basically don’t need the menu. Aunty(staff) is so aggressive, she doesn’t give you time to think or even touch the menu — it...",
+          "author": "Tinning Around",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The chicken wings were delicious and a must-order dish; the crab was flavourful too and is their signature. We sat by the roadside, and many tourists ...",
+          "author": "Hui Ling Li",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Overall food quality was average. Huge variety of choices of typical zichar dishes we can find anywhere.\n\nPricing was affordable because the portion w...",
+          "author": "Eton Leong",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Wong Ah Wah Restaurant | Jalan Alor",
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "NZ Curry House - KLCC",
+      "cat": "Indian",
+      "lat": 3.1593571999999996,
+      "lng": 101.70965939999999,
+      "buzz": 53,
+      "area": "50450 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.9",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.nzcurryhouse.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16688860504519983421&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-350 6857",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stunning views of the Twin Towers and delicious food!\n\n​We had an amazing family dinner at NZ Curry House! The highlight was definitely the incredible...",
+          "author": "Vinay",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Located in the prime KLCC area, this restaurant draws and equal number of tourists and locals at lunch time. The food is pretty decent but not particu...",
+          "author": "John D'Cruz (Kajangfood)",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you want to have a nice night view of KLCC Twin Tower, here is one of the spot. This restaurant also nearby Saloma Bridge, you can reach there arou...",
+          "author": "ae",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Wong Mei Kee",
+      "cat": "Chinese",
+      "lat": 3.1392208,
+      "lng": 101.7110496,
+      "buzz": 53,
+      "area": "55100 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "3.8",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/pages/Wong-Kee%E7%8E%8B%E7%BE%8E%E8%A8%98%E6%B5%B7%E5%8D%97%E9%9B%9E%E9%A3%AF%E5%BA%97/160684057321203",
+      "googleMapsUri": "https://maps.google.com/?cid=89589825951338072&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-371 6799",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 – 3:00 PM",
+        "Wednesday: 12:00 – 3:00 PM",
+        "Thursday: 12:00 – 3:00 PM",
+        "Friday: 12:00 – 3:00 PM",
+        "Saturday: 12:00 – 3:00 PM",
+        "Sunday: 12:00 – 3:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Restoran Wong Mei Kee has long held its crown as one of Kuala Lumpur’s most iconic destinations for roast pork, drawing loyal fans for decades. If you...",
+          "author": "Zach sws",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "The waiting time is unacceptable long. Queue 20min to pay and then wait 40min  for the food to arrive. This is pre-cooked food that just need to chop ...",
+          "author": "Sean Sean",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited on a weekday (Wednesday) at ~11:40 and there were already quite a few people in the shop already. You can start lining up to order at 11:50. F...",
+          "author": "Grace",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kunafa Finger's branch 1",
+      "cat": "Restaurant",
+      "lat": 3.1458423,
+      "lng": 101.71131849999999,
+      "buzz": 53,
+      "area": "50250 Kuala Lumpur",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.2",
+      "reviews": "531",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 531 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/kunafafingers",
+      "googleMapsUri": "https://maps.google.com/?cid=11197938617785962891&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1106 4777",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:00 AM",
+        "Tuesday: 8:00 AM – 3:00 AM",
+        "Wednesday: 8:00 AM – 3:00 AM",
+        "Thursday: 8:00 AM – 3:00 AM",
+        "Friday: 8:00 AM – 3:00 AM",
+        "Saturday: 8:00 AM – 3:00 AM",
+        "Sunday: 8:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Must try at KL !\n\nKunafa Fingers in Bukit Bintang is straight up a must-try if you’re visiting Kuala Lumpur, no joke. I randomly stumbled on this spot...",
+          "author": "wahyu suseno",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "I asked to pack baklava to take away. I wanted to make Turkish tea at home and enjoy some sweet baklava. But how surprised I was when I opened the box...",
+          "author": "Louisa Soltobaeva",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The queue is quite long because it's viral right now, but the service is very fast. I recommend trying all variants if possible. I was shocked when ea...",
+          "author": "M Irham Fathoni",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jalan Alor Night Market",
+      "cat": "Restaurant",
+      "lat": 3.1461791999999997,
+      "lng": 101.70900639999999,
+      "buzz": 47,
+      "area": "50200 Kuala Lumpur",
+      "price": "RM",
+      "rating": "3.9",
+      "reviews": "439",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 439 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13717024944249590025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 3:00 AM",
+        "Tuesday: 10:00 AM – 3:00 AM",
+        "Wednesday: 10:00 AM – 3:00 AM",
+        "Thursday: 10:00 AM – 3:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Must go night market. Enak and price reasonable not so Malah. Per kg 38 moshan king. 155rm have 5 set isi 20 pcs, recommend this kedai. There are lot ...",
+          "author": "lai echo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommend this local night market. A must visit in KL. The music is loud and the atmosphere is lively. So many food options to try and restaura...",
+          "author": "Nate Wade",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This street is the epitome of food paradise. Dazzling billboard-sized signs will entice you to have a feast on sea food and other menu items.\nAll rest...",
+          "author": "Eric Lam",
+          "time": "8 months ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    }
+  ]
+}

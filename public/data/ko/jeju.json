@@ -1,0 +1,2960 @@
+{
+  "id": "jeju",
+  "name": "Jeju",
+  "nameKo": "제주",
+  "lat": 33.4996,
+  "lng": 126.5312,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:01.071Z",
+  "brief": [
+    "<strong>라바르</strong>이(가) 제주에서 Buzz 87으로 가장 뜨겁습니다. <strong>고집돌우럭 제주공항점</strong> (Buzz 83)과 <strong>남매네흑돼지 서귀포점</strong> (Buzz 80)이 뒤를 잇고 있습니다.",
+    "제주의 핫존: 대한민국 제주특별자치도 서귀포시 특별자치도, 대한민국 제주특별자치도 제주시 특별자치도 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "제주 인기 카테고리: <strong>한식</strong> (12곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "라바르",
+      "cat": "카페",
+      "lat": 33.245826799999996,
+      "lng": 126.5619038,
+      "buzz": 87,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 3.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/lavarr.jeju",
+      "googleMapsUri": "https://maps.google.com/?cid=11143787200735997679&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-767-9994",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기는 분위기는 많이 다르지만 서울의 부강탕이라는 카페같이 목욕탕을 개조해 복합문화공간으로 만들었다. 시설도 분위기도 좋고 맛도 좋다. 가격은 주변 물가에 비해 비싸지만 3층에서 고요하게 바다를 즐기기 좋다",
+          "author": "안똔똔",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "숙소근처 예쁜 카페찾다 들른 곳이에요. 노오란 인테리어가 꼭 외국에 온것 같은 착각을 들게 할 정도로 이국적이고 아름다웠어요. 여기 방문하시는 분들은 버터바도 꼭 한번 드셔보세요",
+          "author": "신정민",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "들어오기 전엔 문을 열었는지 모르겠다? 라는 생각이 드는데 들어오면 잔잔한 향내가 나고 여기저기 많은 그림 이 걸려있음. 주문을 하고 이층으로 올라가면 전시회를 볼수 잇고 삼층은 와인 바.. 무언가 조용한 분위기. 사과가 들어간 샌드위치는 바게트보다 조금 부드럽고 사과...",
+          "author": "Brian Choi",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "고집돌우럭 제주공항점",
+      "cat": "한식",
+      "lat": 33.5163089,
+      "lng": 126.528071,
+      "buzz": 83,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "4.6",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/gozip_airport/",
+      "googleMapsUri": "https://maps.google.com/?cid=17921988589023362213&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71436-1008",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "화요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "수요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "목요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "금요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "토요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30",
+        "일요일: AM 10:00 ~ PM 2:50, PM 5:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이들 데리고 근처 밥집을 찾다가 들르게 되었네요. 평일이라 그런지 생각보다 대기가 길지는 않았어요! 바람이 많이 불었지만 대기실도 따로있어 따뜻하게 대기할 수 있었어요. 유아의자는 물론 아이식사를 따로 식판에 제공해주시는게 너무 좋았어요!! 물론 어른들 식사도 너무 ...",
+          "author": "Sohyun Ji",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "#270만미식흑백평가단\n저는 제주오면 무조건 한끼는 여기서 먹을만큼 좋아하는 곳인데 마침 남자친구도 이곳을 좋아해서 기념일 축하 겸제주 도착하자마자 찾아왔습니당 흐흐\n언제 먹어도 구성이며 맛이며 양까지 혜자!!\n직원분들의 친절함까지!\n특히 김에 시래기, 우럭조림, 장아...",
+          "author": "miji_1",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이 너무 맛있었고 간도 쎄지않아서 좋았어요\n배추도 너무 달고 우럭도 전복도 싱싱하고\n새우는 냉동이고, 미역국 미역은 씻지않고 끓여 비린내는 나지만, 그래도 전반적으로 맛있었어요\n밥을 많이 주는데 조금. 주고 필요하면 더 달라고하는게 더 음식물쓰레기를 줄일수있지않을까...",
+          "author": "이종민",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "남매네흑돼지 서귀포점",
+      "cat": "바베큐",
+      "lat": 33.2500442,
+      "lng": 126.56296839999999,
+      "buzz": 80,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://app.catchtable.co.kr/ct/shop/nammeanea_seoguipo",
+      "googleMapsUri": "https://maps.google.com/?cid=12230132516472773004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-762-7600",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "숙성 흑돼지가 먹고 싶어서 숙소 근처에서 찾고 찾은 흑돼지집이예요! 찾기쉽게 가게 크기도 크고 간판도 큽니다. 올레시장 중간에 있어서 접근성도 좋아요. 고기는 역시 구워주시는게 제일 맛있는데 처음부터 끝까지 전부 구워주셔서 좋았습니다. 제주도 답게 밑반찬에 갈치속젓이랑...",
+          "author": "최지혜",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부모님 모시고 왔는데, 분위기도 너무좋고 직원분들도 넘 친절하셔요.\n점심특선 먹었는데, 고기 양도 많고 찌개도 같이 나와서 한끼 식사에 흑돼지 맛보기 넘 좋은 것 같아요.\n앞에 푸르른 잎사귀들이 보여서 더 좋네요\n고기도 맛있게 구워주셔서 잘 먹고 따숩게 돌아갑니다. \ud83d...",
+          "author": "NAYOUNG KIM",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가족여행왔는데 맛집 찾다가 오게됐어요. 한쪽에 좋은자리가있어서 편하게 시장 구경하면서 먹을수있어서 더 좋았고 기본적으로 고기가 너무 좋아요. 아이가 너무 부드럽다며 잘먹더라고요. 재방문 의사있어요. 그리고 노래가 나와서 너무\n분위기 좋더라구요",
+          "author": "장재희",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "작산",
+      "cat": "바베큐",
+      "lat": 33.4839062,
+      "lng": 126.3950132,
+      "buzz": 79,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.naver.com/p/entry/place/1467947358?lng=126.3950338&lat=33.483937&placePath=%2Fhome&searchType=place&c=15.00,0,0,0,dh",
+      "googleMapsUri": "https://maps.google.com/?cid=17970527111514247311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71381-9449",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우선 정말 맛있어요. 고기가 질기지 않고 담백하고 육즙도 풍부하고요. 제주 맛집 제대로 찾았습니다.\n직원분들 친절하시고 손이 빨라요.\n가게에 특유의 고깃집 냄새가 안나던데 이유가 있더라구요.\n웨이팅 안내도 친절하고 빠르셨어요.\n진심 만족입니다 :)",
+          "author": "이보미",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "흑돼지 삼겹살은 씹을수록 고소한 지방의 풍미가 터져 나오고, 목살은 두툼한데도 전혀 퍽퍽하지 않고 육즙이 가득해서 정말 놀랐어요. 직원분들이 고기를 가장 맛있는 상태로 직접 구워주신 덕분에 편하게 식사에만 집중할 수 있었던 점이 가장 좋았습니다. 매장 인테리어도 세련되...",
+          "author": "ks kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주 흑돼지 맛집으로 정말정말 추천합니다!!! 고기는 당연히 너무 맛있고 양도 많아요☺️☺️ 처음에 엄청 두껍게 나오는데 직접 다 구워주시니 편하고 맛있게 먹었습니다.. 개인적으로 목살이 가장 맛있었습니다ㅠㅠ\n그리고 특색있는건 밑반찬 같아요!! 🌟김장아찌 위에 와사비...",
+          "author": "뜽은닝",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "우진해장국",
+      "cat": "한식",
+      "lat": 33.511505,
+      "lng": 126.52003189999999,
+      "buzz": 77,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.1",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13167774052970471099&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-757-3393",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있는 고사리육개장이 있는곳, 우진해장국\n\n첫맛은 고소하고 끝맛은 은근히 칼칼해 느끼하지 않고,\n깊이가 있으며 자극적이지 않아 속이 편안하다.\n\n밥을 말면 제주 향토음식답게 든든하여\n여행의 첫 시작을 하기 좋은 음식\n\n하지만 극악의 웨이팅이 있어 맛보기에 긴 기다림이 ...",
+          "author": "규규",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도 필수코스\n이런 맛은 여태껏 처음먹어봐요!\n저는 개인적으로 몸국도 굉장히 맛있었습니다\n해산물 좋아하시면 무조건 추천\n고사리해장국도 완전 진해요\n여기는 그냥 무조건 밥 말아먹어야합니다\n9시 전에 가면 30분 대기 할 수 있습니다\n주차는 매장 앞 공영주차장 지원 가능...",
+          "author": "jello j",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식 맛도 있지만 진짜 사장님이 진짜 너무 친절하십니다. 저희 차례가 되었는데, 일행 비행기가 지연되는 바람에 더 늦게 왔는데, 사정을 말하니, 일행 다 오고 알려주면 그때 바로 들어가게 해주신다고 하셔가지고, 마음 편히 일행을 기다렸네요. 그리고 나서는 일행이 6명에...",
+          "author": "수쓰읍TV",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주광해 애월본점",
+      "cat": "한식",
+      "lat": 33.4877605,
+      "lng": 126.39043070000001,
+      "buzz": 76,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 애월해안로 867",
+      "price": "₩",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://7134789.modoo.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=7732000935006994845&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-713-4789",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "와~~^^제주 애월와서 방문했는데 진짜맛집이네요! 오션뷰 실내도 기가막히고 조림부터 구이까지 너무맛있어요 워낙 양이 푸짐해서 배터지는줄알았네요! 살살녹는 갈치조림은 밥도둑이고,갈치구이는 담백하니 살도 엄청도톰해요! 해물뚝배기는 시원하고 넘맛있게 먹고가요 다음 제주 애월...",
+          "author": "youn. kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역시 광해... 다음에 남편이랑 아이랑 제주여행 오면 다시 와야지 싶어서 같이 왔는데.. 남편도 너무 맛있다며, 특히 갈치조림 양념이랑 양념게장이랑 미쳤다고 밥 2그릇이나 먹었어요. 뿌듯뿌듯. 다음에 부모님 모시고 오면 또 올게요! 넘 맛있게 잘 먹었습니다.",
+          "author": "Cloud",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "남2이라 고등어조림 세트\n뭐 이 가격에 먼 양이~~ 배 터질~~\n직원분들도 친절 하시고\n장사 잘되는 이유가 있네요 맛도 ㅅㅌㅊ !!\n먹고 1층에서 음료 무료도.. 덤!!!",
+          "author": "류시원",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "제주광해 애월본점 Jeju Gwanghae Aewol",
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "제주육로",
+      "cat": "한식",
+      "lat": 33.487898799999996,
+      "lng": 126.4925217,
+      "buzz": 75,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "5",
+      "reviews": "691",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 5 · 리뷰 691건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.instagram.com/6_ro_jeju",
+      "googleMapsUri": "https://maps.google.com/?cid=12516180152175298164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: 휴무일",
+        "목요일: 휴무일",
+        "금요일: 휴무일",
+        "토요일: PM 4:30~5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원분들도 아주 친절하시고 무엇보다도 우대갈비,목살, 모두 숙성이 잘 된건지 아주 부드럽고 맛이 좋았습니다. 된장 술밥으로 마무리도 개운하게 할 수 있어서 대만족이었습니다. 😋",
+          "author": "#시킴",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주여행때 정말기억에 남는 고기맛집이랍니다.\n외국인들도 정말 많았는데요.\n우리가 시킨 메뉴가 정말 맛있게 보였는지 우리고기를 가르키며 달라고 하더라고요.\n고기육질도 좋고 맛도 좋고 분위기도 너무 좋았고요.\n사장님과 종업원님들 모두 친절하고 무척친절했고요. 서비스도 무척...",
+          "author": "최영미",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주 노형동에 있는 소고기 맛집 제주육로에서 소우대갈비 세트를 먹고 왔어요! 한우의 풍미가 정말 대단해서 입안 가득 육즙이 팡팡 터지는 감동! 고기는 부드럽고 신선해서 가족 모두 만족👍 특히 깔끔한 반찬들과 넉넉한 양 덕분에 행복한 식사 시간을 보냈죠. 가족 여행 중...",
+          "author": "최성식",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "숙성도 제주본점",
+      "cat": "바베큐",
+      "lat": 33.4873082,
+      "lng": 126.48919749999999,
+      "buzz": 75,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "4.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5854162730820845842&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-743-8877",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 10:00",
+        "화요일: AM 11:30 ~ PM 10:00",
+        "수요일: AM 11:30 ~ PM 10:00",
+        "목요일: AM 11:30 ~ PM 10:00",
+        "금요일: AM 11:30 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "잘 숙성된 돼지고기가 멜젓, 명란젓, 갈치속젓, 참나물 고사리 묵은지 등 곁들여진 음식과 함께 어우러져 풍미 가득하게 먹는 스타일 같아요.\n함께 간 일행은 너무 기름진 스타일보다 여기가 더 좋았다고 하네요. 처음부터 끝까지 구워주시는 점듀 좋았고요.\n함께 나온 김치찌개...",
+          "author": "ho dong Shin",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "숙성했다하지만 목살퍽퍽한부분은 심하게 퍽퍽함\n뼈 있는 목살 그리고 삼겹살을 주문해서 먹었습니다.\n뼈있는 목살은 숙성 시간도 길고 뼈도 있어서 비싸게 받더라고요.\n비싸도 값어치가 있는 맛이라면 기꺼이 지불했을 거예요.\n그런데 뼈 있는 목살이 부드러운 부분도 있었지만 퍽퍽...",
+          "author": "켁크KEK",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "非常的好吃\n幫我們服務的姐姐很漂亮也很專業～\n\n음식이 정말 너무 맛있었어요.\n저희를 담당해 주신 직원분도 너무 예쁘시고 매우 전문적이셨어요.",
+          "author": "陳柔吟",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "숙성도(熟成到) 제주본점",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "돔베돈",
+      "cat": "바베큐",
+      "lat": 33.5155556,
+      "lng": 126.5266667,
+      "buzz": 75,
+      "area": "대한민국 제주특별자치도 제주시 건입동 관덕로15길 25",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.4",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8173272112683596569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-753-0008",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:30",
+        "화요일: AM 11:00 ~ PM 10:30",
+        "수요일: AM 11:00 ~ PM 10:30",
+        "목요일: AM 11:00 ~ PM 10:30",
+        "금요일: AM 11:00 ~ PM 10:30",
+        "토요일: AM 11:00 ~ PM 10:30",
+        "일요일: AM 11:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우연히 숙소 마지막 날 근처를 지나가다 익숙하게 들어간 곳이었는데, 알고 보니 7년 전에 왔던 곳이더라고요! 인테리어는 많이 바뀌었지만 맛은 그때나 지금이나 여전히 그대로 👍 여행 마지막 날마다 오게 되는 것도 신기했어요 ㅋㅋ 고기는 직원분이 직접 구워주시고, 관광지...",
+          "author": "서키티",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "친절하게 맞아주시고\n추울까봐 안쪽자리 요청드렸더니 바로 바꿔주셨어요.\n고기 구어주셔서 더 맛있게 먹을수있었네요.\n돔배도 구이도 고기 다 맛있어요.",
+          "author": "Pinkdahye Attractive",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "\"중앙로 걷다 우연히 들어간 곳인데, 정말 대만족이에요! 😍\n아기랑 같이 방문했는데 직원분들이 세심하게 배려해 주셔서 감동받았습니다. 식사하다 보니 저희 말고도 아이 동반한 손님들이 많더라고요. 아기랑 가기 눈치 안 보이고 편안한 분위기예요!\n정신없이 흡입하느라 사진...",
+          "author": "고의정",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "돌담흑돼지 연동본점",
+      "cat": "레스토랑",
+      "lat": 33.486768999999995,
+      "lng": 126.4908622,
+      "buzz": 74,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "910",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 910건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.naver.com/p/entry/place/1766357276",
+      "googleMapsUri": "https://maps.google.com/?cid=11640732496179480871&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-742-6090",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 2:00",
+        "화요일: AM 11:30 ~ AM 2:00",
+        "수요일: AM 11:30 ~ AM 2:00",
+        "목요일: AM 11:30 ~ AM 2:00",
+        "금요일: AM 11:30 ~ AM 2:00",
+        "토요일: AM 11:30 ~ AM 2:00",
+        "일요일: AM 11:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "今天到濟州島已經是韓國時間17:30左右，到了住宿點、先去吃飯，這一餐吃的很滿足！\n\n第一餐是吃吃道地的「黑豬肉🥩」！\n人家說來濟州島沒有吃黑豬肉🐷、橘子🍊、抹茶這三樣等於沒有來，所以今天先解鎖第一樣！\n\n我們一共點了一份熟成黑豬肉拼盤600克（含五花肉/後豬頸肉）、一份杏鮑菇、一份角寄居蟹飯...",
+          "author": "黃阿玫",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일단 고기를시키면 직원분이 오셔서 고기를 구어줍니다. 셀프바에서 많은 반찬들을 먹을 수 있어요. 가성비도 괜찮고, 특히 리뷰를 쓰면 공짜로 차돌 된장찌개나, 흑돼지 김치찌개, 손 선풍기를 받을 수 있어요. 저는 차돌 된장찌개를 골랐는데 차돌이 엄청 많았어요. 얼큰한 된...",
+          "author": "석용수",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "밑반찬 미리 준비해둔 것으로 거의 말라 있음. 추가비용 내고 먹는 기본반찬도 말라있음. 뒤쪽 셀프바에서 기본반찬 새로 들어 먹으면됨!\n된찌는 너무 달아서 남겼지만, 좋아 하실분도 있을듯.\n\n결론!  재방문 의사 없을듯",
+          "author": "s y jung",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주흑돼지 바다풍경정육식당",
+      "cat": "바베큐",
+      "lat": 33.5162701,
+      "lng": 126.5069544,
+      "buzz": 74,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/FoENTh7W",
+      "googleMapsUri": "https://maps.google.com/?cid=17080431732293642551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71476-7856",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:40 ~ PM 9:50",
+        "화요일: AM 10:40 ~ PM 9:50",
+        "수요일: AM 10:40 ~ PM 9:50",
+        "목요일: AM 10:40 ~ PM 9:50",
+        "금요일: AM 10:40 ~ PM 9:50",
+        "토요일: AM 10:40 ~ PM 9:50",
+        "일요일: AM 10:40 ~ PM 9:50"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제주공항 근처 밥집 바다풍경 정육식당에서 아이들이랑 점심 먹었는데 1인분 9천원 두루치기가 정말 대박이네요! 그리고 김치찌개도 완전 진국이었어요^^ 아이는 계란찜 주문해서 밥 말아줬는데 엄청 잘 먹었구요!\n무엇보다 뻥 뚫린 오션뷰라는게 진짜 맘에 들더라구요! 재방문의사...",
+          "author": "한지호",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "육회비빔밥 가격 대박이고\n양도 많고 고기 퀄리티 너무 좋아요.\n바로 앞 바다뷰는 덤입니다.\n제주공항 근처에서 식사 한끼 드시고 싶으면\n바다풍경 정육식당 추천드립니다. :) 👍🏻👍🏻",
+          "author": "Sohyeon Shin",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도 놀러가서 비행기 실컷 볼 수 있는 바다뷰+비행기뷰 맛집이에요! 제주공항 근처라서 첫날, 마지막날 들리기도 좋습니다! 흑돼지두루치기랑 볶음밥도 다 맛있었었어요 :)",
+          "author": "윤해나 (달리스트)",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "제주흑돼지 바다풍경정육식당 | Jeju Black Pork Korean BBQ Spot | 韩国烤肉名店 济州黑猪 | 韓国BBQの名店 済州黒豚",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "올래국수",
+      "cat": "레스토랑",
+      "lat": 33.491519499999995,
+      "lng": 126.49725769999999,
+      "buzz": 74,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1122494441986253763&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-742-7355",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 3:00",
+        "화요일: AM 8:00 ~ PM 3:00",
+        "수요일: AM 8:00 ~ PM 3:00",
+        "목요일: AM 8:00 ~ PM 3:00",
+        "금요일: AM 8:00 ~ PM 3:00",
+        "토요일: AM 8:00 ~ PM 3:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "개인적으로 제주도의 고기국수 전문점 중 가장 좋아하는 식당입니다. 메뉴는 10천원인 고기국수 딱 1개만 있는 식당이라, 착석후 인원수만 말씀하시면 주문됩니다. 한국인, 외국인 모두에게 인기가 많은 식당이라 웨이팅이 항상 있는 편이며 합석 또한 기본입니다.\n다른 고기국수...",
+          "author": "Zabaroo",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도에서 엄청 유명한 고기국수 가게입니다.\n\n오전 10시쯤 방문했는데도 사람이 많았어요.\n\n회전율이 빨라서 그런지, 제가 가게에 들어가서 자리에 앉기도 전에 음식을 바로 내주셨습니다. 이렇게 음식이 빨리 나온건 처음이에요.\n\n물론 원래 메뉴가 단 1개고, 음식이 차갑...",
+          "author": "pms2035",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "제주도 해장국 만큼이나 서민적이면서 간단 간편 그리고 맛있게 먹을 수 있는 음식으로 고기국수가\n있겠지요. 워낙 유명한 집들이 많아 어딜 가든지 크게 후회할 일은 없을듯 합니다만, 올래국수는\n그중에서도 높은 등급의 품질과 맛을 자랑 한다고 생각 합니다. 제가 방문한 시간...",
+          "author": "변상지",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "88돼지",
+      "cat": "바베큐",
+      "lat": 33.4893284,
+      "lng": 126.48956679999999,
+      "buzz": 73,
+      "area": "대한민국 제주특별자치도 제주시 연동 261-10",
+      "price": "₩",
+      "rating": "4.7",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9773326851992384900&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-711-9947",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 5:00",
+        "화요일: PM 4:00 ~ AM 5:00",
+        "수요일: PM 4:00 ~ AM 5:00",
+        "목요일: PM 4:00 ~ AM 5:00",
+        "금요일: PM 4:00 ~ AM 5:00",
+        "토요일: PM 4:00 ~ AM 5:00",
+        "일요일: PM 4:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주머니가 매우 파이팅넘치시고 친절하십니다\n냉면은 그냥저냥 해요.\n고기와 곁들여먹기좋아요\n늦게까지해서 아주좋아요 ㅋㅋㅋㅋ\n밑반찬 다 맛있고 고기상태도 최고!",
+          "author": "윤국희",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도에 온 지 6년이 지났는데 이렇게 맛있고 부드러운 고기 맛은 처음 느껴봅니다. 게다가 직원들은 정말 친절하고 환영합니다. 이 정육점은 정말 그만한 가치가 있습니다.사장님 만히 파세요.횟탕 입니당.",
+          "author": "Aabesh Karki",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "서울 맛있다는 고깃집은 다 다녀봤지만\n이 곳은 꽤 특별히 맛있습니다!\n\n육즙좔좔 목살, 쫀득한 오겹살 다 맛있고\n밑반찬들도 아주 싱싱하고 맛있습니다\n숯불에 구워주시고 친절하십니다\n숯불 세기도 아주 딱 좋고.. 맛나게 구워주셨어요\n\n김치찌개도 시켰는데 똠양꿍처럼 신 맛이...",
+          "author": "Hailey Park",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주 아살람레스토랑 السلام مطعم وردة‎",
+      "cat": "레스토랑",
+      "lat": 33.5165402,
+      "lng": 126.524197,
+      "buzz": 73,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "709",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 709건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://instagram.com/jejuhalalasalam",
+      "googleMapsUri": "https://maps.google.com/?cid=422705904825617864&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-751-1225",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔이 식당 근처에 있어서 예멘에 갈수 없다면 음식이라도 묵어보자는 생각으로 왔어요\n기대 이상이네요^^\n이것저것 다 먹어보고 싶었는데 혼자가서 많이 못시켰어요\n다음에 오면 다른 메뉴도 꼭 시켜봐야겠어요^^",
+          "author": "hye jin yoon",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "괜찮아요!\n\n사실 예맨음식, 중동음식을 접하기 어려운데 이번 기회에 접했어요! 말로만 들었던 후무스를 먹었는데 레몬 느낌보다는 담백한 느띰이 강했어요. 밀크티는 달달하진 않지만 묘한 이국적인 느낌니에요! 괜찮았어요.\n\n처음에 죽? 같은걸 주시는데 후추 맛이 강하니 깜짝...",
+          "author": "잉여유",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있습니다!! 육지에서도 먹기 힘든 제대로 된 예멘 요리인데, 한국인의 입맛에도 너무 잘 맞아요\n동선과 시간이 되신다면 꼭 방문해보세요.\n육지에도 지점 내주시길 바라게 되는 맛..",
+          "author": "Yoonseung Shin",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "허니문하우스",
+      "cat": "카페",
+      "lat": 33.2441415,
+      "lng": 126.5787741,
+      "buzz": 73,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/cafe.honeymoonhouse.official/",
+      "googleMapsUri": "https://maps.google.com/?cid=100032611945787651&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-4277-9922",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:30",
+        "화요일: AM 10:00 ~ PM 6:30",
+        "수요일: AM 10:00 ~ PM 6:30",
+        "목요일: AM 10:00 ~ PM 6:30",
+        "금요일: AM 10:00 ~ PM 6:30",
+        "토요일: AM 10:00 ~ PM 6:30",
+        "일요일: AM 10:00 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "동남아에 와 있는듯한 이국적인 조경과 서귀포바다뷰가 정말 멋진곳. 날씨 좋은 날에 야외테라스에서 커피 한잔하면 진짜 여행 온 기분을 만끽할 수 있음. 주차장이 넉넉해서 주차걱정 안 해도 됨.",
+          "author": "Iron_brick",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "허니문 하우스 방문했습니다. 감귤에이드를 마셨는데 상큼하고 맛있었고 분위기도 좋고 특히 뷰가 정말 예뻐서 여유롭게 시간을 보내기 좋았어요. 제주 감성이 느껴지는 곳이라 사진 찍기에도 딱입니다. 다음엔 디저트도 꼭 먹어보고 싶어요!",
+          "author": "Johnny Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10월 29일 수요일\n세번째 방문 장소는 허니문하우스.\n앞에 보이는건물은 사용 안하나보다.\n아깝네..\n뭘하면 좋을까?\n쭉 걸어들어가면 커피숖이 나온다..\n지금은 이곳만 사용한다.\n그래도 주변 조경은 가끔 손질한것 같다.\n산책하기도 좋다.\n좀 짧긴하지만..\n카페도 꽤 넓...",
+          "author": "윤기열",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주약수터 본점",
+      "cat": "바",
+      "lat": 33.247751199999996,
+      "lng": 126.56168389999999,
+      "buzz": 72,
+      "area": "대한민국 제주특별자치도 서귀포시 중앙로 35",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "916",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 916건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%20%EC%88%A0%EC%A7%91/place/1259656724?placePath=?entry=pll&from=nx&fromNxList=true&searchType=place&c=15.00,0,0,0,dh",
+      "googleMapsUri": "https://maps.google.com/?cid=1974008745953702680&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-805-6572",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:00",
+        "화요일: PM 5:00 ~ AM 12:00",
+        "수요일: PM 5:00 ~ AM 12:00",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 12:00",
+        "토요일: PM 5:00 ~ AM 12:00",
+        "일요일: PM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "인테리어가 상당히 맘에 들고 맥주먹기에 좋은분위기 입니다.젊은층이 많았지만 다양한 나이대가 같이 있었습니다. 수제맥주가 종류도 많고 시음기회를 줘서 먹고싶은거 드실수 있게 합니다.\n직원분들도 친절하고.\n술한잔 하기에는 아주 좋았습니다.",
+          "author": "푸른구름",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "숙소 근처에 있었고 저녁 먹고 가기에\n좋은 위치에 있어서 아이와 함께 간단하게\n맥주를 먹고 왔습니다.\n일단 분위기가 외국 펍처럼 좋았고\n수제 맥주도 일품이더군요\n다양한 맥주를 시음할 수 있었고\n그 중에 올레길 맥주가 시그니처라서 그런지\n과일향에 부드러운 맥주였습니다.\n...",
+          "author": "껴미껴미",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "서귀포시내에서 묵는다면 꼭 방문하길 추천.\n\n지역 맥주와 가벼운 안주(안주 강요 없음)가 있고, 인근 영업장들과 제휴도 있음.\n\n혼자 하는 여행을 좋아하는데, 국내 여행지는 혼자 먹기 좋은 곳이 드뭄...\n특히나 인기 많은 집은 눈치 주거나 안 받아주는 곳 많은데, 여...",
+          "author": "최호영",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "제주약수터 본점(Jeju Beer Fountain Main Branch)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "뽈살집",
+      "cat": "한식",
+      "lat": 33.250833899999996,
+      "lng": 126.56288669999999,
+      "buzz": 72,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도 중앙동 중정로91번길 41",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.6",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3644986990145549601&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-763-6860",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 12:00",
+        "화요일: PM 3:00 ~ AM 12:00",
+        "수요일: PM 3:00 ~ AM 12:00",
+        "목요일: PM 3:00 ~ AM 12:00",
+        "금요일: PM 3:00 ~ AM 12:00",
+        "토요일: PM 3:00 ~ AM 12:00",
+        "일요일: PM 3:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제주에서 먹은 고기집중에. 가성비.맛.서비스를 종합적으로 고려했을땐 1번이었습니다.\n일단 고기는 구워주지 않는 식당이구요.\n숯불에 뒷고기를 구워먹는 집입니다.\n고기가 조금 작게나와 그건 아쉬웠지만 정말 맛있는 고기였습니다. 웨이팅이 엄청나기때문에 초저녁에 가시는걸 추천...",
+          "author": "꼬블리コブリー（Kkovely）",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "직원분들이 외국인이지만 다들 친절합니다.\n맛집이라 웨이팅은 감안하셔야해요.\n저도 한 30-40분 웨이팅 후 입장했습니다.\n그래도 고기질이 괜찮아요! 음식도 계속해서 뭔가를 주세요. 떡볶이, 된장찌개, 김치찌개, 소세지, 껍데기 등등...\n다 먹고 나오면 엄청 배불러요!...",
+          "author": "damdam",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모듬으로 주문했는데 딱 특수부위를 맛있게 잘 즐겼다! 라고 느낄 수 있는 양이었어요\n웨이팅은 ... 평일 저녁 6시 반에 도착했는데 1시간 30분 기다렸어요 ㅋㅋ 여기말고 한림에도 있어서 거긴 웨이팅 어떨지 궁금하네요 ㅠ\n근데 그만큼 기다릴 정도는 당연히 아니고요 개인...",
+          "author": "norrse ho",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "유동커피",
+      "cat": "카페",
+      "lat": 33.2444906,
+      "lng": 126.56389920000001,
+      "buzz": 72,
+      "area": "대한민국 제주특별자치도 서귀포시 송산동 태평로 406-1",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/youdongcoffee_company",
+      "googleMapsUri": "https://maps.google.com/?cid=302237095046856810&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-733-6662",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 6:00",
+        "화요일: AM 8:00 ~ PM 6:00",
+        "수요일: AM 8:00 ~ PM 6:00",
+        "목요일: AM 8:00 ~ PM 6:00",
+        "금요일: AM 8:00 ~ PM 6:00",
+        "토요일: AM 8:00 ~ PM 6:00",
+        "일요일: AM 8:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사장님 포스를 좀 느끼고 싶어서 왔는데 아쉽게도 못뵙고 갑니다만 커피 너무 맛있어요~!\n총각맛, 하르방맛, 아저씨맛 중에 아저씨로 골랐는데 구수한 게 아주 딱이네요~\n같이 간 여친님은 월간커피 따뜻하게 마셨는데 가이드에 나온 복숭아, 요거트, 리치가 느껴진다며 신기하고...",
+          "author": "토니네TV(토니네TV)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도 오셔서 이 커피 못드시면 안됩니다^^.\n송산동커피 꼭 드셔보세요. 산미없고 고소구수하고 진한 맛의 정말 중독될 맛입니다.\n\nA, B, C 타입으로 나뉘는데 송산동커피는 C타입입니다. A가 산미있는 것이니 참고하세요.\n\n길가에 있는데 외국인과 현지인과 관광객으로 ...",
+          "author": "DK Shin",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "바리스타의 커피를\n맛볼수 있는. 이곳은 에스프레소 커피보단 드립커피를 즐기시면 완전 색다른 경험을 할수 있습니다. 꽃길 오름 커피 마시고 향에 감탄하며 원두까지 사갑니다.",
+          "author": "Ludovico Seo",
+          "time": "5달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "네거리식당",
+      "cat": "해산물",
+      "lat": 33.2485302,
+      "lng": 126.5593236,
+      "buzz": 71,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000021760",
+      "googleMapsUri": "https://maps.google.com/?cid=9591912160582946719&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-762-5513",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:40",
+        "화요일: AM 7:00 ~ PM 9:40",
+        "수요일: AM 7:00 ~ PM 9:40",
+        "목요일: AM 7:00 ~ PM 9:40",
+        "금요일: AM 7:00 ~ PM 9:40",
+        "토요일: AM 7:00 ~ PM 9:40",
+        "일요일: AM 7:00 ~ PM 9:40"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "갈치국 혼밥하기 좋음.\n1인16,000원.\n갈치국과 여러반찬이 나옴.\n반찬은 셀프로 리필가능.\n일부 서브하시는분이 외국인이라 주문시 잘 얘기해야함.\n비린맛이 없어서 좋음.\n반찬으로 나온 갈치구이는 매말라서 그닥이었는데, 김치류가 맛있음.",
+          "author": "노랑마녀",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "수요미식회에서 현지인들도 인정하는 갈치국이 소개된 곳입니다.\n음식점 바로 앞이나 옆에는 주차할 공간이 없습니다.\n식당에서 조금 떨어져서 오른편으로 돌면 넓은 공영주차장이 있습니다.\n음식점은 입식 테이블로 구성되어 있습니다.\n성인 두 명이 방문하여 옥돔 정식(￦16,00...",
+          "author": "Elley`s choice",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식맛으로  최고점 줍니다 .\n갈치 정말 맛보세요 .갈치살까지  양념 스며들어  정말  숟가락  놓지  못합니다 .\n갈치국  비려서  못드시는 분들  꼭 드세요 .와~~~~~합니다 .\n그외  밑반찬  그럭저럭 입니다 .\n하지만 갈치조림 먹는다면  다시 방문합니다 ~~",
+          "author": "김지연",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "금돈 흑돼지",
+      "cat": "한식",
+      "lat": 33.4838872,
+      "lng": 126.48213729999999,
+      "buzz": 68,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "248",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 248건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.instargram.com/jeju_gold_pig",
+      "googleMapsUri": "https://maps.google.com/?cid=14476649647749736964&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71387-1394",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 1:00",
+        "화요일: PM 1:00 ~ AM 1:00",
+        "수요일: PM 1:00 ~ AM 1:00",
+        "목요일: PM 1:00 ~ AM 1:00",
+        "금요일: PM 1:00 ~ AM 1:00",
+        "토요일: PM 1:00 ~ AM 1:00",
+        "일요일: PM 1:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제주도 흑돼지 삼겹살 먹으려고 3일을 검색한 끝에 숙소에서 가까운 곳에 4.9 평점을 찾아서 방문 하였습니다. ㅎ 중문쪽이랑 대형 고기집을 가 보았는데 ,,, 고기 숙성도가 너무 좋아서 맛있었습니다. 아이가 치아가 약한데도 부드럽게 잘 먹었습니다",
+          "author": "최고은",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "숙소 근처 고기맛집 찾다가 발견했어요~\n네이버도 카카오도 구글도 평점이 좋아 믿고 방문 했는데.. 모두 리뷰이벤트때문에 좋았던 거네요\n일단 처음 깔아주는 고추와 와사비..다 말라있었고 고추잘라놓은건 2-3개 들어있었고.. 목살은 여태 먹어본 고기중에 제일 질겼어요ㅠ 진...",
+          "author": "언니랑",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구들과 제주에 놀러왔는데 많고 많은 흑돼지집 중 검색 많이 해서 왔는데 고기맛은 물론이고 밑반찬까지 좋네요. 정말 실망 시키지않는 최고의 맛이었어요!! 너무 잘 먹고갑니다 최고최고👍🏻",
+          "author": "하무호",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "서양국수공방",
+      "cat": "이탈리안",
+      "lat": 33.245767799999996,
+      "lng": 126.56402429999999,
+      "buzz": 67,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "329",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 329건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/FFiLnVZB",
+      "googleMapsUri": "https://maps.google.com/?cid=17943807461961751868&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-733-1205",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ PM 3:00, PM 5:00~8:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 5:00~8:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 5:00~8:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 5:00~8:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 5:00~8:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제주 서귀포시 태평로371번길 32 1층 서양국수공방\n\n영업시간 11:00 ㅡ 20:30\nbreak time 15:00 ㅡ17:00\nlast order 14:30 ㅡ 20:00\n월요일,일요일 정기휴무\n\n사장님 혼자서 서빙,주문,요리까지 다 하시더라구요\n다행히 사람이 많...",
+          "author": "김코기",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "작년에 '서양국수공방'이라는 간판이 특이하다고만 하고 지나쳤다가 1년만에 오늘(19년7월19일) 폭우를 뚫고 방문하였다. 오일파스타와 로제, 칠리 프렌치 프라이를 먹었는데 두 사람이 먹기엔 양이 살짝 많았으나 남기진 않았다. 평소 파스타류는 집에서 직접 해먹는 편이고 ...",
+          "author": "임봉수",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "Very disappointing experience. The owner was unfriendly and provided poor service. It was obvious that he treated Western customers much more kindly, ...",
+          "author": "Rita Lin",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "nameOriginal": "서양국수공방 Pasta Studio Jeju",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "삼성혈해물탕 본점",
+      "cat": "해산물",
+      "lat": 33.487989,
+      "lng": 126.49977,
+      "buzz": 67,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10012107660815598683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-742-1231",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:10",
+        "화요일: AM 10:00 ~ PM 8:10",
+        "수요일: AM 10:00 ~ PM 8:10",
+        "목요일: AM 10:00 ~ PM 8:10",
+        "금요일: AM 10:00 ~ PM 8:10",
+        "토요일: AM 10:00 ~ PM 8:10",
+        "일요일: AM 10:00 ~ PM 8:10"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "해산물들이 싱싱하게 살아서 익을때까지 꿈틀꿈틀 움직임....라면사리도 넣어먹고 최초 눈앞에서 손질도 해줘서 먹기 편함. #제주맛집",
+          "author": "YM tOwn",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주 여행때마다 방문하는 집! 2인이서능 가격이 비싸지만 인원이 많아질수록 저렴한 집,, 해물이 싱싱하고 국물이 시원합니더",
+          "author": "minjeong kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "해산물 엄청 싱싱해요:) 살아서 꿈틀꿈틀 움직임. 근데 국물은 좀 싱거운편. 우리가 아는 칼칼한 해물탕은 아님. 해물 본연의 향과 맛을 즐기러 오는 곳. 근데 사람이 너무 많고 온 순서대로 나오진 않음. 늦게 온 사람들이 먼저 받아서 언제 나올지 한참 기다림. 그치만 ...",
+          "author": "samil lee",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "은희네 해장국 노형점",
+      "cat": "한식",
+      "lat": 33.4852312,
+      "lng": 126.48473469999999,
+      "buzz": 67,
+      "area": "대한민국 제주특별자치도 제주시 노형동 원노형로 40",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=562589920633102401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-711-5820",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "은희네해장국 노형점은 제주에서 꽤 유명한 해장국집인데, 막상 가보니까 좀 아쉬운 점들이 많았어요. 일단 24시간 영업하는 건 정말 좋더라구요. 늦은 시간에도 해장국 먹을 수 있어서 편리했어요. 하지만 그만큼 관광객들이 많이 몰리는 곳이라서 문제가 있더라고요.\n\n가장 불...",
+          "author": "INcLine Museum_인클",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "차는 안가져갔지만 2중주차라 중간에 무조건 나가야하는듯ㅎㅎ 토아침인데도 거의 만석입니다!\n24시간에 그리고 맛이 육지거랑 다릅니다.\n고기가 육지처럼 뻗뻣한 일반고기가 아니네요^^\n해장 잘하고 뱅기타러 갑니다^^",
+          "author": "노가리",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "주차장 넓어서 좋음.\n\n역시 맛있어요.\n뭐 긴말 필요없고 맛있다 끝입니다.\n다대기뺀 맑은 해장국도 의외로 맛있음.\n가격도 좋음.\n\n단점.\n중국인이 생각보다 많다는거?\n앞치마가 일회용이 아니라 좀 지저분한거?",
+          "author": "Jinyoung Jung",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주불빛정원&바베큐",
+      "cat": "레스토랑",
+      "lat": 33.4222381,
+      "lng": 126.409264,
+      "buzz": 64,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 평화로 2346",
+      "price": "₩",
+      "priceRange": "₩10,000~₩70,000",
+      "rating": "4",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jejulightgarden.cafe24.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=668299721757044607&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-799-6996",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:00",
+        "화요일: PM 5:00 ~ AM 12:00",
+        "수요일: PM 5:00 ~ AM 12:00",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 12:00",
+        "토요일: PM 5:00 ~ AM 12:00",
+        "일요일: PM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "옆 식당에서 식사를 하고 영수증 있면 50프로 할인되어서 들어갔다. 허브차도 주고 꽤 넓은 산책할 공간이 있으니 밥 먹고 들어가기 괜찮다.\n어린이들이나 사진 찍기 좋아하는 젊은이들 좋아할 듯~",
+          "author": "Stella",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "밤에 가보기 참 좋은곳입니다... 예쁜 불빛으로 여러테마\n들을 멋지게 볼수 있습니다.\n유수암에 위치해 있어서 제주시내로 들어오거나\n제주시내를 벗어난 숙소로 갈때 들리면\n좋을듯 합니다. 인생사진 잘 건질수 있습니다.",
+          "author": "푸른구름",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "밤에 가기유용합니다\n불꽃이벤트도 재미있었고 이모들과 외숙모가 특히 더 좋아하셨어요\n사진찍기 바쁘고 힘들다고 하셨지만 사진 인화하는 순간 모든 피로가 사라지고 아름다운 추억들이 생겼다고 좋아하셨네요\n어른들 오실때 추천을 많이 하는데 가본건 처음이였지만 역시 추천할 만한 ...",
+          "author": "티비삼또",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "이춘옥원조고등어쌈밥 제주애월본점 제주 서쪽 애월 맛집",
+      "cat": "한식",
+      "lat": 33.4889643,
+      "lng": 126.4186374,
+      "buzz": 64,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "3.8",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.store.naver.com/restaurants/19872990?entry=pll",
+      "googleMapsUri": "https://maps.google.com/?cid=5621636267687533880&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-799-9914",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00",
+        "화요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00",
+        "수요일: AM 9:30 ~ PM 4:00, PM 5:00~8:30",
+        "목요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00",
+        "금요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00",
+        "토요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00",
+        "일요일: AM 9:30 ~ PM 4:00, PM 5:00~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "BTS가 다녀간 집으로 유명해서 누나가 BTS를 좋아해서 와봤는데, 테이블마다 BTS 영상이 나오고 사진도 많이 있었네요. 솔직히 음식은 그냥 평범한 편입니다. 김치찜도 그렇고,,. 전 평일에 갔는데 사람이 많지 않았어요.",
+          "author": "Leonar Seol",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "무난무난한 맛입니다.\n다만 맛에 비해 가격이 비싸다고 느껴지는건 어쩔수 없네요.\n고등어를 제주산을 쓰는것도 아니고 노르웨이산이니 특별할것 없지만 BTS가 방문하여 인기가 많은듯 했네요.",
+          "author": "MINHEE LEE",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "고등어 비린내 1도 안나고 김치와 무의 맛도 깔끔하다.\n2인은 창가쪽 바다를 바라보면 식사할 수 있다.",
+          "author": "안나수이",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "이춘옥원조고등어쌈밥 제주애월본점 (JEJU KOREA SEAFOOD Restaurant) (济州岛美食) (济州涯月美食) (济州海鲜美食) 제주 서쪽 애월 맛집",
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "보래드 베이커스",
+      "cat": "카페",
+      "lat": 33.244431999999996,
+      "lng": 126.5905456,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "667",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 667건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.seogwipean.com/boraedbakers",
+      "googleMapsUri": "https://maps.google.com/?cid=17250791561034811152&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-735-1450",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기가 좋고 음료가 맛있는 베이커리 카페 입니다. 두쫀쿠와 소금빵 등 다양한 빵 종류와 음료들이 있습니다. 커피는 조금 비싼편이나, 야외 테이블에서 바다를 바라보며 차 한잔하기 좋습니다.\n다만, 음악 소리가 조금 큰 편이라 볼륨을 조금 줄여주시는게 좋을것 같습니다.",
+          "author": "SE KANG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Boraed Bakers Café has one of the most beautiful ocean views in Seogwipo. The huge floor-to-ceiling windows open up to a stunning scene of the blue se...",
+          "author": "Yoon Jung Woo",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "요즘 유행하는 두쫀쿠 종류가 많았습니다. 크로와상이나 소금빵에 적용해서 새롭네요~ 주차하기 편하고 커피도 맛있어요~",
+          "author": "동네잘생긴형",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "보배쌤보리김치와게장 하귀점",
+      "cat": "레스토랑",
+      "lat": 33.4855599,
+      "lng": 126.4104596,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.8",
+      "reviews": "174",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 174건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17852361850105330420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71364-7182",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "간장게장 B세트랑 양념게장, 성게미역국까지 푸짐하게 먹고 왔어요 😊\n\n일단 게장이 진짜 신선하고 비린 맛 하나 없이 너무 맛있었어요. 간장게장은 짜지 않고 감칠맛이 살아 있어서 밥도둑이 따로 없고, 양념게장은 매콤달콤한 양념이 속까지 잘 배어 있어서 계속 손이 가더라...",
+          "author": "윤진",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "가족들이랑 오랜만에 제주도와서  아빠엄마 추천으로 갔는데 진짜 맛있었어요 암꽃게정식 3인분 105000원 꽃게는 서비스로 2개 줘서 총6개, 그리고 반찬 8가지 정도 나오는데 다 건강한맛이 나요.  그날 돼지불백 청국장 김치찌개 리필도 가능했고 모든음식이 단짠이 없어서...",
+          "author": "Hallelujah",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "제주도 놀러올때 집사람이 몇번 갔었다고 이번 여행 코스로 식사하러 왔습니다. 친절하고 깔끔하고 이전에 리뷰 안했다고하여 리뷰 남기면 돌솥밥 서비스 글을 보고 사진을 찍었습니다.\n다른 리뷰처럼 좋게 적고 서비스 받고 싶었지만 포기하고 늦게 리뷰 남깁니다.\n영수증에 보시면...",
+          "author": "강충훈",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "노을리 카페",
+      "cat": "카페",
+      "lat": 33.4791184,
+      "lng": 126.37265649999999,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "649",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 649건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/noeully/?hl=ko",
+      "googleMapsUri": "https://maps.google.com/?cid=7086139143146738401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-741-5050",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "완전 사진빨 카페\n사람이 많으니 시장같고\n식물원 컨셉인데 천정과 벽이 유리로 되어있으니 겨울엔춥고 여름엔 더울거 같네요 방문당시 내부가 추웠어요\n커피값도 저렴하지 않은데\n바다뷰는 일부만 보는거고\n커피맛도 너무 써요\n리뷰이벤트시 빵을 준다고 해서 인지\n영수증 리뷰 하시는...",
+          "author": "brich tree wants to fly",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10월 22일 수요일\n노을리카페에서 한때.\n1층 정말 이쁘게 잘 꾸며놨네..\n2층은 별로..\n3층은 완전 별로.. ㅋㅋ\n사람많을때 올라가는 느낌..\n다행히 우리 왔을때는 사람이 많지 않아 바닷가 가로 앞 좋은자리에 앉았다..\n커피도 빵도 맛있네..",
+          "author": "윤기열",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "빈백 자리는 뷰가 좋네요\n다들 주무시고 계시네요^^\n연탄빵 특이해요~~마늘바게뜨 아이들 잘먹네요",
+          "author": "하윤주하",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "바다를본돼지 서귀포점 서귀포 흑돼지 맛집",
+      "cat": "바베큐",
+      "lat": 33.2431104,
+      "lng": 126.56759029999999,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "rating": "4.2",
+      "reviews": "806",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 806건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/badabon_jeju/",
+      "googleMapsUri": "https://maps.google.com/?cid=10538905611371720064&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-900-1005",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "분위기는 좋습니다. 바다를 보며 식사는 훌륭하며 미나리와 김치 고사리등을 올려서 먹는 방식입니다. 고기의 맛은 어느 음식점에서 먹는 고기맛과 별반 다르지 않았습니다. 직원분의 서비스는 사람마다 다릅니다. 손님이 많은것도 아니었는데 퉁명스럽고 짜증스럽게 응대하는 직원이 ...",
+          "author": "초이스켠",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "맛있게 잘먹었어요. 직원들도 친절하시더라구요.\n그런데, 더워도 너무더워요...\n더먹고싶은데, 더워서 금방 나온ㅋㅋㅋㅋ\n오히려 먹고나서 갔던, 화장실이 시원한...ㅎㅎ\n음식은 괜찮았고, 뷰가 아주 끝내주네요ㅋ\n고사리& 미나리는 추가요금있었고\n묵은지는 맛났어요!!",
+          "author": "Kathy Lee",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "단체 손님이 있어서 시끄러웠어요.\n저녁이라 뷰도 아쉬웠지만..\n남편은 멜조림을 맛있게 먹었다네요.\n가격이 2인, 4인 구성으로 되어있어서 선택의 폭이 좁았던 거 같아요.\n국수랑 된장찌개도 깔끔했어요.",
+          "author": "김세정 (연두씨앗)",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "바다를본돼지 서귀포점 (JEJU KOREA BBQ Restaurant) (济州岛黑猪肉美食店) (城山日出峰美食) (西归浦美食) 서귀포 흑돼지 맛집",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "노라바",
+      "cat": "한식",
+      "lat": 33.4826657,
+      "lng": 126.376182,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 애월해안로 570-1",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14611107579810531592&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-772-1900",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 2:00, PM 3:00~4:30",
+        "화요일: AM 10:00 ~ PM 2:00, PM 3:00~4:30",
+        "수요일: AM 10:00 ~ PM 2:00, PM 3:00~4:30",
+        "목요일: AM 10:00 ~ PM 2:00, PM 3:00~4:30",
+        "금요일: AM 10:00 ~ PM 2:00, PM 3:00~4:30",
+        "토요일: AM 10:00 ~ PM 2:00, PM 3:00~5:00",
+        "일요일: AM 10:00 ~ PM 2:00, PM 3:00~5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "​풍경 하나는 정말 끝내줍니다. 앞에 포토존도 잘 되어 있고 바다 보면서 기다릴 만해요. 웨이팅은 좀 있는 편입니다.\n​해물 라면이라 비주얼은 문어랑 게가 통으로 들어가서 아주 화려한데, 맛은 솔직히 우리가 흔히 아는 그 시원한 해물 라면 맛은 아니에요. 꽤 매운 편이...",
+          "author": "Jun",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "주문 시 효율성 떨어져요. 의미없이 기다리는 시간있었고\n주문 못쳐낼거면 키오스크나 테이블에 주문기계 두는게 나을듯합니다\n음식이 동행들 입맛엔 너무 짜서 해물이라 짜울수밖에 없다하시는데 차선책이나 해결방안이 있으면 더 좋을거같네요",
+          "author": "짼짼",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "애월해안도로를 달리다가 우연히 발견하여 재있어 보여서 들르게 된곳~바다를 보며 먹는 라면은 무조건 맛있음! 다만 머리는 꼭 묶을것!머리끈없이 먹는데 바람이 불어 라면이랑 머리카락이랑 같이 먹었어요 ㅎ",
+          "author": "손미화",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jeju GoldOne Hotel & Suites - 5 Star Award Winning Boutique Hotel",
+      "cat": "카페",
+      "lat": 33.2441957,
+      "lng": 126.52195499999999,
+      "buzz": 62,
+      "area": "대한민국 제주특별자치도 서귀포시 대륜동 이어도로 1032",
+      "price": "₩",
+      "rating": "4.5",
+      "reviews": "408",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 408건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.goldonehotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10161327453164904094&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-801-5000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "전면바다 뷰의 연식이 좀 느껴지는 부티크 호텔입니다.\n크진 않지만 사계절 이용할수 있는 온수풀이 있고,룸에 월 풀 욕조가 있다는 장점.방은 요즘 새로생긴 호텔보단 넓은편이지만 인테리가 넘 올드해요.조식을 신청해서 매일 먹었는데 가격은 착한데 뭔가 맛있다고 하긴 좀 아쉽...",
+          "author": "Victoria Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 2,
+          "text": "👌골드원 호텔 직원이 너무 친절해서 별 2개라도 주는것임. 직원분들께는 감사합니다.\n그외엔 5성급이라 할 수 없습니다.\n지불한 숙박요금을 기준으로 느끼는 개인적인 리뷰를 쓰는 바입니다.\n\n✔️ 어딜가나 네이버 평점 잘쓰면 주는 선물때문에  고객들이 평점을 잘 쓰는가본...",
+          "author": "キムキョンヒ",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "청결하고 조용해요. 클래식하고 아늑한 호텔 좋아하시는 분에게 추천해요. 그리고 노을질때 루프탑 전망 미쳤어요. 인생뷰",
+          "author": "막둥이",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "귤꽃다락",
+      "cat": "카페",
+      "lat": 33.2464249,
+      "lng": 126.52259769999999,
+      "buzz": 61,
+      "area": "대한민국 제주특별자치도 서귀포시 이어도로1027번길 34",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "354",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 354건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/cafe_gyulkkot_darak",
+      "googleMapsUri": "https://maps.google.com/?cid=5316608768807750059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-739-2323",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:40",
+        "화요일: AM 10:00 ~ PM 6:40",
+        "수요일: AM 10:00 ~ PM 6:40",
+        "목요일: AM 10:00 ~ PM 6:40",
+        "금요일: AM 10:00 ~ PM 6:40",
+        "토요일: AM 10:00 ~ PM 6:40",
+        "일요일: AM 10:00 ~ PM 6:40"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이 곳은 정말 모든 연령층이 오셔도 편안하게 얘기나누고 카페가 주는 따뜻한 느낌이 좋아서 건물 안 그리고 외관 귤 밭에 차 한잔 하면서 사진도 남기면서 편안하게 보내기 좋았어요. 또 오고 싶어요. 디저트 & 커피 자체는 보통이였어요. 분위기와 사진용으로 정말 좋은 곳입...",
+          "author": "J",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "✨ 귤꽃다락🍊 — 제주 감성 깃든 귤밭 카페\n1978년 지어진 돌창고를 개조한 공간에서, 수제로 만든 귤청으로 만든 음료와 디저트를 감성적으로 맛볼 수 있어요. 대표 메뉴인 청귤무스케이크와 귀염뽀짝 귤양갱, 그리고 톡 쏘는 귤라떼나 귤에이드는 감탄을 부르는 맛✨ 정원...",
+          "author": "강클라라",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "인스타 감성의 젊은 카페.\n사진찍기 좋은곳\n음료도 감귤향이 도네요",
+          "author": "Maka",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "아베베베이커리 제주",
+      "cat": "베이커리",
+      "lat": 33.5126576,
+      "lng": 126.52879510000001,
+      "buzz": 61,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "526",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 526건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/bakery_abebe/",
+      "googleMapsUri": "https://maps.google.com/?cid=4572885829171225304&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-8857-0750",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 8:30",
+        "화요일: AM 9:30 ~ PM 8:30",
+        "수요일: AM 9:30 ~ PM 8:30",
+        "목요일: AM 9:30 ~ PM 8:30",
+        "금요일: AM 9:30 ~ PM 8:30",
+        "토요일: AM 9:30 ~ PM 8:30",
+        "일요일: AM 9:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있는 베이커리로 유명한 동문시장에 위치한 아베베 베이커리 제주점에 들렀습니다. 빵 다양해서 구입하기 좋긴한데 포장과 담는 시간등등 기다림이 넘 기네요. 3번 티켓 뽑고 왔는데도 한참 걸렸습니다. 뒤쪽 기다리시는 분들 많아 평소에 적어도 넉넉하게 기본 한시간 생각하시고...",
+          "author": "임재현",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주동문시장 동쪽출입구앞임.\n주차장근처라 찾기 쉬움...일단 줄서있는 검은건물....거기임.\n하나는 바로 먹고 집에 가져왔는데\n너무 맛있음 ㅋ\n서울 광장시장에도 있다고 해서 꼭 가볼예정.\n더티초코는 커피랑 먹기 넘 좋음!!",
+          "author": "노랑마녀",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "왜 다들 '아베베 아베베' 하는지 직접 먹어보니 알겠더라고요. 비주얼도 하나같이 예쁘지만 제주의 맛을 진심으로 담은 베이커리란 생각이 드네요. 동문시장 가시면 꼭 들러보세요. 포장해서 숙소에서 간식으로 먹기에도 좋아요!",
+          "author": "Tae Tae",
+          "time": "3달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "흑돼지",
+      "cat": "한식",
+      "lat": 33.2468427,
+      "lng": 126.55969189999999,
+      "buzz": 61,
+      "area": "대한민국 제주 서귀포시 특별자치도 태평로353번길 7",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "209",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 209건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8926963026410371246&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-762-1277",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:30~11:00",
+        "화요일: PM 4:30~11:00",
+        "수요일: PM 4:30~11:00",
+        "목요일: PM 4:30~11:00",
+        "금요일: PM 4:30~11:00",
+        "토요일: PM 4:30~11:00",
+        "일요일: PM 4:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "서귀포 온다면 무조건 가야 할 흑돼지 1등 집이라고 생각합니다!\n사실 고기가 다 비슷비슷하지~라는 생각을 가지고 살았고, 지금까지 많은 흑돼지 식당을 가봤지만 맛이 비슷했어요. 하지만 여기서 고기를 먹고 이게 진짜 맛있는 흑돼지라는것을 느꼈습니다ㅠㅠ\n고기는 너무너무 맛...",
+          "author": "노수민",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "서귀포 올레시장근처 흑돼지BBQ 제주 현지인도 인정한 11월 제주도 맛집 솔직후기\n\n서귀포올레시장근처맛집 흑돼지BBQ는 근처에\n올레시장, 천지연폭포, 이중섭거리, 정방폭포 등\n관광지가 많아서 구경 후에 저녁식사하기에 딱이에요.\n\n서귀포 흑돼지 맛집 운영한지 9년이 넘었...",
+          "author": "J H (힐링멍뭉탱)",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜진짜 맛있어요....막입이라 흑돈 백돈 구분을 못하는 사람인줄 알았는데 다른곳들이 차이가 없었던거네요..정말 맛있는 흑돼지를 먹으면 이런 맛이구나를 느끼게 해주셨습니다 정말정말정말 맛있어요 목살싫어 인간인데 목살조차 어쩜 이렇게 쫀득하고 맛있는지ㅠㅠㅠㅠ 그리고 구비...",
+          "author": "tokki cho",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "흑돼지 bbq",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "양씨네 제주전복칼국수 본점",
+      "cat": "해산물",
+      "lat": 33.5139043,
+      "lng": 126.52609810000001,
+      "buzz": 61,
+      "area": "대한민국 제주특별자치도 제주시 관덕로13길 10-1 1층",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.6",
+      "reviews": "221",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 221건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://blog.naver.com/jeju-jeonbok",
+      "googleMapsUri": "https://maps.google.com/?cid=5256377688237655766&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-721-1588",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있네요. 재료 본연의 맛이 찐하게 나네요.\n친절하시고, 조카가 초등학생 이라니까 슬러시 서비스로 주시네요. 귤도 드셔보라고 주시네요.",
+          "author": "일어나부스 심리상담실",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "친절한 사장님 덕분에 식사 맛있게 했어요♡\n제 원픽은 전복죽이랑 전복밥!!!\n식사 이외에 후식 슬러시도 있고, 공기밥도 공짜라 사장님 남는거 있으신지 모르겠어요~!!!\n다음에 제주 오면 꼭 다시 방문할래요ㅎㅎ",
+          "author": "앤킴VLOG",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "칠성로 내부에 있는 가게입니다.\n\n11000원에 전복 칼국수를 주문했는데, 양이 엄청 많고, 진한 전복맛이 좋았습니다.\n\n게다가 무료로 밥 무제한, 슬러시 무제한, 아이스크림도 무제한 이용이 가능합니다.\n\n직원분들도 친절하셔요.",
+          "author": "pms2035",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "란스키친",
+      "cat": "비건",
+      "lat": 33.4866096,
+      "lng": 126.41715509999999,
+      "buzz": 61,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 하귀동남1길 57",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "41",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 41건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1196859416/home",
+      "googleMapsUri": "https://maps.google.com/?cid=12522098381568951570&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-721-5212",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "수요일: 휴무일",
+        "목요일: 휴무일",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "토요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "일요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사장님께서 베트남 분이시라 현지의 맛이 느껴져요 최고ㅜ 메뉴도 다양하고 숨겨진 맛집입니다 추천해요",
+          "author": "Lee Kangmin",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국 최고의 비건식당. 베트남 비건음식 너무 맛 있고 식당 깔끔하고 사장님 친절",
+          "author": "Sia Yi",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "제주에서 꼭 가봐야 할 곳은 아닙니다. 좋은 후기를 보고 갔는데, 솔직히 음식은 그저 그랬습니다. 짜장면은 너무 물컹거렸고 채소는 여전히 딱딱했습니다. 직원은 (아마 사장님이겠죠?) 한 명뿐인데, 요리하고 주문받고 계산까지 하는데, 한 테이블에 한 테이블씩만 담당합니다...",
+          "author": "Jameca",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "다정이네 올레시장본점",
+      "cat": "레스토랑",
+      "lat": 33.2493993,
+      "lng": 126.5668465,
+      "buzz": 61,
+      "area": "대한민국 제주특별자치도 서귀포시 서귀동 동문로 59-1",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "692",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 692건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3338845200820905426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8900-8070",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 7:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "#제주도 #서귀포시 #다정이네김밥 본점\n\n\"두말할 것 없이 맛있는 김밥\"\n\n서귀포에서 제일 유명한 김밥짐은 오는정김밥.\n서귀포에서 제일 맛있는 집은 어딜까?\n이번에 을 먹어보고 다정이네를 서귀포 최고의 김밥으로 손꼽고 싶다.\n\n계란지단이 듬뿍 든 다정이네김밥도 발란스 ...",
+          "author": "YennaPPa (Luscious.K)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "다정이네 이번여행에 처음 먹어봤는데 넘 맛나요\n개인적으로는 제주공항점이 좀더 맛있지만 본점도 맛나고 멸치김밥이랑 다정이네 같이 먹으니 짜지도않고 굿이네요\n햄을 좋은것 쓰는듯 싼햄에서 나는 구린맛이 전혀안나요\n전화예약하면 찾으러가는시간도 알려주고 좋아요",
+          "author": "김aaioo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "오겹살 김밥은 고기가 너무 질겨서 별로였는데 멸치고추김밥은 정말 맛있네요 조식 신청 안하고 김밥 먹어도 좋을 것 같아요",
+          "author": "지은",
+          "time": "6달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "먹돌고기국수 제주본점",
+      "cat": "레스토랑",
+      "lat": 33.5036339,
+      "lng": 126.4979845,
+      "buzz": 60,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.3",
+      "reviews": "529",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 529건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1131737857/home",
+      "googleMapsUri": "https://maps.google.com/?cid=11253337078780132905&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71405-9777",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "공항근처고 일찍 오픈하기에 아침식사 하기 좋은 식당. 주차장 넓음.\n식전 적은량의 보리밥은 평범하고 밑반찬은 일반적인 맛임 깍두기가 맛이 없는것 같아 개선했으면 좋겠슴.\n고기국수안의 고기량이 많고 같이주는 멸젖하고 먹으면 맛고 국물도 괜찮은 편. 무조건 멸젖이 진리이자...",
+          "author": "김남영",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "광고 하는 업장은 원래 안가는데 역시나 실망하게 되네요. 육지에서 온 지인이 TV에서 봤다고 가자고 해서 왔는데 고기국수의 고기는 냄새가 심하게 났구요. 비빔국수는 평범, 돔베고기도 평범 합니다. 제주 아딜 가더라고 이정도 맛은 기본이죠. 주차장 넓고 공항 가까운게 장...",
+          "author": "이정우",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "고기국수 맛집이다 공항근처라 별기대없이 갔었는데 국수도 맛있고 뿔소라무침, 흑돼지육전 전부 맛있었다\n양도 푸짐해서 4인 고기국수3개 육전1개나 소라무침 1개정도 먹으면 충분히 배가 부르다\n재방문의사 있음.8.4점",
+          "author": "혁이들러브",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "아보끄",
+      "cat": "비건",
+      "lat": 33.4826087,
+      "lng": 126.39690069999999,
+      "buzz": 60,
+      "area": "2층",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "87",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 87건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/avec_vegan?igshid=YmMyMTA2M2Y=",
+      "googleMapsUri": "https://maps.google.com/?cid=5511307858293529239&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71391-1828",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:00",
+        "화요일: AM 11:00 ~ PM 8:00",
+        "수요일: 휴무일",
+        "목요일: AM 11:00 ~ PM 8:00",
+        "금요일: AM 11:00 ~ PM 8:00",
+        "토요일: AM 11:00 ~ PM 8:00",
+        "일요일: AM 11:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "애월해안도로 초입에 있는 비건 브런치 집! 2층에 있어 바다를 한눈에 담을 수 있는 곳이에요! 치폴레버거와 고사리파스타 주문했는데, 다 비건이라는게 안 믿길 정도로 정말 맛있! 감자튀김 찍어먹는 케찹도 비트로 만들었는데, 진짜 신기한 맛! 치폴레는 직접만든 패티에 할라...",
+          "author": "양또또(양또또)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "비건 논비건 개인 성향/취향이 뭐든 결국 가장 중요한 건 맛이죠!!\n비건 재료가 어떻게 쓰였던 맛있다면 눈이 돌아버리는 겁니다.\n먹으면서 놀랐던 건 비트 케찹! 일반 케찹보다 신맛도 덜하고 깔끔하니 먹고 나서 개운해요!\n치폴레 소스+카라멜라이징 된 양파 조합은 씹어 삼...",
+          "author": "Hyoung Wonly",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주에 새로생긴 비건식당입니다.\n1. 치즈 소스 모두 직접 만드십니다. 진짜 진리이고 비건에 진심이십니다.\n2. 오픈샌드위치는 연어 계란 맛을 찐으로 느끼실 수 있습니다.\n3. 버거는 정말 맛있습니다 !!\n\n제주에오시면 꼭 방문하세여 비건분들 ^^\nThis is a n...",
+          "author": "Christopher Plumb",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "슬로보트",
+      "cat": "카페",
+      "lat": 33.4900871,
+      "lng": 126.4144874,
+      "buzz": 60,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.6",
+      "reviews": "216",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 216건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.instagram.com/slowboat_atelier",
+      "googleMapsUri": "https://maps.google.com/?cid=14799728297885151734&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-8769-1455",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "완전찐이다\n카페 한가할때와서 창가 메인자리에 앉아 바다를\n보면 움직이는 그림을\n보고있는 느낌일듯 그냥힐링! 오늘은 2층에 자리가 카운터 앞밖에 없지만 좋다\n너무 좋고 카페에서 라떼아트도 제대로에 찐한 커피맛도 즐겨봄👍",
+          "author": "소꿈놀이",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 맛집.\n커피맛은 ... 전혀.\n보이는 통창릐 바다가 그냥 그림입니다. 음악도 좋고.\n한번와보는것도 좋아요. 커피 빼고는 다 만족했습니다",
+          "author": "zezz x",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "뷰도 좋고, 분위기도 좋고, 커피 맛도 좋음\n다음에 또 올 예정임!!\n\n다만 회전률이 안좋음\n작업하거나 책 읽는 손님들이 많고, 웨이팅도 있을 듯\n\n그래도 공항 근처라서 도착하거나, 돌아갈때 들르기 좋을 듯\n\n글구 뒷마당 화장실 가는 길에 고앵이들 애교가 장난 아님!!...",
+          "author": "SY",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "문개어멍 , , , ,",
+      "cat": "한식",
+      "lat": 33.4858973,
+      "lng": 126.3925367,
+      "buzz": 60,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "rating": "4.2",
+      "reviews": "682",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 682건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/5GpYsyjp",
+      "googleMapsUri": "https://maps.google.com/?cid=16253605381722343764&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71368-4776",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "화요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "수요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "목요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "금요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "토요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00",
+        "일요일: AM 9:30 ~ PM 3:00, PM 5:00~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "와.. 진짜 제주를 다 담은듯한 한끼입니다!\n국물이 정말 시원하고 제대로에요!\n전복이 살아 움직이고 해산물 잘 모르는 제가 봐도 딱 신선하구나! 느껴집니다~~\n튀김도 문어튀김은 첨 먹어봐요! 이리 귀한 튀김이라니..  세트메뉴 강추입니다~~\n그럼 나오는 초밥도 한 피스...",
+          "author": "이민주",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "푸짐한 해산물과 매콤한 육수의 조합으로 너무 맛있게 먹었어요! 사이드로 나온 눈꽃튀김과 초밥까지 너무 만족스러운 한끼였습니다. 제주공항 맛집으로 추천!",
+          "author": "Hannah",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주도 최고의 맛집 인정!\n바다를 바라보며 먹는 해물칼국수 셋트는 해물 가득에 고기도 있고 면은 생면이라 쫄깃하니 정말 맛있어요!\n제주도 올때마다 들를 맛집입니다 ㅎㅎ\n같이 온 일행들도 다 만족하고 최고래요!",
+          "author": "Min young Lee",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "문개어멍 , , 美食, 涯月 ,",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "애월맛차",
+      "cat": "카페",
+      "lat": 33.4714582,
+      "lng": 126.41863810000001,
+      "buzz": 59,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.7",
+      "reviews": "133",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 133건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://instagram.com/jeju_aewol_matcha",
+      "googleMapsUri": "https://maps.google.com/?cid=17360132098329663694&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71344-2737",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 6:00",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 6:00",
+        "목요일: AM 11:00 ~ PM 6:00",
+        "금요일: AM 11:00 ~ PM 6:00",
+        "토요일: AM 11:00 ~ PM 6:00",
+        "일요일: AM 11:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1. 말차빙수. 팥과 말차 아이스크림, 빙수의 조화가 완벽하다. 너무 달지 않아 먹고 나서도 입안이 개운.\n\n2. 시원한 빙수 한입과 눈앞에 펼쳐진 푸른 차밭에 마음이 탁트인다.\n\n3.실내에 자리가 많진 않지만 빙수가 녹는 속도만큼 회전율도 빠른 듯하다.",
+          "author": "이종찬",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "녹차밭 뷰가 너무 좋습니다. 말차 빙수도 진하고 맛있어요!",
+          "author": "최승형",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "주차는 따로 주차장이 있는 것 같지는 않아서 카페 주변 길가에 평행주차 해야합니다.\n자리는,\n실내에 5~6 테이블 정도이고 야외에 두테이블 정도 있었던 것으로 기억합니다.\n\n저는 말차빙수와 말차라떼 주문했습니다.\n말차라떼는,\n다른 카페에서 파는 것보다는 달지 않지만 그...",
+          "author": "곽지원",
+          "time": "3년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "맨도롱국수집",
+      "cat": "한식",
+      "lat": 33.2484939,
+      "lng": 126.55955359999999,
+      "buzz": 58,
+      "area": "대한민국 제주특별자치도 서귀포시 천지동 서문로29번길 21",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.7",
+      "reviews": "118",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 118건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5751877416181840582&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식은 맛있다. 면발은 제면을 직접하지 않지만 삶는 수준이 최고다. 면이 탱탱하다. 1인셋트를 주문했는데 돔베고기는 적당하게 기름지다. 사장님 두분이 영업하시는데 그리 바빠보이지 않느다. 좌석이 몇개 없어 좁다는 느낌이 든다.",
+          "author": "namju kim",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "전복물회 국수\n먹어보았던 곳중에 손가락에 꼽힐정도로 전복이 오도독 씹히는 탱글 신선함과 야채와 기가막힌 고추장 베이스 육수 3박자가 최고였음.당도,간,매콤함도 적당하고 좋았음.\n\n고기국수\n돔베고기 고명이 꽤나 많이 얹어서 나오고 고기가 너무 부드러워 다먹고 돔베고기 추...",
+          "author": "J J",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "엄마가 해주신 국수한그릇 딱 그 맛입니다\n육수에 돼지고기 수육 너무맛있네요\n소박하고 따뜻한 고기국수 한그릇 대박 잘먹고갑니다\n담에또올게요!",
+          "author": "맛있어TV",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "너와의 첫여행",
+      "cat": "브런치",
+      "lat": 33.4506125,
+      "lng": 126.38456400000001,
+      "buzz": 56,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 장전리 1132-1",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "219",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 219건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/first_time.jeju",
+      "googleMapsUri": "https://maps.google.com/?cid=14246521259778530814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-7499-5426",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "예전에 한번 갔었고 재방문\n점심시간+주말 크리 맞아서 사람이 미어터졌고 웨이팅 보드에 대기 적으면서 기다렸음\n따로 웨이팅하는 텐트가 야외 1번이라 했는데 사람이 밥을 먹고있어서 벙쪘.. 그냥 밖에서 서서 기다려야했.. (•_•)\n그런 관리는 안되는 것 같음.. 음식도 ...",
+          "author": "muffin top",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 정말정말 추천드리는 제주 카페입니다\n애월 안쪽에 위치하긴하나, 내부 인테리어와 마당을 진짜 잘꾸며놓으셨어요!!!! 들어가는 순간 너무 예쁘고 포토존도 많아요\n사장님도 친절하시고, 마지막 카페로 들린 곳이었는데 너무 잘 쉬고 힐링하다 갔어요\n제주 핫플 카페보다 이...",
+          "author": "로진",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아몬드크림라떼 커피가 달지않고 참 맛있음. 귤도 딸수있는 체험도 있고 귤나무 주변에 앉아서 차한잔하는 기분 묘하고 좋네요~  사진과 같이 잘쉬고 갑니다",
+          "author": "오공만두",
+          "time": "2년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "이디국수 애월본점, , , ,",
+      "cat": "레스토랑",
+      "lat": 33.483429699999995,
+      "lng": 126.40326739999999,
+      "buzz": 56,
+      "area": "대한민국 제주특별자치도 제주시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.6",
+      "reviews": "82",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 82건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1064924326",
+      "googleMapsUri": "https://maps.google.com/?cid=5771791712753533433&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-5555-4182",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 5:00",
+        "화요일: AM 8:30 ~ PM 5:00",
+        "수요일: AM 8:30 ~ PM 5:00",
+        "목요일: AM 8:30 ~ PM 5:00",
+        "금요일: AM 8:30 ~ PM 5:00",
+        "토요일: AM 8:30 ~ PM 5:00",
+        "일요일: AM 8:30 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제주여행 계획부터 리스트에 넣어두었곳 👍\n김치도 너무 맛있고 고기국수도 국물도 진하고 천천히 먹어도 면이 불지 않아 좋았어요 ! 저는 연세가 계신 어머니와 동행 했는데 저보다 더 잘 드셨어요 뷰는 정말 4계절 내내 예쁠 뷰 입니다",
+          "author": "이순영",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주 고기국수 전문점 제주 공항에서 애월 넘어가는길에 위치해있으며 식당이 크고 눈에 띄어 찾기 편함 주차장도 있고 뷰도 나쁘지 않음 맛은 우리가 이미 알고있는 고기국수맛 그대로 이며 인테리어가 고급스러운점이 가장 눈에 띔 직원분들은 친절하시며 괜찮은 곳입니다",
+          "author": "JongHa",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제주여행중에 고기국수를 안먹을수없잖아요 ㅎㅎㅎ 아침에 호텔 체크아웃하고 가까운곳이라 여유로운 아점식사로 딱좋았어여. 매장앞 주차장 10여대 가능하구 안에 자리도 많은편. 창가자리에 앉으면 오션뷰를 즐기며 식사할수있어 정말 기분좋네요^^\n이집은 밥이 무한리필인 점이 특이...",
+          "author": "Em ma",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "이디국수 애월본점, 面馆, 涯月 , ,",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "스타벅스 서귀포올레점",
+      "cat": "카페",
+      "lat": 33.2482952,
+      "lng": 126.56378069999998,
+      "buzz": 55,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.3",
+      "reviews": "221",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 221건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "http://www.starbucks.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1918802458576451109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 1522-3232",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2026.01.22\n올래시장 정문입구근처에 위치\n1층구성\n매장이 넓음\n키오스크로 주문가능한곳",
+          "author": "traces of life",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "서귀포 매일올레시장 바로 옆에 있는 매장으로 밖에서 볼 때보다는 내부로 들어서면 꽤 큰 규모입니다.\n\n제주도에 15일 있는 동안 매일 방문했는데ᆢ방문시간에 따라 사람이 엄청 많을 때도 있고, 또 엄청 적을 때도 있어 느껴지는 분위기는 그때그때 많이 달랐습니다.\n\n직원들...",
+          "author": "Limes",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "추석당일 이용했습니다 ㅎ\n매장도 넓고 사람도 많고 ㅎ\n더울때 잠시 쉬고 가기에 좋은 곳입니다 ㅎ",
+          "author": "껴미껴미",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "돌담위에 흑돼지",
+      "cat": "레스토랑",
+      "lat": 33.4779552,
+      "lng": 126.36846320000001,
+      "buzz": 55,
+      "area": "대한민국 제주시 KR특별자치도 제주시 애월해안로 608",
+      "price": "₩",
+      "priceRange": "₩10,000~₩50,000",
+      "rating": "4.4",
+      "reviews": "188",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 188건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://instargram.com/doldambbq",
+      "googleMapsUri": "https://maps.google.com/?cid=5156483708619030661&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-2070-4748",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 12:00",
+        "화요일: PM 4:00 ~ AM 12:00",
+        "수요일: PM 4:00 ~ AM 12:00",
+        "목요일: PM 4:00 ~ AM 12:00",
+        "금요일: PM 4:00 ~ AM 12:00",
+        "토요일: PM 4:00 ~ AM 12:00",
+        "일요일: PM 4:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "숙소 근처 흑돼지구이집 찾다가 우연히 방문하게 됐는데 맛집이었네요. 반찬들도 다 맛있고, 고기도 초벌해서 직접 구워주셔서 좋았습니다. 고기도 너무 맛있더라구요. 2인이 가도 기본 600g  한근부터 주문 가능하다고 하셨는데 저희는 대식가라 다 먹고 껍데기도 추가해서 먹...",
+          "author": "v소확행삶v",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고기 질도 좋고 다음날도 먹을까 계속 생각했어요.ㅎ직접 구워주신 목살이 제일 맛있는거같아요.\n숙소바로 옆건물이라 편하게 대리비 안들고 괜찮겠다싶어 한번 가본 곳인데 ,분위기도 제주제주하고 맛집이였네요~!제주올때마다 원래 다니던 곳 말고 여기로  다닐거같아요!그런데 아기...",
+          "author": "김아름",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1. 오션뷰라 실외 아니고 실내여도 분위기가 좋아요\n2. 여유가 되면 직접 구워주시고 사장님의 입담에 홀라당 넘어갑니다\n3. 목살이 이렇게 부드러울수있나 싶습니다(레알 인생맛)\n4. 명이나물이 무제한입니다...😱 너무 좋아요\n5. 분위기도 시끄럽지 않게 되어있어 데이...",
+          "author": "전세희",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "돌담위에 흑돼지(Doldam black pork bbq)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "뚱딴지 애월본점",
+      "cat": "바베큐",
+      "lat": 33.4745416,
+      "lng": 126.3548821,
+      "buzz": 54,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 신엄리 2814-1",
+      "price": "₩",
+      "rating": "4",
+      "reviews": "465",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 465건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/16870210",
+      "googleMapsUri": "https://maps.google.com/?cid=18056828376070466396&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-799-2085",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "드디어 먹어본 제주흑돼지!! 왜 다들 애월 가면 흑돼지 먹으라고 하는지 알겠어요😆 불판 위에서 지글지글 구워지는 애월흑돼지 비주얼에 심쿵… 겉은 바삭 속은 촉촉해서 쌈 싸먹으니 꿀맛이었어요ㅎㅎ 반찬도 정갈하게 잘 나오고 응대도 친절해서 기분 좋게 식사했답니다 다음 제...",
+          "author": "Opggls",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "애월에서 제주흑돼지 맛집 찾다가 방문했는데 완전 성공이에요🥹🖤 고기 두께부터 남다르고 구워주시는데 육즙이 팡팡… 한입 먹자마자 아 여기 찐이네 소리 나왔어요ㅎㅎ 역시 애월흑돼지는 다르더라구요! 직원분도 친절하게 설명해주시고 분위기도 좋아서 여행 기분 제대로였어요 또...",
+          "author": "Mola",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 진짜 맛있어요!! 고기가 진짜 많이 부드러움! 밑반찬도 맛있고 김치찌개도 미쳤어요! 웨이팅 있을수 있으니 예약하거나 일찍 가시는거 추천!! 맛잘알로서 진심 추천합니다!",
+          "author": "1gyu",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "갈치관 애월해안도로점",
+      "cat": "해산물",
+      "lat": 33.4819725,
+      "lng": 126.3752439,
+      "buzz": 52,
+      "area": "대한민국 제주특별자치도 제주시 애월읍 애월해안로 686",
+      "price": "₩",
+      "rating": "4.1",
+      "reviews": "219",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 219건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7379870826846497417&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "뷰 맛집입니다. 통유리 아니 였으면 어쩔 뻔~~~\n갈치4인상 1인당 35000원 정도 되지만 갈치크기가 너무 작고 가격이 너무 비싼 느낌입니다. 차라리 단품으로 시켜드시는게 좋을 듯합니다.  1마리 50,000원짜리단품이랑 4인식탁에 올라오는 갈치 크기가 같습니다. 황...",
+          "author": "어떠노 (어떠노)",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "2인 정식 주문했는데, 미역국 맛은 보통 이하네요. 간장게장은 살이 꽉찬게 맛있어요. 갈치살 조림은 두부와 어울려 간이 제 입맛에 딱이네요. 이제 메인인  갈치구이, 크기는 제법 큰데 가격에 비해 다이어트가 좀 되어있는 갈치란 느낌이네요. 뭐 워낙 갈치가 비싸니 산지라...",
+          "author": "Charles Lee",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "제기준 인스타용 맛집이네요. 갈치조림은 약간 떡볶이 양념 베이스같이 달고 전복솥밥은 실물이 좀 빈약했고 기본반찬은 말라있었어요. 바다 전망은 괜춘한데 금액대에 비해 매장 자체가 고급스럽진 않습니다. 직접 가보시면 알아요. 3인분 119,000원이 아니였으면 쏘쏘했을텐데...",
+          "author": "2big fire",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "맥도날드 서귀포DT점",
+      "cat": "레스토랑",
+      "lat": 33.2532552,
+      "lng": 126.56273639999999,
+      "buzz": 50,
+      "area": "대한민국 제주특별자치도 서귀포시 특별자치도",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "122",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 122건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=17173666694710195423&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 64-901-2400",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "서귀포 로터리에 위치한 맥도날드 서귀포DT점은 주문후 음식이 나오는 시간, 매장의 쾌적함, 2층의 넓은 좌석까지 불편함없이 사용할 수 있으며 주차장역시 보유하고 있다. 키오스크가 이용객에 비해 턱없이 부족한 2개라는건 아쉽다.",
+          "author": "Andrew Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "서귀포 방문때 자주 이용한 장소입니다. 바쁜와중에 아침에 맥모닝해서 출발했네요.\n2층 매장도 있지만 1층을 자주 이용하고 주차장도 나름 점심때 외에는 괜찮은거 같습니다.",
+          "author": "NAMTAEK KIM",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "역시나 제주도에서도 여행자의 친구는 맥도날드와 스벅... 둘이 붙어있다.",
+          "author": "SeungIl Hyeon",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    }
+  ]
+}

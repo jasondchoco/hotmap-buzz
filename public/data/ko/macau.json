@@ -1,0 +1,2297 @@
+{
+  "id": "macau",
+  "name": "Macau",
+  "nameKo": "마카오",
+  "lat": 22.1987,
+  "lng": 113.5439,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:47.277Z",
+  "brief": [
+    "<strong>북방관</strong>이(가) 마카오에서 Buzz 84으로 가장 뜨겁습니다. <strong>ALBERGUE 1601</strong> (Buzz 84)과 <strong>Portucau 澳葡坊</strong> (Buzz 82)이 뒤를 잇고 있습니다.",
+    "마카오의 핫존: s/n, 8 Calçada da Igreja de São Lázaro, Edificio Pak Hou 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "마카오 인기 카테고리: <strong>레스토랑</strong> (16곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "북방관",
+      "cat": "레스토랑",
+      "lat": 22.1484167,
+      "lng": 113.56242069999999,
+      "buzz": 84,
+      "area": "s/n",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hk.venetianmacao.com/restaurants/signature/north.html",
+      "googleMapsUri": "https://maps.google.com/?cid=16439838980378035686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8118 9980",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "음.. 한번만 갈 정도인 곳, 맛보다는 서비스가 미슐랭임\n토요일 저녁은 예약필수임(웨이팅 꽤 많음)\n광동식 영어발음이 알아듣기 힘들지만 마카오 여행 간 곳 중에 서비스는 제일 친절 했음!\n\n맛 평가를 하자면\n베스트 메뉴인 가지튀김은 달았음\n한국 맛집에서 먹던 중식 가지...",
+          "author": "한국인MZ입맛",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카오 방문 할때마다 들르는 곳 - 지금은 한국인이 많아져서 조금 아쉽지만 그래도 여전히 맛있습니다 레몬새우는 늘 올때마다 시키고 요즘은 가지튀김이 맛있다해서 시켜봤는데 살살 녹아요 가지튀김, 레몬새우는 꼭 주문하세요 ! 그리고 저희테이블 담당서버 kola님께서 한국어...",
+          "author": "이여행",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "첨부된 사진은 2인기준입니다.\n\n1.  기다리는분들 대부분이 한국인이었습니다.\n7시쯤 웨이팅 번호표 받고 카지노 구경하고, 호텔 위층 구경하다가 30~40분 지난 후에 들어갔네요.\n\n2. 메뉴판 맨 뒤에 QR찍으면 한국어 메뉴판을 다운받을 수 있습니다. 음식은 한국인 ...",
+          "author": "Cookie",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "ALBERGUE 1601",
+      "cat": "레스토랑",
+      "lat": 22.1973397,
+      "lng": 113.5444184,
+      "buzz": 84,
+      "area": "8 Calçada da Igreja de São Lázaro",
+      "price": "MOP$",
+      "rating": "4.6",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://prrc-locsel-prrcgroup.manus.space/",
+      "googleMapsUri": "https://maps.google.com/?cid=9257729238947179272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6386 3796",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~3:00, PM 5:30~10:00",
+        "화요일: PM 12:00~3:00, PM 5:30~10:00",
+        "수요일: PM 12:00~3:00, PM 5:30~10:00",
+        "목요일: PM 12:00~3:00, PM 5:30~10:00",
+        "금요일: PM 12:00~3:00, PM 5:30~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "직원 분들 정말 친절하시고 서비스가 정말 좋습니다. 음식도 한국인이 먹기에 간이 딱 적합해서 (너무 짜지도 싱겁지도 않고 담백한 편) 어떤 걸 시켜도 다 만족하실 것 같아요! 되도록이면 예약하고 오시는 걸 추천드려요.",
+          "author": "yr",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "입장할 때부터 직원분들이 너무 친절하게 대해주셨어요!!!\n씨푸드라이스는 게 내장 맛 나는데 한국인이라면 호불호 없을 맛이에요. 문어도 정말 부드러워서 꼭 드셔보세요. 진짜 넘 넘 맛있고 가격대 있지만 그 가치를 충분히 합니다. 피쉬케이크도 고로케같은 느낌이고 바삭촉촉 ...",
+          "author": "김여진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약 안하고 방문했는데 다행히 기다리지 않고 들어갈 수 있었어요. 직원분들도 친절하시고 좋았습니다. 음식도 신선하고 맛있었어요. 테이블에 있는 와인식초와 올리브오일 첨가해서 먹으면 더 맛있어요!!",
+          "author": "김지현",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Portucau 澳葡坊",
+      "cat": "레스토랑",
+      "lat": 22.1939811,
+      "lng": 113.5406773,
+      "buzz": 82,
+      "area": "Edificio Pak Hou",
+      "price": "MOP$",
+      "rating": "4.7",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "복고풍으로 꾸민 식사 공간에서 전통 포르투갈 요리를 선보이는 캐주얼한 레스토랑입니다.",
+      "summary": "복고풍으로 꾸민 식사 공간에서 전통 포르투갈 요리를 선보이는 캐주얼한 레스토랑입니다.",
+      "websiteUri": "https://prrc-locsel-prrcgroup.manus.space/",
+      "googleMapsUri": "https://maps.google.com/?cid=14472384794566936083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2859 6336",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~3:00, PM 5:30~10:00",
+        "화요일: PM 12:00~3:00, PM 5:30~10:00",
+        "수요일: PM 12:00~3:00, PM 5:30~10:00",
+        "목요일: PM 12:00~3:00, PM 5:30~10:00",
+        "금요일: PM 12:00~3:00, PM 5:30~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good place to enjoy your trip. Kind Server, nice food, clean toilet. Special thanks to our server who loves K-Drama :)\n\n부모님 생신 기념 여행이라면 추천드리는 가심비 식당입니...",
+          "author": "민경화",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카오에 가서 포르투갈 음식을 꼭 먹어보고 싶어서 방문 했어요. 도미니코 성당 앞에 있어서 찾기도 쉬워요. 음식이 정말 다 맛있고 직원분들도 정말 친절하셔서 기분이 좋았습니다. 음식 가격이 좀 나가는 편이지만 분위기에 취해서 엄청 먹고 마시고 왔네요..ㅎㅎ 그래도 전혀...",
+          "author": "Jiyeon Seo",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "7년 전에 포르투갈에서 먹었던 맛을 다시 느낄 수 있어서 좋았습니다. 내부가 정겹게 꾸며져 있고, 서버 분들이 모두 친절하셨어요. 저희가 고른 음식에 맞춰 페어링할 수 있는 와인도 추천해 주셔서 정말 배부르게 잘 먹었습니다. 포르투갈에서는 식전빵도 유료였는데 여긴 무료...",
+          "author": "김혜지",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "로드 스토우즈 베이커리 - 타이파",
+      "cat": "베이커리",
+      "lat": 22.1533959,
+      "lng": 113.5571238,
+      "buzz": 82,
+      "area": "마카오Rua do Cunha",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/lord-stows-bakery-taipa/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=15560514411312147240&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2857 6580",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 7:00",
+        "화요일: AM 9:00 ~ PM 7:00",
+        "수요일: AM 9:00 ~ PM 7:00",
+        "목요일: AM 9:00 ~ PM 7:00",
+        "금요일: AM 9:00 ~ PM 7:00",
+        "토요일: AM 9:00 ~ PM 7:00",
+        "일요일: AM 9:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "가니까 이미 사람들이 줄섰음\n한 5분 기다렸나\n직원들은 익숙한 듯 주문받음\n\n이거 먹기 전에 홍콩에서 유명한 데 두 곳 정도 가봄\n\n여기는 다른 데에 비해 달걀 맛이 많이 났음\n거짓말 보태서 엄청 부드럽고 달달하고 고소한 계란찜 느낌?\n\n페스츄리는 굉장히 바삭했음\n\n한...",
+          "author": "Jyoh",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "오전에 가니 줄은 15분정도 기다리니까 살수 있었다.\n6개 샀는데 2개는 남겼고 포루투칼에서 먹은 것과 맛이 비슷하다.\n개인적으로 집 근처 바삭한 에그타르트가 더 맛있다...\n내가 그동안 맛있는걸 많이 먹고 자라서 기대가 큰걸지도!\n이곳에서 파는 에그타르트는 계란이 아...",
+          "author": "블리여행",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "와 진짜 인생 에그타르트!\n에그타르트 좋아하는데, 에그타르트 1등 맛집 인정합니다.\n마카오에 와서 먹은 것 중에도 1등.\n줄이 길지만 금방 줄어들어요.\n6개 주문 MOP 76",
+          "author": "Ally",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "마카오 피셔맨스워프",
+      "cat": "이탈리안",
+      "lat": 22.192707799999997,
+      "lng": 113.5562757,
+      "buzz": 78,
+      "area": "Av. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 6.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "호텔, 카지노, 놀이기구, 상점, 레스토랑이 들어서 있는 항구 앞 엔터테인먼트 단지입니다.",
+      "summary": "호텔, 카지노, 놀이기구, 상점, 레스토랑이 들어서 있는 항구 앞 엔터테인먼트 단지입니다.",
+      "websiteUri": "http://www.fishermanswharf.com.mo/",
+      "googleMapsUri": "https://maps.google.com/?cid=2736825847335040577&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8299 3300",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "원래는 낮에 가려고 했는데 어쩌다 보니 저녁에 도착했어요. 근데 세상에나 저녁이 더 이쁜 거 같아요! 운좋게도 사람이 없어서 (평일 저녁이라 그런가?) 여유롭게 걸어다니면서 산책하고, 인생샷도 건졌어요!\n조명이 진짜 대박!! 분위기 진한 화보처럼 나와요!!!\n화장실도 ...",
+          "author": "말랑큥떡찰딱큥",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔 인근에 이런 멋진 곳이 있는지...로마의 한 곳을 재현해 놓은 듯 놀라운 곳이예요. 호텔 인근이라 매일 갔네요.",
+          "author": "박혜경 (xiaopiao)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "로마스럽게 꾸며놓은 곳이라 현지인들이 웨딩촬영도 하더라구요. 상점이 크게 둘러볼만하진 않았지만 그냥 시간 여유가 있으면 한번쯤 잠깐 들러봐도 되는 정도라고 생각합니다.",
+          "author": "View",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lord Stow's Bakery & Cafe Cotai Shop",
+      "cat": "카페",
+      "lat": 22.1483918,
+      "lng": 113.56199749999999,
+      "buzz": 77,
+      "area": "마카오臉譜街870號威尼斯人度假村大運河購物中心號舖",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/lord-stows-bakery-cafe/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=8096263774188482254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2886 6889",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "마카오와 홍콩 통틀어서 제일 맛있었던 에그타르트. 버터보단 계란의 풍미가 더 진하고 필링이 물컹거리지 않아서 좋았다. 항상 줄이 긴데 좌석을 먼저 맡고 주문하시길. 에그타르트 6개 75달러이다.\n2025년 12월 기준.",
+          "author": "artU",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "너무 부드럽고 촉촉한 계란 타르트\n방금 만들어 따뜻하고 겉면 페스츄리 부부은 바삭한 겉바속촉의 정석입니다.\n단 사람이 너무 많아 자리를 먼저\n잡고 주문 하기를 권장합니다.\n6개와 커피 한잔 마카오 80달러 수준.\n\n테이블 옆 흐르는 베네치아를 연상시키는 호텔 내부 인테...",
+          "author": "Kyungsoo CHO",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "크리스마스 시즌에 타이파 방문 후 사람이 너무 많아 차선책으로 방문하였습니다.\n\n맛은 역시나 깔끔합니다. 포장 후에 식은상태로 먹었는데도 괜찮았습니다. 오랜만에 간곳인데 가게에서 못먹어 아쉽네요\n맛 5점\n\n줄서는곳이 잘 정리되어있고, 줄서는동안 다른 빵들도 구경할 수 ...",
+          "author": "강진규",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pastelaria Chui Heong",
+      "cat": "베이커리",
+      "lat": 22.1937234,
+      "lng": 113.5370765,
+      "buzz": 77,
+      "area": "Edificio Mang Fat",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://chuiheong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9043678430152353134&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2838 3858",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 6:30",
+        "화요일: AM 11:00 ~ PM 6:30",
+        "수요일: 휴무일",
+        "목요일: AM 11:00 ~ PM 6:30",
+        "금요일: AM 11:00 ~ PM 6:30",
+        "토요일: AM 11:00 ~ PM 6:30",
+        "일요일: AM 11:00 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "70년 전통이라 찾아간 집! 아몬트 쿠키를 가마솥에 구워서 판매하는데 옆에 가게에선 직접 굽고 판매하는 곳은 옆에 따로 있음. 한국어가 없어서 불편하긴 한데 어플로 ㅎ 글구 200이상부터 카드 사용이 가능! 선물용으로는 좋은 듯!",
+          "author": "hyeri yun",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "어찌하여 두 통밖에 안샀을까요. 한 입 먹고 커피 머금으면 고소함과 달달함이 퍼지는 정말 맛있는 아몬드쿠키였는데. 이런저런 맛이 추가된 것들도 재밌지만 계산대 직원 뒤에 쌓아놓은 오리지널 큰 박스 사세요~",
+          "author": "서유미",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "줄서는 유명한 아몬드쿠키 맛집이라고 해서 일부러 가서 샀는데 너무나 맛이 없었어요ㅠㅠㅠ\n너무 달고 텁텁하고 아몬드라더니 땅콩맛만 납니다..\n맛이 변한걸까요 제가 다른 메뉴를 잘못 산 걸까요?\n저녁시간에 가니 줄은 안서고 구매 가능했지만 메뉴설명이 없어 그냥 아몬드쿠키만...",
+          "author": "min",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Portugália 葡多利正宗葡國菜",
+      "cat": "레스토랑",
+      "lat": 22.1532707,
+      "lng": 113.5568966,
+      "buzz": 76,
+      "area": "Taipa Village",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "972",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 972건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.portugalia.com.mo/",
+      "googleMapsUri": "https://maps.google.com/?cid=13842614593665740914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6280 3992",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주 맛있었어요. 문어가 아주 부드러웠어요.\n직원분들도 아주 친절하세요.\n밝은 미소에 덩달아 기분이 좋아져서 갑니다~",
+          "author": "Irene Park",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "서비스 최고입니다.\n미쉐린이며 뻘보는 좀 특색없었자만 감바스 추추드립니다.\n소시지는 불쇼해주긴하는데 매우 짜요",
+          "author": "손진혁",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있고 적혀있는 메뉴 소개나 직원들이 영어가 가능해서 수월했어요! 잘 먹고 갑니다!",
+          "author": "Hyo yun Ryoo",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 3
+    },
+    {
+      "name": "영도죽",
+      "cat": "중식",
+      "lat": 22.188221199999997,
+      "lng": 113.5312819,
+      "buzz": 74,
+      "area": "Fong Son San Chun Iii",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://facebook.com/yengdoujok",
+      "googleMapsUri": "https://maps.google.com/?cid=5959822277691221422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2896 7899",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 1:00",
+        "화요일: PM 4:00 ~ AM 1:00",
+        "수요일: PM 4:00 ~ AM 1:00",
+        "목요일: PM 4:00 ~ AM 1:00",
+        "금요일: PM 4:00 ~ AM 1:00",
+        "토요일: PM 4:00 ~ AM 1:00",
+        "일요일: PM 4:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "마카오 여행 중 배틀트립 보고 반해 영도죽(應刀咀) 가봤어요! 세나도 광장에서 택시 타고 10분 거리, 중국어 이름 '잉따오쭈'로 보여주니 바로 알아듣더라고요. 저녁 7시쯤 도착했는데 이미 웨이팅 있더라고 저는왓츠앱으로 예약하고갔어요\n메뉴는 조개핫팟 세트가 대박! 싱싱...",
+          "author": "lovely L",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "조개 국물이 진짜 시원하고 맛있었음.\n새우완자.배추.팽이버섯.소고기.두부피 추가로 아주 푸짐하고 배부르게 식사함.\n팁이라면 조개가 입 벌리면 빠르게 부드러운 조개 먼저 먹고 순수한 조개 국물만 앞접시에 한그릇 떠 놓고 추가 재료들 넣어 샤브샤브 해서 먹음 깔끔한 국물을...",
+          "author": "H이제이",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분명 미리 예약을 하고 갔는데 예약이 누락됐는지\n명단에 이름이 빠져있었다… 하지만 본인들 실수를 인정하고 바로 자리를 안내해줬고 예약없인 와사비치킨 먹기 힘들다던데 그래서 그런지 나오기까지 30분이상 기다림 ㅜㅜㅠㅠ\n\n조개샤브샤브는 저날 컨디션이 안좋았는데도 몸이 풀어...",
+          "author": "루",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "알티라 마카오",
+      "cat": "레스토랑",
+      "lat": 22.161886,
+      "lng": 113.5550964,
+      "buzz": 73,
+      "area": "마카오Av. de Kwong Tung",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "610",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 610건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바다가 보이는 우아한 객실을 갖춘 세련된 고층 호텔로 스파, 인피니티 풀, 카지노를 이용할 수 있습니다.",
+      "summary": "바다가 보이는 우아한 객실을 갖춘 세련된 고층 호텔로 스파, 인피니티 풀, 카지노를 이용할 수 있습니다.",
+      "websiteUri": "https://www.altiramacau.com/?utm_source=google_GMB&utm_medium=organic&utm_campaign=GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=13945112955961873812&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2886 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치가 조금 아쉽긴하지만 이 가격대에 최고의 서비스와 숙소를 제공받았습니다.",
+          "author": "플라맹고",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1. 더 숙박하고 싶을 정도로 좋은 서비스와 숙소환경을 제공함\n\n2. 직원들이 매우 친절함. 배려받는 느낌 받음\n\n3. 숙소 근처에 맛집이 많고, 세나두 광장까지 가는 버스 정류장과 가까움\n\n4. 수영장 물도 수영하기 적당하며, 쾌적한 스파, 헬스장 환경을 보유\n\n다음...",
+          "author": "Sunjae Won",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "-전객실이 워터프론트뷰이고 가장 낮은단계 이용했음에도 불구하고 뷰가 너무 좋음. 뷰가 그냥 장난아님 마카오 코타이 스트립에서는 절대 볼 수 없는 뷰. 마카오 반도와 그쪽을 향하는 바다와 그 다리 등 뷰는 아침 점심 저녁 다 다름.\n일단 뷰만 보더라도 별 다섯개임.\n-호...",
+          "author": "변승현",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "마가렛 카페 이 나타",
+      "cat": "베이커리",
+      "lat": 22.191803399999998,
+      "lng": 113.5418541,
+      "buzz": 72,
+      "area": "66號 Patio do Cmte. Mata e Oliveira",
+      "price": "MOP$",
+      "rating": "3.9",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "포르투갈 스타일의 커스터드 타르트를 판매하는 가게로 하루 종일 손님의 줄이 끊이지 않습니다.",
+      "summary": "포르투갈 스타일의 커스터드 타르트를 판매하는 가게로 하루 종일 손님의 줄이 끊이지 않습니다.",
+      "websiteUri": "http://www.yp.mo/margaret/",
+      "googleMapsUri": "https://maps.google.com/?cid=3931884725836713897&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2871 0032",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 4:30",
+        "화요일: AM 8:30 ~ PM 4:30",
+        "수요일: 휴무일",
+        "목요일: AM 8:30 ~ PM 4:30",
+        "금요일: AM 8:30 ~ PM 4:30",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "마카오에서 먹은 에그타르트 중 제일 맛있었습니다.\n적당한 바삭함과 익은 계란ㅎ\n맛은 5점\n\n줄이 엄청 깁니다. 그래서 그런지 친절함을 기대하긴 어렵습니다.\n서비스는 2점\n\n앞에 있는 테이블과 의자는 너무 더럽습니다. 그리고 테이블 한쪽에는 쓰레기가 쌓여가고 있는데 치울...",
+          "author": "강진규",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "시람 많아요..그래도 줄은 빨리 줄어듭니다. 맛은 잘모르겠다..근처 몇군데서 먹은것이 더 맛있는것같은데..좀 탄맛이 난다..그리고 주변 환경이 엉망이다. 테이블은 치우지도않고 통제하거나 정리하는 사람 하나없고 근처 가게중 제일 지저분하다. 관리가 좀 필요할듯..",
+          "author": "Chun sup Jang",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "마카오 에그 타르트 대표점인데 많이 관광객 대상점이 되어놔서 그저 그런 곳이 되어버림 10년전에는 따듯하게 내줬는데 이젠 차갑게 박스로 파는 버전으로.. 가격대도 예전에 하나에 4달러 주고 먹은 것 같은데 10여년이 지나다보니 가격 많이 올랐단 생각만\n주변에 중국인 대...",
+          "author": "text92 LEE",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP"
+    },
+    {
+      "name": "세이 키 카페 타이파",
+      "cat": "카페",
+      "lat": 22.154721799999997,
+      "lng": 113.55629859999999,
+      "buzz": 70,
+      "area": "1 Largo dos Bombeiros",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "961",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 961건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/seikeecafe",
+      "googleMapsUri": "https://maps.google.com/?cid=11654418999970023461&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6569 1214",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 6:30",
+        "화요일: AM 10:30 ~ PM 6:30",
+        "수요일: AM 10:30 ~ PM 6:30",
+        "목요일: AM 10:30 ~ PM 6:30",
+        "금요일: AM 10:30 ~ PM 6:30",
+        "토요일: AM 10:30 ~ PM 6:30",
+        "일요일: AM 10:30 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "(2025.12월 방문)\n마카오에서 유명한 쭈빠빠오 맛집- 간혹 느끼하다는 평이 있어서 먹을까말까 고민했는에 그냥 점심식사로 테이크 아웃. 일단 비주얼에 압도 당함! 😱 부드라운 바케트 빵 안에 튀김옷 없는 돼지갈비 튀김과 지단을 함께 먹는 샌드위치. 지단은 추가할 ...",
+          "author": "Lena _K",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "밀크티는 안달고 찌인~해서 맛있게 잘 먹엇는데 쭈빠빠오는 뭔가 소스가 빠진맛이어서 아쉬웠어요. 계란도 촉촉하고 크기도 커서 기대햇는데 그것보다는 좀 ㅠㅠ 슴슴한 튀긴 마늘 돼지갈비 요론 느낌이었습니다",
+          "author": "Julia Mo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카오에서 가장 유명한 쭈파바오 가게라고 해서 먹어봤는데 정말 후회 없는 맛이었어요! 조금 식은 상태로 먹어도 정말 맛이 좋았습니다. 다만 고기에 뼈가 붙어 있어서 먹을 때 주의하시면 좋을 것 같아요~ 밀크티는 한국식 밀크티보다는 덜 달지만 그래도 맛이 좋았어요!",
+          "author": "신준혁",
+          "time": "7달 전"
+        }
+      ],
+      "takeout": true,
+      "nameOriginal": "세이 키 카페 (타이파)",
+      "currency": "MOP"
+    },
+    {
+      "name": "웡치케이",
+      "cat": "중식",
+      "lat": 22.1942037,
+      "lng": 113.54021189999999,
+      "buzz": 69,
+      "area": "17 Largo do Senado",
+      "price": "MOP$",
+      "rating": "3.8",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yp.mo/wongchikei",
+      "googleMapsUri": "https://maps.google.com/?cid=13377562128491847975&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2833 1313",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 9:30",
+        "화요일: AM 9:30 ~ PM 9:30",
+        "수요일: AM 9:30 ~ PM 9:30",
+        "목요일: AM 9:30 ~ PM 9:30",
+        "금요일: AM 9:30 ~ PM 9:30",
+        "토요일: AM 9:30 ~ PM 9:30",
+        "일요일: AM 9:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "웨이팅이 생각보다 꽤 있어요오\n여기도 한국인 맛집인 듯ᆢ 한국분들 정말 많음ᆢ\n웨이팅 하는데 의자가 넉넉하지도 않고\n서서 기다려야 하는 경우가 많아서\n어르신들과 같이 올 거라면 타이밍을 잘 맞춰야 할 듯\n\n메뉴판이 한국어로도 적혀있어서 주문하기 편하고\n종류도 다양해서 ...",
+          "author": "JinYeong Eom",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한 20분? 30분? 기다린 거 같음\n완탕면이랑 볶음누들? 맛있음 볶음밥은 무난하게 아는 맛\n저 완탕 튀김은.. 비추.. 약간 물리고 튀김이 바삭하지 않고 으스러지는..? 느낌이라..",
+          "author": "Salted caramel",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "- 워낙 많은 사람이 오는 만큼 맛있는 집이 맞습니다만...메뉴 선택은 다시한번 고민 해보시기 바랍니다.\n- 여기 완탕면이 맛있다고 하는데, 국물을 먹으면 첫맛은 아주 맛있는 오뎅국물(?) 맛이 나다가 시간이 흐르면 비린내가 납니다. 즉 따스할때 후다닥 먹어야 해요.....",
+          "author": "Jun",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurante Litoral Taipa",
+      "cat": "레스토랑",
+      "lat": 22.1515596,
+      "lng": 113.55491819999999,
+      "buzz": 68,
+      "area": "마카오R. do Regedor",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "690",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 690건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.restaurantelitoral-taipa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15157286205906531909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 5255",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "화요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "수요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "목요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "금요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "토요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30",
+        "일요일: AM 11:30 ~ PM 3:00, PM 6:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국사람들 덜짜게 해달라고 하시고 고수 빼달라고 하세요 그럼 딱 맞음!! 마카오에서 젤 맛있게 막음 저 쩝쩝 박사 입니다 ㅎㅎ\n문어요리 꼭 드시고 해물죽은 쏘쏘\n돼지고기 감자 덮밥은 그래도 짭니다 맛있긴 함\n양이 진짜 많아요. 1.5~2인분이니 감안해서 주문하시길\n\n1...",
+          "author": "HY Ji",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "기대 많이 한 곳인데 생각보다 별로였어요 분위기나 서버분들은 좋지만 음식이 생각보다 많이 짜고 느끼했어용!!",
+          "author": "Janie An",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "2025.01.13 점심 방문\n\n워낙 유명한 식당이라✔️예약필수✔️\n\n포르투갈 음식점이다. 24년 미슐랭 받았다고 해서 예약하고 방문하였다.\n대체로 가격대는 좀 있는 편.\n통돼지(새끼 돼지)요리는 사전 예약을 해야\n한다.\n대체로 음식이 맛이 있다. 예전 포르투갈과 스페...",
+          "author": "Terry Kim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "희련카페",
+      "cat": "중식",
+      "lat": 22.1562889,
+      "lng": 113.5595788,
+      "buzz": 68,
+      "area": "84號花園地下 Edificio Nam Long",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "648",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 648건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/heilincafe1988/",
+      "googleMapsUri": "https://maps.google.com/?cid=7784265778382054135&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 7733",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 7:30 ~ PM 8:30",
+        "수요일: AM 7:30 ~ PM 8:30",
+        "목요일: AM 7:30 ~ PM 8:30",
+        "금요일: AM 7:30 ~ PM 8:30",
+        "토요일: AM 7:30 ~ PM 8:30",
+        "일요일: AM 7:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "캐주얼하게 이것저것 맛볼 수있는곳 직원분들더 친절하고 맛있었어요 . 토마토 마카로니는.다른 식당에서도 먹어봤는데 이식당이 더 맛있었어요\n튀긴 완탕도 맛있었는데 땅콩버터 프렌치토스트는 취향이 좀 갈릴듯요",
+          "author": "Sandeul",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부모님 모시고 현지 스타일 아침 먹고 싶어서 방문했는데 진짜 다 현지분들만 계셨던거 같고 메뉴판 가져다 주시긴 했는데 그냥 리뷰에서 본 사진들 보여주면서 주문했어요.\n소고기 감자볶음이랑 마카로니 토마토스프랑 쭈빠빠오 다 맛있었어요. 추천 합니다!",
+          "author": "Sungeun Jung",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "현지인맛집같아요 우리나라로치면 김밥천국?ㅋㅋ 유명하다는 소고기감자볶음밥?이랑 소꼬리토마토탕같은거 먹었는데 둘다나쁘지 않았고 소고기감자볶음밥은 너무맛있었네욬ㅋㅋ 이런식의 맛있는 맛는 처음ㅋ\n아 주문은 선불! 메뉴판 보는건 언어때문에 힘들어서 사진보여주며 주문했어요 ㅋㅋ",
+          "author": "한민정 (Hmj)",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chan Kwong Kei BBQ Shop",
+      "cat": "바베큐",
+      "lat": 22.1921096,
+      "lng": 113.5415486,
+      "buzz": 67,
+      "area": "Edificio Milionario",
+      "price": "MOP$",
+      "rating": "3.9",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11601643894091928659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2831 4116",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: AM 9:00 ~ AM 12:00",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "클로즈업홍콩마카오 책에서 추천하여 혼자 이른 저녁을 먹으러 방문했습니다. 주변 다른 식당은 한가한데 이 식당은 거의 빈자리가 없을 정도로 현지인에게 인기 있는 식당 입니다. 메뉴의 가장 위에 있는 후추 오리 고기 및 밥, 그리고 스프를 주문했습니다. 고기 는 작은 뼈가...",
+          "author": "Soojong Pak",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛집임. 저녁먹고 다음 날 아침가서 또 먹음. 거위 내장 덮밥과 거위다리덮밥. 관광객, 로컬 모두 많음. 시간대 상관 없이 다양한 연령층, 끊임없는 손님들 그리고 혼밥러는 합석 확률 90% ㅋ. 이 분위기도 참 좋음. 야채볶음 같이 시켜 먹는 것을 추천.\n추가로 오리,...",
+          "author": "bar groovie78",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "성바울성당-몬테요새 갔다가 내려오는 길에 들린 가게. 현지 느낌이 물씬 남. 식사시간엔 사람이 엄청 붐벼 합석. 오리고기와 돼지고기 덮밥을 시켰는데 그냥 먹을만 한 정도입니다. 왠만한 음식은 안가리고 다 도전해서 잘먹는 편인데,, 오리보다 돼지가 좀 더 깔끔했네요. (...",
+          "author": "JINMYUNG PARK",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "一哥美食 - 水蟹粥",
+      "cat": "중식",
+      "lat": 22.209387,
+      "lng": 113.54962599999999,
+      "buzz": 66,
+      "area": "마카오R. Sete do Bairro da Areia Preta",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "388",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 388건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5490942039333449031&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2841 3336",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 3:00",
+        "화요일: PM 6:00 ~ AM 3:00",
+        "수요일: PM 6:00 ~ AM 3:00",
+        "목요일: PM 6:00 ~ AM 3:00",
+        "금요일: PM 6:00 ~ AM 3:00",
+        "토요일: PM 6:00 ~ AM 3:00",
+        "일요일: PM 6:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔을 이쪽 근처로 잡아서 저녁식사겸 걸어가니 5분컷. 너무맛있는 로컬집.\n관광객들도 많이오네요.  QR로 주문도 가능하고 한국어조금 가능한 키큰남자분이 친절하게 도와주셔서 고마웠어요.\n사탕수수주스도 다들 마시길래 시켜봤고\n테이블마다 게죽을 시키길래 못먹어본게 아쉽고....",
+          "author": "블랙콤",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "혼자간 식사라 아쉬웠어요 메뉴를 더 많이 못먹어서\n관광하다 늦은밤 방문했지만 시킨 메뉴 다 너무 맛있고 아주머니께서 메뉴판부터 휴지 젖가락 꼼꼼히 잘 챙겨주시고 너무 직원분들 친절했어요\n\n내년 새해 또 갈겁니다 꼭 💚❤️😍단골가게!!!",
+          "author": "Love White",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식도 너무 맛있어요\n가격도 싸고\n직원분이 왕친절!!👍\n특히 키크고 젊은 남성분 ! 택시도 불러주시고 한국말고 조금해서 좋았어요",
+          "author": "박동화",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "로드스토우즈 베이커리 런더너",
+      "cat": "카페",
+      "lat": 22.144449899999998,
+      "lng": 113.5650581,
+      "buzz": 66,
+      "area": "Shop 2113",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "264",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 264건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lordstow.com/macau-outlet/%E5%AE%89%E5%BE%B7%E9%AD%AF%E9%A4%85%E5%BA%97%E5%8F%8A%E5%92%96%E5%95%A1%E5%BA%97%E5%80%AB%E6%95%A6%E4%BA%BA/?lang=zh-hant",
+      "googleMapsUri": "https://maps.google.com/?cid=2239110888829811922&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 4685",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "마카오에 왔다면 굳이 시간 내서라도 한번쯤 들러보기를 추천합니다.\n웬만하면 줄서는 것들을 싫어하지만 은근히 줄도 빨리 줄어드니 먹어보시기 바랍니다.\n\n정말 맛있는 에그타르트 입니다.\n그리 극찬을하는 맛은 아니지만 금방 나와서 따끈따끈한 에그타르트가 이렇게 맛있는줄 몰랐...",
+          "author": "지역가이드",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "찾기 너무 힘들었어요\n온 호텔을 다 뒤지고 다녔음\n홍콩&마카오에서 먹어본 에그타르트 다 통틀어서 제일 맛있어요\n매장에서 식사하는 줄이랑 에그타르트 구매하는 줄 따로 있으니 잘 보고 서야합니다",
+          "author": "dlkfjdlkf dkf",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "현재 마카오 홍콩 여행하면서 보이는 에그타르트 뮤두 맛보는 중인데 여기가 진심 제일맛있네요 따뜻하고 씹을때 파삭한 느낌 그리고 버터의 풍미가 잘 느껴집니다. 더사먹을껄 아쉬워요",
+          "author": "Julia Mo",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bamu Bakery",
+      "cat": "베이커리",
+      "lat": 22.197524899999998,
+      "lng": 113.53893649999999,
+      "buzz": 66,
+      "area": "마카오果欄街25號德富大廈地下B舖",
+      "price": "MOP$",
+      "rating": "4.5",
+      "reviews": "293",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 293건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15238563801822846489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2835 0735",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "(2025.12월 방문)\n여기 에그 타르트도 유명하다고 해서 먹어봄. 크기가 좀 더 큰 묵직한 에그 타르트. 마카오 에그 타르트는 어디든 다 실패가 없는 듯. 하지만 나의 원 픽은 로드 스토우즈 본점! 😁",
+          "author": "Lena _K",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정확히 10시에 오픈합니다\n10시에 오픈하지만 매장 내부는 정돈되지 않은 상태로 입장하기가 굉장히 어렵고 장소 또한 협소합니다\n\n10시에 구매하자마자 먹었을 땐 정말 뜨거웠습니다. 뜨거워서 맛을 제대로 느끼지 못했는데 몇 시간 뒤 한 김 식은 에그타르트를 먹었을 때 진...",
+          "author": "EB CHO",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "세인트폴 성당유적 뒷편 좁은 골목 안쪽에 자리한 작은 베이커리 가게. 이곳의 에그타르트가 맛있다는 정보를 입수하고 찾아갔다. 맛과 모양이 홍콩 베이크하우스의 에그타르트와 비슷한데, 좀 더 통통하고 단단하다. 크림색도 살짝 연하네. 전체적으로 맛은 쏘쏘….",
+          "author": "찰기남 Chalginam",
+          "time": "10달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "신무이굴국수",
+      "cat": "레스토랑",
+      "lat": 22.157421400000004,
+      "lng": 113.5566613,
+      "buzz": 66,
+      "area": "마카오哥英布拉街105號175 R",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "903",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 903건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6456269221797933341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 3946",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:30",
+        "화요일: AM 7:00 ~ PM 6:30",
+        "수요일: AM 7:00 ~ PM 6:30",
+        "목요일: AM 7:00 ~ PM 6:30",
+        "금요일: AM 7:00 ~ PM 6:30",
+        "토요일: AM 7:00 ~ PM 6:30",
+        "일요일: AM 7:00 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우선 직원분이 친절.\n끝날쯤 갔는데도 현지인분들이 많았고 그럼에도 친절하게 한국인이 좋아하는 추천 조합을 설명해줘서 좋았음.\n굴이 작아서 실망할뻔 했는데 되게 맛있어서 깜짝 놀람\n굴을 좋아하지 않는데 왜 맛있지?? 이러면서 다 먹음\n굴만 잔뜩 추가해서 먹고싶을정도.\n현...",
+          "author": "JANG2",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 한국인에게 유명하다고 해서 가봤습니다. 2번 가봤는데 굴이 정말 신선하고 양이 많았어요.\n비쥬얼도 훌륭했습니다~ 제가 굴은 그리 즐겨먹는편이아니라 그런지 기대한맛은 아니었어요! 제기준에서 한번쯤 먹어볼만한느낌입니다. 돈까스는 정말 맛있었는데 일반 돈까스 느낌이아니...",
+          "author": "탱블리",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "유명하다고 해서 들린 굴국수집\n가격적으론 좋았고 굴양도 많았음.\n2인 1메뉴 가능 대신 눈치껏 음료 2개 시킴\n한국인 방문이 많은지 김치내어주시는데 담겨있는 통도 그렇고 양념이 너무강해서 안먹어도 될듯.\n테이블에 있는 소스랑 고추피클넣어서 굴국수 먹으면 맛남.",
+          "author": "100",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Sun Hung Fat",
+      "cat": "중식",
+      "lat": 22.2006561,
+      "lng": 113.54668629999999,
+      "buzz": 65,
+      "area": "마카오賈伯樂提督街55號富明樓A號",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "573",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 573건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4171798543372427195&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2853 0452",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 6:00",
+        "화요일: AM 6:00 ~ PM 6:00",
+        "수요일: AM 6:00 ~ PM 6:00",
+        "목요일: AM 6:00 ~ PM 6:00",
+        "금요일: AM 6:00 ~ PM 6:00",
+        "토요일: AM 6:30 ~ PM 6:00",
+        "일요일: AM 6:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정체불명의 고기지만 먹을만함. 커피는 맛없음",
+          "author": "Max Eric",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "파인애플번 존맛",
+          "author": "Seunghyun JI",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "🔻 마카오 알미란테 세르지오 거리의 주택가에 위치한 선훙팟(Sun Hung Fat)은 매력적인 현지풍 카페 겸 레스토랑입니다. 친구의 추천으로 처음 방문했는데, 현지인들이 아침이나 간단한 점심을 먹으러 자주 찾는 인기 장소라고 하더군요. 가게는 크지 않고 인테리어도 ...",
+          "author": "SHIH-YAN HONG",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "쏸라펀",
+      "cat": "중식",
+      "lat": 22.1921507,
+      "lng": 113.5480578,
+      "buzz": 64,
+      "area": "마카오 地下k鋪 853 澳門新口岸北京街183F",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "452",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 452건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/pages/category/Deli/%E6%BE%B3%E9%96%80%E9%85%B8%E8%BE%A3%E7%B2%89-357483407772998/",
+      "googleMapsUri": "https://maps.google.com/?cid=3738248400915151667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2870 0077",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 5:00",
+        "수요일: AM 8:00 ~ AM 5:00",
+        "목요일: AM 8:00 ~ AM 5:00",
+        "금요일: AM 8:00 ~ AM 5:00",
+        "토요일: AM 8:00 ~ AM 5:00",
+        "일요일: AM 8:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "느끼한 음식들에 질렸다면 꼭 가야할 맛!!\n홍콩 마카오 여행 통틀어서 제일 맛있었음👍👍👍\n마라탕인데 우리가 먹는 마라탕은 땅콩 베이스 라면 여기는 식초를 넣어서 산미가 강함\n느끼한 딤섬, 탕면들을 쏵 내려주는 맛임\n\n주문방법은 오른쪽 편에서 서서 주문표에 메뉴 미...",
+          "author": "한국인MZ입맛",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄 없을때 바로 들어갔다가 다먹고 다오니까 줄 완전 길어짐.\n진짜 밤늦게 문연곳도 없는데 배고팠는데 최고의 한끼였음.\n둘이서가면 그냥 a세트에 흑면, 맵기 3단계 하면됩니다. 계란볶음밥은 필수.\n파가 완전 신선",
+          "author": "박현곤",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "그냥 한국인이면 맛있어 할 만한 맛입니다. 맛있다는 말을 연발하면서 먹었네요. 면은 흰색 면은 우리가 먹는 면이고, 검정색 면은 당면 같은 면이 있어요. 볶음밥 같이 먹으면 죽여줍니다. 현금 결제만 되고요. 물과 물티슈 준비해 가면 좋은 거 같아요.",
+          "author": "유튜브전용",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "세이 키 카페",
+      "cat": "중식",
+      "lat": 22.1951043,
+      "lng": 113.54054660000001,
+      "buzz": 64,
+      "area": "15 Patio da Palha",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "442",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 442건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=750086944579129536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6377 9664",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "골목안쪽에 있어 맞나 싶었는데 있네요 ^^ 특별힌 밀크티와 버거 맛있습니다 저는 기다리지 않고 바로 먹었어요 ^^ 꼭 먹어봐야 맛을 알수 있어요 단 먹을만한 자리는 협소하고 몇사람 못안자요",
+          "author": "Liam oh",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "구석진데 있어거 찾기는 좀 힘들었지만 존맛탱!!!\n간식거리 찾으신다면 강추입니다\n빵에 고기들어간 정도인줄 알았는데 진짜 맛있게 먹었어요\n고기에 양념해서 튀긴 것 같은데 야들야들하고 짭조름해서 너무 맛있었고 계란 오믈렛도 완전 부드러웠어요\n레몬티도 홍콩 마카오에서 먹은것...",
+          "author": "린린",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "세나도 광장 근처에서 가볍게 한 잔 하며 쉬어가고 싶다면 세이 키 카페(Sei Kee Café)를 추천한다. 겉보기엔 작은 테이크아웃 가게처럼 소박하지만, 마카오 로컬들 사이에선 이미 잘 알려진 전통 홍콩식 카페로, 특히 밀크티와 원앙차가 대표 메뉴다.\n\n우리는 가족 ...",
+          "author": "産閑",
+          "time": "3달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurante Litoral",
+      "cat": "레스토랑",
+      "lat": 22.1879924,
+      "lng": 113.5318571,
+      "buzz": 63,
+      "area": "마카오R. do Alm. Sergio",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "429",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 429건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://restaurantelitoralmacau.com/?&uid=30403",
+      "googleMapsUri": "https://maps.google.com/?cid=16170635915065015393&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2896 7878",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~2:45, PM 5:30~9:30",
+        "화요일: PM 12:00~2:45, PM 5:30~9:30",
+        "수요일: PM 12:00~2:45, PM 5:30~9:30",
+        "목요일: PM 12:00~3:00, PM 6:00~10:30",
+        "금요일: PM 12:00~3:00, PM 6:00~10:30",
+        "토요일: PM 12:00~2:45, PM 5:30~9:30",
+        "일요일: PM 12:00~2:45, PM 5:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "오징어 비니거 샐러드, 씨푸드 라이스  둘이 같이 먹는데 맛있네요.\n씨푸드 라이스는 약간 짜지만 양도 엄청 많고 해산물도 많이 들어있고 포르투갈에서 먹었던 맛이 생각납니다.\n오징어 비니거 샐러드는 약간 고수맛이 납니다\n레스토랑이 조용하고 친절합니다",
+          "author": "김연",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있어요!\n해산물밥?은 2인분이에요! 양이 많아요",
+          "author": "홍다_",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "해산물 요리들을 반드시 드셔보십시오. 정말 맛있습니다. 올리브유를 잔뜩 끼얹은 대구 구이, 산더미같은 바지락 찜은 정말 맛있습니다. 오리밥, 아프리카 치킨 등 육지 요리도 맛있습니다. 아마도 마카오에서 가장 훌륭한 포르투갈식 레스토랑 중 하나일 것입니다.\n예약을 하는 ...",
+          "author": "Doyk Hwang",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Porto Restaurante",
+      "cat": "레스토랑",
+      "lat": 22.1534177,
+      "lng": 113.5555722,
+      "buzz": 63,
+      "area": "18號",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "774",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 774건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8937476389849610635&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 3318",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:30",
+        "화요일: PM 12:00~10:30",
+        "수요일: PM 12:00~10:30",
+        "목요일: PM 12:00~10:30",
+        "금요일: PM 12:00~10:30",
+        "토요일: PM 12:00~10:30",
+        "일요일: PM 12:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "원래 다른데 가려고 했는데 브타 있어서 방문한 곳 근데 음식들 다 맛있었어서 재방문 할듯 합니다\n\n해산물 빠에야? 같은거 일단 평범해보이지만 맛있어요 아는맛인데 잘해서 맛있는 느낌이고 조개류 해감도 잘되어있고 깔끔합니다\n\n어린돼지 구이덮밥 이거 진짜 맛있어요 껍질 완전...",
+          "author": "방소용",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치한 타이파 빌리지가 깔끔한 편은 아니고 가게도 좌석이 좁은편이고 매우 깨끗하지는 않습니다만 포르투칼 음식을 즐기기에는 모자라지는 않습니다. 다만 대기가 항상 많고 좁아서 정신없으며 음식을 빨리 먹어야 할 것 같은 분위기가 형성되어 있습니다. 추천메뉴들은 모두 맛이 ...",
+          "author": "문현기",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "크림조개찜이 굿입니다. 한국인 입맛에도 잘 맛는 퓨전 포루투요리. 하우스 와인이 아쉬움",
+          "author": "함형호",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Grand Buffet",
+      "cat": "레스토랑",
+      "lat": 22.144648,
+      "lng": 113.5738789,
+      "buzz": 62,
+      "area": "마카오 Grand Lisboa Palace Shop 308",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "428",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 428건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.grandlisboapalace.com/en/restaurants-n-bars/the-grand-buffet",
+      "googleMapsUri": "https://maps.google.com/?cid=10522735977944271610&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 8881 1800",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00~10:30, PM 12:00~3:00, PM 6:00~10:00",
+        "화요일: AM 7:00~10:30, PM 12:00~3:00, PM 6:00~10:00",
+        "수요일: AM 7:00~10:30, PM 12:00~3:00, PM 6:00~10:00",
+        "목요일: AM 7:00~10:30, PM 12:00~3:00, PM 6:00~10:00",
+        "금요일: AM 7:00~10:30, PM 12:00~3:00, PM 6:00~10:00",
+        "토요일: AM 7:00~10:30, PM 12:00~3:00, PM 5:30~10:00",
+        "일요일: AM 7:00~10:30, PM 12:00~3:00, PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "랍스타를 무제한으로 먹을 수 있는 프리미엄 뷔페.\n랍스타 뿐만 아니라 다른 음식들도 한국인이 먹기에 거부감이 없으며 매우 맛있다.",
+          "author": "JH B",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "아침조식\n매일 서로 다른메뉴로 다양하게 나오는 편입니다.\n4박5일 잘 지내고 갑니다.",
+          "author": "Ho young lee",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "아내 친구가 마카오 최고의 뷔페식 아침 식사라고 극찬해서 마카오 반도에서 그랜드 리스보아 팰리스의 뷔페 힐까지 일부러 찾아갔습니다. 솔직히 1인당 200홍콩달러는 그랜드 리스보아 팰리스의 고급스러움을 고려하면 그리 비싼 가격은 아니지만, 그만한 가치가 있는지는 개인적인...",
+          "author": "CF Wu",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lok Kei Noodle",
+      "cat": "레스토랑",
+      "lat": 22.2010479,
+      "lng": 113.53721619999999,
+      "buzz": 61,
+      "area": "1-D",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "636",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 636건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6223924002122010048&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2855 9627",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:30~11:00",
+        "화요일: PM 12:30~11:00",
+        "수요일: PM 12:30~11:00",
+        "목요일: PM 12:30~11:00",
+        "금요일: PM 12:30~11:00",
+        "토요일: PM 12:30~11:00",
+        "일요일: PM 12:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "매케니즈 음식을 제외하면 마카오 음식과 홍콩 음식의 경계가 생각보다 명확하지 않은듯하다. 그래도 저녁식사는 홍콩에서 안 먹어본 음식 위주로 알아보았고 괜찮은 곳을 찾았다.\n\n마카오에는 단 일곱 곳밖에 없는 미쉐린 가이드 빕 구르망에 선정된 식당인데 국수와 콘지를 전문으...",
+          "author": "Chanwook Lee",
+          "time": "10달 전"
+        },
+        {
+          "rating": 3,
+          "text": "현지분들이 많이 가시는거 같아요~~ 맛있어요~~~",
+          "author": "꽃달고랄라라",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "중국어 하나도 못하고 어버버 하고있는데 최선을 다해서 도와주시고 메뉴 추천도 해주셨는데 맛있어요 ^^ 아직 근데 메뉴이름은 몰르겠어요\n현지분들 식사하시는분들 계속 있더라구요 한번 가보셔도 좋으실거같아요",
+          "author": "김지영",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP"
+    },
+    {
+      "name": "Fei Chaiman",
+      "cat": "레스토랑",
+      "lat": 22.1602718,
+      "lng": 113.55723449999999,
+      "buzz": 60,
+      "area": "마카오Av. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.2",
+      "reviews": "335",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 335건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11164317267111772973&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 4079",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 3:00",
+        "화요일: PM 5:00 ~ AM 3:00",
+        "수요일: PM 5:00 ~ AM 3:00",
+        "목요일: PM 5:00 ~ AM 3:00",
+        "금요일: PM 5:00 ~ AM 3:00",
+        "토요일: PM 5:00 ~ AM 3:00",
+        "일요일: PM 5:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "완전 맛있어요!!! 로컬치고 가격은 좀 있습니다.\n옥수수볶은거.새우볶은거.공심채볶음.버섯우동볶음 사켰는데 다 맛있어요!!!!\n생긴거랑 다르게 짜지 않았어요.\n공기밥 하나 추가해서 먹으면 더 맛있어요\n\n맥주 한병까지 해서 한국돈으로 69,500원 정도 나왔어요. 알리페이...",
+          "author": "HJ K",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "물게죽후추뿌려먹어요.맛나요.모든음식만족 매운소스(small/ big) 구매할수있어요.8명가족여행와서 단체식사했어요.어른들부터초등생까지가족들이 다들만족했어요.(저같은맵찔이 매운소스 조심)\n이틀연속방문 저녁식사했어요 가게왼쪽으로도 확장하신듯.그람에있는사장님 멋짐 뿜뿜하심....",
+          "author": "H Sooon",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카오여행 다니면서 제일 맛있으면서 중국현지인맛집🫰 음식 맛 / 가격 / 분위기 등\n너무 만족스러워서 2번이나 방문했어요!!!\n\n-옥수수 소금 후추\n-청경채 마늘 볶음\n-생선튀김요리\n\n이 3가지는 꼭 필수로 시키세요;\n\n식사도 완전 가능하고 맥주랑도 너무 잘 어울려요...",
+          "author": "김소영 (soyaple)",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sei Kee Cafe",
+      "cat": "카페",
+      "lat": 22.153479300000004,
+      "lng": 113.5574546,
+      "buzz": 60,
+      "area": "37號 R. de Horta e Sousa",
+      "price": "MOP$",
+      "rating": "4.3",
+      "reviews": "201",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 201건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6557132111252939434&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2882 8815",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유뷰브 꾸준님이 방문하신곳이여서 저도 들렸는데 너무 제입맛 밀크티 입니다 ㅎㅎ 홍콩밀크티랑 다르게 달지 않아요 !! 그래서 너무 좋았구 찐합니다 !",
+          "author": "서영호 (rollme)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있고 친절합니다\n결제는 선불\n주빠빠오는 없지만\n치킨+오믈렛빵 완맛",
+          "author": "Hyonyong Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "매장에서 먹을 수 있는 유일한 메뉴는 치킨 커틀릿 번인데, 정말 맛있어요! 부드러운 계란과 크고 풍미 가득한 닭고기가 완벽하게 양념되어 있고 짜지도 않아서 한 입 한 입이 만족스러웠어요!\n\n직원 추천으로 땅콩 토스트를 시켰는데, 땅콩이 듬뿍 들어있었어요! 꼭 시켜보세요...",
+          "author": "Bonnie Chung",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "고트 베이커스",
+      "cat": "베이커리",
+      "lat": 22.151454899999997,
+      "lng": 113.5555357,
+      "buzz": 59,
+      "area": "Edificio Kam Sau Court",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "179",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 179건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15277043075137025105&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6345 2064",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 7:00",
+        "화요일: AM 11:00 ~ PM 7:00",
+        "수요일: AM 11:00 ~ PM 7:00",
+        "목요일: AM 11:00 ~ PM 7:00",
+        "금요일: AM 11:00 ~ PM 7:00",
+        "토요일: AM 11:00 ~ PM 7:00",
+        "일요일: AM 11:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "포장해서 타르트 먹넜는데,\n에그타르트진짜 존맛이고 하루 뒀다먹어도 파이지 파삭파삭 거리고 맛있어요\n피스타치오 타르트는 두바이 디저트 뺨 500대 후려칠맛이니 꼭 드세요!!!\n치즈타르트도 단짠 밸런스도 잘맞고, 부드러워서 큰대도 불구하고 순삭했습니다 ㅋㅋ",
+          "author": "재은김",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "황치즈타르트, 로즈타르트, 기본 에그타르트, 롱블랙 아이스 주문했습니다.\n길을 걷다가 우연히 들어왔는데, 와보길 잘했어요. 특히 로즈타르트 추천요. 여기 아니면 못 먹는,, 향기로운 필링이 가득합니다.. 에그타르트도 맛나요.",
+          "author": "Ally",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "할명수에 나와 방문해본 집입니다.\n\n에그타르트는 다른 집과는 다르게 빵에 결이 있습니다. 에그타르트에서 비린맛이 느껴져서 힘들고 다른 집보다 빵맛을 조금 더 느끼고 싶다면 이집을 추천드립니다.\n커피는 산미가 있으나 심심합니다.\n맛 4점\n\n서비스는 음 일단 앉아서 먹을곳...",
+          "author": "강진규",
+          "time": "2달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "澤賢記 (官也街店)",
+      "cat": "테이크아웃",
+      "lat": 22.153558,
+      "lng": 113.5571655,
+      "buzz": 59,
+      "area": "13-15號 R. do Retiro",
+      "price": "MOP$",
+      "rating": "4.3",
+      "reviews": "192",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 192건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100071393614119",
+      "googleMapsUri": "https://maps.google.com/?cid=17436837057167218939&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6300 8583",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 9:00",
+        "화요일: AM 10:30 ~ PM 9:00",
+        "수요일: AM 10:30 ~ PM 9:00",
+        "목요일: AM 10:30 ~ PM 9:00",
+        "금요일: AM 10:30 ~ PM 9:00",
+        "토요일: AM 10:30 ~ PM 9:00",
+        "일요일: AM 10:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일요일 오후에 갔고 주문하고 그렇게 오래 기다리진 않았어요 15-20분?\n\n이름 그대로 에그볼이구요 맛도 에그볼입니다😎\n\n신기한데 맛은 무난해요 소금 안 뿌린 계란후라이맛\n\n식감은 바삭 + 부드러움이라 제 취향엔 맞았네요\n\n사장님이 영어를 잘 못 하시는데 주변에 현지...",
+          "author": "Isak Gwon",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "로드 베이커리 줄설때 이 가게 바로 앞에서 줄을 서서 우연히 보게 됐고 타르트와플이였고 냄새가 너무 좋아서 주문하고 로드 줄을 기다렸는데 주문표에 적어주신 시간보다 로드가 빨리 끝남\n주문 들어오는데로 바로 구워주시는거라 시간이 좀 걸려요 맛은 굳👍 적당히 단맛에 바삭...",
+          "author": "양갱",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "포르투갈식 에그 타르트 시그니처 맛\n\n속은 계란 맛이 아주 진하고 풍부해서, 제가 먹어본 다른 에그 타르트보다 훨씬 더 진해요.\n\n약간 되직한 편이라 혀로 살짝 눌러 녹여야 해요.\n\n너무 달지 않고, 속이 넉넉하게 들어있어요!\n\n겉은 한 입 베어 물면 невероятн...",
+          "author": "曾郁雯",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "楊枝金撈甜品 (氹仔泉澧店) Golden Mix Dessert",
+      "cat": "레스토랑",
+      "lat": 22.161480599999997,
+      "lng": 113.55611209999999,
+      "buzz": 58,
+      "area": "606 Av. Dr. Sun Yat Sen",
+      "price": "MOP$",
+      "rating": "4.4",
+      "reviews": "155",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 155건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://goldenmixdesserts.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5130863374799102386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2856 3080",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 2:00",
+        "화요일: AM 11:00 ~ AM 2:00",
+        "수요일: AM 11:00 ~ AM 2:00",
+        "목요일: AM 11:00 ~ AM 2:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이거 백쌤이 드셨던 흑임자죽이랑 같은거 같아요 ㅋㅋㅋ 도대체 흑임자죽이 뭔맛일까 진짜 궁금했는데, 저거 따뜻한 죽 아니고 차갑게 나오고 저는 망고 아이스크림을 추가했어요. 위에 흑설탕이랑 견과류랑 같이 해서 먹으니까 맛있더라고요 (근데 취향탈수도.. 같이 간 친구는 안...",
+          "author": "Stella Park",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "현지식인데 한국사람 입맛에 딱 맞아요,,,\n양이 좀 아쉬운데 저렴하니 많이 시켜드세요 ^^",
+          "author": "Youngmi Lee",
+          "time": "7년 전"
+        },
+        {
+          "rating": 2,
+          "text": "대표 메뉴인 망고 자몽 사고는 그냥 그랬습니다. 사고 펄은 정말 상큼해서 좋았지만, 자몽 조각은 의외로 쓴맛이 강했고 양도 적었습니다. 망고 아이스크림은 심지어 두리안 맛이 났습니다. 128달러짜리 새우 리조또는 게살이 듬뿍 들어 있었는데, 그냥 흰쌀밥만 나왔습니다. ...",
+          "author": "TaiMan Yeung",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "타이레이로이케이",
+      "cat": "레스토랑",
+      "lat": 22.1524711,
+      "lng": 113.5558535,
+      "buzz": 57,
+      "area": "마카오告利雅施利華街號",
+      "price": "MOP$",
+      "rating": "3.7",
+      "reviews": "615",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 615건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=616021184585050184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 6:30",
+        "화요일: AM 9:00 ~ PM 6:30",
+        "수요일: AM 9:00 ~ PM 6:30",
+        "목요일: AM 9:00 ~ PM 6:30",
+        "금요일: AM 9:00 ~ PM 6:30",
+        "토요일: AM 9:00 ~ PM 6:30",
+        "일요일: AM 9:00 ~ PM 6:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "현지스타일 음식.. 생각한 맛과는 조금 달랐어요 특별하다고 느끼기엔 조금 부족했습니다",
+          "author": "eunmi ko (달달한 호똥이네)",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "테이크아웃해서 밖에 벤치에서 먹는다면 추천. 다른데는 안먹어봐서 모르겟지만 안쪽 골목에 폭찹번은 더 싸던데..",
+          "author": "sehee Son",
+          "time": "9년 전"
+        },
+        {
+          "rating": 4,
+          "text": "홍콩 친구가 유명하다 해서 들어왔는데 그냥 그래요 ㅋㅋㅋㅋ 즁귝인 많응요",
+          "author": "봄보로미bomboromi",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "소다빙실",
+      "cat": "중식",
+      "lat": 22.1522847,
+      "lng": 113.5553312,
+      "buzz": 57,
+      "area": "18號 R. Gov. Tamagnini Barbosa",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "357",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 357건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/SodaBingsat",
+      "googleMapsUri": "https://maps.google.com/?cid=12655771028732352802&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2888 9963",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 9:00",
+        "화요일: AM 8:30 ~ PM 9:00",
+        "수요일: AM 8:30 ~ PM 9:00",
+        "목요일: AM 8:30 ~ PM 9:00",
+        "금요일: AM 8:30 ~ PM 9:00",
+        "토요일: AM 8:30 ~ PM 10:00",
+        "일요일: AM 8:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "날씨 좋은 날 야외에서 먹었더니 너무너무 좋았어요. 오픈하고 얼마 안있다 가서 그런지 사람도 대기도 안했구요 !\n빵은 파인애플번으로했더니 단걸 안좋아하는 사람은 물려하더라구요! 그래도 맛있어요 ㅎㅎ\n땅콩토스트는 생각보다 안달아서 모두가 맛있게 먹었어요 ㅎㅎ 휴지는 구매...",
+          "author": "heeyeon L",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "길거리 좌석과 실내좌석으로 되어있고 반얀트리 나무가 있는 포루투칼 바닥에 그닐진 자리 좋아요 약간의 소음이있지만요 ^^ 추천 메뉴는 “땅콩 프런치 토스트“ ”밀크티“ 입니다",
+          "author": "Liam oh",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "타이파 빌리지에 에그타르트 파는 골목은 사람 너무 많아서.. 좀 한적한 곳에 있는 식당에 왔어요. 생각보다 크고 자리는 테라스 단체석과 야외석까지 있어요. 알리페이, 카카오페이로 계산됩니다.  메뉴판 맨 윗줄 오른쪽에 있는 고기덮밥, 소보로 햄버거? 시켰는데 맛있었어요...",
+          "author": "블리여행",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "馬慶康南天咖啡室",
+      "cat": "중식",
+      "lat": 22.2018248,
+      "lng": 113.54590259999999,
+      "buzz": 56,
+      "area": "마카오俾利喇街65號威達大廈A",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "313",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 313건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/mo28590161/",
+      "googleMapsUri": "https://maps.google.com/?cid=3279406780291193463&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2859 0161",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:00",
+        "화요일: AM 7:00 ~ PM 6:00",
+        "수요일: AM 7:00 ~ PM 6:00",
+        "목요일: AM 7:00 ~ PM 6:00",
+        "금요일: AM 7:00 ~ PM 6:00",
+        "토요일: AM 7:00 ~ PM 6:00",
+        "일요일: AM 7:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "마카오 현지 및 중국인에게 많이 알려진 로컬 음식점 입니다.\n간단한 아침 메뉴들이 유명합니다.\n\n초콜렛 크럼블이 올려진 연유 토스트/볶음라면/계란 스팸 계란밥이 주요 메뉴이고 벽에 인기메뉴 사진이 있어 주문하기 수월합니다.\n\n생각보다 각 메뉴의 양이 많지 않아 여러가지...",
+          "author": "Jeff Kim",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "중국인에게 유명한 식당 2시에 왔는데도 웨이팅있음\n거리는 좀 멀지만 가격이 괜찮은 차찬팅임\n게다가 분위기도 좋아서 추천!!!",
+          "author": "재원",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카오에 도착해서 먹은 첫끼. 아주 맛있고 친절하다. 분위기도 굉장히 좋음.",
+          "author": "김준성",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "澤賢記 (天神巷店)",
+      "cat": "베이커리",
+      "lat": 22.1939319,
+      "lng": 113.5425506,
+      "buzz": 52,
+      "area": "Edificio Hap Yiek",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "190",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 190건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3762389537598979504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 8:30",
+        "화요일: AM 11:30 ~ PM 8:30",
+        "수요일: 휴무일",
+        "목요일: AM 11:30 ~ PM 8:30",
+        "금요일: AM 11:30 ~ PM 8:30",
+        "토요일: AM 11:30 ~ PM 8:30",
+        "일요일: AM 11:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있어요.\n사람없을때 먹어야해요.\n주문하고 8분 걸려요. 꼭 드세요",
+          "author": "이명섭",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "이걸 이만큼 기다려서 먹는다고? 이걸? 그리고 유독 느린건 우리가 중국어를 못해서는 아니겠지^^..",
+          "author": "jeongmi bae",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "우리나라 길거리 땅콩과자 맛. 차라리 에그타르트  더 먹고말지",
+          "author": "남자답게",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "文記咖啡美食",
+      "cat": "중식",
+      "lat": 22.195767399999998,
+      "lng": 113.5387231,
+      "buzz": 52,
+      "area": "號地下",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "242",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 242건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2657116695839320358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2892 3099",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 6:00",
+        "화요일: AM 8:00 ~ PM 6:00",
+        "수요일: AM 8:00 ~ PM 6:00",
+        "목요일: AM 8:00 ~ PM 7:00",
+        "금요일: AM 8:00 ~ PM 6:00",
+        "토요일: AM 8:00 ~ PM 6:00",
+        "일요일: AM 8:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "마카오에서 비를 피해 걷다가 간 곳. 영어 메뉴 없고 영어 소통도 불가합니다.\n옆에 계신 친절한 여성 손님이 도와주셔서 주문 완료했습니다. 43 홍콩달러\n\n주위를 둘러보니 빵이랑 안에 있는 재료를 다양하게 조합할 수 있나 봅니다.\n\n맛있습니다. 줄 서지 않고 점심을 잘...",
+          "author": "Yoon Ki Chang",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "이 레스토랑은 지점이 여러 개 있는데, 저는 성 바울 유적지 근처 지점에 갔습니다. 저녁 6시쯤 도착해서 땅콩버터 돼지갈비 번, 토마토 계란 볶음 마카로니, 그리고 귤껍질을 넣은 레몬티를 주문했어요.\n\n우리가 도착했을 때는 마감 시간이 다 되어서 파인애플 번은 품절이었...",
+          "author": "Anthony Mak",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "인스타그램: foodieparker\n\n평균 가격: $200\n\n평점: 8.1/10\n\n\"추천 메뉴\"\n\n🔸땅콩 돼지갈비 파인애플 번: 파인애플 번은 바삭한 겉면과 은은한 단맛이 어우러져 맛있었습니다. 돼지갈비는 얇았지만 매우 부드럽고 전혀 마르지 않았습니다. 다만 기름기가...",
+          "author": "Hsu Shao-Yuan",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "金利食店 （氹仔店）",
+      "cat": "레스토랑",
+      "lat": 22.159462599999998,
+      "lng": 113.55703059999999,
+      "buzz": 51,
+      "area": "氹仔 基 馬 拉 斯 大 馬路 463 號 帝 庭 軒 地下",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "183",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 183건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6446600680007533005&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2884 1029",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 5:00",
+        "화요일: AM 7:00 ~ PM 5:00",
+        "수요일: AM 7:00 ~ PM 5:00",
+        "목요일: AM 7:00 ~ PM 5:00",
+        "금요일: AM 7:00 ~ PM 5:00",
+        "토요일: AM 7:00 ~ PM 5:00",
+        "일요일: AM 7:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기: 전형적인 홍콩 영화에 나올 법한 음식점(좋다는 뜻)\n\n서비스: 주인 아주머니가 영어를 잘 못하시는 듯 함. 광동어를 구사하는 지역이라 그런지 표준 중국어를 말해도 표준어처럼 안 들림. 중국어 능력 필수.\n\n음식: 매우x100 맛있음!!! 마카오에 간다면 꼭 가...",
+          "author": "신준혁",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "한국사람입니다. 고수나 특유의 중국향은 없습니다. 카레 비슷한 독특한 맛이긴한데 나쁘지 않습니다. 한번쯤 먹어볼만한 메뉴입니다.  사진의 빨간 양념도 참 독특합니다. 물티슈는 챙겨가세요.",
+          "author": "Macau Chang",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "카레국수 한국인에게 어렵지 않은 맛.\n숙소가 근처라면 괜찮은 선택입니다.",
+          "author": "woongs jun",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "百樂門粉麵店",
+      "cat": "레스토랑",
+      "lat": 22.2107232,
+      "lng": 113.5495038,
+      "buzz": 49,
+      "area": "마카오祐漢新村第一街16號祐漢",
+      "price": "MOP$",
+      "rating": "4.1",
+      "reviews": "67",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 67건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3804587936045167032&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 2837 1138",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 7:00",
+        "화요일: AM 7:00 ~ PM 7:00",
+        "수요일: AM 7:00 ~ PM 7:00",
+        "목요일: AM 7:00 ~ PM 7:00",
+        "금요일: AM 7:00 ~ PM 7:00",
+        "토요일: AM 7:00 ~ PM 7:00",
+        "일요일: AM 7:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "토핑은 차치하고, 더블 소스 굵은 면(소고기 차돌박이 + 카레)만으로도 기분 좋은 놀라움을 선사합니다. 딱 적당한 부드러움과 살짝 쫄깃한 면발이 소스에 완벽하게 버무려져 있습니다. 차슈는 다소 밍밍한 편이고, 돼지갈비는 괜찮은 수준입니다. 밀크티와 커피는 좀 약한 편입...",
+          "author": "Jess Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄을 서서 기다려야 자리에 앉을 수 있어요. 거의 차례가 되면 메뉴를 보여주고, 다른 사람과 함께 앉게 될 수도 있어요. 굵은 면발이 정말 맛있는데, 식당에서 제공하는 칠리소스를 찍어 먹으면 훨씬 더 맛있어요! 👍",
+          "author": "Chen",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "Bee의 리뷰 - 별 4.5개\n최근 마카오의 Pak Lok Mon Coffee Shop에서 식사를 했는데, 4.5점을 줄 만합니다! 이 국수집은 독특하고 풍미 가득한 요리로 정말 돋보입니다. 모든 국수와 토핑이 고유한 조리법과 맛을 지니고 있어, 메뉴를 즐기는 재미가 ...",
+          "author": "bee thomas",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goat Bakers",
+      "cat": "베이커리",
+      "lat": 22.2010595,
+      "lng": 113.5473669,
+      "buzz": 49,
+      "area": "46 Patio da Eterna Uniao",
+      "price": "MOP$",
+      "rating": "4",
+      "reviews": "183",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 183건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/goat.bakers?igshid=NTdlMDg3MTY=",
+      "googleMapsUri": "https://maps.google.com/?cid=17743951746684345845&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+853 6552 7902",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 7:00",
+        "화요일: AM 11:00 ~ PM 7:00",
+        "수요일: AM 11:00 ~ PM 7:00",
+        "목요일: AM 11:00 ~ PM 7:00",
+        "금요일: AM 11:00 ~ PM 7:00",
+        "토요일: AM 11:00 ~ PM 7:00",
+        "일요일: AM 11:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매장 자리가 협소함.\n빵이 있는 것 만으로 분위기가 좋음.\n깨끗하게 먹을 수 없다는 단점.\n페스츄리와 크림 조합이  맛있음.\n7pm 영업 종료. 일찍 안가면 선택사항 없이 남은 것만 먹어야 함.",
+          "author": "이즐겁게",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "작은 규모였지만, 먹음직스러운 에그타르트가 잔뜩 있어요.\n호텔에 포장해와서 먹었는데, 시간이 지나도 맛있어요.",
+          "author": "David Han",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "거의 식당 문 열때 갔는데 굉장히 한산했습니다.\n\n맛은 달걀 맛 보다는 설탕 맛이 강했는데 아무레도 회전율이 많이 떨어져서 타르트가 차갑다 보니 달걀의 고소한 맛 보다는 단 맛이 강한 것 같았습니다. 유튜브/블로그 보고 찾아서 간 거였는데 개인적으로는 많이 별로였습니다...",
+          "author": "이다훈",
+          "time": "6달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "MOP",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,2935 @@
+{
+  "id": "bangkok",
+  "name": "Bangkok",
+  "nameKo": "방콕",
+  "lat": 13.7563,
+  "lng": 100.5018,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:18.777Z",
+  "brief": [
+    "<strong>BaanPuen Café & Creative Space</strong>이(가) 방콕에서 Buzz 91으로 가장 뜨겁습니다. <strong>카펠라 방콕</strong> (Buzz 90)과 <strong>Central Park Bangkok</strong> (Buzz 89)이 뒤를 잇고 있습니다.",
+    "방콕의 핫존: Khwaeng Arun Amarin, 300 2 ถ. เจริญกรุง Khwaeng Yan Nawa, Si Lom 일대. Buzz 80 이상 레스토랑 <strong>23곳</strong>이 집중되어 있습니다.",
+    "방콕에서 가장 많은 카테고리는 <strong>레스토랑</strong> (17곳). 다양한 맛집이 고르게 분포되어 있습니다."
+  ],
+  "restaurants": [
+    {
+      "name": "Kodtalay The Riverfront Seafood Buffet",
+      "cat": "해산물",
+      "lat": 13.7143961,
+      "lng": 100.5110752,
+      "buzz": 94,
+      "area": "Khwaeng Yan Nawa",
+      "price": "฿",
+      "priceRange": "฿600~฿800",
+      "rating": "4.9",
+      "reviews": "45.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 45.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 45.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/KodTalay?locale=th_TH",
+      "googleMapsUri": "https://maps.google.com/?cid=15507976099119307269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 82 925 9979",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 2:00~11:00",
+        "화요일: PM 2:00~11:00",
+        "수요일: PM 2:00~11:00",
+        "목요일: PM 2:00~11:00",
+        "금요일: PM 2:00~11:00",
+        "토요일: PM 2:00~11:00",
+        "일요일: PM 2:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주 멋진 경험입니다\n전날 저녁 6시에 왔다가 대기가 340팀, 2시간반~3시간 걸린다고 해서 다음 날(오늘) 점심 건너 뛰고 2시반에 와서 대기 없이 좋은 자리에 앉아서 거의 4시간 이용했어요.\n큰징거미새우(Giant River Prawn)는 헤엄치는 것을 바로 테이...",
+          "author": "Kenny Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "호텔에서 도보로 10분거리에 민물새우를 직접 잡아 먹을 수 있다는거 보고 다녀 왔는데 정말 신선하고 맛있었어요🦐🦐 다양한 요리들도 많았고 해산물외 육류들도 다양했습니다- 다만 저희가 앉았던 자리가 안쪽이라 너무 덥고 연기에 힘들었지만 밖에 앉으면 아무 문제 없는듯해...",
+          "author": "ju young Park",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁시간 전 좀 애매한 시간에 가면 예약없이가도 대기안하고  들어갈 수 있어요.  4시즈음갔더니 바로입장. 입구에서 번호표받고 들어가서 계산해요. 그럼 손목에 밴드를 채워주고 자리안내를 해줍니다.  약간의 맘에드는 자리로 흥정이 가능합니다. 생새우를  잡아서 굽는게 포...",
+          "author": "hye jin jin",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "킹파워 마하나컨",
+      "cat": "바",
+      "lat": 13.7237677,
+      "lng": 100.52864849999999,
+      "buzz": 91,
+      "area": "Si Lom",
+      "price": "฿",
+      "rating": "4.7",
+      "reviews": "28.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 28.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 28.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유리로 장식된 78층의 마천루로 314m 위치에 전망대가 있으며 호텔과 상점으로 사용됩니다.",
+      "summary": "유리로 장식된 78층의 마천루로 314m 위치에 전망대가 있으며 호텔과 상점으로 사용됩니다.",
+      "websiteUri": "https://kingpowermahanakhon.co.th/",
+      "googleMapsUri": "https://maps.google.com/?cid=5665740806921291380&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 677 8721",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "입장료가 비쌉니다 ㅎㅎㅎ 거의 5만원돈 이니까요... 저는 그나마 3시 반에 들어가서 6시 반까지 3시간 정도 머물렀습니다. 드링크 패키지로 콜라한캔 마셔서 만족스럽습니다\n거의다 관광객이니까요 ㅎㅎ 전세계 사람들 다 있는 것 같아요\n##큰가방은 못가지고 가니까 무료 보...",
+          "author": "Bona Park",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격은 싼편은 아니지만\n우리나라 전망대보다\n루프탑도 있어서 훨씬좋았어요\n연결된 식당의 식사도 맛있었어요",
+          "author": "Raining Cho",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 관광하면 한번쯤 들릴만한 곳.. 한국의 롯데타워랑 비교가 되는데.. 롯데타워가 좀 더 나은 느낌..",
+          "author": "신종호 (Luis)",
+          "time": "3주 전"
+        }
+      ],
+      "cuisine": "bubble_tea",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "센타라 그랜드 앳 센트럴월드",
+      "cat": "바",
+      "lat": 13.747718299999999,
+      "lng": 100.5387477,
+      "buzz": 84,
+      "area": "Khwaeng Pathum Wan",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "야외 수영장, 테니스 코트, 스파, 루프탑 식당, 바를 이용할 수 있는 세련된 고층 숙박시설입니다.",
+      "summary": "야외 수영장, 테니스 코트, 스파, 루프탑 식당, 바를 이용할 수 있는 세련된 고층 숙박시설입니다.",
+      "websiteUri": "http://www.centarahotelsresorts.com/centaragrand/cgcw/",
+      "googleMapsUri": "https://maps.google.com/?cid=14753881233295921716&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 100 1234",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "위치는 좋아요\n방은 나쁘지는 않습니다.헬스장 위생좀 신경써주면 좋을듯 합니다. 피트니스 시설은 누군가가 호텔을 선택함에 있어서 중요한 포인트이기도 합니다",
+          "author": "탐상",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다른 무엇보다 위치가 압도적! 중심 오브 중심 위치라 어디든 가기 편하지만, 그랩타고 다니기에는 차가 진짜 많다 ㅠㅠ",
+          "author": "HAPPY",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "센트럴월드에 위치하고 있어 자리가 매우좋습니다 길건너편에 빅씨도 있고 여행동선짜기는 매우 좋은 숙소 다만 교통의 요지라서 차가 매우매우 막혀요",
+          "author": "NEO N",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "빠툼완 프린세스 호텔",
+      "cat": "한식",
+      "lat": 13.7431972,
+      "lng": 100.53013870000001,
+      "buzz": 84,
+      "area": "Khwaeng Wang Mai",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "11.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 11.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 11.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "이탈리안 레스토랑과 한식당, 테라스가 딸린 루프탑 칵테일 바, 스파를 이용할 수 있는 세련된 숙박시설입니다.",
+      "summary": "이탈리안 레스토랑과 한식당, 테라스가 딸린 루프탑 칵테일 바, 스파를 이용할 수 있는 세련된 숙박시설입니다.",
+      "websiteUri": "https://www.pprincess.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "googleMapsUri": "https://maps.google.com/?cid=15041261411393447796&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 216 3700",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "MBK와 연결되어 있는것이 이렇게 큰 장점일줄 몰랐습니다. 시암 파라곤까지 스카워크를 통하면 실내이동이 가능합니다. 아쉽다면 조식의 변화가 적다는게 아쉬웠네요. 방콕 시내 가장길고 늦게까지 운영하는 수영장도 아주 좋았습니다.",
+          "author": "김도영",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 큰 호텔입니다.\n오래전에는 아마 지역에서 탑이 아니었을까 생각을 합니다.\n방도 크고, 수영장2개에 사우나와 온탕을 무료로 이용가능해서 너무나 좋았어요.\n조식또한 매우 훌륭합니다.\n다만 위치가 너무나 아쉽습니다. 택시나 그랩/볼트가 잘 안잡혀요. 그리고 어느지역을 ...",
+          "author": "김형덕",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "다소 올드하지만 합리적인 가격과 좋은 컨디션의 객실, 인포데스크와 벨보이, 그 외 모든 임직원이 훌륭한 태도를 갖추고 있습니다.  5성급 호텔중에서는 중위권 정도의 호텔이지만 태국에 가게 된다면 또 이용 하고 싶습니다.",
+          "author": "mingyu kim",
+          "time": "10달 전"
+        }
+      ],
+      "cuisine": "steak_house",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "색소폰 펍",
+      "cat": "바",
+      "lat": 13.7636497,
+      "lng": 100.53805489999999,
+      "buzz": 82,
+      "area": "Khwaeng Thanon Phaya Thai",
+      "price": "฿",
+      "priceRange": "฿200~฿1,400",
+      "rating": "4.6",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 바 메뉴가 있는 인기 펍으로 늦은 밤까지 정기적인 재즈 및 블루스 라이브 공연이 펼쳐집니다.",
+      "summary": "다양한 바 메뉴가 있는 인기 펍으로 늦은 밤까지 정기적인 재즈 및 블루스 라이브 공연이 펼쳐집니다.",
+      "websiteUri": "http://www.saxophonepub.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14768729016744348951&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 246 5472",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 2:00",
+        "화요일: PM 6:00 ~ AM 2:00",
+        "수요일: PM 6:00 ~ AM 2:00",
+        "목요일: PM 6:00 ~ AM 2:00",
+        "금요일: PM 6:00 ~ AM 2:00",
+        "토요일: PM 6:00 ~ AM 2:00",
+        "일요일: PM 6:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "총평\n분위기 좋고 친절한 섹스폰 펍\n\n분위기\n정말 평일인데도 많은 사람들로 가득 찰 정도로 분위기가 좋습니다. 태국 사람들뿐만 아니라 외국의 관광객들도 엄청 많이 오는 나름 분위기 있고 유명한 곳입니다. 실제 꽉 들어차서 재즈 음악이 크게 퍼지는 걸 듣고 있으면 너무나...",
+          "author": "보타쿠",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10년전인가 방콕서 거주할때 좋아했던 곳입니다. 오랜만 방콕 방문에 엊그저께 어제 연속2번 방문했어요.너무 즐겁고 이곳에서의 시간이 이번 여행의 최고 좋은 장소였어요!\n오늘밤도 갈꺼 같아요!변치 않는 공연에 감동입니다! 칵테일 가격도 적당하고 맥주도 좋아요!",
+          "author": "진희",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "since1987.\n\n방콕에서 가장 오래된 라이브 재즈바. 여행 중 현지 음악 분위기를 즐기고 싶은 분들 추천. 다양한 맥주, 칵테일이 있어 식사후 분위기 있게 즐기기 좋은 장소.\n\n잘 보고 갑니다~^^",
+          "author": "Traveller Jun",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "아난타라 시암 방콕 호텔",
+      "cat": "브런치",
+      "lat": 13.740860399999999,
+      "lng": 100.5399556,
+      "buzz": 81,
+      "area": "Khwaeng Lumphini",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "우아한 객실과 스위트룸을 갖춘 고급 호텔로 8가지 식사 옵션과 우아한 스파, 야외 수영장을 이용할 수 있습니다.",
+      "summary": "우아한 객실과 스위트룸을 갖춘 고급 호텔로 8가지 식사 옵션과 우아한 스파, 야외 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.anantara.com/siam-bangkok?utm_source=GoogleMyBusiness&utm_medium=GMB&utm_term=Siam&utm_content=Home&utm_campaign=Google_GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=13954950632957006186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 126 8866",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2026년 상반기까지 계속 공사가 예정되어 있지만 심각하게 소음이 발생되진 않습니다. 데이타임 때 로비라운지에서 피아노 연주를 들으며 애프터눈 티를 즐기기에 좋습니다.",
+          "author": "Rejuvi_Ms. Heo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕여행 4박5일중 2박은 방콕 다운타운에 위치한 안나타라시암 호텔스위트룸 1방과 딜럭스룸 1방을 커넥팅룸으로 숙박했습니다.\n아난타라시암 호텔에 2박을 결정한 이유는\n\n1. 라차담리 역 5분 도보 가능\n\n2. 나이트 마켓 시장 도보 가능\n\n3. 센트럴월드, 파라곤백화점...",
+          "author": "대마도여행 (dion)",
+          "time": "8달 전"
+        },
+        {
+          "rating": 2,
+          "text": "오랫동안 관심가져오던 호텔이라 기대감으로 숙박하게 되었습니다.\n그러나 많은 부족함을 느껴 아쉬운 마음이 큽니다.\n먼저 조식당으로도 그 호텔의 수준을 평가할 수 있을텐데 조식당 음식의 종류도 다른곳에 비해 많이 부족한데 음식의 질도 많이 떨어졌습니다. 특히 과일코너 망고...",
+          "author": "HO HO",
+          "time": "9달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 페닌슐라 방콕",
+      "cat": "레스토랑",
+      "lat": 13.7231212,
+      "lng": 100.5108006,
+      "buzz": 80,
+      "area": "Khwaeng Khlong Ton Sai",
+      "price": "฿",
+      "rating": "4.7",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 레스토랑 3곳, 바 2곳, 호화로운 스파, 야외 수영장이 있는 럭셔리한 강변 호텔입니다.",
+      "summary": "세련된 레스토랑 3곳, 바 2곳, 호화로운 스파, 야외 수영장이 있는 럭셔리한 강변 호텔입니다.",
+      "websiteUri": "https://www.peninsula.com/en/bangkok/5-star-luxury-hotel-riverside?htl=pbk&utm_medium=organic&utm_source=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=6320093061142400311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 020 2888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이번에는 리뷰를 조금 길게 쓰고 싶다. 1월의 방콕은 상당히 성수기이다. 페닌슐라방콕도 다소 비싼 시기이다. 하지만 페닌슐라의 명성과 좋은 리뷰에 꼭 한번 머물고 싶었음.  짜오프라야강을 35층에서 쉼없이 즐겨봤음. 그리고 페닌슐라의 페리를 10번정도 탔음. 전용 페리...",
+          "author": "김재홍",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "챠오프라야강변 4대장 호텔중 하나\n조식 붐비지만 퀄리티 만족\n호텔 연식있지만 역시 5성급이 이렇다! 라는걸 보여줌.\n다만 엘리베이터가 붐비는건 어쩔수 없는듯\nL층 bar 기본안주 올리브절임 맛있음, 맥주마시다가 올리브때문에 샴페인으로 바꿔마심.\n사우나 사람없고 아주 좋...",
+          "author": "백승수",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕의 차오프라야 강변에 위치한 **더 페닌슐라 방콕(The Peninsula Bangkok)**은 클래식한 고급스러움과 세심한 서비스로 유명한 호텔로 정평이 나 있습니다.\n​이 호텔이 여행객들에게 사랑받는 주요 장점들을 몇 가지로 나누어 정리해 드리겠습니다\n\n​1. ...",
+          "author": "Cheehee jun",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "낀롬 촘싸판",
+      "cat": "태국식",
+      "lat": 13.766126,
+      "lng": 100.4976464,
+      "buzz": 80,
+      "area": "Khwaeng Wat Sam Phraya",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Khinlomchomsaphan",
+      "googleMapsUri": "https://maps.google.com/?cid=6004122854765418568&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 893 5552",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "강 앞에서 먹는 뷰 나쁘지 않다. 하지만 강이 굉장히 더러워서 갈색이다.\n음식이 태국치고는 꽤 비싸다. 여자 셋이서 15만원이 나왔다.\n음식은 그냥 적당한 맛이다.",
+          "author": "하지연",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommend here, I saw some review here is a bit pricey but I think It's completely worth it and I dont think it's expensive.\nFood, atmosphere, ...",
+          "author": "죠르디",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "푸팟퐁커리, 팟타이, 볶음밥, 똠얌꿍 먹었어요.\n4가지 다 여기서 먹은게 제일 맛있었음\n야경이 유명한 곳이라 점심때 가니 사람도 없고\n좋았어요. 그냥 에어컨 있는 실내에서 드세요.",
+          "author": "현뜌",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "internet_access": "wlan",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "팁사마이(팟타이)",
+      "cat": "태국식",
+      "lat": 13.7527976,
+      "lng": 100.504823,
+      "buzz": 77,
+      "area": "Khwaeng Samran Rat",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.2",
+      "reviews": "12.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 12.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thipsamai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7605461113463140286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 6666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: 휴무일",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사실 태국의 미슐랭 차이는 분위기인 것 같습니다. 팟타이를 여러 곳에서 먹어봤는데 다 맛있었습니다. 물론 여기 음식점이 맛이 없다는 것은 아닙니다. 맛은 매우 좋았어요.\n그리고 사이드 음식도 매우 만족스러웠습니다 !\n그릇에 담겨진 폼이나 안에서의 분위기 또한 좋았습니다...",
+          "author": "D X",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "새콤 달콤 기름진 맛. 기름진 맛이 새우 기름맛이어서 못 먹을정도로 느끼하다는 느낌은 아니었어요.\n\n그리고 라임소스 뿌리면 신기하게도 본래의 팟타이 맛이 많이 사라지기 때문에 저는 땅콩가루만 뿌려 먹는 게 더 낫다 생각됩니다 ㅎㅎ\n\n다른 가게와는 차별되는 매력 있는 이...",
+          "author": "Dah K",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "팟타이, 오렌지주스 주문했어요. 참고로 팟타이 종류는 많은데, 저는 가장 저렴하고 기본적인 것 주문했어요. 팟타이는 면이 진짜 쫄깃한 식감이라 저는 좋았고, 오렌지주스가 유명한 이유를 알게되었습니다. 과육이 진짜 살아있네요... 직원분들도 친절하게 응대해주시고 프로페셔...",
+          "author": "서기원",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kuay Jab Mr. Joe",
+      "cat": "레스토랑",
+      "lat": 13.709182499999999,
+      "lng": 100.5141618,
+      "buzz": 77,
+      "area": "Khwaeng Wat Phraya Krai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.5",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11856941294525804647&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 213 3007",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 4:30",
+        "화요일: AM 7:30 ~ PM 4:30",
+        "수요일: AM 7:30 ~ PM 4:30",
+        "목요일: AM 7:30 ~ PM 4:30",
+        "금요일: AM 7:30 ~ PM 4:30",
+        "토요일: AM 7:30 ~ PM 4:30",
+        "일요일: AM 7:30 ~ PM 4:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현지인 미슐랭집이라 다녀왔어요-\n포시즌에서 투숙중에 다녀왔는데 도보로 10분거리라 접근성 좋았고 원래 빠삭돼지 너무 좋아하는지라,, 정말 맛있게 잘 먹었어요! 전 면보다 돼지고기랑 귤 쥬수만으로도 충분했어요.\n\n우리나라로 치면 수제비면 , 파스타로 치면 팬네파스타 같은...",
+          "author": "ju young Park",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "태국 친구가 추천해줘서 왔어요 무끄럽 오렌지주스 국수(내장 전부) 242바트입니다 각 80바트 꼴. 아 넘 맛있네요 국물 진하고. 10시쯤 왔는데도 사람들 많더라구요 바로 앉았습니다 1인 2메뉴 추천",
+          "author": "EUNI",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오 맛있어요 나중엔 매워서 콧물이 살짝~\n지인 추천으로 택시타고 다녀왔는데\n차이나타운 유명한 그 집이랑 비슷한 음식인 것 같아요 ㅎㅎ 면이 특이해서 국물 마시다가 호로록 삼켜지네요.. 암튼 고기 맛있고 완전 순대국밥 맛이라 후추 고춧가루 팍 뿌려서 한대접 하면 맛있습니...",
+          "author": "Bona Park",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "noodle;thai",
+      "currency": "THB"
+    },
+    {
+      "name": "올드 시암 플라자",
+      "cat": "태국식",
+      "lat": 13.745681699999999,
+      "lng": 100.5000172,
+      "buzz": 77,
+      "area": "Khwaeng Wang Burapha Phirom",
+      "price": "฿",
+      "rating": "4.2",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 12.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 3층 규모의 전통 시장으로 음식, 비단, 보석 등을 판매하는 가판대와 부티크가 모여 있습니다.",
+      "summary": "활기찬 3층 규모의 전통 시장으로 음식, 비단, 보석 등을 판매하는 가판대와 부티크가 모여 있습니다.",
+      "websiteUri": "https://theoldsiam.co.th/",
+      "googleMapsUri": "https://maps.google.com/?cid=1730564428251516194&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 0156",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: AM 9:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "대형 쇼핑몰이고 여러 상점이 입점해있습니다 1층엔 간식같은 코너들이 있고 2층은 상점가입니다\n\n3층은 푸드코트가 있는데 음식 주문하려면 카드 충전을 해야합니다 디파짓 10바트가 충전금액에서 빠지구요\n\n음식은 대체적으로 싼거같고 괜찮은거 같아요 맛도 괜찮구요\n잔액은 환불...",
+          "author": "이재현",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "좀... 60대이상 느낌인데\n새해라서 그런지 문 연데는 많이없었음",
+          "author": "Haewon Lee",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1층 외부 상점은 총포상들이 주를 이루고 1층은 음식 판매, 2층은 태국 전통의상 판매, 3층은 푸드 코트 등 잡다한 것들이 있다 좀 연식이 있는 건물 같은데 지나가다 더위 시키기에는 아주 좋음.  특히 3층의 푸드코트 아주 좋음.",
+          "author": "왕바나나쉐이크",
+          "time": "10달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "나나 플라자",
+      "cat": "바",
+      "lat": 13.7413718,
+      "lng": 100.55330819999999,
+      "buzz": 76,
+      "area": "เขต คลองตัน",
+      "price": "฿",
+      "rating": "4.1",
+      "reviews": "15.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 15.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://nanaplazabkk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14792938806492497049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00 ~ AM 2:00",
+        "화요일: PM 7:00 ~ AM 2:00",
+        "수요일: PM 7:00 ~ AM 2:00",
+        "목요일: PM 7:00 ~ AM 2:00",
+        "금요일: PM 7:00 ~ AM 2:00",
+        "토요일: PM 7:00 ~ AM 2:00",
+        "일요일: PM 7:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한번쯤은 가볼만함 돌아다니는데 작년8월에 여행왔을때 일행의 파트너였던애도 만남\n\n1 ㅊ\nㅡ\nㅇ\n\nㄱ.  ㅅ ㅓ 쪽엔 ㄱ. ㅏ ㅈ ㅣ ㅁ ㅏ ㄹ. ㅔ.  ㅂ\nㅜ.   ㄱ.                                                ㅗ",
+          "author": "친칠라고순",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕에 대표적인 유흥가 그냥 한번 구경삼아 둘러보다가 음료나 술 한잔하면서 사람 구경하기 좋아요 입장전에 여권이나 신분증 확인합니다",
+          "author": "공방길냥이",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "✴️ 방콕 밤문화의 중심 나나프라자\n✴️ 아고고 밀집되어 있어요\n✴️ 입구에서 가방 검사해서 카메라 있으면 입장금지\n✴️ 입구에서 신분증 검사해요\n✴️ 병맥주 작은거 150 ~ 200",
+          "author": "Eric KAY",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "몬 놈쏫",
+      "cat": "베이커리",
+      "lat": 13.754154199999999,
+      "lng": 100.501137,
+      "buzz": 75,
+      "area": "Khwaeng Sao Chingcha",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mont-nomsod.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14524406422905206115&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 224 1147",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 1:00~10:00",
+        "화요일: PM 1:00~10:00",
+        "수요일: PM 1:00~10:00",
+        "목요일: PM 1:00~10:00",
+        "금요일: PM 1:00~10:00",
+        "토요일: PM 1:00~10:00",
+        "일요일: PM 1:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "방콕에 올때마다 들리는 곳으로 1964년 문을 연 전통이 있는 곳이다.\n빵과 우유를 파는 곳으로서 개인적으로 6번 초코렛 토스트를 추천한다.\n우유도 신선하고 맛있다. 또한 직원들도 친절하고 테이블 회전이 빨라서 특정 시간때에도 오래 기다리지 않을 것 같다.\n밤에 이곳에...",
+          "author": "JERRY KIM",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "판단토스트나 소스에 찍어먹는 빵을 먹으러 갔는데 넘 늦게갔는지 이미 다 솔드아웃 ㅠㅠ 마감 1시간반정도 전에 갔는데 슈가맛 우유크림맛 빼고는 다 품절이라 포장되어있는 버터번과 버터플라이피 밀크만 포장해왔습니다. 버터번은 빵이 식감이 부들쫀쫀해서 맛있고 크림은 미꿀미끌한...",
+          "author": "간디봉",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "작년에 치앙마이 몬 놈쏫에서 먹었을땐 이거보다 조금 더 달았단거 같은데 여긴 덜 단거 같네요...\n내가 입맛이 변한건지 어쩐건지 모르것네요ㅋ~\n어쨋든 1번,5번 그리고 시원한 우유까지 게눈 감추듯 꿀꺽~(1번,5번+프레쉬 밀크=95밧)",
+          "author": "아야어여으이",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "센타라 워터게이트 파빌리온 호텔 방콕",
+      "cat": "레스토랑",
+      "lat": 13.751392700000002,
+      "lng": 100.542261,
+      "buzz": 74,
+      "area": "Khwaeng Makkasan",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek hotel offering a fitness center, a spa & refined dining, plus a chic rooft",
+      "summary": "Sleek hotel offering a fitness center, a spa & refined dining, plus a chic rooftop bar with DJs.",
+      "websiteUri": "http://www.centarahotelsresorts.com/centara/cwb",
+      "googleMapsUri": "https://maps.google.com/?cid=11145293531983192410&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 625 1234",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "센타라 워터게이트 파빌리온 호텔 방콕은 위치가 정말 좋은 호텔이에요. 쇼핑몰과 바로 연결되어 있고 프라투남 시장과도 가까워서 쇼핑하기에 매우 편리했습니다.",
+          "author": "wonho kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "연말이라 숙박비가 몇배로 뛰었네요. 처음으로 4성급 호텔로 왔어요..\n택시기사가 잘 모르는지 로비도 아닌 엉뚱한 곳에 내려주더군요..ㅜㅜ\n로비는 9층. 직원들은 친절하고 월컴티도 맛있어요.\n기대와달리 좀 낮은 층에 판자촌 뷰ㅋㅋ\n그래도 객실 안은 깨끗하고 환해서 좋았어...",
+          "author": "뽀잉",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치좋습니다.주변에먹거리며.쇼핑센타며.교통도좋습니다.저멀리바이욕스카이호텔도보이네요.걸어서7~8분거리에있어서.해산물뷔페먹고.360도돌아가는전망대에서.방콕시내도내려다보기좋습니다.",
+          "author": "하얀민들레",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "아마라 방콕 호텔",
+      "cat": "바",
+      "lat": 13.7290317,
+      "lng": 100.5274579,
+      "buzz": 73,
+      "area": "Khwaeng Si Phraya",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 고급 호텔로 루프탑 인피니티 풀, 트렌디한 바, 캐주얼한 식당을 이용할 수 있습니다.",
+      "summary": "깔끔한 객실을 갖춘 고급 호텔로 루프탑 인피니티 풀, 트렌디한 바, 캐주얼한 식당을 이용할 수 있습니다.",
+      "websiteUri": "https://bangkok.amarahotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5528136695270616821&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 021 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "위치는 아주 훌륭하고 치안이 괜찮은 동네입니다.\n예약할때 루프탑 수영장을 1순위로 두고 선택하였습니다.\n객실은 평범한 비즈니스 호텔 느낌이었고,\n침대 두개를 합쳐놓아 상당히 넓게 사용했습니다.\n이 호텔도 연식이 어느정도 되어서 올드한 느낌이 있었습니다. 룸은 쏘쏘\n\n루...",
+          "author": "케이와이",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "뚜렷한 특징이 있는 호텔은 아니지만 만족스러웠어요. 조식이 종류가 많진 않지만 퀄리티가 좋았고 직원들도 친절했어요. 솜분씨푸드가 바로 앞에 있어요(내 취향은 아니었지만..) 루프탑 수영장이 매우 좋았어요. 크기는 작지만 사람이 없어서 너무 행복했어요. 수영장 퀄리티를 ...",
+          "author": "하연(muffy)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "청소는 조금 아쉬웠지만 그래도 전체적인 서비스에 너무 만족 하고 4박5일동안 너무 잘쉬다 갑니다ㅎ\n루프탑수영장은 노을질때 가보시면 완전 인스타각입니다 ㅎ 조식은 먼저 다녀온 지인들이 생각외로 별로라해서 가보진않았지만 대신 주변에 맛집이 많으니 밖에서 먹는걸 추천합니다 ...",
+          "author": "유군",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "란 쩨오 쭐라",
+      "cat": "태국식",
+      "lat": 13.742499599999999,
+      "lng": 100.5225179,
+      "buzz": 73,
+      "area": "113 ซอย จรัสเมือง Khwaeng Rong Muang",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.1",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 8.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 분위기의 인기 식당으로 길거리 간식, 국물 음식인 똠 얌, 해산물 요리를 판매합니다.",
+      "summary": "편안한 분위기의 인기 식당으로 길거리 간식, 국물 음식인 똠 얌, 해산물 요리를 판매합니다.",
+      "websiteUri": "https://www.facebook.com/RanCeXow/",
+      "googleMapsUri": "https://maps.google.com/?cid=15238757142073429372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 682 8816",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 12:00",
+        "화요일: PM 4:00 ~ AM 12:00",
+        "수요일: PM 4:00 ~ AM 12:00",
+        "목요일: PM 4:00 ~ AM 12:00",
+        "금요일: PM 4:00 ~ AM 12:00",
+        "토요일: PM 4:00 ~ AM 12:00",
+        "일요일: PM 4:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호불호가 명확할 맛이에요! 리뷰보고 좀 걱정했는데 저는 괜찮았어요ㅎㅎ. 평소에 좀 짜게먹는... 라면쓿일 때 물 20%적게 넣는 타입이고, 라면에 식초넣어먹을정도로 신거 좋아해요. 저같은사람에게 딱인 곳 같아요!\n\n평소에 좀 삼삼하게먹꺼나 맵찔타입/ 요리에서 신맛 안좋...",
+          "author": "Seu Boris",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "백종원 똠얌라면 맛집!\n집에 와서 계속 생각 나는 맛이에요.\n\n똠얌라면:\n한 입 먹을 때부터 엄청 새콤한데 다른 똠양꿍보다 배로 자극적인 맛인것 같아요. 라임, 생강, 제피 같은 향신료가 듬뿍 들어가서 기본적으로 향신료 향이 강하고 맵습니다.\n원래 똠얌꿍을 좋아하시는 ...",
+          "author": "ora o",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "기다려서 먹을만한 가치가 없습니다.\n똠얌라면 너무 짭니다. 맵기의 경우 맵찔이들은 힘들수도 있습니다. 먹을땐 크게 안매웠는데 먹고나서 속이 따가웠습니다. 글고 300밧인라 310밧인가 토핑 많이 들어간걸로 시켰는데 토핑 중에 고기튀김? 떨어져서 빼고 줬음에도 가격 그대...",
+          "author": "kuchi",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "꼬앙 카우만까이 빠뚜남",
+      "cat": "레스토랑",
+      "lat": 13.749586299999999,
+      "lng": 100.5420894,
+      "buzz": 73,
+      "area": "Khwaeng Makkasan",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 7.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 레스토랑으로 치킨을 곁들인 전통 밥 메뉴, 수프를 판매합니다.",
+      "summary": "깔끔한 레스토랑으로 치킨을 곁들인 전통 밥 메뉴, 수프를 판매합니다.",
+      "websiteUri": "https://www.facebook.com/GoAngPratunamChickenRice/?ref=bookmarks",
+      "googleMapsUri": "https://maps.google.com/?cid=11429574275127970787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 252 6325",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "화요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "수요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "목요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "금요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "토요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00",
+        "일요일: AM 6:00 ~ PM 2:00, PM 3:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "로컬식당이지만 관광객이 많이 와서 그런지 시스템이 나름 체계적이다. 점심에 방문했는데 5분정도 웨이팅 후 자리에 앉았다.  사진으로 볼 땐 평이해보였는데 와서 먹어보니 밥에 간도 적절히 배어있어 닭고기나 돼지고기와 같이 먹으니 그 조합이 꽤 괜찮다. 게다가 가격도 저렴...",
+          "author": "Sang-ho Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "2025년 10월초 목요일 저녁에 방문했습니다. 다른 대형 몰에서 방문한 적이 있는데 그때는 딱히 매력적인 맛이라 느낄 수 없었는데 본점을 방문해보았습니다. 저녁 때인데 한적한 편이었습니다. 지역이 교통 체증이 심한 곳이라 식사 후 그랩 바이크를 잡는데도 힘든 것을 보...",
+          "author": "ohyes ohyes",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있다! 닭고기덮밥, 돼지고기덮밥 시켰다가 닭이 부드럽고 맛있어서 닭만 한접시 더 시킴.\n미슐랭 빕구르망 받을 만 함.\n삼계탕 국물같은 거 주는데 아침에 뜨끈하게 먹기 좋고 해장에도 좋을 것 같음.",
+          "author": "hee SUH",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "쏨분 씨푸드 반탓텅점",
+      "cat": "해산물",
+      "lat": 13.745208000000002,
+      "lng": 100.52389799999999,
+      "buzz": 72,
+      "area": "Khwaeng Wang Mai",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.somboonseafood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11627939264029982890&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 216 4203",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "레스토랑 느낌. 직원분들이 아주 친절하세요. 심지어 주문한 맥주도 따라주심… 아무튼 두 가지 메뉴와 맥주 한 병을 마셨는데 둘 다 맛이 좋았습니다. 사진에 있는 면 요리는 라지 사이즈를 주문했어요. 고수가 조금 들어가니까 원치 않으시는 분은 빼달라고 하시길. 면 요리 ...",
+          "author": "JH Y",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "유명세 답게 맛있습니다.\n푸팟퐁커리는 물론이고 생선요리도 깔끔한 맛에 수준급입니다\n가게 규모도 크고 직원들이 정중하고 에의바릅니다.\n고급진 맛!!!",
+          "author": "지선Anastasia",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식 맛이야 워낙 유명한 곳이니..\n그래도 계속 먹다보면 단맛이 좀 부담스럽게 느껴질 수 있음\n남자 둘이 가서 뿌팟퐁커리 작은거 카오팟뿌 작은거 맥주 한병 시켜서 배부르게 먹고 나옴.\n그렇게 먹으면 800바트 좀 넘게 나옴.\n가격이 상당함..",
+          "author": "Holic Kim",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "seafood",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "팩토리 커피 - 방콕",
+      "cat": "카페",
+      "lat": 13.7569298,
+      "lng": 100.53461399999999,
+      "buzz": 72,
+      "area": "Khwaeng Thanon Phaya Thai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.5",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.factorybkk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2821489783822483826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 80 958 8050",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 3:30",
+        "화요일: AM 8:00 ~ PM 3:30",
+        "수요일: AM 8:00 ~ PM 3:30",
+        "목요일: AM 8:00 ~ PM 3:30",
+        "금요일: AM 8:00 ~ PM 3:30",
+        "토요일: AM 8:00 ~ PM 3:30",
+        "일요일: AM 8:00 ~ PM 3:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "음식: 방콕이 많이 변했습니다. 가성비를 따질 때 관광지로 방문할 가치는 많이 줄었어요. 전 항공사 승무원으로 세상 곳곳을 다니고 있는데 2026년 3월 현재 2, 3년 정도부터 물가가 스멀스멀 오르다니 이제 국제적으로도 싼 범주에서는 먼 도시가 되었습니다.\nMrs c...",
+          "author": "Pilong Song",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "어제 슈프림, 미세스콜드, 코코넛 아포가토를 매우 맛있게 즐겨 오늘 재방문하게 되었습니다.\n18일까지 이스틴 그랜드 파야타이에 머무는 동안 반드시 방문해야 할 곳 입니다\n대기 시간이 발생하지만 커피 맛이 훌륭하며, 직원분들이 즐겁게 근무하시는 분위기와 친절함이 인상 깊...",
+          "author": "김태교",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피는 확실히 맛있어요. 특히 시트러스 종류 빈의 아이스가 좋아요. (스티브잡스) 그리고 에스프레소 온더락도 너무 좋네요! 한낮에 먹는 위스키 느낌! 일반 커피는 절대 비추고요 모스코 굉장히 좋았다는 앞사람 평ㅎㅎ 그치만 저는 모스코(아인슈페너) 는 마포 마이샤가 맛의...",
+          "author": "Mirai Jeon",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "NAAM 1608",
+      "cat": "태국식",
+      "lat": 13.7360369,
+      "lng": 100.50994870000001,
+      "buzz": 72,
+      "area": "Khwaeng Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿200~฿1,200",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/naam1608",
+      "googleMapsUri": "https://maps.google.com/?cid=3060492051798961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 91 936 1632",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "강을 보면서 식사와 음료수를 마실 수 있어서 넘 좋았습니다\n음식도 넘 깔끔하고 맛있었습니다.\n혼자부터 단체까지 다 만족할 수 있는 공간이였습니다\n점원들도 넘 친절해서 식사가 편했습니다",
+          "author": "edward lee",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "딸랏너이하고 차이나타운 근처에 있어서 방문해보았습니다. 음식의 맛은 나쁘지 않았고, 직원분들도 리뷰와는 다르게 친절했습니다. 다만 직원분들이 많이 바빠서 유럽처럼 눈치로 주문해야 했습니다.\n짜오프라야 강변에 있어 뷰가 좋지만 강이 더러워서....\n그리고 음악도 트렌디하...",
+          "author": "박준석",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "강변을 바라보는 방향이라 분위기가 좋았으나, 낮에 가서 에어컨 없이 밥먹기는 너무너무 더웠구요. 팟타이는 무난한 맛이었습니다.\n들어가는 입구가 여기가 맞나 싶지만, 거기가 맞습니다.",
+          "author": "뇽뇽뇽",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "씬톤 켐핀스키 호텔 방콕",
+      "cat": "레스토랑",
+      "lat": 13.736727700000001,
+      "lng": 100.5439428,
+      "buzz": 71,
+      "area": "Khwaeng Lumphini",
+      "price": "฿",
+      "rating": "4.8",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 2.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바, 레스토랑, 인피니티 풀, 피트니스 센터를 이용할 수 있는 현대적인 고급 호텔입니다.",
+      "summary": "바, 레스토랑, 인피니티 풀, 피트니스 센터를 이용할 수 있는 현대적인 고급 호텔입니다.",
+      "websiteUri": "https://www.kempinski.com/en/sindhorn-hotel?utm_medium=organic&utm_source=google&utm_campaign=KIBKK3&utm_content=gmb&source=S308962248",
+      "googleMapsUri": "https://maps.google.com/?cid=487671488644984313&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 095 9999",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주 친절하고 세심한 서비스에, 조용하기 까지 해서 만족합니다.\n매일 매일 리필되는 스낵은 건강한 맛과 맛있는 맛 까지 더해 주었고, 신선한 물과 음료들까지 제공되어서 아주 기분이 좋았다.\n\n수영장 물은 눈을 떠도 따갑지 않았고, 물과 과일까지 제공되었다.\n\n또한, 너...",
+          "author": "soully park",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕에서 조금은 특별한 스테이를 하고 싶어서 선택한 곳이 바로 Sindhorn Kempinski Hotel Bangkok였어요. 사실 사진으로만 봤을 때도 ‘여긴 분위기가 다르다’ 싶었는데, 실제로 가보니까 규모감부터가 다르더라고요. 도심 한가운데인데도 호텔 안으로 들...",
+          "author": "최재형",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "업그레이드 받고 크고 널찍한 곳에서 2박 즐겁게 지냈습니다. 침대는 솔직히 5점은 아니였는데요 (애매한 스프링베드) 서비스가 너무 좋은 곳입니다. 계속 청소와 리필해주시고 (중요한건 금고에 넣으세요) 퀄리티있는 조식, 특히 너무 친절하신 ms. Panda님 계속 기억에...",
+          "author": "Yespine",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "나이엑 롤 누들",
+      "cat": "레스토랑",
+      "lat": 13.7401053,
+      "lng": 100.5099369,
+      "buzz": 71,
+      "area": "Khwaeng Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7584758512616911578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 4651",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식 빠르게 나옴\n금요일 저녁 10시쯤 왔어요. 웨이팅 별로 없음\n\nRoll Noodles Soup\n작은 사이즈 70바트\n국물은 소갈비탕에 후추와 소금 넣은 맛이고\n고기, 크리스피포크, 롤누들 등 여러가지 들어가 있음\n\nDeep Fried Crispy Pork Rice...",
+          "author": "신진선 (Shin)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 여행 중 혼자 식사할 곳을 찾다가, 현지인과 여행자 모두에게 인기 있는 나이엑 롤 누들에 들렀습니다. 주문한 메뉴는 S1 꾸웨이짭(롤 누들 수프) 과 R19 삼겹살튀김덮밥, 두 가지 모두 작은 사이즈였는데 혼자 먹기에 딱 좋은 양이었어요. 부담 없이 두 메뉴를 함...",
+          "author": "참참",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "서비스를 기대하거나 여유로운 식사를 기대할 수는 없습니다.\n줄을 서서 기다리고 먹으면 눈치가 보여서 빨리 나와야 합니다.\n그럼에도 별미입니다. 맛있고 국물도 깊고 가격대도 근처 다른 식당에 비해 나쁘지 않습니다.\n이런 정신없는 차이나타운 내에서 이 정도면 굿 맛집입니다...",
+          "author": "생각보다 소식",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "chinese",
+      "currency": "THB"
+    },
+    {
+      "name": "카펠라 방콕",
+      "cat": "레스토랑",
+      "lat": 13.713104699999999,
+      "lng": 100.5110225,
+      "buzz": 70,
+      "area": "300 2 ถ. เจริญกรุง Khwaeng Yan Nawa",
+      "price": "฿",
+      "rating": "4.8",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 2.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 2곳, 바 겸 찻집, 야외 수영장, 스파를 이용할 수 있는 우아한 강변 호텔입니다.",
+      "summary": "레스토랑 2곳, 바 겸 찻집, 야외 수영장, 스파를 이용할 수 있는 우아한 강변 호텔입니다.",
+      "websiteUri": "https://www.capellahotels.com/en/capella-bangkok?utm_source=google&utm_medium=gmb&utm_campaign=CapellaBangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=3618450629827623144&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 098 3888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋은 장소 조용하게 지낼 수 있어서 좋았다. 특히 스파 너무 너무 좋았습니다. 물론 외부로 나가는게 조금 불편 할 수 있지만!\n호텔내에서도 충분하게 지낼 수 있고 가까운 아이콘 시암 셔틀 보트도 운영되어 쉽게 접근도 용이 합니다.",
+          "author": "jinkyu lee",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 오기전부터 기대했던 호텔입니다.\n포스즌스 투숙후에 카펠라에서 투숙하였는데\n카펠라는 호텔 이용 자체가 좀 더 프라이빗한 느낌이었고, 호텔에서 운영하는 데일리 프로그램을 이용하는데 경쟁률이 훨씬 적었음 (포시즌스에서는 이미 풀부킹이라 한번도 이용 못함)\n매일 아침 진...",
+          "author": "Sally Sally",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 최고의 호텔 중 하나로 뽑히는 카펠라 방콕. 일단 이곳의 가장 하이라이트는 침대에서 보이는 짜오쁘라야 강 뷰가 아닌가 싶어요. 고급 숙소답게 프라이빗이 보장되는 것은 물론, 답답한 시티뷰가 아닌 짜오쁘라야강을 바라보는 것이 정말 큰 장점입니다. 침구류와 욕실 시설...",
+          "author": "김원민",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Central Park Bangkok",
+      "cat": "레스토랑",
+      "lat": 13.728526899999999,
+      "lng": 100.5371419,
+      "buzz": 70,
+      "area": "Si Lom",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.centralparkbangkok.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16967850050701664316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 407 0111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "6층에 루프파크에서 룸피니공원 뷰 보기 좋음. 에스컬레이터가 막혀서, 운영안하나보다 생각하고 돌아가려했는데 엘베타고 올라갈수있었음. 6층에서 1층까지 야외 계단으로 쭉 내려올 수 있음. 쇼핑몰은 넓은데 아직은 시암지구 쇼핑몰보다 특별할 건 없는듯",
+          "author": "Mar J",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "올해 9월에 개장한 신상 쇼핑몰.\n센트럴 이름 달고 있는만큼 고급질뿐 아니라.\n특히 탁 트인 룸피니 뷰와 스카이뷰 그리고 빌딩숲을 바라볼수 있는 6층 루프탑 정원은 명소가 되기에 충분하다.\n두짓타니 방콕과 붙어있고 실롬 MRT역과 살라댕 BTS역과 연결되어 있음. 미슐...",
+          "author": "JS PK.",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "GL 층 푸드코트에 먹을것이 겁나 많이 있습니다~~!!\n신상쇼핑몰 답게 깨끗하고 쾌적합니다.\n5~6층 가든 전망이 아주 좋습니다.\n두짓타니호텔에서 볼 수 있는 룸피니 공원뷰를\n느낄수 있습니다.\n\n근처에 있는 원방콕에 비하면 규모면에서 좀더\n작은 느낌이지만 오밀조밀 있을...",
+          "author": "이동규",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "홍씨앙꽁",
+      "cat": "카페",
+      "lat": 13.7347953,
+      "lng": 100.5115915,
+      "buzz": 70,
+      "area": "Khwaeng Talat Noi",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/hongsiengkong",
+      "googleMapsUri": "https://maps.google.com/?cid=3133854231122515847&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 95 998 9895",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 아직도 이 곳의\n모카옌과 베리베리프라페(?)를 잊지 못해요….\n뷰가 유명해서 갔는데, 음료에 반하고 왔습니다😇\n음료가 현지 가격보다 비싸지만..(거의 한국 값)\n진심 맛있어요….\n방콕에서 1일 1 모카옌 했는데 저는 여기 모카옌이 1등이구요, 베리 스무디?도 흔...",
+          "author": "Record",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "입장시 1인 1음료 주문 후 입장합니다. 사진 보고 고르면 되기때문에 쉽고, 카페는 실내와 실외가 있는데 짜오프라야강 뷰가 있으면서 그늘이 있는 자리를 추천합니다. 강바람이 시원해서 밖에 앉는것이 좋습니다. 분위기가 좋기때문에 한 번쯤 가보는 건 좋을 것 같네요. 음료...",
+          "author": "SH KIM",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "있는 그대로 쓰면 현관문 열고 두,세발 걸어갓나?옆에서 바로 메뉴판 내한테 건내줌.빼박 먹어야함.안먹고 나갈까봐 입구쪽에서 바로 호갱함.보통은 테이블에 앉아서 아니면시간적여유를 두고 초이스하는데...파인애플 쥬스하나180밧.기분 나쁘니까 졸라 아까븜.얼음반물반.",
+          "author": "허쉬앤 케쉬",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "breakfast;cake;coffee_shop;oriental",
+      "internet_access": "wlan",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "시로코&스카이바",
+      "cat": "바",
+      "lat": 13.721423099999999,
+      "lng": 100.5168806,
+      "buzz": 70,
+      "area": "Si Lom",
+      "price": "฿",
+      "rating": "3.9",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 6.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "250m 높이 호텔 건물의 63층에 자리한 루프톱 칵테일바로 도시 전망을 감상할 수 있습니다.",
+      "summary": "250m 높이 호텔 건물의 63층에 자리한 루프톱 칵테일바로 도시 전망을 감상할 수 있습니다.",
+      "websiteUri": "http://www.lebua.com/sky-bar",
+      "googleMapsUri": "https://maps.google.com/?cid=6421553283667762893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 624 9555",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:30",
+        "화요일: PM 5:00 ~ AM 12:30",
+        "수요일: PM 5:00 ~ AM 12:30",
+        "목요일: PM 5:00 ~ AM 12:30",
+        "금요일: PM 5:00 ~ AM 12:30",
+        "토요일: PM 5:00 ~ AM 12:30",
+        "일요일: PM 5:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최고의 루프탑! 거의 한잔에 7만원정도 하지만 그만큼의 가치가있어요~ 접객이며 음식 퀄리티며 다 만족스럽습니다. 아름다운 시간 보냈어요",
+          "author": "Maeve",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 루프탑바 중에 여기가 제일 분위기 괜찮은 것 같아요! 주류 바틀 호객행위가 있는데 그곳을 지나치신 후 칵테일 주문 하시면 됩니다. 주류 가격이 좀 비싼데 그래도 가볼 만한 곳입니다.",
+          "author": "chavely 88",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔 최상층에 있는 전망대 스카이바인데요. 저희는 오후 시간 때 방문했는데, 노을지는 시간에 방문 하면 황홀할 것 같아요! (햇볕이 쨍쨍할때는 더우니까 조심!)\n체리베이스의 웰컴 드링크를 무료로 주는데 조금 시큼 해요. 가격이 조금 있는 편이지만 경치가 좋아요! :)",
+          "author": "재구언",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "mediterranean",
+      "outdoor_seating": "terrace",
+      "currency": "THB",
+      "priceLevel": 4
+    },
+    {
+      "name": "BaanPuen Café & Creative Space",
+      "cat": "카페",
+      "lat": 13.7713261,
+      "lng": 100.48037780000001,
+      "buzz": 67,
+      "area": "Khwaeng Arun Amarin",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.9",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61552276964051&mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=15593646453923999750&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 93 256 1451",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 7:00",
+        "화요일: AM 10:30 ~ PM 7:00",
+        "수요일: AM 10:30 ~ PM 7:00",
+        "목요일: AM 10:30 ~ PM 7:00",
+        "금요일: AM 10:30 ~ PM 7:00",
+        "토요일: AM 10:30 ~ PM 8:00",
+        "일요일: AM 10:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "반푸엔 카페 & 크리에이티브 스페이스에 다녀왔는데 정말 좋았어요. 마치 친구 집에 놀러 온 것처럼 따뜻하고 편안한 분위기였어요. 카페 공간도 있고, 종이 공예, 그림 그리기, 채색, 다양한 공예 활동 등 여러 가지 미술 체험 공간도 마련되어 있어서 주말에 편안하게 시간...",
+          "author": "Suwannarat Niriangran",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕에서 찾기 힘든 멋진 창작 공간 겸 카페를 소개합니다! 캔버스에 그림을 그리거나, 비즈 액세서리를 만들거나, 나만의 티셔츠를 디자인하거나, 위층 해바라기 갤러리에서 사진을 찍는 등 즐길 거리가 가득합니다. 브런치부터 간단한 스낵까지 다양한 음식과 음료도 제공합니다....",
+          "author": "Jaymee Sablaya",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다양한 활동을 즐길 수 있는 훌륭한 워크숍 장소입니다. 직원들도 매우 친절하고 도움이 많이 됩니다. 실내외 공간이 모두 마련되어 있으며, 워크숍 중에 음료나 디저트를 주문해서 즐길 수도 있습니다. 다만, 위층에 있는 '이상한 나라의 앨리스' 테마 사진 촬영 공간은 추가...",
+          "author": "Khaohom Achiraya",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "싸얌 앳 싸얌 디자인 호텔",
+      "cat": "바",
+      "lat": 13.7474361,
+      "lng": 100.52697219999999,
+      "buzz": 67,
+      "area": "Khwaeng Wang Mai",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다채롭고 세련된 객실을 갖춘 트렌디한 숙박시설로 북적이는 바, 루프탑 레스토랑, 시내 전망의 수영장이 있습니다.",
+      "summary": "다채롭고 세련된 객실을 갖춘 트렌디한 숙박시설로 북적이는 바, 루프탑 레스토랑, 시내 전망의 수영장이 있습니다.",
+      "websiteUri": "https://www.siamatsiam.com/bangkok/?utm_content_GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=11776921437725108806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 217 3000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "참고로 한국인임.\n네셔널 스타디움역이 가까워서 그게 젤 좋았고 위치적으로도 시암역 바로 전 정거장이라 이동이 편했음. 다만 트래픽잼이 매우매우매우 심함 ㅠ 15분거리 1시간10분씩 걸림 ㅋㅋ\n후기 가끔보면 더럽단말 있어서 걱정했는데 매우 깨끗했고 화장실도 깨끗했음.\n샤...",
+          "author": "졔졔졔",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "태국 3번째 여행에 시암쪽은 처음인 와중에 잡은 숙소이고 4박 5일로 머무는데 적당히 만족했습니다.\n\n위치상으로는 MBK센터, 시암파라곤과 같은 도로 라인에 1km도 안되는 거리라서 접근하기 좋습니다.\n\n호텔내 고객층은 70% 이상이 서양인들이고,\n머물면서 한국인 고객...",
+          "author": "이로이",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "7월 여행이어서 수영장이 뇌우치면 이용 불가함. 덕분에 2번 허탕침 ㅜㅠ 대신 인피니티 풀이고 야경이 좋다...고 함...\n객실에서 보는 시티뷰도 나쁘지 않고 위치가 깡패임.\n대신 헤어드라이어는 tv 아래 서랍에 있다고 크게 써있음에도 보통...거기 없어서 인지 못함....",
+          "author": "JIHO LEE",
+          "time": "8달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "누보 시티 호텔",
+      "cat": "인도식",
+      "lat": 13.7627875,
+      "lng": 100.4994304,
+      "buzz": 67,
+      "area": "Khwaeng Ban Phan Thom",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "캐주얼한 객실과 스위트룸을 갖춘 편안한 호텔로 루프탑 수영장과 바, 2개의 할랄 음식 전문점을 운영하고 있습니다.",
+      "summary": "캐주얼한 객실과 스위트룸을 갖춘 편안한 호텔로 루프탑 수영장과 바, 2개의 할랄 음식 전문점을 운영하고 있습니다.",
+      "websiteUri": "https://www.nouvocityhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=476143131538209370&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 282 7500",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기 누보시티 호텔 가격대비 훌륭합니다.\n조식 훌륭하고 직원 서비스 친절합니다.\n특히 오늘 남편 생일이어서 서비스 요청했더니 예쁘고 정성껏 꾸며진 케잌을 가져와서 직원이 축하송도 불러주어 큰 감동 받았습니다.\n에어컨에서 습한 냄새가 난다고 하니 바로 필터 청소하여 냄새...",
+          "author": "ANGELA SON",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "작년 4월, 그리고 올해 1월 혼여하면서 머물렀어요.\n객실 컨디션은 완벽하진않지만 위치가 좋고 평수가 넓어서 좋아요.",
+          "author": "A my",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "발망치울림 진짜 말도 안됩니다.\n묶는 3일 내내 스트레스 엄청 받았어요\n방빼려다가 직원분들이 정말 친절해서 참고 있었어요.\n아 그리고 모기도 많음.",
+          "author": "도휘성",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baan Kuay Tiew Ruathong",
+      "cat": "레스토랑",
+      "lat": 13.765751799999999,
+      "lng": 100.5394974,
+      "buzz": 66,
+      "area": "Khwaeng Samsen Nai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10102067303692698210&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 86 422 4932",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 9:00 ~ PM 8:30",
+        "수요일: AM 9:00 ~ PM 8:30",
+        "목요일: AM 9:00 ~ PM 8:30",
+        "금요일: AM 9:00 ~ PM 8:30",
+        "토요일: AM 9:00 ~ PM 8:30",
+        "일요일: AM 9:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "대기없이 바로 입장했는데 잠시 후 웨이팅이 생기더라구요. 이 주변 보트누들집 중에서 제일 유명해보여서 갔구요 현지인들도 관광객들도 많이 찾는 곳인거 같아요.\n\n일단 국수 메뉴 다 시켜서 먹어봤는데 저는 소고기 국물있는 버전이 제일 맛있어서 그것만 하나 더 추가해서 먹었...",
+          "author": "N Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "관광객보다 현지인들에게 유명한 보트누들집인 것 같습니다. 가격도 저렴하고 맛도 훌륭했습니다.",
+          "author": "YD Kwak",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "시간을 잘 맞춰 간듯 대기없이 바로 입장. 작은 국수 한그릇 여러 종류 몇가지와 새우교자 주문. 맛도 나쁘지 않았슴. 현지인들도 많음. 작아서 한젓가락이면 다 먹음. 기다려 먹을 맛은 아니고 주변 지나가면 들려볼만함. 풀만 킹 파워에서 설렁설렁 산책하며 다녀감.",
+          "author": "Lee J.H",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Akara Sky Hanuman Bangkok",
+      "cat": "바",
+      "lat": 13.742032499999999,
+      "lng": 100.54625150000001,
+      "buzz": 65,
+      "area": "548 One City Centre",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://akaraskyhanuman.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6533284287355372917&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 888 6332",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 2:00",
+        "화요일: AM 11:00 ~ AM 2:00",
+        "수요일: AM 11:00 ~ AM 2:00",
+        "목요일: AM 11:00 ~ AM 2:00",
+        "금요일: AM 11:00 ~ AM 2:00",
+        "토요일: AM 11:00 ~ AM 2:00",
+        "일요일: AM 11:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "멋진뷰&분위기는 좋지만 말이 안되는 가격정책..\n\n첫방문이면 입장료만 인당 1000바트..인데요..걍 작은 방에서 풍선이랑 사진찍고 야경본 후 61층 루프탑바에 “입장”만 할 수 있는게 1인 1000바트랍니다 .\n루프탑바를 입장권만 파는 곳도 있다니 문화충격이네요 . ...",
+          "author": "BB G",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "one city centre 건물 내부로 들어가면 이 루프탑바의 리셉션으로 가는 길에 대한 안내 표시가 있습니다.\n건물 아래 층에 있는 리셉션에 도착하면 인당 1000바트를 주고 바우처로 교환한 다음에 루프탑 바에 입장할 수 있습니다.\n이 바우처는 음식, 주류 값을 지...",
+          "author": "Youngseok Hyun",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "찾아가는 동선이 좀 어렵습니다.\n하지만 직원분들의 CS가 훌륭하고! 루프탑 분위기는 고급스러우며 훌륭합니다.\n\nOCC 건물이 주변에서 가장 높다보니,\n방콕 시내 뷰를 360도 파노라마 뷰로 감상 할 수 있어요.😃👍🏻",
+          "author": "higher_hwi",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "internet_access": "wlan",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "K. Panich Sticky Rice",
+      "cat": "레스토랑",
+      "lat": 13.7520958,
+      "lng": 100.4983613,
+      "buzz": 65,
+      "area": "Khwaeng Sao Chingcha",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1947년에 문을 연 이래로 정통 태국 디저트, 특히 망고밥으로 유명해진 깔끔한 디저트 가게입니다.",
+      "summary": "1947년에 문을 연 이래로 정통 태국 디저트, 특히 망고밥으로 유명해진 깔끔한 디저트 가게입니다.",
+      "websiteUri": "https://www.facebook.com/Kor-Panich-193628510706972",
+      "googleMapsUri": "https://maps.google.com/?cid=1879480900184167701&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 221 3554",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 5:00",
+        "화요일: AM 7:00 ~ PM 5:00",
+        "수요일: AM 7:00 ~ PM 5:00",
+        "목요일: AM 7:00 ~ PM 5:00",
+        "금요일: AM 7:00 ~ PM 5:00",
+        "토요일: AM 7:00 ~ PM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "태국에서 유명한 식당입니다.\n전 개인 적으로 유명한 밥집이라 하고 싶음.\n망고와 밥을 같이 먹는 집인데 밥이 맛있어요.\n밥이 양념이 되어 있어 약간 초밥 같기도 하고.\n밥만 포장 해서 가는 사람도 많네요.\n한번 먹어 보길 추천 드려요. 가게 옆에 앚아 먹어도 되고 포장...",
+          "author": "강명균 (고구마깡)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "숙소 근처면 와서 먹어도 좋지만 굳이 멀리서 올 필요는 없을듯, 여기보다 망고밥 잘하는 집들 많음. 주인장은 친절하심",
+          "author": "Yewon Kim",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "미슐랭 빕그루망에 몇년째 오른집.\n망고밥, 스티키라이스 1개당 130밧.\n다른사람들은 최고의맛이라고 하는데, 내가 통로에 있는집을 알아서인가.....조금 실망했다.\n근처를 지나면 한번 경험삼아 먹어보는정도.\n다음에 또 갈거같지는 않다.",
+          "author": "노랑마녀",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "noodle",
+      "currency": "THB"
+    },
+    {
+      "name": "나나 커피 로스터 아리",
+      "cat": "카페",
+      "lat": 13.7826347,
+      "lng": 100.54198,
+      "buzz": 64,
+      "area": "Khwaeng Samsen Nai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "펑키한 건물에 들어선 현대적인 공간으로 로스팅 수업을 제공하며 전 세계의 원두를 사용합니다.",
+      "summary": "펑키한 건물에 들어선 현대적인 공간으로 로스팅 수업을 제공하며 전 세계의 원두를 사용합니다.",
+      "websiteUri": "http://www.nanacoffeeroasters.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5348182387316994536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:00",
+        "화요일: AM 7:00 ~ PM 6:00",
+        "수요일: AM 7:00 ~ PM 6:00",
+        "목요일: AM 7:00 ~ PM 6:00",
+        "금요일: AM 7:00 ~ PM 6:00",
+        "토요일: AM 8:00 ~ PM 6:00",
+        "일요일: AM 8:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Le lao 갔다가 코스로 많이들 오시는 듯. 근처에도 평 좋은 카페가 많아 살짝 고민했지만 이동네 온김에 가봐야지 하고 들렀는데 .. 초록 정원 분위기는 좋았으나 실내 너무 정신없고, 커피값이 너무 과하게 비싸단 생각이 드네요. 주문할때부터 그랬는데 실제 맛보고 나니...",
+          "author": "June After",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "2층짜리 공간이랑 야외공간이 있어요. 커피나 빵류 맛은 괜찮지만 가격은 비싼편입니다. 뭐 사실 이런덴 맛보단 분위기 때문에 가는게 크니깐요..\n산미있는걸 좋아해서 문샤인 원두로 추천받아서 먹어봤는데 가격고려할때 솔직히 다시는 그 돈주곤 안먹을것 같아요. 그냥 기본 아아...",
+          "author": "suniko",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "미식의 길은 험난한듯 원두 100g 500바트에 충격적이지만 기대를 해보겠어요 지름신와서 2개샀는데 어떨지\n커피는 푸어오버 문스톤 한잔과 타이티를 시켰어요\n상당히 가격대가 있는 카페라 부가세까지 하니 왠만한 레스토랑 가격이 나오는데 커피는 확실히 괜찮았어요 다만 이걸 ...",
+          "author": "SU KIM",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "On Lok Yun",
+      "cat": "레스토랑",
+      "lat": 13.746988499999999,
+      "lng": 100.50063089999999,
+      "buzz": 64,
+      "area": "72 ถ. เจริญกรุง Khwaeng Wang Burapha Phirom",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "클래식한 서양과 아시아 아침 식사 메뉴, 브런치 메뉴를 소박하면서도 전통적인 레스토랑에서 즐길 수 있습니다.",
+      "summary": "클래식한 서양과 아시아 아침 식사 메뉴, 브런치 메뉴를 소박하면서도 전통적인 레스토랑에서 즐길 수 있습니다.",
+      "websiteUri": "https://www.facebook.com/onlokyun/",
+      "googleMapsUri": "https://maps.google.com/?cid=7367601749156057973&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 85 809 0835",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 2:30",
+        "화요일: AM 6:00 ~ PM 2:30",
+        "수요일: AM 6:00 ~ PM 2:30",
+        "목요일: AM 6:00 ~ PM 2:30",
+        "금요일: AM 6:00 ~ PM 2:30",
+        "토요일: AM 6:00 ~ PM 2:30",
+        "일요일: AM 6:00 ~ PM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행중에 두번이나 들려서 아침먹었어요\n7시반 전까지 가면 웨이팅없는데\n그 이후부턴 웨이팅이 생기더라구요\n같이간 짝꿍님의 멘트로는\n보들보들한 빵이 존맛탱이다 라는 평이 있었습니다.\n현지느낌나면서 적당히 깔끔한 로컬브런치로 먹으려면 아주 좋습니다.\n저는 아이스커피 꼭 추천...",
+          "author": "SM SD",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "토스트전문점인거 같습니다. 하지만 스크램블에 소세지가있는 브랙퍼스트도 있네요. 맛은 그냥 평범한 토스트에요. 몬 놈쏫하고 비슷한 토스트\n인데 개인적으로 몬 놈쏫토스트가 좀더 맛있는거 같아요. 토스트가격은 25밧에서 70밧까지 여러 종류가 있고 커피나 티종류도 판매합니다...",
+          "author": "아야어여으이",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "2024.5.2 아침 방문\n20분 정도 기다려서 들어갔습니다\n달달한 토스트와 잼 알맞게 익은 반숙 계란\n짭짤한 베이컨과 소시지\n모두가 아는 평범하지만 맛있는 맛입니다",
+          "author": "Jaengbae",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "The Mercury Ville @ Chidlom",
+      "cat": "레스토랑",
+      "lat": 13.743445399999999,
+      "lng": 100.5441462,
+      "buzz": 64,
+      "area": "Khwaeng Lumphini",
+      "price": "฿",
+      "rating": "4.2",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "트렌디하고 현대적인 몰로 최신 유행의 패션 부티크, 레스토랑, 루프톱 바가 있습니다.",
+      "summary": "트렌디하고 현대적인 몰로 최신 유행의 패션 부티크, 레스토랑, 루프톱 바가 있습니다.",
+      "websiteUri": "https://www.themercuryville.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3585121809883875254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 658 6218",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "BTS 지상철 칫롬역 바로 앞에 자리하고 있는 초역세권의 머큐리 빌 상가.\n칫롬역 4번출구와 머큐리 빌 3층이 육교로 연결되어 있어서 지상철 이용 시 매우 편리함.\n1층에는 스타벅스와 타코벨, 서브웨이 등과 같은 체인점이 입점해 있고 2층에는 뷰티샵들이 있음.\n총 4층...",
+          "author": "Kunsup S",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "센트럴 칫롬 갔다가 들렀는데 생각보다 좋았던 건 먹는 것 때문… 맛있게 이거 저거 먹었다. 커피는 달달…",
+          "author": "1004 JH",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "Agust\n3층에 있고 자극적이지 않은 음식이 나옵니다\n볶음밥에 지쳐있는 사람들을 위한 음식인것 같습니다. 시그니처메뉴 중 스파게티 종류는 시켜드시지 마세요 태국적인 향이나고 맛이 없습니다.  9번 butterfly pea rice 와 19번 grilled sea ba...",
+          "author": "ANT West",
+          "time": "8년 전"
+        }
+      ],
+      "takeout": true,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "쩨파이",
+      "cat": "태국식",
+      "lat": 13.7525912,
+      "lng": 100.50481889999999,
+      "buzz": 64,
+      "area": "Khwaeng Samran Rat",
+      "price": "฿",
+      "rating": "3.6",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 5.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/jayfaibangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=15540702247320146498&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 223 9384",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 9:00 ~ PM 7:30",
+        "목요일: AM 9:00 ~ PM 7:30",
+        "금요일: AM 9:00 ~ PM 7:30",
+        "토요일: AM 9:00 ~ PM 7:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "해외 여행객에게 시간은 금과 같다. 아무리 미식에 중점을 둔 여행일지라도 소중한 오전 시간을 전부 할애할 만한 식당은 흔치 않은데 만약 미쉐린 1스타라면 이야기가 달라진다.\n\n빕 구르망은 제외하고 이번이 원정 첫 미쉐린 경험이었기에 아침 일찍 서둘러 오전 7시 조금 넘...",
+          "author": "Chanwook Lee",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "그랩기사한테 맛있는곳 가달라해서 갔는데, 가게 외관보고 허름하고, 사람들 줄 많이 서있길래 찐 맛집이다하고 1시간40분기다려서 먹었는데 맛은 있었음, 양도 많고. 근데 계산할때 환율 자세히 계산해보니까 10만원 넘게 나와서 뭔가했는데 미슐랭집이였네요.\n맛은 있는데 분위...",
+          "author": "갓재우",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "세시간 넘게 기다려서 들어가고 음식 나오는데 1시간 걸렸습니다\n그래도 맛은 있더라구요. 오히려 너무 안기다리고 먹었으면 더 맛있게 먹었을 것 같아요.\n유명 셰프의 요리를 직접 맛볼 수 있어 좋았습니다.\n대기가 너무 길긴합니다.",
+          "author": "OLAola you",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 3
+    },
+    {
+      "name": "센타라 라이프 호텔 방콕 프라나콘",
+      "cat": "레스토랑",
+      "lat": 13.761678799999999,
+      "lng": 100.50412229999999,
+      "buzz": 63,
+      "area": "78 Prajatipatai Boripat Rd",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Laid-back hotel featuring an outdoor pool & a fitness room, along with an airy r",
+      "summary": "Laid-back hotel featuring an outdoor pool & a fitness room, along with an airy restaurant.",
+      "websiteUri": "https://www.centarahotelsresorts.com/centra/cbp",
+      "googleMapsUri": "https://maps.google.com/?cid=17573329859420819607&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 022 6336",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "너무 만족했습니다. 7박 예약했는데 모든 직원분들이 친절했고 방 컨디션도 너무좋았어요. 주변에 예쁜 카페 레스토랑도 많고 카오산이나 람부뜨리도 가까워요. 수영장도 잘 관리되어있고 방콕 오면 또 이용할거에요!! All of the hotel staff were incre...",
+          "author": "M Y",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "카오산로드에서 좀 멀지 않나 생각했는데 다녀보니  충분히 걸어다닐만 한 거리였습니다. 근처에 쩨파이나 팁싸마이 등 맛집들도 도보 가능한 거리에 있고요.\n여기는 숙소가 1,2동으로 분리되어 있는데 첫날 친구들이 먼저 와서 묵고있던 방을 찾지못해 카운터에 물어봤더니 룸까지...",
+          "author": "Ilrai Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치, 가격, 서비스 모두 만족스러웠습니다. ㅎㅎㅎ센타라 계열사 호텔인데 평일 기준 6~7만 원대에 퀄리티가 너무 좋은 것 같아요. 체크인은 공식 사이트로 예약하면 24시간 스테이가 가능해 밤비행기 타시거나 하면 0.5박 안해도 되는게 진짜 특 장점같아요... 그리고 ...",
+          "author": "ny song",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "빠니 꿍채남쁠라",
+      "cat": "해산물",
+      "lat": 13.7428894,
+      "lng": 100.5237008,
+      "buzz": 63,
+      "area": "36 ซอย จุฬาฯ 14 Khwaeng Wang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://lin.ee/M7WSF4x1",
+      "googleMapsUri": "https://maps.google.com/?cid=15588411079948792466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 90 646 9224",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 4:00~9:00",
+        "수요일: PM 4:00~9:00",
+        "목요일: PM 4:00~9:00",
+        "금요일: PM 4:00~9:00",
+        "토요일: PM 4:00~9:00",
+        "일요일: PM 4:00~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "주말 저녁 6시 30분쯤에 갔는데 대기 줄이 한 15미터 정도 되었던 거 같습니다. 근데 대부분 테이크아웃 주문이라 줄이 금방금방 빠져 10분 정도 기다린 후에 주문할 수 있었습니다.\n여기는 새우가 크고 탱탱하여 식감이 좋았습니다.",
+          "author": "Youngseok Hyun",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글 지도 구경하다가 만나게된 집. 5시 오픈인데 오픈하자마자 줄을 엄청선다. 어플로 주문하시는지 주문하고 오는 사람들도 많고 기다려서 주문하는 사람도 많다. 생굴과 생새우를 태국식 바질? 민트? 소스에 버무린 해산물 생 샐러드 같은 음식이다. 꼭한번 먹을만하니 꼭 드...",
+          "author": "아수라발발이",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "신기한 음식",
+          "author": "areum an",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "로즈우드 방콕",
+      "cat": "레스토랑",
+      "lat": 13.743345500000002,
+      "lng": 100.54896269999999,
+      "buzz": 61,
+      "area": "Khwaeng Lumphini",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 고급 호텔로 레스토랑 2곳, 트렌디한 바, 수영장, 스파를 갖추고 있습니다.",
+      "summary": "세련된 객실을 갖춘 고급 호텔로 레스토랑 2곳, 트렌디한 바, 수영장, 스파를 갖추고 있습니다.",
+      "websiteUri": "https://www.rosewoodhotels.com/en/bangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=8558863544405539321&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 080 0088",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "직원분들도 엄청 친절하고 좋아요 조식드시는거  추천드립니다 소고기 수프 누들 무조건 추천 한국사람들이 좋아할만한 음식이에요 짜지도 않고 맛있습니다 그리고 되게 세련되고 내부도 엄청 깨끗해요 또 가고싶은 호텔입니다",
+          "author": "만두왕",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "3박을 숙박하였습니다.\n호텔이 아기자기하고 예쁩니다. 한국 롯데호텔 신관 이그제큐티브와 느낌이 비슷합니다. 호텔 직원들이 매우 친절하고 항상 미소로 반겨주어 좋았습니다.\n\n다만 첫날 청소 상태가 아쉬웠습니다. 카페트가 청소하기 어렵긴 하지만 뭉친 머리카락 뭉치가 나와 ...",
+          "author": "jiyeon Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "#.1\n3일간의 태국출장을 위해 숙박했습니다. Bannakarn House, Premier Suite King, Deluxe King Room - 총 3개의 룸을 이용했습니다. 그 동안 다녀봤던 호텔 중 최고급의 모던 부띠크 호텔입니다. 객실에 준비해 둔 과일과 Bak...",
+          "author": "나윤채",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baan Suan Sathon",
+      "cat": "태국식",
+      "lat": 13.7195684,
+      "lng": 100.55131329999999,
+      "buzz": 59,
+      "area": "Khwaeng Thung Maha Mek",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100063890090273&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=11289889600224676308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 99 282 4777",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 11:00",
+        "화요일: AM 10:30 ~ PM 11:00",
+        "수요일: AM 10:30 ~ PM 11:00",
+        "목요일: AM 10:30 ~ PM 11:00",
+        "금요일: AM 10:30 ~ PM 11:00",
+        "토요일: AM 8:30 ~ PM 11:00",
+        "일요일: AM 8:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "와 너무 좋네요.\n음료 값은 있지만 정말 올만한 가치가 있어요.\n나무 좋아하는 저에게는 최고의 장소에요👍👍\n\n나무 속에 있으니 하나도 안더워요 ;)\n그리고 실내도 있으니까 더위 많이 타는 분들은 실내로 들어가심 됩니다\n\n그리고 수박주스 통에 나오는거 진짜 맛있어요 ...",
+          "author": "Gail",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "수분기 가득한 숲속에 온 기분! 조경을 잘 해놨습니다! 음식음 생각보다 나쁘지 않았습니다. 사진찍기에 아주 적합하게 이쁘게 나옵니다. 맛은 맛있는데 계속먹게되지 않는 중간 정도입니다 :)\n테이블은 나무로 되어있고 개미들이 떨어진 음식을 열심히 주워가더라구요. 귀여웠습니...",
+          "author": "Hoonil Kim",
+          "time": "11달 전"
+        },
+        {
+          "rating": 3,
+          "text": "요즘 인스타에 핫하게 떠오르며 한국인들사이에 많이 유명하지 않아 찾아 가보았으나... 한국인들 이미 3팀 점령해 계시고, 신상이 아닌 아주 낡은 카페였던...\n인스타 사진빨이었네요....\n대신 땡모반, 파인애플 쥬스는 과일을 통으로 내줘서 이색적이고 맛있었어요.\n커피는...",
+          "author": "양창열",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 쿼터 호텔 후알람퐁 by UHG",
+      "cat": "중식",
+      "lat": 13.7374762,
+      "lng": 100.51540849999999,
+      "buzz": 59,
+      "area": "Khwaeng Talat Noi",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "맵시 있는 객실과 스위트룸을 갖춘 세련된 호텔로 중식당, 바 2곳, 수영장, 헬스장, 스파가 있습니다.",
+      "summary": "맵시 있는 객실과 스위트룸을 갖춘 세련된 호텔로 중식당, 바 2곳, 수영장, 헬스장, 스파가 있습니다.",
+      "websiteUri": "http://www.quarterhualamphong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7861415625989440574&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 092 7999",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mrt 후알람퐁과  후알람퐁 중앙역에도 가깝고 좋네요.\n\n뷰도 가격 대비 아주 훌륭합니다.\n시설은 연식이 되보이지만 크게 신경쓸 정도 아니고요.\n\n웰컴 드링크 티켓도 주고 수영장 헬스장도 있어요.\n\n체크인 체크아웃시에도 짐 맡아 주고, 무료로 짐 무게 재는 저울까지 있...",
+          "author": "무간도",
+          "time": "8달 전"
+        },
+        {
+          "rating": 3,
+          "text": "차이나타운이 가까웠고, 아고다 항공하고 묶어서 한번에 결제했다. 1박당 8~9만원 한 것 같다(트윈룸,). 설 전 날이라서 좀 비쌌다보다. 한 5~6만원 정도면 적당하지 않을까 싶다.\n이름을 보고 뭔가 되게 괜찮은 호텔 체인의 지점이라고 생각했다. 중국계열의 호텔이며 ...",
+          "author": "Simon Yun",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "객실이 너무 낡았고 객실 정비도 잘 되어 있지 않아 곰팡이와 먼지 그리고 냄새가 난다.\n절반 이상의 객실이 주차장으로 창문이 막혀있다. 호텔에서 방을 교체 하려면 2000THB 가 추가된다.\n일방통행 길과 큰길로 인해 오히려 교통이 불편했다.\n1일차는 소음 2차는 모기...",
+          "author": "June Y",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Copper Beyond Buffet Gaysorn Amarin",
+      "cat": "레스토랑",
+      "lat": 13.743693799999999,
+      "lng": 100.5413349,
+      "buzz": 57,
+      "area": "Unit 3F-s06",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/CopperBeyondBuffet",
+      "googleMapsUri": "https://maps.google.com/?cid=14382095416208227983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 61 140 1819",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 5:00~7:00, PM 7:30~9:30",
+        "화요일: AM 11:30 ~ PM 2:00, PM 5:00~7:00, PM 7:30~9:30",
+        "수요일: AM 11:30 ~ PM 2:00, PM 5:00~7:00, PM 7:30~9:30",
+        "목요일: AM 11:30 ~ PM 2:00, PM 5:00~7:00, PM 7:30~9:30",
+        "금요일: AM 11:30 ~ PM 2:00, PM 5:00~7:00, PM 7:30~9:30",
+        "토요일: PM 12:30~2:30, PM 5:00~7:00, PM 7:30~9:30",
+        "일요일: PM 12:30~2:30, PM 5:00~7:00, PM 7:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주 만족스런 뷔페입니다.\n무조건 재방문 예정이에요.\n특히 잘 드시는 분께서는 아주 좋은 선택이 될 것이에요.\n대체로 괜찮았으나, 타국 음식과 태국남부 음식은 맛이 별로였네요.\n재료자체가 매우 신선하고, 본인 취향을 고려하여 주문을 맞추면 꽤 만족스럽습니다.\n해산물 정...",
+          "author": "이연섭",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "방콕 중심가에 위치한 럭셔리 뷔페\n주문한 음식들 모두 아름답고\n우아한 그릇에 담겨 자리로 가져다 준다.\n예약 후 먼저 체크인하고 테이블 번호를\n받고 대기하면 시간에 맞춰 오픈한다.\n대기하는 동안 차트라뮤 타이밀크티스무디를\n제공해준다.\n자리에 가면 개인 물컵이 있어서\n물...",
+          "author": "yatt jjang",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "뷔페 고민하다가 추천이 너무 많아서 예약하고 갔습니다. 겉보기에 음식은 매우 좋아 보이는데, 입맛에는.맞지 않았어요. 생각 보다 전부 너무 짜고, 시푸드는 비린 맛이 강하게 났습니다. 와이프가 굴은 정말 맛있게 먹었고, 생선류 요리들은 비려서 먹기가 너무 힘들었어요.\n...",
+          "author": "We are the future",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 마켓 방콕",
+      "cat": "레스토랑",
+      "lat": 13.7477612,
+      "lng": 100.5412712,
+      "buzz": 57,
+      "area": "Khwaeng Lumphini",
+      "price": "฿",
+      "rating": "4.1",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "패션 부티크, 레스토랑, 카페, 북적이는 푸드코트가 있는 캐주얼하고 세련된 쇼핑몰입니다.",
+      "summary": "패션 부티크, 레스토랑, 카페, 북적이는 푸드코트가 있는 캐주얼하고 세련된 쇼핑몰입니다.",
+      "googleMapsUri": "https://maps.google.com/?cid=165576976950314130&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 209 5555",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "더 마켓안에 있는 그릇가게 톤포를 방문하기 위해 갔었습니다. 사장님이 너무 친절하시구 QR결제를 잘 모르셔서 카드 결제를 했습니다.\n다른 쇼핑몰보다 상대적으로 사람이 많이 없었구요. 점포들도 많이 빠진 상태같았어요. 바로옆 빅씨 마트는 귀국 전 구매할 물건이 많이 있어...",
+          "author": "HEAMIN",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "주변 쇼핑몰보단 소소",
+          "author": "1004 JH",
+          "time": "1주 전"
+        },
+        {
+          "rating": 3,
+          "text": "스벅, 애프터유, 타이거 밀크티 같은 브랜드 체인점이 가득한 곳.\n그런데 절반 이상의 점포가 비어있는 곳.\n\n애프터유 대기하기 싫은 사람은 여기서 먹으면 될듯",
+          "author": "gs r",
+          "time": "3년 전"
+        }
+      ],
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "BBQ RoofTop River View",
+      "cat": "레스토랑",
+      "lat": 13.7396479,
+      "lng": 100.500344,
+      "buzz": 55,
+      "area": "216 ถนน ทรงวาด แขวง จักรวรรดิ",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100095313998321&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=2342567601280569335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 789 9545",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 12:00",
+        "화요일: PM 3:00 ~ AM 12:00",
+        "수요일: PM 3:00 ~ AM 12:00",
+        "목요일: PM 3:00 ~ AM 12:00",
+        "금요일: PM 3:00 ~ AM 12:00",
+        "토요일: PM 3:00 ~ AM 12:00",
+        "일요일: PM 3:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "시원한 강 바람 맞으며 무카타 먹을 수 있는 집. 언제부터인가 한국인들이 많아졌다. 좀 늦게 식사시간 피해가면 웨이팅도 없고, 강가 옆에 앉을 수 있음. 일요일 밤 9시 넘어서 갔더니 생각보다 사람 많이 없었음. 밤에는 유람선들이 엄청 다닌다. 낮에는 해가 뜨거워서 비...",
+          "author": "뚜밍쏨",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "태국식 바비큐집 입니다\n강을끼고있어서 경치가좋고 야경을 볼수있어서 좋은곳입니다\n쏨땀을 직접 조리해먹을수가 있어서\n재미난경험을 해볼수도 있습니다\n야채 와 고기 새우등은 무한으로 3시간동안 먹을수가 있고 음료는 따로결재해야 합니다\n넓은좌석을 가지고있지만 손님이 많은곳이라\n...",
+          "author": "홍종표",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "리뷰 보고 가지 말까 고민 했는데\n\n고기질이 생각보다는 괜찮습니다\n\n특히 삼겹이 젤 맛있었습니다\n\n종류도 꽤 많았고요\n\n대신 야경이 엄청 멋있진 않아요 ..\n\n소고기는 샤브로 돼지는 구이로 드심이..\n\n수박은 나오는 텀이 길어요\n\n나올때 넉넉히 가져 오세요",
+          "author": "Woong e",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chula 50 Kitchen",
+      "cat": "태국식",
+      "lat": 13.734214800000002,
+      "lng": 100.5273656,
+      "buzz": 55,
+      "area": "262 ซ. จุฬาลงกรณ์ 50 Khwaeng Wang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100089610135872&locale=th_TH",
+      "googleMapsUri": "https://maps.google.com/?cid=10178305840772027972&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 87 295 5929",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 7:00",
+        "화요일: AM 7:00 ~ PM 7:00",
+        "수요일: AM 7:00 ~ PM 7:00",
+        "목요일: AM 7:00 ~ PM 7:00",
+        "금요일: AM 7:00 ~ PM 7:00",
+        "토요일: AM 7:00 ~ PM 7:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "사진에 밥이 같이있는거 고르세요. 밥이 없으니까 간이 좀 쎈 느낌이네요. 밥 추가로 시켜서 먹으니 맛있어요. 타이차도 한잔 시켜주고. 새우완탕은 비추해요. 맛이 없는건 아닌데 새우가 들어간건지 잘 모르겠는맛이랄까요..ㅎㅎ\n여기 갈때는 MRT로 Samyan역에 내려서 가...",
+          "author": "DaeHyun Jung",
+          "time": "1주 전"
+        },
+        {
+          "rating": 3,
+          "text": "처음 커리소스를 먹을땐 순하다는 느낌이었다가 계란찜이나 오믈렛에 커리를 약간 섞은 맛? 주객이 전도된... 게도 너무 오래 튀겨서 게살의 수분기가 빠져 식감이 안좋네요. 이번 음식여행에서 푸팟퐁커리만 여섯번째 경험인데 가장 별로였습니다.",
+          "author": "goodmorning hoian",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대기 하는 사람들 많긴 했는데 금방 들어갔습니다.\n가게가 옆에도 있더라구요. 여러명이 가서 다양하게 음식 시켰는데 다 맛있었어요. 현지인들도 많이 와서 찐맛집이라고 생각하고 갔는데 역시나 맛있었어요~ 차이티도 찐하고 따로 카페 갈 필요없이 배부르게 잘 먹고 왔어요!! ...",
+          "author": "김나리",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "쏨쏨 씨푸드",
+      "cat": "해산물",
+      "lat": 13.7466887,
+      "lng": 100.5237356,
+      "buzz": 54,
+      "area": "Khwaeng Wang Mai",
+      "price": "฿",
+      "priceRange": "฿400~฿600",
+      "rating": "4.3",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.wongnai.com/restaurants/393576lQ-%E0%B8%AA%E0%B9%89%E0%B8%A1%E0%B8%AA%E0%B9%89%E0%B8%A1-%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94",
+      "googleMapsUri": "https://maps.google.com/?cid=5617696477233151&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 98 996 5328",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:30~10:00",
+        "화요일: PM 12:30~10:00",
+        "수요일: 휴무일",
+        "목요일: PM 12:30~10:00",
+        "금요일: PM 12:30~10:00",
+        "토요일: PM 12:30~10:00",
+        "일요일: PM 12:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "사람들이 모여있길래 얼결에 구경하다가 번호표 받아서 바로 들어왔습니다. 아래후기보니 중국인 SNS 맛집이라더니 중국분들이 많은 이유가 있었군요.\n향이 강한 로컬음식이 아니여서 호불호 없이 드실수 있습니다. 혼자여서 이것저것 못먹었지만 다 아는 맛일것 같아요ㅎㅎ 깔끔한 ...",
+          "author": "snagmi park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "2층짜리 건물로 가면 시원하게 식사 가능합니다. 근데 2층으로 가래서 2층 가려니 나가라고 하고 건물이 따로 있다는건 얘길안해줘서 헤멤. 직원들이 영어가 하나도 안되는데 중국어로 자꾸 말함ㅋㅋㅋㅋㅋ똠얌은 고수가 기본으로 들어가는데 건더기가 부족한 느낌. 라임맛은 충분....",
+          "author": "이지호",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "전반적으로 만족스럽습니다. 중화풍 태국 음식점인 것 같습니다. 게살 오믈렛은 한국인이라면 누구나 좋아할 맛입니다.\n\n똠얌을 시켰더니, 태국의 풍미를 좋아하는 저는 만족했는데, 식구들은 향이 좀 강하다고 평가했습니다. 근처에 계시면 한번쯤 오실만한 식당입니다. 게찜과 같...",
+          "author": "이강호",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "로얄 벤자 호텔",
+      "cat": "태국식",
+      "lat": 13.7450485,
+      "lng": 100.55464169999999,
+      "buzz": 52,
+      "area": "39 ถนน สุขุมวิท ซอย 5 แขวง คลองตันเหนือ Watthana",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "야외 수영장, 레스토랑, 로비 바, 조식을 이용할 수 있는 우아한 고층 호텔입니다.",
+      "summary": "야외 수영장, 레스토랑, 로비 바, 조식을 이용할 수 있는 우아한 고층 호텔입니다.",
+      "websiteUri": "https://www.royalbenjahotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14783424578807116989&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 655 2920",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "호텔 자체는 좋지만 위치가 쓰레기예요 아랍타운 안쪽에 있어서 치안도 별로고 여자 지나가면 엄청 쳐다봄 거기다 나나역쪽으로 가면 엄청 큰 유흥가 있어서 가족여행으로는 절대 추천하지않아요",
+          "author": "전주원",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "조식,객실 위생,모든게 완벽합니다.\n나나역 터미널21 걸어가기 좋습니다.",
+          "author": "jongmun yoon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아랍 거리에 위치하고 있는 꽤 오래되었지만 깔끔한 호텔입니다. 31층 중 22층에 머물렀는데 도시 전망이 정말 멋졌습니다. 나나역에서 걸어서 5분정도라서 아속역 쇼핑센터, 시암월드 등 걸어서 방문할 수 있는 곳이 많았습니다.",
+          "author": "박인숙",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "능 놈 누아 반탓텅",
+      "cat": "베이커리",
+      "lat": 13.7422279,
+      "lng": 100.52293189999999,
+      "buzz": 52,
+      "area": "Khwaeng Pathum Wan",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/nueng.nom.nua/",
+      "googleMapsUri": "https://maps.google.com/?cid=5829930960288491277&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 093 9111",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 1:00",
+        "화요일: PM 4:00 ~ AM 1:00",
+        "수요일: PM 4:00 ~ AM 1:00",
+        "목요일: PM 4:00 ~ AM 1:00",
+        "금요일: PM 4:00 ~ AM 1:00",
+        "토요일: PM 4:00 ~ AM 1:00",
+        "일요일: PM 4:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "솔직히 웨이팅은 진짜 하지마세요. .\n이미 한국에서도 먹어보신 맛이에요. 잘 구운 식빵 조각에 찍어먹는 소스가 같이 나오는데 맛이 없는건 아니지만 디저트 맛집이라고 하기엔 너무 그냥 식빵이에요. 달달한 후식 먹고 싶을때 한 번 가보는건 추천드립니다.",
+          "author": "ora o",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "반탓텅 거리에서 가장 유명한 가게!\n디저트로 유명한 집으로 오후 4시 오픈런 필수\nQueQ앱으로 반경 2km 정도 안에서 웨이팅 가능\n\n바삭한 빵에 부드러운 크림이 환상궁합\n더울때 우유 슬러시와 같이 먹으면 꿀조합\n우유보단 슬러시 추천",
+          "author": "지선Anastasia",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 인기가 많아서 웨이팅 필수인곳\n우유 고르고, 다시 빵과 디핑소스 선택!\n숙소에가져와 먹었더니 좀식었지만 맛있네요\n뭐때문에 인기지 싶지만 은근 맛있긴 하네요",
+          "author": "신동훈",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "korean",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "LV The Place Bangkok - Le Café Louis Vuitton",
+      "cat": "카페",
+      "lat": 13.7439979,
+      "lng": 100.5413947,
+      "buzz": 52,
+      "area": "Unit A",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "956",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 956건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://th.louisvuitton.com/tha-th/magazine/articles/lv-the-place-bangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=2119687589987002712&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 98 279 5240",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:30",
+        "화요일: AM 10:00 ~ PM 7:30",
+        "수요일: AM 10:00 ~ PM 7:30",
+        "목요일: AM 10:00 ~ PM 7:30",
+        "금요일: AM 10:00 ~ PM 7:30",
+        "토요일: AM 10:00 ~ PM 7:30",
+        "일요일: AM 10:00 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "LV The Place Bangkok\n\nตอง\n​\n방콕 루이비통 카페 방문\nLV The Place Bangkok - Le Café Louis Vuitton\n​\n태국의 심장, 방콕 사뭇송크람 지역에 위치한 가이손 빌리지(Gaysorn Village, 가이손 )\n위치한 루...",
+          "author": "RS신화트래블 THAISHINHWA",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "24년3월2일\n분위기 최고 케익도 맛있었습니다\n예약이 된다면 한번 가보세요",
+          "author": "MINSEONG BAEK",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "굳이 삐싸게 먹을 정도는 아닌거 같아요 ㅋ\n인스타용? ㅋㅋㅋ\n전시만 보셔도 너무 좋아요 ~~선물도 주고 ㅋㅋ",
+          "author": "berry Kim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "internet_access": "wlan",
+      "currency": "THB",
+      "priceLevel": 4
+    }
+  ]
+}

@@ -1,0 +1,1298 @@
+{
+  "id": "prague",
+  "name": "Prague",
+  "nameKo": "프라하",
+  "lat": 50.0755,
+  "lng": 14.4378,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:54.913Z",
+  "brief": [
+    "<strong>Duplex</strong> is the hottest in Prague with Buzz 94. <strong>Café Louvre</strong> (Buzz 84) and <strong>Karlovy Lazne - Nightclub</strong> (Buzz 82) follow closely.",
+    "Hot zones in Prague: Václavské nám. 21, Národní 22, Staré Město. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Prague: <strong>Restaurant</strong> (10 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Duplex",
+      "cat": "Bar",
+      "lat": 50.082584,
+      "lng": 14.426568999999999,
+      "buzz": 94,
+      "area": "Václavské nám. 21",
+      "price": "Kč",
+      "rating": "4.8",
+      "reviews": "54.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 54.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 54.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish nightclub featuring well-known DJs & 2 dance floors, plus a terrace with",
+      "summary": "Stylish nightclub featuring well-known DJs & 2 dance floors, plus a terrace with outside seating.",
+      "websiteUri": "https://www.duplex.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=4601695526174652847&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 732 221 111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 PM – 5:00 AM",
+        "Tuesday: 10:00 PM – 5:00 AM",
+        "Wednesday: 10:00 PM – 5:00 AM",
+        "Thursday: 10:00 PM – 5:00 AM",
+        "Friday: 10:00 PM – 5:00 AM",
+        "Saturday: 10:00 PM – 5:00 AM",
+        "Sunday: 10:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really nice club! We had such a fun night out, great music, good vibes, and two different DJs with awesome playlists throughout the night. The place f...",
+          "author": "Ana-Maria Borta",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We paid 400 CZK for entry, but if you keep your ticket, you can get in for free the next day — a nice little bonus. There was quite a long queue at th...",
+          "author": "Ayşenur",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really nice club, We especially recommend for tourists, as it was full of people from all around the world to have a good time with,\nDrinks get 4 star...",
+          "author": "IlToto _",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Café Louvre",
+      "cat": "Cafe",
+      "lat": 50.0820693,
+      "lng": 14.4186192,
+      "buzz": 84,
+      "area": "Národní 22",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč600",
+      "rating": "4.6",
+      "reviews": "22.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 22.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant 100-year-old cafe with large windows & separate Czech breakfast, lunch &",
+      "summary": "Elegant 100-year-old cafe with large windows & separate Czech breakfast, lunch & dinner menus.",
+      "websiteUri": "http://www.cafelouvre.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=8752616699535741001&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 224 930 949",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:30 PM",
+        "Tuesday: 8:00 AM – 11:30 PM",
+        "Wednesday: 8:00 AM – 11:30 PM",
+        "Thursday: 8:00 AM – 11:30 PM",
+        "Friday: 8:00 AM – 11:30 PM",
+        "Saturday: 9:00 AM – 11:30 PM",
+        "Sunday: 9:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an absolutely wonderful experience at Café Louvre in Prague. The food was truly amazing and exceeded our expectations. Everything we tried was ...",
+          "author": "mb",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The menu seems to be changed seasonally. I asked for recommendations for traditional Czech desserts after seeing the temporary menu, and they said the...",
+          "author": "전우린",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visited Café Louvre and it truly felt like stepping back in time. The elegant décor, the refined service, and the way the food was presented on bea...",
+          "author": "Xhulia Plaku",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Karlovy Lazne - Nightclub",
+      "cat": "Bar",
+      "lat": 50.08538970000001,
+      "lng": 14.413903999999999,
+      "buzz": 82,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.5",
+      "reviews": "22.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 22.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "A sizable building converted into a sprawling nightclub spread over 5 floors.",
+      "summary": "A sizable building converted into a sprawling nightclub spread over 5 floors.",
+      "websiteUri": "http://www.karlovylazne.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=4524823619507243616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 222 220 502",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 PM – 4:00 AM",
+        "Tuesday: 10:00 PM – 4:00 AM",
+        "Wednesday: 10:00 PM – 4:00 AM",
+        "Thursday: 10:00 PM – 4:00 AM",
+        "Friday: 10:00 PM – 5:00 AM",
+        "Saturday: 10:00 PM – 5:00 AM",
+        "Sunday: 10:00 PM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best clubs I have visited! It s the biggest club in Central Europe, 7 floors, all floors different music and vibe is amazing. Definitely a ...",
+          "author": "Ena Ćurić",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "A kind of a deception when you come and you learn there is only 2 of 8 floors, i dont know why the other floors were closed so i wanna talk bout the o...",
+          "author": "Raphaël Valignat",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Maybe we are the weird ones but it's nothing special.  450c for  this club it's not worthy.  Just for the ice club experience and only to  take pictur...",
+          "author": "ar kar",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "U Glaubiců",
+      "cat": "Restaurant",
+      "lat": 50.087656599999995,
+      "lng": 14.4035272,
+      "buzz": 80,
+      "area": "Malostranské nám. 266/5",
+      "price": "Kč",
+      "priceRange": "Kč200~Kč800",
+      "rating": "4.6",
+      "reviews": "19.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 19.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Old-world pub with vaulted ceilings & a cellar, offering hearty Czech eats, brew",
+      "summary": "Old-world pub with vaulted ceilings & a cellar, offering hearty Czech eats, brews & outdoor seats.",
+      "websiteUri": "https://uglaubicu.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3724221959919835487&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 257 532 027",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited this spot around 1:00 PM on a Monday, and the place was absolutely buzzing. Since we were a group of five, we had a bit of a long wait to g...",
+          "author": "Travis Hydzik",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visited U Glaubiců without a reservation and were warmly welcomed straight away. Despite the restaurant being busy, the hospitality was genuine and...",
+          "author": "Terinka Kubova",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came in the evening and the place was pretty busy. After a short wait we were taken through to the dungeon on the bottom floor. It was actually pre...",
+          "author": "SayaToh",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe",
+      "cat": "American",
+      "lat": 50.0866743,
+      "lng": 14.419214400000001,
+      "buzz": 79,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.5",
+      "reviews": "22.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 22.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American cl",
+      "summary": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+      "websiteUri": "https://cafe.hardrock.com/prague/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=8519605458968604086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 228 880 818",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 9:30 AM – 12:00 AM",
+        "Sunday: 9:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I have visited a few times to this particular one. Each time the service has been excellent and made to feel at home. Staff always ask if you would li...",
+          "author": "Mark Stoddart",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "My only problem here is that they weren't actually playing any \"hard rock.\" While they had a Bon Jovi guitar on the wall, I could only count on one ha...",
+          "author": "Timothy B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really nice experience at Hard Rock Cafe Prague. Great atmosphere, comfortable space, and good food with generous portions.\n\nEverything tasted fresh a...",
+          "author": "Svitlana Kramar",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Nový Smíchov Shopping Centre",
+      "cat": "Restaurant",
+      "lat": 50.0731616,
+      "lng": 14.4022526,
+      "buzz": 77,
+      "area": "Smíchov",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "32.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 32.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Brand-name retailers, restaurants, a movie theater & grocery store are the draw ",
+      "summary": "Brand-name retailers, restaurants, a movie theater & grocery store are the draw at this large mall.",
+      "websiteUri": "https://novy-smichov.klepierre.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=12632297976851064495&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 251 511 151",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "In the center of beautiful Prague. The mall has many shops and restaurants. Specially food court has many options. The mall is offering 1 hour free pa...",
+          "author": "Sakhawat Hossain",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The shopping mall is well-regarded. I visited this location with friends during our holiday season at Christmas. We went there daily for dinner due to...",
+          "author": "vrushali Kshirsagar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nový Smíchov is an excellent, versatile shopping centre located right in the Smíchov district. It’s a highly convenient and comprehensive place for sh...",
+          "author": "Bao Tran",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lokál Dlouhááá",
+      "cat": "Restaurant",
+      "lat": 50.090693099999996,
+      "lng": 14.4257574,
+      "buzz": 76,
+      "area": "Staré Město",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč700",
+      "rating": "4.4",
+      "reviews": "22.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 22.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip restaurant with an industrial decor & a menu of local ingredients cooked to ",
+      "summary": "Hip restaurant with an industrial decor & a menu of local ingredients cooked to order.",
+      "websiteUri": "http://lokal-dlouha.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=206514556876385506&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 734 283 874",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It was really a local restaurant,the day we visit was full of local, and saw a Czech’ ball game competition by chance, the atmosphere was great✨ And t...",
+          "author": "Chung Chung",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We visited Lokál in Prague for a classic Czech pub experience and it did not disappoint. The atmosphere was lively, local, and super authentic — exact...",
+          "author": "Serene Liew",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "A solid place for a traditional meal, though some flavors are an acquired taste. And very quick service\n\n• Strong Beef Soup: Very original taste. Add ...",
+          "author": "İlhan Demir",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Imperial",
+      "cat": "Restaurant",
+      "lat": 50.089798599999995,
+      "lng": 14.432664200000001,
+      "buzz": 75,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "15.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 15.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classy cafe with an upscale vibe & decorated with elaborately carved walls & an ",
+      "summary": "Classy cafe with an upscale vibe & decorated with elaborately carved walls & an art nouveau finish.",
+      "websiteUri": "http://www.cafeimperial.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=11523031547676652521&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 246 011 440",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Save the best for the finale. This is absolutely the best best meal for my entire Budapest-Bratislava-Vienna-Cesky Krumlov -Prague trip.\n\nFood was fan...",
+          "author": "anniexa. c",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Café Imperial is a beautiful century-old café you really shouldn’t miss when visiting Prague. The food is impressive and high-quality — I liked it so ...",
+          "author": "Nhi Bui",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Vito and Aneta were our servers and they were very warm and welcoming. They were also fast on their sevice and very kind.\n\nThe food was also top notch...",
+          "author": "Prodromos Pa.",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "U Fleků",
+      "cat": "Bar",
+      "lat": 50.078945999999995,
+      "lng": 14.416622300000002,
+      "buzz": 75,
+      "area": "Křemencova 11",
+      "price": "Kč",
+      "rating": "4.1",
+      "reviews": "34.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 34.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Famous historic venue with 8 separate dining halls dishing out traditional local",
+      "summary": "Famous historic venue with 8 separate dining halls dishing out traditional local dishes & beer.",
+      "websiteUri": "http://www.ufleku.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=381660454985105650&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 602 660 290",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Restaurant U Fleků was excellent in my opinion.\nThe atmosphere is truly authentic and beautiful\nyou can really feel the spirit of old Prague there.\n\nT...",
+          "author": "Leila yazdii",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Busy Czech traditional restaurant in a heart of Prague. Meals are traditional and well-made, atmosphere is perfect; inviting you to breathe a bit of a...",
+          "author": "Kaye Frelsi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "U Fleků is one of the oldest breweries in Prague, with a documented history going back to 1499.  ￼ The beer here is certainly good, they brew a dark a...",
+          "author": "Vanessa Gonçalves",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kantýna",
+      "cat": "Restaurant",
+      "lat": 50.0835041,
+      "lng": 14.4289189,
+      "buzz": 74,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "13.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 13.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, airy eatery preparing meals made with locally sourced meats, plus sweets",
+      "summary": "Casual, airy eatery preparing meals made with locally sourced meats, plus sweets, wine & draft beer.",
+      "websiteUri": "https://www.kantyna.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=9349203207034510355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 605 593 328",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I had heard about Kantýna before my trip to Prague and really wanted to try it. The bank atmosphere is unique, and the gentleman at the entrance was v...",
+          "author": "Dávid Friedrich",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place! Great price and quality. Went there on the first night of the trip for dinner. The meat was deliciously tender and the additional food ...",
+          "author": "Katerina Jagnuka",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visited on our last day in Prague to get one final fix of authentic Czech food. Kantýna is something special, it’s a bustling, local spot with a un...",
+          "author": "Live Young Live Well",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pork's Mostecka",
+      "cat": "Restaurant",
+      "lat": 50.087506999999995,
+      "lng": 14.406056999999997,
+      "buzz": 74,
+      "area": "Malá Strana",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Pork dishes pair with beer, wine & cocktails at this simple, informal spot with ",
+      "summary": "Pork dishes pair with beer, wine & cocktails at this simple, informal spot with an old-world vibe.",
+      "websiteUri": "http://www.porks.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=10674845057986166516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 725 181 828",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 – 11:30 PM",
+        "Saturday: 12:00 – 11:30 PM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Walked in for dinner and then rolled out. Nice beer hall settings and the food was great. A lot of it! The pork knuckle was insane, meat falling off t...",
+          "author": "Alex Jackson",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing food with generous portions! Every dish is delicious. Staff are incredibly friendly and welcoming, making the whole experience even better. Cr...",
+          "author": "Lisa Y",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was hands down the best meal I've had since arriving in Europe. The service was outstanding, and the flavors of the food were truly exceptional. ...",
+          "author": "김태준",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rudolfinum",
+      "cat": "Cafe",
+      "lat": 50.089956199999996,
+      "lng": 14.4154393,
+      "buzz": 74,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Enduring 19th-century cultural venue with concert halls, an art gallery & exhibi",
+      "summary": "Enduring 19th-century cultural venue with concert halls, an art gallery & exhibition spaces.",
+      "websiteUri": "http://www.rudolfinum.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=16880600726135475298&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 227 059 227",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A truly memorable Christmas experience! The Dvořák Hall is stunning, with excellent acoustics and an elegant atmosphere that perfectly suits classical...",
+          "author": "GEORGE SKOUMPROS",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Rudolfinum is one of Prague’s most elegant landmarks, and at night it becomes even more impressive. Illuminated against the dark sky, the grand fa...",
+          "author": "Araz N. Imanov",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A unique building and a demonstration of Czech art in the neo-Renaissance style. After a significant reconstruction, the Rudolfinum is in beautiful co...",
+          "author": "Adam Soustružník",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ribs of Prague - #1 Ribs & Pork Knuckle Restaurant",
+      "cat": "American",
+      "lat": 50.085282199999995,
+      "lng": 14.421147800000002,
+      "buzz": 70,
+      "area": "Melantrichova 5",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 7.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://ribsofprague.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=2123680721127799314&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 777 878 788",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:30 PM",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We got this place recommended by friends, and it turned out to be a fantastic choice. Ribs of Prague is located a little off the main street, which gi...",
+          "author": "Vadym",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came here for a light snack before bed and that was probably a mistake lol. It shut at 11.30 and we arrive at 10pm so they said we only have 30 min...",
+          "author": "SayaToh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came across Ribs of Prague on Xiaohongshu, where it consistently received great reviews. I honestly wondered if it was just another overrated “Insta...",
+          "author": "Wei Liang Lim",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Havelská Koruna",
+      "cat": "Restaurant",
+      "lat": 50.085509599999995,
+      "lng": 14.4216261,
+      "buzz": 68,
+      "area": "Havelská 501",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč200",
+      "rating": "4.3",
+      "reviews": "17.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 17.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Low-key eatery serving local staples including goulash, meat dishes, fried chees",
+      "summary": "Low-key eatery serving local staples including goulash, meat dishes, fried cheese & fruit dumplings.",
+      "websiteUri": "http://www.havelska-koruna.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=17512045758968464434&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 224 239 331",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Havelská Koruna is a fantastic place to try traditional Czech food in the center of Prague. The concept is simple and practical — you choose your dish...",
+          "author": "Rulita & Nikola",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Havelská Koruna is a great place to try authentic Czech cuisine right in the heart of the Old Town. Because of its central location, there was a long ...",
+          "author": "Gourmet Kong",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is really good! We visited on both days we were in Prague. There you can choose from the fixed menu the option of dish that you want, but I t...",
+          "author": "Maria Clara Amaral Leal",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK"
+    },
+    {
+      "name": "Exhibition center Prague",
+      "cat": "Restaurant",
+      "lat": 50.1063741,
+      "lng": 14.4300188,
+      "buzz": 67,
+      "area": "Výstaviště 67",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 15.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling exhibition hall and grounds including an aquarium, sports facilities &",
+      "summary": "Sprawling exhibition hall and grounds including an aquarium, sports facilities & a museum.",
+      "websiteUri": "https://www.navystavisti.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=3414820451959279490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 702 128 232",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 11:00 PM",
+        "Tuesday: 6:00 AM – 11:00 PM",
+        "Wednesday: 6:00 AM – 11:00 PM",
+        "Thursday: 6:00 AM – 11:00 PM",
+        "Friday: 6:00 AM – 11:00 PM",
+        "Saturday: 6:00 AM – 11:00 PM",
+        "Sunday: 6:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Back in Time :)\n\nVýstaviště Praha Holešovice is a large exhibition ground located in the Holešovice district of Prague. It hosts a variety of events, ...",
+          "author": "Iryna Kabanchuk",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "I went there in July, in the 115th Harley Davidson anniversary. It was a great party, with concerts, a lot of motorcycles in exhibition, a lot of rest...",
+          "author": "Andreia Esteves",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "There’s a original monuments of the Charles Bridge  in side of the building. (Or next building)\nThe location is for tourists!\nLooks awesome and there ...",
+          "author": "Edward Nacchan Bloom",
+          "time": "5 years ago"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Výtopna Railway Restaurant",
+      "cat": "American",
+      "lat": 50.0802002,
+      "lng": 14.428560200000002,
+      "buzz": 67,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.1",
+      "reviews": "18.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 18.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://vytopna.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=10806627385172482236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 775 444 554",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "We made a reservation in advance and were seated immediately, with no waiting time at all. I highly recommend booking ahead, otherwise, the queue can ...",
+          "author": "Bianca Dobra",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very busy on arrival, we had pre booked so experienced no wait time. However lots of people queuing for a table on the stairs! Trains are very unique ...",
+          "author": "Anita",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This restaurant was fun but expensive. Make a reservation! Our son loves trains so it was a no brainer to come here and luckily for us it fit into the...",
+          "author": "Melissa Jensen",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Arkády Pankrác",
+      "cat": "Takeout",
+      "lat": 50.0509485,
+      "lng": 14.4379605,
+      "buzz": 66,
+      "area": "Na Pankráci 86",
+      "price": "Kč",
+      "rating": "4.4",
+      "reviews": "10.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 10.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.arkady-pankrac.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=7961014136214506167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 225 111 119",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Very well organized shopping center. Quiet during the week even in this pre-Christmas period. Nice decoration this year. Great attraction for children...",
+          "author": "Katarina K.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great food court with a wide variety of options from local Czech dishes to international favorites. Perfect spot if you’re with a group and everyone w...",
+          "author": "Anna Krys",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Shopping mall, like any other one around the world. Right sbove Pankrác station, is very convenient. I liked because there is a Decathlon store there....",
+          "author": "Beto",
+          "time": "6 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Naše maso",
+      "cat": "Restaurant",
+      "lat": 50.0908655,
+      "lng": 14.426878900000002,
+      "buzz": 65,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.nasemaso.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=6156858937695005815&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Always a great place to stop by for a proper comfort bite — whether it’s a burger, tartare, pastrami sandwich, sausages, or like this time, a simple m...",
+          "author": "Farangondiet",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was planning to have lunch there. But there was a huge queue and I was short on time so I decided to come back later. Came back at 5:30 but unfortunat...",
+          "author": "Next foodie",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great place to eat. It is actually a butcher shop and deli that also serves sandwiches,  sausages and meat they make on the spot. The place is tiny  ,...",
+          "author": "Ran Wiesel",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Savoy",
+      "cat": "Cafe",
+      "lat": 50.080971999999996,
+      "lng": 14.407299300000002,
+      "buzz": 59,
+      "area": "Vítězná 124/5",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined cafe/restaurant with a lavish wooden interior evoking the First Czechosl",
+      "summary": "Refined cafe/restaurant with a lavish wooden interior evoking the First Czechoslovakian Republic.",
+      "websiteUri": "http://cafesavoy.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=12077709969801474447&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 731 136 144",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I saw Cafe Savoy listed in a few searches for “best brunch in Prague” so decided to give it a try. This place certainly delivers on tasty food, good s...",
+          "author": "Stefanie Green",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience from the beginningto the end! Lives up to all the hype)\n➕ 🌟 Excellent experience from start to finish\n➕ 🤍 Very kind, attentive, and...",
+          "author": "Alisa Voss",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A truly elegant and historic café in Prague with a stunning interior. The high ceilings, classic decor, and traditional atmosphere make you feel like ...",
+          "author": "Rota34",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Manifesto Market Anděl",
+      "cat": "Japanese",
+      "lat": 50.0693051,
+      "lng": 14.4042358,
+      "buzz": 58,
+      "area": "Ostrovského 34",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč700",
+      "rating": "4.4",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.manifestomarket.com/prague/andel/cs/",
+      "googleMapsUri": "https://maps.google.com/?cid=16997943365703292822&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 702 011 638",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A great place to visit whilst in Prague. There's so much great food to choose from. We spent a few hours here just drinking and working our way throug...",
+          "author": "Holly T",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best places for a warm summer night to be in Prague. Great atmosphere, and great variety of foods and drinks with ocasional music and food ...",
+          "author": "Martin Škultéty",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good choices for everyone, even some vegan meals available. You can get what you want from one of the dozen snackbars, from ramen bowls to signature f...",
+          "author": "ChaGam",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grandium Hotel Prague",
+      "cat": "Restaurant",
+      "lat": 50.0822462,
+      "lng": 14.4298726,
+      "buzz": 56,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.4",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished lodging with a free breakfast buffet, plus a stylish noodle restaurant ",
+      "summary": "Polished lodging with a free breakfast buffet, plus a stylish noodle restaurant & a chic bar.",
+      "websiteUri": "http://www.hotel-grandium.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=7344892344000049311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 234 100 111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is a truly classy and modern hotel with an excellent overall experience. The staff were incredibly friendly and welcoming, which made the stay fe...",
+          "author": "Farbod Rokni",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "​The hotel room was extremely spacious, and the water pressure in the shower was excellent.\n\n​I was also very satisfied with the breakfast buffet\n\n​Th...",
+          "author": "lyly Chow",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Our stay at the hotel was overall very good! Everything was spotless, well-maintained, and comfortable. The room was beautiful, nicely designed, and f...",
+          "author": "Mar Kara",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    }
+  ]
+}

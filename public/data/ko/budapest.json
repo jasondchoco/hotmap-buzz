@@ -1,0 +1,1252 @@
+{
+  "id": "budapest",
+  "name": "Budapest",
+  "nameKo": "부다페스트",
+  "lat": 47.4979,
+  "lng": 19.0402,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:16.239Z",
+  "brief": [
+    "<strong>Szimpla Kert</strong>이(가) 부다페스트에서 Buzz 89으로 가장 뜨겁습니다. <strong>Mazel Tov</strong> (Buzz 86)과 <strong>Goulash & Langosh Bar</strong> (Buzz 86)이 뒤를 잇고 있습니다.",
+    "부다페스트의 핫존: Budapest 일대. Buzz 80 이상 <strong>5곳</strong>.",
+    "부다페스트 인기 카테고리: <strong>레스토랑</strong> (8곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Szimpla Kert",
+      "cat": "바",
+      "lat": 47.49696480000001,
+      "lng": 19.063345899999998,
+      "buzz": 89,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft1~Ft12,000",
+      "rating": "4.6",
+      "reviews": "71.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 71.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 71.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "골동품과 폐기된 트라반트 자동차로 꾸민 넓은 펍으로 음악, 음식, 마켓, 정원을 즐길 수 있습니다.",
+      "summary": "골동품과 폐기된 트라반트 자동차로 꾸민 넓은 펍으로 음악, 음식, 마켓, 정원을 즐길 수 있습니다.",
+      "websiteUri": "https://szimpla.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=2771757573889662372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 4:00",
+        "화요일: PM 3:00 ~ AM 4:00",
+        "수요일: PM 3:00 ~ AM 4:00",
+        "목요일: PM 3:00 ~ AM 4:00",
+        "금요일: PM 3:00 ~ AM 4:00",
+        "토요일: PM 12:00 ~ AM 4:00",
+        "일요일: AM 9:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "누구나 무료 입장 가능한 바 입니다.\n맥주는 현지 물가 고려했을때도 합리적이지만\n제공되는 분위기와 라이브 디제잉, 라이브 밴드 등을\n포함하는 가격이기에 오히려 저렴하다고 생각합니다.\n\n이 장소는 폐건물을 개조한 곳으로, 약10개 이상의 바가 연합하여 운영하는것 같습니다...",
+          "author": "Lucidflame",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "맥주는 그냥 맥주고 칵테일은 그냥 칵테일입니다.\n가격은 로컬 펍에 비해 두배 이상 비쌉니다.\n다만 사진 찍기는 정말 좋아요",
+          "author": "이민규",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부다페스트 왔으면 꼭 들러보시면 좋겠습니다.\n내부에서는 매일마다 바뀌는 이벤트가 있고 제가 갔었을 때는 라이브 락밴드가 와서 공연을 했습니다.\n\n폐허를 리모델링한 곳이기에 분위기도 좋습니다.",
+          "author": "송수현",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mazel Tov",
+      "cat": "레스토랑",
+      "lat": 47.5002778,
+      "lng": 19.0655242,
+      "buzz": 86,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.6",
+      "reviews": "39.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 39.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 39.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바 스낵과 샌드위치, 맥주, 따뜻한 음료를 제공하는 밝고 쾌적한 카페 겸 문화 공간으로 정원이 있습니다.",
+      "summary": "바 스낵과 샌드위치, 맥주, 따뜻한 음료를 제공하는 밝고 쾌적한 카페 겸 문화 공간으로 정원이 있습니다.",
+      "websiteUri": "https://mazeltov.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=17697207929575553272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 70 626 4280",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "들어서자마자, 분위기에 매료당했습니다.\n평일목요일  오후1ㅅㅣ 방문하였는데,대기없이 바로입장했으며\n카푸치노와 샌드위치 주문\n감자튀김은 따뜻했고, 카푸치노도 맛이 좋았습니다.\n샌드위치안에 닭고기는 약간의 냄새가 있었습니다.",
+          "author": "김지영",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "셰프의 추천으로 와인이랑 음식을 시켰는데 고기는 질겨서 안짤릴정도라 찢어서 먹을정도고, 턱이아팠습니다. 먹는동안 그리고 서비스 비용으로 아무 말 없이 15퍼센트를 뜯어갔습니다. 가지마세요. 그렇다고 와인 한잔을 8유로 주고 먹을정도도 아닙니다.",
+          "author": "박지민",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "어두운 입구를 지나면서 보이는 확 트인 공간에 조명과 식물, 높은 천장이 더해져 힙한 느낌의 식당입니다. 후무스란 음식을 처음 먹어봤는데 고소한 콩맛에 올리브 오일이 곁들여져 독특했습니다. 양고기는 조금 아쉬웠습니다.",
+          "author": "김주영",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goulash & Langosh Bar",
+      "cat": "레스토랑",
+      "lat": 47.4918218,
+      "lng": 19.0537728,
+      "buzz": 86,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.6",
+      "reviews": "39.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 39.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 39.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.goulashandlangoshbar.hu/en/",
+      "googleMapsUri": "https://maps.google.com/?cid=9139002808778407082&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 70 420 9684",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "볼로네제 랑고스와 맥주를 먹었습니다. 많은 한국인 리뷰처럼 랑고스는 호떡과 찹쌀도너츠의 식감이었습니다. 혼자 먹기에는 매우 커서 절반 정도는 포장을 해야했습니다. 볼로네제 랑고스는 사워크림이 없어서 따로 추가를 했는데 무조건 추천드립니다.",
+          "author": "박서진",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "진짜 리뷰를 잘 안남기는데 다른 분들의 시간, 에너지, 돈 무엇보다도 가장 소중한 기분을 위해 리뷰 남겨요. 주문부터 식사 마지막 결제까지 불쾌한 포인트들이 너무 많았습니다. 일단 맛있는 굴라쉬를 먹고싶어서 검색과 선별을 거쳐 이곳을 선택했습니다. 그런데 주문을 하려고...",
+          "author": "Zzo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Claudia가 정말정말 친절하게 응대해줬어요. 그녀의 호의에 찬사를 보냅니다\n랑고쉬를 시켰는데 정말 컸어요!! 혼자서는 절대 다 못먹을 양입니다 포장해야했어요 claudia가 매콤한 메뉴를 추천해줬는데 뭔가 전통적인걸 먹고싶어서 다른걸 먹었거든요?근데 한국인은 매콤한...",
+          "author": "최세영",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cookie Beacon Brunch",
+      "cat": "브런치",
+      "lat": 47.5022871,
+      "lng": 19.0529026,
+      "buzz": 82,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft14,000",
+      "rating": "4.7",
+      "reviews": "16.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 16.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 16.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://cookiebeacon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9587446514809459133&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 30 688 9438",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 5:00",
+        "화요일: AM 8:00 ~ PM 5:00",
+        "수요일: AM 8:00 ~ PM 5:00",
+        "목요일: AM 8:00 ~ PM 5:00",
+        "금요일: AM 8:00 ~ PM 5:00",
+        "토요일: AM 9:00 ~ PM 5:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기 진짜 씹존맛입니다 눈물 광광흘리며 먹었어요 서비스도 너무 친절하고 특히 Recka라는 직원의 미소가 친절하고 기분을 좋게 만들었습니다 🥹🥹💖💖 헝가리에 온다면 다시 올 것 같아요 에그베네딕트 추천추천 치킨 와플은 살짝 달콤하지만 아주 잘 어우러집니다 아주 ...",
+          "author": "사회과학계열/김단아",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 직원 분들 친절하고 누텔라 쿠키 존맛탱입니다!  스무디는 가격에 비해 양이 조금 아쉬웠고 드실거면 커피 드세요 한국분들",
+          "author": "Ace S.K 기찬",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "개달달하고 존나맛있어요 초코쿠키 포장해가고싶은데 너무배불러서 못하겠어요 치킨와플에 나온 칩 진짜 맛있어요 그리고 루꼴라 존나맛있음 그리고 서버 Reka 너무 친절하고 예뻐요 아 행복해요 입에서 또 침나와요",
+          "author": "박지현",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Retro Lángos Budapest",
+      "cat": "비건",
+      "lat": 47.503227100000004,
+      "lng": 19.0552202,
+      "buzz": 80,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft4,000",
+      "rating": "4.6",
+      "reviews": "19.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 19.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "야외 좌석이 있는 도로변 레스토랑으로 다양한 토핑을 얹은 커다란 헝가리 랑고스 빵을 선보입니다.",
+      "summary": "야외 좌석이 있는 도로변 레스토랑으로 다양한 토핑을 얹은 커다란 헝가리 랑고스 빵을 선보입니다.",
+      "websiteUri": "http://www.retrolangos.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=14252419095435503768&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 30 110 7100",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "직원들이 너무 친절했습니다!\n양파 후레이크를 추가한다는 걸 실수로 마늘 토핑을 추가했습니다..! 하지만 직원 분은 잠시 후에 양파 후레이크를 들고와 무료로 나눠주셨습니다. 감사합니다!\n음식은 좀 느끼해서 거의 남겼습니다. 하지만 한번쯤은 경험하는 것을 추천드려요!\n근데...",
+          "author": "이소연",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "볼로네제, 사워크림&소시지, 콜라1 시켰습니다.\n가격은 9,520포린트가 나왔습니다.\n둘 다 맛있게 먹었습니다.\n한국분들은 한국에서 먹던 사워크림, 소시지 생각하고 먹으면 생각한 맛과 다를 수 있습니다.",
+          "author": "Seongmin Jin",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "헝가리 전통음식? 흔한음식이라고 표현하는 게 맞겠죠? 랑고쉬... 튀긴 도우(?)위에 여러 가지 재료를 토핑해서 먹는 음식이나, 많이 기름지고 짜기때문에 한국인은 경험은 좋으나 여러 번 먹기에는 좀 힘들지 않을까 싶습니다. 그래도 도전~~~!",
+          "author": "아이언.샷!",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HUF"
+    },
+    {
+      "name": "멘자 레스토랑",
+      "cat": "레스토랑",
+      "lat": 47.5039639,
+      "lng": 19.062816500000004,
+      "buzz": 79,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.5",
+      "reviews": "20.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 20.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "정통 굴라시 수프와 비프 스튜를 선보이는 인기 식당으로, 복고풍 가구와 벽지가 특징이며 테라스가 마련되어 있습니다.",
+      "summary": "정통 굴라시 수프와 비프 스튜를 선보이는 인기 식당으로, 복고풍 가구와 벽지가 특징이며 테라스가 마련되어 있습니다.",
+      "websiteUri": "https://www.menzaetterem.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=3899459889282892030&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 30 145 4242",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미리 예약을 하고 방문해서 기다림없이 이용할 수 있었습니다. 음식 맛, 서비스 품질 모두 만족스러웠습니다.  특히, 눈마주칠때마다 웃어주며 필요한건 없는지, 맛은 어떤지 세심하게 챙겨주는 서비스 덕에 더 만족스러웠던 시간이었습니다.",
+          "author": "iammuzel",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "부다페스트 식당을 많이 가봤는데, 특별한 식당 외에는 대부분 무뚝뚝한 편이니, 인종차별이라고 오해하지 않으셔도 됩니다.\n\n오리스테이크, 돼지고기 스테이크 모두 아주 맛있었구요. 스테이크와 더불어서 가니쉬도 매우 맛있었습니다.\n\n예약은 하고 가시구요. 저희는 운좋게 중간...",
+          "author": "HO JIN JUNG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오리고기 먹으려다 호불호있을 것 같아서 구글 후기보고 망갈레차 돼지고기시켰는데 넘 맛있어요 랑고스?도 맛있고 굴라쉬도 맛있고 분위기도 좋아요. 저 돼지고기 홀그레인머스타드랑 찰떡! 꼭 시켜드세요! 그리고 다른 친절친절쓰 Thank for GERY!!!",
+          "author": "키듀키듀",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Twentysix Budapest Restaurant",
+      "cat": "브런치",
+      "lat": 47.4995792,
+      "lng": 19.0587484,
+      "buzz": 77,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.5",
+      "reviews": "20.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 20.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "지중해식 식당과 커피숍이 있는 식물로 가득한 세련된 공간으로 공방과 요가 강습도 운영합니다.",
+      "summary": "지중해식 식당과 커피숍이 있는 식물로 가득한 세련된 공간으로 공방과 요가 강습도 운영합니다.",
+      "websiteUri": "http://www.twentysixbudapest.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14432874241959596150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 70 395 6129",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ AM 12:00",
+        "화요일: AM 7:30 ~ AM 12:00",
+        "수요일: AM 7:30 ~ AM 12:00",
+        "목요일: AM 7:30 ~ AM 12:00",
+        "금요일: AM 7:30 ~ AM 2:00",
+        "토요일: AM 7:30 ~ AM 2:00",
+        "일요일: AM 7:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "안내 서버는 예약 안했다하니 불친절, 영수증에 기본 팁 14% 적혀있으니 단말기 추가팁 옵션 안하겠다 하니 영수증과 단말기 팁 다른거라 하며 추가팁 요구\n굳이 추천하진 않음 음식맛도 그저그런데 비싸기만 함",
+          "author": "sj c",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "도착 후 직원에게 예약했다고 말했으나 “너가 예약했어도 줄 서야해.” 라고 안내 받음. 다른 예약 손님이 입장하는 걸 보고 다시 가서 저 사람들도 예약했는데 왜 나는 줄 서 있어야 하냐고 물어보니 그제서야 본인이 잘못 이해했다며 자리 안내함. 밥 먹고 있는데 그릇 치우...",
+          "author": "Nahyun Lee",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글 맵의 상위 20% 평가받는 식당만큼 맛, 서비스, 분위기 아주 훌륭했습니다. 우리는 급하게 식당을 바꿔 예약하지 못했지만 자리가 있어 바로 입장이 가능했습니다. 미리 예약하면 좀 더 좋은 자리에 착석이 가능 할 것 같습니다. 스테이크와 감자, 소스는 유럽에서 먹은...",
+          "author": "혜나",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 3
+    },
+    {
+      "name": "뉴욕 카페",
+      "cat": "카페",
+      "lat": 47.4987259,
+      "lng": 19.0704556,
+      "buzz": 76,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.1",
+      "reviews": "58.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 58.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "프레스코화와 샹들리에로 꾸민 1894년에 개장한 화려한 카페 겸 레스토랑으로 커피, 케이크, 헝가리 요리가 있습니다.",
+      "summary": "프레스코화와 샹들리에로 꾸민 1894년에 개장한 화려한 카페 겸 레스토랑으로 커피, 케이크, 헝가리 요리가 있습니다.",
+      "websiteUri": "http://www.newyorkcafebudapest.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4261763148092989728&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 1 886 6167",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 1:00",
+        "금요일: AM 7:00 ~ AM 1:00",
+        "토요일: AM 7:00 ~ AM 1:00",
+        "일요일: AM 7:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일요일 오전 9시 50분쯤 도착해서 웨이팅했는데 직원분들이 신속하게 안내해주셔서 15-20분만에 자리에 앉을 수 있었어요!\n특히 VANDA가 너무 친절하게 안내해주셔서 기분 좋은 시간 보내다 갑니다🩷🩷\n아이스크림도 맛있고 연주도 좋아요🍨",
+          "author": "이주희",
+          "time": "1주 전"
+        },
+        {
+          "rating": 1,
+          "text": "방문자와 카페 모두를 위해 솔직한 리뷰를 남깁니다.\n\n아침 일찍부터 설레임을 안고 방문하였는데 이카페에서 제 하루는 최악으로 시작하였습니다. 제 테이블 서버는 이름이 기억이 나지않지만 매우 권위적이고 불친절했어요. 녀는 자신의 굿모닝이라는 형식적인 인사에 대답하지않았다...",
+          "author": "Yoojeong Choi",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "내부 인테리어는 최고로 아름답습니다. 다만, 사람이 많으니 메뉴를 시켜도 누락되는 경우도 있고 언제 나오는지 여쭤봐도 또 30분 넘게 대기를 했습니다. 되도록… 커피만 드시고 구경하다가 가시는게 좋겠습니다…",
+          "author": "박진우",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 4
+    },
+    {
+      "name": "게토 구야시",
+      "cat": "레스토랑",
+      "lat": 47.4973807,
+      "lng": 19.062396,
+      "buzz": 75,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.6",
+      "reviews": "14.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 14.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://reservours.com/gettogulyas/tablereservation?source=googlewebhely",
+      "googleMapsUri": "https://maps.google.com/?cid=14030660410251791828&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nagyon finom és jó hangulat van 🩷\n\n헝가리분에게 추천받아왔고, 헝가리인도 가보고 싶어 하는 맛집이에요. 아주 추천합니다.\n직원들은 친절하고 분위기도 좋습니다. 친구, 연인, 가족, 회식, 무엇으로 와도 만족 할겁니다.\n물론 가격도 좋습니다....",
+          "author": "MJ Kim",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인 리뷰가 믾아서 다녀왂어요~\n따끈한 굴라쉬와 본메로우, 양배추 샐러드 먹었는데\n둘이 먹기 딱 좋은 양이었어요!\n특히 본메로우가 너무 맛있었습니다!!\n양배추샐러드는 느끼한 맛을 잡아주는 상큼한 맛이라 조합이 좋았어요!",
+          "author": "오브로아",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "부다페스트에서 구야시는 흔하다는 생각이 들어서 여기서는 다른 메뉴들을 먹어보고자 제가 간날 셰프의 추천메뉴에 있던 냉 푸아그라 샐러드와 일반메뉴에 송아지 푀르쾰트와 사슴고기스튜를 먹어봤는데 고기는 생각보다 지방질이 없어서 좀 뻑뻑했고 육향이 강했습니다 냉 푸아그라는 아...",
+          "author": "흐린 좌표",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "The MAGIC Budapest",
+      "cat": "레스토랑",
+      "lat": 47.5040676,
+      "lng": 19.057401100000003,
+      "buzz": 74,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.6",
+      "reviews": "14.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 14.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "버거, 독창적인 와플, 파격적인 음료를 선보이는 기발한 해리포터 테마 레스토랑입니다.",
+      "summary": "버거, 독창적인 와플, 파격적인 음료를 선보이는 기발한 해리포터 테마 레스토랑입니다.",
+      "websiteUri": "http://themagic.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=11887937055867416208&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 30 606 6109",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋아요. 맛도 좋고.\n번화가보다 저렴한 편임.\n드라이아이스 매직도 보려주고..",
+          "author": "YK KIM",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "부다페스트에서 정말 마법 같은 경험을 했어요! ⚡️🧙‍♂️\n해리 포터 팬이라면 부다페스트에서 꼭 가봐야 할 곳이에요! 문을 열고 들어서는 순간 호그와트에 온 듯한 기분이 들어요. 분위기가 정말 환상적이에요. 살아 움직이는 듯한 그림들, 휴게실을 떠올리게 하는 마법의 ...",
+          "author": "Marco",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "솔직히 말해서 부다페스트 여행 중 가장 기억에 남는 순간 중 하나였어요. 문을 열고 들어서는 순간부터 해리 포터 테마가 완벽하게 구현되어 있었죠. 인테리어는 정말 아름다웠고, 멋지게 디자인된 장식과 곳곳에 세심한 디테일이 돋보여서 마법 같은 분위기를 느낄 수 있었어요....",
+          "author": "Naomi",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mammut",
+      "cat": "레스토랑",
+      "lat": 47.5083919,
+      "lng": 19.0261295,
+      "buzz": 74,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.2",
+      "reviews": "36.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 36.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "국내 및 해외 브랜드 매장, 패스트푸드 코트, 영화관이 있는 대형 쇼핑몰입니다.",
+      "summary": "국내 및 해외 브랜드 매장, 패스트푸드 코트, 영화관이 있는 대형 쇼핑몰입니다.",
+      "websiteUri": "http://www.mammut.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=5996489854802701583&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 1 345 8333",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "두개의 건물로 이루어진 대형 쇼핑몰입니다\nZara, burger king, Starbucks 와 같은 브랜즈와 Spar 마트가 있습니다\n주차는 별도로 유료입니다\n에스컬레이터의 동선이 안좋은 편입니다",
+          "author": "JINUK SONG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "마머트몰 DM에서 제로비탈 크림 한방에 구입했어요.다른곳은 관광객들이 다 쓸어가서 물량이 별로 없다고 들었는데 여기도 많진 않지만 원하는 만큼은 구입 가능했고 padthai에서 점심먹었는데 원하는 조합대로 주문 가능합니다.맛은 그냥 평범했어요~",
+          "author": "박배려",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기서 기념품 잔뜩 사갑니다 쇼핑은 이곳에서 한방에 해결할 수 있어요",
+          "author": "Minnie H",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "smashy burger",
+      "cat": "아메리칸",
+      "lat": 47.4896345,
+      "lng": 19.0630898,
+      "buzz": 73,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft4,000",
+      "rating": "4.7",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 9.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.smashyclub.com/budapest",
+      "googleMapsUri": "https://maps.google.com/?cid=11027544979742682999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 20 918 0881",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "파란 파라솔이 인상적인,테이크아웃만 돼는 작은 매장.\n메뉴도 단촐하고,전문화돼어 고르기쉽고 매장도 깔끔해보입니다.\n웨이팅이 있어서,주문후에 기다려야했구요.\n저는 클래식햄버거와 감자칩,콜라를 주문했는데요.\n와아,빵은 부드럽고,고기패티는 촉촉해서 부드럽게 넘어갑니다.\n감자...",
+          "author": "김윤정",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "뉴욕의 유명한 버거가 헝가리에 입성...\n다만 매장내에서 먹지 못해서 길거리에서 먹어야하는 단점이 있으니 감안하세요...\n참고로 팁을 요청하는데 테이크아웃은 팁을 주실필요없습니다~",
+          "author": "Oracle",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "버거종류는 2가지에요\n테이크아웃전문 매장이고\n클래식치즈버거가 저는 더 맛있었어요\n야채없는 그냥 맥날치즈버거 느낌쓰입니다~\n한번쯤 먹어보기 좋아요",
+          "author": "허소담",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "smashy burger | budapest",
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "for sale pub",
+      "cat": "바",
+      "lat": 47.4875581,
+      "lng": 19.0581389,
+      "buzz": 72,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.4",
+      "reviews": "17.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 17.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://forsalepub.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=4699137704665680996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 70 653 1410",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "5시 쯤인가 일찍 가서 바로 들어갔는데 좀 늦으면 많이 기다릴듯 함. 들어가면 술 마실 사람은 1층, 식사할 사람은 2층으로 데려가 줌.\n굴라쉬에 재스민 라이스, 맥주 두개에 샷 한잔 마심.\n굴라쉬가 아주 맛있었는데 밥이랑 같이 먹으니 더 맛있었음.\n같이 나온 파프리카...",
+          "author": "Doro",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "원래 가려던 데 식당이 닫아서 급하게 오게 된 곳인데 너무 너무 맛있어요! 서버 분도 완전 친절 하고 노래 연주도 좋아요!두명이라 굴라시 큰 걸 시키면 남을 거 같애서 작은 싸이즈 있냐 했더니 75%의 금액을 받고 해 주셨어요. 굴라시 너무 맛있고 53번 음식도 맛있어...",
+          "author": "허예빈",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "굴라쉬와 자스민 밥은 꽤나 맛있는 조합이다.\n기네스는 말햐 뭐해 최고\n여유를 가지고 있으면 좋은 가게입니다.",
+          "author": "김용연",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Instant-Fogas Complex",
+      "cat": "바",
+      "lat": 47.5005187,
+      "lng": 19.0652834,
+      "buzz": 68,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.3",
+      "reviews": "16.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 16.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "극장 분위기의 인테리어가 특징인 대형 엔터테인먼트 공간으로 바 18곳, 댄스 플로어 6곳, 정원 2곳이 있습니다.",
+      "summary": "극장 분위기의 인테리어가 특징인 대형 엔터테인먼트 공간으로 바 18곳, 댄스 플로어 6곳, 정원 2곳이 있습니다.",
+      "websiteUri": "https://instant-fogas.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4165811125361188401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 70 638 5040",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 6:00",
+        "화요일: PM 6:00 ~ AM 6:00",
+        "수요일: PM 6:00 ~ AM 6:00",
+        "목요일: PM 6:00 ~ AM 6:00",
+        "금요일: PM 6:00 ~ AM 6:00",
+        "토요일: PM 6:00 ~ AM 6:00",
+        "일요일: PM 6:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "경험삼아 가봤어요 입장료 없고 간단한 가방검사만 하고 들어갔습니다 헝가리 노래 알면 더 재밋었을듯",
+          "author": "기미주근깨방정",
+          "time": "8달 전"
+        },
+        {
+          "rating": 3,
+          "text": "주차 주변에 가능. 컨트리, 이디엠, 라이브락의 다양한 스테이지가 모여있어 여러 음악을 즐기기 편함. 새벽2시 이후에도 즐겁게 놀 수 있음.",
+          "author": "Kai Ki Ho Kang",
+          "time": "11달 전"
+        },
+        {
+          "rating": 1,
+          "text": "좋은 기억만 있던곳인데 데낄라샷에 레몬과 소금을 달라는 단 한번의 요청에 남자바텐더가 우리에게 악을지르며 릴렉스하라고 하더군요 정당한 요구에 모욕적인 행동에 정말 실망했습니다 클럽에서 고객응대지침을 바꾼건가요?",
+          "author": "Gomja",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ruin Bars Budapest",
+      "cat": "바",
+      "lat": 47.497056799999996,
+      "lng": 19.0630076,
+      "buzz": 63,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft14,000",
+      "rating": "4.6",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Collection of bars in an abandoned building with graffiti & plants, drawing an i",
+      "summary": "Collection of bars in an abandoned building with graffiti & plants, drawing an international crowd.",
+      "websiteUri": "http://ruinbarsbudapest.hu/?utm_source=gmb_ruinpubcrawl&utm_medium=website",
+      "googleMapsUri": "https://maps.google.com/?cid=1530766473823451648&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 4:00",
+        "화요일: PM 3:00 ~ AM 4:00",
+        "수요일: PM 3:00 ~ AM 4:00",
+        "목요일: PM 3:00 ~ AM 4:00",
+        "금요일: PM 3:00 ~ AM 4:00",
+        "토요일: PM 12:00 ~ AM 4:00",
+        "일요일: AM 9:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "밤 12시경에 방문했는데 개인적으로는 막 시끄러운 것을 좋아하지 않아서 별로였으나 낮에는 또 다른 분위기가 펼쳐진다고하니 방문시간을 조절하면 좋을 것 같습니다!\n밤에 방문했을 때에도 막 위험하다라는 느낌은 아니었습니다.(오히려 길거리가 위험해보였습니다...)",
+          "author": "이광석",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Real Quirky place with fantastic chilled atmosphere. A must visit place at night time in Budapest. Live 🎶 Music, DJ's and great drinks, wines or beer...",
+          "author": "Stuart Brown",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "관광객이 많이 찾는 곳이지만, 미로처럼 얽힌 공간과 방들을 탐험하며 길을 잃어보는 것도 충분히 가치 있는 경험입니다. 여유롭게 둘러보고 앉아서 쉴 자리를 찾으려면 사람이 붐비기 한 시간 전에 가는 것이 좋습니다. 정말 멋진 곳이에요. 저는 아주 만족했습니다. 간식을 주...",
+          "author": "AGAPITA AGA",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Street Food Karavan Budapest",
+      "cat": "레스토랑",
+      "lat": 47.497152799999995,
+      "lng": 19.0630857,
+      "buzz": 62,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft4,000~Ft6,000",
+      "rating": "4.3",
+      "reviews": "11.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 11.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Burgers, curries & traditional Hungarian dishes served at lively counters in a p",
+      "summary": "Burgers, curries & traditional Hungarian dishes served at lively counters in a pedestrian passage.",
+      "websiteUri": "https://karavanbudapest.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=9954132998036314126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "서비스 마인드가 생각과는 다른 헝가리 문화에서  마음 편하게 먹을 수 있는 곳이라서 짧은 여행기간인데도 두 번이나 갔어요.\n웬만한 헝가리 음식 다 있고, 첫 날은 가볍게 맥주만 마시고 다음엔 안주도 같이 먹었는데 치킨나쵸 완전 추천합니다!\n양도 많고 소스도 넉넉하고 내...",
+          "author": "Nana",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "카페에서 먹는게 더 저렴한듯요. 랑고스 먹으러 갔다가 가려던 가게가 문이 닫혀 지나가는 사람이 추천해줘서 들어가게 됐는데.. 분위기는 좋았지만 푸드트럭 가격이 사악해요. 일반 레스토랑 가서 서비스차지 10%붙는것 만큼 나와요.",
+          "author": "Hye Jung Han",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "5명이서 먹었는데 한 10만원 정도 나왔어요 음식개대충 만들고 음... 일단 햄버거는 인생 최악 ㅋㅋㅋ 와 전날 마트에서 삼겸살  장봤는데 2만원으로 푸지게 먹었는데 말이죠.... 참고로 전 한국인! ㅋㅋ 한국분이라면 여기만큼은 피하는게 좋겠어요 ㅋㅋ 더운날 땀흘리면서...",
+          "author": "임종수",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Morrison's 2",
+      "cat": "바",
+      "lat": 47.5121244,
+      "lng": 19.0504139,
+      "buzz": 60,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft14,000",
+      "rating": "4.4",
+      "reviews": "8.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 8.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lively nightspot with bars, 4 dance floors with techno & disco, karaoke & an all",
+      "summary": "Lively nightspot with bars, 4 dance floors with techno & disco, karaoke & an all-year heated garden.",
+      "websiteUri": "https://www.morrisons2.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=18019792686249884358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 1 374 3329",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 6:00 ~ AM 5:00",
+        "화요일: PM 6:00 ~ AM 5:00",
+        "수요일: PM 6:00 ~ AM 5:00",
+        "목요일: PM 6:00 ~ AM 5:00",
+        "금요일: PM 6:00 ~ AM 5:00",
+        "토요일: PM 6:00 ~ AM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "무제한 음료, 내부에서 음료잔 추가 구매해야함.\n외투보증금있음 비싸지는 않음.",
+          "author": "나는고래 (flying_golae)",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "접근성이 좋고 넓기 때문에 음악과 춤을 즐기기에 좋은 곳이다. 대부분이 헝가리인이고 다양한 연령대의 사람들이 온다. 나도 여러 번 방문했다.\n그러나 많은 사람들이 방문하고 고급스러운 분위기가 아니므로, 수준 낮은 사람들도 꽤 있다.\n헝가리인 손님 중에 아시아인을 인종차...",
+          "author": "SW Kwon",
+          "time": "3년 전"
+        },
+        {
+          "rating": 3,
+          "text": "웬만한 주류는 다 있음. 가격은 괜춘. 주차 불가. 냄새가 좀 나지만 분위기는 좋음.",
+          "author": "Kai Ki Ho Kang",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "레스토랑",
+      "lat": 47.5099173,
+      "lng": 19.057263499999998,
+      "buzz": 60,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft4,000",
+      "rating": "4.1",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 12.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com/hu/hu-hu/location/34800002.html",
+      "googleMapsUri": "https://maps.google.com/?cid=13309844446493809223&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 12:00",
+        "화요일: AM 6:00 ~ AM 12:00",
+        "수요일: AM 6:00 ~ AM 12:00",
+        "목요일: AM 6:00 ~ AM 12:00",
+        "금요일: AM 6:00 ~ AM 2:00",
+        "토요일: AM 7:00 ~ AM 2:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "역사적인 건물 안에 위치한 멋진 인테리어의 맥도날드입니다. 누군가는 세계에서 가장 멋진 맥도날드라고 합니다만, 그걸 제외하더라도 탁 트인 높은 천장고 깔뜸한 인테리어. 도시적인 분위기거 좋고 활기가 넘칩니다. 주말 저녁엔 DJ가 있는 클럽 분위기로 변신합니다.\n2026...",
+          "author": "JINUK SONG",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "아마 리모델링으로 가장 이쁜진 몰라도 금, 토 9시 이후 진행되는 노래는 신납니다. 입구에 no drinking, no dance라서 깨끗합니다. 사람은 줄서서 들어오니 음식은 바로 바로 해서 감튀같은 튀김류 드세요. 음료2개 감튀 하나해서 8000원 좀 넘었고. 영상...",
+          "author": "이충렬",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식 깔끔해요. 서비스는 못 겪어봐서 잘 모르겠어요. 매장이 되게 크고 기차역 바로 옆이라서 접근성이 좋아요.",
+          "author": "yunjeong oh",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zoo Café",
+      "cat": "카페",
+      "lat": 47.489513699999996,
+      "lng": 19.0584725,
+      "buzz": 59,
+      "area": "Budapest",
+      "price": "Ft",
+      "priceRange": "Ft2,000~Ft4,000",
+      "rating": "4.4",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "가벼운 식사와 애완동물 및 이국적인 동물들과의 만남을 즐길 수 있는 여유로운 분위기의 독창적인 커피숍입니다.",
+      "summary": "가벼운 식사와 애완동물 및 이국적인 동물들과의 만남을 즐길 수 있는 여유로운 분위기의 독창적인 커피숍입니다.",
+      "websiteUri": "http://zoocafe.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=16571387329940745275&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 30 791 3776",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약은 필수입니다.\n동물,파충류를 좋아한다면 무조건 추천합니다.\n직접 안전 설명해주며 한마리씩자세히 교감할수있도록 해주어 아이들이 너무 좋아합니다.실내 질서만 잘 지켜진다면  아주훌륭한 장소입니다.",
+          "author": "SR",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "동물들을 만지고 체험 할수있는건 좋았습니다\n저는 동물들을 봐서 기분이 좋았지만 동물들에게 미안해지더라구요\n동물들 눈에 피곤한게 보였습니다\n매시간 사람들이 돌아가면서 와서 많이 피곤해보였어요",
+          "author": "Travel Delight",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "직원들이 친절하고, 새로운동물들을 만져보고 경험해 볼수있어서 좋았습니다. 단지, 예약은 직접방문해서만 가능해서 그게좀 아쉽네요.",
+          "author": "윤동진",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Füge Udvar",
+      "cat": "바",
+      "lat": 47.4982918,
+      "lng": 19.0665025,
+      "buzz": 56,
+      "area": "Budapest",
+      "price": "Ft",
+      "rating": "4.1",
+      "reviews": "9.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "폐허 느낌의 유쾌한 펍으로 버거, 생맥주를 맛보고 아케이드 게임, 댄스 플로어, 비어 가든을 이용할 수 있습니다.",
+      "summary": "폐허 느낌의 유쾌한 펍으로 버거, 생맥주를 맛보고 아케이드 게임, 댄스 플로어, 비어 가든을 이용할 수 있습니다.",
+      "websiteUri": "https://fugeudvar.hu/",
+      "googleMapsUri": "https://maps.google.com/?cid=11530904342788901805&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+36 20 200 1000",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 5:00",
+        "화요일: PM 4:00 ~ AM 5:00",
+        "수요일: PM 4:00 ~ AM 5:00",
+        "목요일: PM 4:00 ~ AM 5:00",
+        "금요일: PM 4:00 ~ AM 5:00",
+        "토요일: PM 4:00 ~ AM 5:00",
+        "일요일: PM 4:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "헝가리에 오는 모든사람들은 푸게 방문하기를 추천 !!!!",
+          "author": "k jk8272",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어떻게 술집이 이렇게 클 수 있지?\n레전드 레전드\n가격은 비싸요",
+          "author": "Hyuksoo Jeon",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "현지 학생들 직딩들이 많아보여유\n시끌시끌해유\n맥주가 참싸유",
+          "author": "Eunji Park",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "HUF",
+      "priceLevel": 2
+    }
+  ]
+}

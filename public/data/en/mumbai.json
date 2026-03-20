@@ -1,0 +1,2404 @@
+{
+  "id": "mumbai",
+  "name": "Mumbai",
+  "nameKo": "뭄바이",
+  "lat": 19.076,
+  "lng": 72.8777,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:40.098Z",
+  "brief": [
+    "<strong>Trident Hotel</strong> is the hottest in Mumbai with Buzz 92. <strong>Trident, Bandra Kurla, Mumbai</strong> (Buzz 90) and <strong>K. Rustom & Co. Ice Cream Parlour</strong> (Buzz 83) follow closely.",
+    "Hot zones in Mumbai: Mumbai, मुंबई. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Mumbai: <strong>Indian</strong> (12 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Trident Hotel",
+      "cat": "Bar",
+      "lat": 18.9278282,
+      "lng": 72.8210182,
+      "buzz": 92,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.6",
+      "reviews": "34.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 34.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 34.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale hotel in a high-rise building with bay views, plus a spa & 2 polished re",
+      "summary": "Upscale hotel in a high-rise building with bay views, plus a spa & 2 polished restaurants.",
+      "websiteUri": "https://www.tridenthotels.com/hotels-in-mumbai-nariman-point?utm_source=GMBlisting&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=16427200915122552303&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 6632 4343",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Trident Hotel continues to be a benchmark for world-class hospitality. From the moment you step into the lobby, the staff makes you feel exception...",
+          "author": "Muzammil Siddiqui",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I would like to extend my heartfelt gratitude to Utkarsha, the Manager, for her exceptional leadership and thoughtful coordination throughout our stay...",
+          "author": "Girish Narangwade",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome hotel, especially the service. We had a little trouble securing an Uber to Karjat on check out. Abhishek and Karan were incredibly helpful in ...",
+          "author": "Rob Butcher",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trident, Bandra Kurla, Mumbai",
+      "cat": "Italian",
+      "lat": 19.0666028,
+      "lng": 72.86743179999999,
+      "buzz": 90,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.6",
+      "reviews": "28.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 28.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 28.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated hotel with 3 refined restaurants & a patisserie, plus an infinity ",
+      "summary": "Sophisticated hotel with 3 refined restaurants & a patisserie, plus an infinity pool & a sundeck.",
+      "websiteUri": "https://www.tridenthotels.com/hotels-in-mumbai-bandra-kurla?utm_source=GMBlisting&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=8407358092990069528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 6672 7777",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Excellent property. Amazing rooms and great staff. Stayed here for 4 nights with family while attending an event at Jio World Convention Centre. Loved...",
+          "author": "Rahatbir Chattha",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent location with clean and well-maintained rooms. The staff is very cooperative and courteous. The food is fantastic, and the service overall i...",
+          "author": "Sanjivv Narulaa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent stay in this hotel: the service of all the staff is top notch in terms of courtesy, professionalism and respect of the guest. Unfortunately ...",
+          "author": "Imen Bellafi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "K. Rustom & Co. Ice Cream Parlour",
+      "cat": "Bakery",
+      "lat": 18.933139099999998,
+      "lng": 72.8248995,
+      "buzz": 83,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.4",
+      "reviews": "15.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 15.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Longstanding ice cream shop specializing in wafer-biscuit sandwiches.",
+      "summary": "Longstanding ice cream shop specializing in wafer-biscuit sandwiches.",
+      "googleMapsUri": "https://maps.google.com/?cid=16481474184963528519&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "K. Rustom & Co. is one of Mumbai's most iconic old-school ice cream parlours, located near Churchgate. Established in 1953, it is best known for its s...",
+          "author": "Merlin Thomas",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great old school place serving ice cream sandwiches. I have always loved unique experiences and this definitely is one of them. A simple place which d...",
+          "author": "Kartik Singh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited K. Rustom & Co Ice Cream Parlour near Churchgate, and it was a delightful experience that felt both nostalgic and satisfying. The place has ...",
+          "author": "Sangeerthana R",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "INR"
+    },
+    {
+      "name": "Leopold Cafe",
+      "cat": "American",
+      "lat": 18.9227947,
+      "lng": 72.83166589999999,
+      "buzz": 82,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.2",
+      "reviews": "31.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 31.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 31.9K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "This old-school cafe/bar dating to 1871 serves Continental, Chinese & Indian sna",
+      "summary": "This old-school cafe/bar dating to 1871 serves Continental, Chinese & Indian snacks, plus cocktails.",
+      "websiteUri": "https://www.instagram.com/leopoldcafemumbai?igsh=Mm90dW1hNzc1aWg3",
+      "googleMapsUri": "https://maps.google.com/?cid=2075368954937787810&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 85858 28201",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 12:30 AM",
+        "Tuesday: 7:30 AM – 12:30 AM",
+        "Wednesday: 7:30 AM – 12:30 AM",
+        "Thursday: 7:30 AM – 12:30 AM",
+        "Friday: 7:30 AM – 12:30 AM",
+        "Saturday: 7:30 AM – 12:30 AM",
+        "Sunday: 7:30 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Leopold Cafe is one of Mumbai’s most iconic and historic cafés, known not just for its food but also for its deep connection with the city’s past. One...",
+          "author": "Rachit Chandra",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This iconic cafe has been serving up delicious food, drinks, and desserts for generations. The ground floor feels like a cozy cafe, while the first fl...",
+          "author": "Asmant Nimbalkar",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "So our group just finished the famous Mumbai marathon and were looking for a place for lunch and what we found was Leopold cafe. Make sure to have pri...",
+          "author": "supreet verma",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Paradox Museum Mumbai",
+      "cat": "Cafe",
+      "lat": 18.9364064,
+      "lng": 72.8314845,
+      "buzz": 81,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.7",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 9.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Engaging, interactive museum featuring mind-bending illusions including an upsid",
+      "summary": "Engaging, interactive museum featuring mind-bending illusions including an upside-down room.",
+      "websiteUri": "https://paradoxmuseum.com/mumbai/?utm_source=google&utm_medium=localcards&utm_campaign=196380_bom",
+      "googleMapsUri": "https://maps.google.com/?cid=4339085156731931537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 79774 93526",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 8:00 PM",
+        "Tuesday: 11:00 AM – 8:00 PM",
+        "Wednesday: 11:00 AM – 8:00 PM",
+        "Thursday: 11:00 AM – 8:00 PM",
+        "Friday: 11:00 AM – 8:00 PM",
+        "Saturday: 11:00 AM – 8:30 PM",
+        "Sunday: 11:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited Paradox Museum recently with friends and it turned out to be a really fun and different experience. The entire space is filled with interactiv...",
+          "author": "Shraddha Viswakarma",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited this place with my daughter and she absolutely loved it. It’s an amazing and very knowledgeable experience, especially for kids and families...",
+          "author": "Sally Salgaonkar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A-may-zing!!!\nA must for science needs and geeks and curious minds alike.\n2 floors of fun-filled educational, mind boggling and visually deceiving act...",
+          "author": "Jeffrey Monteiro",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Status Restaurant",
+      "cat": "Indian",
+      "lat": 18.9246211,
+      "lng": 72.8216526,
+      "buzz": 81,
+      "area": "मुंबई",
+      "price": "₹",
+      "rating": "4.4",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Standard restaurant offering traditional vegetarian dishes, including curry & ri",
+      "summary": "Standard restaurant offering traditional vegetarian dishes, including curry & rice meals.",
+      "websiteUri": "http://www.statusrestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12167182150402365907&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 4031 8700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:00 PM",
+        "Tuesday: 11:30 AM – 11:00 PM",
+        "Wednesday: 11:30 AM – 11:00 PM",
+        "Thursday: 11:30 AM – 11:00 PM",
+        "Friday: 11:30 AM – 11:00 PM",
+        "Saturday: 11:30 AM – 11:00 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We were a bunch of 20 strangers who decided to meet up at Marine Drive and afterwards went to Status as most of the people were vegetarian in the grou...",
+          "author": "Ramish Khan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is one of the best veg restaurants and the food, service and atmosphere are all great. Our favourites to order from here are the Gujrati thali, d...",
+          "author": "Dr. Rohan Dasgupta",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Status Fort – A Vegetarian Delight Near CSMT, Mumbai\n\nIf you’re near Fort, Mumbai, and craving a wholesome vegetarian meal with family or friends, Sta...",
+          "author": "ADITYA SALVI",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza By The Bay",
+      "cat": "Italian",
+      "lat": 18.9333915,
+      "lng": 72.82388209999999,
+      "buzz": 80,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.2",
+      "reviews": "26.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 26.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 26.4K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "Smart, monochrome place with art deco style, sea views & a menu of elevated pizz",
+      "summary": "Smart, monochrome place with art deco style, sea views & a menu of elevated pizzas & sandwiches.",
+      "websiteUri": "http://www.pizzabythebay.in/",
+      "googleMapsUri": "https://maps.google.com/?cid=11703918503971871889&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:30 AM",
+        "Tuesday: 7:00 AM – 12:30 AM",
+        "Wednesday: 7:00 AM – 12:30 AM",
+        "Thursday: 7:00 AM – 12:30 AM",
+        "Friday: 7:00 AM – 12:30 AM",
+        "Saturday: 7:00 AM – 12:30 AM",
+        "Sunday: 7:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had stopped their for lunch with family.\nAmazing Atmosphere, Hygenic Place.\nThe service is amazing as well.\nDishes are over priced but delicious. Poti...",
+          "author": "Swagat Patil",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pizza By The Bay is truly one of Mumbai’s most iconic dining destinations, offering the perfect combination of great food, vibrant ambience, and an un...",
+          "author": "Govind Sharma",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pizza by the Bay is well known for its prime location right opposite the massive Marine Drive. The best time to visit is during the evening at sunset ...",
+          "author": "Chandni Hegde",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Yauatcha Mumbai",
+      "cat": "Chinese",
+      "lat": 19.0609124,
+      "lng": 72.8629578,
+      "buzz": 79,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.5",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Set meals & a la carte is available from this upmarket chain for Chinese food & ",
+      "summary": "Set meals & a la carte is available from this upmarket chain for Chinese food & dim sum dishes.",
+      "websiteUri": "https://yauatcha.com/mumbai/",
+      "googleMapsUri": "https://maps.google.com/?cid=8365153741111481525&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 92222 22800",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Tuesday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Wednesday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Thursday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Friday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Saturday: 12:00 – 5:00 PM, 7:00 – 11:45 PM",
+        "Sunday: 12:00 – 5:00 PM, 7:00 – 11:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely fantastic lunch experience with a group of 7.\n\nAtmosphere:\nThe place is nicely designed and has very nice details such a beautiful chair pa...",
+          "author": "Amina",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Went back to Yauatcha after a fairly long gap. The food was consistently good... across their Mumbai and Kolkata outlets. Interestingly the stand out ...",
+          "author": "Abhijit Bose",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yauatcha has to be the quintessential place to visit if you want to try perfect Cantonese dimsum cuisine in Mumbai. The Dimsums we had were all great....",
+          "author": "Yash Kadam",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Shalimar Restaurant",
+      "cat": "Chinese",
+      "lat": 18.9580002,
+      "lng": 72.8323221,
+      "buzz": 78,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.1",
+      "reviews": "29.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 29.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Indian, Pakistani, Iranian eatery with a cozy vibe providing biryanis, sweets an",
+      "summary": "Indian, Pakistani, Iranian eatery with a cozy vibe providing biryanis, sweets and faloodas.",
+      "googleMapsUri": "https://maps.google.com/?cid=15363602900632287560&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 6909 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 3:00 AM",
+        "Tuesday: 10:00 AM – 3:00 AM",
+        "Wednesday: 10:00 AM – 3:00 AM",
+        "Thursday: 10:00 AM – 3:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Taste of each dish was really amazing. We tried:\nMutton biryani,\ncheesy chicken kebab &\nDragon falooda.\nFalooda is worth to have. The best I ever ate....",
+          "author": "Harsha Patel Sonone",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a wonderful experience at Shalimar Restaurant, Mumbai. The food was absolutely delicious and the quality was top-notch. I tried the Chauranga Plat...",
+          "author": "Rishabh K",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shalimar Restaurant in Mumbai was nothing short of phenomenal. This establishment is a paradise for food lovers, perfectly blending flavor, quality, a...",
+          "author": "Alim Bargir",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shree Thaker Bhojanalay Since 1945",
+      "cat": "Indian",
+      "lat": 18.951136299999998,
+      "lng": 72.8283189,
+      "buzz": 76,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹600~₹800",
+      "rating": "4.5",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running, laid-back Indian restaurant offering a selection of traditional Gu",
+      "summary": "Long-running, laid-back Indian restaurant offering a selection of traditional Gujarati thalis.",
+      "websiteUri": "https://shreethakerbhojanalay.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2308829190510285947&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 2206 9916",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:30 PM",
+        "Tuesday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM",
+        "Friday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM",
+        "Saturday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM",
+        "Sunday: 11:30 AM – 3:30 PM, 7:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Shree Thaker Bhojanalay Thali is well known for its thali and there’s always a long queue, with an impressive variety of dishes served. The staff are ...",
+          "author": "kiran kotecha",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shree Thaker Bhojnalaya – A Timeless Taste of Authentic Gujarati Thali\n\nShree Thaker Bhojnalaya is one of the most iconic and beloved places to experi...",
+          "author": "Stringzzz",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice Rajasthani cuisine served with utmost love and affection.  Food was  Very tasty. Nice ambience.  You may have to wait for your turn.",
+          "author": "SATYA KUMAR Kondapalli",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Shree Thaker Bhojanalay (Since 1945)",
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Samrat",
+      "cat": "Indian",
+      "lat": 18.9303633,
+      "lng": 72.8265634,
+      "buzz": 76,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹400~₹600",
+      "rating": "4.3",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual restaurant offering North Indian vegetarian dishes in spacious, modest su",
+      "summary": "Casual restaurant offering North Indian vegetarian dishes in spacious, modest surrounds.",
+      "websiteUri": "http://www.prashantcaterers.com/samrat/",
+      "googleMapsUri": "https://maps.google.com/?cid=14462013692522478594&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 4213 5401",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Located near churchgate metro station this is a well known vegetarian restaurant frequented by office goers as well as family groups.  Currently this ...",
+          "author": "H Nanda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best places to come for a Thali Lunch. Not sure about the other items on the menu budgeting by the taste of everything we had on the thali....",
+          "author": "Adrian Rodrigues",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Must visit restaurant. It’s a crowded place during holiday. Ambience is of vintage style.\n\nValet parking available.\n\nYou will have to wait during peak...",
+          "author": "Nandkishor Thorat",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gulshan - E- Iran.",
+      "cat": "Chinese",
+      "lat": 18.9479187,
+      "lng": 72.8356145,
+      "buzz": 76,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹400",
+      "rating": "4.1",
+      "reviews": "22.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 22.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running restaurant spotlighting traditional & Chinese cuisine in unfussy su",
+      "summary": "Long-running restaurant spotlighting traditional & Chinese cuisine in unfussy surrounds.",
+      "websiteUri": "https://gulshaneiran.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6374425908061706257&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 2263 0503",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 3:00 AM",
+        "Tuesday: 5:00 PM – 3:00 AM",
+        "Wednesday: 5:00 PM – 3:00 AM",
+        "Thursday: 5:00 PM – 3:00 AM",
+        "Friday: 5:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went there after a quick shopping at Crawford Market.\nThe food was absolutely amazing.\nThe service were very quick and full of smiley face from the...",
+          "author": "Me Only",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Once a legendary staple of Mumbai’s culinary scene since 1958, Gulshan-e-Iran appears to have lost the magic that built its heritage. The shift away f...",
+          "author": "Faiz F",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food quality was average, but the service was very good. The staff was polite and helpful. Orders were served on time and the ambience was decent....",
+          "author": "Sagar Jathar",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pancham Puriwala",
+      "cat": "Indian",
+      "lat": 18.9381345,
+      "lng": 72.8356932,
+      "buzz": 75,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹1~₹200",
+      "rating": "4.1",
+      "reviews": "19.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 19.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Easygoing, long-running Indian cafe serving snacks, thaalis & other familiar pla",
+      "summary": "Easygoing, long-running Indian cafe serving snacks, thaalis & other familiar plates.",
+      "googleMapsUri": "https://maps.google.com/?cid=17280433523727452223&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 81048 27851",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We ordered the Royal Thali at Pancham Puriwala and it was really good. The puris were the highlight - they tasted very good and each type had a good f...",
+          "author": "Prashant",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Recently we visited this place located at Fort, Mumbai!\nThe place was very good\nFirstly as soon we reached there was a long queue but it was a continu...",
+          "author": "Kunal Oswal",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Located within walking distance from CSMT railway station, Pancham Puriwala is a convenient stop for a quick meal. I visited on a weekday evening and ...",
+          "author": "Sonal",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Achija Veg Restaurant",
+      "cat": "Vegetarian",
+      "lat": 19.080139499999998,
+      "lng": 72.90564979999999,
+      "buzz": 74,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹400",
+      "rating": "4.2",
+      "reviews": "11.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 11.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://achijarestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9549441119150151924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 98672 08744",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Awesome food.. we ordered masala cheese pav, special pav bhaji, noodles and their special pizza. Everything was so delicious that we ended up overeati...",
+          "author": "Priti Sharma",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "This looks a small restuarant from outside, but its quite big when you step in. The interiors are quite well lit and fascinating. We tried Pav Bhaji, ...",
+          "author": "Aarefa Lokhandwala",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "It was so crowded that i waited 40 mins to get a table for 2. Then I ordered Pav bhaji n Cheese masala pav.\nReally really liked the taste.\nBut in the ...",
+          "author": "Aishwarya Pujari",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "O Pedro - BKC",
+      "cat": "Indian",
+      "lat": 19.059362999999998,
+      "lng": 72.864943,
+      "buzz": 74,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.5",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Regional Goan specialties prepared in a bright interior with big windows & homey",
+      "summary": "Regional Goan specialties prepared in a bright interior with big windows & homey accents.",
+      "websiteUri": "https://www.opedromumbai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17937293282269675930&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 75065 25554",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place had been on our wishlist for quite some time, and we finally visited for a birthday lunch. It definitely lived up to our expectations.\n\nThe...",
+          "author": "Akshatha Maindan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely loved this place! The food and service are top-notch, and the ambience is just beautiful — honestly gives you more Goa vibes than Goa itsel...",
+          "author": "Pranav Hariharan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "While the service and atmosphere of the place definitely makes it a must visit, the food could do with a slight upgrade. The quantities of the dishes ...",
+          "author": "C",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kyani & Co.",
+      "cat": "Indian",
+      "lat": 18.9440831,
+      "lng": 72.8287491,
+      "buzz": 73,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹400",
+      "rating": "4.1",
+      "reviews": "13.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 13.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Low-key joint with checkered tablecloths offering cakes & other baked goods, plu",
+      "summary": "Low-key joint with checkered tablecloths offering cakes & other baked goods, plus cafe fare.",
+      "googleMapsUri": "https://maps.google.com/?cid=2275150103499310397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 89286 16793",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "This is my childhood restaurant and I love the rustic ambience which brings back fond memories. I love the Royal Falooda which is a staple order. I tr...",
+          "author": "Laurio Vincent",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "The only downside is that it’s a cash-only place. That said, it clearly feels like an iconic old hangout spot, where bun maska and Irani tea are the g...",
+          "author": "Rijju",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "More than the food, what I remember about this place is that in this day and age they don’t accept Gpay or any electronic payment. We all know why.\nTh...",
+          "author": "Arjun J K",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Kyani & Co. | Legendary Irani Restaurant, Bakers",
+      "currency": "INR"
+    },
+    {
+      "name": "Hitchki, BKC",
+      "cat": "Indian",
+      "lat": 19.0696956,
+      "lng": 72.8698543,
+      "buzz": 73,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.3",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Glamorous, bustling restaurant specializing in creative Indian eats from differe",
+      "summary": "Glamorous, bustling restaurant specializing in creative Indian eats from different regions.",
+      "googleMapsUri": "https://maps.google.com/?cid=10313250383016482943&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 86559 11384",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:30 AM",
+        "Tuesday: 12:00 PM – 1:30 AM",
+        "Wednesday: 12:00 PM – 1:30 AM",
+        "Thursday: 12:00 PM – 1:30 AM",
+        "Friday: 12:00 PM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hitchki BKC is a great spot for a fun lunch or evening out! The vibe is absolutely lovely — beautiful interiors with a cool bar-like feel that makes t...",
+          "author": "Prakash Dhalwani",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Hitchki at BKC, around 7-10 minutes from Kurla station by auto/4 wheeler. It's a vibrant Bollywood themed restaurant and a perfect evening par...",
+          "author": "Rimita D",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hitchki s one of the most popular restaurants in Bandra Kurla Complex (BKC), known for its Bollywood-inspired interiors and innovative Indian menu. Th...",
+          "author": "Farhan Shaikh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Sahara Hotel",
+      "cat": "Indian",
+      "lat": 19.079669400000004,
+      "lng": 72.8801249,
+      "buzz": 72,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹600",
+      "rating": "4.2",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 9.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Comfortable eatery with a menu of Indian standards including biryanis, kebabs an",
+      "summary": "Comfortable eatery with a menu of Indian standards including biryanis, kebabs and chicken Tandoori.",
+      "websiteUri": "https://saharahotel.dotpe.in/order",
+      "googleMapsUri": "https://maps.google.com/?cid=3580163903950767454&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 88288 02021",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 1:30 AM",
+        "Tuesday: 8:00 AM – 1:30 AM",
+        "Wednesday: 8:00 AM – 1:30 AM",
+        "Thursday: 8:00 AM – 1:30 AM",
+        "Friday: 8:00 AM – 12:30 PM, 2:00 PM – 1:30 AM",
+        "Saturday: 8:00 AM – 1:30 AM",
+        "Sunday: 8:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Taste of Food is Reasonable as the Rates.Good for filling your stomach with great food.\n\nRecommend the Deserts.Its there specialty.\n\nTry the chef spec...",
+          "author": "Abinash Mohanty",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Very bad experience. The food we ordered was stinky and of extremely poor quality. Unfortunately, my father fell sick after consuming it, which is com...",
+          "author": "Dr. Shagufta Khan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good Food But A Bit Expensive Compared to Nearby Restaurants on LBS Road",
+          "author": "Jayesh Dhabde",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bademiya - Colaba",
+      "cat": "Restaurant",
+      "lat": 18.923235899999998,
+      "lng": 72.83252259999999,
+      "buzz": 72,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "3.7",
+      "reviews": "24.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 24.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Large, landmark kebab and curry restaurant originating from a humble street stal",
+      "summary": "Large, landmark kebab and curry restaurant originating from a humble street stall.",
+      "websiteUri": "https://bademiya.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=6502316465369245937&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 96196 62025",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 3:30 AM",
+        "Tuesday: 12:00 PM – 3:30 AM",
+        "Wednesday: 12:00 PM – 3:30 AM",
+        "Thursday: 12:00 PM – 3:30 AM",
+        "Friday: 12:00 PM – 3:30 AM",
+        "Saturday: 12:00 PM – 3:30 AM",
+        "Sunday: 12:00 PM – 3:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "“Great taste and consistent quality. The kebabs and rolls are delicious, especially chicken tikka and rumali roti. Slightly crowded and prices are on ...",
+          "author": "Kunal Ramdas Patil",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Bademiya in Colaba remains a legendary haunt for meat lovers, consistently delivering high-quality, flavorful dishes that never fail to satisfy a carn...",
+          "author": "Owais Yusuf",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "Ordered chicken biryani. Received potato instead of chicken, taste is pathetic. Also paid rs 450 for this biryani which we could easily get for 100 th...",
+          "author": "Asmin Shaikh",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Earth Cafe @ BKC",
+      "cat": "Vegan",
+      "lat": 19.0674375,
+      "lng": 72.8661501,
+      "buzz": 71,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.7",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Comfortable cafe serving vegan dishes, from grain bowls to smoothies.",
+      "summary": "Comfortable cafe serving vegan dishes, from grain bowls to smoothies.",
+      "websiteUri": "http://www.earthcafeindia.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12310281877315935800&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 98198 14822",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Loved our experience at Earth Cafe!\nSpecial shoutout to Rishikesh—you served us so well and made us feel truly welcomed.\nHygiene was on point, the foo...",
+          "author": "Madiha Bhaldar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience. Loved the food, great service and the ambience was very pretty.\nStaff was very friendly and helpful.\nAnd my favorite thing was that ...",
+          "author": "alfred tennyson",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful experience it's my third time here at Earth Cafe but Samir our server truly made it a wonderful experience with a warm welcoming smile & ene...",
+          "author": "Amruta Panth",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kala Ghoda Cafe",
+      "cat": "Cafe",
+      "lat": 18.9284954,
+      "lng": 72.8322067,
+      "buzz": 71,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee, baked goods, wines & light bites prepared in a modern, artistically mind",
+      "summary": "Coffee, baked goods, wines & light bites prepared in a modern, artistically minded cafe & gallery.",
+      "websiteUri": "https://kgcafe.in/",
+      "googleMapsUri": "https://maps.google.com/?cid=10662298444487936803&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 98338 03418",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cozy ambiance and great service! The server recommended the chili cheese toast and it did not disappoint—perfectly crisp, cheesy, and with the right a...",
+          "author": "Diya D'Sa",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very tasty food! We had Aubergine Teriyaki, Pepperoni Pizza, Fresh Lime Soda, Rosemary Fennel Lemonade and Chocolate Profiterole. The Aubergine Teriya...",
+          "author": "kalyani auti",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What an immensely pleasurable and flavorful experience! Not only is the ambience cozy, but the food, drinks and desserts are the perfect getaway from ...",
+          "author": "Andrew Barreto",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Mondegar",
+      "cat": "Bar",
+      "lat": 18.924050299999998,
+      "lng": 72.8321547,
+      "buzz": 71,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8639031558198530774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 98333 22277",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:30 PM",
+        "Tuesday: 8:00 AM – 11:30 PM",
+        "Wednesday: 8:00 AM – 11:30 PM",
+        "Thursday: 8:00 AM – 11:30 PM",
+        "Friday: 8:00 AM – 11:30 PM",
+        "Saturday: 8:00 AM – 11:30 PM",
+        "Sunday: 8:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place has a great atmosphere and is a great stop for a fun evening with friends in a very down to earth place.\nThe decor and the vibe is what I en...",
+          "author": "Amina",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of the iconic and well-known spots in Mumbai, this place even has a jukebox, which is quite a rare sight these days. The ambience is great and the...",
+          "author": "Rijju",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a lovely time at Café Mondegar! The place truly carries an old-world charm that makes you feel like you’ve stepped into a different era the moment...",
+          "author": "Deeptiman Bhattacharya",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Cafe",
+      "lat": 19.0730008,
+      "lng": 72.866756,
+      "buzz": 69,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹400",
+      "rating": "4.2",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdelivery.co.in/restaurants/mumbai/269/order-food-online-in-McDonalds-kalinaartista-kalina",
+      "googleMapsUri": "https://maps.google.com/?cid=1850812107536641701&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 89283 04299",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Well maintained outlet. Two floors . Food is as you expect from macdonalds. A little space in front for parking .",
+          "author": "Rohit Kumar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "McDonald's\nमॅकडॉनल्ड्स\n\nI had to wait for my Visa appointment, so I decided to wait here, with a Cafe Mocha. The Mocha was good, the service was good....",
+          "author": "K -",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Ordered 2 surprise burgers, Sprite and Coke for customers in my shop from the app. It showed 27 minutes on the app for 50 minutes. When called the sto...",
+          "author": "AASIF",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks",
+      "cat": "Cafe",
+      "lat": 18.9323436,
+      "lng": 72.8341004,
+      "buzz": 68,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹1,400",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://stores.starbucks.in/store-pages/starbucks-mumbai/",
+      "googleMapsUri": "https://maps.google.com/?cid=13155320285012337178&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 1860 266 0010",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 3:00 AM",
+        "Tuesday: 7:00 AM – 3:00 AM",
+        "Wednesday: 7:00 AM – 3:00 AM",
+        "Thursday: 7:00 AM – 3:00 AM",
+        "Friday: 7:00 AM – 3:00 AM",
+        "Saturday: 7:00 AM – 3:00 AM",
+        "Sunday: 7:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the Only Starbucks Reserve Stores in India. The Best Place to meet friends and have meetings related to work. Great Ambience, Great Atmosphere,...",
+          "author": "Pranav Shiva",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Starbucks Reserve Mumbai is definitely one of the most premium and beautifully designed cafés in the city. The ambience is calm, elegant, and perfect ...",
+          "author": "Arpita Suthar",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came across Starbucks since 2023 and it is my best place to have my coffe. I got very friendly and helpful. Excellent customer service. Actually San...",
+          "author": "Moustapha Abdillahi",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Swati Snacks",
+      "cat": "Indian",
+      "lat": 18.924450699999998,
+      "lng": 72.8245618,
+      "buzz": 68,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹1,400",
+      "rating": "4.4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Local chain restaurant serving a menu of snacky favorites in a colorful contempo",
+      "summary": "Local chain restaurant serving a menu of snacky favorites in a colorful contemporary space.",
+      "websiteUri": "http://www.swatisnacks.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11217860342706596800&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 4939 4999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 10:30 PM",
+        "Tuesday: 11:30 AM – 10:30 PM",
+        "Wednesday: 11:30 AM – 10:30 PM",
+        "Thursday: 11:30 AM – 10:30 PM",
+        "Friday: 11:30 AM – 10:30 PM",
+        "Saturday: 11:30 AM – 10:30 PM",
+        "Sunday: 11:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you want to try some unique gujarati food items then you surely need to visit swati snacks.\n\nEverything we ordered was super yummy, freshly cooked ...",
+          "author": "Priya Sridhar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely food and clean environment. Spice level adjusted to our requirements. Authentic Gujarati flavours. We ordered panki and satpadi roti with gatta...",
+          "author": "Dhaval Patel",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent food . We ordered 10 different plates and thoroughly enjoyed . Can have several plates of the delicate panki :) another favorite was handvo ...",
+          "author": "Sona Pai",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "BKC DIVE.",
+      "cat": "Bar",
+      "lat": 19.0721852,
+      "lng": 72.87032119999999,
+      "buzz": 68,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "3.9",
+      "reviews": "10.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 10.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lively bar and relaxed eatery featuring a dance floor, beer pitchers and sangria",
+      "summary": "Lively bar and relaxed eatery featuring a dance floor, beer pitchers and sangria, along with a buffet.",
+      "websiteUri": "https://divebar.in/",
+      "googleMapsUri": "https://maps.google.com/?cid=16869479113479018158&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 86550 77330",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "BKC DIVE is one of those places you mostly hear about because of its buffet pricing. Pocket-friendly, filling, and popular — which explains why it’s a...",
+          "author": "Arzan Dumasia",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I've been there twice, once for my birthday at night for the Bollywood dj night and once for my friend's birthday during the day for a buffet. It's a ...",
+          "author": "Priyadarshini",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We generally visit Dive in the afternoon for lunch as during this time kids are allowed.\nWe went hoping to have a buffet but they currently run buffet...",
+          "author": "BHAGYALAKSHMI IYER",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Bagdadi Restaurant",
+      "cat": "Indian",
+      "lat": 18.9228806,
+      "lng": 72.83239,
+      "buzz": 68,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹200~₹400",
+      "rating": "4",
+      "reviews": "9.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 9.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed chicken, beef and mutton dishes are served at this established Indian ea",
+      "summary": "Relaxed chicken, beef and mutton dishes are served at this established Indian eatery.",
+      "websiteUri": "https://bagdadirestaurant.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=13993423405877495946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 91672 37117",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:30 AM",
+        "Tuesday: 7:00 AM – 12:30 AM",
+        "Wednesday: 7:00 AM – 12:30 AM",
+        "Thursday: 7:00 AM – 12:30 AM",
+        "Friday: 7:00 AM – 12:30 AM",
+        "Saturday: 7:00 AM – 12:30 AM",
+        "Sunday: 7:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Nice muglai restaurant in mumbai, near gateway of india and behind Taj hotel.  This place services nice veg and non veg dishes. We tried the various f...",
+          "author": "vinit S",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Location & Popularity\nBagdadi is located in a prime area of Colaba, making it easily accessible and always buzzing with people. The restaurant is extr...",
+          "author": "Adil Syed",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Visiting this establishment after almost 25 years felt like a step back in time, it has still preserved its old world charm.\nHowever, the culinary qua...",
+          "author": "Ap Consultants",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "INR"
+    },
+    {
+      "name": "Butterfly High",
+      "cat": "Chinese",
+      "lat": 19.059371799999997,
+      "lng": 72.8651976,
+      "buzz": 67,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.3",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant restaurant & bar that doubles as a co-working space, serving Indian fare",
+      "summary": "Vibrant restaurant & bar that doubles as a co-working space, serving Indian fare with a twist.",
+      "googleMapsUri": "https://maps.google.com/?cid=10445196577636293164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 91524 60022",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:30 AM",
+        "Tuesday: 12:00 PM – 1:30 AM",
+        "Wednesday: 12:00 PM – 1:30 AM",
+        "Thursday: 12:00 PM – 1:30 AM",
+        "Friday: 12:00 PM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Butterfly high has a lovely vibe with beautiful interiors and a relaxed ambiance. The place is lively yet comfortable, making it perfect for both casu...",
+          "author": "Unnati S",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food is top notch, being vegetarian we only tried veg dishes but every dish was so delicious. This is the go to place for the corp employees working i...",
+          "author": "Ekta Popli",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Butterfly High in BKC is a lively and stylish restaurant with a contemporary vibe that fits the area’s cosmopolitan crowd. The décor feels modern and ...",
+          "author": "Manikandan",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Capital SOCIAL",
+      "cat": "Cafe",
+      "lat": 19.0637005,
+      "lng": 72.8623647,
+      "buzz": 67,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.2",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "This hip hangout & workspace with an arty vibe serves cocktails & global cafe fa",
+      "summary": "This hip hangout & workspace with an arty vibe serves cocktails & global cafe fare.",
+      "websiteUri": "https://socialoffline.in/restaurant/capital-social/",
+      "googleMapsUri": "https://maps.google.com/?cid=15403432493640760511&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 75063 94244",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:30 AM",
+        "Tuesday: 9:00 AM – 1:30 AM",
+        "Wednesday: 9:00 AM – 1:30 AM",
+        "Thursday: 9:00 AM – 1:30 AM",
+        "Friday: 9:00 AM – 1:30 AM",
+        "Saturday: 9:00 AM – 1:30 AM",
+        "Sunday: 9:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The place is quite popular among the corp employee working in and around bkc. Generall y full during lunch time.\nVibe is good, food is also good with ...",
+          "author": "Ekta Popli",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "service and ambience was great!\nwe ordered peri peri fries, korean fried chicken, and dum pukht chicken biryani. all were pretty decent. your usual pu...",
+          "author": "Anamika P",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food and service were wonderful. There was a mixup with one of our burgers but the staff promptly fixed it",
+          "author": "Aswathy Krishnan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Aram Vada Pav",
+      "cat": "Indian",
+      "lat": 18.9395191,
+      "lng": 72.8344889,
+      "buzz": 66,
+      "area": "Mumbai",
+      "price": "₹",
+      "priceRange": "₹1~₹200",
+      "rating": "4.3",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13996680402945969266&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 86557 12155",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 9:30 PM",
+        "Tuesday: 8:30 AM – 9:30 PM",
+        "Wednesday: 8:30 AM – 9:30 PM",
+        "Thursday: 8:30 AM – 9:30 PM",
+        "Friday: 8:30 AM – 9:30 PM",
+        "Saturday: 8:30 AM – 9:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I went looking for the famous Aram vada pav and after standing in two different lines (one for the vada pav ticket) and another yo enter into the rest...",
+          "author": "Balasubramanian G",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place certainly lives up to its reputation. It’s my first time trying vada pav, and this was amazing! I was initially a little skeptical as it lo...",
+          "author": "Chester Chua",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Delicious Twist: Reviewers often highlight that the Butter Vada Pav (sometimes listed as Butter Vada Pav or Butter Cheese Grill Vada Pav) is a highl...",
+          "author": "Sakib Mulla",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "NMACC Arts Cafe",
+      "cat": "Restaurant",
+      "lat": 19.0651248,
+      "lng": 72.8672424,
+      "buzz": 64,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.8",
+      "reviews": "835",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 835 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://nmacc.com/dining/nmacc-arts-cafe",
+      "googleMapsUri": "https://maps.google.com/?cid=155551550266171075&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 89284 07494",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 1:00 AM",
+        "Saturday: 11:00 AM – 1:00 AM",
+        "Sunday: 12:00 – 4:00 PM, 5:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It’s a very classy place with great decor, soft pastels and delicious food.\n\nAishwarya was very helpful and courteous. She gracefully assisted us with...",
+          "author": "Vrunda Patel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This cafe stands for Class and Opulence , a perfect place where art and culture meets cuisine for connoisseurs . We had a fabulous evening in NMACC af...",
+          "author": "Reefat Rasool",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This cafe is inside NMACC, JIO PLAZA, BKC Mumbai on the first floor right outside the theater.   Clean, neat and well maintained,  with neatly dressed...",
+          "author": "H Nanda",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taj Hotel",
+      "cat": "Restaurant",
+      "lat": 18.9216805,
+      "lng": 72.8331884,
+      "buzz": 64,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.7",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Opulent hotel (27/11 के अटैक की कहानी को भी बयां करता है 1903 में ताज महल होटल क",
+      "summary": "Opulent hotel (27/11 के अटैक की कहानी को भी बयां करता है 1903 में ताज महल होटल के रूप में खोला गया था) with polished rooms, featuring Indian and European architectural styles.",
+      "websiteUri": "https://www.tajhotels.com/en-in/destination/hotels-in-pune/",
+      "googleMapsUri": "https://maps.google.com/?cid=4165905388928625660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 1800 200 8335",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 4:30 PM – 12:00 AM",
+        "Wednesday: 12:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Taj Mumbai today and had lunch at their Shamiana Restaurant with my wife, my sister, and my sister’s 6-month-old son. The experience was abs...",
+          "author": "ashish Singh",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Taj Hotel is known for its royal hospitality, rich heritage, and historical significance. Great experience.\nDifferent types of drinks and beverage...",
+          "author": "Shweta S Dabre",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had the privilege of visiting The Taj Mahal Palace for an interview with Shevaun Haviland, Director General of the British Chambers of Commerce, regar...",
+          "author": "za Shaikh",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "CinCin Mumbai",
+      "cat": "Italian",
+      "lat": 19.0609888,
+      "lng": 72.8630295,
+      "buzz": 63,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.3",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hand-rolled pasta, wood-fired pizza & other Italian fare served in a bright colo",
+      "summary": "Hand-rolled pasta, wood-fired pizza & other Italian fare served in a bright colorful space.",
+      "websiteUri": "https://abnah.in/cincin",
+      "googleMapsUri": "https://maps.google.com/?cid=12463626683635393170&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 83558 70000",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "What an amazing experience at Cin Cin!\nWent to Cin Cin on Valentine’s Day, initially made a reservation on eazy diner and paid 200 but later was messa...",
+          "author": "Keona D’silva",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favorite place to eat italian in Bombay!\n\nMy to go dishes- the gnocchi pesto. The gnocchi just melts in your mouth. Its the perfect always.\n\nThe vo...",
+          "author": "jharna Shah",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing food, the chef is so good, we are really used to high cuisine in Europe and the price for this level of food quality is from another world. Re...",
+          "author": "Ak CH",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Bawri",
+      "cat": "Indian",
+      "lat": 19.0671507,
+      "lng": 72.86603079999999,
+      "buzz": 61,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9582460648516536193&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 92051 00992",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:30 PM, 7:00 PM – 1:30 AM",
+        "Tuesday: 12:00 – 3:30 PM, 7:00 PM – 1:30 AM",
+        "Wednesday: 12:00 – 3:30 PM, 7:00 PM – 1:30 AM",
+        "Thursday: 12:00 – 3:30 PM, 7:00 PM – 1:30 AM",
+        "Friday: 12:00 – 3:30 PM, 7:00 PM – 1:30 AM",
+        "Saturday: 12:00 – 6:00 PM, 7:00 PM – 1:30 AM",
+        "Sunday: 12:00 – 6:00 PM, 7:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Bawri in BKC over the weekend for lunch and to sum up the experience, it was fantastic! ✨\n\nThe menu curated by Chef Amninder Sandhu focuses ...",
+          "author": "Chintan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We recently visited Bawri for lunch, and the experience was truly amazing. The restaurant has beautiful, aesthetic interiors with a warm and elegant v...",
+          "author": "Som Suraj",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Bawri was our family lunch place last week and it was a pleasant experience, the interiors are good and the staff took good care of us. These dishes a...",
+          "author": "falguni doshi",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dragonfly Experience Mumbai",
+      "cat": "Bar",
+      "lat": 19.102078799999997,
+      "lng": 72.8782272,
+      "buzz": 59,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Asian & European fusion bites, cocktails & DJs in a buzzing, stylish locale with",
+      "summary": "Asian & European fusion bites, cocktails & DJs in a buzzing, stylish locale with a butterfly theme.",
+      "googleMapsUri": "https://maps.google.com/?cid=10056860058466809812&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 86575 98230",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 7:00 PM – 3:00 AM",
+        "Thursday: 7:00 PM – 3:00 AM",
+        "Friday: 7:00 PM – 3:00 AM",
+        "Saturday: 7:00 PM – 3:00 AM",
+        "Sunday: 7:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I visited Dragonfly Club recently on a Friday evening, arriving around 10 PM with a small group. The ambiance struck a balance between energetic and u...",
+          "author": "prasad rajpure",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Dragonfly Club is an absolute vibe! From the moment you step in, you're hit with an electric atmosphere that sets the tone for an unforgettable night....",
+          "author": "Life Fun Travel",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I bought the top premium booking. Overall, the visual and sound experience was good, but the service levels need improvement. I even faced difficultie...",
+          "author": "Sooraj O",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "INR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Kohinoor Elite",
+      "cat": "Restaurant",
+      "lat": 19.0806968,
+      "lng": 72.885526,
+      "buzz": 58,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.1",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined rooms with flat-screen TVs in a modern hotel with free Wi-Fi, meals ",
+      "summary": "Streamlined rooms with flat-screen TVs in a modern hotel with free Wi-Fi, meals & airport shuttle.",
+      "websiteUri": "http://www.hotelkohinoorelite.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6330654983517486202&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 22 6152 6152",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Excellent stay! The hotel is perfect for groups.  I stayed with family and group and it was really superb. All started with Mrs Kajal with hotel booki...",
+          "author": "Manisha Goorye",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a great hotel, especially because of its staff. We were treated with great kindness by Kalpesh, Maitri, Gagan, Sujel, Anil, and all the other ...",
+          "author": "ale mellado",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a very pleasant stay at Kohinoor Elite, Kurla West, and overall it was a great experience, especially for someone traveling for work.\n\nThe hotel...",
+          "author": "SOMNATH NAG",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Blah!",
+      "cat": "Restaurant",
+      "lat": 19.0635385,
+      "lng": 72.8619669,
+      "buzz": 57,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.2",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant indoor-outdoor eatery featuring a menu of continental favorites and sush",
+      "summary": "Elegant indoor-outdoor eatery featuring a menu of continental favorites and sushi creations.",
+      "googleMapsUri": "https://maps.google.com/?cid=15806022149879567964&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 77108 05999",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Let’s get one thing straight: the ambience is a solid 10/10. Beautiful space, great vibe, very BKC-coded.\nBut unfortunately, that’s where the complime...",
+          "author": "Padmini Dixit",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came here to fuel ourselves a bit before going to Enrique Iglesias, and here is my review of what this place was like\n\nThe decor was among the stro...",
+          "author": "Tushar Pande",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Santacruz, listen up — **blah is turning into a pancake & matcha playground** 🥞🍵\n\nIf your love language is fluffy pancakes and your personality trai...",
+          "author": "WheelsAndSpoons",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lyla Bombay",
+      "cat": "Mexican",
+      "lat": 19.0685929,
+      "lng": 72.868276,
+      "buzz": 55,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4.3",
+      "reviews": "761",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 761 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9873179008641710340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 73049 09066",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:30 AM",
+        "Tuesday: 12:00 PM – 1:30 AM",
+        "Wednesday: 12:00 PM – 1:30 AM",
+        "Thursday: 12:00 PM – 1:30 AM",
+        "Friday: 12:00 PM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Expansive space with decor in subtle colours and comfortable, padded chairs - we chose a table over the booth. Interesting furniture with fringed, tas...",
+          "author": "Nive Raitz von Frentz",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently stumbled upon a place with an amazing ambience, and I was instantly captivated. The signature cocktails were the highlight of the evening, ...",
+          "author": "Neha",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I recently visited Lyla and I must say that the ambiance and decor are impeccable here. There was also live music played at the venue and it was quiet...",
+          "author": "poojav yangaldas",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "INR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amazonia",
+      "cat": "Restaurant",
+      "lat": 19.059289,
+      "lng": 72.8653082,
+      "buzz": 51,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lush establishment for sushi, dim sum, pizza and other Asian fusions in a warm, ",
+      "summary": "Lush establishment for sushi, dim sum, pizza and other Asian fusions in a warm, inviting space.",
+      "websiteUri": "http://amazoniarestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15152497341065507253&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 88288 84042",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:30 AM",
+        "Tuesday: 12:00 PM – 1:30 AM",
+        "Wednesday: 12:00 PM – 1:30 AM",
+        "Thursday: 12:00 PM – 1:30 AM",
+        "Friday: 12:00 PM – 1:30 AM",
+        "Saturday: 12:00 PM – 1:30 AM",
+        "Sunday: 12:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place lives up to all the asthetic hype created. The look and feel of this place is like not other this far. The food salivating and truly tasty....",
+          "author": "RM D",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazonia is a fantastic place if you’re craving Southeast Asian flavours. The food was absolutely delicious — especially the dumplings, sushi, and Tha...",
+          "author": "SK",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is awesome 💯. Food is delectable. I would HIGHLY recommend the Miso Ramen (if you love Japanese Ramen) and the Dim Sums were just yummy. T...",
+          "author": "Aditya Kharkar",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "INR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Bağlami",
+      "cat": "Restaurant",
+      "lat": 19.066894299999998,
+      "lng": 72.86659879999999,
+      "buzz": 49,
+      "area": "Mumbai",
+      "price": "₹",
+      "rating": "4",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Pizza and pasta are served at this rustic, warm eatery offering cocktails, wine ",
+      "summary": "Pizza and pasta are served at this rustic, warm eatery offering cocktails, wine and beer, and sushi.",
+      "googleMapsUri": "https://maps.google.com/?cid=16474100975778354496&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+91 98332 50644",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Tuesday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Wednesday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Thursday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Friday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Saturday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM",
+        "Sunday: 12:00 – 4:00 PM, 7:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you're looking for a spot in BKC that seamlessly transitions from a professional dinner setting to a high-energy evening vibe, Baglami is a fantast...",
+          "author": "Akshay Pakhare",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Beautiful decor and very impressive ambiance — the restaurant definitely looks high-end. The food was genuinely delicious and enjoyable.\nHowever, the ...",
+          "author": "Ranjish Poovadan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Baglami, Mumbai is a fantastic spot if you’re looking for great food, a lively vibe, and an all-around stylish experience. The menu offers an excellen...",
+          "author": "Muskan Harpalani",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Bağlami | Bağlamı Bombay",
+      "currency": "INR",
+      "priceLevel": 2
+    }
+  ]
+}

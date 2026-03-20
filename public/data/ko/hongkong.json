@@ -1,0 +1,2701 @@
+{
+  "id": "hongkong",
+  "name": "Hong Kong",
+  "nameKo": "홍콩",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:46.107Z",
+  "brief": [
+    "<strong>팀호완</strong>이(가) 홍콩에서 Buzz 91으로 가장 뜨겁습니다. <strong>란콰이퐁</strong> (Buzz 86)과 <strong>원 딤섬</strong> (Buzz 85)이 뒤를 잇고 있습니다.",
+    "홍콩의 핫존: MTR Hong Kong Station, 1 Lan Kwai Fong, 209A Tung Choi St 일대. Buzz 80 이상 <strong>5곳</strong>.",
+    "홍콩 인기 카테고리: <strong>중식</strong> (25곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "팀호완",
+      "cat": "중식",
+      "lat": 22.284509399999997,
+      "lng": 114.15814259999999,
+      "buzz": 91,
+      "area": "MTR Hong Kong Station",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "4.5",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timhowan.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=10886404586109723191&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2332 3078",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "대만에서 먹은 기억으로 찾았습니다~지점 깨끗하고 대기 없이 바로 먹을 수 있었고 창펀이 매우 빨리 나왔어요^^ ifc몰 온 김에 들르면 좋습니다. 본점보다 접근이 좋아요~!",
+          "author": "천정아",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이번 홍콩 여행때 먹은 딤섬중에 제일 맛있었어요. 저 빨간롤은 도전이였는데 진짜 맛있었네요\n주문도 그림이랑 이름 그려진 종이줘서 아주 편했고 차는 필수로 시켜야해서 제일싼 자스민차 시켰는데 따뜻하고 맛있었습니닿ㅎ",
+          "author": "마리누나",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미슐랭 가이드 맛집으로 오기 전에 친구에게 추천받아 들렀습니다. 한국에도 있지만 아무래도 로컬라이징 됐을 거라 현지랑 비교할 수 없다고 생각했고 IFC몰에도 볼 일이 있어 들렀습니다.\n결과적으로 대만족이에요. 반드시 추천하는 메뉴가 있는데 홍쌀로 만든(구움류) 딤섬이랑...",
+          "author": "none it (djqtsmstkfka)",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "란콰이퐁",
+      "cat": "바",
+      "lat": 22.2810792,
+      "lng": 114.1554797,
+      "buzz": 86,
+      "area": "1 Lan Kwai Fong",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "10.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 10.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 10.1K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "좁은 거리와 골목으로 이루어진 역사 지구에 레스토랑, 나이트클럽, 바가 늘어서 있습니다.",
+      "summary": "좁은 거리와 골목으로 이루어진 역사 지구에 레스토랑, 나이트클럽, 바가 늘어서 있습니다.",
+      "websiteUri": "https://www.lankwaifong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9209463084225344777&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "한국의 이태원 같은 곳으로 각종 클럽 밎  BAR, PUB 들이 모여있다 보니 주말에는 특히 사람들이 많아서 거리가 매우 복잡합니다. 홍콩 갈때 마다 방문 하는 술집을 가기 위해 갔다가 할로윈에 주말이 곂쳐서 정말 이 세상 알고 있는 모든 케릭터는 다 봤는데 색다른 경...",
+          "author": "D.W.C Love",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "저녁 먹고 가볍게 한 잔 더 마실까 싶어서 왔는데\n생각보다 기대이하라 아쉬웠어요ㅠㅠㅠ\n\n한국의 이태원 느낌이라고 보면 돼요!\n외국인들이 많고 술집들도 많아서 바글바글한 느낌인데\n조금 벗고(?) 호객하는 언니들도 있고\n술집으로 꼬시는 호객도 많으니까 조심하기!!!\n\n그래...",
+          "author": "JinYeong Eom",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "예전 같지가 않네요. 젊은 남녀가 모여서 금요일 저녁 즐겁게 술마시고 한주간의 스트레스를 풀러 모이는 핫한 장소였는데 지금은 호객하는 중동 사람들이 많이 보여요. 그리고 나이들고 배나온 중국인들이 너무 많네요. 기대 이하로 다시 방문하고 싶지는 않네요.",
+          "author": "Ellen Choi",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "원 딤섬",
+      "cat": "중식",
+      "lat": 22.3254818,
+      "lng": 114.1691477,
+      "buzz": 85,
+      "area": "209A Tung Choi St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.3",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://onedimsum.hk/?lang=en",
+      "googleMapsUri": "https://maps.google.com/?cid=4795447438211965162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 11:00",
+        "화요일: AM 9:30 ~ PM 11:00",
+        "수요일: AM 9:30 ~ PM 11:00",
+        "목요일: AM 9:30 ~ PM 11:00",
+        "금요일: AM 9:30 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식이 하나하나 다 맛잇었어요. 저녁에 방문해서 품절된 메뉴가 많아 아쉬웠습니다. 우리 가족은 창펀류를 제일 좋아했고, 땅콩만두도 맛있게 먹었어요.\n4인 식사에서 생수1, 차3 자동으로 추가 되었고, 메뉴판 가격에서도 10% 서비스차지 추가 됩니다.",
+          "author": "Ally",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "딤섬집들이 하나같이 위생이 열악하지만 여긴 아님. 직원들도 위생장갑 끼고 일하심. 정말 깨끗함\n\n깨끗 쾌적 시스템에어컨 카드결제가능(심지어 홍콩에서 보기 힘들다는 AMEX 결제 가능) 합리적 가격 맛있음\n\nBBQ Pork Buns 강추. 세상에서 못 보던 고기만두\n\n1...",
+          "author": "King Dividend",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 친절합니다! 가지요리에 고수가 들어있어서 직원분이 고수 괜찮냐 물어보러 확인하러 다시 오셨는데\n저희가 고수 싫어요 했더니 그럼  이 메뉴는 빼야해요 고수가 있어요 라고하셔서.\n\n그냥 저희 시도해볼게요 라고 해서 받아보았는데\n\n정말 맛있었어요.\n\n그리고 우산도 봉투...",
+          "author": "스웩시스",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Kai Kai Dessert",
+      "cat": "레스토랑",
+      "lat": 22.3066261,
+      "lng": 114.1708508,
+      "buzz": 81,
+      "area": "홍콩 佐敦白加士街113-115號號地舖",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.6K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://app.eats365pos.com/hk/en/kaikai_jordan",
+      "googleMapsUri": "https://maps.google.com/?cid=17210595777300436244&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2384 3862",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍콩인들의 최애디저트라고 해서 도전해봄\n이걸 왜 마지막날 도전했지???\n맛있다.\n곱게 갈아서 호로록 마시기 좋게 만들어놓은 맛있는 다이어트 음료같은데, 다이어트는 안되겠지??\n맛있다,, 진작 갈껄\n망고사고 맛있다..\n아몬드도 맛있었음\n깨도맛ㅇㅣㅇㅎ고 팥도맛있음\n회전율 ...",
+          "author": "kyungmin Ryu",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "홍콩 전통 디저트입니다.. 늦게까지 문 연다는 장점이 있고 한국에선 정말 맛보지 못한 맛을 느낄수 있어요..\n\n근데.. 생강이 너무 많아요.. ㅠ 챌린지음식인가 싶을정도로 많아요!! 근데 현지인들은 정말 좋아하고 잘 먹더라고요~ 로컬느낌 잘 느낄수있는 곳이에요 추천!\n...",
+          "author": "GyeongDae Park",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "운 좋게 웨이팅 없이 먹음\n망고사고 무난하게 맛있음\n화장실은.. 푸세식에 냄새도 좀 남..",
+          "author": "Salted caramel",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD"
+    },
+    {
+      "name": "Kam's Roast Goose",
+      "cat": "중식",
+      "lat": 22.277642,
+      "lng": 114.175305,
+      "buzz": 81,
+      "area": "226號 Hennessy Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.0K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "시그니처 거위 구이와 차슈(바비큐 돼지고기)로 유명한 광둥요리 전문점입니다.",
+      "summary": "시그니처 거위 구이와 차슈(바비큐 돼지고기)로 유명한 광둥요리 전문점입니다.",
+      "websiteUri": "http://www.krg.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=10755535674325808389&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2520 1110",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:30",
+        "화요일: AM 11:30 ~ PM 9:30",
+        "수요일: AM 11:30 ~ PM 9:30",
+        "목요일: AM 11:30 ~ PM 9:30",
+        "금요일: AM 11:30 ~ PM 9:30",
+        "토요일: AM 11:30 ~ PM 9:30",
+        "일요일: AM 11:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "대기줄에서 1시간 정도 기다려서 입장했습니다.\n고기에서 냄새가 나지 않아 어렵지 않게 먹을 수 있었으나 중국 요리라 그런지 기름이 엄청나긴 했습니다.\n오이 절임이 맛이 좋으니 추천. 목이버섯 초절임도 기름을 잡아줘서 적절했습니다.\n차슈도 꼭 먹어보시는 것이 좋습니다.\n...",
+          "author": "Raccoon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "짭짤 달콤하니, 홍콩의 맛을 제대로 느낀 곳이었습니다.\n거위의 껍질은 바삭하고, 살코기는 부드럽고, 소스가 우리에게 익숙한 달달한 간장 베이스라 전혀 거부감이 없습니다. 조금은 포슬포슬한 안남미 쌀과 함께 먹으면 그 기쁨이 배가됩니다.\n돼지도 시켰는데 겉껍질이 굉장히 ...",
+          "author": "taehee Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "2025년 12월 31일에 캄스 로스트에서 먹었습니다. 캄스 로스트 절대로 가지마세요. 여기 먹으러 가면 돈이랑 시간이 너무 아까울 겁니다. 아침 11시쯤 도착해서 2시간 웨이팅 후에 입장했습니다. 줄 서기 전에 카운터에서 번호표 먼저 가져가야 됩니다. 음식은 쓰레기였...",
+          "author": "박후민",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Regent Hong Kong",
+      "cat": "일식",
+      "lat": 22.2934362,
+      "lng": 114.1739346,
+      "buzz": 78,
+      "area": "18 Salisbury Rd",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "대부분 항구 전망이 보이는 세련된 객실과 스위트룸을 갖춘 호텔로 화려한 고급 레스토랑과 스파가 있습니다.",
+      "summary": "대부분 항구 전망이 보이는 세련된 객실과 스위트룸을 갖춘 호텔로 화려한 고급 레스토랑과 스파가 있습니다.",
+      "websiteUri": "https://hongkong.regenthotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=748021677318992703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2721 1211",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현재까지 내 기준 홍콩 최고 호텔. 포시즌,쉐라톤보다 훨 좋음. 수영장 너무 좋음. 위치는 말할 필요 없고 하버뷰객실 정말 예술. 이래서 다들 꼭 꼭 하버뷰하라고 했구나 느껴짐.",
+          "author": "Dm L",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어느것 한가지도 부족함이 없는 최고의 호텔이네요. 객실에서 바라보는 풍경은 평생 잊지 못 할 것입니다.",
+          "author": "Eugenio C.",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "✨ 전체적인 느낌\n야경이 잘 보인다는 말에 예약 했는데, 실제 뷰 자체는 훌륭했습니다. 방 크기는 크지 않았지만 며칠 묵기엔 무난했어요.\n\n👌 추천 포인트\n야경 뷰 자체는 만족스러웠습니다.\n조식은 기대 이상으로 맛있고 다양했습니다.\n\n💡 참고하세요\n창문 습기 때문에...",
+          "author": "GOT Spot",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Royal Garden",
+      "cat": "레스토랑",
+      "lat": 22.298484800000004,
+      "lng": 114.1776012,
+      "buzz": 78,
+      "area": "69號 Mody Rd",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실과 스위트룸을 갖춘 화려한 숙박 시설로, 루프톱 수영장, 24시 헬스장, 사우나를 이용할 수 있습니다.",
+      "summary": "깔끔한 객실과 스위트룸을 갖춘 화려한 숙박 시설로, 루프톱 수영장, 24시 헬스장, 사우나를 이용할 수 있습니다.",
+      "websiteUri": "https://www.rghk.com.hk/en/index.php",
+      "googleMapsUri": "https://maps.google.com/?cid=8037495819109616829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2721 5215",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "홍콩 방문 시 들린 호텔\n위치는 좋아서 걸어서 이곳저곳 다니기는 좋음.\n다만 수영장 물은 엄청 차가운데, 이것까지는 막상 물에 들어가서 수영하다보면 적응할 수 있는데, 자쿠지물이 엄청 뜨겁다.\n아니 날씨도 더운데 이렇게 뜨겁게 할 일인가 싶긴하다.",
+          "author": "춘식",
+          "time": "5달 전"
+        },
+        {
+          "rating": 2,
+          "text": "수영장 자쿠지온도가 심하게 뜨거워서 들어가지말라는 이야기인가? 온도조절이필요할것같고 호텔이 낡고 층고가 매우낮다. 물도 안주고 추천하지않는다.",
+          "author": "Melody My",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1980년대 첫 개장한 꽤 오래된 5성급 호텔입니다. 침사추이 이스트 부근에 위치하고 있어 스타페리와는 거리가 다소 있어 주요 장소 및 중심지와는 접근성이 떨어지지만 가격대비 만족도가 매우 높은 곳입니다.\n\nㅁ자 객실 중심에 가든형 아트리움 인테리어가 매우 인상적입니다...",
+          "author": "Victoria",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "호주우유공사",
+      "cat": "중식",
+      "lat": 22.304627999999997,
+      "lng": 114.1705439,
+      "buzz": 78,
+      "area": "47號 Parkes St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 5.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://australia-dairy-company.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=18038164721409490895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2730 1356",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: 휴무일",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현지인에게 추천받아 방문한 호주우유공사 입니다. 정말 다시 방문하고 싶은 가게 중에 한 곳입니다. 저희는 아몬드 우유 푸딩과 모닝세트를 주문하였는데, 마카로니 수프가 너무너무 맛있어서 놀랐습니다! 물론 푸딩도 너무 맛있었습니다! 또한 스크램블 에그와 함께 나온 토스트 ...",
+          "author": "류지혜 (쩨띵)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "의외로 혹평이 많아서 걱정했는데, 생각보다 괜찮았음\n줄이 길었는데 생각보다 빨리 빠지고, 영어메뉴 달라고 하면 가져다 주심. 정말 정신없긴 함.\n\n에그토스트, 프렌치토스트, 우유푸딩, 밀크티 시켰는데\n모두 슴슴한 맛이고 모두 맛났음.\n프렌치토스트에는 시럽을 듬뿍, 따듯...",
+          "author": "Kim Sol",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "본격적인 하루를 시작하기 위해 아침에 찾아간 곳은 근처에서 이미 유명한 로컬 식당 호주우유공사(Australia Dairy Company, 澳洲牛奶公司)였습니다. 홍콩식 “빠르게 먹고 나가는” 조식 문화를 대표하는 곳이라 늘 줄이 긴 걸로 유명한데, 아침 일찍 방문한 ...",
+          "author": "産閑",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD"
+    },
+    {
+      "name": "더 미라 홍콩",
+      "cat": "바",
+      "lat": 22.3003264,
+      "lng": 114.1722504,
+      "buzz": 76,
+      "area": "118-130 Nathan Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 3곳, 칵테일 라운지, 디저트 바, 수영장, 스파, 헬스장을 이용할 수 있는 고급 호텔입니다.",
+      "summary": "레스토랑 3곳, 칵테일 라운지, 디저트 바, 수영장, 스파, 헬스장을 이용할 수 있는 고급 호텔입니다.",
+      "websiteUri": "https://www.themirahotel.com/hong-kong/en/?utm_source=google&utm_medium=organic&utm_campaign=local-listing",
+      "googleMapsUri": "https://maps.google.com/?cid=9518898726672974216&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2368 1111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍콩에서 이 가격이면 혜자.\n밑에 동키가 있는 게 정말 큰 이점이 된다.",
+          "author": "Korean cinema kid",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "객실 바닥이 마룻바닥이라 좋았구요,\n세면대가 욕실과 분리 되어있어 좋았어요.\n근데 세면대가 얕아서 세수하면 물이 다 튀어요.\n항상 수건으로 막으면서 사용했어요.\n창문이 안열리는게 단점이라면 단점이에요.\n복도는 카페트라 습하면 냄새날까봐 그런지 복도는 에어컨이 무지 강해...",
+          "author": "LIM chloe",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "이불이 조금 눅눅함\n위치 좋음 지하에 돈키호테24시간 오픈이라 급하게 필요한 물건들 사기 쉬움\n음식들도 파니 가볍게 방문도 괜찮을 듯\n빅토리아하버도 가까운 편이라 산책겸 걸어 가기도 좋음\n제니베이커리도 가깝고 베이크하우스도 가까움",
+          "author": "E lla",
+          "time": "8달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "리걸 카오룽 호텔",
+      "cat": "레스토랑",
+      "lat": 22.298849,
+      "lng": 114.178027,
+      "buzz": 75,
+      "area": "71 Mody Rd",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "동양식과 서양식을 선보이는 식당, 바, 테라스를 이용할 수 있는 고급스럽고 현대적인 호텔입니다.",
+      "summary": "동양식과 서양식을 선보이는 식당, 바, 테라스를 이용할 수 있는 고급스럽고 현대적인 호텔입니다.",
+      "websiteUri": "https://www.regalhotel.com/regal-kowloon-hotel/en/home/home.html",
+      "googleMapsUri": "https://maps.google.com/?cid=15665243232762746415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2722 1818",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔에 공항 셔틀버스가 있어서, 공항에서 호텔 갈때 셔틀 버스를 타고 이동하였습니다. 호텔 도착하는데 걸리는 시간은 30분 정도로 빠른 편이었습니다.\n오후 4시 정도에 체크인을 하였는데, 체크인 대기 손님이 많아서 대기를 30분 정도 하였습니다.\n객실은 넓은 편이었습니...",
+          "author": "Youngseok Hyun",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "노깨끗\n오래됨..노후화되어있음 로비만 깔끔\n위치는 good\n전반적인 호텔 서비스나 일 처리가 구림\n크리스마스 이브여서 숙소를 두번에 걸쳐 예약\n(총 3박)\n체크인할때 별말없길래 방 같은 줄 알았음\n24일에 놀고 들어오니 방문이 안열림..\n리셉션 가서 말하니 룸 업그레이...",
+          "author": "담담",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전체적인 룸 컨디션은 좋으나 화장실이 너무 추움\n프런트 데스크 직원들이 조금 더 친절하면 좋겠음\n중심부라 위치는 좋음",
+          "author": "강현구",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakehouse (Wan Chai)",
+      "cat": "베이커리",
+      "lat": 22.2758732,
+      "lng": 114.17138759999999,
+      "buzz": 74,
+      "area": "14 Tai Wong St E",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$200",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "사워도우 빵, 페이스트리, 타르트를 판매하는 인기 있는 지역 베이커리로 주말 브런치 메뉴도 있습니다.",
+      "summary": "사워도우 빵, 페이스트리, 타르트를 판매하는 인기 있는 지역 베이커리로 주말 브런치 메뉴도 있습니다.",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=341506780522250214&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:30",
+        "토요일: AM 8:00 ~ PM 9:30",
+        "일요일: AM 8:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4박5일중 2번을 갔고 8시오픈인데 8시20분쯤가니 매장식사자리는 만석,테이크어웨이는 줄이없어 바로 구입했구요.맛은 최고...진정겉바속촉..시간이 좀 지나면 페이스츄리가 약간 눅눅해지긴한데 그래도 맛있어요.숙소근처라 빨리간편이지만 낮엔 대기줄이 길게 있더라구요.귀국날 ...",
+          "author": "sung wook kang",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "월요일 아침, 테이크아웃으로 오픈시간에 맞춰 가니 줄이 생각 외로 길었어요. 직원분들 영어도 잘 하시고 남직원 여직원 모두 친절했네요. 다른 빵은 못 먹어보고 에그타르트만 먹었는데 역시 맛집입니다.\n\n다만 줄 기다리는데 왕 바퀴벌레 두마리를 봤어요..",
+          "author": "도시의 천 :: 城市天",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고마로그: 🍠🍠🍠🍠🍠\n\n빵돌이라 에그타르트도 굉장히 좋아하는데 3박 4일 동안 꾸준히 계속 먹었습니다.\n\n회전률도 굉장히 빨라서 그리 기다리는 시간도 길지 않고 맛의 퀄리티도 높은편이라 좋았습니다\n\n가보셔도 좋을 것 같습니다~",
+          "author": "고현우",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "제니베이커리 침사추이",
+      "cat": "베이커리",
+      "lat": 22.2972567,
+      "lng": 114.1726391,
+      "buzz": 74,
+      "area": "62號 Nathan Rd",
+      "price": "HK$",
+      "rating": "3.9",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jennybakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3415375282988305722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2311 8070",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "진짜 불진철 끝판왕!!\n구매한 쿠키를 던지는 법이 어딨나요?\n마카다미아 쿠키 엄청 얇은데..\n다시는 가고싶지 않습니다.\n너무 어이없어서 말이 안나왔음\n아무리 쿠키가 맛있어도 이건 좀 아닌 듯\n관광객들이 먹여살리니까 막해도 되는겁니까?\n\n점원 서비스 교육부터 다시 하셔야...",
+          "author": "Jiyun Jung",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "무조건 현금 결제만 가능\n다들 미리 현금 준비해놓고 기다리고 있어서 줄은 금방 빠짐\n마카다미아는 홍콩에서만 살 수 있다고 해서 오픈런해서 사봄\n별로 달달하진 않고 마카다미아 많은 건 좋았음\n대신 엄청 오래 기다려서 먹을 정도는 아닌 것 같음\n다음에 홍콩 또 가면 안 갈...",
+          "author": "dlkfjdlkf dkf",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "두번째 방문. 친구가 마카다미아 두통 구매하고 싶어하는데, 한통씩만 된다고 블로그에서 봤다했음. 혹시나 몇통 구매가능하냐고 물었더니 두 통 가능하대서 친구는 그렇게 구입. 난 지난번에도 구매했기 때문에 가볍게 한 통. 쿠키치곤 싸지않지만 기념이기도하고 내용물이 실하게 ...",
+          "author": "Sum y",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "깜와 카페",
+      "cat": "중식",
+      "lat": 22.322273799999998,
+      "lng": 114.16971889999999,
+      "buzz": 73,
+      "area": "45-47 Bute St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.7",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 6.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kamwahcafecakeshop.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=10081384275683139023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2392 6830",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 10:00",
+        "화요일: AM 6:30 ~ PM 10:00",
+        "수요일: AM 6:30 ~ PM 10:00",
+        "목요일: AM 6:30 ~ PM 10:00",
+        "금요일: AM 6:30 ~ PM 10:00",
+        "토요일: AM 6:30 ~ PM 10:00",
+        "일요일: AM 6:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "파인애플번 크고 좀 목막히는 빵이고 배불러서 다 남겼어요. (토스트가 더 맛있게 보였음) 안에 든 치킨은 맛있었습니다. 밀크티 맛있고 분위기도 좋습니다. 영어 메뉴판 있구요. 직원분들 무뚝뚝한 것 같아도 그냥 정신없이 일에 집중하는 느낌이지 불친절한 것은 아니에요.",
+          "author": "김삿갓",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "파인애플번이 별로 따뜻 않아서 엄청 맛있다는 느낌은 아니고 평범하게 느껴졌어요.. 에그타르트도 평범한 맛.\n\n파인애플번은 사이쿵이 최고라고 생각해요.",
+          "author": "헬로선샤인",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "토스트랑 파인애플번, 동윤영 시켰어요\n토스트빵안에 있는 레몬버터? 부분이 맛있어요 시럽필수입니다\n파인애플번은 겉부분이 약간 소보루? 그 바삭한 식감이라 그부분만 골라먹었네요ㅎ\n동윤영… 아이스 윤영… 밀크티에 산미잔뜩인 콜드브루 섞은맛… 한번쯤 경험해보면 좋을맛..입니다",
+          "author": "성지연 ([한국민속촌]성지연)",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Dim Sum Here",
+      "cat": "중식",
+      "lat": 22.3037815,
+      "lng": 114.1698291,
+      "buzz": 72,
+      "area": "홍콩 Jordan",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/DimSumHere/",
+      "googleMapsUri": "https://maps.google.com/?cid=530332832169861403&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 5423 7079",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: AM 7:30 ~ PM 10:00",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "북적북적해요. 5분 정도 기다렸다가 자리에 앉았네요. 보이차에 수저와 앞그릇을 어설프게 헹궜다. 먼저 나온 밀크티는 짭짤하고 우유맛이 진했는데 왜 짜지? 맛은 있었다. 창편이 무척이이나 맛나다. 소스가 안짜고 피가 부드럽고 익숙한 꿀맛 돼지갈비인 속이 잘 어울린다. 上...",
+          "author": "iruby",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "18:25 도착패서 20분정도 웨이팅 했다.\n​딤섬 여기 맛있고 가격도 저렴하고 좋았음. 추천임.\n\n보통 그냥 밖에서 줄서는데\n여기 도착하면 안에 들어가서 카운테어 들어가 번호표를 받아야한다.\n​\n4명 적은 번호표 받음. 그리고 메뉴판에 연필로 적어서 주문하는방식이라\n...",
+          "author": "Googling",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "- 여기 평점이 높고 기다림도 많다고 해서 가봤습니다.\n- 사실 맛이 없다곤 할수 없지만 맛있다고 할수도 없는 애매한 포지션입니다. 즉, 한국에 딤섬이 더 맛있는... 느낌?(본토나 대만처럼 맛있지 않습니다.)\n- 밀가루 향이 강하고, 맛이 적당히 애매합니다. 그런데 ...",
+          "author": "Jun",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mak Man Kee Noodle Shop(Jordan)",
+      "cat": "중식",
+      "lat": 22.3046664,
+      "lng": 114.17056389999999,
+      "buzz": 72,
+      "area": "51號 Parkes St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.1",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mmk.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=223003035127073132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2736 5561",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:30",
+        "화요일: PM 12:00 ~ AM 12:30",
+        "수요일: PM 12:00 ~ AM 12:30",
+        "목요일: PM 12:00 ~ AM 12:30",
+        "금요일: PM 12:00 ~ AM 12:30",
+        "토요일: PM 12:00 ~ AM 12:30",
+        "일요일: PM 12:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "음식이 빨리 나와서 좋았다. 우육면을 먹으러 왔는데 완탕면을 제일 맛있게 먹었다. 완탕 하나에 통통한 새우가 두 마리씩 들어있어서 씹는 맛이 있었다. 고기국수도 맛있었지만 예상한 맛이었다. 야채는 푹 쪄서 아주 부드럽고 맛있었다. 현금 결제만 되는 것이 아쉬웠다.",
+          "author": "이경환",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "완탕면의 완탕이나 우육탕면의 고기는 맛있었고 청경채도 맛있었습니다. 다만 한국인의 입맛엔 면을 어떻게 먹어야할지 잘 모르겠더라구요… 그냥 탕만 있는 걸로 다음엔 시켜먹어보고 싶네요",
+          "author": "Juha Park",
+          "time": "2주 전"
+        },
+        {
+          "rating": 2,
+          "text": "최악의 경험이었습니다 ㅠ\n새우 완탕면의 완탕 한개 먹고 근처에 날아다니던 벌레가 빠져서 못 먹었어요. 합석한 손님들이 먹으면서 국물 다 튀겨서 내 음식에 다 들어가고 계속 기침 트림 하는 통에 비위 상해서 먹는 둥 마는 둥 했어요. 돼지고기 볶음면 위의 고기는 부드럽지...",
+          "author": "유은정",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD"
+    },
+    {
+      "name": "Hashtag B (Tsim Sha Tsui)",
+      "cat": "베이커리",
+      "lat": 22.2994901,
+      "lng": 114.17359719999999,
+      "buzz": 71,
+      "area": "홍콩 Tsim Sha Tsui",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$50",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hashtag-b.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17292767995524334225&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6654 0016",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍콩에서 여러 에그타르트 집을 방문했으나, 여기가 남편과 제가 꼽은 가장 맛있는 에그타르트 집입니다. 페이스트리는 바삭하며 결이 잘 살아있고 필링은 푸딩처럼 안쪽에 카라멜이 있어서 너무 깜짝놀랐습니다! 11시에 에그타르트가 나오므로 시간을 잘 확인하고 가시길 바랍니다....",
+          "author": "류지혜 (쩨띵)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "웨이팅이 필요했던 에그타르트집이에요.\n리뷰가 좋아서 그런지 사람들이 많더라구요.\n개당 가격은 18$ 좀 비싼편이에요.\n\n동그란 에그타르트는 오후 3-4시쯤에 나와서 시간맞춰 웨이팅해야하고 제가 먹은 페스츄리지 에그타르트는 줄을 서야했지만 언제든 구매 가능했어요.\n\n개인...",
+          "author": "Ha Mi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "개인적으로 홍콩 에그타르트 가게 중 최고라고 생각하는 곳입니다. 강한 카라멜맛이 인상적이에요. 물론 여기도 유명한 가게인 만큼 웨이팅은 감안하셔야 하는데 늦은 밤에 가니 빵은 식었지만 기다림 없이 가져갈 수 있었습니다. 옆에 커피와 차도 같이 파니까 세트로 즐겨보셔도 ...",
+          "author": "Martin Kwon",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "베이크하우스",
+      "cat": "베이커리",
+      "lat": 22.2817302,
+      "lng": 114.153144,
+      "buzz": 71,
+      "area": "5 Staunton St",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$50",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "북적이는 테이크아웃 음식점으로 수제 빵과 페이스트리, 커피, 차를 판매합니다.",
+      "summary": "북적이는 테이크아웃 음식점으로 수제 빵과 페이스트리, 커피, 차를 판매합니다.",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=9622753647468040163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "미드레벨에스컬레이터 올라가다가 중간중간 빠질 수가 있는데 두리번거리다가 발견!\n\n줄을 조금 서서 사먹었는데 줄은 금방 줄었음\n\n다른 빵도 많았는데 굳이 싶어서 에타만 먹음\n홍콩에서 제일 유명한 에그타르트라서 엄청 기대한 탓인 건지 전날 먹은 익청빌딩 근처 에타가 더 맛...",
+          "author": "Jyoh",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "침사추이에서 저녁 늦게 방문 했는데 에그타르트는\n솔드 아웃이라 그다음날 아침일찍\n셩완쪽으로 가서 먹었어요\n아침인데도 사람들이 몇분 줄 서 있었네요\n에그타르트 말고 맛있어 보이는 빵들이\n많았는데 에그타르트 많이 먹길래 사봤어요\n제입에는 좀더 바삭하고 쫄깃한 식감이고\n홍콩...",
+          "author": "sin An",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "에그타르트 맛있었어요. 그외2개 다른거 샀는데 그것도 버터향 많이 나고 맛있었습니다. 커피는 비추 ㅎ",
+          "author": "이나라",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "린흥 티하우스",
+      "cat": "중식",
+      "lat": 22.2842663,
+      "lng": 114.1534466,
+      "buzz": 71,
+      "area": "160號 Wellington St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$350",
+      "rating": "3.8",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/linheunglau",
+      "googleMapsUri": "https://maps.google.com/?cid=4173032956146084422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2116 0670",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:30",
+        "화요일: AM 6:00 ~ PM 10:30",
+        "수요일: AM 6:00 ~ PM 10:30",
+        "목요일: AM 6:00 ~ PM 10:30",
+        "금요일: AM 6:00 ~ PM 10:30",
+        "토요일: AM 6:00 ~ PM 10:30",
+        "일요일: AM 6:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "음식이 전반적으로 맛있고 특히 새우완탕과 닭발이 맛있었다. 중국어를 못해도 손가락질로 주문할 수 있다. 저렴한 편은 아니지만 만족스러운 식사였다. 비위생적인 부분은 아쉬웠다. 현지인들이 찾는 딤섬집을 원한다면 추천한다.",
+          "author": "이경환",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "추천이 많길래 갔는데 너무 정신없다. 중국인과 합석했는데 2명이서 진짜 엄청나게 쌓아놓고 먹어서 상이 모자랐다. 찻잔도 막 뒤섞이고. 음식도 보통이고 싸지도 않음. 전통방식  체험은 한번으로 족함.",
+          "author": "아잉",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "늦은 저녁식사하러 간 곳.\n추천받아 갔는데, 가격대비 별로.\n차가 제일 맛있었음.\n차세팅비, 양파절임비도 받으니 참고하길.",
+          "author": "윤영애",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakehouse",
+      "cat": "베이커리",
+      "lat": 22.2978445,
+      "lng": 114.1711359,
+      "buzz": 70,
+      "area": "44 Hankow Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=17323484142116167352&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아침산책하다가 나도모르게줄섬. 빠르게 진행되었고 친절했다. 미트파이를아침으로선택했는데 버터와 그래이비풍미기대햇는데 홍콩식인듯. 맵다. . . 그냥 매운장조림넣은파이. 비싸고 쏘쏘.  줄서잇는 한국아재들은정말시끄러웠다.",
+          "author": "seohyun Cho",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "줄은 길지만 금방 빠져요\n홍콩 에그타르트 중에 제일 기대했는데\n아침에 갔는데도 에그타르트가 다 식었더라구요\n크기는 작은 편이고 맛없는 건 아닌데 그렇게 특별한 건 못 느꼈어요\n바로 앞에 구룡공원 있어서 공원 벤치에서 베이크하우스 먹는 사람들 꽤 있어요",
+          "author": "dlkfjdlkf dkf",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "말해 뭐할까요. 제 생애 최고의 에그타르트로 등극하셨습니다. 에그타르트 인생 베이크 하우스로 나뉩니다. 한국인이세요? 그냥 다다익선으로 많이 사세요. 여행 내내 드시길. 4개에 50불.\n치즈가 들어간 커스터드 크림 맛인데 꽉 찼다는 느낌이고, 솔직히 한국에서 사드시라고...",
+          "author": "none it (djqtsmstkfka)",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ichiran Tsim Sha Tsui Branch",
+      "cat": "일식",
+      "lat": 22.2966806,
+      "lng": 114.1737206,
+      "buzz": 70,
+      "area": "Minden Ave",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "4.1",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 3.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://zh-cht.ichiran.com/shop/oversea/hongkong/tsimshatsui/",
+      "googleMapsUri": "https://maps.google.com/?cid=1685378457251715791&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2369 4218",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 3:00",
+        "화요일: AM 9:00 ~ AM 3:00",
+        "수요일: AM 9:00 ~ AM 3:00",
+        "목요일: AM 9:00 ~ AM 3:00",
+        "금요일: AM 9:00 ~ AM 3:00",
+        "토요일: AM 9:00 ~ AM 3:00",
+        "일요일: AM 9:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍콩에도 이치란이 있어서 방문\n차슈만 좀 다른 것 같고 다른 건 일본에서 먹었던 맛이랑 똑같아서 맛있게 먹음.\n한국인은 매운맛 10단계 해도 신라면 정도 느낌이라 별로 안 매움.\n돼지고기 국물에 같이 해서 맵게 해도 잘 먹을 수 있음.\n\n홍콩은 다만 결제 방식이 QR로...",
+          "author": "춘식",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매운게 땡기면 추천드립니다. QR로 맵기나 면 상탸 등등 조절할 수 있는데.. 기본 맛 말고 최소 5단계 이상 드세요. 신라면 맵기정도 입니다. 밤늦게까지 해서 좋은데.. QR 결제가 엄청 번거롭네요. 모바일에서 해야합니다. 챠슈는 느끼할 것 같아서 제육처럼 생긴것 주...",
+          "author": "yongwook sung",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "QR을 찍어서 애플페이로 주문하는 방법입니다.\n4인 가족이라면, 다음과 같은 방법을 따라오세요.\n\n[1] QR을 찍으세요.\n[2] 화면에 음식을 추가하세요.\n[3] Other order 을 클릭하세요.\n[4] 입력하는 숫자를 테이블 위에 있는 숫자를 기입하세요.\n[5]...",
+          "author": "김소현",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "침차이키",
+      "cat": "중식",
+      "lat": 22.282975800000003,
+      "lng": 114.1544256,
+      "buzz": 70,
+      "area": "98 Wellington St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8380974872586493257&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2850 6471",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:30",
+        "화요일: AM 11:00 ~ PM 9:30",
+        "수요일: AM 11:00 ~ PM 9:30",
+        "목요일: AM 11:00 ~ PM 9:30",
+        "금요일: AM 11:00 ~ PM 9:30",
+        "토요일: AM 11:00 ~ PM 9:30",
+        "일요일: AM 11:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유명한 에그누들 샵 입니다. 개인적으로 에그누들을 좋아해서 여기서도 맛있게 먹었는데요! 홍콩 음식은 자극적이지 않아서 먹기에 좋습니다. 특히 새우완탕이 정말 맛있으니 꼭 새우완탕면을 드시길 추천합니다. 굴소스와 함께 나오는 야채는 크게 별 맛이 있지는 않으니 생각해보시...",
+          "author": "류지혜 (쩨띵)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "명불허전!!\n항상 대기가 좀 있긴 하지만 혼자여행객이라면 True to its reputation!!\nThere’s usually a bit of a wait, but if you’re traveling solo, you can often get seated faste...",
+          "author": "wongyu choi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "막상 주문한 음식 나와서 먹을 땐 뭐 이게 그르케 유명한가 싶었는데, 지나고 나니 국물이며 완탕이 맛있었던거 같다.\n국수는 앏고 플라스틱 같아서 그닥.\n근데 근처 가믄 들러보게 될거같다.\n미슐랭 습관처럼 매년 받은 곳.\n현금만되는줄 알았는데 카드 단말기 뒤에 숨겨져있다...",
+          "author": "Jean Cho",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Yat Lok Restaurant",
+      "cat": "중식",
+      "lat": 22.2824956,
+      "lng": 114.1552995,
+      "buzz": 69,
+      "area": "홍콩 Central",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$300",
+      "rating": "3.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.4 · 리뷰 5.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "중국식 바비큐를 비롯한 여러 가지 친근한 요리를 맛볼 수 있는 깔끔하고 아담한 식당입니다.",
+      "summary": "중국식 바비큐를 비롯한 여러 가지 친근한 요리를 맛볼 수 있는 깔끔하고 아담한 식당입니다.",
+      "websiteUri": "https://app.eats365pos.com/hk/tc/yatloklimited_central",
+      "googleMapsUri": "https://maps.google.com/?cid=11204967095085820885&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2524 3882",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:30",
+        "화요일: AM 10:00 ~ PM 8:30",
+        "수요일: AM 10:00 ~ PM 8:30",
+        "목요일: AM 10:00 ~ PM 8:30",
+        "금요일: AM 10:00 ~ PM 8:30",
+        "토요일: AM 10:00 ~ PM 8:30",
+        "일요일: AM 10:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "미슐랭 선정 맛집 이라고해서 와봄.\n잘 몰라서 할아버지같은 직원한테 물어봤더니 진짜 불친절하심.\n\n(웬만해서 이런 리뷰 안남기는데 홍콩와서 직원들 불친절하다는건 들었는데 이정도인사람은 처음봐서 적음 ; )\n\n왜 미슐랭인지 모를정도로 맛도별로 양은 너무 적고 ..\n고기에...",
+          "author": "쟁이 (vin jang)",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "10년째 미쉐린 가이드 1스타를 유지해 오고 있는 광둥/홍콩식 바베큐 전문점. 물가 높은 센트럴 한복판에서 비교적 저렴한 가격으로 1스타의 거위구이를 맛볼 수 있기로 유명하다.\n\n거위구이를 필두로 차사오와 크리스피 포크 등을 함께 선보이며 이들을 밥 위에 올린 덮밥이나...",
+          "author": "Chanwook Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미슐랭 음식을 이가격에 먹을 수 있어서 행복했어요.\n돼지와 거위 덮밥 시켰고 개당 78불 이었어요.",
+          "author": "이나라",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "제니베이커리",
+      "cat": "베이커리",
+      "lat": 22.285103,
+      "lng": 114.1537285,
+      "buzz": 68,
+      "area": "15 Wing Wo St",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jennybakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8290710954966402078&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2524 1988",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "\n2/28 토요일 오픈런함. 9시 반쯤 갔는데 이미 줄이 길었음.\n!!주의사항!! 설때 옆가게에 딱 붙어 줄서면 차찬탱 주인집 아주머니 화를 엄청냄, 홍콩인의 기개 여기서봄\n9시 50분쯤에 판매시작하고 10시쯤에 가게앞 계단 밟음, 10시 10분에 구매완, 마카다미아는...",
+          "author": "한국인MZ입맛",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄은 그렇게 길지 않았는데 18시20분경에 갔더니 재고가 없는 물품도 있네요. 없는것은 사진위에 X표 되있어서 알기 쉬워요. 카드안되니 현금 꼭챙기시고 쇼핑백은 1달러 추가입니다.",
+          "author": "Bonanza",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "화요일 점심시간에 방문했습니다.\n생각보다 대기가 없어서 바로 구입할 수 있었어요~\n\n마카다미아와 아몬드플레이크 그리고\n3 mix 상품을 구입했는데\n모두 맛있었습니다!!\n\n결제는 현금만 가능하니\n꼭 홍콩 달러 챙기세요~",
+          "author": "유라신랑",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 머레이, 홍콩, 어 니콜로 호텔",
+      "cat": "바",
+      "lat": 22.2780867,
+      "lng": 114.16010229999999,
+      "buzz": 68,
+      "area": "22 Cotton Tree Dr",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "우아한 객실, 스파, 고급 레스토랑, 세련된 바, 실내 수영장을 갖춘 품격 있는 호텔입니다.",
+      "summary": "우아한 객실, 스파, 고급 레스토랑, 세련된 바, 실내 수영장을 갖춘 품격 있는 호텔입니다.",
+      "websiteUri": "https://www.niccolohotels.com/en/the-murray-hong-kong",
+      "googleMapsUri": "https://maps.google.com/?cid=12067706916931180564&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 3141 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국 사람한테 잘 알려지지않아서 혹시나 하고 예약을 했는데 진짜 방 사이즈도 시설도 콘래드나 메리어트보다 훨씬 좋네요 ㅎㅎ",
+          "author": "David",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 호텔 너무 맘에 들어요~\n방도 널찍하고 고급스럽고\n바로 앞에 성당 뷰도 이뻐요\n조식도 넘 맛있고 좋고, 방에 매일 놔주시는 배 너무 달고 맛있었어요.\n샤워실 따뜻한 물도 콸콸 잘 나오고\n또 묵고 싶은 호텔입니다",
+          "author": "Lee Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원들이 모두 친절하고 시설이 청결하며 부족한게 있으며 놀라울 정도로 빠르게 채워준다. 특히 sybil은 고객이 기대한 서비스를 아득하게 멀리까지 지원해주는 최고의 최고 직원임. 위치가 약간 애매하지만 그래도 나머지가 사소한 단점을 압도함. 딱 하나 심각한 문제를 꼽자...",
+          "author": "슈락샤",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "카우키",
+      "cat": "중식",
+      "lat": 22.284241299999998,
+      "lng": 114.1525076,
+      "buzz": 68,
+      "area": "21 Gough St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.7",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 국수와 친숙한 요리를 선보이는 작고 소박한 중국 식당입니다.",
+      "summary": "다양한 국수와 친숙한 요리를 선보이는 작고 소박한 중국 식당입니다.",
+      "websiteUri": "https://www.hongkongfuns.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7711849131437456999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2850 5967",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "*임시휴업 아니에요! 3/6일 영업 했습니다.\n\n카레국수....이거 먹으러 3개월만에 홍콩 또 먹으러 왔다고해도 과언이아닌..\n\n한국인 국룰 4번,14번 왕추천이에요!\n특히 14번 카레국수 한국 가서도 자꾸 생각납니다ㅠㅠㅠㅠㅠ\n고기 냄새 하나도 안나고 부드럽고 그냥 맛...",
+          "author": "이유나",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "평일 오후 4시 반쯤 가니까 웨이팅은 없었고\n계속 손님 들어오는 정도였습니다\n\n한국인 국룰 메뉴 4번 고기국수, 14번 카레국수 주문\n특별할 것은 딱히 없는 상상할 수 있는 맛이에요\n고기가 야들야들해서 맛있는데 젓가락으로 잘 찢기지는 않는 신기함..\n카레국수에는 무 들...",
+          "author": "Subin Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "토요일 1시 반 쯤 홍콩의 첫 식사로 방문했습니다. 워낙 유명한 집이라 20분 정도 웨이팅을 했습니다. 가게가 좁지만 회전율이 엄청나서 자리가 꽤 금방 납니다. 서빙하는 아주머니가 시원시원하게 홀을 정리하십니다. 4번 하얀 국물은 부모님 입맛에도 맞아서 좋아하셨고 14...",
+          "author": "Jiyeon Seo",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Happy Valley Racecourse",
+      "cat": "레스토랑",
+      "lat": 22.2718214,
+      "lng": 114.18061689999999,
+      "buzz": 67,
+      "area": "Wong Nai Chung Rd",
+      "price": "HK$",
+      "rating": "4.5",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://entertainment.hkjc.com/en-us/hospitality-venues/happy-valley-racecourse",
+      "googleMapsUri": "https://maps.google.com/?cid=17958700862111961242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2966 5895",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: PM 5:00~11:00",
+        "목요일: 휴무일",
+        "금요일: 휴무일",
+        "토요일: 휴무일",
+        "일요일: AM 11:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "해피밸리 추천이요!! 도심한복판에 경마장이라니 ㅎㅎ\n한국과 다르게 축제 분위기에요!! 음악에 맥주에 도파민 터집니다! 한번쯤은 가볼만합니다. 여권있으면 외국인 무료입장입니다.",
+          "author": "지선애",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "수요일 야간경마 한번쯤 꼭 경험 해봐야 할",
+          "author": "MAX KIM",
+          "time": "2주 전"
+        },
+        {
+          "rating": 2,
+          "text": "혹시나 저처럼 7월1일 끼고 여행갔다가 방문하신다면 화요일에 가세요!! 원래는 수요일에 경기가 있는데 반환기념일이 있는 날에는 화요일에 경기를 했다네요 ㅠ 수욜에 갔다가 경기 못보고 그냥 왔어요 ㅠㅠ",
+          "author": "GyeongDae Park",
+          "time": "8달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "딤딤섬 몽콕",
+      "cat": "중식",
+      "lat": 22.3200607,
+      "lng": 114.17053779999999,
+      "buzz": 67,
+      "area": "106號 Tung Choi St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.dimdimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=11339287955734934584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2309 2300",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "추천 맛집이라고.. 몽콕까지 가서 찾아 갔는데, 한국인 추천 메뉴들이 다 별로임. 고추딤섬, 가지딤섬을 추천하던데 둘다 그냥 어묵 튀김이라 기름기 많고. 이거 먹음 그냥 질림. 탕수육이 있길래 주문 했는데 뼈가 같이 있어서 먹기\n불편함. 그리고 다른 메뉴들도 특출나게 ...",
+          "author": "M.S. Choi",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "딤섬들은 쏘쏘.\n한국에서도 먹을 수 있는 정도의 퀄리티입니다\n팬더 딤섬은 귀여워서 시켜봤는데 다들 하나씩 남기던 이유 공감..\n마라맛인데 찐빵같고 걍 그래요\n\n시킨 것 중에는 창펀이 젤 맛있었고\n샤오롱바오는 아는 맛입니다~",
+          "author": "Subin Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이곳의 가지, 고추 딤섬과 크리스피창펀을 정말 좋아하는데\n3월에 방문했을때보다 세가지 다 맛이 부족했음\n사진으로 3월방문때 먹었던 크리스피 창펀과 비교해보니 속재료 당근과 샐러리양이 많이 부족한게 보임\n초심 잃지 마시길\n\n그리고 소주가 메뉴에서 빠졌음",
+          "author": "머머니니",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oi Man Sang",
+      "cat": "중식",
+      "lat": 22.3266872,
+      "lng": 114.16230709999999,
+      "buzz": 67,
+      "area": "1A-1C Shek Kip Mei St",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/OiManSang?mibextid=2JQ9oc",
+      "googleMapsUri": "https://maps.google.com/?cid=9931320855480126151&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2393 9315",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:30~11:00",
+        "화요일: PM 4:30~11:00",
+        "수요일: PM 4:30~11:00",
+        "목요일: PM 4:30~11:00",
+        "금요일: PM 4:30~11:00",
+        "토요일: PM 4:30~11:00",
+        "일요일: PM 4:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평일 30분 늦은 오픈런 함\n나갈 때 사람 꽉 참!! 오픈런 추천\n한국분들은 꼭 덜 짜게하는 옵션 선택하세요\n음식 다 맛있었음\n홍콩에서 뭐 잘 못 드시던 부모님들도 이 집은 만족하심 ㅜㅋㅋㅋ\n로컬분위기+ 사장님 유쾌함+ 사장님만 영어할 수 있구 안내해주시는 분은 영어 ...",
+          "author": "K N",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "백종원 스트리트 푸드 파이터에 나온 다이파이동(노천식당)이라 꼭 가보고 싶었는데, 현지 분위기 그대로라 재밌었어요.\n\n한국인들이 많이 주문한다는 소고기 감자볶음, 양주식 볶음밥, 바지락볶음 주문했고 추가로 오징어마늘볶음도주문했어요.\n\nQR로 주문하면서 ‘Less sal...",
+          "author": "violetbbo",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "믿었던 백종원, 전현무. 40분 넘게 기다려서 앉아서 먹는데 그렇게 맛있다는 생각은 안들었어요. 그리고 아이가 있는 가족은 방문할 곳이 아닙니다. 기다리는 동안 여기저기 담배피고, 모든 음식이 술 안주로 짜게 간이되어 있어요. 그리고 직원들이 그릇 취급하는것을 보고 딸...",
+          "author": "Ellen Choi",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "하프웨이 커피",
+      "cat": "카페",
+      "lat": 22.2846615,
+      "lng": 114.14977239999999,
+      "buzz": 66,
+      "area": "26號 Upper Lascar Row",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/halfwaycoffee",
+      "googleMapsUri": "https://maps.google.com/?cid=9426302053991960615&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2606 1160",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 6:00",
+        "화요일: AM 8:00 ~ PM 6:00",
+        "수요일: AM 8:00 ~ PM 6:00",
+        "목요일: AM 8:00 ~ PM 6:00",
+        "금요일: AM 8:00 ~ PM 6:00",
+        "토요일: AM 8:00 ~ PM 6:00",
+        "일요일: AM 8:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "홍콩에서 카푸치노 한 잔이 만족스러울 줄은 몰랐습니다.\n하프웨이 커피의 카푸치노는 우유 거품이 굉장히 섬세하고 부드럽고, 커피 맛은 고소함과 깔끔함이 균형 있게 살아 있습니다. 한 모금 마시는 순간, “아 이 집은 기본기가 강하네”라는 느낌이 바로 와요.\n\n매장 분위기...",
+          "author": "Time Traveler",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "홍콩 최고의 로스터리 커피집.\n카페라떼도 맛있고, 커피 담아주는 도자기들도 서양+중국감성 함께 담아내서 특색있었음.\n사람은 많아서 간혹 자리 없을 수 있으니 타이밍이 중요!!\n셩완+센트럴 산책하다가 커피 땡기면 하프웨이 무조건 추천합니다 :) (PMQ랑도 가까움)",
+          "author": "Hyunwoo Yang",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "분위기 좋고 아기자기 하고 맛있지만, 자리가 너무 없다. 아침일찍 가던가 사람없는 시간에 가야합니다. 협소함에 비해 손님이 밀려들고 일하는 사람은 적어서 많이 기다려야합니다.\n气氛好，小巧玲珑，好吃，但座位太少了。 要么早点去，要么在没有人的时间去。 相比狭小，客人蜂拥而至，工作...",
+          "author": "이주형",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "청흥키",
+      "cat": "중식",
+      "lat": 22.2976589,
+      "lng": 114.1716428,
+      "buzz": 66,
+      "area": "48 Lock Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.2",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cheung-hing-kee.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=8159380231779556721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 9844 2149",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일정동안 세번 방문 했습니다.\n육류향이 많이나서 그부분이 싫으시다면 다른 딤섬집을 가시는게 낫지만 그게 괜찮으시다면 이 근방에 있는 딤섬집들보단 여기가 좋습니다.\n개인적으로 매운거랑 새우 두개만 맛있었습니다\n매운거는 마라탕에 담군 맛이고 새우는 말그대로 새우인데\n모든 ...",
+          "author": "Minsung Kim",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "테이크아웃 전문 딤섬집. 그러다보니 줄도 적고 빨리 빠졌습니다. 다른것도 다 맛있지만, 마라딤섬이 진짜 최고였습니다. 마지막날 술안주로 사서 호텔에서 먹었는데, 식어도 전자렌지 돌려 먹으니 이만한 맥주안주가 없었습니다. 물가비싼 홍콩에 가서 가격대비 기억에 남는 음식 ...",
+          "author": "GH K",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "[‘미슐랭 빕구르망’ 침사추이에서 놓치기 아까운 한 입]\n\nCheung Hing Kee Shanghai Pan Fried Buns는 미슐랭 빕구르망에 세 차례 선정된 이력이 있는, 테이크아웃 전문 만두집입니다. 침사추이 Lock Road에 위치해 있어 여행자들의 동선과...",
+          "author": "Onitsuka Lion",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "란퐁유엔 소호점",
+      "cat": "중식",
+      "lat": 22.2827177,
+      "lng": 114.1537154,
+      "buzz": 66,
+      "area": "홍콩 Central",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.6",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4563698427115015587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2544 3895",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 6:00",
+        "화요일: AM 7:30 ~ PM 6:00",
+        "수요일: AM 7:30 ~ PM 6:00",
+        "목요일: AM 7:30 ~ PM 6:00",
+        "금요일: AM 7:30 ~ PM 6:00",
+        "토요일: AM 7:30 ~ PM 6:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "홍콩에 거주할때도 굳이 안갔었는데 (사람많아서)\n이번 여행때 가보았는데 ,, 프렌치토스트는 생각보다 맛있었고\n저 국수도 맛잇엇어요 ! ㅎㅎ\n\n다만 비슷하게 하는 집들이 많아요 홍콩에는..\n그래서 다음엔 안갈거같아용 ! 미디어 속에 나오는 곳 갓단걸로 만족",
+          "author": "지민",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "제가 갔던 홍콩 식당들중에서 가장 홍콩! 스러운 곳이라 너무 좋았어요!\n간판이랑 내부 분위기도 너무 이뻤어요 음식은 다 맛있었는데 상상할수있는 맛입니다!\n밀크티도 이쁜잔에나와 너무 좋았는데 단맛이없는 밀크티라 설탕 추가해야 합니다 ㅎㅎ\n아 그리고 평일 아홉시쯤 도착했는...",
+          "author": "마리누나",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사장님들 여전히 친절해서 좋았어요~\n우리가 아는 차찬텡 맛인데, 홍콩의 옛 차찬텡 분위기가 압도적이예요~ 벽에 붙어있는 조그만 그림들 기사들 보는 재미가 쏠쏠합니다.\n10시즘 웨이팅없이 입장했어요\n카페인 예민한 분들은 밀크티 드시면 밤새 잠안와서 괴로울 수도 있어요ㅎ ...",
+          "author": "Blooming R",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "딤섬스퀘어",
+      "cat": "중식",
+      "lat": 22.284886,
+      "lng": 114.1513815,
+      "buzz": 65,
+      "area": "홍콩 Sheung Wan",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dimsumsquare.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=15963119331062188584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2851 8088",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍콩 가서 처음 방문한 딤섬집!\n웨이팅 10분 정도 하고 들어감\n\n어떤 메뉴가 맛있는지 검색하고 들어가서\n4가지 메뉴 체크해서 시킴\n\n먼저 제공되는 물로 그릇 씻음\n그리고 그 물은 마셔도 되는 것 같아서 조금 마심\n\n돼지새우 들어간 노란 딤섬이 정말 맛있었음\n하가우도 ...",
+          "author": "Jyoh",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "친절하지 않다는 후기가 있어서 걱정했는데,\n서빙하시는 분들과는 영어로 소통이 되지 않는것 뿐이지 일부로 사진 캡쳐해서 소스 따로 부탁드렸는데 바로 가져다 주셨어요. 그저 무표정할 뿐이지 괜찮았어요. 남자사장님은 훨씬 친절하셨어요.^^\n\n일행중 고수가 들어가면 아예 못 ...",
+          "author": "정예서",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "홍콩 몇군데 딤섬 레스토랑 중에 여기가 제일 나은 듯.\n창펀, 좀 느끼한 느낌이 있지만 먹을만 함. 보통 리뷰에 있는 홍콩에서 가장 맛있는 창펀, 이 정도는 아님\n다른 메뉴들 다 무난하게 먹을만 함.",
+          "author": "M.S. Choi",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "London Chinese Restaurant",
+      "cat": "중식",
+      "lat": 22.3171611,
+      "lng": 114.1699917,
+      "buzz": 65,
+      "area": "612號 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.6",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Dim sum meals & traditional Cantonese dishes are the draw at this longtime, info",
+      "summary": "Dim sum meals & traditional Cantonese dishes are the draw at this longtime, informal restaurant.",
+      "googleMapsUri": "https://maps.google.com/?cid=10375725650094988156&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2771 8018",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: AM 7:30 ~ PM 10:00",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "약간 90년대 저가 결혼식 뷔페 같은 느낌\n외국인이 잘 오지 않는지\n나이 조금 있으신 종업원분들이 옆에서 떠나지 않고\n말을 걸고 싶어 하는 게 보임\n국수류는 금방 나오는데 딤섬종류는 2~30분 정도 걸림",
+          "author": "JAEWOO HWANG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "중국 음식 파는 런던 레스토랑 주문방식이 한국 사람들 방식이 아니라 조금 주문하기 어려웟습니다.  하지만 중국분위기에 맛잇는 음식 충분히 맛잇네요.  종원원 잡고 몇사람 왓다 이야기 하면 자리 정해주고 주문서 주는데 외국인이면 영어 메뉴판 줘요 그걸로 이거 저거 시키고...",
+          "author": "justin king (저스틴킹)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "찐 현지인 식당가서 먹고싶다 하면 가요! 진짜 여기 딤섬 짱맛.. 진짜 너무너무너무 맛나요 여기 직접가서 먹을 딤섬 가져오는건데 진짜.. 너무 좋아.. 근데 여기...... 현지인 식당이라서 언어 장벽 있을거에용.. 저는 홍콩지인이랑 가서 편하게 먹고옴요",
+          "author": "이은지",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "딤딤섬",
+      "cat": "중식",
+      "lat": 22.3070126,
+      "lng": 114.1660613,
+      "buzz": 64,
+      "area": "홍콩 Jordan",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "이 딤섬 레스토랑은 다양한 중국 전통 음식을 부담스럽지 않은 가격에 판매합니다.",
+      "summary": "이 딤섬 레스토랑은 다양한 중국 전통 음식을 부담스럽지 않은 가격에 판매합니다.",
+      "websiteUri": "http://www.dimdimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=15486492752425395555&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2771 7766",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매장이 한가해서 바로 들어갔어요. 직원들이 무뚝뚝하고, 식당 분위기도 저렴해보여요. 다만 제 입맛에는 홍콩에서 딤섬이 가장 맛있게 먹었어요. 가격도 엄청 저렴하네요. 최고의 딤섬은 가지, 둘째는 고추입니다. 방문하시면 꼭 이 두개는 먹어보셔야해요. 적극 추천합니다. 고...",
+          "author": "Ellen Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "홍콩 와서 먹은 것 중 가장 맛있었고 이 집 하나 때문에라도 홍콩 여행을 다시 가고 싶다 생각이 들 정도였습니다. 둘이서 방문했고 고추 튀김, 가지 튀김, 돼지고기 완탕, 소고기 창펀, 마늘돼지갈비찜 이렇게 다섯 가지 메뉴를 정말 맛있게 비웠습니다.\n\n순위를 매기자면 ...",
+          "author": "졸리아나그란데(Zoliana Grande)",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국 딤딤섬을 좋아해서 기대하고 왔는데 아주 맛있었습니다. 저녁에 왔는데 대기시간은 없었고 한적했습니다. 종업원분은 친절했고 에어컨이 많긴한데 춥진않았음.\n딤섬피는 한국보다 말캉하고 흐물합니다. 창펀맛이 제일 차이나는듯. 그거말곤 맛은  한국이랑 비슷한 느낌이고 가격은...",
+          "author": "CH Song",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hing Kee Restaurant",
+      "cat": "한식",
+      "lat": 22.31136,
+      "lng": 114.170107,
+      "buzz": 64,
+      "area": "15號 Temple St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "3.7",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/hingkeehk/",
+      "googleMapsUri": "https://maps.google.com/?cid=7770825836947612734&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2384 3647",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "화요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "수요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "목요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "금요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "토요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00",
+        "일요일: PM 1:30~3:30, PM 5:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "야우마테이·몽콕 일대에서 제대로 된 홍콩식 솥밥(煲仔飯, 보쨔이판)을 먹고 싶다면 힝키 레스토랑(Hing Kee Restaurant, 興記煲仔飯)은 사실상 정답에 가까운 선택입니다. 홍콩 현지인들에게도 사랑받는 집이라 항상 사람들로 북적이는데, 회전이 빨라 줄이 조금 ...",
+          "author": "産閑",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "솥밥이 5분만에 나오는게 말이 안됨.\n이미 해놓은 밥에 토핑 올리고 열가해서 누룽지만 만든듯\n가격대비 퀄리티가 영. 왜 유명한지 이해안됨.\n홍콩이 전반적으로 가격대비 만족도가 떨어지는 식당이 많아도 이건 쫌 아닌듯.\n자리 많은데 굳이 자기들. 서빙하기 편하게 한쪽부터 ...",
+          "author": "Seongho Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "굴전과 뽀짜이판에 대한 기대를 크게 하고 갔어요~\n우선 매장은 옆으로 확장하셨나봐요~\n자리도 꽤 많고, 은근 로컬스러운 분위기가 괜찮았어요\n시그니처 메뉴인 굴전과 솥밥을 시켰습니다!\n계란이랑 고기완자?가 올라간 것으로 주문했어요\n먼저 나온 따끈한 굴전은 너무 맛있었어요...",
+          "author": "아몬드봉봉",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "원 딤섬",
+      "cat": "중식",
+      "lat": 22.2823969,
+      "lng": 114.1537886,
+      "buzz": 63,
+      "area": "44 Lyndhurst Terrace",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.5",
+      "reviews": "875",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 875건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://onedimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=16521029323640915966&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6502 6099",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "홍콩 도착해서 첫끼로 먹었던 곳이에요\n일곱시 넘어서 도착했는데도 웨이팅 있어서 2-30분 정도 기다려서 들어갔네요.\n근데 다른날 지나치면서 보니까 웨이팅이 더 길더라고요.\n안에 공간이 좁아서 회전율도 낮은듯해요 ㅎ\n딤섬은 다 맛있었는데 창펀을 고수 들어간걸 시켜서 힘들...",
+          "author": "마리누나",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "매장이 매우 작고 앉을 자리가 별로 없어요. 직원도 두명만 있는것 같은데 주문과 조리, 서빙이 엄청 빠릅니다. 더욱 신기한건 직접 만드는것 같지 않아요. 대형 찜기에 넣어서 데워서 주는것 같아요. 따라서 주문 즉시 바로 음식을 제공해줍니다. 그런데? 홍콩에서 먹은 하가...",
+          "author": "Ellen Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "체인점이지만 딤섬이 정말 맛있어요. 만두피가 무척이나 얇아서 안에 들어있는 재료맛이 더욱 풍부하게 느껴져요. 회전율도 좋아서 항상 대기줄이 많지만 기다릴만해요. 먼저 계산 주문하고 음식이 나오는 순서이고 온라인주문 가능하지만 온라인 결재도 해야해요. 그냥 카운터에서 주...",
+          "author": "kaku hayashi",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vission Bakery",
+      "cat": "베이커리",
+      "lat": 22.281884299999998,
+      "lng": 114.15313479999999,
+      "buzz": 62,
+      "area": "7 Staunton St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "895",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 895건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.vissionbakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=658918629772689432&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 5545 6787",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 9:00",
+        "화요일: AM 7:30 ~ PM 9:00",
+        "수요일: AM 7:30 ~ PM 9:00",
+        "목요일: AM 7:30 ~ PM 9:00",
+        "금요일: AM 7:30 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "인생 피스타치오 디저트..!\n두쫀쿠고 두바이 뭐고 모르겠구 제 피스타치오 디저트 넘버원은 이거..!\n물론 가격은.. 매우 비싸요 7달러정도 했던 것 같은데, 여행기분턱+맛 생각하면 감내할 수 있는 맛이예요\n\n말차모찌도 맛있었는데 제 취향은 이게 좀 더 맞았어요!",
+          "author": "Say On",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침에 오픈런했을땐 시그니쳐메뉴가 준비가 안되어있어서 오후에 재방문.. 미드레벨에스컬레이터 바로옆이라 접근성이 좋습니다.\n시그니처인 피스타치오/시나몬데니쉬를 먹었는데, 가격대는 좀 있지만 적당한 단맛에 피스타치오/계란향이 은은하게 베어있어서 매우 맛있습니다~\n카드가 인...",
+          "author": "류홍선",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "생각보다 작은 가게라 안이 복잡하고 포장만 되긴 함. 밖에 서서 대충 길거리에서 먹으면 됨. 현금 결제 불가하고 카드랑 옥스퍼드 등 전자결제만 가능하니 참고하세욤. 근데 맛있음. 피스타치오 샀는데 안에 필링이 꼬숩하고 별로 안달고 녹진하니 원물 그대로의 맛이라 좋았음....",
+          "author": "손주원",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "란퐁유엔",
+      "cat": "중식",
+      "lat": 22.296395999999998,
+      "lng": 114.1728114,
+      "buzz": 61,
+      "area": "44 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.8",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.hklanfongyuen.com/en/",
+      "googleMapsUri": "https://maps.google.com/?cid=4442802535806592916&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 6:00",
+        "화요일: AM 10:30 ~ PM 6:00",
+        "수요일: AM 10:30 ~ PM 6:00",
+        "목요일: AM 10:30 ~ PM 6:00",
+        "금요일: AM 10:30 ~ PM 6:00",
+        "토요일: AM 10:30 ~ PM 6:00",
+        "일요일: AM 10:30 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "아침 오픈런을 추천. 충분히 다 맛있고 미니햄버거 정말 맛있네요. 이집은 밀크티 맛집이네요. 관광객들이 거의 대부분의 손님이어서 관광객맛집 분위기이지만 맛은 좋아요. 오픈런은 한국분들이 많네요.",
+          "author": "kaku hayashi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "(금) 오전 11:35분 웨이팅 없이 바로 들어감\n:\n크리스피번과 프렌치토스트 밀크티 2개\n\n- 기본적으로 크리스피번은 설탕인지 연유인지 시럽인지 발라서 구워 단맛이 강하다, 하지만 홍콩식 담백한 밀크티가 싹 잡아줘서 두개의 조합이 꽤나 좋다.\n\n-난 토스트가 정말 매...",
+          "author": "ahdld 4tr0",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "락시 누들 하나, 프렌치 토스트 하나, 아이스 밀크티 하나 시켰는데 멋대로 1번 세트라면서 프렌치 토스트 대신 크리스피번을 줬음. 귀찮아서 그냥 먹었는데 결제할 때 리스트 한 번 체크하라는 한국인 리뷰 생각도 나고 생각보다 너무 비싸서 내가 뭐 먹었는지 확인하게 해달라...",
+          "author": "수정",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Royal Pacific Hotel",
+      "cat": "바",
+      "lat": 22.3001702,
+      "lng": 114.1680287,
+      "buzz": 60,
+      "area": "33 Canton Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "우아한 객실을 갖춘 프리미엄 호텔로 레스토랑 3곳, 커피숍, 24시간 헬스장을 이용할 수 있습니다.",
+      "summary": "우아한 객실을 갖춘 프리미엄 호텔로 레스토랑 3곳, 커피숍, 24시간 헬스장을 이용할 수 있습니다.",
+      "websiteUri": "http://www.royalpacific.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=8430950397384740377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2736 1188",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "직원들 체크인하는데 말한마디 안걸고 패스포트한마디하더니 자기들끼리 중국어로 대화하면서 낄낄거리면서 체크인해줌 근데 엄청 오래걸림; 방은 욕실에 물이안빠져서 한참 고여있고 벽지 천장 등 오래돼서 도배가 필요한정도.. 한국 모텔정도같은데 가격이 왜 이런지 모르겠네요 홍콩 ...",
+          "author": "Jae Yeon Kim",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1. 지하에 버스 터미널, 바로 앞에도 버스가 많고 옆건물 차이나 시티 건물에 식당 편의점 스타벅스 다 있어서 위치는 좋은데, 공항에서 오기에는 공항버스가 맞은 편 멀리서 내려줘서 좀 불편해요. 다시 공항 가는 건 바로 앞이더라구요\n2. 제가 쓰는 방만 그런건지는 모르...",
+          "author": "제주곰귤",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "1박동안 머무름 연식이 오래된 호텔인데 나름 깔끔하게 유지되고 있는걸 느꼇고 객실도 깔끔하고 침대가 엄청 편하다 침구도 깨끗하다\n위치는 구룡공원 서쪽에 바로 붙어있고 남쪽으로 애플스토어와 쇼핑몰들이 인접해서 아이쇼핑도 용이하고\n침사추이와 홍콩섬 야경보러 스타의거리나 헤...",
+          "author": "changkeuk Kim",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bar Leone",
+      "cat": "바",
+      "lat": 22.283523799999998,
+      "lng": 114.1509492,
+      "buzz": 60,
+      "area": "11-15 Bridges St",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "639",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 639건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.barleonehk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5705631399565892371&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:00",
+        "화요일: PM 5:00 ~ AM 12:00",
+        "수요일: PM 5:00 ~ AM 12:00",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 12:00",
+        "토요일: PM 5:00 ~ AM 12:00",
+        "일요일: PM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아주 오랜만에 맛있고 멋진 경험!\n5시 오픈런 웨이팅 이미 100명쯤.... 웨이팅리스트 해놓고 저녁먹고 다른bar 갔다 왔어요. 테이블 배정 촛불이 로맨틱해요! 기대를 하고갔지만 칵테일 맛이 기대이상!! 그리고 모르따델라 샌드위치가 정말 정말 맛있었어요! 다음 일정때...",
+          "author": "Heejin Kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "!!!강력 추천!!!\n밤 10시반 경에 도착함\n웨이팅해도 들어갈 수 있을지 장담할 수 없다했지만\n다행히 금방 자리가 나서 들어갔음!\n2025 아시아 베스트 bar 1등이라니 영광이였음\n술 메뉴는 그렇게 많지 않았는데 선택과 집중을 잘했다고 봄\n\n🍹아내는 올리브 오일 ...",
+          "author": "블루프로그",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful cocktail\nWonderful time\nWonderful survice\n\n바 혹은 칵테일 좋아하는 분께선 꼭 한 번 방문해 보세요❤️ 웨이팅 할 가치가 있어요! (온라인 웨이팅 방식이며 차례가 되면 어플을 통해 알람을 받습니다. Wechat 혹은 ...",
+          "author": "Matilda Chen",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Prince Hotel, Hong Kong",
+      "cat": "바",
+      "lat": 22.299222099999998,
+      "lng": 114.16836749999999,
+      "buzz": 59,
+      "area": "23 Canton Rd",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "916",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 916건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & suites, some with harbour views, in a polished property offering",
+      "summary": "Refined rooms & suites, some with harbour views, in a polished property offering high-end dining.",
+      "websiteUri": "https://www.marcopolohotels.com/en/prince-hotel-hong-kong",
+      "googleMapsUri": "https://maps.google.com/?cid=3933165431047797485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2113 1888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치 괜찮다고 생각함. 비슷한 마르코 폴로 호텔과 헷갈릴수있어서 처음에는 조금 헤맬수있음. 시설도 깔끔하고 좋았어요",
+          "author": "HeeFe",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "홍콩 공항가는 버스 정류장이 몇십 미터 거리에 있고, 스타페리와는 조금 거리가 있지만 걸어갈 수 있는 거리에 있으며, MTR 이용도 편리한 위치라 침사추이에서 비교적 좋은 위치라 할 수 있겠다.\n하버시티 쇼핑몰 내에 있어 쇼핑몰 2층에서 호텔 로비를 거치지 않고 바로 ...",
+          "author": "Unsik Jang",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "침사추 한복판이고 애플스토어를 마주보고 있다. 쇼핑하기에는 최고의 호텔이 아닐까… 객실도 깔끔하고 체크인이 3시라 그전에 러기지를 맡기고 놀다가 3시에 체크인하면 알아서 객실로 올려주고… 사흘 편히 보내고 간다",
+          "author": "GJ가별 (Digital Nomad)",
+          "time": "9달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 하버뷰",
+      "cat": "레스토랑",
+      "lat": 22.280174,
+      "lng": 114.171111,
+      "buzz": 59,
+      "area": "4 Harbour Rd",
+      "price": "HK$",
+      "rating": "3.8",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 고층 호텔로 대부분의 객실에서 항구가 보이며 바와 헬스장을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 고층 호텔로 대부분의 객실에서 항구가 보이며 바와 헬스장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.theharbourview.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=6203134028971037055&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2802 0111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "교통의 중심지 완차이에서 가성비있는 숙소라고 생각합니다. 광고되는 사진이나 리뷰보다 훨씬 좋습니다. 오션뷰가 매우 아름다웠고 객실이 깨끗하고 편리했습니다. USB포트가 4개나 있어서 충전하기도 편하고 모든 직원들이 친절하고 일처리가 빨랐습니다. 공항버스를 타기위해 육교...",
+          "author": "j",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "하버뷰룸 추천합니다. 창문이 있는 덕에 개방감이 있고  야경이 아름다워 만족도가 높았습니다. 방 컨디션은  양호했으며 샤워기 수압도 좋고 따뜻한 물도 잘 나옵니다. 호텔 주변에 편의시설이 없으나 층마다 자판기가 있어서 어메니티,물,간식거리를 살 수 있습니다. 어댑터는 ...",
+          "author": "신지민",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "원래 물가가 높은 홍콩에서 주말을 끼게 되니 호텔 가격이 너무 높아지고 그래서 고민이 많았어요. 위치와 룸컨디션 고려해서 예약했는데, 결과적으로 나쁘지 않았어요.\n\n생수나 기타 어메니티가 없는건 고려해야 합니다. 호텔에 전자렌지도 없어요. 욕실은 50키로인 저에게도 조...",
+          "author": "simplest thing",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Red Tea",
+      "cat": "중식",
+      "lat": 22.2990115,
+      "lng": 114.1732766,
+      "buzz": 56,
+      "area": "7B Cameron Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.9",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=120566385382510824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6229 1838",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "일단 아침에 연유 토스트 주문이 안됨.....\n따듯한물 달라고 마시는물 달라고했었는데\n그거 마셨다가 설사병남.........\n수저씻는 컵을 달라고하는줄 알았는지 (테이블에 이미 있었음)\n파인애플번은 진짜 대박 맛있음\n그거 말고는 먹을게 없었음",
+          "author": "Hi스너글린",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "홍콩 차찬텡 경험하고 싶어서 들른 식당인데, 합석이고 시끌시끌하지만 일행이랑 대화는 가능할정도예요! 음식도 주문한지 5분 안에 나와요~~\n글고 생선가스가 진짜 맛있었어요!!!메뉴판에서  F번 세트였어요 진짜 최고,,, 여기 오시면 꼭 드셔보세용",
+          "author": "JW L",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "치즈 든 프렌치토스트 나름 맛있게 먹긴 했습니다만 중국어 모르시는 분은 안 가시는 걸 추천드립니다. 주문 받다 말고 말 안 통한다고 주문서 구겨버리는 가게 처음 봤음…결국 옆 테이블 메뉴 똑같이 달라고 하는데도 메뉴판 가리키면서 신경질 내고 엉뚱한 거 갖다줌.\n우리테이...",
+          "author": "박서현",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kwan Kee Claypot Rice",
+      "cat": "중식",
+      "lat": 22.287041199999997,
+      "lng": 114.14303470000002,
+      "buzz": 54,
+      "area": "263號 Queen's Rd W",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9198654695205104473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2803 7209",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:30~10:00",
+        "화요일: PM 5:30~10:00",
+        "수요일: PM 5:30~10:00",
+        "목요일: PM 5:30~10:00",
+        "금요일: PM 5:30~10:00",
+        "토요일: PM 5:30~10:00",
+        "일요일: PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "저녁시간 방문했더니 웨이팅이 엄청 났어요~\n한시간 가까이 기다려 입장했습니다\n테이블 간격이 좁은 편이고 꽤 시끄러워요\n주문이 밀려서 솥밥은 나오는데 한참 걸려서\n다음 일정때문에 부득이하게 취소부탁드리고\n두가지 음식만 먹고 왔어요~~ 오징어튀김은\n향신료 맛이 은근 강해서...",
+          "author": "아몬드봉봉",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "웨이팅 2시간 30분 정도.. 앉을 곳도 협소해서 서서 너무 오래 기다렸어요.. 다리 아파 죽음😂 기다리는 줄이 길어도 다들 느긋하게 먹더라고요. 이유를 보아하니, 일단 음식이 늦게나옵니다;; 밥 메뉴 그때 그때 만들기 때문에 30분 더 걸린듯🥲 앉아서 기다리다가 ...",
+          "author": "박세영",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "뽀짜이판과 해산물 요리로 유명하고 오래된 식당입니다.\n미슐랭을 보유하고 있으며 한국사람들은 잘 찾아가지 않는 중국 관광객 및 현지인이 찾는 식당입니다.\n\n저는 리뷰중에 뽀짜이판을 주문했다가 40분~50분 소요 되었다고 하여 사이드 메뉴쪽으로 시켜 먹었습니다.\n\n다행히 ...",
+          "author": "KUE LEE (SRESA)",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waso Cafe (Tsim Sha Tsui)",
+      "cat": "중식",
+      "lat": 22.299445,
+      "lng": 114.172919,
+      "buzz": 52,
+      "area": "홍콩 尖沙咀加連威老道10號地下",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://zh-hk.facebook.com/mrstangcafe/",
+      "googleMapsUri": "https://maps.google.com/?cid=10627349957617150181&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2259 9318",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "더미라홍콩에 머물며서 아침식사를 먹기위해 방문한 곳입니다.\n\n돼지고기와 오믈렛이 함께 있던 메뉴는 미약하게 간장에서 특유의 향을 느낄수 있으나 전반적으로 달짝지근했습니다. 아이도 부담없이 잘먹었습니다.\n돼지고기가 들어간 메론빵은 빵 자체가 맛있어서 정말 맛있게 먹었습니...",
+          "author": "강진규",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "현지사람들이 많이가는 차찬탱집이라고 해서 방문했습니다.\n10시쯤 방문했고 대기는 금방빠져서 10분정도 기다리고 착석했습니다.\n유명한 파인애플 번과 토마토국수,볶음면,국수, 밀크티를 시켰어요.\n세트메뉴도 있고 음료할인도 됩니다.\n메뉴판에 영어로 되어있지만 정확히 메뉴를 ...",
+          "author": "쌀별",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "홍콩을 떠나기전 아침 식사를 위해 우연히 들어간 식당이였습니다 이른 아침인데도 사람들이 꽤 많이 식사를 하고 있었어요 버터가 통으로 들어간 빵이 궁금해서 주문 해봤고 밀크티는 유명한 커피잔을 사실 사진 찍고 싶어서 시켰어요 그리고 국물 면 요리를 주문 했습니다\n사이드로...",
+          "author": "AJ (MNM)",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "RED TEA",
+      "cat": "중식",
+      "lat": 22.3117986,
+      "lng": 114.1710588,
+      "buzz": 51,
+      "area": "500號 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.5 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4487397559263560308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6517 2828",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:30",
+        "화요일: AM 7:00 ~ PM 10:30",
+        "수요일: AM 7:00 ~ PM 10:30",
+        "목요일: AM 7:00 ~ PM 10:30",
+        "금요일: AM 7:00 ~ PM 10:30",
+        "토요일: AM 7:00 ~ PM 10:30",
+        "일요일: AM 7:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맛은 있었지만 딱히 특별하진 않고 체인점이니 다른곳 가도 괜찮습니다. 밀크티 싫어하시면 다른 음료로 바꿀 수 있어요. 다만 친절하지 않음-불친절 사이라 위생, 서비스에 신경 많이 쓰시는 분이면 피하시길 바래요.",
+          "author": "柳",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예상외의 맛! 기대보다 맛있었다. 세트로 나온 생선까스도 완전 신선. 밀크티는 인도에서 마셨던 짜이티 같았는데 전혀 달지 않아 공차 밀크티 생각하고 주문하시면 안됨ㅋㅋ 레몬티 안달고 입가심으로 딱 좋음. 현지인, 중국인 많은 것 같음. 아침 8시 30분 넘어 왔는데 안...",
+          "author": "Jo레오",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "유명하다고해서 왔는데 니맛도 내맛도 아니네요!! 그냥그런데. 뭐가 맛있다고 하는건지 마카로니세트랑 비프라면세트 시켰는데 먹으면서 맛있다는 생각 한번도 못해봤어요",
+          "author": "치앙마이킹 (이대장)",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Luk On Kui",
+      "cat": "중식",
+      "lat": 22.2875238,
+      "lng": 114.1468927,
+      "buzz": 49,
+      "area": "40-50 Des Voeux Rd W",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.8",
+      "reviews": "719",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 719건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12596142661738943467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2156 9328",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "옛날 홍콩감성 좋습니다! 아침일찍 신문 보시면서 식사하는 어르신들도 계시고, 자연스러운 합석문화에 버벅거리면 옆에서 설명도 해주십니다. 맛도 있어요",
+          "author": "지선애",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "홍콩식 솥밥인 뽀짜이판, 근데 이제 닭발을 곁들인 또는 돼지갈비나 완자도 곁들인. 그리고 돼지 부속을 양념해서 찐 것, 청펀, 새우 딤섬, 돼지고기 딤섬, 고기가 들어간 찐빵. 이렇게 먹고도 한국 돈 10만원을 넘기지 않는 가격.",
+          "author": "Britishgarden",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "호텔이 근처인데 근처 오픈이 제일 빠른 곳이라 방문직원분들이 카트로 이동하시면서 먹고 싶은 거 고르시면 됩니다 따로 주문도 가능\n포크번과 계란후라이 무조건 드세요 밑에 스팸..?고기 같은 거 밑에 흰쌀밥이 있는데 계란과 비벼서 드시면 정말 맛있어요 참고로 주문 했는데 ...",
+          "author": "Lilseo",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    }
+  ]
+}

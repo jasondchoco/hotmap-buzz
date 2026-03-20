@@ -1,0 +1,1463 @@
+{
+  "id": "phnom_penh",
+  "name": "Phnom Penh",
+  "nameKo": "프놈펜",
+  "lat": 11.5564,
+  "lng": 104.9282,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:26.170Z",
+  "brief": [
+    "<strong>Pizza 4P's 313 Quayside</strong> is the hottest in Phnom Penh with Buzz 93. <strong>Pizza 4P's BKK1</strong> (Buzz 90) and <strong>Mad Monkey Phnom Penh</strong> (Buzz 79) follow closely.",
+    "Hot zones in Phnom Penh: Preah Sisowath Quay, Sangkat Boeung Keng Kang 1. <strong>2</strong> places with Buzz 80+.",
+    "Top category in Phnom Penh: <strong>Restaurant</strong> (11 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Pizza 4P's 313 Quayside",
+      "cat": "Pizza",
+      "lat": 11.567861899999999,
+      "lng": 104.93067579999999,
+      "buzz": 93,
+      "area": "Preah Sisowath Quay",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.9",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 11.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/CambodiaPizza4Ps",
+      "googleMapsUri": "https://maps.google.com/?cid=10794088364111654569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 636 2000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our server Lihong was amazing and kind, always quick to update us on our food and serve us.\n\nWe had the truffle burrata, clam chowder, meatball soup, ...",
+          "author": "Winnie Ng",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a very good experience last Saturday. The food was amazing, the atmosphere were just as good. There is indoor and outdoor seating depending on y...",
+          "author": "Guita",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "What I liked about it : The food is always superb. No doubt about it. This is the 3rd branch that I visited.\n: Nice view. River view.\n\nWhat can be imp...",
+          "author": "Joanna Marie Reg",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza 4P's BKK1",
+      "cat": "Pizza",
+      "lat": 11.548862999999999,
+      "lng": 104.92741699999999,
+      "buzz": 90,
+      "area": "Sangkat Boeung Keng Kang 1",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.9",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 8.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3879060038125186498&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 636 2000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We ordered the clam chowder, burrata salad with parma ham, crab pasta, tiramisu, spicy shrimp pizza and salami pizza. Everything was beyond delicious,...",
+          "author": "Winnie Ng",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The five-cheese pizza is delicious and comes with an excellent honey sauce on the side. The spaghetti with burrata and Bolognese sauce were also outst...",
+          "author": "Madame Family Travel",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommend to make a reservation beforehand because it is a popular restaurant. Came without a reservation for a party of 2 for lunch and waited...",
+          "author": "Anita M",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mad Monkey Phnom Penh",
+      "cat": "Bar",
+      "lat": 11.5576974,
+      "lng": 104.92384080000001,
+      "buzz": 79,
+      "area": "Oknha Pich St. (242)",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Happening hostel with an outdoor pool, a restaurant & a lively bar, plus bike re",
+      "summary": "Happening hostel with an outdoor pool, a restaurant & a lively bar, plus bike rentals & yoga.",
+      "websiteUri": "http://www.madmonkeyhostels.com/phnompenh/",
+      "googleMapsUri": "https://maps.google.com/?cid=15700117899806261772&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 901 556",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "First time staying at Mad Monkey, and we loved it! It is a social and mostly young hostel, but we were pleasantly surprised to meet travelers of all a...",
+          "author": "Sarah Zelasky",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great time, for my first time in a hostel. Great friendly people. Super chill if you want it to be, one night I got too drunk out and about and ...",
+          "author": "Jaek",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "The food is significantly more expensive than at other hostels, and the portions are very small. In addition, a 3% fee is charged for every card payme...",
+          "author": "Andreas Grübl",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Raffles Hotel Le Royal",
+      "cat": "Restaurant",
+      "lat": 11.5760788,
+      "lng": 104.91841199999999,
+      "buzz": 79,
+      "area": "92 Rukhak Vithei",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant landmark hotel featuring a refined restaurant, a stylish spa & 2 outdoor",
+      "summary": "Elegant landmark hotel featuring a refined restaurant, a stylish spa & 2 outdoor pools.",
+      "websiteUri": "https://www.raffles.com/phnom-penh/?goto=fiche_hotel&code_hotel=A5E0&merchantid=seo-maps-KH-A5E0&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&y_source=1_MTIzNjE0NDAtNzE1LWxvY2F0aW9uLndlYnNpdGU=",
+      "googleMapsUri": "https://maps.google.com/?cid=3951589830072630970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 981 888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely historic hotel with impeccable service. Rooms are large and have lovely retro details and finishings. Every staff member greets you and asks if...",
+          "author": "Lara Howe",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I want to express our deepest gratitude from the bottom of our hearts. Because of your team, our wedding anniversary was not just a celebration, but a...",
+          "author": "shao-chi Wu",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "My stay was highly enjoyable, and the hotel’s facilities were of an excellent standard. The only minor observation was that some staff members had lim...",
+          "author": "Matt Hughes",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "NagaWorld Integrated Resort",
+      "cat": "Restaurant",
+      "lat": 11.5561496,
+      "lng": 104.936813,
+      "buzz": 79,
+      "area": "Samdech Techo",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "8.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished rooms & suites in a high-end hotel with a casino, 10 restaurants & a ro",
+      "summary": "Polished rooms & suites in a high-end hotel with a casino, 10 restaurants & a rooftop pool.",
+      "websiteUri": "http://www.nagaworld.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15284446545830564971&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 228 822",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "its a valuable stay. This hotel is the best among so many trip i had been phnom Penh, Cambodia. The staff is helpdful and kind. I like the security wh...",
+          "author": "Low Wai Kong",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best hotels in phnom penh.  Two special mentions. At check-in, the, Guest Service Manager, Joann Chit A Rapal is one of the most efficient ...",
+          "author": "Tony Thwin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "1. We were very pleased with your frontline staff, Ol Bunthoeun. This is the second time we have met him.\n2. On our first occasion, he checked us in s...",
+          "author": "Ah Lim",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sokha Phnom Penh Hotel",
+      "cat": "Restaurant",
+      "lat": 11.568503,
+      "lng": 104.93748199999999,
+      "buzz": 76,
+      "area": "Sokha Phnom Penh Hotel Street Keo Chanda",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale apartment hotel featuring casual units with river views, plus 6 eateries",
+      "summary": "Upscale apartment hotel featuring casual units with river views, plus 6 eateries & a ferry shuttle.",
+      "websiteUri": "https://www.sokhahotels.com.kh/phnompenh/",
+      "googleMapsUri": "https://maps.google.com/?cid=6196297865225850199&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 987 888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an excellent stay at Sokha Hotel & Residence. It’s a beautiful, large 5-star hotel, but with a relaxed and welcoming atmosphere.\n\nThe view from...",
+          "author": "Nathalie Wolf",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "We booked a family-connected room with river view(it was clearly written in the voucher), and expected a scape which the river is widely visible. Howe...",
+          "author": "ha.ha.ha. ho.ho.ho.ho84",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a 5-star luxury hotel located on the Chroy Changvar peninsula in Phnom Penh, Cambodia, directly opposite the Royal Palace.\n\nIt is connected to...",
+          "author": "Gargi Kapoor",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ancle Hai Hotpot",
+      "cat": "Restaurant",
+      "lat": 11.567137100000002,
+      "lng": 104.89564659999999,
+      "buzz": 75,
+      "area": "152 Street 257",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.8",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9306682791694598188&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 70 991 186",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:00 PM",
+        "Saturday: 11:00 AM – 9:00 PM",
+        "Sunday: 11:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Really good. Everything was good but there was a problem. Everytime I come back here I'm struck with the bad luck of the ice cream machine never worki...",
+          "author": "Vatey Mey",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great hotpot buffet with fresh vegetables and quality meats. Affordable prices, friendly service, and a cozy, welcoming atmosphere. Perfect spot for a...",
+          "author": "HORN NIZA",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great experience here 💕. The hot pot is delicious. The service is friendly and helpful. The meat and veggie are fresh. I really like the dumpling 🥟....",
+          "author": "Naing Kevin",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Siso Bakery",
+      "cat": "Cafe",
+      "lat": 11.548593499999999,
+      "lng": 104.9135609,
+      "buzz": 75,
+      "area": "St 350",
+      "price": "$",
+      "rating": "4.8",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100086380850872&mibextid=kFxxJD",
+      "googleMapsUri": "https://maps.google.com/?cid=17689825027126282945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 10 687 111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 7:00 PM",
+        "Tuesday: 6:30 AM – 7:00 PM",
+        "Wednesday: 6:30 AM – 7:00 PM",
+        "Thursday: 6:30 AM – 7:00 PM",
+        "Friday: 6:30 AM – 7:00 PM",
+        "Saturday: 6:30 AM – 7:00 PM",
+        "Sunday: 6:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A Timeless Escape: Siso Bakery BKK1\n\n​If you are looking for a sanctuary in the heart of the bustling BKK1 district, look no further than Siso Bakery....",
+          "author": "Matte Birchler",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful café with a lovely atmosphere. The croissant was absolutely delicious, rich with the aroma of butter. The matcha drink was also excellent....",
+          "author": "Seang hai Yem",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Updated November 2025. Unfortunately despite being a nicely decorated coffee shop I didn't get a good experience. The cappuccino I ordered had no frot...",
+          "author": "Space S",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xiao Ge Hot Pot",
+      "cat": "Restaurant",
+      "lat": 11.5461558,
+      "lng": 104.9079818,
+      "buzz": 75,
+      "area": "St 402",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4027165547898372225&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 96 653 6356",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A very affordable hotpot buffet with variety of meat and vegetables to choose. Price is $7.8 per person with free Colagen soup and additional $0.8 for...",
+          "author": "Jam My Long",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Affordable & delicious hotpot buffet 🫕💖\nTheir sauce is 🔥 and the veggie options\nTotally worth the price 😋",
+          "author": "Hing sokdany",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Every time you visit, keep in mind to spare some time to wait for your turn but the wait will be worth it. Various meats & meatball and also vegetable...",
+          "author": "Nita",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xiao Ge Hot Pot - Boeung Keng Kang",
+      "cat": "Restaurant",
+      "lat": 11.548273,
+      "lng": 104.9246775,
+      "buzz": 71,
+      "area": "St 360",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.7",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9879239825484908338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 326 556",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The soup here is delicious. I like the collagen soup the most. The meat and vegetables are fresh  but seafood like shrimps just a small issue though. ...",
+          "author": "Morn",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Hotpot in city, 2 or 3 times per week😁😍No one can stop me from eat Xiao Ge.",
+          "author": "Has Borin",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Xiao Ge Hot Pot famous hotpot restaurant chain in Cambodia, especially among young people. It's a lovely spot, nestled in a bustling, lively part of t...",
+          "author": "Monytep",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "306 Wagyu Steakhouse",
+      "cat": "Japanese",
+      "lat": 11.5525769,
+      "lng": 104.9271457,
+      "buzz": 69,
+      "area": "St 306",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://306-wagyu-steakhouse.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=336533519045087938&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 77 340 340",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:45 AM – 10:30 PM",
+        "Tuesday: 11:45 AM – 10:30 PM",
+        "Wednesday: 11:45 AM – 10:30 PM",
+        "Thursday: 11:45 AM – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 11:45 AM – 10:30 PM",
+        "Sunday: 11:45 AM – 11:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Let me start by saying the product quality is good 👍🏼.  Went searching for Wagu and went here based on walking distance for me and reviews. Confused...",
+          "author": "Tony Bonin",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "• The Experience: An intimate, high-end boutique setting where the focus is entirely on the quality of the cut.\n• The Meat: As the name suggests, they...",
+          "author": "Chetra Hem",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing food and experience...\nService is excellent and thanks for the little attentions\nI recomend the kobe wagiu...\nAkoun",
+          "author": "Seb Cote",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Tonlé Bassac II Restaurant",
+      "cat": "Restaurant",
+      "lat": 11.5307785,
+      "lng": 104.9297299,
+      "buzz": 68,
+      "area": "534 Preah Monivong Blvd (93)",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual restaurant offering a variety of Asian fare served on spacious surrounds.",
+      "summary": "Casual restaurant offering a variety of Asian fare served on spacious surrounds.",
+      "googleMapsUri": "https://maps.google.com/?cid=6271618974877813558&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 12 913 888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Tuesday: 10:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Wednesday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Thursday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Friday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Saturday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+        "Sunday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I went for their premium dinner on Christmas, I must say it was great. The food selection is amazing but I was full from the premium menu alone haha i...",
+          "author": "Socheata Cheab",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent buffet. Lots of variety and spacious. Only downside was that some food was blander than normal. The extra dish of foie gras made up for it (...",
+          "author": "JT",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very fresh, affordable and clean. Recommend for all type of groups.",
+          "author": "Kimfar Chang",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bassac Lane",
+      "cat": "Bar",
+      "lat": 11.5529714,
+      "lng": 104.92972209999999,
+      "buzz": 67,
+      "area": "Corner St 308",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "969",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 969 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/bassaclanephnompenh?mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=12607489439299227100&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 17 781 111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A group of narrow streets filled with a lively and colorful ambiance. Many hidden bars, eateries, and music venues enhance the atmosphere. The best ti...",
+          "author": "Mani kandan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favorite bars street in Phnom Penh! So busy and awesome on the weekends! So many options and cheap prices!\nThere are so many hidden tiny bars in th...",
+          "author": "maya dalal",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great spot for drinks and food. Plenty of options. Vibrant part of the town to hang out and chill.",
+          "author": "Hareen De Silva",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Cambodiana",
+      "cat": "Cafe",
+      "lat": 11.559856499999999,
+      "lng": 104.93616329999999,
+      "buzz": 67,
+      "area": "313 Preah Sisowath Quay Phnom Penh",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished quarters, some with river views, in a posh hotel offering dining, a nig",
+      "summary": "Polished quarters, some with river views, in a posh hotel offering dining, a nightclub & a spa.",
+      "websiteUri": "http://hotelcambodiana.com.kh/",
+      "googleMapsUri": "https://maps.google.com/?cid=4833871145851573237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 76 990 0900",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an excellent stay at here . It’s a beautifulwith a relaxed and welcoming atmosphere.\nThe service is outstanding – very friendly and hospitable, ...",
+          "author": "Alexander",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Initially, not the best first impression. Had booked and paid for a room with a river view, and specifically asked for one of the refurbished ones (be...",
+          "author": "Lakshmi Krishnan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The staff is very friendly and helpful. The rooms are clean and comfortable. The bathrooms are a bit dated, but they are clean which is the most impor...",
+          "author": "Anna Johnston",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Castella Bakery TK Branch",
+      "cat": "Bakery",
+      "lat": 11.5835422,
+      "lng": 104.8997437,
+      "buzz": 64,
+      "area": "01M Street 516",
+      "price": "$",
+      "priceRange": "$5~$30",
+      "rating": "4.6",
+      "reviews": "422",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 422 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.bloc.asia/link?id=mu57bQrLU6Fa3SSo6&shopId=10",
+      "googleMapsUri": "https://maps.google.com/?cid=11485066010412671523&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 93 830 101",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:30 PM",
+        "Tuesday: 7:00 AM – 9:30 PM",
+        "Wednesday: 7:00 AM – 9:30 PM",
+        "Thursday: 7:00 AM – 9:30 PM",
+        "Friday: 7:00 AM – 9:30 PM",
+        "Saturday: 7:00 AM – 9:30 PM",
+        "Sunday: 7:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I usually get this castella cake delivered and it always comes warm and fluffy. Super soft and just the right amount of sweetness. Honestly so good I ...",
+          "author": "Janez Y",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chocolate Castella is my fav! So moist and not so sweet. Always order it for take out tho, never dine in. There’s no atmosphere for it. Wish they have...",
+          "author": "Vi V.",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tasty and so good smell, great cake in town",
+          "author": "Viv UL",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Le Castella Bakery (TK Branch)",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "SUN & MOON, Riverside Hotel",
+      "cat": "Bar",
+      "lat": 11.5313383,
+      "lng": 104.93126249999999,
+      "buzz": 63,
+      "area": "12204",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "748",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 748 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & suites, some with balconies & river views, in an upscale hotel w",
+      "summary": "Refined rooms & suites, some with balconies & river views, in an upscale hotel with a pool & a spa.",
+      "websiteUri": "https://www.sunandmoonhotelgroup.com/hotels/riverside-hotel/",
+      "googleMapsUri": "https://maps.google.com/?cid=4112209019502532801&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 23 866 668",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sun & Moon Riverside Hotel in Phnom Penh was unexpectedly good — the kind of place you book hoping it’s decent, then realize you actually made a great...",
+          "author": "Cromex Makine ve Dis Ticaret Ltd. Sti.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "The hotel is a beautiful space with thoughtful design, and I have visited several times since its opening. However, my experience today did not fully ...",
+          "author": "Phosotheara Den",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Disappointing Stay Despite High Expectations\n\nI am currently staying at this hotel, and unfortunately, my experience has not been what I expected. I f...",
+          "author": "Harsh Jain",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mama Thai",
+      "cat": "Thai",
+      "lat": 11.5497406,
+      "lng": 104.9264218,
+      "buzz": 62,
+      "area": "St 352",
+      "price": "$",
+      "rating": "4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Thai fare showcased in a stylish multi-level restaurant with indoor ",
+      "summary": "Traditional Thai fare showcased in a stylish multi-level restaurant with indoor & open-air seating.",
+      "websiteUri": "https://www.facebook.com/MA-MA-THAI-Restaurant-838511732861872/",
+      "googleMapsUri": "https://maps.google.com/?cid=8535883406832839639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 92 761 110",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 11:00 PM",
+        "Tuesday: 10:00 AM – 11:00 PM",
+        "Wednesday: 10:00 AM – 11:00 PM",
+        "Thursday: 10:00 AM – 11:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We visited this place as a group and really enjoyed the food — everything was delicious and well-prepared. Since the restaurant was quite busy, our di...",
+          "author": "Arniel Dumigsi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Thai cuisine, comfortable atmosphere,suitable for those who like sour and spicy flavors, attentive service.",
+          "author": "Minh Nguyen",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The moment I stepped into this restaurant, I was instantly amazed—not just by the friendly staff, but also by the presence of exotic animals like owls...",
+          "author": "Joo Fang",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The WATERS Pub and Eatery",
+      "cat": "Bar",
+      "lat": 11.5772224,
+      "lng": 104.912652,
+      "buzz": 59,
+      "area": "and St 612",
+      "price": "$",
+      "priceRange": "$15~$20",
+      "rating": "4.4",
+      "reviews": "370",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 370 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17753764412740655371&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 78 803 232",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 3:00 AM",
+        "Tuesday: 5:00 PM – 3:00 AM",
+        "Wednesday: 5:00 PM – 3:00 AM",
+        "Thursday: 5:00 PM – 3:00 AM",
+        "Friday: 5:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "So amazing time at The WATERS Pub and Eatery! The music was fantastic, creating a lively and enjoyable atmosphere. The service was top-notch, with fri...",
+          "author": "Denis Bozhko",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "The overall atmosphere is great. The design is super unique. The place is for all types of gatherings. I saw a family with small children there which ...",
+          "author": "Sok Sothearith",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was my second visit, and I truly appreciated the excellent service and delicious food. One aspect I found a bit concerning was the presence of yo...",
+          "author": "Setha Yan",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eat More",
+      "cat": "Restaurant",
+      "lat": 11.5765557,
+      "lng": 104.91181410000002,
+      "buzz": 56,
+      "area": "and St 612",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.5",
+      "reviews": "157",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 157 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2849330426293895524&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 736 262",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "They have a wild ranges if food, the taste is okay, portions are big but the prices are a bit more higher than others, the service are very good thoug...",
+          "author": "Rita SopheakNal",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food tastes good with nice service. The music not to much louder easily to talk with friends, colleagues or families",
+          "author": "Ratha Men",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "First time at Eat More and I’m impressed! The food came out so fast, prices is affordable, and everything tasted great — definitely great place to han...",
+          "author": "Pich Sokha",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Deja Vu -The Garden Pub",
+      "cat": "Bar",
+      "lat": 11.5779935,
+      "lng": 104.9005962,
+      "buzz": 56,
+      "area": "St 287",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "329",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 329 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4850552365754753887&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 76 999 9211",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 2:00 AM",
+        "Tuesday: 5:00 PM – 2:00 AM",
+        "Wednesday: 5:00 PM – 2:00 AM",
+        "Thursday: 5:00 PM – 2:00 AM",
+        "Friday: 5:00 PM – 2:00 AM",
+        "Saturday: 5:00 PM – 2:00 AM",
+        "Sunday: 5:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love everything here. My friends and I enjoy it so much. The food is just so great. The singers are great. Love it. As for the price, somehow reason...",
+          "author": "Seng Sokmoy",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Outdoor but under some shelter with huge fans. Tree leaves from monkeypod tree keeps hitting me and landed on my table. Haha. But it was fine. The mos...",
+          "author": "Davis Li (SG)",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Let me take a moment to review about this place. Starting from the parking lot- it is big enough for parking cars and motorcycles and the security gua...",
+          "author": "Sokna Ros",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "K3Ney TK",
+      "cat": "Bar",
+      "lat": 11.5754486,
+      "lng": 104.8945092,
+      "buzz": 53,
+      "area": "590 Phnom Penh",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.3",
+      "reviews": "171",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 171 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/K3Ney",
+      "googleMapsUri": "https://maps.google.com/?cid=10985221818859834927&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 98 774 545",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 3:00 AM",
+        "Tuesday: 5:00 PM – 3:00 AM",
+        "Wednesday: 5:00 PM – 3:00 AM",
+        "Thursday: 5:00 PM – 3:00 AM",
+        "Friday: 5:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 5:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The shop is spacious, open-air and cool.\nThey have lots of seats and a pool table.\nThe latte was a bit watery.\n\nOverall a good cafe-bar to hang out.",
+          "author": "U Hong",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 2,
+          "text": "Cheap foods and booze. High-paced music playing throughout. Get very busy at night especially on weekends. Young crowd.\nThey also have a small nightcl...",
+          "author": "S Lay",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Coffee by the day, pub at night. If you don’t like the smell of smoke, this is not the place for you. It’s mostly outdoor. Pretty much for drinking at...",
+          "author": "Zhiling",
+          "time": "3 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Vibe",
+      "cat": "Bar",
+      "lat": 11.580199499999999,
+      "lng": 104.8989264,
+      "buzz": 52,
+      "area": "St 291",
+      "price": "$",
+      "priceRange": "$15~$20",
+      "rating": "4.2",
+      "reviews": "272",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 272 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9665288273604722075&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 96 562 8926",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:00 AM",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 4:00 PM – 12:00 AM",
+        "Sunday: 4:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The food, come here for the foods, it's one of the best, prices are around 5$ish and the taste was just to my liking, ordered 6 dishes and 5 were very...",
+          "author": "Rita SopheakNal",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good spot for those looking to hang out after work. It can be a bit noisy for my taste. The food is just okay, but there’s a good variety of local dis...",
+          "author": "Chanseyha Prak",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very relaxing place in the evening after hard work all day !\n\nThey have all kind of weird Khmer food to foreigners but I love them all , they fire cri...",
+          "author": "Leo",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Autumn",
+      "cat": "Restaurant",
+      "lat": 11.551228199999999,
+      "lng": 104.93011949999999,
+      "buzz": 51,
+      "area": "Street 21",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4",
+      "reviews": "324",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 324 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12128562968045500725&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 89 330 003",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 2:00 AM",
+        "Tuesday: 5:00 PM – 2:00 AM",
+        "Wednesday: 5:00 PM – 2:00 AM",
+        "Thursday: 5:00 PM – 2:00 AM",
+        "Friday: 5:00 PM – 2:00 AM",
+        "Saturday: 5:00 PM – 2:00 AM",
+        "Sunday: 5:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Autumn has a nice atmosphere and very popular among youngsters. Very enjoyable.\n\nI give the service 5 stars because there is only 1 guy serving 5 tabl...",
+          "author": "Thasominea Chhoeung",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Went to Autumn on a friday night and the place was just packed with people, make sure you make a reservation in advance if you want to come on a weeke...",
+          "author": "C. Laura",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was really crowded. And it was just me and my friend, the only foreigners there. We tried the buffalo it was very tasty, but a bit too dry and slig...",
+          "author": "Niki Z (Niki)",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ancle Hai Hotpot Vanda",
+      "cat": "Restaurant",
+      "lat": 11.5449766,
+      "lng": 104.908333,
+      "buzz": 44,
+      "area": "corner St 475",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "3.9",
+      "reviews": "96",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 96 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13163602154317831925&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 78 711 866",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "The food at this restaurant is really good, and I enjoyed my meal. However, I had a disappointing experience afterward because I lost my stuff there. ...",
+          "author": "Ly Sopheak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently booked (early Oct) a private room (Chongqing Room) at Uncle Hai, Vannda Branch, for our team hotpot dinner. I truly admire the customer ser...",
+          "author": "ch sophany",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Buffet style hot pot, $8 ish per person. There are several soups option to pick from, highly recommended chicken and sichuan flavor, guarantee fresh m...",
+          "author": "Pisey Kim",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "SLOMO",
+      "cat": "Restaurant",
+      "lat": 11.5602222,
+      "lng": 104.92361439999999,
+      "buzz": 44,
+      "area": "26 Samdach Sangkreach Tieng St. (222)",
+      "price": "$",
+      "priceRange": "$10~$40",
+      "rating": "3.8",
+      "reviews": "150",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 150 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1673695716855527457&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 87 330 003",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 PM – 4:00 AM",
+        "Tuesday: 9:00 PM – 4:00 AM",
+        "Wednesday: 9:00 PM – 4:00 AM",
+        "Thursday: 9:00 PM – 4:00 AM",
+        "Friday: 9:00 PM – 4:00 AM",
+        "Saturday: 9:00 PM – 4:00 AM",
+        "Sunday: 9:00 PM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Honestly, there isn't a single nightclub in Phnom Penh that could possibly compete with Slomo. It's definitely a very GenZ vibe, and the music consist...",
+          "author": "Wathnak Vy",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best Club in Phnom Penh Full of Teenager and young people but the place is a bit pricey so you better prepare but the music is pretty good but it's a ...",
+          "author": "JaiFei Product Queen",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Slomo is a restaurant bar that opens up the dance floor with a DJ for dancing on Sundays. There are tons of security guards, a great crowd, and nice m...",
+          "author": "360 MAGAZINE",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,1212 @@
+{
+  "id": "colombo",
+  "name": "Colombo",
+  "nameKo": "콜롬보",
+  "lat": 6.9271,
+  "lng": 79.8612,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:42.225Z",
+  "brief": [
+    "<strong>Shangri-La Colombo</strong> is the hottest in Colombo with Buzz 88. <strong>The Kingsbury Colombo</strong> (Buzz 87) and <strong>Adyar Ananda Bhavan A2B Colombo</strong> (Buzz 83) follow closely.",
+    "Hot zones in Colombo: One Galle Face Dr, 48 Janadhipathi Mawatha, 27 Marine Drive. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Colombo: <strong>Restaurant</strong> (9 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Shangri-La Colombo",
+      "cat": "Restaurant",
+      "lat": 6.9285353999999995,
+      "lng": 79.84443619999999,
+      "buzz": 88,
+      "area": "One Galle Face Dr",
+      "price": "Rs",
+      "rating": "4.6",
+      "reviews": "16.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 16.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined quarters in an upmarket hotel with ocean views, plus 4 restaurant, an ou",
+      "summary": "Refined quarters in an upmarket hotel with ocean views, plus 4 restaurant, an outdoor pool & a spa.",
+      "websiteUri": "http://www.shangri-la.com/colombo/shangrila",
+      "googleMapsUri": "https://maps.google.com/?cid=9061593890033589270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 117 888 288",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at Shangri-La Colombo. The hotel is very clean, the rooms are beautiful and comfortable, and the food was excellent.\n\nWhat trul...",
+          "author": "Ariana Galetic",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Loved the stay! Got a great deal on Luxury Escapes, including the executive lounge. The views from the 32nd floor were great. The food at the lounge w...",
+          "author": "Paula Zeltiņa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shangri-La Colombo represents modern luxury in the heart of Sri Lanka’s capital city. The hotel’s elegant design, combined with world-class service, c...",
+          "author": "Matteo Schmid",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Kingsbury Colombo",
+      "cat": "Bar",
+      "lat": 6.932852899999999,
+      "lng": 79.8419406,
+      "buzz": 87,
+      "area": "48 Janadhipathi Mawatha",
+      "price": "Rs",
+      "rating": "4.5",
+      "reviews": "21.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 21.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 21.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant rooms & suites in a striking, contemporary hotel offering 4 restaurants,",
+      "summary": "Elegant rooms & suites in a striking, contemporary hotel offering 4 restaurants, a pool & a spa.",
+      "websiteUri": "https://www.thekingsburyhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10091700017060332569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 421 221",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an absolutely wonderful experience dining here. The food was exceptional—every dish was flavorful, fresh, and beautifully presented. You can tru...",
+          "author": "Sinadi Senaratne",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I recently stayed at The Kingsbury Hotel in Colombo, and overall it was a decent experience. The location is definitely one of the biggest advantages ...",
+          "author": "Matteo Schmid",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel is truly exceptional. We stayed for a few days, and the level of service was on another level entirely. From the doorman to the gym team an...",
+          "author": "Sasha Fernando",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Adyar Ananda Bhavan A2B Colombo",
+      "cat": "Indian",
+      "lat": 6.907777800000001,
+      "lng": 79.8494444,
+      "buzz": 83,
+      "area": "27 Marine Drive",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs2,000",
+      "rating": "4.7",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.aabsweets.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=9282560693211533033&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 114 175 757",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 11:00 PM",
+        "Tuesday: 7:30 AM – 11:00 PM",
+        "Wednesday: 7:30 AM – 11:00 PM",
+        "Thursday: 7:30 AM – 11:00 PM",
+        "Friday: 7:30 AM – 11:30 PM",
+        "Saturday: 7:30 AM – 12:00 AM",
+        "Sunday: 7:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here for breakfast and had a great experience.\n\nThe space is modern, clean, and air conditioned, which makes it comfortable even during busy hour...",
+          "author": "Mithulan Perinpanayagam",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Adyar Ananda Bhavan is a place you should definitely visit. The restaurant is clean, calm, and well-maintained, creating a very pleasant atmosphere wi...",
+          "author": "chami weerasinghe",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the best place to enjoy any meal—whether it’s breakfast, lunch, brunch, dinner, a snack, or even just a drink. You can find everything here.\n\n...",
+          "author": "Hiranya Mapatuna",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Adyar Ananda Bhavan (A2B Colombo)",
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ministry of Crab",
+      "cat": "Seafood",
+      "lat": 6.9336079999999995,
+      "lng": 79.84334729999999,
+      "buzz": 78,
+      "area": "04 Hospital St",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ministryofcrab.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10060580693981079615&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 77 002 4823",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:30 PM",
+        "Tuesday: 12:00 – 10:30 PM",
+        "Wednesday: 12:00 – 10:30 PM",
+        "Thursday: 12:00 – 10:30 PM",
+        "Friday: 12:00 – 10:30 PM",
+        "Saturday: 12:00 – 10:30 PM",
+        "Sunday: 12:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you’re a seafood lover, this is quite simply one of the best places on Earth. The crabs and prawns are absolutely outstanding — fresh, beautifully ...",
+          "author": "Eranga Tennakoon",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We made reservations before arriving in Colombo as our expectations were high and this restaurant absolutely delivered.\n\nFrom the moment we were seate...",
+          "author": "Sandeep",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was always on my bucket list and this place sure didn't disappoint!\n\nWent with a friend who is an equal food and sea food lover. We ordered for t...",
+          "author": "Mariya Kachwala",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "LKR",
+      "priceLevel": 4
+    },
+    {
+      "name": "WILDISH",
+      "cat": "Restaurant",
+      "lat": 6.919861099999999,
+      "lng": 79.8550272,
+      "buzz": 77,
+      "area": "24 Staple St",
+      "price": "Rs",
+      "rating": "4.7",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.wildish.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=12062393610892504606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 71 333 3401",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went to Wildish for lunch and had a very pleasant experience. From the moment we entered the restaurant, the warm cinnamon aroma created a cozy and...",
+          "author": "Deshani Bandara",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the most incredible dining experience at Wildish today 🥘 🌟 while celebrating my mother’s birthday with a family meal 🎉. And we were lucky en...",
+          "author": "Irosha Madushani",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a lovely experience at Wildish in Colombo. The food was absolutely delicious-fresh, full of flavour, and beautifully presented. Everything we o...",
+          "author": "Varsha Lad",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza Hut - Union Place",
+      "cat": "Italian",
+      "lat": 6.919923,
+      "lng": 79.858968,
+      "buzz": 77,
+      "area": "Dr Colvin R de Silva Mawatha",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs7,000",
+      "rating": "4.4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular delivery, carry-out & dine-in chain known for pizza, wings & pasta, plus",
+      "summary": "Popular delivery, carry-out & dine-in chain known for pizza, wings & pasta, plus sides & desserts.",
+      "websiteUri": "https://www.pizzahut.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=18196347914774664900&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 729 729",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a wonderful experience at the Pizza Hut Union Place outlet. From the moment we walked in, the staff were warm, welcoming, and very attentive. Th...",
+          "author": "Munthazir Malik",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a very pleasant dine-in experience at Pizza Hut Union Place. The staff were friendly, polite, and attentive from the moment we arrived. The food w...",
+          "author": "Dasitha sandaruwan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a really good meal at Pizza Hut Union Place. Ordering was smooth, food arrived on time and everything tasted great especially the sides. The resta...",
+          "author": "Burhanuddin MMB",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grind",
+      "cat": "Brunch",
+      "lat": 6.919696699999999,
+      "lng": 79.8574103,
+      "buzz": 72,
+      "area": "Access Towers 2",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs7,000",
+      "rating": "4.8",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8928247779003862806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 76 105 1064",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I love this place, and try to go every time I pass through Colombo. The food is always excellent. The atmosphere suffers a bit from being on the groun...",
+          "author": "Abdulla Rasheed",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a really great experience here! The food was delicious and beautifully plated, you can tell they put effort into both taste and presentation. 🥰 S...",
+          "author": "Eva Wong",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great atmosphere with a beautiful, spacious setup. The food was excellent, and the staff were attentive and friendly throughout. Special mention to th...",
+          "author": "Sharaz Thajudeen",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Peppermint Cafe",
+      "cat": "Cafe",
+      "lat": 6.9111405,
+      "lng": 79.87094450000001,
+      "buzz": 72,
+      "area": "76 Wijerama Mawatha",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15819848824553408804&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 75 632 0420",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I absolutely love the London vibe of this place! The ambiance is beautiful and perfectly set up. Both the coffee and the cake were delicious. It’s a g...",
+          "author": "Skylee liyanage",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an amazing late-night experience at Pepper Mint Café! We went around 2 AM with two of my friends, and honestly, this 24-hour café didn’t disappoin...",
+          "author": "Haseef Farook",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A great spot in the middle of Colombo for late night cravings and meals, especially when not many places are open. I ordered the grilled chicken rice,...",
+          "author": "Nimsara Seneviratne",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Vito Wood Fired Pizza",
+      "cat": "Italian",
+      "lat": 6.902373300000001,
+      "lng": 79.8694833,
+      "buzz": 70,
+      "area": "Independence Ave",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs6,000",
+      "rating": "4.6",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.vitopizza.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=10337131975794434384&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 77 140 9090",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We tried their half- half pizza and it was a good size for two people. The cheese pull was really nice and satisfying.\n\nHowever, we felt the salt leve...",
+          "author": "avindi dissanayaka",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stopped by Vito Wood Fired Pizza recently, and even though it was the middle of the day, we still had to wait in line. That alone tells you how pop...",
+          "author": "Amandha Panagoda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "After trying Pizzas at Negombo branch of Vito I wanted to pay a visit to the branch at Independence Arcade and I was able to visit there few of my fri...",
+          "author": "Charitha Ratnayaka",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Aluthkade Streetfood",
+      "cat": "Restaurant",
+      "lat": 6.9377995,
+      "lng": 79.8630846,
+      "buzz": 68,
+      "area": "12 Abdul Hameed St",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs2,000",
+      "rating": "4.2",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3997039331419328129&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 76 499 7098",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A great experience, especially for first-time visitors! The food is tasty and seems hygienic, and the prices are very fair for what you get.\nIt’s best...",
+          "author": "Heshan Asmadala",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "☙ Aluthkade Street Food is well known for its wide variety of street food at very affordable prices.\n\n☙ The food is generally tasty, and most places s...",
+          "author": "Rajitha Dissanayake",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great experience at Aluthkade Street Foods! The food is tasty and definitely worth the money. It’s in a busy area with limited parking, but the ...",
+          "author": "Sachin S",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR"
+    },
+    {
+      "name": "Upali's by Nawaloka",
+      "cat": "Restaurant",
+      "lat": 6.9126015,
+      "lng": 79.8649902,
+      "buzz": 68,
+      "area": "65 Dr CWW Kannangara Mawatha",
+      "price": "Rs",
+      "priceRange": "Rs2,000~Rs3,000",
+      "rating": "4.1",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.upalis.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7131022599411125717&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 77 776 9714",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:30 PM",
+        "Tuesday: 8:00 AM – 10:30 PM",
+        "Wednesday: 8:00 AM – 10:30 PM",
+        "Thursday: 8:00 AM – 10:30 PM",
+        "Friday: 8:00 AM – 10:30 PM",
+        "Saturday: 8:00 AM – 10:30 PM",
+        "Sunday: 8:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Upalis by Nawaloka serves good authentic sri lankan food at a reasonable price. The service however isn’t great. You have to call the waiter multiple ...",
+          "author": "Vignesh Srinivasan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you want to experience the full range of Sri Lankan cuisine in a beautiful setting, Upali’s is the place to go in Colombo. It was the perfect way t...",
+          "author": "itsheils",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have been visiting Upalis for over 10 years now and there was a period after Covid I was worried about as it wasn't what it used to be. However havi...",
+          "author": "Mikah Fernando",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seed Cafe",
+      "cat": "Cafe",
+      "lat": 6.9110565,
+      "lng": 79.8705776,
+      "buzz": 67,
+      "area": "60 Horton Pl",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs7,000",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/seedcafesl/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=1892540350427676162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 117 773 470",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 5:30 PM",
+        "Tuesday: 8:00 AM – 5:30 PM",
+        "Wednesday: 8:00 AM – 5:30 PM",
+        "Thursday: 8:00 AM – 5:30 PM",
+        "Friday: 8:00 AM – 5:30 PM",
+        "Saturday: 8:00 AM – 5:30 PM",
+        "Sunday: 8:00 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a lovely experience at Seed Café in Colombo. The menu was terrific, with lots of great healthy options to choose from. Our food portions were v...",
+          "author": "Selica-Marie Sevigny",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food is quite tasty and visually pleasing but small portions and overpriced. I was still hungry after the breakfast and had to order more after. T...",
+          "author": "Zuzka M",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The big breakfast was great. I would like to try all food here. Thank you! My recommendation to make the pictures menu, so we can choose food easily. ...",
+          "author": "Mario Paradise",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Park Street Mews",
+      "cat": "Restaurant",
+      "lat": 6.916835799999999,
+      "lng": 79.8588824,
+      "buzz": 66,
+      "area": "Park St",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://parkstreetmews.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11353248328456138949&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 307 750",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 11:30 PM",
+        "Saturday: 11:00 AM – 11:30 PM",
+        "Sunday: 11:00 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The ratings on food and service is for Monsoon restaurant where we had dinner. Park street mews is a great place to chill and relax along with. Variet...",
+          "author": "Rivi Wickramarachchi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great food, great choices, live music, and nice places to chill.\nA few of the places were closed for renovations, but hopefully that's temporary",
+          "author": "Nishan Sembacuttiaratchy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice place to hangout with friends and family...\nService was really great at Uncles.\n\nGreat vibes 👌",
+          "author": "GP4173",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Headquarters by W15",
+      "cat": "Bar",
+      "lat": 6.9206978,
+      "lng": 79.86148949999999,
+      "buzz": 62,
+      "area": "464 T. B. Jayah Mawatha",
+      "price": "Rs",
+      "rating": "4.5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://headquarters.w15.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=6544560896433984513&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 77 945 7660",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Great venue. Food is a bit limited. I bought an egg roti with beef, although tasty it was not worth the price spent. The kottu was good as per the tas...",
+          "author": "Vishva",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Headquarters by W15 is a fantastic rooftop destination in Colombo with stunning city views, especially in the evening. The ambience is lively and mode...",
+          "author": "Vachintha Piyadasa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Headquarters is a nice, comfortable place to hang out and enjoy a meal. The food is tasty and consistent, and the staff are friendly and helpful. I’ve...",
+          "author": "Roneth Waidyajeewa",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel de Plaza",
+      "cat": "Restaurant",
+      "lat": 6.9063877,
+      "lng": 79.851389,
+      "buzz": 62,
+      "area": "329 Galle Rd",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs2,000",
+      "rating": "4",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16686454940645078892&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 114 852 600",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A well-known spot in Colombo for late-night food lovers, especially if you’re searching for one of the best Ice Milo places in the city. The food qual...",
+          "author": "Thuwarakan Jeyakumar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I want to highlight that food and service in Hotel de Plaza are wonderful ! keep up the great work there !\nHowever, I felt the atmosphere was lacking....",
+          "author": "Lakshitha Mahawithana",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "We ordered Cheese Chicken Kottu from The Plaza Restaurant – Kollupitiya, and it was a very bad experience. The food didt taste good at all, and some c...",
+          "author": "Imal Lakshitha",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ricorn Hotel & Bakers",
+      "cat": "Bakery",
+      "lat": 6.9267232,
+      "lng": 79.8653508,
+      "buzz": 61,
+      "area": "29 Ven Baddegama Wimalawansa Mawatha",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs2,000",
+      "rating": "4.2",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4449655181263126361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 677 340",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 11:50 PM",
+        "Tuesday: 6:00 AM – 11:50 PM",
+        "Wednesday: 6:00 AM – 11:50 PM",
+        "Thursday: 6:00 AM – 11:50 PM",
+        "Friday: 6:00 AM – 11:50 PM",
+        "Saturday: 6:00 AM – 11:50 PM",
+        "Sunday: 6:00 AM – 11:50 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Fast and friendly service. Large selection of shorties. We tried beef patty and chicken samosa. Both delicious and not too oily. The plain roti and eg...",
+          "author": "Louie Ring",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ricorn – Maradana is an excellent place for food and drinks! The cheese kottu is the best — super tasty and full of flavor. The paratha with beef is a...",
+          "author": "Dineth Hirumal",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I recently visited this place to try their famous cheese kottu. When I arrived, it was very crowded, so I had to place a takeaway order instead of din...",
+          "author": "Thakshila Bandara",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Butter Boutique",
+      "cat": "Bakery",
+      "lat": 6.914498099999999,
+      "lng": 79.870058,
+      "buzz": 59,
+      "area": "70 Rosmead Pl",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs6,000",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/butter_boutique/",
+      "googleMapsUri": "https://maps.google.com/?cid=15775841168487505264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 690 028",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:00 AM",
+        "Tuesday: 7:00 AM – 12:00 AM",
+        "Wednesday: 7:00 AM – 12:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 1:00 AM",
+        "Saturday: 7:00 AM – 1:00 AM",
+        "Sunday: 7:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Butter Boutique at Rosmead Place in Colombo is a lovely spot to enjoy some truly delicious cakes. The atmosphere is cozy and welcoming and the staff i...",
+          "author": "Kevin",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had the Salted Caramel Vanilla Cake, Apple Pie , Brazil Bahia Coffee, and Hot Macha Latte.\n\nAll the food and beverages were really good and tasty. Alt...",
+          "author": "Lachintha",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We’ve been visiting butter boutique for over 5 years when they were just a little boutique.\nBut in the recent 2 years we visit almost 5 times a week J...",
+          "author": "Iemani Rayeaz",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bellagio Colombo",
+      "cat": "Restaurant",
+      "lat": 6.904897000000001,
+      "lng": 79.8536133,
+      "buzz": 57,
+      "area": "430 R. A. De Mel Mawatha",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy, unassuming casino with popular table games, a bar & restaurants, including",
+      "summary": "Busy, unassuming casino with popular table games, a bar & restaurants, including a buffet.",
+      "websiteUri": "http://www.bellagiocolombo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9074579715639503710&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 75 588 6688",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Came to this casino a year ago had a great time but it's gone really downhill now with the customer service and staff not knowing what to do on front ...",
+          "author": "Mark",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Bellagio Colombo: An Exclusive Experience with a Less Personal Touch\n\nBellagio Colombo offers a distinct casino experience in Colombo, one that appear...",
+          "author": "Mahi Illindra",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Not a pleasant place. Poker table is outsourced which is incredibly odd and very suspect. Decided not to play under such circumstances. Wouldn't waste...",
+          "author": "Jake",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ti Amo Colombo",
+      "cat": "Restaurant",
+      "lat": 6.9217192,
+      "lng": 79.85921189999999,
+      "buzz": 50,
+      "area": "237 Vauxhall St",
+      "price": "Rs",
+      "rating": "4.2",
+      "reviews": "827",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 827 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://ordernow.lk/menu/ti-amo-colombo/",
+      "googleMapsUri": "https://maps.google.com/?cid=5117889716390235749&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 71 848 4444",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My schoolmates and I visited Ti Amo today after making a reservation, and it was such a wonderful experience! The place has a beautiful atmosphere, an...",
+          "author": "Chanuka Perera",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Okay for the venue. Servers are good. The vibe at night is better than at lunch. Food tastes good but a bit overpriced. Given its BYOB understandable ...",
+          "author": "Vishva",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is really good, and it’s the perfect spot to hang out with office colleagues since it’s close to most of the headquarters.\n\nHowever, space is...",
+          "author": "Eranga Hashini",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "LKR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sri Lanka Foundation Institute",
+      "cat": "Restaurant",
+      "lat": 6.903878799999999,
+      "lng": 79.8654241,
+      "buzz": 48,
+      "area": "100 Independence Square",
+      "price": "Rs",
+      "rating": "4.2",
+      "reviews": "382",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 382 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.slf.lk/",
+      "googleMapsUri": "https://maps.google.com/?cid=1377915461485089449&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+94 112 695 249",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Good place to host an educational workshops. Also one of the famous auditorium in Colombo.\nThe place do not have a canteen.  That's a bad thing.\nThe i...",
+          "author": "George Edward Kathurusinghe",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I attended the SLFI event for my child’s prize-giving ceremony, organized by her school, BLC Colombo 07. The place was really nice, the auditorium was...",
+          "author": "Abdul Razack Mohamed Rifaath",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Good place for conference facilities and affordable accommodation. How housekeeping has become very unsatisfactory. Tea and snacks are good. Lunch is ...",
+          "author": "Lakshitha Ranasinghe",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "LKR",
+      "priceLevel": 2
+    }
+  ]
+}

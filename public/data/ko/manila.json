@@ -1,0 +1,2481 @@
+{
+  "id": "manila",
+  "name": "Manila",
+  "nameKo": "마닐라",
+  "lat": 14.5995,
+  "lng": 120.9842,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:32.297Z",
+  "brief": [
+    "<strong>Niu, The Podium</strong>이(가) 마닐라에서 Buzz 91으로 가장 뜨겁습니다. <strong>Vikings, The Alley, BGC</strong> (Buzz 88)과 <strong>샹그릴라 플라자</strong> (Buzz 87)이 뒤를 잇고 있습니다.",
+    "마닐라의 핫존: Mandaluyong City, Taguig, Makati City 일대. Buzz 80 이상 <strong>8곳</strong>.",
+    "마닐라 인기 카테고리: <strong>레스토랑</strong> (11곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Niu, The Podium",
+      "cat": "레스토랑",
+      "lat": 14.585749499999999,
+      "lng": 121.05931609999999,
+      "buzz": 91,
+      "area": "Mandaluyong City",
+      "price": "₱",
+      "priceRange": "₱1,500~₱2,000",
+      "rating": "4.8",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 9.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.vikings.ph/niu",
+      "googleMapsUri": "https://maps.google.com/?cid=14206362265868858386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8845 4647",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "화요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "수요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "목요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "금요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "토요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "일요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "포디움 몰에 위치한 럭셔리 부페.\n\n음식 가지수 다양하고 다 맛있고 , 깨끗한 부페 전문점.\n\n디저트류가 종류가 많고 맛있음.\n\n맥주, 와인, 음료 무제한으로 제공됨.\n\n생일인 사람은 당일 음식 가격 무료이며, 생일 케익 제공해 줌.\n\n화장실은 내부 안쪽에 위치해 있고...",
+          "author": "Suk Kim",
+          "time": "6년 전"
+        },
+        {
+          "rating": 2,
+          "text": "음식맛은 전반적으로 괜찮다.\n와인맛도 괜찮다.\n\n하지만 너무 시끄럽다. 사람들때문이라기보다는 생음악(노래)소리와 스피커잡음..\n음악이 안 나올때 스피커를 꺼달라고 했으나 소용이 없었다.\n부페라서 부산하리라는 것을 감안하더라도 너무 시끄러워서 다시는 안 갈 것 같다.",
+          "author": "Stella",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "필리핀에 보기드물게 맛나고 좋아요 ...\n단 스테이크코너 근처에 앉지마세요\n냄새때문에 나중에 역해요",
+          "author": "송정훈",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Vikings, The Alley, BGC",
+      "cat": "레스토랑",
+      "lat": 14.5511725,
+      "lng": 121.04820199999999,
+      "buzz": 88,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1,000~₱1,500",
+      "rating": "4.7",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.vikings.ph/thealleybranches",
+      "googleMapsUri": "https://maps.google.com/?cid=5498451532389183781&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8805 7888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "화요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "수요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "목요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "금요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "토요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00",
+        "일요일: AM 11:00 ~ PM 2:30, PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "인스타를 위한 뷔페. 인테리어 아담아담 예쁨예쁨 음식은 적당적당. 맥주 칵테일 무제한 바 라치면 나쁘지 않음",
+          "author": "Isaac Na",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "인스타갬성으로 혹해서 한번은 사진찍으로 올 수 있겠지만\n먹을 음식이 없다. 두번 이상은 안 올 듯.\n음식 퀄리티는 다른 괜찮은 부페들이 많으니 굳이 여길 올 필요는 없어보이네요.",
+          "author": "J J",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약을 꼭 해야 합니다.. 이 뷔페 레스토랑은 여러 파트별로 나눠져 있어, 먹고 싶은 음식이 있으면 테마별로 된 건물을 직접 찾아가 골라야 하며, 혹시 먹고 싶은 음식이 어딘지 모르면 직원들 한테 물어 보면 가르쳐 줍니다.\n레스토랑은 건물마다 테이블이 있으며, 특별한 ...",
+          "author": "sangwon hwang",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "샹그릴라 플라자",
+      "cat": "베이커리",
+      "lat": 14.5806531,
+      "lng": 121.05603049999999,
+      "buzz": 87,
+      "area": "Mandaluyong City",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "13.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 13.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7085108014691786888&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8370 2500",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "쾌적하고 근처에 메가몰까지 있음.\n이 근처 살면 자주 방문하게 됨.\n고급 백화점 느낌.\n2층에 행사 자주 함\n지하엔 그로서리도 있음",
+          "author": "DongHwan Kim",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "뭐든지 가격이 조금 더 비싼 샹그릴라\n샹그릴라 몰은 무료와이파이가 있다.\n시네마 영화관도있음\n로컬이 많이 없고 그냥 손님이 많이 없는듯 메가몰보다.",
+          "author": "han kim",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "구찌 매장에선 스크레치가 있는 신발을 주면서 너는 정말 운이 좋은 사람이야! 마침 사이즈가 있네! 라고 이상한 직원과 흡연실이 있으나 사용 불가능한 이상한 몰",
+          "author": "F",
+          "time": "5년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "마카티 샹그릴라 호텔",
+      "cat": "중식",
+      "lat": 14.5537428,
+      "lng": 121.02471539999999,
+      "buzz": 83,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 스위트룸 중 일부에는 버틀러 서비스가 제공되는 고급 숙박시설로 수영장, 레스토랑, 스파가 있습니다.",
+      "summary": "세련된 객실과 스위트룸 중 일부에는 버틀러 서비스가 제공되는 고급 숙박시설로 수영장, 레스토랑, 스파가 있습니다.",
+      "websiteUri": "https://www.shangri-la.com/en/manila/makatishangrila/",
+      "googleMapsUri": "https://maps.google.com/?cid=7964420684965466563&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8813 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절한 직원이 안내하는 조식 부페!\n멋진 2월시작 되길 기원하며...",
+          "author": "Johnny",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무나도 멋진 5성급 호텔.\n충분히 멋지고 멋진 장소이다.",
+          "author": "My Diary Creatra",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "너무 낡았어요\n근처에 있는 다른 호텔들을 안가고 예약을 한 이유는 조식이 맛있다고 해서 낡은거 감안하고 갔는데 그래도 너무 낡았어요\n그렇다고해서 조식이 맛나지도 않았구요\n직원분들은 진짜 친절하셨습니다\n그린벨트나 sm이 가까워서 그냥 다니기에는 안전하고 편했어요\n웰컴푸룻...",
+          "author": "또가고싶다",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 4
+    },
+    {
+      "name": "페어몬트 마카티",
+      "cat": "레스토랑",
+      "lat": 14.551197600000002,
+      "lng": 121.02337500000002,
+      "buzz": 81,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.7",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 2.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 2.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "통유리창이 있는 객실을 갖춘 고급 호텔로 스파, 수영장, 세계 각국의 요리를 선보이는 식당이 있습니다.",
+      "summary": "통유리창이 있는 객실을 갖춘 고급 호텔로 스파, 수영장, 세계 각국의 요리를 선보이는 식당이 있습니다.",
+      "websiteUri": "https://www.fairmont.com/makati/?goto=fiche_hotel&code_hotel=A5G3&merchantid=seo-maps-PH-A5G3&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=14867974299901725168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8555 9888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "객실은 아늑하고 깨끗했습니다. 제공해주신 모든 서비스는 기대 이상이어서 이 숙소에서 또 묵고 싶어서 다시 한 번 마닐라를 방문하려고 해요. 마카티에 위치해 있어서 안전한 느낌을 받았고, 쇼핑센터와 아얄라 뮤지엄 등이 위치해 있어서 접근성이 편리했어요.",
+          "author": "Chaeyun Jo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "모든 직원들이 친절하고 적극적으로 도움을 주려는 태도가 인상적이였습니다. 조식뷔페도 페어몬트답게 음식의 종류와 퀄리티가 좋았습다. 그리고 한국어 대응이 가능한 직원(Ben)이 있어 한국사람들에게뉴조금 더 편리하게 이용할수 있을것 깉습니다. 출장온 동료들과 함께 이용했는...",
+          "author": "Kevin Park",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "마카티에 위치한 5성급 페어몬트, 최고의 서비스였어요! 1층 로비 리셉션에 기다리는 동안 한국어 해주시는 Ben-Hur Misola 직원의 도움으로 클럽라운지 에스코드 받아서 골드라운지에서 체크인을 진행했습니다. 한국어를 사용해주시는 덕분에 지내는 동안 도움을 많이 받...",
+          "author": "김영훈",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "딘타이펑",
+      "cat": "중식",
+      "lat": 14.5512086,
+      "lng": 121.04813939999998,
+      "buzz": 81,
+      "area": "Taguig",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://dtf.momentfood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12452958525056437426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8809 1865",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ AM 1:00",
+        "토요일: AM 10:00 ~ AM 1:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "깔끔하고 맛있네요.\n일행들하고 샤오롱바오, 탄탄면, Sauteed string beans, Crispy chix Cutlet with Special sauce, pork chop Fries Rice, shrimp Fried Rice를 먹었습니다.\n맥주와 함께 먹으면 맛...",
+          "author": "긍정소년 (positiveboy)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "샤오롱빠오 맛집^^\n항상 웨이팅이 있는 세계적인 만두 맛집이예요.\n대만에서 먹었던 것 보다 만두피가 살짝 더 두꺼운 느낌이예요.\n그래도 담백하고 맛있어요.\n볶음밥은 흰쌀밥과 현미 중 선택할수있는것도 좋았어요^^\n차 리필은 꽤 오랜시간 기다렸어요.\n주말이라서 식당내부가 ...",
+          "author": "Eugine Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "모든 음식이 다 정성스럽고 맛있고 가격도 한국보다 저렴해요! 가끔씩 주문 할 수 없는 메뉴가 있어서 아쉽습니다.\n모든 메뉴를 다 먹어보려고 자주 가려고 해요.\n\n서비스면에서 직원들은 철저하게 손소독을 2-3번 권하는데 거절할 수는 있어요. 그리고 그릇을 수시로 수거하러...",
+          "author": "Tree",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "딘타이펑 | BGC",
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Filling Station Bar And Cafe",
+      "cat": "아메리칸",
+      "lat": 14.563452499999999,
+      "lng": 121.02967419999999,
+      "buzz": 81,
+      "area": "Makati City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.5",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1950년대 기념품으로 장식하여 개성 있게 꾸민 미국 테마 식당으로 든든한 식사를 제공합니다.",
+      "summary": "1950년대 기념품으로 장식하여 개성 있게 꾸민 미국 테마 식당으로 든든한 식사를 제공합니다.",
+      "websiteUri": "https://sites.google.com/view/fillingstationbarcafe/home",
+      "googleMapsUri": "https://maps.google.com/?cid=17215711831823285443&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 833 7837",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "좋아요 사진 많이 찍을 수 있고 음식도 맛있어요 스타터 중에 미니 버거 3개짜리 진짜 맛있어요",
+          "author": "khloe Harrington",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "BGC근처에 이런 장소가 있네요. 토요일시간 5시정도에 갔고, 사람 거의 없었어요. 진짜 미국 어느 시골마을 요란한 인테리어 레스토랑에 온 듯했어요. 나름 재미있습니다. 음식과 술은 큰 기대마시길...",
+          "author": "Kay Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "미국덕후가 가면 넘 행복할 것 같은 느낌\n박물관 같아요. 음식이고 뭐고 눈이 너무 즐거웠어요.\n오래됐다해서 먼지 쌓이고 내부도 좀 지저분 하겠다 생각했는데 전혀! 완전 깔끔하고 낡은 부분이 없어요. 직원들은 불친절하고 맛도 없었지만ㅋㅋㅋ 맛이 문제가 아닌 느낌이에요.\n...",
+          "author": "안소루 (쩝쩝박사)",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Manam Netpark",
+      "cat": "레스토랑",
+      "lat": 14.5499955,
+      "lng": 121.0466321,
+      "buzz": 80,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.6",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://manam.momentfood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13085933372996376991&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8332 9390",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "리모델링하고 엄청 밝고 깔끔해졌어요.\n필리핀식 고급레스토랑 느낌이예요^^\n음식 사이즈를 S,M,L 선택할 수 있는게 넘 좋아요~~~\n음식이 생각보다 천천히 나와서 나중에 나온 음식은 포장했어요.\n크리스피 시식이랑 젓갈볶음밥은 진짜 필핀에서 최고로 맛있어요^^\n맛있게 잘...",
+          "author": "Eugine Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "전체적으로 필리핀 퓨전 음식인데 맛있습니다 사이즈 별로 있어서 혼자가서도 맛있게 먹었네요 워터멜론 시니강 아주 맛있어요",
+          "author": "박재성 (Mickey)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "더 많은 음식을 먹었는데 사진이 없네 ㅠㅠ\n요즘 핫플레이스👍🏻\n현지 필리핀 음식을 맛볼수 있는곳.\n예약안된대서 5시반에 갔는데 기달림없이 바로 저녁을 먹을수 있었는데 조금지나니 밖에 사람들 웨이팅이 엄청 많았음.....\n필리핀식 똥냠꿍도 추천하며 사진에 있는 작은 ...",
+          "author": "Sangah Moon",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mendokoro Ramenba Makati",
+      "cat": "일식",
+      "lat": 14.5605352,
+      "lng": 121.0247955,
+      "buzz": 79,
+      "area": "Makati City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.6",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "주방이 보이는 소규모 카운터 서비스 라면 전문점으로 인기가 많습니다.",
+      "summary": "주방이 보이는 소규모 카운터 서비스 라면 전문점으로 인기가 많습니다.",
+      "websiteUri": "http://www.nipponhasha.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15627924718991218252&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8478 9625",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식은 일본과 한국에서 제가 경험했던 라멘과는 좀 다릅니다. 이 가게만의 특징과 기본적인 라멘의 맛이 조화를 이루고 있습니다. 개인적으로 맛있었습니다.\n\n입구에서 메뉴를 주문하고 입장하는데, 기본적인 물은 잔에 따라 마실 수 있게 무료 서비스로 제공되나, 미네날 워터를...",
+          "author": "Nicky Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "면이 라면과 조금 안어우러지기는 하지만 맛있는 라멘집입니다 교자는 상당히 좋았습니다",
+          "author": "JM LEE",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "스프는 정말 드라마틱하게 훌륭했는데 면이 너무 덜익어서 딱딱했네요\n면익힘에 대해서 신경써줬으면 5점을 받았을 라면인데 너무 아쉬웠습니다\n교자는 평범했습니다",
+          "author": "island cite",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mendokoro Ramenba BGC",
+      "cat": "일식",
+      "lat": 14.557869,
+      "lng": 121.0519693,
+      "buzz": 77,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.6",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 분위기의 활기찬 레스토랑으로 전형적인 고명을 곁들인 전통 일식 라면을 맛볼 수 있습니다.",
+      "summary": "편안한 분위기의 활기찬 레스토랑으로 전형적인 고명을 곁들인 전통 일식 라면을 맛볼 수 있습니다.",
+      "websiteUri": "http://www.nipponhasha.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11645854686407247109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 7729 5437",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "카운터에 있는 QR코드로 메뉴는 쉽게 선택할 수 있습니다. 일본라면을 좋아하는 편은 아닌데 가성비가 좋아 가끔 가게 되는 곳입니다. 치킨은 주관적인 입맛에는 좀 짭니다. 바삭함은 만족합니다. 그나마 이 라면이 한국사람에게는 덜 느끼하고 적당한 듯 합니다.",
+          "author": "Kay Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "국물이 찐해요\n출장 중에 왔는데 맛있어서 재방문했어요\n찐하다 보니 조금 짤 수는 있는데 그래두 맛납니다~~ 만두는 꼭 시키세요 쫀맛!!\n직원분들도 너무 친절하세요\n담에 마닐라 올 기회가 있다면 또 올듯!",
+          "author": "Soyu",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "마제소바시켰는데 참치김치볶음면이 나오네요..\n그 외의 음식, 분위기, 응대, 위치 등은 모두 너무 좋습니다",
+          "author": "이강욱",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "두짓타니 마닐라",
+      "cat": "일식",
+      "lat": 14.548654400000002,
+      "lng": 121.0258777,
+      "buzz": 77,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.4",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 고급 호텔로, 레스토랑 4곳, 스파, 헬스장, 야외 수영장을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 고급 호텔로, 레스토랑 4곳, 스파, 헬스장, 야외 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.dusit.com/dusitthani-manila/?utm_source=google_maps&utm_medium=seo_maps&utm_campaign=seo_maps",
+      "googleMapsUri": "https://maps.google.com/?cid=15095910630132420778&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 7238 8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "필리핀여행중 2박을 클럽룸에서  지내면 라운지이용을 하며 가격대비 너무 멋지고 좋은서비스를 받았어요\n특히 직원들의 친철함과 프로 의식이 우리를 편하게 해주었으며 특히 그중에서 JC양의 다정함은 여행의 즐거움을 더해주었으며 잊지 못합니다.\n내년쯤 다시 한번 필리핀 여행하...",
+          "author": "ByungGu Lee",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실을 이용한 것이 아니라 토요일 저녁 뷔페를 먹으러 갔다.\n단체로 같이 가서 눈과 입이 즐거운  행복한 시간을 보냈다.",
+          "author": "JINSEONG KIM (ENKI)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실은 좀 노후됬지만\n직원들 서비스와 위치는 최고",
+          "author": "유",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Crosta Pizzeria",
+      "cat": "피자",
+      "lat": 14.5607199,
+      "lng": 121.0254988,
+      "buzz": 75,
+      "area": "Makati City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://crosta.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=3359643552975744105&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 977 284 5636",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "주문은 10분 정도 기다리니 나왔다. 체감상 오래걸리지 않았다.\n\n먼저 가장 유명한 피자\n치즈가 안보이도록 가득 채운 햄과 피스타치오 분태, 파슬리, 트러플 크림까지 색의 조화부터 즐겁다.\n첫입을 하고 든 생각은 도우가 바삭하고 가볍다. 중심부부터 바삭한 점이 신선했다...",
+          "author": "Aspyn Lim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "피자로 아침, 점심, 저녁 세끼를 먹을 수 있다는,\n피자에 콧대 높은 뉴욕 출신 남편이 인정한 피자 맛집입니다.\n\n피자 가장자리의 바삭함이 눈에 보입니다.\n\n앉아서 먹기에는 좁아서 그런지 테이크아웃 배달이 많네요.",
+          "author": "Hyun Rosenblatt조현숙",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식은맛잇음",
+          "author": "달신",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Blackbird Makati",
+      "cat": "바",
+      "lat": 14.5558591,
+      "lng": 121.02464049999999,
+      "buzz": 75,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant art deco restaurant with a spiral staircase serving grilled meat, seafoo",
+      "summary": "Elegant art deco restaurant with a spiral staircase serving grilled meat, seafood, pasta & curries.",
+      "websiteUri": "http://www.blackbird.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=13707704954825981765&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8828 4888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "소고기 스테이크의 익힘이 많이 아쉬웠으나\n체적으로 음식의 맛이 좋았습니다\n특히 같이 나온 소스들은 블랙버드만의\n특별함이 돋보였다\n서버들의 서비스도 좋았음",
+          "author": "fain gain",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "I visit this place to celebrate every significant moment in my life, and it never fails to leave me smiling with satisfaction. The food is absolutely ...",
+          "author": "Koreanong Lokal",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 좋고 와인도 비싸지 않은 것 부터 (2,500~) 구비되어 있어요. 음식도 과하지 않고 깔끔했고. 그런데 그릴 종류가 다양하진 않았습니다.",
+          "author": "Isaac Na",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "래플스 마카티",
+      "cat": "레스토랑",
+      "lat": 14.550830699999999,
+      "lng": 121.02308,
+      "buzz": 74,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.7",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "버틀러 서비스를 제공하는 고급 올스위트 호텔로 레스토랑과 바 7곳, 야외 수영장 2곳, 스파를 이용할 수 있습니다.",
+      "summary": "버틀러 서비스를 제공하는 고급 올스위트 호텔로 레스토랑과 바 7곳, 야외 수영장 2곳, 스파를 이용할 수 있습니다.",
+      "websiteUri": "https://www.raffles.com/makati/?goto=fiche_hotel&code_hotel=A5E3&merchantid=seo-maps-PH-A5E3&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=9532216754226220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 7795 0777",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절하고 긍정적인 버틀러와 직원들이 래플스 마카티를 더 특별하게 만든다고 생각합니다. 시설의 만족도도 좋았으며, 음식도 휼륭했지만 가장 기억에 남는건 직원분들의 따뜻한 배려와 진심어린 서비스였습니다.",
+          "author": "Hwayoung Jeong",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "고급 호텔 가성비 최고입니다\n\n여기 호텔에 오고 싶어서 필리핀 오는 수준..\n\n싱가폴 래플즈랑 비교하는 리뷰도 있는데\n가격이 세 배에서 네 배 차이납니다..\n당연히 퀄리티 차이가 있을 수 밖에 없구요\n\n오히려 저렴한 가격에 이정도 서비스를 유지하 마카티 래플즈 직원들이...",
+          "author": "여행가",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아코르 플래티늄으로 스위트 업그레이드 써서 레거시 스위트 120제곱미터짜리 방으로 받음. 1005호. 그린벨트 쪽이 보이는 트인 뷰. 3베이 구조로 거실 / 패밀리룸 / 침실 형태의 긴 구조였다.\n\n일반적으로 그냥 페어몬트 마카티로만 방문하는 경우가 대부분이지만 라플스...",
+          "author": "BONG",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wildflour Restaurant - BGC",
+      "cat": "카페",
+      "lat": 14.5493881,
+      "lng": 121.04619149999999,
+      "buzz": 71,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,500",
+      "rating": "4.4",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://wildflour.com.ph/wildflour",
+      "googleMapsUri": "https://maps.google.com/?cid=13867306617956456241&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 852 0950",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 11:00",
+        "토요일: AM 6:00 ~ PM 11:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 좋고 메뉴도 다양합니다. 주말 아침에는 붐비니 빨리 움직이세요! 필리피노아침메뉴 아이가 잘먹네요",
+          "author": "Woou Woou",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "마닐라의 유명한 브런치카페여서 방문, 역시나 음식도 맛있고 분위기도 좋았다. Tuna Melt 샌드위치 맛있었고, Mushroom Bowl도 입에 잘 맞음.",
+          "author": "Sookmi Song",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "뉴욕의 미슐랭 3스타 셰프가 필리핀 아내를 맞이하면서 오픈한 브런치 레스토랑이다. 전체적인 인테리어등이 뉴욕에 온 것 같은 분위기이고 (뉴욕보다 더 깨끗한 느낌)  늘 손님이 많은 곳이다. 브런치 스페셜 옵션으로 주문한 홈메이드 베이컨은 11시에 이미 품절이었으나 10...",
+          "author": "manul 마늘",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Black Bean - Legazpi Village",
+      "cat": "카페",
+      "lat": 14.5523571,
+      "lng": 121.0159738,
+      "buzz": 70,
+      "area": "Makati City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.7",
+      "reviews": "762",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 762건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://order.theblackbean.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=1258245024965083150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 954 304 0652",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 12:00",
+        "화요일: AM 7:00 ~ AM 12:00",
+        "수요일: AM 7:00 ~ AM 12:00",
+        "목요일: AM 7:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "진한맛의 커피 ~~~",
+          "author": "김성환",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "블랙빈 커피는 정말 분위기 좋은 곳이에요. 모던하고 아름다운 인테리어에 따뜻한 디테일이 더해져 스타일리시하면서도 편안한 느낌을 줍니다. 한 번 들어가면 바로 마음이 편안해져서 오래 머물고 싶어지는 그런 카페죠.\n\n커피는 정말 훌륭해요. 풍부하고 균형 잡힌 맛에 정성이 ...",
+          "author": "Alessandra Di Santo",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "와규동은 정말 인상적이었어요. 부드럽고 풍미 가득한 와규 큐브에 완벽하게 녹아내린 아지츠케 타마고(계란말이)가 곁들여져 있었죠. 심플한 구성이지만 깊고 풍부한 맛과 균형감을 자랑했습니다.\n\n비빙카 프렌치 토스트도 훌륭했어요. 부드럽고 진한 맛에 소금에 절인 계란 커스터...",
+          "author": "Eddy Widjaja",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Premier The Samgyupsal BGC",
+      "cat": "한식",
+      "lat": 14.558069099999999,
+      "lng": 121.05174959999998,
+      "buzz": 70,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://facebook.com/premierbgc",
+      "googleMapsUri": "https://maps.google.com/?cid=4581980247855721392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 927 390 4112",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 4:00",
+        "화요일: AM 10:00 ~ AM 4:00",
+        "수요일: AM 10:00 ~ AM 4:00",
+        "목요일: AM 10:00 ~ AM 4:00",
+        "금요일: AM 10:00 ~ AM 4:00",
+        "토요일: AM 10:00 ~ AM 4:00",
+        "일요일: AM 10:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "지나다니면서 항상 웨이팅하는 걸 보고 맛집인것 같아서 방문했어요^^\n기본 반찬 10가지 정도 세팅되어 있고 원하는 고기 종류로 선택하면 무제한으로 제공해주는 고기뷔페같은 곳입니다.\n저희는 소고기, 돼지고기, 닭고기 무제한으로 주문했어요.\n우삼겹이랑 돼지갈비가 맛있었어요...",
+          "author": "Eugine Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "닭고기는 진짜 야들야들 너무 맛있었어요\n소고기, 돼지고기는 신기하게 아무맛이 안났어요..\n다행인건 고기 잡내도 안났어요.\n\n손님이 워낙 많대서 궁금해서 와봤는데\n가성비 좋네요. 계란찜도 무한리필이라니,,",
+          "author": "안소루 (쩝쩝박사)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "깨끗하고 가성비 최고인 고기 뷔페 ♥️♥️ 항상 올때마다 제이엠이라는 직원이 너무 시비를 겁니다 ㅋㅋㅋ 불판위에 뚝배기 올려놓는거 금지라고 내려놓으라고 뜨거우니까 직접 니손으로 내려놓아라고 하고 항상 주머니에 손넣고 건들건들 응대하고 기름덩어리 가져다 줘놓구선 멀쩡하다...",
+          "author": "Food Fighter",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seda Residences Makati",
+      "cat": "바",
+      "lat": 14.559760299999999,
+      "lng": 121.0153072,
+      "buzz": 69,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑, 바, 야외 수영장, 무료 조식을 이용할 수 있는 현대적인 아파트 호텔입니다.",
+      "summary": "레스토랑, 바, 야외 수영장, 무료 조식을 이용할 수 있는 현대적인 아파트 호텔입니다.",
+      "websiteUri": "https://ayalalandhospitality.com/en/seda/hotels/seda-residences-makati",
+      "googleMapsUri": "https://maps.google.com/?cid=566474588077353918&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 7756 9288",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제일 싼 스튜디오 타입에 묵었는데도 룸이 넓고 냉장고, 싱크대 등이 있어 잘 이용했습니다. 물은 매일 몇 병 주는 대신에 십리터 이상 되는 큰 물통이 있었습니다. 물을 요리에도 써서 그런 것 같아요. 그리고 Seda 의 제일 큰 장점은 조식입니다.. 조식이 맛있으면서도...",
+          "author": "Jachoon Koo",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "공항과 가깝고 아침식사가 좋다고해서 선택했는데\n시설도 깨끗하고 서비스도좋았습니다.\n레지던스 호텔이라 조리기구도 모두가추고있어 장기투숙도 기능해 좋습니다.",
+          "author": "ᄌungᄒak Reigh",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "가성비 좋은 숙소였습니다. 객실 컨디션은 중간정도 좋을것도 나쁠것도 없는...",
+          "author": "koohung kang",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mad Mark's Creamery Bonifacio Stopover BGC",
+      "cat": "카페",
+      "lat": 14.554353,
+      "lng": 121.04578449999998,
+      "buzz": 69,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "일본에서 시작한 회전 초밥 체인점으로, 움직이는 컨베이어 벨트에서 초밥과 마키를 직접 고를 수 있습니다.",
+      "summary": "일본에서 시작한 회전 초밥 체인점으로, 움직이는 컨베이어 벨트에서 초밥과 마키를 직접 고를 수 있습니다.",
+      "websiteUri": "https://web.facebook.com/MadMarksCreameryandCoffee?mibextid=wwXIfr&rdid=3wW6X4U3UB18QY4g&share_url=https://web.facebook.com/share/1A9pnr3mnm/?mibextid=wwXIfr&_rdc=1&_rdr#",
+      "googleMapsUri": "https://maps.google.com/?cid=6651796519559123004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:30",
+        "화요일: AM 11:00 ~ PM 8:30",
+        "수요일: AM 11:00 ~ PM 8:30",
+        "목요일: AM 11:00 ~ PM 9:30",
+        "금요일: AM 11:00 ~ PM 9:30",
+        "토요일: AM 11:00 ~ PM 8:30",
+        "일요일: AM 11:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "저렴해서 좋았지만 그만큼 맛이 있진 않았습니다",
+          "author": "Purifield Alpha",
+          "time": "5년 전"
+        },
+        {
+          "rating": 5,
+          "text": "특새이 있는 스시 집.....비싼것이 좀",
+          "author": "JUNG CHOI",
+          "time": "9년 전"
+        },
+        {
+          "rating": 4,
+          "text": "진짜 맛있어요",
+          "author": "Eden Mae Cabus (Eden)",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jollibee",
+      "cat": "아메리칸",
+      "lat": 14.5588062,
+      "lng": 121.05758999999999,
+      "buzz": 68,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.3",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "https://jollibee.onelink.me/U65H/googlebusinessprofile",
+      "googleMapsUri": "https://maps.google.com/?cid=12880472541170994057&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8350 6621",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식나오는 속도, 맛은 좋음\n화장실 변기커버 실종",
+          "author": "원지",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "걍그럼",
+          "author": "김종호",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "좋아요, 여기서 드셨으면 좋겠어요. 주차도 넉넉하고 테이블도 많아요. 혹시 졸리비 안에서 애들이 구걸하는 일이 생길까 봐 걱정되시죠? 밥 먹고 있는데 갑자기 누가 와서 돈은 안 받고 먹고 있는 걸 달라고 할 거예요. 어쩌죠? 음식을 줘야 할까요? 그냥 나가야 할까요? ...",
+          "author": "Wolfgang Gruger",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP"
+    },
+    {
+      "name": "Gloria Maris Shark's Fin Restaurant Greenhills",
+      "cat": "중식",
+      "lat": 14.6022787,
+      "lng": 121.05229890000001,
+      "buzz": 67,
+      "area": "San Juan City",
+      "price": "₱",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11602081976141404098&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8570 0921",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "화요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "수요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "목요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "금요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "토요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00",
+        "일요일: AM 10:30 ~ PM 2:00, PM 5:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "계산서로 사기 치니까 확인하세요.\n계산서를 달라했는데, 메뉴 한개를 주지 않아서 그것을 뺀후 돈이 처음 계산서보더 돈이 더 올라갔습니다.\n정말 여기는 계산서로 장난치니까 확인 해보세요. 해산물은 퀼리티가 좋지만 서비스는 너무 별점 1개도 아깝다\n직원들이 음식을 다먹지도...",
+          "author": "아래",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "중국식 샤브샤브... 핫폿 전문점.\n\n다양하고 신선한 해물과 식재료들을 맛 볼 수 있음.\n\n저렴한 가격대는 아니지만,  어처구니 없이 비싼 것도 아님.\n\n퀄리티를 생각하면 수용 가능한 가격.\n\n직원들 친절함.",
+          "author": "Suk Kim",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "시설과 규모등 마닐라 최고의 중식 레스토랑임. 업장을 이전하면서 기존의 광둥식 요리 위주에서 훠궈(샤브샤브) 등 정통 북경식 요리가 추가되었다. 가격은 비싼편이나 서비스 등을 감안한다면 추천할 장소임",
+          "author": "Victor Kim",
+          "time": "9년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "야드스틱 커피",
+      "cat": "카페",
+      "lat": 14.556733,
+      "lng": 121.01730599999999,
+      "buzz": 65,
+      "area": "Makati City",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://store.yardstickcoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5744724388458914680&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8372 3891",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 8:00",
+        "화요일: AM 7:00 ~ PM 8:00",
+        "수요일: AM 7:00 ~ PM 8:00",
+        "목요일: AM 7:00 ~ PM 8:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "번화하지 않은 한적한 골목길 안에 위치한 모던하고 밝은 느낌의 카페에요. 슈거 없는 아메라카노 아이스를 주문했고 맛도 좋았습니다.",
+          "author": "Danny Hyun",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "3천원 정도에 이런 고급스런 커피가 가능하다니 놀라울 따름. 식사메뉴도 맛있어 보였으나 배가 불러서 시키지 않은 것이 아쉬움. 한국에서도 같은 맛을 느끼고 싶어서 카페에서 판매하는 캡슐을 구매. 네스프레소 머신에 호환된다 해서 사왔는데 잘 되지않은것이 함정ㅜ",
+          "author": "June Kim",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "플랫화이트 맛집. 스파게티 so so\n와플도 괜찮고.",
+          "author": "이진우",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Vibe Arcovia",
+      "cat": "레스토랑",
+      "lat": 14.5781984,
+      "lng": 121.0759804,
+      "buzz": 64,
+      "area": "Pasig",
+      "price": "₱",
+      "rating": "4.6",
+      "reviews": "594",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 594건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/thevibearcovia/",
+      "googleMapsUri": "https://maps.google.com/?cid=6660759215165371999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 962 347 5964",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "분위기는 괜찮은데 너무 비쌈",
+          "author": "BOB woo",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely love this place of how they’ve set everything up. From the decor to the layout, every detail gives off that authentic Southeast Asian amb...",
+          "author": "Nina's",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 좋은 곳이에요. 해피아워가 정말 가성비 최고예요. 코로나 맥주 한 병에 80페소라니! 시식도 맛있었어요. 다만 모조스는 좀 달았네요. 직원분들도 친절했어요. 꼭 다시 올 거예요.",
+          "author": "Jason King",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks 32nd St. and 7th Ave. Drive-Thru",
+      "cat": "카페",
+      "lat": 14.5537475,
+      "lng": 121.05082840000001,
+      "buzz": 64,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=1866088759681006120&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8365 5961",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 3:00",
+        "화요일: AM 6:00 ~ AM 3:00",
+        "수요일: AM 6:00 ~ AM 12:00",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: AM 6:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이 매장은 밤에 겉에서 볼 때 너무 이뻐보이는 매장인 것 같아요. 창문인테리어가 매우 편안한 느낌을 줍니다. 여기 매장은 이 동네 스벅중 가장 공부를 위해 오는 사람들이 많은 편인 것 같아요. 대부분 항상 풀입니다.  2인이상 오셨다면 한 분은 자리부터 잡으시는걸 추천...",
+          "author": "Kay Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "매장 크기나 손님수에 비해 주문받는 직원이 한명뿐이라는게 조금 아쉽네요. 주문하려는데 시간이 좀 걸렸어요. 매장 분위기나 커피맛은 좋아요",
+          "author": "즈잉",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "별다를게 없는 스타벅스이나 늦게까지 운영한다는 점이 장점",
+          "author": "Dan Park",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "리치몬드 호텔 올티가스",
+      "cat": "바",
+      "lat": 14.5798141,
+      "lng": 121.0588869,
+      "buzz": 64,
+      "area": "Pasig",
+      "price": "₱",
+      "rating": "4.1",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "트렌디한 바, 쾌적한 레스토랑, 객실 내 마사지 서비스를 이용할 수 있는 고급 호텔입니다.",
+      "summary": "트렌디한 바, 쾌적한 레스토랑, 객실 내 마사지 서비스를 이용할 수 있는 고급 호텔입니다.",
+      "websiteUri": "https://richmondehotelortigas.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=14279039147761651290&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8638 7777",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "격리때문에 1.5박을 머물렀는데 식사 3끼 포함 디럭스 룸 3100 페소..\n가격대비 룸 컨디션 , 식사 나쁘지 않았다.락다운 이후 금액이 오른다면 글쎄 ㅡㅡ?\n직원들 서비스는 아주좋음.친절하고",
+          "author": "David Park",
+          "time": "5년 전"
+        },
+        {
+          "rating": 2,
+          "text": "위치상 선택을 했지만 너무 오래된 인테리어와 예약 내용과 다른 서비스를 받았다. 그건 그들의 시스템이 작동하지않아서 그렇다. 다시 이용할지 생각해봐야겠다.",
+          "author": "Mabuhay Park",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "시설은 좋습니다. 그러나 외국인들 특히 영어나 기본언어를 하지 못하는 여행객들이 갔을 때는 안내나 이럴 때 좀 어렵겠다는 생각이 듭니다.",
+          "author": "JH KIM",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Din Tai Fung Uptown Parade",
+      "cat": "레스토랑",
+      "lat": 14.557403200000001,
+      "lng": 121.0539735,
+      "buzz": 62,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱500~₱3,500",
+      "rating": "4.6",
+      "reviews": "525",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 525건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dintaifung.com.tw/jp/store_world.php?cid=13",
+      "googleMapsUri": "https://maps.google.com/?cid=6109000607924429722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8712 0467",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "개인적으론, 아주 맛있어서 또 와야한다 정도의 수준은 아닙니다. 분위기&청결도는 만족스러웠습니다. 간도 짜지 않아서 좋았어요.",
+          "author": "Kay Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "DTF 업타운에 처음 왔는데, 지금까지 정말 좋은 경험이었어요. 직원분들 모두 친절하셨고, 특히 Kath 씨는 주문하는 순간부터 도와주셨어요. 정말 세심하게 신경 써주셔서 모든 과정이 매끄럽고 즐거웠습니다. 따뜻한 서비스에 정말 감사드려요. 꼭 다시 방문할 거예요!",
+          "author": "ALEXANDRA LEGASTE",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 좋은 경험이었어요! 서비스는 최고였습니다. 직원분들이 들어오자마자 친절하고 세심하게 배려해 주셔서 너무 좋았어요. 저희가 편안하게 식사할 수 있도록 신경 써 주시고, 부담스럽지 않게 자주 확인해 주셨어요. 플로르, 자이온, 자스틴, 하나 씨, 정말 감사합니다. 음...",
+          "author": "CAMIT GLAIZA MAE V.",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "LOLA Cafe - Mabini",
+      "cat": "카페",
+      "lat": 14.595463400000002,
+      "lng": 121.0396094,
+      "buzz": 62,
+      "area": "San Juan City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.7",
+      "reviews": "160",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 160건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/lolacafe.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=8506293345105377436&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 154 1327",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저희는 롤라 카페 마비니에서 결혼식과 피로연을 올렸는데, 정말 최고의 선택 중 하나였습니다. 처음부터 끝까지 매니저와 직원분들은 놀라울 정도로 친절하고 전문적이었으며 진심으로 저희를 배려해 주셨습니다. 모두 전문적인 교육을 받았고, 특히 저희의 특별한 요청에도 항상 기...",
+          "author": "Andrea L",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이곳은 세련된 분위기와 넉넉한 주차 공간을 제공하여 소규모의 격식 있는 행사에 적합합니다. 음식은 맛있지만 메뉴 구성이 다소 부족하고, 더 다양한 선택지를 제공할 수 있을 것 같습니다. 가장 큰 단점은 서비스인데, 직원들이 손님들의 물잔을 채워주는 데 소홀합니다. 서비...",
+          "author": "Lucila Ana Atuelan",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "반려동물 동반이 가능한 이곳은 야외 식사 공간을 갖추고 있어 반려견과 함께 즐거운 식사를 즐기고 싶은 분들에게 안성맞춤입니다. 독창적인 필리핀 요리가 메뉴에 포함되어 있지만, 부담스럽지 않고 편안한 분위기를 유지합니다. 혼자 식사하는 경우 300페소 정도의 합리적인 가...",
+          "author": "Dindo Santiago",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "아메리칸",
+      "lat": 14.5476559,
+      "lng": 121.04875080000001,
+      "buzz": 62,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "4.1",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com.ph/store-locator?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=mcdph_491",
+      "googleMapsUri": "https://maps.google.com/?cid=12994805828337504928&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8888 6236",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "여기서 햄버거 두개 삿는데 야채를 햄버거 하나도 안넣어주냐 ㅋㅋㅋㅋㅋ진심 너무한다 야채가 없음 없다고 말하던가 아님 팔지를 말던가 ㅋㅋㅋ",
+          "author": "정승현",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "딱!!! 맥도널드 드라이빙 쓰루!",
+          "author": "Connection Pickle",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어차피 프랜차이즈의 맛. 그러나 직원들이 친절 해서 좋다. 대개 붐비는 편인 듯.",
+          "author": "SeolYoon Jung",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP"
+    },
+    {
+      "name": "Greenbelt 5 - Ayala Malls Greenbelt",
+      "cat": "바",
+      "lat": 14.553548699999999,
+      "lng": 121.0224771,
+      "buzz": 61,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.7",
+      "reviews": "112",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 112건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11154338852156249996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔이나 리조트 쪽에서 접근하기 가장 좋은 위치의 대형 몰. 그린벨트 3 쪽은 식당이나 카페가 많고 5는 명품관 라인이 즐비하다.\n\n낮에도 걷기 좋고 공원처럼 조경도 잘 되어있고 디저트 메뉴나 카페도 다양해서 접근성도 좋고 편안한 마음으로 들르기 좋은 장소.\n\n아침에 ...",
+          "author": "BONG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "GB5는 마카티 그린벨트 지역에 위치해 있으며, 고급 레스토랑부터 캐주얼 레스토랑까지 다양한 음식점과 훌륭한 쇼핑 아울렛이 있어 편안한 시간을 보내기에 더할 나위 없이 좋은 곳입니다. 😊",
+          "author": "Tez Velasquez",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고급 쇼핑과 다이닝. 모든 유명 브랜드 매장이 입점해 있습니다. 최고의 경험과 최상층에 있는 훌륭한 중식당도 놓치지 마세요. 쇼핑도 하고, 식사도 하고, 몇 마일을 걸으며 휴식을 취했습니다. 마닐라 최고의 쇼핑몰입니다.",
+          "author": "Door Tech",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gameville Ball Park",
+      "cat": "바",
+      "lat": 14.575241000000002,
+      "lng": 121.0543052,
+      "buzz": 60,
+      "area": "Mandaluyong City",
+      "price": "₱",
+      "rating": "4.7",
+      "reviews": "69",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 69건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3175549239800136442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 956 572 0008",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 12:00",
+        "화요일: AM 6:00 ~ AM 12:00",
+        "수요일: AM 6:00 ~ AM 12:00",
+        "목요일: AM 6:00 ~ AM 12:00",
+        "금요일: AM 6:00 ~ AM 12:00",
+        "토요일: AM 6:00 ~ AM 12:00",
+        "일요일: AM 6:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "농구를 하고 위층 레스토랑에서 식사를 하면서 농구 선수들의 연습/경기를 볼 수 있는 정말 멋진 곳이에요!\n여기 음식이 정말 맛있어요!\n남편이 게임빌에서 경기할 때 꼭 다시 갈 거예요! 그리고 제 농구 우상들과 사진도 찍으려고요! 😻😻😻 감사합니다 🤩🤩🤩",
+          "author": "Isi Doodles",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 정말 좋습니다. 신체 활동과 스포츠를 즐기기에 최적의 장소입니다. 장비와 시설도 최신식입니다. 구글 지도를 통해 쉽게 찾을 수 있고, 위치도 매우 좋습니다.",
+          "author": "Evalyn Cañeso",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전망대 환기가 훨씬 잘 되었어요 (좀 쌀쌀해져서 재킷을 입어야 할 정도였어요). 주문한 카라멜 마키아토도 정말 맛있었어요 🏀",
+          "author": "L Santiago",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Revel at The Palace",
+      "cat": "바",
+      "lat": 14.558266199999997,
+      "lng": 121.05479469999999,
+      "buzz": 60,
+      "area": "Taguig",
+      "price": "₱",
+      "rating": "4.5",
+      "reviews": "527",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 527건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://bit.ly/reservations-revel",
+      "googleMapsUri": "https://maps.google.com/?cid=2352898190302137116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 311 8800",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 11:00 ~ AM 5:00",
+        "수요일: PM 11:00 ~ AM 5:00",
+        "목요일: PM 11:00 ~ AM 5:00",
+        "금요일: PM 11:00 ~ AM 5:00",
+        "토요일: PM 11:00 ~ AM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "필리핀 부자들의 동네라고해서 알아보고 싶어 방문했다.\n친구들끼리 방문해서 돈을 펑펑 쓰며 재력을 과시하는 곳 같았다.\n이만 알아보고 싶어 귀가했다.",
+          "author": "tim treasure",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "노래 좃좃좃구림 진짜 리뷰보고설마했는데 올드팝 리믹스의 향연(40대부장님들 그시절 들어봤을노래들)흥이1도안남 디제이발로차고 내가노래틀고싶네 나와서 자일로갔는데 거기가훨나음 2시쯤가서 4시에나왔는데 나올때쯤좀나아짐 에프터클럽으로 생각하고 가면몰라도 진짜 내귀다썩는느낌😮...",
+          "author": "하이",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "피로연 파티 노래 같음. 깔끔하긴 하나 디제잉 엄청 별로 . 평일에 여자는 무료입장, 남자는 800페소인 대신 2 free drink. 디제잉이 너무 별로다....terrible🤮 남자는 긴바지 착용 필수",
+          "author": "김규림",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Valle Verde Country Club",
+      "cat": "레스토랑",
+      "lat": 14.576303500000002,
+      "lng": 121.0663318,
+      "buzz": 59,
+      "area": "Pasig",
+      "price": "₱",
+      "rating": "4.3",
+      "reviews": "767",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 767건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.valleverdecountryclub.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15148905388664073852&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8631 1711",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "좋아요",
+          "author": "원정훈",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "2025년 7월 25일, 발레 베르데 컨트리 클럽에서 졸업 파티를 열었는데, 정말 잊지 못할 경험이었습니다! 우아하고 아름답게 꾸며진 장소는 특별한 밤을 보내기에 더할 나위 없이 완벽했습니다. 모두가 신이 나서 춤추고 웃으며 함께 축하하며 즐거운 시간을 보냈습니다. 음...",
+          "author": "Aguaras, Zhen Rhaizen P.",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "발레 베르데 컨트리 클럽은 저희 임원 회의를 위한 공간입니다. 장기 및 단기 계획에 대한 전략을 수립하는 곳이기도 합니다.\n매우 조용한 분위기로 기업 회의는 물론, 승리를 축하하는 장소로도 적합합니다. 👏👏👏 수영장, 당구대, 테니스장 등 다양한 스포츠 시설을 갖...",
+          "author": "Sweetie Eve",
+          "time": "8달 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yes Please at The Palace",
+      "cat": "바",
+      "lat": 14.558582300000001,
+      "lng": 121.05493700000001,
+      "buzz": 59,
+      "area": "Taguig",
+      "price": "₱",
+      "rating": "4.4",
+      "reviews": "595",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 595건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/thepalacemanila",
+      "googleMapsUri": "https://maps.google.com/?cid=16616707970959388130&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 905 339 7574",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 8:00 ~ AM 5:00",
+        "화요일: PM 8:00 ~ AM 5:00",
+        "수요일: PM 8:00 ~ AM 5:00",
+        "목요일: PM 8:00 ~ AM 5:00",
+        "금요일: PM 8:00 ~ AM 5:00",
+        "토요일: PM 8:00 ~ AM 5:00",
+        "일요일: PM 8:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "처음 방문했어요. 설날 직전에 갔는데, 사람이 너무 많아서 안에서 움직이기가 힘들었어요. 예약 없이 온 사람들은 대기 시간이 꽤 길었어요. 다행히 테이블 예약을 해둬서 바로 들어갈 수 있었죠. YP 내부 분위기는 좋았어요. 다양한 연령대의 사람들이 있었지만, 대부분 젊...",
+          "author": "Alecandrae",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기도 좋고 바텐더분들도 너무 친절하셨어요! 제가 잘 돌봐받을 수 있도록 배려해 주셨어요. 정말 진심 어린 분들이셨어요!\n\n클럽 분위기도 좋고 분위기도 좋았어요. 11/10점, 추천합니다.",
+          "author": "Andrea Monteagudo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 분위기는 정말 최고예요! 모든 걸 조금씩 즐길 수 있는 완벽한 밤을 보내고 싶다면 바로 여기죠. 맛있는 음료로 시작해서 몇 시간 동안 춤도 추고, 심지어는 전설적인 노래방까지 즐겼어요. 젊은 사람들이 많고 에너지가 넘쳐서 주말에 꼭 가봐야 할 곳이에요.",
+          "author": "Dindi Roman",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "12 Monkeys Music Hall and Pub",
+      "cat": "바",
+      "lat": 14.576657799999998,
+      "lng": 121.06306860000001,
+      "buzz": 57,
+      "area": "Pasig",
+      "price": "₱",
+      "rating": "4.3",
+      "reviews": "739",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 739건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://web.facebook.com/12MonkeysPH",
+      "googleMapsUri": "https://maps.google.com/?cid=7468915047102627695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 570 3222",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: AM 11:00 ~ AM 3:00",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 3:00",
+        "토요일: AM 11:00 ~ AM 3:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "12 Monkeys는 편안하게 라이브 음악을 즐기기에 아주 좋은 곳입니다. Up Dharma Down의 Armi의 공연을 본 것은 정말 놀라운 경험이었어요. 친밀하고, 감성적이고, 잊을 수 없는 공연이었습니다. 분위기는 편안하고 음악 애호가들에게 딱이에요. 직원들도 매...",
+          "author": "Michael Payabyab",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저와 친구들은 2월 15일에 아르미 밀라레스와 오버톤즈 공연을 보러 갔습니다. 멋진 공연장, 훌륭한 음악, 맛있는 음식, 그리고 훌륭한 서비스까지 모두 만족스러웠습니다. 음식과 테이블 가격도 예상했던 수준이었습니다. 좋아하는 아티스트가 있다면 예약 순서에 따라 좌석이 ...",
+          "author": "WinterLimited",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "@ 12 monkey..여기 가면 테이블이 많이 있고, 음식과 음료를 주문하면 3,000~5,000달러가 듭니다..하지만 그냥 밴드 공연을 보고 싶다면 입장료를 내고 공연이 끝날 때까지 서 있을 수 있습니다.",
+          "author": "Rosewin Lacanilao",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Penthouse 8747",
+      "cat": "바",
+      "lat": 14.558085000000002,
+      "lng": 121.02424200000002,
+      "buzz": 57,
+      "area": "Makati City",
+      "price": "₱",
+      "rating": "4.1",
+      "reviews": "878",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 878건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.thepenthouse.com.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=9017493934922232887&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 2:00",
+        "화요일: PM 4:00 ~ AM 2:00",
+        "수요일: PM 4:00 ~ AM 2:00",
+        "목요일: PM 4:00 ~ AM 2:00",
+        "금요일: PM 4:00 ~ AM 2:00",
+        "토요일: PM 4:00 ~ AM 2:00",
+        "일요일: PM 4:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "한국분들..여기 가지 마세요\n일단 완전 오픈시스템이라 너무 덥고 습하고 가장 안좋은것은 최근에 바로앞에 전망을 바로 가로막는 초고층 빌딩이 들어서면서 공사중 입니다 완전히 뷰를 막아서 탁트인 루프탑 바가 아닙니다!! 전경을 가로막고 있는 고층빌딩 오른쪽 옆으로 살짝 시...",
+          "author": "Jeff KIm",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 뷰도 좋고 서비스도 좋고 영어 잘하는 직원이 많아서 좋은 시간을 보내다 왔습니다.\n여기서 먹었던 안주들과 칵테일은 정말 맛있었구요.\n하지만 필리핀 물가 치곤 비싼게 조금 그랬어요.\n그래도 한국보다 싼 가격으로 루프탑에사 분위기 즐기며 술 한잔 하고싶다면 가는것을 ...",
+          "author": "김주화",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "뷰 말고는 좋은게 없어요 사진찍기도 별로고\n술값도 계산서 제대로 안보면 외국인이랍시고 덤탱이 씌우려고 시키지도 않은 안주와 술들이 추가 되있네요 가급적이면 안가는걸 추천합니다.",
+          "author": "mansuk jang",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Music 21 Plaza, Shaw Blvd., Pasig",
+      "cat": "바",
+      "lat": 14.576027199999999,
+      "lng": 121.06001979999998,
+      "buzz": 54,
+      "area": "Pasig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.3",
+      "reviews": "423",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 423건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.music21plaza.ph/",
+      "googleMapsUri": "https://maps.google.com/?cid=2803665929853039552&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 5:00",
+        "화요일: PM 12:00 ~ AM 5:00",
+        "수요일: PM 12:00 ~ AM 5:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: PM 12:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good for parties,  birthday celebrations, other occasions and get togethers. The rental fee includes food and drinks. The rent usually lasts for 4 hou...",
+          "author": "Evita Daan",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 기껏해야 중간 정도였고, 서비스는 좀 오래 걸렸습니다(음식과 음료 제공에 30분 이상 걸렸습니다). 노래는 광고처럼 최신이 아니었습니다. 그래도 방은 시원하고, 최첨단 노래방도 있고... 아, 그리고 저희가 묵었던 방의 디스코 조명은 작동하지 않았습니다.",
+          "author": "Precious Aspuria",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "집에서 가까워서 여러 번 방문했는데, 정말 만족스러웠어요. 이번 12월 7일에는 크리스마스 파티를 위해 처음으로 단체로 갔어요. 페이스북에서 연락처를 찾아서 바이버로 예약하고 다른 것들을 문의했는데, 담당자가 한 명인지 아니면 여러 명과 대화하는 건지 잘 몰랐어요. 어...",
+          "author": "Kimberly Morales",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Good Pastry Cafe",
+      "cat": "카페",
+      "lat": 14.601132100000001,
+      "lng": 121.0545003,
+      "buzz": 54,
+      "area": "San Juan City",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "4.3",
+      "reviews": "414",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 414건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8029670198136563183&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 966 655 7494",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이곳에 들어서는 순간부터 좋은 분위기가 느껴졌어요. 주문한 페이스트리는 훌륭했고, 커피도 정말 맛있었어요. 다른 메뉴들도 다 맛있어 보여서 다음에 꼭 다시 와서 다른 것들도 먹어보고 싶어요.",
+          "author": "Lews Therin Telamon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "고등학교 친구들과 만나기 위해 이곳을 선택했습니다.\n\n위치: 조용하지만 출퇴근하기에는 불편합니다. GH 쇼핑몰 근처입니다.\n\n가격: 음식은 괜찮지만 조금 비싼 편입니다.\n\n맛: 파스타, 피자, 커피, 페이스트리를 테이크아웃으로 주문했습니다(마감 시간 할인). 음식은 맛...",
+          "author": "Pauie Pascua-Atuel",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "소문이 자자한 이 카페에 처음 가봤는데, 생각보다 페이스트리 크기가 커서 놀랐어요. 딸기 크림 크루아상과 말차 라떼를 주문했는데, 크림이 너무 달지 않아서 좋았지만 양이 좀 많았어요. 반 잔만 먹어도 배가 불렀네요. 주문한 음식은 금방 나왔어요. 카페가 한산할 때는 음...",
+          "author": "Ruth Esther Paz",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Corner House",
+      "cat": "레스토랑",
+      "lat": 14.5962267,
+      "lng": 121.03827799999999,
+      "buzz": 52,
+      "area": "San Juan City",
+      "price": "₱",
+      "rating": "4.3",
+      "reviews": "307",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 307건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=282477918000765788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "오픈한지 몇달이나 지났지만 아직 많은 장소가 입점 혹은 공사가 진행중이고 일시를 알 수 없다. 2층 푸드코트는 약 4개의 식당과 디저트샵이 있으며 테이블이 한정적이라 수용인원이 극히 적음. 비치된 쓰레기통에 쌓인 공사 먼지로 위생적이지 않은 장소라고 생각된다.\n처음에 ...",
+          "author": "Tree",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 건물 건축 디자인이 정말 마음에 들어요. 환기도 잘 되고 눈에도 쾌적해요. 클라로 M 렉토 거리 모퉁이에 바로 위치해 있어서 접근성도 좋아요.\n\n엘리베이터도 잘 관리되어 있고요. 하지만 예쁜 계단을 이용하는 것도 나름의 즐거움이 있죠.\n\n주변에 다양한 상점들이 입점...",
+          "author": "Francis Diaz",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 정말 리뷰할 가치가 있는 곳입니다. 훌륭한 커피, 맛있는 칵테일, 만족스러운 음식 등 외식에 필요한 거의 모든 것을 갖추고 있습니다. 친구들과 함께 편안하게 시간을 보내기에 더할 나위 없이 좋은 장소입니다.",
+          "author": "Dave Dource - The Storyteller",
+          "time": "1주 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "O BAR - Philippines",
+      "cat": "바",
+      "lat": 14.585984499999999,
+      "lng": 121.0668153,
+      "buzz": 50,
+      "area": "Pasig",
+      "price": "₱",
+      "priceRange": "₱1,500~₱2,000",
+      "rating": "4.1",
+      "reviews": "347",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 347건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/obarphilippines",
+      "googleMapsUri": "https://maps.google.com/?cid=11071464395802648283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 915 794 9976",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: 휴무일",
+        "목요일: PM 9:00 ~ AM 3:00",
+        "금요일: PM 10:00 ~ AM 5:00",
+        "토요일: PM 10:00 ~ AM 5:00",
+        "일요일: PM 10:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 엄밀히 말하면 게이 바지만, 최고급 엔터테인먼트 장소라는 느낌이 먼저 듭니다. 드래그 쇼는 세계적인 수준이고, 관객들의 에너지도 전염성이 강해요! 프로그램의 다양성도 정말 좋았습니다. 남성 댄서들의 공연은 섹시하면서도 품격 있었고 (절대 저속하지 않았어요), 여...",
+          "author": "Dindi Roman",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "O Bar는 정말 재밌는 쇼를 선보입니다. 에너지 넘치는 공연은 정말 즐겁습니다. 주말 입장료는 1,200페소이며, 칵테일 한 잔 또는 맥주 세 잔이 포함됩니다. 쇼 자체는 즐거웠지만, 전반적인 분위기는 10년 전 마지막으로 방문했을 때와 크게 다르지 않은 것 같습니다...",
+          "author": "Junix Arcega-Salinas",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "공연 자체는 정말 훌륭했고, 드래그 퀸들의 재능도 뛰어났으며, 분위기도 최고였습니다. 그나마 다행인 점은 바로 그 부분이었습니다. 하지만 전체적인 경험은 기만과 차별로 가득했습니다. 입장료는 500페소로 표기되어 있었지만 실제로는 1200페소를 받았습니다. 3000페소...",
+          "author": "马尼拉外围Outcall&Incall",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Uptown Bonifacio",
+      "cat": "아메리칸",
+      "lat": 14.560741900000002,
+      "lng": 121.05543290000001,
+      "buzz": 49,
+      "area": "Taguig",
+      "price": "₱",
+      "priceRange": "₱1~₱500",
+      "rating": "3.9",
+      "reviews": "386",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 386건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com.ph/store-locator?utm_source=google&utm_medium=organic&utm_campaign=GMB&utm_content=mcdph_805",
+      "googleMapsUri": "https://maps.google.com/?cid=956225148286016289&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8888 6236",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기는 여러 번 와봤지만 리뷰는 처음 남겨보네요. 정말 좋은 경험이었어요. 아침 식사를 하는 손님들이 많아서 다들 바빴는데도 서비스가 빠르고 음식이 나오는 데 3~5분밖에 안 걸렸어요. 감사합니다.",
+          "author": "Andrew déChavéz",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "밥을 추가로 시켰는데 소스가 부족해서 더 이상 못 먹겠냐고요? 다른 지점은 그렇지 않은데 말이죠. 조금만 샀는데도 추가 밥 때문에 소스가 부족하잖아요!",
+          "author": "CASTRO, MIKAELA R.",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "쿼터파운더 버거에 치즈 빼달라고 주문했는데, 계속 기다리고 또 기다렸지만 나오지 않았습니다.\n\n어떻게 된 건지 물어보니 아직 조리가 안 됐다고 하더군요. 결국 급하게 만들어서 받았지만, 정말 실망스러웠습니다.\n\n이런 일은 절대 일어나서는 안 됩니다.",
+          "author": "YZ ZY",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP"
+    },
+    {
+      "name": "The Bistro Rooftop by LeBlanc",
+      "cat": "레스토랑",
+      "lat": 14.5720183,
+      "lng": 121.060431,
+      "buzz": 47,
+      "area": "Pasig",
+      "price": "₱",
+      "priceRange": "₱500~₱1,000",
+      "rating": "3.9",
+      "reviews": "199",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 199건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9029291967441708121&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 917 167 2117",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 7:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tiramisu, Affogato~\n멋있고 맛있다.\n\n전망도 아주 좋다.\n비오고 구름낀 날씨라 좋았는데 360도 창이라서 해가 들면 더울 것 같다.",
+          "author": "Stella",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "커피 맛있었어요. 츄러스 맛없어요. 바나나빵 쏘쏘해요. 블루베리 소다 맛있어요!👍👍 위치가 7층이라서 뷰가 좋아요. 588페소 나왔어요.",
+          "author": "M A",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "저희는 2월 14일에 이곳을 방문했는데, 특별한 날이었던 것 같습니다. 매니저와 접수 담당자는 비교적 신입인 듯했고, 안타깝게도 직원들은 그날 많은 손님들을 감당할 준비가 되어 있지 않은 것처럼 보였습니다. 예약 손님을 우선시하는 것은 이해하지만, 전반적인 운영과 예약...",
+          "author": "Christine “Tine”",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "PHP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shell",
+      "cat": "레스토랑",
+      "lat": 14.554799999999998,
+      "lng": 121.04580000000001,
+      "buzz": 42,
+      "area": "Taguig",
+      "price": "₱",
+      "rating": "3.3",
+      "reviews": "85",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.3 · 리뷰 85건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://find.shell.com/ph/fuel/10021416-sh-32nd-st-eastbound/en_PH",
+      "googleMapsUri": "https://maps.google.com/?cid=2936143494748749609&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+63 2 8818 3528",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제가 제일 좋아하는 주유소예요! 직원들이 정말 친절하고 서비스도 좋고, 스쿠터 성능도 눈에 띄게 좋고, 특히 최고급 휘발유를 주유합니다. 휘발유는 좀 더 비싼 것 같지만, 제 생각에는 그만한 가치가 있어요. 정말 최고예요!",
+          "author": "erica may de Jesus",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "정말 형편없는 고객 서비스네요!!! 영수증을 요청했는데 회사 TIN 번호가 잘못 기재되어 있어서 새 영수증을 달라고 했더니 이미 입력되어 있다며 받지 않으려고 했습니다. 그건 그들의 실수였는데, 문제를 해결해 주기는커녕 저와 말다툼만 하더군요. 9번 창구 직원은 화를 ...",
+          "author": "eugene lopez",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "보니파시오 글로벌 시티(BGC)에는 주유소가 몇 군데밖에 없습니다. 칼라얀 애비뉴 모퉁이 근처 32번가에 있는 이 쉘 주유소가 그중 하나입니다. 이는 아마도 BGC의 임대료가 상당히 비싸서 많은 주유소들이 그 비용을 감당하기 어렵기 때문일 것입니다.",
+          "author": "Victorio Ong",
+          "time": "4년 전"
+        }
+      ],
+      "currency": "PHP",
+      "priceLevel": 2
+    }
+  ]
+}

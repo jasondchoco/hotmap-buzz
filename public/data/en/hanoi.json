@@ -1,0 +1,2189 @@
+{
+  "id": "hanoi",
+  "name": "Hanoi",
+  "nameKo": "하노이",
+  "lat": 21.0285,
+  "lng": 105.8542,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:13.495Z",
+  "brief": [
+    "<strong>MẸT Vietnamese restaurant & Vegetarian Food 1</strong> is the hottest in Hanoi with Buzz 93. <strong>Pizza 4P’s Bao Khanh</strong> (Buzz 92) and <strong>MẸT Vietnamese Restaurant & Vegetarian Met 2</strong> (Buzz 92) follow closely.",
+    "Hot zones in Hanoi: Hoàn Kiếm, Ba Đình, Cầu Giấy. <strong>9</strong> places with Buzz 80+.",
+    "Top category in Hanoi: <strong>Restaurant</strong> (12 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "MẸT Vietnamese restaurant & Vegetarian Food 1",
+      "cat": "Vietnamese",
+      "lat": 21.030751,
+      "lng": 105.8495942,
+      "buzz": 93,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.9",
+      "reviews": "27.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 27.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 27.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://metvietnameserestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17045009394356288569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 985 627 976",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had such a wonderful experience at this Vietnamese restaurant! The food was absolutely delicious.. everything was fresh, flavorful, and beautifully ...",
+          "author": "Puspa Lienx",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Superb restaurant to dive into local specialities, all for a bargain. The menu might be a bit confusing for those with no knowledge of the Vietnamese ...",
+          "author": "J B",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Met Vietnamese Restaurant offers a modern take on authentic Vietnamese cuisine.\nThe dishes are beautifully presented, full of flavor, and made with hi...",
+          "author": "Aida Lifestyle Traveler",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza 4P’s Bao Khanh",
+      "cat": "Japanese",
+      "lat": 21.031053999999997,
+      "lng": 105.85014869999999,
+      "buzz": 92,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "26.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 26.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 26.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10334264648177928629&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 1900 6043",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As a change from all the local food we've been eating over the last few weeks, we followed this recommendation and were not disappointed – delicious s...",
+          "author": "Marco Frediani",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The pizza tastes really good! The crust was perfectly baked, and the toppings were fresh and flavorful.\nThe only downside was that we had to wait quit...",
+          "author": "Puspa Lienx",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We absolutely loved our experience at Pizza 4P’s Bảo Khánh—definitely worth the visit! I highly recommend making a reservation because they typically ...",
+          "author": "Andrea Mansanao",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "MẸT Vietnamese Restaurant & Vegetarian Met 2",
+      "cat": "Vietnamese",
+      "lat": 21.032778399999998,
+      "lng": 105.85036099999999,
+      "buzz": 92,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.9",
+      "reviews": "24.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 24.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 24.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/metvietnameserestaurant2?mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=11585844780342556282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 392 257 292",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Great value for money — our bill came to around 1.1 million VND for 6 people (about 200+ THB per person), which is very reasonable.\n\nThe food was good...",
+          "author": "Nutthinee J.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Their bun Cha is very good. Also their duck with mushrooms.. the service is very good. They ask you if the food is okay and they explain the change an...",
+          "author": "Zzjeyn",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We just had a lovely meal here! A mix of 3 different spring rolls(fried with shrimp and pork, fresh with beef, fresh with pork) and they were all exce...",
+          "author": "Claudia Thomas",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza 4P’s Tràng Tiền",
+      "cat": "Japanese",
+      "lat": 21.0249846,
+      "lng": 105.85421269999999,
+      "buzz": 91,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "22.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 22.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5131812692215048660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 1900 6043",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I like this restaurant, the employees are extensively about their job. Service is awesome and always nice. Food is being brought out at a perfect timi...",
+          "author": "Hoang Tang",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lucky enough to visit 4Ps twice during my stay. While being fully booked today they could accomodate us with a wait.\n\nService is outstanding, as is th...",
+          "author": "Kelvin",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was surprisingly such a good place that I went two times during my trip. The first time I had half & half pizza. The staff were so kind and helpe...",
+          "author": "Yuuna Singh",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pizza 4P's Phan Ke Binh",
+      "cat": "Japanese",
+      "lat": 21.034171399999998,
+      "lng": 105.81250960000001,
+      "buzz": 89,
+      "area": "Ba Đình",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "15.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 15.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://pizza4ps.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5631509398389843292&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 1900 6043",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came here wanting to try the crusted beef but was told they didn’t have it that day..urgh.. so only selected outlets have the crusted beef. Gonna st...",
+          "author": "Ray Tan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Cannot fault the pizza. It was cooked to perfection. I recommend the Parma Ham and Burrata. We also ordered the truffle Camembert but was disappointed...",
+          "author": "Emily Smith",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "its really good- i would definitley revisit the place if i came to hanoi again!!\n\nrisotto is good, the pizza is great, the soup is great!\n\nthe beef is...",
+          "author": "factory choco",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haidilao Vincom Tran Duy Hung",
+      "cat": "Restaurant",
+      "lat": 21.006137799999998,
+      "lng": 105.79499849999999,
+      "buzz": 87,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "rating": "4.9",
+      "reviews": "11.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 11.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/HaidilaoVietnam",
+      "googleMapsUri": "https://maps.google.com/?cid=12319917771794200832&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3919 8822",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 3:00 AM",
+        "Tuesday: 10:00 AM – 3:00 AM",
+        "Wednesday: 10:00 AM – 3:00 AM",
+        "Thursday: 10:00 AM – 3:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The service is the real highlight—staff are attentive, friendly, and quick to help, with thoughtful extras that make the experience feel special.",
+          "author": "Tuyen Hoang Thanh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very interesting experience. Great perfomance by the staff. They have this sort of like mask changing show, sun wukong, doraemon show? With a performe...",
+          "author": "Đào “Zwee” Anh",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Extraordinary staff & service. The hot pot was so delicious and the material was fresh. I asked the staff to help me with the dipping sauce and it was...",
+          "author": "Hoa Le",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Banh Mi 25",
+      "cat": "Restaurant",
+      "lat": 21.036113,
+      "lng": 105.84857699999999,
+      "buzz": 82,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.4",
+      "reviews": "16.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 16.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Extensive sandwich menu offered at a popular stall with a simple seating area ac",
+      "summary": "Extensive sandwich menu offered at a popular stall with a simple seating area across the road.",
+      "websiteUri": "https://www.banhmi25.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=17004396853142544051&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 942 548 214",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 7:00 AM – 9:00 PM",
+        "Sunday: 7:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Banh Mi 25 is a must-try if you love the authentic, clean and fresh Vietnamese flavours. They are generous with the greens and pickles, which matched ...",
+          "author": "Lizzie Do",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "An easy 10/10. Everything was great. Considering how busy the place is, the team working there is well coordinated in delivering great service and qua...",
+          "author": "Aditya Jain (Adi)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went here twice on the same day. First in the morning and then the evening. Quality of product and service didn’t change. Quick service, and if ever t...",
+          "author": "Ron",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "Cơm Tấm Sà Bì Chưởng",
+      "cat": "Korean",
+      "lat": 21.0092876,
+      "lng": 105.82063459999999,
+      "buzz": 81,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.7",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10789997063155812975&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 349 721 731",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sa Bi Chuong serves delicious broken rice with tasty flavors and generous portions. The food overall is really good and satisfying. However, the pork ...",
+          "author": "Quyen Le",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "When we came, we actually wanted to order the pork cutlet, but it was sold out. A little disappointing at first. So we tried the pork ribs and it was ...",
+          "author": "CFood & Travel Inc",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a restaurant in Hanoi with the best Saigon flavor! The restaurant was very crowded, because it was so delicious. The rib cutlet was amazing wi...",
+          "author": "Vu Nguyen",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Giảng",
+      "cat": "Cafe",
+      "lat": 21.0334664,
+      "lng": 105.854518,
+      "buzz": 81,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.4",
+      "reviews": "15.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 15.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://cafegiang.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=18204465083517399907&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 989 892 298",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Popular among the local hanoian as a must-try tradition for every tourist. The coffee is actually tasty at the first half of the cup, when there’s sti...",
+          "author": "Dylan Tran",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Cafe Giang several times to try the famous Vietnamese egg coffee, and it absolutely lives up to its reputation.\n\nThe egg coffee here is excell...",
+          "author": "Alexander Ch",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definitely worth the visit! It kinda funny when arriving at the \"entrance\" we thought it closed😅until 2 guys at store front said it the narrow entran...",
+          "author": "Scott Tsai",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "Nollowa Chicken Restaurant",
+      "cat": "Korean",
+      "lat": 21.0168246,
+      "lng": 105.7999586,
+      "buzz": 78,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.7",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, rustic-chic restaurant whipping up chicken specialties, plus stews & d",
+      "summary": "Spacious, rustic-chic restaurant whipping up chicken specialties, plus stews & desserts.",
+      "websiteUri": "https://www.facebook.com/NollowaChickenTrungHoa",
+      "googleMapsUri": "https://maps.google.com/?cid=12919670404804978615&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3783 2729",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The original chicken is crispy on the outside and surprisingly tender and juicy inside. The sweet seasoned chicken is a classic, easy to eat and very ...",
+          "author": "NomzOnRepeat",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Another must-try Korean Fried Chicken restaurant in Hanoi. The seasoned spicy chicken is one of the best dishes here. Both of its taste and flavour ar...",
+          "author": "Ngoc Tung Nguyen",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "we had fried chicken in onion cream sauce all the time, rose tteokbokki is  surprisingly good. staff is quick and friendly.",
+          "author": "huyen manh",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xofa Cafe",
+      "cat": "Cafe",
+      "lat": 21.0293721,
+      "lng": 105.8435468,
+      "buzz": 77,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.5",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/xofacafe",
+      "googleMapsUri": "https://maps.google.com/?cid=7564375323875583922&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3717 1555",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Work-friendly coffee shop ✅ (Wifi not fast though)\nThe cafe has a very cozy vibe. They offer a variety of food and drinks choices. The location is als...",
+          "author": "Haslu",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Xofa Café is an absolute gem. Beautiful cozy atmosphere with vintage charm, lots of greenery, and comfortable seating perfect for relaxing or working....",
+          "author": "Anatoliy Zaika",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very attentive and friendly staff and they’re cute too. I’ve been here twice to chill, relax, and read books. I tried both the coconut and cocoa coffe...",
+          "author": "Niko “Nhyx Ko” Batir",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bún chả Hương Liên",
+      "cat": "Vietnamese",
+      "lat": 21.0181373,
+      "lng": 105.8538926,
+      "buzz": 73,
+      "area": "Hai Bà Trưng",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.1",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 11.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Acclaimed eatery serving traditional noodles & grilled meat plates in a calm, no",
+      "summary": "Acclaimed eatery serving traditional noodles & grilled meat plates in a calm, no-frills space.",
+      "websiteUri": "http://facebook.com/bunchahuonglienobama",
+      "googleMapsUri": "https://maps.google.com/?cid=9108413969528951015&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3943 4106",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Taste: 3.8/5.0\nPrice: 3.9/5.0\nService: 2.9/5.0\nRecommendation: Yes\nWould I visit again? Yes\n\nThis is a place that serves common Vietnamese dishes. The...",
+          "author": "Harry J",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came here for lunch and don't regret it. It seems like nothing special and it is bigger than I thought. There are totally four floors for sitting. Eve...",
+          "author": "Margareta Tornblom",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Is this the best bún chả in Hanoi?\nNot the best, but definitely in the top ten.\n\nIs there always a long line?\nNot really. Early morning or early eveni...",
+          "author": "Eat the world",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Note Coffee",
+      "cat": "Cafe",
+      "lat": 21.031592699999997,
+      "lng": 105.8508961,
+      "buzz": 72,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Coffee & pastries served in a warm cafe known for colorful, customer-written not",
+      "summary": "Coffee & pastries served in a warm cafe known for colorful, customer-written notes lining the walls.",
+      "googleMapsUri": "https://maps.google.com/?cid=15361783895762842799&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 975 194 466",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:30 PM",
+        "Tuesday: 8:00 AM – 10:30 PM",
+        "Wednesday: 8:00 AM – 10:30 PM",
+        "Thursday: 8:00 AM – 10:30 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went here with my friend two weeks ago. We ordered mango smoothie and salted coffee for the drink, while tiramisu and opera cake for the dessert. All ...",
+          "author": "Zaira Cobsilen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Today I visited The Note Coffee, a small and unique café located near the lake. The place wasn’t too crowded when I went, which made the atmosphere fe...",
+          "author": "Sachin Kundra",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Note Coffee in Hanoi is a truly unique and heartwarming café experience. The moment you step in, you’re surrounded by colorful handwritten notes f...",
+          "author": "srikar ovd",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pho 10 Ly Quoc Su",
+      "cat": "Restaurant",
+      "lat": 21.030496199999998,
+      "lng": 105.8487892,
+      "buzz": 72,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.1",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 11.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.pho10lyquocsu.com.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=17916388403015504363&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3825 7338",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:00 PM",
+        "Tuesday: 6:00 AM – 10:00 PM",
+        "Wednesday: 6:00 AM – 10:00 PM",
+        "Thursday: 6:00 AM – 10:00 PM",
+        "Friday: 6:00 AM – 10:00 PM",
+        "Saturday: 6:00 AM – 10:00 PM",
+        "Sunday: 6:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited Phở 10 Lý Quốc Sư three different times to get a fair impression.\n\nDuring rush hours (especially lunch and dinner), expect a 10–15 minute queu...",
+          "author": "Alexander Ch",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pho 10 Lý Quốc Sư is a must-visit spot for anyone wanting to try authentic Hanoi-style beef pho. Located right in Hoan Kiem District, this famous rest...",
+          "author": "Mark Vincent",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Phở 10 Lý Quốc Sư is one of the best places in Hanoi to experience authentic Vietnamese phở.\nRecognized by the Michelin Guide, this legendary spot is ...",
+          "author": "Aida Lifestyle Traveler",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "VND"
+    },
+    {
+      "name": "Nhà Hàng Chợ Tình Sa Pa",
+      "cat": "Restaurant",
+      "lat": 21.00826,
+      "lng": 105.81349999999999,
+      "buzz": 69,
+      "area": "Thanh Xuân",
+      "price": "₫",
+      "priceRange": "₫200,000~₫300,000",
+      "rating": "4.5",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Northwest cuisine spotlighted in a colorful, tropics-inspired enviro",
+      "summary": "Traditional Northwest cuisine spotlighted in a colorful, tropics-inspired environment.",
+      "websiteUri": "https://nhahangchotinhsapa.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=15412515147379686464&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 965 536 886",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This Vietnamese restaurant boasts delicious flavors from the Sa Pa region. Dishes featuring sticky rice, greens, peanuts, or various meats all have th...",
+          "author": "Air Tree Water",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Impressive architecture with colorful settings at every corner. Spacious and crowded. Food was well prepared and seasoned. Delicious!",
+          "author": "Le Hoang Lam",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I couldn’t stop eating the buffalo stir fried with betel leaves. Once we stepped into the restaurant,  It felt like stepping into a mystical world wit...",
+          "author": "Mai Do",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jollibee Vincom Phạm Ngọc Thạch",
+      "cat": "Restaurant",
+      "lat": 21.0061187,
+      "lng": 105.8319198,
+      "buzz": 69,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "http://jollibee.com.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=11954847162571881296&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 2346 6333",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Affordable fast food (slightly cheaper than its competitors) and suits my taste.\n\nFood: 4.5/5 – It’s still fast food, so it’s hard for me to give it a...",
+          "author": "Kaiser Rikudo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried tasting Jollibee outside the Philippines and this branch in Vietnam did not disappoint! The crew were friendly and as soon as they noticed that ...",
+          "author": "Menard Cuenca",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Sad experience. Especially for any EU customers a big dissapointed - underseasoned chicken, chemically prepared spaghetti. Only good one was the shrim...",
+          "author": "Thanh Nguyen Van",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "UNIQLO Hoan Kiem",
+      "cat": "Cafe",
+      "lat": 21.025620399999998,
+      "lng": 105.8518623,
+      "buzz": 68,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "rating": "4.6",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Clothing retailer producing a collection of casualwear & accessories for men & w",
+      "summary": "Clothing retailer producing a collection of casualwear & accessories for men & women.",
+      "websiteUri": "https://www.uniqlo.com/vn/vi/",
+      "googleMapsUri": "https://maps.google.com/?cid=6606680846521960155&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 7102 4613",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Good for shopping but is not cheap as some influencers say it. It is more or less the same price like in India. But the building is at a great locatio...",
+          "author": "Mihir Shah",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Having visited this Uniqlo branch on several occasions, I once again found myself stepping inside yesterday while strolling around the lake, almost on...",
+          "author": "Gopi Dev",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The building is aesthetic, and this place is truly a shopping paradise with affordable prices.\n\nThe Uniqlo here is also a great spot for buying Vietna...",
+          "author": "Abigail Kristianti",
+          "time": "4 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel du Parc HaNoi",
+      "cat": "Restaurant",
+      "lat": 21.0177163,
+      "lng": 105.84189359999999,
+      "buzz": 67,
+      "area": "Hai Bà Trưng",
+      "price": "₫",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined hotel offering 2 restaurants & a stylish bar, as well as a day spa & an ",
+      "summary": "Refined hotel offering 2 restaurants & a stylish bar, as well as a day spa & an outdoor pool.",
+      "websiteUri": "https://hotelduparchanoi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15911128143656951985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3822 3535",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Hotel du Parc Hanoi provided an excellent experience. Its prime location away from the city center ensured undisturbed nighttime sleep, while its cent...",
+          "author": "Catherine796",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I want to come back to this hotel just for the amazing food. I stayed here over three nights and I have never been let down by the restaurant downstai...",
+          "author": "Mary L",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed for 8 nights on 9th floor of Hotel Du parc. Online booking and advance payments were done prior to our stay but during checkin 7 million VND...",
+          "author": "Shubh Anshuman",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hanoi Grand Plaza Hotel",
+      "cat": "Restaurant",
+      "lat": 21.007430199999998,
+      "lng": 105.7968181,
+      "buzz": 67,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "rating": "4.2",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant quarters in a modern high-rise hotel\nwith dining, a spa & a department s",
+      "summary": "Elegant quarters in a modern high-rise hotel\nwith dining, a spa & a department store.",
+      "websiteUri": "http://www.grandplazahanoi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7981877884780442448&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3555 1000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I have been working in hotel management for many years and have handled countless situations, but today was a truly memorable experience for me. I was...",
+          "author": "Tam Ha",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great stay at this hotel! The location is super convenient — right in the center, so it was really easy to get to all the fun spots and local at...",
+          "author": "Tue Anh",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Rooms are clean.  Good location.   Great breakfast with variety.   There is a K Market attached to get ready made food at very low price.   Also a Sta...",
+          "author": "Merri bond",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bun Cha Dac Kim",
+      "cat": "Vietnamese",
+      "lat": 21.0322493,
+      "lng": 105.8482095,
+      "buzz": 67,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "3.9",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 7.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://bunchahangmanh.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=11142479607157027044&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3828 7060",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Legit Vietnamese Bun Cha resto in Old Quarters Hanoi!\n\n- They are included in Michelin last 2023\n- They only Served 4 Options for food but is seems th...",
+          "author": "Adrian Tadeo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The service felt very rushed. The staff member who attended me essentially told me what to order. It was presented as a suggestion, but it strongly gu...",
+          "author": "J. Ángel",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Michelin selected spot. I am sometimes quite doubtful towards such credentials (because I have had questionable experiences) but this one kind of do...",
+          "author": "everlydaydream",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jollibee Vĩnh Hồ",
+      "cat": "Restaurant",
+      "lat": 21.008117900000002,
+      "lng": 105.8201167,
+      "buzz": 66,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "https://jollibee.com.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=3382741598224724044&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 7301 1966",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:30 PM",
+        "Tuesday: 9:00 AM – 9:30 PM",
+        "Wednesday: 9:00 AM – 9:30 PM",
+        "Thursday: 9:00 AM – 9:30 PM",
+        "Friday: 9:00 AM – 9:30 PM",
+        "Saturday: 9:00 AM – 9:30 PM",
+        "Sunday: 9:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Staff was so friendly and patient in taking our orders despite the language barrier. We’re from the PH so we we’re so excited to try a new menu. Chick...",
+          "author": "Trisha Besana",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a long queue even though it's not the peak hour. Good food, the pasta is fantastic, a must-try dish!",
+          "author": "Phạm Ngọc Minh Châu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "As someone from the Philippines, I'm so impressed that they also serve my food very fast. This is my first time in Vietnam to eat in the resto and tak...",
+          "author": "Kelvin Verde",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Quan An Ngon",
+      "cat": "Vietnamese",
+      "lat": 21.026301699999998,
+      "lng": 105.84337629999999,
+      "buzz": 66,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫700,000",
+      "rating": "4.2",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5162517836559873849&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 903 246 963",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 10:00 PM",
+        "Tuesday: 6:30 AM – 10:00 PM",
+        "Wednesday: 6:30 AM – 10:00 PM",
+        "Thursday: 6:30 AM – 10:00 PM",
+        "Friday: 6:30 AM – 10:00 PM",
+        "Saturday: 6:30 AM – 10:00 PM",
+        "Sunday: 6:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dining at this Michelin-starred restaurant was an exceptional experience that truly lived up to its reputation. Every dish we tried was exquisite, sho...",
+          "author": "AB",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "A ‘food court-like’ dining spot in Hanoi’s French Quarter within a colonial villa. Very charming, very instagrammable. It’s exciting to see a bustling...",
+          "author": "everlydaydream",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Every time I’m in Hanoi, my family and I make it a point to come to Quán Ăn Ngon. It’s become a tradition for us.\n\nThis visit I only ordered the bánh ...",
+          "author": "Jerrie",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Hồ Gươm",
+      "cat": "Restaurant",
+      "lat": 21.025365,
+      "lng": 105.8530418,
+      "buzz": 63,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫100,000~₫200,000",
+      "rating": "4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=16996886040966904602&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3933 8080",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Staff are polite, with slightly elevated speech. The place is cozy, near a mall and lake park. I found a McDonald's right by a beautiful lake today, w...",
+          "author": "Mavi Bamba",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "My family wasn’t feeling too adventurous during our trip to Vietnam, so to play it safe, we decided to try when we’re at Hanoi the McDonald’s near the...",
+          "author": "Ruel Tria",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Multi level McDonald's that is opened 24 hours. I tried to explain to my mom that McDonald's actually has FRIED CHICKEN and it is good!! They don't ha...",
+          "author": "vu nguyen",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chè Nhà Suvy",
+      "cat": "Restaurant",
+      "lat": 21.021180299999997,
+      "lng": 105.84852339999999,
+      "buzz": 62,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.5",
+      "reviews": "908",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 908 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.foody.vn/ha-noi/che-nha-suvy",
+      "googleMapsUri": "https://maps.google.com/?cid=8022278165360765087&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 837 225 665",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very local and I’d say a good standard dessert.\nPrice is affordable\nLocation has a seating area and the ordering area 4 shops away.\nUnique flavours wh...",
+          "author": "Me T",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best che I’ve ever had. The tofu is so nutty and delicious. The almond is a nice touch. A fantastic dessert—not too sweet and fun to eat. Very local a...",
+          "author": "Josef K",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow! My favourite classic dessert in Hanoi. This was recommended by our Airbnb host, so this spot wasn’t too far from where we were staying. Would hig...",
+          "author": "Melissa Pham",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND"
+    },
+    {
+      "name": "Jollibee Trung Hòa",
+      "cat": "Restaurant",
+      "lat": 21.015201599999997,
+      "lng": 105.80141139999999,
+      "buzz": 62,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular Philippines-based chain globally known for its famed fried chicken, spag",
+      "summary": "Popular Philippines-based chain globally known for its famed fried chicken, spaghetti & burgers.",
+      "websiteUri": "https://jollibee.com.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=6154195235380691534&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 7302 8246",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 9:00 PM",
+        "Tuesday: 9:30 AM – 9:00 PM",
+        "Wednesday: 9:30 AM – 9:00 PM",
+        "Thursday: 9:30 AM – 9:00 PM",
+        "Friday: 9:30 AM – 9:00 PM",
+        "Saturday: 9:30 AM – 9:00 PM",
+        "Sunday: 9:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We visited this Jollibee in Vietnam because Jollibee is a famous Filipino restaurant and a brand every Filipino grows up loving. This is where we enjo...",
+          "author": "Caryl Bahuguna",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "It's near our apartment and so we went for dinner. I ordered a large spaghetti and 2 large Pepsi. They gave me small spaghetti and small Pepsi. Had I ...",
+          "author": "Joey Roo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The staff were very friendly and helpful.\nThe service was fast and the environment was clean.\nI had a positive experience and would recommend this pla...",
+          "author": "Hoàn Triệu",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tầm vị",
+      "cat": "Vietnamese",
+      "lat": 21.0290273,
+      "lng": 105.83945560000001,
+      "buzz": 61,
+      "area": "Ba Đình",
+      "price": "₫",
+      "rating": "4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/nhahangtamvi/",
+      "googleMapsUri": "https://maps.google.com/?cid=4305134930746919990&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 966 323 131",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Tuesday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Wednesday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Thursday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Friday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "As a northern Vietnamese child, I genuinely expected more from Tầm Vị. Maybe that’s the Michelin effect. But my expectations were set high.\n\nThe overa...",
+          "author": "Dylan Tran",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "For a restaurant with a Michelin star, the food was surprisingly underwhelming. While the flavors would be perfectly acceptable for a nice, upscale Vi...",
+          "author": "Johnny Co",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "As a young Canadian chef, this review reflects my personal opinion and professional point of view.\n\nFirst of all, the restaurant itself is undeniably ...",
+          "author": "David Giroux",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Phê La - Ngọc Hà",
+      "cat": "Cafe",
+      "lat": 21.035432,
+      "lng": 105.8315758,
+      "buzz": 59,
+      "area": "Ba Đình",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://phela.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=17699721988562745830&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 911 802 252",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:45 PM",
+        "Tuesday: 7:00 AM – 10:45 PM",
+        "Wednesday: 7:00 AM – 10:45 PM",
+        "Thursday: 7:00 AM – 10:45 PM",
+        "Friday: 7:00 AM – 10:45 PM",
+        "Saturday: 7:00 AM – 10:45 PM",
+        "Sunday: 7:00 AM – 10:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Wait for the drink for more than 1 hour till peoples who cam after me go back have not call me until i ask them and asked me to wait for another drink...",
+          "author": "Pong_TS",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A cosy cafe for resting and chitchatting. The jasmine oolong tea is really good.",
+          "author": "Chester W",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Waited over 30 minutes for 2 coffees. Absolutely ridiculous long wait for drinks.\n\nStaff don’t care and laugh at you when you complain about waiting 3...",
+          "author": "Connor Giles",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Phở Khôi Hói",
+      "cat": "Restaurant",
+      "lat": 21.0357335,
+      "lng": 105.84618309999999,
+      "buzz": 58,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.3",
+      "reviews": "937",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 937 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6032385912400342479&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 24 3923 1561",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:00 PM",
+        "Tuesday: 6:00 AM – 9:00 PM",
+        "Wednesday: 6:00 AM – 9:00 PM",
+        "Thursday: 6:00 AM – 9:00 PM",
+        "Friday: 6:00 AM – 9:00 PM",
+        "Saturday: 6:00 AM – 9:00 PM",
+        "Sunday: 6:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Found this Pho Bo place near our hotel and it turned out to be Michelin-recommended. Very tasty soup, but we are used to the Parisian versions and fou...",
+          "author": "Serene Dubois-Lee",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We randomly found this spot on Google Maps and are so glad we did because it ended up being one of the best phở we had in Hanoi.\n\nThe street was buzzi...",
+          "author": "Yen Bui",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This pho spot is extremely popular with locals, and there’s usually a long line of people waiting to eat here. The place is quite crowded, but the fla...",
+          "author": "Faii K",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hầm Trú Ẩn Cafe",
+      "cat": "Cafe",
+      "lat": 21.0201797,
+      "lng": 105.83854369999999,
+      "buzz": 57,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18362838497076591983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 378 802 382",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited this spacious café in Hà Nội and instantly liked how it feels like a little hideaway from the city’s chaos. The vibe is relaxed and casual, ...",
+          "author": "khanh tran",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was a lovely little meal. Chips with the cheese were amazing, the eggs we've not for us. My salad was lovely, and my beef stir-fried 😋. My husba...",
+          "author": "Sue",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The cafe is truly spacious, offering both indoor and outdoor seating as well as a pool and parking area. The drinks are generally decent, and the past...",
+          "author": "Ryan",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Railway coffee street",
+      "cat": "Bar",
+      "lat": 21.031812499999997,
+      "lng": 105.79906249999999,
+      "buzz": 56,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.4",
+      "reviews": "504",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 504 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2729775474932914792&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 812 539 999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Simply crazy touristy! The scam is they won't let you up onto the street - unless guided by someone - you don't have to fall into the trap. Know which...",
+          "author": "Joseph Raczynski",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Unique Hanoi Experience\n\nDining at Railway Coffee Street was truly unforgettable. While the food prices are slightly higher than average, the experi...",
+          "author": "Rafael Manalo",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I didn’t have any intention to go there at the first place. To be honest I was scared of sitting or standing just 20cm from running train. But my frie...",
+          "author": "Rosie",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nậu Cafe & Cassette Workshop",
+      "cat": "Cafe",
+      "lat": 21.0177644,
+      "lng": 105.82728089999999,
+      "buzz": 56,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.4",
+      "reviews": "455",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 455 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61552796691927&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=7303815576523148047&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 782 959 699",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 2:00 AM",
+        "Tuesday: 8:00 AM – 2:00 AM",
+        "Wednesday: 8:00 AM – 2:00 AM",
+        "Thursday: 8:00 AM – 2:00 AM",
+        "Friday: 8:00 AM – 2:00 AM",
+        "Saturday: 8:00 AM – 2:00 AM",
+        "Sunday: 8:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "lots of people wanna talk picture on the first floor so its a bit annoying bc of the flashing. the staffs didnt do much abt it even though there were ...",
+          "author": "chloe trinh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The atmosphere in cafe is amazing. They serve delicious drinks, you can sit both outside and inside cafe. Inside the whole place reflects a deep love ...",
+          "author": "Valeriia Shu",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nậu Cassette & Coffee’s new branch keeps the same nostalgic soul of the brand while adding a fresher, more polished touch. The concept is clear the mo...",
+          "author": "Michael",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Indoor Coffee & Bistro",
+      "cat": "Cafe",
+      "lat": 21.0080781,
+      "lng": 105.82242579999999,
+      "buzz": 54,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4.2",
+      "reviews": "676",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 676 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/indoorcafebistro",
+      "googleMapsUri": "https://maps.google.com/?cid=18337959528325606576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 333 563 847",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A hidden gem not just for coffee lovers, but for anyone who appreciates thoughtful, inclusive spaces. The drinks here are genuinely great—crafted with...",
+          "author": "Hansi Paranikaporn",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The best thing about this place is the spacious space with 2 floors and different styles. I like the Jungle Room for the real tree wall though it's a ...",
+          "author": "Ha Do",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing spacious cafe & bistro for everyone for a variety of needs and purposes. Working space, Dining Room, Outdoor Smoking place, Board Game Large T...",
+          "author": "Ngoc Tung Nguyen",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Beer Street Hanoi",
+      "cat": "Bar",
+      "lat": 21.0347705,
+      "lng": 105.8521023,
+      "buzz": 53,
+      "area": "Hoàn Kiếm",
+      "price": "₫",
+      "priceRange": "₫1~₫600,000",
+      "rating": "4.2",
+      "reviews": "561",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 561 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17373507095818938372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Beer Street (Tạ Hiện) in Hanoi is an absolute must for anyone who loves vibrant nightlife! 🍻 We spent a marvelous evening here and the energy was con...",
+          "author": "Altaf Qureshi",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I founded this place on google search , I got chocolate stout beer on tap for $80k, a small glass . I loved inside outside feeling of seating. And wat...",
+          "author": "Emma Lin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my first spot to go in Hanio. The vibe was amazing and it is probably one of the most high vibe place to go out at night time Hanio. I had fo...",
+          "author": "Bedri",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "A Choén - Bò nướng than hoa cơ sở 5 - Chùa Láng",
+      "cat": "BBQ",
+      "lat": 21.023960499999998,
+      "lng": 105.80376899999999,
+      "buzz": 53,
+      "area": "Đống Đa",
+      "price": "₫",
+      "priceRange": "₫200,000~₫300,000",
+      "rating": "4.2",
+      "reviews": "635",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 635 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/achoennuong86?mibextid=wwXIfr&mibextid=wwXIfr",
+      "googleMapsUri": "https://maps.google.com/?cid=2813447864980846468&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 979 213 332",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 5:00 – 11:00 PM",
+        "Saturday: 5:00 – 11:00 PM",
+        "Sunday: 5:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good atmosphere, they always have good line up. Lots of people waiting for the slots. However the food is not as good. Cheap price tho",
+          "author": "Jerry Pham",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good place to have a barbecue dinner :)",
+          "author": "German, Jr Belandres",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ok",
+          "author": "Hằng Đỗ",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "Contrast Coffee Trường Chinh - Kiên Trì Kỷ Luật",
+      "cat": "Cafe",
+      "lat": 20.9968193,
+      "lng": 105.8373457,
+      "buzz": 46,
+      "area": "Thanh Xuân",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "4",
+      "reviews": "249",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 249 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3873326543831030143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 355 441 306",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I highly recommend a coffee shop which is suitable for team work or deadline. You can sit there all day and choose the place that make you feel comfor...",
+          "author": "Trúc Tâm Phạm",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "The coffee was amezing and the asmosphere was quiet, very suiteble for student who was about to take final semester test. 10/10 experient, would recom...",
+          "author": "Luci KillJoy",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best place for my mood. LOVE CONTRAST!",
+          "author": "anh nguyễn",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    },
+    {
+      "name": "KATINAT Trung Hòa",
+      "cat": "Cafe",
+      "lat": 21.0143901,
+      "lng": 105.8020375,
+      "buzz": 42,
+      "area": "Cầu Giấy",
+      "price": "₫",
+      "priceRange": "₫1~₫100,000",
+      "rating": "3",
+      "reviews": "410",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3 · 410 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://katinat.vn/",
+      "googleMapsUri": "https://maps.google.com/?cid=6562378597500866667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+84 847 721 533",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:30 PM",
+        "Tuesday: 7:00 AM – 10:30 PM",
+        "Wednesday: 7:00 AM – 10:30 PM",
+        "Thursday: 7:00 AM – 10:30 PM",
+        "Friday: 7:00 AM – 10:30 PM",
+        "Saturday: 7:00 AM – 10:30 PM",
+        "Sunday: 7:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "The coffee is ok. Rooms are spacious and interior design not bad.\nBut all drinks come in plastic or paper cups. Even the spoon is a one way plastic. V...",
+          "author": "captain_error",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Love the ambiance. Not too busy on a Monday evening. Their choice of music was spot-on and not too loud.\n\nTheir food was questionnable. Their banana c...",
+          "author": "Joey Roo",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great coffe ,thanks",
+          "author": "Miloš Geralský",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "VND",
+      "priceLevel": 2
+    }
+  ]
+}

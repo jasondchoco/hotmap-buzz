@@ -1,0 +1,1372 @@
+{
+  "id": "madrid",
+  "name": "Madrid",
+  "nameKo": "마드리드",
+  "lat": 40.4168,
+  "lng": -3.7038,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:15.694Z",
+  "brief": [
+    "<strong>Restaurante Bel Mondo</strong>이(가) 마드리드에서 Buzz 91으로 가장 뜨겁습니다. <strong>Movistar Arena Madrid</strong> (Buzz 90)과 <strong>Rosi La Loca</strong> (Buzz 88)이 뒤를 잇고 있습니다.",
+    "마드리드의 핫존: Salamanca, Centro 일대. Buzz 80 이상 <strong>6곳</strong>.",
+    "마드리드 인기 카테고리: <strong>스페인</strong> (5곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Restaurante Bel Mondo",
+      "cat": "이탈리안",
+      "lat": 40.4260628,
+      "lng": -3.6843203999999994,
+      "buzz": 91,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.7",
+      "reviews": "48.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 48.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 48.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고전 이탈리아 요리, 다양한 와인, 테라스 좌석이 있는 밝고 독특한 분위기의 식당입니다.",
+      "summary": "고전 이탈리아 요리, 다양한 와인, 테라스 좌석이 있는 밝고 독특한 분위기의 식당입니다.",
+      "websiteUri": "https://www.bigmammagroup.com/es/restaurantes-italianos/bel-mondo?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=6049174831561927061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 919 01 03 69",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00~4:00, PM 7:30~11:00",
+        "화요일: PM 1:00~4:00, PM 7:30~11:00",
+        "수요일: PM 1:00~4:00, PM 7:30~11:00",
+        "목요일: PM 1:00~4:00, PM 7:30~11:00",
+        "금요일: PM 1:00~4:30, PM 7:30~11:30",
+        "토요일: PM 12:45~4:30, PM 7:30~11:30",
+        "일요일: PM 12:45~4:30, PM 7:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "구글로 예약 후 방문해보세요~! 분위기도 좋고 음식도 맛있고 직원분들도 친절하세요!!!추천식당입니다.",
+          "author": "우아름",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일이라 예약 없이 방문했어요. 아란치니는 개인적으로 마드리에서 제일 맛있는것 같아요. 그리고 피자가 스파게티보다 나은 느낌입니다. 재료를 아낌없이 넣었어요.",
+          "author": "이썸머",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이때까지 먹은 까르보나라중 가장 맛있었네요.(스페인와서 2개먹은게 전부에요)\n\n하지만 서비스면에서는 좋지않았어요.\n그들중에 한명이 저희에게 서빙햇지만\n저희는 무례함을 느꼈습니다.\n묘하게 무시당하는 느낌을 받았거든요.\n처음엔 제가 뭔가 이상한건가 생각햇지만 다른 직원들은...",
+          "author": "배가은",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Movistar Arena Madrid",
+      "cat": "레스토랑",
+      "lat": 40.423878599999995,
+      "lng": -3.6717511999999997,
+      "buzz": 90,
+      "area": "Salamanca",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "67.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 67.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 67.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.movistararena.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=9389978079153685987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 914 44 99 49",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 2:00, PM 3:00~6:00",
+        "화요일: AM 9:00 ~ PM 2:00, PM 3:00~6:00",
+        "수요일: AM 9:00 ~ PM 2:00, PM 3:00~6:00",
+        "목요일: AM 9:00 ~ PM 2:00, PM 3:00~6:00",
+        "금요일: AM 9:00 ~ PM 2:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "멋진  장소입니다",
+          "author": "SeungHoon Chang",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "저희는 이 공연장에서 열린 이잘(Izal) 콘서트에 갔었는데 정말 멋진 공연이었고 즐거운 시간을 보냈어요. 지하철역과 가깝고 다양한 바와 레스토랑이 있는 광장 바로 옆에 있어서 위치가 정말 좋아요. 다만 한 가지 단점은 객석으로 올라가는 계단이 너무 가파르다는 거예요....",
+          "author": "Cesar Hernández Arribas",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "위징크 센터에서 콘서트를 관람한 것은 잊을 수 없는 경험이었습니다. 공연장에 들어서는 순간부터 관객들의 에너지가 느껴졌고, 모든 것이 놀라울 정도로 잘 조직되어 있었습니다. 시야와 음향 모두 훌륭해서 모든 노래를 온전히 즐길 수 있었습니다. 또한, 직원들은 친절하고 효...",
+          "author": "Lis Mendoza (Lisburbuja)",
+          "time": "3주 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rosi La Loca",
+      "cat": "바",
+      "lat": 40.4158037,
+      "lng": -3.7029837000000003,
+      "buzz": 88,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€20~€60",
+      "rating": "4.7",
+      "reviews": "23.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 23.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 23.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "파에야와 같은 스페인 요리와 칵테일, 타파스를 선보이는 식당으로 다채로운 장식이 돋보입니다.",
+      "summary": "파에야와 같은 스페인 요리와 칵테일, 타파스를 선보이는 식당으로 다채로운 장식이 돋보입니다.",
+      "websiteUri": "http://www.rosilaloca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7112650868937611535&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 32 66 81",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:30 ~ AM 1:30",
+        "화요일: PM 12:30 ~ AM 1:30",
+        "수요일: PM 12:30 ~ AM 1:30",
+        "목요일: PM 12:30 ~ AM 1:30",
+        "금요일: PM 12:30 ~ AM 1:30",
+        "토요일: PM 12:00 ~ AM 1:30",
+        "일요일: PM 12:00 ~ AM 1:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식 진짜 맛있어요🤍 마드리드에서 먹은 음식중 제일 맛있었어요!\nedwing la reinaa 직원분 너무 친절하고 발랄하셔요 >_",
+          "author": "딴삐",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오픈런 했습니다.\n1230에 기웃거리니 1231분에 입장 가능\n\n예약했는지 물어봤고 아니라 하고 입장\n한시간 정도 만 식사 가능하다고 하였음\n\n1/15은 점심 식사 시작 시간이 1230이 아닌듯한 느낌\n한시가 넘어야 우리 말고 손님이 왔었음\n\n분위기 핑크핑크하고 힙한 ...",
+          "author": "Kim Mohamed",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전날 저녁 워크인으로 방문했다가 실패하고\n담날 오픈시간 맞춰 다시왔어요~\n3인이 음료 세잔, 가리비요리, 뽈보, 빠에야, 블랙트러플오믈렛 먹고 배뚠뚠 합니다.\n모든 음식이 다 맛있었고 빠에야는 한국의 철판해산물볶음밥이군요 ㅎㅎ\n살짝 짠데 그래도 맛있었어요!\n직원들도 친...",
+          "author": "Michelle Kim",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "La Taberna de Peñalver",
+      "cat": "한식",
+      "lat": 40.4337811,
+      "lng": -3.6747194999999997,
+      "buzz": 87,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.8",
+      "reviews": "17.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 17.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 17.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upbeat, easygoing tavern offering classic, Alicante-style paella & tapas, plus T",
+      "summary": "Upbeat, easygoing tavern offering classic, Alicante-style paella & tapas, plus TVs for sports.",
+      "websiteUri": "https://www.latabernadepenalver.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1319558044211032724&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 608 45 05 51",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스페인 전통음식을 먹고 싶어 여러 가게 검색 후 방문하였습니다.\n입장부터 직원들이 정말 친절히 맞이해주었고, 특히 전담 직원이였던 gabriel이 친절하게 응대해주어 기분 좋은 식사였습니다.\n와이프와 저는 여행 온 김에 여러 메뉴 먹어보려는 생각으로 빠에야, 감자문어,...",
+          "author": "닭갈비도둑",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고의 식사. 친절한 직원 Gabriel thank u. 영어도 잘하고 영어 메뉴도 있음.\n여기서 먹은 새우는 홀리 싵 그냥 최고다. 인생 통틀어서 가장 맛있는 새우였음. 맛이 폭발함. 신선하고 비린내 없고 부드러움. 올리브오일 덕분에 비는 맛이 없음. 아주 좋음.\n마...",
+          "author": "Hen Lee",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정도를 지킨 맛있는 음식, HAMID 의 친절함에 아주 기분 좋은 식사를 했습니다. 예약 가능한 단 한 자리가 있어서 운이 좋았습니다.",
+          "author": "JH 김",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bar La Campana",
+      "cat": "스페인",
+      "lat": 40.4149117,
+      "lng": -3.7068219,
+      "buzz": 82,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "19.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 19.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "오징어 튀김 샌드위치, 전통 타파스, 상그리아를 즐길 수 있는 깔끔한 선술집입니다.",
+      "summary": "오징어 튀김 샌드위치, 전통 타파스, 상그리아를 즐길 수 있는 깔끔한 선술집입니다.",
+      "websiteUri": "https://www.instagram.com/lacampana.oficial/?hl=es",
+      "googleMapsUri": "https://maps.google.com/?cid=14844424724010047350&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 911 03 49 32",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:30 ~ PM 11:00",
+        "수요일: AM 10:30 ~ PM 11:00",
+        "목요일: AM 10:30 ~ PM 11:00",
+        "금요일: AM 10:30 ~ PM 11:00",
+        "토요일: AM 10:30 ~ PM 11:00",
+        "일요일: AM 10:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "오징어 튀김 샌드위치 맛있어서 두번 방문함.\n블러드소세지도 맛있음.\n아침에 오픈할때 가면 앉기 수월하지만 조금만 시간 지나도 사람 엄청 많아짐.\n감자는 아침에는 있었는데 오후에는 품절.\n소스는 아이올리와 마요네즈가 있는데 첫 방문에서는 각각 0.2유로씩 받았는데 두번째...",
+          "author": "한강식",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오전11시 대기없이 입장, 신선한 오징어틔김에 소스없는 바게트빵이 왜 맛난거죠? 오징어가 너무 부드럽고 식감이 좋으며 바게트빵은 약간 누릉지같은 딱딱함이 있지만 치아가 깨질정도는 아닙니다. ㅋㅋ 커피1잔,콜라1캔,오징어빵 2개 총 13유로, 가격도 이만하면 좋죠, 화장...",
+          "author": "폼생중년부부",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "주말 웨이팅이 엄청나서 포장 주문하여 광장에서 먹었습니다.\n오징어튀김이 바삭하고 정말 맛있는데 먹다보면 좀 짭니다.\n같이 주는 소스랑 먹으니 더 맛있으니 추가로 꼭 받으세요!\n직원들 응대는 무척 친절하고 좋았습니다~\n마드리드 온 김에 한 번 먹어보는 정도로 추천",
+          "author": "이지은",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "산 히네스",
+      "cat": "카페",
+      "lat": 40.4169335,
+      "lng": -3.7069517,
+      "buzz": 81,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "69.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 69.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 69.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1894년 설립되어 24시간 문을 여는 카페로 추로스를 곁들인 초콜릿으로 유명합니다.",
+      "summary": "1894년 설립되어 24시간 문을 여는 카페로 추로스를 곁들인 초콜릿으로 유명합니다.",
+      "websiteUri": "https://chocolateriasangines.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7536165071040463829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 65 65 46",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "너무 유명한 츄러스집이지만, 생각보다 츄러스 자체의 맛은 그냥 그랬습니다. 특히 따듯하지않게 주는 츄러스에서 크게 매력을 느끼지 못했습니다. 같이 주는 초코라테는 묽은것에 비해서 아주 달고 따듯하고 맛있습니다. 츄러스 자체로는 매력을 못느끼지만, 초코라테와 함께 먹는다...",
+          "author": "덕필",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "사람들이 줄서서 먹는 츄러스 집으로 가게도 굉장히 컸어요. 초콜라테는 진한 초콜릿향과 달달한 맛이 맛있었고 츄러스도 바로 튀겨나와 따뜻하고 맛있었어요  저는 일반적인 churros 말고  꽈배기같이 두꺼운 porras를 먹었는데 쫄깃한 식감이 있다보니 전 개인적으로 p...",
+          "author": "여행하는 감자 [Patatita Viajera]",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "설탕 추로스가 아니라 담백한 추로스에 초콜릿찍어먹는게 인상적이였어요. 초콜릿도 많이 달지 않아서 좋았고요. 대기가 거의 항상 있는 곳인데 잘보고 줄서세요. 줄 맨 앞에 안내판 다 있으니깐 모르면 직원분들 많으니깐 꼭 물어보시고 시간낭비하지 마세요!!!",
+          "author": "S",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Takos Al Pastor",
+      "cat": "멕시칸",
+      "lat": 40.4192816,
+      "lng": -3.7034366,
+      "buzz": 78,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "14.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 14.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고기로 속을 채운 토르티야와 기타 멕시코 요리를 마가리타, 맥주와 함께 맛볼 수 있는 심야 명소입니다.",
+      "summary": "고기로 속을 채운 토르티야와 기타 멕시코 요리를 마가리타, 맥주와 함께 맛볼 수 있는 심야 명소입니다.",
+      "websiteUri": "https://takos-al-pastor.site/",
+      "googleMapsUri": "https://maps.google.com/?cid=5861125246067077258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 636 63 21 77",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 1:00 ~ AM 12:00",
+        "수요일: PM 1:00 ~ AM 12:00",
+        "목요일: PM 1:00 ~ AM 12:00",
+        "금요일: PM 1:00 ~ AM 12:00",
+        "토요일: PM 1:00 ~ AM 12:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "저희는 4명이서 가서 타코 종류를 모두 다 먹어봤습니다ㅋㅋㅋㅋ 타코 사이즈는 한 손 안에 다 들어오는 사이즈지만 한 4-5개 먹으면 배가 부릅니다! 저희는 되게 많이 시켰는데 1일당 하나씩 4-5개 정도 맛보는걸 추천합니다. 선인장 타코는 독특하지만 솔직하게 맛은 없어...",
+          "author": "Kaylee S",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가성비 맛집\n완전 만족스럽고 맛나게 잘 먹었어요\n한국인 입맛에도 잘 맞네요\n여자1인이 타코 4개정도 딱 맞아요\n첨에 3개 시켰다가 1개 더 추가했네요",
+          "author": "겨리 (neovague)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "대기 줄이 거의 항상 있는 듯함\n그러나 회전율이 높아서 15ㅡ20  여분지나면\n주문하고 5ㅡ10분 이내로  음식을 받을수 있음\n\n가성비 좋음 1ㅡ2유로 대의 타코가 있으며\n10  유로는 주문해야하는 단점이 있기는 함\n계산 하고 옆에서 음료 받아가서 영수증 들고\n빈 자리...",
+          "author": "피피피",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "El Tigre Sidra Bar",
+      "cat": "바",
+      "lat": 40.4203579,
+      "lng": -3.6978537,
+      "buzz": 76,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.2",
+      "reviews": "26.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 26.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "향수를 불러일으키는 캐주얼한 술집으로 가벼운 전통 요리와 칵테일을 선보입니다.",
+      "summary": "향수를 불러일으키는 캐주얼한 술집으로 가벼운 전통 요리와 칵테일을 선보입니다.",
+      "websiteUri": "https://www.facebook.com/Restaurante-Sidreria-El-Tigre-158330920891550/",
+      "googleMapsUri": "https://maps.google.com/?cid=16362172023008307186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 32 02 59",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:30",
+        "화요일: PM 12:00 ~ AM 12:30",
+        "수요일: PM 12:00 ~ AM 12:30",
+        "목요일: PM 12:00 ~ AM 12:30",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기 갈 때는 저녁 먹지 말고 가세요\n주전자만한 잔에 샹그리아 주고 타파스를 거의 뷔페 한 접시를 줍니다!",
+          "author": "서시록",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "음료를 마시면 타파스를 주는곳 하지만 형편없음\n서서먹는곳이고 기본적으로 영어가 안됨\n선결제 시스템\n결제할때 팁 요구하는데 현지인?서양인에겐 안받고 우리는 팁을 요구당함 안내면 결제 안해줌\n음식은 빨리 나왔으나 굳이 먹을 필요는 없어보임\n분위기는 매우 시끌시끌\n기분나빠서...",
+          "author": "이주현",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "술 한 잔당 접시 하나 이렇게 기본 안주 주는 거 같아요. 안주가 엄청 맛있는 건 아닌데 먹을 만하고 분위기가 좋더라구요. 시장 순대국집 같은 느낌 ㅋㅋ\n재밌었어요.",
+          "author": "comonworld",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Casa Dani",
+      "cat": "스페인",
+      "lat": 40.4270238,
+      "lng": -3.6856625999999997,
+      "buzz": 73,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "11.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 11.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular, long-running counter in a covered market serving tortillas de patatas &",
+      "summary": "Popular, long-running counter in a covered market serving tortillas de patatas & other tapas.",
+      "websiteUri": "https://www.casadani.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=15220245183242151038&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 75 59 25",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "인종차별을 느끼고 싶다면 방문을 추천합니다.\n스페인에서  내내 즐겁게 다녔는데 마지막 이식당에서 인종차별이 뭔지 제대로 겪었습니다.\n남자 직원분들은 친절하십니다. 여직원 두분 보고도 못본척 계산서 요청한 이후 알겠다고 하고 가놓고 다른 테이블은 다 계산서 주시면서 저희...",
+          "author": "zero zero",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "스페니쉬 오믈렛으로 많이 알려진 또따야데파타타스로 2019년 경연대회에서 1등한 집이라고 해서 다녀왔는데 솔직히 그렇게 특별한 맛은 아니에요. 계란, 감자가 들어갔으니 맛이 없다고 할 수도 없어요. 유명한 맛집에서 한 번 먹어보고 싶다고 하는 분들이나 이 근처에서 쇼핑...",
+          "author": "Kelly Mad",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "토르띠야(Tortilla)로 유명해요. 토르띠야 안에는 감자랑 카라멜라이징한 양파가 들어있어요. 엄청 부드럽고 맛있어요. 사진찍는거 잊었는데 맥주시키면 aperitivo도 줘요. 아마 그날그날 다르지 않을까 싶은데 전 닭봉구이 줬어요. 맥주랑 토르띠야해서 5.5유로였어...",
+          "author": "Olivia Jaehyun Jeong",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Mercado de San Fernando",
+      "cat": "중식",
+      "lat": 40.407523499999996,
+      "lng": -3.7039824,
+      "buzz": 73,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "13.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 13.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "농산물, 고기, 의류, 책 등 다양한 물건을 판매하는 가판대가 있는 번화한 시장입니다.",
+      "summary": "농산물, 고기, 의류, 책 등 다양한 물건을 판매하는 가판대가 있는 번화한 시장입니다.",
+      "websiteUri": "https://mercadodesanfernando.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=8500813972094019400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 27 25 12",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 2:30, PM 5:30~10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "구글 지도에는 9시부터 연다고 되어있지만 12시부터 엽니다... 저처럼 헛걸음 하지 마시구 여유있게 오세요ㅠㅠ! 12시에 딱 맞게 왔는데도 가게 대부분이 문을 안 열어서 2시 즈음에 오는게 베스트일 듯 합니다ㅜㅜ",
+          "author": "이서일",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "산미겔보다 훨씬 좋았어요 현지인들 많고 중고책 파는 곳도 있고~ 특히 중고책 파는 곳 엄청 저렴해요 2유로? 1유로? 엄청 저렴하니 관심있으면 둘러보면 좋을 것 같아요 그리고 내부에서 콜라같은 음료는 마트보다 비싸니 이 시장 근처 까르푸 익스프레스에서 음료사서 가는 것...",
+          "author": "Gina Yang",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국분들 타파스 고민하지 말고 여기 41번 la chiguita 가세요! 진짜 다 맛있고 특히 양파위에 치즈위에 버섯올라간거 하....",
+          "author": "yoojin kim",
+          "time": "8년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "보틴 식당",
+      "cat": "스페인",
+      "lat": 40.4141933,
+      "lng": -3.7079761,
+      "buzz": 73,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 15.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1725년 문을 연 스페인 레스토랑으로 헤밍웨이 소설에 등장한 구운 새끼 돼지 요리로 유명합니다.",
+      "summary": "1725년 문을 연 스페인 레스토랑으로 헤밍웨이 소설에 등장한 구운 새끼 돼지 요리로 유명합니다.",
+      "websiteUri": "http://www.botin.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=9051087664710865358&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 66 42 17",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00~4:00, PM 8:00~11:30",
+        "화요일: PM 1:00~4:00, PM 8:00~11:30",
+        "수요일: PM 1:00~4:00, PM 8:00~11:30",
+        "목요일: PM 1:00~4:00, PM 8:00~11:30",
+        "금요일: PM 1:00~4:00, PM 8:00~11:30",
+        "토요일: PM 1:00~4:00, PM 8:00~11:30",
+        "일요일: PM 1:00~4:00, PM 8:00~11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "한 번 정도 경험하기 나쁘지 않다👍\n예약은 필수! 팁 10~20% 필수!\n\n예약하고 방문했습니다! 어플 예약 마감되었으나, 메일로 문의했더니 받아주셨어요. 예약시간 맞춰서 갔는데 대기하는 사람도 많았습니다.\n\n메뉴는 Roast Pig, Clams botin, brea...",
+          "author": "햄찌",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "유명하다고해서 일부러 찾아가봤어요.\n예약을 안하고 갔는데 다행히 자리를 잡고 점심을 먹을 수 있었어요. 건물 자체가 오래되서 그런가 자리도 좁았고, 입구자리여서 좀 불편하긴 했어요. 예약안하고 가서 먹을 수 있었으니 어쩔수 없지라는 생각에 앉았는데 음식 나를때마다 불편...",
+          "author": "PAOLA CHO",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약이 2달씩 밀려있는 식당인데 오픈런하면 주방 너머에 있는 자리로 안내해줍니다. 오픈 10분 전에만 도착해도 앉을 수 있습니다.\n\n헤밍웨이가 추천한 돼지고기 요리가 유명한데 양고기도 맛있습니다. 다만 양 냄새가 조금 나긴 합니다.\n\n맨날 타파스 빠에야 하몽만 먹다가 ...",
+          "author": "김태건",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Hotel Riu Plaza España",
+      "cat": "바",
+      "lat": 40.4240286,
+      "lng": -3.7111637,
+      "buzz": 71,
+      "area": "Centro",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 12.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 멋스러운 숙박 시설로 레스토랑, 루프톱 바, 일부 시즌에만 운영되는 야외 수영장을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 멋스러운 숙박 시설로 레스토랑, 루프톱 바, 일부 시즌에만 운영되는 야외 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.riu.com/en/hotel/spain/madrid/hotel-riu-plaza-espana?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=ZES",
+      "googleMapsUri": "https://maps.google.com/?cid=6892285573350841980&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 919 19 33 93",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좀 늦은 리뷰 남깁니다.\n뷰가 너무 이쁜 곳입니다.\n작은 발코니 있었고 룸은 깨끗했습니다.\n조식 포함이였는데 정말 최고의 조식이였습니다. 음식 종류도 많고 직원분들 친절하십니다.\n룸은 넓고 깨끗하지만 층수가 높아서인지 창문 열때 천장에서 판자 같은게 떨어졌는데 아무리 ...",
+          "author": "OK Y",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치 단연 최고입니다! 전망 진짜 짱입니다! 그리고 조식도 맛있습니다! 다만, 청소해주시는 분이 아침에 노크 없이 자꾸 들어오십니다 ㅎㅎ.. 그거 말고는 다 좋았어요",
+          "author": "Camilia",
+          "time": "5달 전"
+        },
+        {
+          "rating": 2,
+          "text": "벨보이들 아주 불친절함. 동양인 차별.\n우리는 신혼여행을 몇주간 하고 있어서 짐가방이 아주 많았음. 호텔앞에 택시를 내리고 우리는 체크인을 하려고 한다고 해도 짐을 옮겨주지 않길래 의아했음. 그렇게 우리가 객실까지 짐 다 옮기고 여행을 하려 밖으로 나가는길에 보니 다른...",
+          "author": "daeun jeong",
+          "time": "8달 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercado de la Paz",
+      "cat": "이탈리안",
+      "lat": 40.427372399999996,
+      "lng": -3.6857317,
+      "buzz": 71,
+      "area": "Salamanca",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 11.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "This popular indoor marketplace established in 1882 has stalls for produce, meat",
+      "summary": "This popular indoor marketplace established in 1882 has stalls for produce, meat & gourmet fare.",
+      "websiteUri": "https://www.mercadodelapaz.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13125232114724369265&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 914 35 07 43",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 2:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "물건들이 아주 신선해 보였어요. 규모가 아주 크지는 않지만 식당도 있어서 식사도 가능합니다.",
+          "author": "문대한 (BLUNA)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "간단히 한 끼 할 수 있는\n식당이 많습니다. 로컬 분위기 너무 좋습니다.",
+          "author": "areum an",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "조그만 시장인데 시장 초입에 와인바에서 간단히 뭐 사다가 와인한잔 먹기 좋아요",
+          "author": "Sangyong Kim",
+          "time": "1년 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pez Tortilla",
+      "cat": "스페인",
+      "lat": 40.4242754,
+      "lng": -3.7065235000000003,
+      "buzz": 70,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 10.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://peztortilla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4500053299138944749&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "토르티야는 정말 맛있어요 마드리드에서 먹어본 것 중 제일 맛있는 토르티야 입니다. 다만 사람이 매우 많아서 서서 먹어야 하고 크로켓은 한 쪽이 차가웠습니다",
+          "author": "허라윤",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "미어터지는 시간대에 방문했고, 십중팔구 서서먹어야했기 때문에 엄청난 경쟁을 뚫고 마침내 Bar 자리를 얻어낸 다음부터는 일사천리로 주문하고 식음료를 즐길 수 있었습니다. 역시 단어 몇개만 말해도 잘 알아듣고 서빙도 능숙하게 잘 해줍니다.\n녹진하고 느끼한 계란/치즈 또띠...",
+          "author": "De bee Au",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "사람 많을 때 갔는데 저희 테이블에는 심지어 의자도 없어서 서서 먹었어요. 그런데도 저는 5점을 주고 싶습니다. Brie, clásica (con cebolla) 시켜서 먹었는데 둘 다 너무 맛있었구요. 짜지도 않고 반숙으로 익힌 계란 맛이 정말 일품입니다. 브리는 치...",
+          "author": "peque J",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Teatros Luchana",
+      "cat": "바",
+      "lat": 40.431871799999996,
+      "lng": -3.6982594,
+      "buzz": 65,
+      "area": "Chamberí",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "A cafe marks the entrance to this 2-story performance space with plays & shows f",
+      "summary": "A cafe marks the entrance to this 2-story performance space with plays & shows for kids & adults.",
+      "websiteUri": "https://teatrosluchana.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=3104084988705923304&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 917 67 78 78",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: PM 7:30~11:00",
+        "목요일: PM 7:30~11:00",
+        "금요일: PM 7:30~11:00",
+        "토요일: AM 10:30 ~ PM 1:30, PM 4:30~11:00",
+        "일요일: AM 10:30 ~ PM 1:30, PM 4:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "루차나 극장에서 정말 멋진 경험을 했습니다. 토요일 오전에 '프린세스 2.0'을 보러 갔는데 정말 즐거운 시간을 보냈어요. 이 연극은 재미있고 역동적이며 아이들의 공감을 얻는 동시에 어른들도 즐길 수 있는 시의적절하고 긍정적인 메시지를 담고 있습니다. 아이들은 공연 내...",
+          "author": "maite frade",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 다양성을 옹호하고 다양한 프로그램을 제공하는 진정한 곳입니다. 개인적으로는 보그처럼 독특하고 매혹적인 세계가 존중받고, \"키키스\"나 \"볼룸\" 행사가 그곳에서 열리는 것을 보고 매우 기쁩니다. 아직은 다소 비밀스러운 방식으로, 우리는 사회적으로 중요한 무언가를 즐...",
+          "author": "Jorge Sanz",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "Teatro pequeño y acojedor. Varias salas para disfrutar. Sin embargo es la 3ra vez que voy y las obras no terminan de convencerme, no se si es la escas...",
+          "author": "Juan Bonade",
+          "time": "1주 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Honest Greens Gran Via 7",
+      "cat": "비건",
+      "lat": 40.4192969,
+      "lng": -3.6988632000000004,
+      "buzz": 63,
+      "area": "Centro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2049219807902205305&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 11:00",
+        "화요일: AM 8:30 ~ PM 11:00",
+        "수요일: AM 8:30 ~ PM 11:00",
+        "목요일: AM 8:30 ~ PM 11:00",
+        "금요일: AM 8:30 ~ AM 12:00",
+        "토요일: AM 9:30 ~ AM 12:00",
+        "일요일: AM 9:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "아침 식사, 브런치, 점심 식사, 심지어 저녁까지 해결할 수 있는 곳! 음식도 꽤 맛있고, 가격 또한 괜찮습니다.\n유일한 단점이라면 매우 붐빈다는 것 뿐인데요… 그래도 시간을 잘 맞춰 간다면 웨이팅 없이 들어갈 수 있습니다.\n무료 와이파이도 있어서 앉아서 공부하거나 일...",
+          "author": "Shante",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 좋고, 직원분들도 친절하시고 무엇보다 비싸지 않은 가격에 맛있는 음식과 음료를 먹었네요.",
+          "author": "JH KIM",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피와 브런치를 먹었습니다. 계산대에서 주문을 하면 음료는 진동벨로 받으러 가면 되고, 음식은 직접 가져다줍니다. 음식은 보기에도 예쁘고 맛도 있었습니다. 가격도 괜찮았어요. 커피는 라테의 경우 좀 묽은 느낌이었습니다.\n\n계산은 선불이고 (주문시 계산) 팁을 같이 계산...",
+          "author": "Youngok Song",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amazónico",
+      "cat": "일식",
+      "lat": 40.423715,
+      "lng": -3.6850997,
+      "buzz": 62,
+      "area": "Salamanca",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 11.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Asian, Mediterranean & Brazilian cuisines meet in an Amazon-themed space with li",
+      "summary": "Asian, Mediterranean & Brazilian cuisines meet in an Amazon-themed space with live jazz.",
+      "websiteUri": "http://www.amazonicorestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14855301337401889053&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 915 15 43 32",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 2:00",
+        "화요일: PM 1:00 ~ AM 2:00",
+        "수요일: PM 1:00 ~ AM 2:00",
+        "목요일: PM 1:00 ~ AM 2:00",
+        "금요일: PM 1:00 ~ AM 2:00",
+        "토요일: PM 1:00 ~ AM 2:00",
+        "일요일: PM 1:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "훌륭한 인테리어와 최고의 음식. 가격은 좀 높지만 그만한 가치가 있습니다. 서비스 역시 매우 훌륭하며 종업원 분들의 헌신적인 마인드도 감동적이었습니다. 꼭 한 번은 가볼 만한 식당으로 추천드려요",
+          "author": "이재용",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아마존 밀림 숲에 있는 듯한 인테리어가 굉장히 인상적입니다. 블로그 등을 참고하여 참치 타르타르와 피카냐 먹었고, 나쁘지 않았습니다. 종업원 서비스는 훌륭했어요.\n각각 2019년 9월 기준 26€와 28€였습니다.",
+          "author": "Kim EunHee",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가성비좋은 마드리드맛집..브라질식 고기요리가 아주맛있고 분위기활기참.",
+          "author": "Han woonghyun",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Florida Park Bar & Restaurant",
+      "cat": "카페",
+      "lat": 40.4182294,
+      "lng": -3.6802075,
+      "buzz": 62,
+      "area": "Retiro",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "3.9",
+      "reviews": "11.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 11.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Destination featuring a Mediterranean restaurant, a tapas bar, a terrace & a nig",
+      "summary": "Destination featuring a Mediterranean restaurant, a tapas bar, a terrace & a nightclub.",
+      "websiteUri": "http://www.floridapark.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=12919816064121558820&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 918 27 52 75",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:30",
+        "화요일: PM 12:00 ~ AM 2:00",
+        "수요일: PM 12:00 ~ AM 2:00",
+        "목요일: PM 12:00 ~ AM 3:00",
+        "금요일: PM 12:00 ~ AM 6:00",
+        "토요일: PM 12:00 ~ AM 6:00",
+        "일요일: PM 12:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평일 저녁에 예약 없이 갔는데 파빌리온 쪽에 빈자리가 있었어요. 주문한 음식 모두 맛있었고, 특히 고기를 어떻게 구워줄지 물어봐 주는 그릴 요리를 추천합니다. 등심 스테이크가 정말 맛있었어요. 서비스도 친절하고 전문적이었습니다.",
+          "author": "Ivknto",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "점심 식사를 하러 갔는데 정말 훌륭한 경험이었어요. 음식은 정말 최고였어요. 꼭 다시 방문할 거예요. 가격 대비 품질이 완벽해서 더욱 만족스러웠습니다. 사진만 봐도 알 수 있지만, 실제로 먹어보면 그 맛에 완전히 반하게 될 거예요. 꼭 다시 찾아뵙겠습니다!",
+          "author": "Teresa Barajas",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "앉아서 음료나 점심을 먹기에 좋은 곳이에요. 저희는 갤러리 구역에 있었어요. 타파스 가격은 보통 좀 비싼 편이지만, 양은 푸짐해요.",
+          "author": "Laurent Sverzut",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Azotea Cibeles",
+      "cat": "스페인",
+      "lat": 40.4189339,
+      "lng": -3.6921521,
+      "buzz": 59,
+      "area": "Retiro",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "독창적인 고급 스페인 요리를 판매하는 우아한 음식점으로 루프톱 테라스에서 칵테일과 도시 전망을 즐길 수 있습니다.",
+      "summary": "독창적인 고급 스페인 요리를 판매하는 우아한 음식점으로 루프톱 테라스에서 칵테일과 도시 전망을 즐길 수 있습니다.",
+      "websiteUri": "https://azoteacibeles.azoteagrupo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4559607244507682398&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 911 08 35 50",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:30",
+        "화요일: AM 11:00 ~ AM 1:30",
+        "수요일: AM 11:00 ~ AM 12:30",
+        "목요일: AM 11:00 ~ AM 12:30",
+        "금요일: AM 11:00 ~ AM 1:30",
+        "토요일: AM 11:00 ~ AM 1:30",
+        "일요일: AM 11:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2019 미슐랭 가이드 레스토랑입니다(별은 없슴)\n6층 전망이 좋구요. 저녁에는 전망을 보기위해 이곳에 오기도 할만큼 마드리드를 대표하는 장소 중에 한곳입니다.",
+          "author": "Geunsu Han (Luis)",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "직원들은 친절하고 무엇보다 테라스에서 시벨레스 광장이 한눈에 내려다 보이는 뷰는 장관이다.\n그런데 음식은 기격에 비해 맛이 훌륭하다고 하긴 어렵다.\n다음에 다시 이곳에 간다면, 미리 다른 곳에서 저녁 먹고 여기는 와인 마시러 올 것 같다.",
+          "author": "D Song",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "칵테일 나오는데 한참 걸립니다\n야경보이는 자리 몇개없고 야경마저도 지상에서보는것과 큰 차이 안남..",
+          "author": "곤봉이형",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Honest Greens Serrano",
+      "cat": "비건",
+      "lat": 40.4286477,
+      "lng": -3.6875894000000002,
+      "buzz": 58,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6415336395008529537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 11:00",
+        "화요일: AM 8:30 ~ PM 11:00",
+        "수요일: AM 8:30 ~ PM 11:00",
+        "목요일: AM 8:30 ~ PM 11:00",
+        "금요일: AM 8:30 ~ AM 12:00",
+        "토요일: AM 9:30 ~ AM 12:00",
+        "일요일: AM 9:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "야채 과일 좋아하시면 매일 먹기 좋아요\nCustomizable dishes, easy order, and takeout.\n최애 체인!!\nHoney Ginger Goat Pear 뭐시기 샐러드랑 Spicy Feta Bowl 추천🤗",
+          "author": "Wendy Lee",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있는 소스와 채소랑 다양한 재료를 넣어줍니다. 메뉴에 재료가 다 적혀있어서 원하는 거 먹을 수 있습니다. 그리고 본요리의 양이 적당한 편이니 배고프면 이거저거 사이드 추가해서 드시면 됩니다. 재료가 뭐가 많이\n들어가고 다 읽고 주문하니 우선 웬만해선 취향입니다. 2-...",
+          "author": "은정",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마드리드 기준 저렴하게 건강한 음식을 즐길 수 있어서 너무 좋았습니다. 개인적으로 현미밥을 너무 좋아하는데 여기서 현미밥을 먹을 수 있어서 넘 행복했어요. 고구마 추가했는데 고구마도 너무 맛있었고요! 사람이 너무 많아서 정신이 없긴 했지만 다른 지점도 가보려고 합니다 ...",
+          "author": "Dan",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Álex Cordobés",
+      "cat": "베이커리",
+      "lat": 40.42799110000001,
+      "lng": -3.6836580000000003,
+      "buzz": 56,
+      "area": "Salamanca",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://alexcordobes.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=2642459187324273273&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 900 999 159",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스페인에서 제가 가장 좋아하는 치즈케이크는 단연 이곳 치즈케이크입니다. 천 번이고 추천하고 싶어요! 단 한 번도 실망시킨 적이 없거든요! 모든 종류의 치즈케이크, 특별판, 심지어 2023년과 2024년에 출시된 킹 케이크까지 다 먹어봤는데, 이곳은 치즈케이크의 진정한 ...",
+          "author": "ALMUDENA MARTIN ALESANCO",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "틱톡에서 검색하다가 마드리드에 있는 이 치즈케이크 맛집을 강력 추천하는 글을 보고 한번 가보기로 했어요. 가게 앞에 줄이 길었지만 금방 줄어들었어요. 제 차례가 돼서 주문하고 바로 나와서 밖에서 먹을 수 있었어요. 클래식 치즈케이크를 시켰는데 맛있었어요. 제가 먹어본 ...",
+          "author": "Dr.Reem K",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "지금까지 먹어본 클래식 치즈케이크 중 최고로 맛있을 거예요. 꼭 한번 드셔보시고, 몇 번이고 다시 찾아가실 만한 가치가 충분합니다.\n\n조각으로 판매하는 게 아니라, 두 명이 먹기에 충분한 중간 사이즈 조각이 있어요.\n\n가격은 조금 비싸지만, 그만한 가치가 충분히 있습니...",
+          "author": "Naif Abdullah",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Álex Cordobés | Velázquez",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alcampo",
+      "cat": "베이커리",
+      "lat": 40.4120436,
+      "lng": -3.6606454999999998,
+      "buzz": 56,
+      "area": "Moratalaz",
+      "price": "€",
+      "rating": "4",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 8.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Food, clothing, electronics and household products in a hypermarket chain with p",
+      "summary": "Food, clothing, electronics and household products in a hypermarket chain with parking.",
+      "websiteUri": "https://www.compraonline.alcampo.es/?utm_campaign=GMB&utm_content=home&utm_medium=organic&utm_source=google&utm_term=sitio_web",
+      "googleMapsUri": "https://maps.google.com/?cid=6563628614741642898&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 913 68 78 57",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "마드리드에서 몇 안 되는 대형마트입니다 대부분은 중형 마트가 동네마다 있습니다이 대형마트에는 전자기기에서부터 식품류까지 모두 다 있습니다 무엇보다도 다양한 브랜드가 있고 저렴한 브랜드도 입점하여 있어 굉장히 유용한 마트입니다 규모가 굉장히 큽니다 많은 현지인들이 이용합...",
+          "author": "nomad :D",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고",
+          "author": "114france",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "감사합니다",
+          "author": "cheongmug",
+          "time": "8년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

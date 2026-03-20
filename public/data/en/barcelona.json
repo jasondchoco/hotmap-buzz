@@ -1,0 +1,1800 @@
+{
+  "id": "barcelona",
+  "name": "Barcelona",
+  "nameKo": "바르셀로나",
+  "lat": 41.3874,
+  "lng": 2.1686,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:49.797Z",
+  "brief": [
+    "<strong>Colom Restaurant</strong> is the hottest in Barcelona with Buzz 91. <strong>Billy Brunch</strong> (Buzz 86) and <strong>El Nacional Barcelona</strong> (Buzz 83) follow closely.",
+    "Hot zones in Barcelona: Ciutat Vella, Eixample. <strong>9</strong> places with Buzz 80+.",
+    "Top category in Barcelona: <strong>Spanish</strong> (7 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Colom Restaurant",
+      "cat": "Spanish",
+      "lat": 41.379852799999995,
+      "lng": 2.1765,
+      "buzz": 91,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "32.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 32.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 32.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, Columbus-themed restaurant serving paella, sangria & other typical local",
+      "summary": "Casual, Columbus-themed restaurant serving paella, sangria & other typical local specialties.",
+      "googleMapsUri": "https://maps.google.com/?cid=7009296806988406449&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 01 85 29",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:30 PM – 12:00 AM",
+        "Tuesday: 12:30 PM – 12:00 AM",
+        "Wednesday: 12:30 PM – 12:00 AM",
+        "Thursday: 12:30 PM – 12:00 AM",
+        "Friday: 12:30 PM – 12:00 AM",
+        "Saturday: 12:30 PM – 12:00 AM",
+        "Sunday: 12:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We tried the fish soup, prawns, and paella at Colom Restaurant. We waited around 40 minutes in line just to get inside, but it was absolutely worth it...",
+          "author": "Ceren Tutuş",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I am a Japanese customer who had a wonderful dinner here on February 18. The sautéed mushrooms, seafood soup, and paella were absolutely delicious.\n\nI...",
+          "author": "Musakotaro",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing food! The seafood paella is a must try. It was spectacular. We were lucky to go early to avoid the long lines. But even if I had to wait 15 mi...",
+          "author": "Co C",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Billy Brunch",
+      "cat": "Brunch",
+      "lat": 41.3976991,
+      "lng": 2.1693767,
+      "buzz": 86,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.8",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 12.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic neighborhood brunch spot serving eggs, pancakes & breakfast staples all ",
+      "summary": "Classic neighborhood brunch spot serving eggs, pancakes & breakfast staples all day, plus cocktails.",
+      "websiteUri": "http://www.billybrunch.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2649226484022027140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:30 AM – 5:00 PM",
+        "Tuesday: 9:30 AM – 5:00 PM",
+        "Wednesday: 9:30 AM – 5:00 PM",
+        "Thursday: 9:30 AM – 5:00 PM",
+        "Friday: 9:30 AM – 5:00 PM",
+        "Saturday: 9:30 AM – 5:00 PM",
+        "Sunday: 9:30 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came to Billy Branch just to have breakfast on my birthday, but it turned into one of the best experiences ever and truly made my whole day unforget...",
+          "author": "Taisiia Didukh",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very helpful and friendly staff. I chose the slow cooked mushrooms on toast and hubby had spinach omelette. The food was quick and delicious.  Wish I'...",
+          "author": "Jo K",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow, just amazing! During my parents' and my stay in Barcelona, we went to Billy Brunch four mornings. The first time there, we fell in love with not ...",
+          "author": "Matthew Poletto",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Nacional Barcelona",
+      "cat": "Spanish",
+      "lat": 41.390583,
+      "lng": 2.1683914,
+      "buzz": 83,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "4.4",
+      "reviews": "39.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 39.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 39.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Grilled meats, Spanish seafood & tapas in dedicated spaces in a vast, high-ceili",
+      "summary": "Grilled meats, Spanish seafood & tapas in dedicated spaces in a vast, high-ceilinged space.",
+      "websiteUri": "https://www.elnacionalbcn.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=787139403907623797&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 935 18 50 53",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The atmosphere of this restaurant is absolutely stunning. If you are visiting Barcelona as a tourist, this is definitely a place you should experience...",
+          "author": "Ahmet Kabadayı",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "An emblematic place in the heart of Barcelona, bringing together multiple restaurants under one roof in a truly lovely and unique ambiance. The space ...",
+          "author": "Astou Dia",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "El Nacional is one of the most atmospheric and unique places in Barcelona. What makes it truly special is not only the food, but the incredible space ...",
+          "author": "Julia Sinitenkova",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vinitus",
+      "cat": "Bar",
+      "lat": 41.3900261,
+      "lng": 2.1640484,
+      "buzz": 82,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "16.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 16.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upmarket fish dishes & classic small bites in a sleek dining room, with illumina",
+      "summary": "Upmarket fish dishes & classic small bites in a sleek dining room, with illuminated wine shelves.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10700564397123021420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 63 21 27",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:00 AM",
+        "Tuesday: 11:00 AM – 1:00 AM",
+        "Wednesday: 11:00 AM – 1:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 1:00 AM",
+        "Saturday: 11:00 AM – 1:00 AM",
+        "Sunday: 11:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a fantastic experience at Vinitus in Barcelona. The tapas were absolutely delicious—fresh, flavorful, and perfectly prepared. Every dish we trie...",
+          "author": "KeithCX5",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I used to like this place but I think their price don’t quite match their quality anymore.\n\nThe honey cod is good but lacks texture and it’s a little ...",
+          "author": "Tien F",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very satisfied with food here. We ate lunch around 1:30 on Thursday, no need to wait! Ordered grill & fried mix seafood, I liked the grill ones more. ...",
+          "author": "Yi-An Lin",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cerveceria Catalana",
+      "cat": "Spanish",
+      "lat": 41.3923251,
+      "lng": 2.1608514999999997,
+      "buzz": 81,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "23.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 23.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 23.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional tapas are served at this vibrant hangout with bar seating & shaded s",
+      "summary": "Traditional tapas are served at this vibrant hangout with bar seating & shaded sidewalk tables.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7860387390770853690&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 16 03 68",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food was absolutely delicious and the dining environment was wonderful.\n\nDuring our meal, my wife suddenly fainted due to dizziness. We are truly ...",
+          "author": "陳致強",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant is great! They have great food, really catalan! The tapas are amazing, tasty. They are extremely well organized, reservations are not ...",
+          "author": "Matjaž Petrič",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's open from noon till night even on Sundays, so it's probably perfect for tourists. The pintxos were incredibly delicious. I happened to sit next t...",
+          "author": "Samurai K",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Flauta",
+      "cat": "Spanish",
+      "lat": 41.3868596,
+      "lng": 2.1610638,
+      "buzz": 81,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Low-lit traditional dining room with a raw fish counter, well known for its seaf",
+      "summary": "Low-lit traditional dining room with a raw fish counter, well known for its seafood tapas.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2929054871185784197&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 23 70 38",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:30 AM",
+        "Tuesday: 9:00 AM – 12:30 AM",
+        "Wednesday: 9:00 AM – 12:30 AM",
+        "Thursday: 9:00 AM – 12:30 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I wish I could leave more stars! I loooooved everything in here - a great variety of food, its taste, the service, the interior.\n\nWe visited on Saturd...",
+          "author": "Ann Hordiienko",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Place with good food. Wasn't crazy about artichokes because grilled i like more and overly soft and soggy patatas bravas but everything else was delic...",
+          "author": "Kristine Viksne",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I make a point of coming to this fabulous restaurant every time I am in Barcelona.\nIt’s a great place for a lunch or dinner with friends - even for a ...",
+          "author": "Thomas K",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "La Flauta | Aribau",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafè",
+      "cat": "American",
+      "lat": 41.385894199999996,
+      "lng": 2.1707582999999997,
+      "buzz": 81,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "27.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 27.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 27.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American cl",
+      "summary": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+      "websiteUri": "https://cafe.hardrock.com/barcelona/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=4654964071606201008&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 70 23 05",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:00 AM",
+        "Tuesday: 11:00 AM – 1:00 AM",
+        "Wednesday: 11:00 AM – 1:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Must visit in Barcelona! Go on an empty stomach the food is worth it! Everything was delicious, even the drinks! The staff was more than welcoming, we...",
+          "author": "Антонина Банчева",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic experience at Hard Rock Barcelona!\n\nFrom the moment we walked in, the atmosphere was vibrant and welcoming. The staff were incredibly friend...",
+          "author": "Ricardo Domingos",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "At the heart of Barcelona. Really great location with an equally great food. Can't go wrong with a hard rock franchise. Staff were just a bit slow vs ...",
+          "author": "Jen E",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ciutat Comtal",
+      "cat": "Spanish",
+      "lat": 41.388854699999996,
+      "lng": 2.1670032999999997,
+      "buzz": 80,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "22.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 22.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 22.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, popular tapas bar with elegant, eclectic furnishings & ample outdoor s",
+      "summary": "Spacious, popular tapas bar with elegant, eclectic furnishings & ample outdoor seating.",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11422915082919327190&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 18 19 97",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:30 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited this place twice and at different times. The first time we visited was around 23:00 on a thursday and the 2nd time was around lunch time. I...",
+          "author": "Sybelle Jael",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ciutat Comtal did not disappoint! We ordered the grilled squid, honey cod (so good we got two!), churros, and the torrijo. Everything was absolutely d...",
+          "author": "Kat Garcia",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sami and Eduardo are so kind to us.\nAnd all the food is so delectable that we enjoyed our meal in this restaurant.\nThank you for all your service.\nIt ...",
+          "author": "insun Lee",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Arenas de Barcelona",
+      "cat": "Spanish",
+      "lat": 41.3763031,
+      "lng": 2.1493854999999997,
+      "buzz": 80,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "69.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 69.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 69.8K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.arenasdebarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2595632837171430877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 89 02 44",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "During my stay in Barcelona in Nov ’25, I used to walk in the evenings from Fira de Barcelona to Arenas. It’s hard to imagine that this beautiful circ...",
+          "author": "Prakash Mishra",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place!  We loved it.   A great transformation from bull ring to shopping centre.  Lots of shops, cinemas and places to eat with a superb roof ...",
+          "author": "Tenerife Julie",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "A large shopping mall, but with a small number of boutiques.\nIt’s not what we expected; the selection is very limited.\nOn the other hand, there are qu...",
+          "author": "Marija Seiz",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Honest Greens Plaça Catalunya",
+      "cat": "Vegan",
+      "lat": 41.3876869,
+      "lng": 2.1680468,
+      "buzz": 79,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 11.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.honestgreens.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6758613576609853922&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 22 76 64",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food at Honest Greens is just amazing! Everything is so fresh, flavorful, and well-prepared — you can really taste the quality.\n\nEven though the q...",
+          "author": "Darina Stanoilova",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely love the food. Honest greens has amazing vegetarian options. This was one of my favorite chains in Spain. May locations available through...",
+          "author": "Travel Yogi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Just had a delicious meal at this Honest Green restaurant, the food was absolutely yummy! They have good options for vegetarians/vegans. I really enjo...",
+          "author": "Suraj Dubey",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "DeLaCrem",
+      "cat": "Bakery",
+      "lat": 41.3879027,
+      "lng": 2.1619416,
+      "buzz": 76,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Artisanal, Italian-style ice cream & sorbet, plus cakes & coffee, in a compact g",
+      "summary": "Artisanal, Italian-style ice cream & sorbet, plus cakes & coffee, in a compact gelateria.",
+      "websiteUri": "http://delacrem.cat/",
+      "googleMapsUri": "https://maps.google.com/?cid=25112469904463023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 930 04 10 93",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:30 AM – 9:30 PM",
+        "Tuesday: 9:30 AM – 9:30 PM",
+        "Wednesday: 9:30 AM – 9:30 PM",
+        "Thursday: 9:30 AM – 12:30 AM",
+        "Friday: 9:30 AM – 12:30 AM",
+        "Saturday: 10:00 AM – 12:30 AM",
+        "Sunday: 10:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "When I say this is the most delicious GELATO in Barcelona i really mean it. If you want to try proper gelato with incredible tastes for reasonable pri...",
+          "author": "Taisiia Didukh",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "GET PASSIONFRUIT!!! in my four day visit i came 6 times and every time got a large passionfruit ice cream and each time it was better than the last. D...",
+          "author": "Sophia Miranda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The gelato here has a firmer texture, which I actually enjoyed. However, the persimmon flavor was quite mild and didn’t have much taste, so I didn’t e...",
+          "author": "Macy Fung",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "DeLaCrem | Enric Granados",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cañete",
+      "cat": "Spanish",
+      "lat": 41.37915280000001,
+      "lng": 2.1731249999999998,
+      "buzz": 75,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic dishes like seafood paella, duck cannelloni & clams in a polished settin",
+      "summary": "Classic dishes like seafood paella, duck cannelloni & clams in a polished setting, plus local wine.",
+      "websiteUri": "http://www.barcanete.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2051304937619323747&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 70 34 58",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 12:00 AM",
+        "Tuesday: 1:00 PM – 12:00 AM",
+        "Wednesday: 1:00 PM – 12:00 AM",
+        "Thursday: 1:00 PM – 12:00 AM",
+        "Friday: 1:00 PM – 12:00 AM",
+        "Saturday: 1:00 PM – 12:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bar Cañete was easily one of our favorite meals in Barcelona. The space was lively and buzzing, with a great energy from the moment we walked in. We w...",
+          "author": "Chris P",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "An absolutely outstanding experience from start to finish. The food was nothing short of fantastic—beautifully presented, full of flavor, and clearly ...",
+          "author": "Paweł Barczak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Proper local Spanish spot. Busy, loud in the best way, full of energy. The staff are sharp and professional. Exceptional food. Everything feels high q...",
+          "author": "Sabina Smalikova",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "El Xampanyet",
+      "cat": "Bar",
+      "lat": 41.3845391,
+      "lng": 2.181679,
+      "buzz": 73,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 6.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy bar offering traditional tapas, cava & wine in casual surrounds with a buzz",
+      "summary": "Cozy bar offering traditional tapas, cava & wine in casual surrounds with a buzzing vibe.",
+      "websiteUri": "http://elxampanyet.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8937116140485914040&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 19 70 03",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 – 11:00 PM",
+        "Tuesday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+        "Wednesday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+        "Thursday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+        "Friday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+        "Saturday: 12:00 – 3:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This charming, quaint restaurant absolutely lived up to the rave reviews! From the moment we walked in, the atmosphere felt warm and inviting. Every t...",
+          "author": "Joanne Wang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve been coming here once a week for several months this year!  They make you feel like a local!  Great vibrant atmosphere with a staff that cares an...",
+          "author": "John Crowley",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A truly authentic experience.\nEven though we waited for more than an hour, it was absolutely worth it.\nThe tapas are delicious, fresh, and true to tra...",
+          "author": "Hany Abdo",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xurreria Laietana",
+      "cat": "Cafe",
+      "lat": 41.3864026,
+      "lng": 2.1756892999999997,
+      "buzz": 71,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional churros & dipping chocolate dominate the menu at this warm, petite c",
+      "summary": "Traditional churros & dipping chocolate dominate the menu at this warm, petite counter-serve.",
+      "websiteUri": "http://www.facebook.com/xurrerialaietana",
+      "googleMapsUri": "https://maps.google.com/?cid=16650918293944019507&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 77 66 99",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:30 PM",
+        "Tuesday: 7:00 AM – 9:30 PM",
+        "Wednesday: 7:00 AM – 9:30 PM",
+        "Thursday: 7:00 AM – 9:30 PM",
+        "Friday: 7:00 AM – 9:30 PM",
+        "Saturday: 8:00 AM – 9:30 PM",
+        "Sunday: 8:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Awesome spot to try traditional Xurros. Several toppings available and continuously made freshly.\n\nThe fry is light and not oily. The Xurros are tasty...",
+          "author": "Andrea Olivato",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "All churros were freshly made, which explains there's always a queue. We ordered a combination of porras and churros with hot chocolate. I was surpris...",
+          "author": "Michelle",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best churros I have ever had in my entire life. The chocolate was thick and tasty. Place is rather small so it was not easy to get a seat but we got l...",
+          "author": "Eve",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "L'Ovella Negra",
+      "cat": "Bar",
+      "lat": 41.395876200000004,
+      "lng": 2.1902611,
+      "buzz": 69,
+      "area": "Sant Martí",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.2",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 9.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hearty homestyle fare & beers served in a trendy tavern set in a sprawling forme",
+      "summary": "Hearty homestyle fare & beers served in a trendy tavern set in a sprawling former warehouse.",
+      "websiteUri": "http://www.ovellanegra.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16753305638311013073&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 933 09 59 38",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 5:00 PM, 7:00 PM – 2:30 AM",
+        "Tuesday: 12:00 – 5:00 PM, 7:00 PM – 2:30 AM",
+        "Wednesday: 12:00 – 5:00 PM, 7:00 PM – 2:30 AM",
+        "Thursday: 12:00 – 5:00 PM, 7:00 PM – 2:30 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 5:00 PM – 3:00 AM",
+        "Sunday: 7:00 PM – 2:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Its a very young crowd 20's 30's, sports bar. huge , giant, high ceiling, loud, communal and fun if you are watching football. Great beers in huge bev...",
+          "author": "Chris",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a vibe! This place is always packed and super loud — but that’s exactly why it’s awesome. If you’re looking for a quiet romantic dinner, this is ...",
+          "author": "Jenny Kotova",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The vibe is unmatched!! We came here to watch the FCB vs. CPH game as my sister is a big soccer fan. She had a blast and the greatest experience watch...",
+          "author": "Janice Chiang",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "L'Ovella Negra | Marina",
+      "currency": "EUR"
+    },
+    {
+      "name": "Maná 75",
+      "cat": "Korean",
+      "lat": 41.368862,
+      "lng": 2.1882694,
+      "buzz": 69,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€20~€80",
+      "rating": "4.4",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, light-filled place with terrace tables, specializing in paella & Catal",
+      "summary": "Spacious, light-filled place with terrace tables, specializing in paella & Catalan dishes.",
+      "websiteUri": "https://www.instagram.com/mana75barcelona/",
+      "googleMapsUri": "https://maps.google.com/?cid=452075530689175277&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 930 47 40 29",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:45 PM – 12:30 AM",
+        "Tuesday: 12:45 PM – 12:30 AM",
+        "Wednesday: 12:45 PM – 12:30 AM",
+        "Thursday: 12:45 PM – 12:30 AM",
+        "Friday: 12:45 PM – 12:30 AM",
+        "Saturday: 12:45 PM – 12:30 AM",
+        "Sunday: 12:45 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Heard alot about Mana 75 and this place did not disappoint. Had a reservation for dinner and we were promptly seated. We ordered their seafood paella,...",
+          "author": "Jane Mathias",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely the best paella place in Barcelona. If you are in Barcelona please make sure you don’t miss this spot.\nI’ve there 2 nights on the road beca...",
+          "author": "Cristina Gabriella",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "\"We're back at Mana 75 and still blown away! 🌟 Returned a couple of weeks later and the quality was, as usual, top-notch. Started with Pimiento de Pa...",
+          "author": "Silvia Costa",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mandarin Oriental, Barcelona",
+      "cat": "Restaurant",
+      "lat": 41.391167599999996,
+      "lng": 2.1665772999999997,
+      "buzz": 68,
+      "area": "Eixample",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end hotel with acclaimed restaurants & stylish bars, plus a spa & a rooftop",
+      "summary": "High-end hotel with acclaimed restaurants & stylish bars, plus a spa & a rooftop pool.",
+      "websiteUri": "https://www.mandarinoriental.com/en/barcelona/passeig-de-gracia?src=loc.local_listing.mobcn.ggl",
+      "googleMapsUri": "https://maps.google.com/?cid=5180471564386163584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 931 51 88 88",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If it were possible to give a higher rating than 5 star, we would. Everything was exceptional at this hotel right in the center of Barcelona. It was p...",
+          "author": "Anne Miller",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was extraordinary! I have food intolerances and all my needs were met! And everything was tasteful and delicious! The staff is very attentive so it...",
+          "author": "Liuba Malki",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We really enjoyed our Wedding Anniversary at the Mandarin Oriental Barcelona. We were received with a warm welcome from the friendly team and a bottle...",
+          "author": "Julia Konstantinidis Cerabona",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Barcelona",
+      "cat": "Cafe",
+      "lat": 41.399238499999996,
+      "lng": 2.1625606,
+      "buzz": 68,
+      "area": "Gràcia",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined dorms & private rooms in a vibrant hostel offering a buzzy bar & com",
+      "summary": "Streamlined dorms & private rooms in a vibrant hostel offering a buzzy bar & complimentary Wi-Fi.",
+      "websiteUri": "https://staygenerator.com/hostels/barcelona?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Barcelona",
+      "googleMapsUri": "https://maps.google.com/?cid=14008889353207222339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 20 03 77",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place is absolutely spectacular, the food is delicious, the decorations are incredible, and the people there are lovely. This hotel deserves to be...",
+          "author": "Aroa",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Generator Barcelona was such a fun hostel, the inside was very cute and had a very nice photobooth that we used almost every single\nday. The best part...",
+          "author": "Aliena Espana",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I recently stayed at this hostel in Barcelona and overall had a good experience, especially considering the price I paid (around €15 for one night). I...",
+          "author": "Ricardo Pereira",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shôko",
+      "cat": "Restaurant",
+      "lat": 41.385520899999996,
+      "lng": 2.1969779,
+      "buzz": 66,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "3.7",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 10.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Global dishes in an elegant restaurant with a terrace & sea views, plus a club w",
+      "summary": "Global dishes in an elegant restaurant with a terrace & sea views, plus a club with DJs & dancing.",
+      "websiteUri": "https://shoko.biz/",
+      "googleMapsUri": "https://maps.google.com/?cid=13056471367417045150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 25 92 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 6:00 AM",
+        "Tuesday: 11:00 AM – 6:00 AM",
+        "Wednesday: 11:00 AM – 6:00 AM",
+        "Thursday: 11:00 AM – 6:00 AM",
+        "Friday: 11:00 AM – 6:00 AM",
+        "Saturday: 11:00 AM – 6:00 AM",
+        "Sunday: 11:00 AM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Restaurant and nightclub located right on the beach. The restaurant has a very nice atmosphere with both indoor and outdoor seating, and the service i...",
+          "author": "George Samuel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Shoko Barcelona. Opens at 11pm. The ticket is 30 euros. There is also VIP inside, caste system girls worship the upper echelon to get there. Beer insi...",
+          "author": "Halil Senturk",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Thanks to Jimmy our server, we had a great time. His service was outstanding.  The food was spectacular! I loved the mushroom pasta and my partner enj...",
+          "author": "Jan King-Watson",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "La Flauta",
+      "cat": "Restaurant",
+      "lat": 41.3928668,
+      "lng": 2.1607347,
+      "buzz": 64,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.laflautagroup.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=101839136453012667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 934 15 51 86",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Such a gem! We went at 1:30 pm and there was about a 30 minute wait. The food was impeccable. Seafood is super fresh and everything was nicely seasone...",
+          "author": "Anne Song",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful tapas restaurant with a great atmosphere. Everything we tried was fresh, flavorful, and clearly made with high-quality ingredients. There’...",
+          "author": "Bar Madar",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing meal at La Flauta on Rambla de Catalunya. Every dish we ordered was incredibly delicious, full of flavour, and beautifully prepared. ...",
+          "author": "Shaodun Lin",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "La Flauta | Rambla de Catalunya",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paradiso",
+      "cat": "Bar",
+      "lat": 41.383677399999996,
+      "lng": 2.1836913,
+      "buzz": 64,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.3",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Dramatic, dimly lit haunt offering imaginative cocktails & classic bar bites, pl",
+      "summary": "Dramatic, dimly lit haunt offering imaginative cocktails & classic bar bites, plus mixology classes.",
+      "websiteUri": "https://paradiso.cat/",
+      "googleMapsUri": "https://maps.google.com/?cid=11787371834999161204&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 2:30 AM",
+        "Tuesday: 5:00 PM – 2:30 AM",
+        "Wednesday: 5:00 PM – 2:30 AM",
+        "Thursday: 4:30 PM – 2:30 AM",
+        "Friday: 4:30 PM – 2:30 AM",
+        "Saturday: 4:30 PM – 2:30 AM",
+        "Sunday: 4:30 PM – 2:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is very busy, so expect to queue in order to get in . Once inside, you will see a kitsch interior design, cocktails that are spectacularly ...",
+          "author": "sergio valentini",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "A very cool bar- the space is really interesting and the entrance is great. I’ve wanted to visit this place for a long time, mainly because of all the...",
+          "author": "Nikol Farska",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such an amazing speakeasy experience! From the moment we walked in, the bartenders made a point to warmly welcome every single person who came through...",
+          "author": "Amanda",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jon Cake",
+      "cat": "Bakery",
+      "lat": 41.3873142,
+      "lng": 2.1776090999999997,
+      "buzz": 64,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.joncake.es/en/info",
+      "googleMapsUri": "https://maps.google.com/?cid=792783488706446674&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 938 39 34 13",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing experience at Jon Cake. The service is super friendly, fast, and full of good vibes from the moment you arrive—you can tell they really care a...",
+          "author": "Cristian S",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Jon Cake is amazing!! We were told that it was the best cheesecake shop in Barcelona and people are not wrong—the rich flavor of cheese, the amazing c...",
+          "author": "Janice Chiang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I went to Jon Cake in Barcelona and tried several cheesecakes: peanut, salted caramel, classic, and pistachio.\nMy personal ranking would be: peanut fi...",
+          "author": "Mehdi Hachemi",
+          "time": "2 weeks ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pacha Barcelona",
+      "cat": "Bar",
+      "lat": 41.3857442,
+      "lng": 2.1970635,
+      "buzz": 62,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "3.2",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.2 · 8.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy dance club serving Mediterranean & Asian fare in a loungey setup with a b",
+      "summary": "Trendy dance club serving Mediterranean & Asian fare in a loungey setup with a beachfront terrace.",
+      "websiteUri": "http://www.kubarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4248330849959104091&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 647 83 57 51",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:55 PM – 5:00 AM",
+        "Tuesday: 11:55 PM – 5:00 AM",
+        "Wednesday: 11:55 PM – 5:00 AM",
+        "Thursday: 11:55 PM – 5:00 AM",
+        "Friday: 11:55 PM – 5:45 AM",
+        "Saturday: 11:55 PM – 5:45 AM",
+        "Sunday: 11:30 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "So let’s start at first we were having an OK time. Not the music that was promised but making the best of the situation.\n\nAfter we spent who knows how...",
+          "author": "Carmen Simmons",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "Last Saturday, February 14th, five friends and I went to Pacha to celebrate the Valentine’s Day afternoon event. The experience was very disappointing...",
+          "author": "Jennifer Paz",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Went there with my bf, probably looking too happy and fullfilled with our lives. 6 ethically questionable clothed girls were let in in front of us. Wh...",
+          "author": "Heni Pokk",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Opium Barcelona Restaurant and Club",
+      "cat": "Bar",
+      "lat": 41.3853365,
+      "lng": 2.1967534,
+      "buzz": 62,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "rating": "3.5",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 8.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy option offering eclectic global fare & a sushi bar in a loungey setup fea",
+      "summary": "Trendy option offering eclectic global fare & a sushi bar in a loungey setup featuring beach views.",
+      "websiteUri": "https://opiumbarcelona.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15803368006927918052&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 655 57 69 98",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 5:00 AM",
+        "Tuesday: 12:00 PM – 5:00 AM",
+        "Wednesday: 12:00 PM – 5:00 AM",
+        "Thursday: 12:00 PM – 5:00 AM",
+        "Friday: 12:00 PM – 6:00 AM",
+        "Saturday: 12:00 PM – 6:00 AM",
+        "Sunday: 12:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It's a great place for a drink (if I remember correctly, shots are around €5-7, sangria is €50 for a stronger 1.5l version) or a hookah. It's also goo...",
+          "author": "Jakub Fridrich",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Opium for the official ICE party “Barca Baby” and it absolutely delivered. The setup was top-tier from the start — great production, strong at...",
+          "author": "Ralf Ollig",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Must see club if you're in Barcelona. Great music and the DJ is constantly lightening up the atmosphere. VERY strong lights, dont go if you have any p...",
+          "author": "Cristea",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "99 cheesecake",
+      "cat": "Bakery",
+      "lat": 41.3877064,
+      "lng": 2.1605757,
+      "buzz": 61,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://99cheesecake.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9494368151624084987&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 623 34 97 18",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: 12:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "You honestly can’t beat this place for the price. 0.99€ / 1€ for a cheesecake is crazy good value not only in the heart of Barcelona but anywhere in t...",
+          "author": "Katalin Dao",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definitely one of the best cheesecakes in town! There were a bunch of options, but we got the classica with three toppings and some base classicas to ...",
+          "author": "Milad H",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great price for what it’s worth! The cheese cake filling was like dense mousse, very tasty and not too sweet. One of the best I’ve had.\n\nYou can choos...",
+          "author": "Yulin",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "nameOriginal": "99 cheesecake | Aribau",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 41.3919,
+      "lng": 2.16582,
+      "buzz": 59,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.8",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 7.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds-mcdelivery.es/",
+      "googleMapsUri": "https://maps.google.com/?cid=4336500880426241503&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 934 87 44 60",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 2:30 AM",
+        "Tuesday: 6:00 AM – 2:30 AM",
+        "Wednesday: 6:00 AM – 2:30 AM",
+        "Thursday: 6:00 AM – 2:30 AM",
+        "Friday: 6:00 AM – 3:00 AM",
+        "Saturday: 6:00 AM – 3:00 AM",
+        "Sunday: 6:00 AM – 2:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff service was calm, professional, and very composed. I truly appreciated the time taken to clearly explain the vegetarian options in such a pa...",
+          "author": "Keeks B",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Didn’t get a chance to sit here because it was completely full, but the entrance area looked really nice.\nThere’s a regular McDonald’s not far from it...",
+          "author": "Ani Hovhannisyan",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This the one of a kind McDonald's in Barcelona inspired by Gaudi. Service was to slow but its okay not busy the food its the same nothing Special but ...",
+          "author": "Mark Kevin Berja (MK Vlogs)",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "McDonald's | Passeig de Gràcia",
+      "currency": "EUR"
+    },
+    {
+      "name": "Patisserie Hofmann",
+      "cat": "Bakery",
+      "lat": 41.385079,
+      "lng": 2.1827036,
+      "buzz": 58,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hofmannpasteleria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14952980735517401426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 932 68 82 21",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: 9:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nice and elaborated pastries.\n\nThey have a lot of different flavors and shapes. The staff is very kind and professional.\n\nThe dark moon was nice ...",
+          "author": "Frederique De Sousa",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Edible art at its finest!!! DELICIOUS! Would make an incredible gift! Beautifully ornate, immaculate presentation that comes in an aesthetic gift box ...",
+          "author": "Holly P",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visit Barcelona often, but this was the first time I stayed in the neighborhood called El Born. In the past, this area had a reputation for being un...",
+          "author": "Andrej Halaszi",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alice Secret Garden",
+      "cat": "Brunch",
+      "lat": 41.390278599999995,
+      "lng": 2.1708714,
+      "buzz": 57,
+      "area": "Eixample",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "3.9",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 5.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Whimsically decorated venue with a leafy courtyard, offering cakes, pies & brunc",
+      "summary": "Whimsically decorated venue with a leafy courtyard, offering cakes, pies & brunch.",
+      "websiteUri": "https://alicesecretgardenbarcelona.com/es/",
+      "googleMapsUri": "https://maps.google.com/?cid=10989531856513666411&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 680 90 12 63",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 PM – 2:30 AM",
+        "Saturday: 12:00 PM – 2:30 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went at night and really enjoyed the atmosphere: cozy, and a bit magical, perfect for a relaxed drink in the city. We ordered a mojito and a vermut...",
+          "author": "Lazaro",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Very nice sport in Barcelona with a nicely decorated and distributed garden with lots of space and places to visit. Service could improve in terms of ...",
+          "author": "Carla Yorkston",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely loved this place. The food was the best I had while in Barcelona. The atmosphere, vibe and decorations of this place were amazing and I’l...",
+          "author": "joei fiteny",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tko tacos",
+      "cat": "Restaurant",
+      "lat": 41.380691399999996,
+      "lng": 2.1747289,
+      "buzz": 53,
+      "area": "Ciutat Vella",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tkotacos.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14860871174399937983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+34 629 92 00 92",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 1:00 AM",
+        "Tuesday: 1:00 PM – 1:00 AM",
+        "Wednesday: 1:00 PM – 1:00 AM",
+        "Thursday: 1:00 PM – 1:00 AM",
+        "Friday: 1:00 PM – 1:00 AM",
+        "Saturday: 12:30 PM – 1:00 AM",
+        "Sunday: 12:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The variety of tacos is insane! Theres like 10 types of tacos, all with rich flavor!\nThese are the  best tacos ive had so far and i ate 7 (thats how y...",
+          "author": "Doar Games",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "This place is really good to get tacos at an affordable price. The place usually has a waiting time but the queue is fast moving. During busy times it...",
+          "author": "Joseph Dias",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Decent tacos for €1 right in the center of Barcelona. That says it all. I wouldn’t recommend the signature taco, but the rest are a delicious. Three o...",
+          "author": "Samson Karapetyan",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

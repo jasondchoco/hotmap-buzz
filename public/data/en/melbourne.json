@@ -1,0 +1,1274 @@
+{
+  "id": "melbourne",
+  "name": "Melbourne",
+  "nameKo": "멜버른",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:10.056Z",
+  "brief": [
+    "<strong>Delhi Rocks</strong> is the hottest in Melbourne with Buzz 91. <strong>Crown Towers Melbourne</strong> (Buzz 83) and <strong>Universal Restaurant</strong> (Buzz 80) follow closely.",
+    "Hot zones in Melbourne: 205 King St, 8 Whiteman St, 141 Lygon St. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Melbourne: <strong>Bar</strong> (3 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Delhi Rocks",
+      "cat": "Indian",
+      "lat": -37.81538,
+      "lng": 144.95510160000003,
+      "buzz": 91,
+      "area": "205 King St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.6",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 12.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Indian dishes to eat in or take away from the buffet, in a late-open",
+      "summary": "Traditional Indian dishes to eat in or take away from the buffet, in a late-opening curry house.",
+      "websiteUri": "https://www.delhirocks.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6418607321582026794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 478 601 100",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 12:00 AM",
+        "Tuesday: 10:30 AM – 12:00 AM",
+        "Wednesday: 10:30 AM – 12:00 AM",
+        "Thursday: 10:30 AM – 12:00 AM",
+        "Friday: 10:30 AM – 2:00 AM",
+        "Saturday: 10:30 AM – 2:00 AM",
+        "Sunday: 10:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Delhi Rocks\nGreat spot if you’re on a budget.\n\nThe chole poori halwa was awesome! Everything we had was tasty and good quality.\n\nFor special thali - t...",
+          "author": "Nishit Parmar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stopped by Delhi Rocks for lunch and had a very solid meal. The setup is great because they have a food display counter where you can see exactly what...",
+          "author": "Debanksh Mohanty",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a truly Delhi food. Super welcoming staff. Loved every bit of it. Food is less oily, has the Delhi taste and unlimited chapatis (well made) ! ...",
+          "author": "N N",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD"
+    },
+    {
+      "name": "Crown Towers Melbourne",
+      "cat": "Bar",
+      "lat": -37.8223655,
+      "lng": 144.9600278,
+      "buzz": 83,
+      "area": "8 Whiteman St",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 8.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end hotel with luxurious rooms & suites, plus an indoor pool, a gym & a sop",
+      "summary": "High-end hotel with luxurious rooms & suites, plus an indoor pool, a gym & a sophisticated bar.",
+      "websiteUri": "https://www.crownhotels.com.au/melbourne/crown-towers",
+      "googleMapsUri": "https://maps.google.com/?cid=4277501844939254685&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9292 6868",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I am truly amazed by my experience at one of Crowns Villas. From the moment I arrived, I was struck by how absolutely beautiful the villa is—every det...",
+          "author": "Koby Walker",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I recently visited Crown Towers Melbourne for the day and overall had a positive experience.\n\nThe hotel presents beautifully, with an elegant, luxurio...",
+          "author": "Mark Tregellas",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️⭐️⭐️⭐️⭐️\nLuxury stay with incredible service and an unbeatable location\n\nCrown Towers is definitely on the expensive side, but the luxury rooms and ...",
+          "author": "The Robsons",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Universal Restaurant",
+      "cat": "Italian",
+      "lat": -37.8038454,
+      "lng": 144.9661208,
+      "buzz": 80,
+      "area": "141 Lygon St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.4",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Italian dishes & handmade pasta served in a space with modern decor.",
+      "summary": "Classic Italian dishes & handmade pasta served in a space with modern decor.",
+      "websiteUri": "https://www.universalrestaurant.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=621516571455222269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9347 4393",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:30 PM",
+        "Saturday: 11:00 AM – 11:30 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The food was really tasty – the chicken schnitzel was huge and satisfying, and the Angus beef pizza was full of flavour. Portions were generous and ev...",
+          "author": "big planetblue",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "There are many great things about this restaurant. The taste of the food and the portion sizes are both excellent and really stand out. We ordered a v...",
+          "author": "Ash Alijani",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came at an off hour, so there was no queue. Delightful service overall. Food was good, but portion sizes are relatively big. We got these 2 to share f...",
+          "author": "Yu Qing",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Stalactites Restaurant",
+      "cat": "Takeout",
+      "lat": -37.8110808,
+      "lng": 144.9670491,
+      "buzz": 80,
+      "area": "177/183 Lonsdale St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.3",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Greek dishes served in dining room with exposed stone walls and striking",
+      "summary": "Classic Greek dishes served in dining room with exposed stone walls and striking stalactite ceiling.",
+      "websiteUri": "http://www.stalactites.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=9792852267985768242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9663 3316",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a fantastic late-night dining experience at Stalactites. Even during the late hours, the place was bustling and had a great, high-energy atmosph...",
+          "author": "Debanksh Mohanty",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant is very lively. We went on Australian day and it is packed! We are a group of 14ppl and the food was very good. Despite my husband orde...",
+          "author": "Sally Pang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our walking tour guide recommended this restaurant, and after checking it on Google Maps, I saw it was very popular with lots of great reviews. The fo...",
+          "author": "Billie Wang王",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Patricia Coffee Brewers",
+      "cat": "Cafe",
+      "lat": -37.814693399999996,
+      "lng": 144.9582383,
+      "buzz": 78,
+      "area": "493-495 Little Bourke St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.8",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 4.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy, bare-bones, standing-room-only spot for artisanal coffee ground on-site,",
+      "summary": "Trendy, bare-bones, standing-room-only spot for artisanal coffee ground on-site, and small treats.",
+      "websiteUri": "http://www.patriciacoffee.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=14702440401848209537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 4:00 PM",
+        "Tuesday: 7:00 AM – 4:00 PM",
+        "Wednesday: 7:00 AM – 4:00 PM",
+        "Thursday: 7:00 AM – 4:00 PM",
+        "Friday: 7:00 AM – 4:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The service was great, and the coffee was very good. They even offer complimentary sparkling water. There are two kinds of coffee beans to choose from...",
+          "author": "Nancy",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is absolutely worth the hype! I finally understand why there’s always a line, hands down some of the best coffee I’ve ever had. I walked qu...",
+          "author": "Al K",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Melbourne surely has no shortage of great coffee spots, and during our visit we tried to squeeze in as many as possible. This one was by far our favou...",
+          "author": "Ronja W",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune Croissanterie Fitzroy",
+      "cat": "Cafe",
+      "lat": -37.7959659,
+      "lng": 144.9799313,
+      "buzz": 76,
+      "area": "119 Rose St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lunecroissanterie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15935342478678214132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 3:00 PM",
+        "Tuesday: 7:30 AM – 3:00 PM",
+        "Wednesday: 7:30 AM – 3:00 PM",
+        "Thursday: 7:30 AM – 3:00 PM",
+        "Friday: 7:30 AM – 3:00 PM",
+        "Saturday: 8:00 AM – 3:00 PM",
+        "Sunday: 8:00 AM – 3:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Easily the best Croissant 🥐 I've ever eaten.\nI tried their most popular Almond croissant which was just amazing. The filling in the croissant w made ...",
+          "author": "Muhammad Hamza",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Travelled all the way from Perth to experience Kate Reid's famous Lune Croissants, and I can safely say I was not disappointed. Brought my partner her...",
+          "author": "Patches WA",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very fancy bakery in Melbourne with seating arranged around the glass box \"kitchen\", allowing you to watch the pastries being made fresh on site. Th...",
+          "author": "Sebastian L.",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chinatown Melbourne",
+      "cat": "Restaurant",
+      "lat": -37.812006,
+      "lng": 144.9668036,
+      "buzz": 76,
+      "area": "Little Bourke St",
+      "price": "A$",
+      "rating": "4.3",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant, historic neighborhood offering numerous Chinese eateries, shops & cultu",
+      "summary": "Vibrant, historic neighborhood offering numerous Chinese eateries, shops & cultural events.",
+      "websiteUri": "http://chinatownmelbourne.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=17745877490206818294&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 474 043 600",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nice and alive area that is full of tourists and locals! Young and old, all looking for some fun and enjoyment!\n\nLots of great restaurants for di...",
+          "author": "Steven Cheng",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I'm not the biggest fun of Melbourne's architecture as there's obviously not much thought spent on harmonizing the buildings or the skyline. Chinatown...",
+          "author": "Emil Rauschenberg",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had to visit the Chinese History Museum. Learned a lot about the settlement and the hardships the Chinese faced in the 1800's. The majority came from ...",
+          "author": "Grace Fix",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chin Chin",
+      "cat": "Thai",
+      "lat": -37.8156149,
+      "lng": 144.9703757,
+      "buzz": 74,
+      "area": "125 Flinders Ln",
+      "price": "A$",
+      "rating": "4.2",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 8.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed restaurant with an Asian-inspired menu & local art exhibits above a cock",
+      "summary": "Relaxed restaurant with an Asian-inspired menu & local art exhibits above a cocktail bar with DJs.",
+      "websiteUri": "https://www.chinchin.melbourne/",
+      "googleMapsUri": "https://maps.google.com/?cid=1357286203979728317&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8663 2000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Chin Chin absolutely lives up to the hype. The food was fantastic, full of flavour and beautifully presented. We went with the chef’s curated menu, wh...",
+          "author": "Neha Greenlit This",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice food and great atmosphere. Dinner time is extremely crowded and if you like crowd, and music then this place is for you!\n\nThis Asian themed resta...",
+          "author": "Lee Wayne",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "$89 per head banquet is the best value here and staff are flexible on whats on offer based preference or allergies. For 3 people we were full and coul...",
+          "author": "Rome C",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brunetti Classico Carlton",
+      "cat": "Italian",
+      "lat": -37.7980417,
+      "lng": 144.9678255,
+      "buzz": 70,
+      "area": "380 Lygon St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.3",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Italian cafe known for sweets, serving pizza & housemade pasta in a modern space",
+      "summary": "Italian cafe known for sweets, serving pizza & housemade pasta in a modern space.",
+      "websiteUri": "https://brunetticlassico.com.au/carlton/?utm_source=gbp&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=15984613490439328251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 7034 7066",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 11:00 PM",
+        "Tuesday: 5:00 AM – 11:00 PM",
+        "Wednesday: 5:00 AM – 11:00 PM",
+        "Thursday: 5:00 AM – 11:00 PM",
+        "Friday: 5:00 AM – 12:00 AM",
+        "Saturday: 5:00 AM – 12:00 AM",
+        "Sunday: 5:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I've been coming here since I was a student because of its beautiful gourmet biscuits. It was a classic and cosy café on Faraday Street which was near...",
+          "author": "Eurp",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We stopped in for a quick snack after visiting the Melbourne Museum.\n\nIt’s a delightful café offering everything from pastries and baked goods to past...",
+          "author": "Baguette Doug",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must visit coming to Melbourne!\nBrunetti’s DID NOT disappoint.\nWe came for breakfast… And dessert.\nWe did come home (Back to Sydney) with boxes of c...",
+          "author": "Frank & Melissa Bartulovic",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune Croissanterie Melbourne CBD on Russell",
+      "cat": "Bakery",
+      "lat": -37.8156295,
+      "lng": 144.9692426,
+      "buzz": 69,
+      "area": "16/161 Collins St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lunecroissanterie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7215021143028699244&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 5:00 PM",
+        "Tuesday: 7:30 AM – 5:00 PM",
+        "Wednesday: 7:30 AM – 5:00 PM",
+        "Thursday: 7:30 AM – 5:00 PM",
+        "Friday: 7:30 AM – 5:00 PM",
+        "Saturday: 8:00 AM – 5:00 PM",
+        "Sunday: 8:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I visited because it’s very popular on Korean blogs (Naver), but honestly, it was a bit of a mixed experience. I waited over 20 minutes in line, and w...",
+          "author": "Jeonghee Yoon",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "This store came highly recommended; however, I was hugely disappointed. It begins with the sign that says there’s a credit card surcharge as you walk ...",
+          "author": "Jon Langbert",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is surely one of the longest queuing place you would see in Melbourne CBD area. Lune is a bakery cafe that sells croissants and coffee. We queued...",
+          "author": "Lee Wayne",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Higher Ground",
+      "cat": "Brunch",
+      "lat": -37.8158034,
+      "lng": 144.9530273,
+      "buzz": 68,
+      "area": "650 Little Bourke St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.1",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern, upscale bites in an industrial-chic former power station with exposed-br",
+      "summary": "Modern, upscale bites in an industrial-chic former power station with exposed-brick walls.",
+      "websiteUri": "https://highergroundmelbourne.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=5606829168410894815&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8899 6219",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 5:00 PM",
+        "Friday: 7:00 AM – 5:00 PM",
+        "Saturday: 7:30 AM – 5:00 PM",
+        "Sunday: 7:30 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place. I had the eggs bene with prawns and kimchi on a Chinese donut and it was so tasty and presentation was really good. Only issue I had with...",
+          "author": "Joe Cam",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The place looks edgy and trendy.  I feel like this is more a place to have  drinks then a real cafe brunch place.  I find the food to be mediocal.  Th...",
+          "author": "Angie Fong",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love this place. Re-purposed power station (1891). Pleasant rustic feel. Has an ambience and inviting vibe. Seats inside (6 levels) and out. Discreet ...",
+          "author": "Tony Wenz",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brick Lane Melbourne",
+      "cat": "Brunch",
+      "lat": -37.8113938,
+      "lng": 144.9598114,
+      "buzz": 67,
+      "area": "33 Guildford Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Craft coffee & creative brunch options in a bustling cafe-bakery with a vintage ",
+      "summary": "Craft coffee & creative brunch options in a bustling cafe-bakery with a vintage redbrick facade.",
+      "websiteUri": "http://thebricklane.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=2474200547043877019&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 416 198 743",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 2:30 PM",
+        "Tuesday: 7:30 AM – 2:30 PM",
+        "Wednesday: 7:30 AM – 2:30 PM",
+        "Thursday: 7:30 AM – 2:30 PM",
+        "Friday: 7:30 AM – 2:30 PM",
+        "Saturday: 8:00 AM – 2:30 PM",
+        "Sunday: 8:00 AM – 2:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had brunch at Brick Lane and really enjoyed it.\nThe corn waffle was crispy on the outside, soft inside, with a nice natural sweetness — not heavy at a...",
+          "author": "Jenny Sim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Brick Lane Melbourne\n\n🔹 Atmosphere\nLocated down a small laneway near the main road, you need to walk in to find it, so it might take a moment to spot...",
+          "author": "Gu",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A perfect fit into the eclectic Guildford Lane of Melbourne, this cafe offers a yummy menu in an excellent ambience. It is perfect for a team lunch on...",
+          "author": "Ridhy Krishen",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Good Measure",
+      "cat": "Cafe",
+      "lat": -37.8011848,
+      "lng": 144.9666528,
+      "buzz": 67,
+      "area": "193 Lygon St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.goodmeasure.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6061171234962005744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 1:00 AM",
+        "Saturday: 8:00 AM – 1:00 AM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Let me preface this by saying I do not like coffee whatsoever, but Good Measure’s Mont Blanc is the only coffee I have ever craved in my life. Thank G...",
+          "author": "Louise Naylor",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Home of the OG mont blanc lived up to the hype! Coffees were literally the perfect ratio and taste, there is also a hot version which was also delish....",
+          "author": "Rach Myers",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "📍Good Measure, 193 Lygon St, Carlton VIC 3053\n\n@goodmeasuremelbourne\n\nWhen people talk about Mont Blanc, Good Measure is often the one that comes int...",
+          "author": "Anson Wing",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD"
+    },
+    {
+      "name": "Woolworths Qv",
+      "cat": "Takeout",
+      "lat": -37.8103574,
+      "lng": 144.9655342,
+      "buzz": 67,
+      "area": "27 Qv Square",
+      "price": "A$",
+      "rating": "4.3",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.woolworths.com.au/shop/storelocator/vic-melbourne-3304?utm_source=google&utm_medium=organic&utm_campaign=googleplaces&utm_content=woolworths_supermarkets_3304",
+      "googleMapsUri": "https://maps.google.com/?cid=1768042274391724427&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8347 6524",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My go-to store!\n•very conveniently located\n•lots of fresh fruits and vegetables\n•kind and attentive staff- they helped me with paying cash as I was no...",
+          "author": "BA",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "At around 11:30am today, I had a very disappointing experience at the deli counter. I clearly asked for bacon and pointed directly at the exact produc...",
+          "author": "Tony",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Woolworths is my go-to place for groceries! The store is always clean, well-organised, and stocked with fresh produce. I really like how easy it is to...",
+          "author": "dorothy jie ziii",
+          "time": "4 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Yo-Chi",
+      "cat": "Restaurant",
+      "lat": -37.7985493,
+      "lng": 144.967996,
+      "buzz": 66,
+      "area": "194 Faraday St",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yochi.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=5788513431015968533&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9349 3112",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Yochi Carlton is a must-visit for frozen yoghurt lovers 🍦 The self-serve concept is fun, and the topping options are endless. Everything tastes fresh...",
+          "author": "The Nik Take",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yo Chi in Carlton is hands down one of my new favourite dessert spots in Melbourne. The frozen yoghurt here is fresh, creamy, and full of flavour. I h...",
+          "author": "Ella Houssein",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Mog Champ sends his regards.\n\nFirst time having Yo-Chi in Melbourne, usually have it in Sydney. The quality is just as good as expected and the ve...",
+          "author": "The Mog Champ",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brunetti Oro Flinders Lane",
+      "cat": "Italian",
+      "lat": -37.8167025,
+      "lng": 144.96584,
+      "buzz": 62,
+      "area": "250 Flinders Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.2",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Italian cafe known for sweets, serving pizza & housemade pasta in a modern space",
+      "summary": "Italian cafe known for sweets, serving pizza & housemade pasta in a modern space.",
+      "websiteUri": "https://brunettioro.com.au/?utm_source=local&utm_medium=organic&utm_campaign=gmb-listing_flinderslane",
+      "googleMapsUri": "https://maps.google.com/?cid=9900828692384233200&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9069 3169",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 12:00 AM",
+        "Saturday: 7:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "It looks delicious, and the presentation is really excellent. The space is quite large, and the atmosphere is nice, even if the food isn't as flavorfu...",
+          "author": "Aliya Al attar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time dined in with my family and I for mum’s birthday. We enjoyed everything! I can mostly recommend the pizza, desserts and keen to try more. M...",
+          "author": "Makayla",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "⭐️⭐️⭐️⭐️✨ (4.5/5)\n\nVisited Brunetti Oro, Flinders Lane with a friend this weekend and had such a lovely time! ☕🍰 The café itself has an amazing vibe—...",
+          "author": "Nikki Oza",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tori’s",
+      "cat": "Bakery",
+      "lat": -37.8129882,
+      "lng": 144.961502,
+      "buzz": 59,
+      "area": "28 Niagara Ln",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "4.4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.toris.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=115860282328501460&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 468 928 928",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Initially ordered its Iced Strawberry Matcha with whole milk at the total cost of $10 but when I looked at the receipt it said oat milk (not to blame ...",
+          "author": "Alif Fahmi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "strawberry matcha is an 8/10, i like how the strawberry was vibrant red and tasted very fresh! apart from that, i absolutely loved the decor and baker...",
+          "author": "sokhanearyroat ung",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️⭐️⭐️⭐️⭐️ 5/5 – The Best Matcha Strawberry & Cheesecake in Melbourne, Hands Down\nIf you’re a matcha lover, Tori’s in Melbourne absolutely needs to be...",
+          "author": "Aj Proksa",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Soi 38 Melbourne",
+      "cat": "Thai",
+      "lat": -37.8138765,
+      "lng": 144.9669012,
+      "buzz": 58,
+      "area": "38 Royal Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.2",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.soi38.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12042615729900604212&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Thursday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Saturday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM",
+        "Sunday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "would recomend using the QR code to order. Adds much needed photos to the menu.\n\nNice restaurant, dishes were lovely, very very spicy but full of tast...",
+          "author": "Andre Medina",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "one of my favourite thai restaurants in the city. me and my friends always get the ultimate bowl, crying tiger, and deep fried pork belly, never ever ...",
+          "author": "Sabriza Tauramoza",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It truly felt like being in Thailand. The atmosphere was very authentic, and overall, the food was delicious. The longan juice tasted exactly the same...",
+          "author": "Mark",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "Collins Square",
+      "cat": "Restaurant",
+      "lat": -37.8207312,
+      "lng": 144.9501392,
+      "buzz": 57,
+      "area": "727 Collins St",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "843",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 843 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.collinssquare.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=6165200478445391975&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9252 7600",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: Closed",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wonderful square with lots of dining options!\n•my auntie invited me here for lunch\n•very busy but pretty areas!\n•well-decorated for Christmas!\n•has a ...",
+          "author": "BA",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I attended a Christmas work function luncheon at Collins Square event centre. Foods are average which is quite disappointing. Only desserts are nice.",
+          "author": "Catherine Tien",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Collins Square is a stunning modern precinct in Melbourne, featuring sleek skyscrapers, striking architecture, and a vibrant atmosphere. It boasts ove...",
+          "author": "leonardo claver",
+          "time": "a year ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garden State Hotel",
+      "cat": "Bar",
+      "lat": -37.815419999999996,
+      "lng": 144.971164,
+      "buzz": 53,
+      "area": "101 Flinders Ln",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "4.1",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Buzzy hangout with a beer garden & function rooms, offering pub classics, craft ",
+      "summary": "Buzzy hangout with a beer garden & function rooms, offering pub classics, craft beers & cocktails.",
+      "websiteUri": "http://www.gardenstatehotel.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=360063529181640553&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 8396 5777",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 3:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It’s definitely a spot we consider worth the 45-minute wait. Whether it’s a girls’ night, a team gathering, or a spontaneous after-work beer, this pla...",
+          "author": "Cansu Parlak",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such an amazing space! The atmosphere is so calm. Service & food was incredible - we particularly loved the pizza! Great place for lunch with friends,...",
+          "author": "Natasha Lara",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "While the place is quite new and it was buzzing with crowds and live music, the food were very average.\nLamb shoulder - meat was too dry.\nSides colesl...",
+          "author": "KANYA CITTASTHIRA",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "HER",
+      "cat": "Bar",
+      "lat": -37.811498199999996,
+      "lng": 144.96415489999998,
+      "buzz": 48,
+      "area": "270 Lonsdale St",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "3.9",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.her.melbourne/",
+      "googleMapsUri": "https://maps.google.com/?cid=12985829568217743340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 3 9997 0437",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 1:00 AM",
+        "Tuesday: 11:30 AM – 1:00 AM",
+        "Wednesday: 11:30 AM – 1:00 AM",
+        "Thursday: 11:30 AM – 2:00 AM",
+        "Friday: 11:30 AM – 3:00 AM",
+        "Saturday: 11:30 AM – 3:00 AM",
+        "Sunday: 11:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here around 5pm on Tuesday without a booking for their Steak Frites night, but thankfully they still had a high table available for us.\n\nThe stea...",
+          "author": "Josephine Hannah",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here for their $25 steak night and we absolutely LOVED it.\n\nGreat serving size for the price and the meat quality was good. Also tried their brea...",
+          "author": "Isabel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We spent a memorable Christmas Day lunch afternoon here. I want to take this opportunity to thank all the kitchen and front of house team who made our...",
+          "author": "Karen Walsh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    }
+  ]
+}

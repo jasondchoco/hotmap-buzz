@@ -1,0 +1,2846 @@
+{
+  "id": "osaka",
+  "name": "Osaka",
+  "nameKo": "오사카",
+  "lat": 34.6937,
+  "lng": 135.5023,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:11.208Z",
+  "brief": [
+    "<strong>규카츠 모토무라 난바점</strong>이(가) 오사카에서 Buzz 92으로 가장 뜨겁습니다. <strong>이치란 도톤보리점 별관</strong> (Buzz 83)과 <strong>임페리얼 호텔, 오사카</strong> (Buzz 82)이 뒤를 잇고 있습니다.",
+    "오사카의 핫존: Chuo Ward, Kita Ward 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "오사카 인기 카테고리: <strong>일식</strong> (17곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "규카츠 모토무라 난바점",
+      "cat": "일식",
+      "lat": 34.666616999999995,
+      "lng": 135.50197409999998,
+      "buzz": 92,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.8",
+      "reviews": "13.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 13.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.gyukatsu-motomura.com/store/Namba?utm_source=google&utm_medium=GBP_namba",
+      "googleMapsUri": "https://maps.google.com/?cid=14346478757428778963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1722-0646",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2시간동안 기다려서 먹었는데 환상적인 맛이었음. 대기줄이 2개로 나누어 져있고 테이블이 16석밖에 없었음. 그래도 직접 바삭하게 구우는것이 실감 나서 별점 5점을줌.\n별점10점까지있다면 난 무조건 10점에 건다.\n그런데 숫가락이 안보여서 좀불편했지만 맛은 있었고 자동문...",
+          "author": "황인후",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "좌석이 많지않아 대기시간이 제법 길었지만 음식을 먹는순간 기다림의 시간을 완전 망각했네요.\n이제껏 먹어본 소고기중 정말 부드럽고 맛있습니다. 아이도 평소 소고기 질겨서 안먹곤 했는데 제가 이때까지 맛없는 고기를 먹였나봅니다. 엄청 잘먹네요 ㅎㅎ\n\n직원들도 친절하고 활기...",
+          "author": "Jen Teacher",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "고기가 말이 필요없죠. 입에서 살살 녹아요. 중고생들도 구워먹는 재미가 있어 먹는동안 즐거웠어요. 처음엔 고기가 적다했는데 먹다보니 점점 배부르더라고요. 고기 한줄 한줄반 두줄에 따라 금액이 틀려지는데 저랑 중학생은 한줄로 충분했고 아빠랑 고등학생은 한줄반 실컷 먹었네...",
+          "author": "지구에사는나",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 도톤보리점 별관",
+      "cat": "일식",
+      "lat": 34.6684219,
+      "lng": 135.5032242,
+      "buzz": 83,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "8.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 8.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/dotonbori-south/",
+      "googleMapsUri": "https://maps.google.com/?cid=5996734370962942050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1807-2561",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이치란 라멘 본관이 공사중이라 별관으로 왔습니다.\n처음 가면 닷지 자리에 앉을건지 테이블에 앉을건지 물어봅니다.\n닷지 자리가 인기가 많아서 키오스크 주문 줄을 5~10분 기다렸어요.\n\n주문을 하고 2층으로 올라가서 순서대로 빈자리로 앉아서\n자리위에 볼펜으로 면 익힘 정...",
+          "author": "태워니",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "구글 리뷰가 좋아 오전 8시 아침먹으러 방문하였음.\n키오스크에 사람들이 좀 있었지만 웨이팅 없없음.\n여러명은 엘베타고가고 1~2인의경우 계단으로 이동.\n혼자라 계단으로 2층가니 직원이 자리안내해줌.\n본인은 키랑 덩치가 조금있는 편이라 자리가 상당히 좁게 느껴졌으며(대충...",
+          "author": "AhnGoon",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "관광객만 가득있지만!!!\n맛있네요\n한국맵찔이 4단계로 먹으니 얼큰하게 맛있고 반숙계란은 꼭 추가요\n제미나이 황금레시피대로 먹으니 완전 만족이요!!!\n(담백, 마늘 1쪽, 챠슈는 기본만, 반숙계란 추가, 면익힘은 쫄깃이었지만 전 부드러움으로 좋아해서 기본으로 선택이요)\n...",
+          "author": "Asil Park",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "임페리얼 호텔, 오사카",
+      "cat": "레스토랑",
+      "lat": 34.7007884,
+      "lng": 135.51968430000002,
+      "buzz": 82,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "따뜻한 분위기의 객실을 갖춘 강 전망의 우아한 호텔로 식당, 바, 실내 수영장, 사우나를 이용할 수 있습니다.",
+      "summary": "따뜻한 분위기의 객실을 갖춘 강 전망의 우아한 호텔로 식당, 바, 실내 수영장, 사우나를 이용할 수 있습니다.",
+      "websiteUri": "https://www.imperialhotel.co.jp/osaka?cid=gmap_osaka&utm_source=gmap&utm_medium=gmap&utm_campaign=gmap_osaka",
+      "googleMapsUri": "https://maps.google.com/?cid=4039368007260043961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6881-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오래되었지만 잘 관리된 호텔에서 느껴지는 품격이 있음. 브랜드 슬로건으로 일본의 전통적인 환대(“오모테나시(おもてなし)” 정신)를 강조한다더니 정말로 서비스 품질이 아주 좋은곳이라 생각됨.\n비교적 조용한 곳에 위치하고 있어서 그점이 장점이 될수도 단점이 될수도 있음.\n...",
+          "author": "Mincho Park",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역사가 깊은 제국호텔의 오사카 지점입니다. 방은 여타 일본 호텔 처럼 좁으나, 고풍스러운 느낌이 강하게 듭니다. 낡았다는 느낌이 아니라 분위기 있게 오래되었다는 느낌입니다. 서비스도 굉장히 친절하고 근처 강가를 걸을 수 있어서 도심에서 조금 벗어난 한적한 느낌을 원하신...",
+          "author": "몽구스",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스위트룸에서 묵었고 최고의 호텔입니다!!! 너무 친절하고 깨끗했어요 ! 조식은 쏘쏘입니당 ~~~  위치도 관광객 아예 없어서 너무 좋았어요",
+          "author": "안주미 (버블맘)",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다이마루 신사이바시점",
+      "cat": "레스토랑",
+      "lat": 34.6732406,
+      "lng": 135.5009613,
+      "buzz": 78,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "16.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 16.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 인기 매장과 레스토랑이 입점한 활기찬 백화점입니다.",
+      "summary": "다양한 인기 매장과 레스토랑이 입점한 활기찬 백화점입니다.",
+      "websiteUri": "https://www.daimaru.co.jp/shinsaibashi/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=01",
+      "googleMapsUri": "https://maps.google.com/?cid=12525137505886472735&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1781-0000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "포켓몬 과 실바니안은 다이마루 9층입니다.\n면세됩니다. 다만 여행객 백화점 5% 쿠폰은 사용 안됩니다.\n포켓몬은 결제와 동시에 면세되고 나머지는 9층 고객센터가시면 바로 됩니다.\n옆건물 안가셔도 되요.",
+          "author": "오성철 (무엇이든 물어보세요)",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "포켓몬 보러 다이마루 백화점에 왔어요. 9층 캐릭터존 오기전에 지하2층 식품관에서 초밥을 잔뜩 사서 먹었는데 비리고 차가워서 생각보다 별로에요. 특히 연어알 스시와 빨간 생선 스시는 정말 정말 많이 비리니까 참고하세요. ㅠㅜ 저희 4인가족은 돈이 많이 아까웠어요.",
+          "author": "만족과행복",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다이마루 백화점은 캐릭터 굿즈들 종류가 다양해서 좋아요\n지하에는 식품관도 있어 배고프면 밑에 내려가서 먹어도 좋지만 가격대는 약간 감안하셔야합니당\n스누피도 귀엽고 리락쿠마랑 치이카와,커비도 넘넘 이뻐서 다 사고 싶었어요🥺❤",
+          "author": "황인희",
+          "time": "3달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "오사카 뉴오타니 호텔",
+      "cat": "레스토랑",
+      "lat": 34.6908166,
+      "lng": 135.5335447,
+      "buzz": 78,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 6.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "쾌적한 객실을 갖춘 고급 숙박시설로 라운지 바, 세계 음식을 제공하는 레스토랑, 스파, 수영장 2곳이 있습니다.",
+      "summary": "쾌적한 객실을 갖춘 고급 숙박시설로 라운지 바, 세계 음식을 제공하는 레스토랑, 스파, 수영장 2곳이 있습니다.",
+      "websiteUri": "https://www.newotani.co.jp/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=9765881842970281552&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6941-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4일을 있었습니다.\n호텔이 고풍스럽고, 격식 있어 보입니다.\n직원분들이 모두 매우 친절합니다.\n방이 넓어서 좋습니다.\n오래된 호텔이라 객실 일부가 낡았거나, 객실 스타일이 오래된 분위기가 납니다.\n어메니티의 품질도 좋고, 충분히 제공됩니다.\n청소하시는 분들이 최선을 다...",
+          "author": "노재호",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오래되었지만 관리가 매우 잘 되고있는 호텔.\n직원들과 영어로 대화가 원할함.\n직원들이 매우 친절함.\n쿄바시에 걸어가서 술 한잔하기 좋음.\n캐슬뷰, 파크뷰 아니어도 충분히 쾌적함.\n오사카성 가까워서 산책하기 좋음.",
+          "author": "TAEJUN PARK",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "전통의 호텔임. 옛명성만은 못하다해도 여전히 좋은호텔 입니다. 서비스나 시설면에서도 훌륭합니다. 너무 번잡한지역에서 살짝 벗어나 오사카성을 보면서 머물기에 손색없습니다",
+          "author": "SUZIE",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dynamic Kitchen & Bar SUN OBP Twin Tower",
+      "cat": "일식",
+      "lat": 34.6929543,
+      "lng": 135.5313147,
+      "buzz": 77,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional specialties are served in this relaxed spot set in a high-rise prope",
+      "summary": "Traditional specialties are served in this relaxed spot set in a high-rise property with city views.",
+      "websiteUri": "https://www.dynacjapan.com/brands/sun/shops/obp-twintower/?utm_source=google&utm_medium=map&utm_campaign=top",
+      "googleMapsUri": "https://maps.google.com/?cid=16607187488572098340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3164-0307",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:00, PM 5:30~10:00",
+        "화요일: AM 11:00 ~ PM 2:00, PM 5:30~10:00",
+        "수요일: AM 11:00 ~ PM 2:00, PM 5:30~10:00",
+        "목요일: AM 11:00 ~ PM 2:00, PM 5:30~10:00",
+        "금요일: AM 11:00 ~ PM 2:00, PM 5:30~10:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00",
+        "일요일: AM 11:00 ~ PM 3:00, PM 5:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오사카의 마지막 밤을 즐기고 싶어서 일주일 전에 예약하고 왔어요. 해질 때쯤 왔는데 뷰가 환상적이네요.  음식도 정갈하고 맛있게 잘 먹었어요. 오사카에 또 오고 싶게 만드는 식당이에요.  이 식당을 선택한 나를 칭찬했어요.",
+          "author": "혜정(당근김밥)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "멋진저녁야경과 아름다운 음악 잘차려진 음식을 인상적인곳입니다\n직원분들이 음식을 하나 하나 설명해주신것도 좋네요\n친절은 만점입니다\n다만 음식은 제취향은 아닌듯 합니다\n음식들이 전체적으로 차가워요\n물컵에서는 조금 냄새도 났구요(좀 예민하긴 합니다)\n고기는 조금 질겼습니다\n...",
+          "author": "김도완",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1월 14일 점심(다이니믹 키친 & 바)으로 먹음.\n오사카성 구경하다 브레이크 타임 시간이 몇 시인지 우연히 보다가 브레이크 타임 시간이 얼마 안 남은 걸 알고 서둘러 간 곳.\n서둘러 오길 잘 했다는 생각이 들었음.\n음식 하나 하나 너무 맛있었음.\n여행와서 먹은 음식 ...",
+          "author": "여누기",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "규카츠 토미타",
+      "cat": "일식",
+      "lat": 34.6627484,
+      "lng": 135.5039325,
+      "buzz": 77,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5283956538724007843&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 9:00",
+        "토요일: AM 11:00 ~ PM 9:00",
+        "일요일: AM 11:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "월요일 12시에 방문했습니다. 피크타임이라 줄을 40분 정도 섰고, 서서 기다려야 합니다.\n\n카운터석에 앉아 식사했습니다.\n\n고기 양은 일반, 많은 것 으로 나누어 선택할 수 있고, 마 소스를 선택할 수 있어요.\n저는 일반 양에 마소스 있는 것으로 먹었어요.\n고기를 많...",
+          "author": "박정은",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있어요! 현금만 가능합니다. 생각보다 하나도 안느끼하고 잘먹었습니다. 고소한 맛이에요 마소스 처음 먹어봤는데 약간 간무맛? 느낌이었어요 저는 같이 주는 다른 소스들(마늘?향나는 소스랑 간장소스)가 더 입맛에 맞아서 그거먹었습니다. 진짜 맛있어요 수요일 2시쯤에 갔는데...",
+          "author": "부엉",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "5시 50분 도착, 6시 20분 입장.\n고기 원툴 식당!! 공기밥도 나마비루도 흐음.....🤔🤔\n\n메뉴도 굳이 마를 곁들인 3번을 시킬 필요는 없을듯...\n신기한건 보리밥인데 밥 한그릇에 보리쌀이 7알밖에 없었다.(일본은 보리가 비싸서 아꼈나....?)\n\n그래도 맛...",
+          "author": "잘지내맨",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 닛코 오사카",
+      "cat": "테이크아웃",
+      "lat": 34.6739002,
+      "lng": 135.49971050000002,
+      "buzz": 77,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 6.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "쾌적한 객실을 갖춘 깔끔한 숙박시설로 세계 요리를 제공하는 식당과 시내 전망의 최상층 바를 이용할 수 있습니다.",
+      "summary": "쾌적한 객실을 갖춘 깔끔한 숙박시설로 세계 요리를 제공하는 식당과 시내 전망의 최상층 바를 이용할 수 있습니다.",
+      "websiteUri": "https://www.hno.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16895646082966114071&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6244-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "조식은 왜 하루에 한번 밖에 못먹는걸까요..? 세리나 벤케이 모두 정말 맛있었는데 일반적인 뷔페 스타일을 선호한다면 세리나가 더 잘 맞을거 같았어요. 아침 식사에서도 오사카와 일본을 물씬 경험할 수 있기 때문에 호텔 닛코 오사카라면 조식포함 또는 추가구매하시길 강력 추...",
+          "author": "김참치",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "훌륭한 위치와 편리한 쇼핑과 음식점 등에 대해 만족합니다. 명성에 비해 객실 청소나 위생은 괜찮으나 스몰룸에서의 숙박은 많이 힘듭니다.",
+          "author": "Chang Wan Kim (Manhattan21)",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본 호텔중에서도 규모가 큰 호텔입니다.\n연식이 느껴지지만 깔끔하게 청소 정리 되어있습니다.\n어메니티도 스키 로션 클렌징크림 클렌징폼까지 완벽합니다.\n잠옷까지 준비되어있어 짐을 많이 줄일 수 있어요\n무엇보다 위치가 신사이바시 한가운데 다이마루백화점 바로앞이라 어딜가도 ...",
+          "author": "바밤바밤",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다카시마야 오사카",
+      "cat": "카페",
+      "lat": 34.6646089,
+      "lng": 135.50126330000003,
+      "buzz": 77,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "16.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 16.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.takashimaya.co.jp/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=8755743815820642124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6631-1101",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "백화점 지하(또는1층)에서 도톤보리 에비스바시스지 등으로 갈수있고\n나중에 안 사실이지만 3층이 난카이난바역과 연결되어 간사이공항행 기차를 탈수있음.\n\n7~8층 식당가 메뉴 다양하고 깔끔하고 조용히 식사하기 좋았고,\n오꼬노미야끼 먹었는데 맛있었음.\n(지하상가 보관함에 큰...",
+          "author": "YEONHEE CHOI",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "좋은 젓가락을 구매할수있다.\n선물할수있게 개별포장, 봉투를 준다.\n88,000엔 젓가락을 약 7-8% 할인해주었고 현금으로 구매했을때 면세수속도 현금으로 바로 준다.",
+          "author": "Kei Su",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "250619THU\n\n백화점 3층이 난카이난바역과 연결되어 있어 편리함\n\n7층 짐보관 센터에 짐을 맡길 수 있는데\n첫3시간 5백엔, 이후 1시간 마다 1백엔\n\n백화점 내에서 3천엔 이상 물품 구입 또는 식사 후 영수증 제시하면 첫3시간 5백엔 면제해줌\n\n여행 마지막날 호...",
+          "author": "Jason Jang",
+          "time": "9달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "하나다코",
+      "cat": "테이크아웃",
+      "lat": 34.703155699999996,
+      "lng": 135.49798099999998,
+      "buzz": 76,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "문어가 들어간 둥근 반죽을 구워 파와 마요네즈를 얹은 음식인 다코야키를 파는 소박한 식당입니다.",
+      "summary": "문어가 들어간 둥근 반죽을 구워 파와 마요네즈를 얹은 음식인 다코야키를 파는 소박한 식당입니다.",
+      "websiteUri": "http://shinume.com/shop/%E3%81%AF%E3%81%AA%E3%81%A0%E3%81%93/",
+      "googleMapsUri": "https://maps.google.com/?cid=11352409233880323705&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6361-7518",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "재작년 (한시간 넘게 기다려) 포장했을때 맛이 별로라.. ’나만 맛이 없나‘ 싶어 한번 더 도전?!! 확실히 먹고 가는게 낫지만~ 왜 그렇게 줄 서는지 모르겠어요\n\n맥주는 양이 적지만 맛이 있어요!!\n월요일 4:40분에 도착 30분 웨이팅했어요\n타코야끼만 먹었을땐 속이...",
+          "author": "반짝반짝",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오사카에서 여기 먹으러오면 우메다역에서 출구로 안내함. 문제는 출구에서 나오면 구글맵이 길을 알려주는 게 알아볼 수 없게 알려줌. 위로 올라 가라는건지 이해가 안됨. 출구 나오면 경로 안내 무시하셈 바로 오른편에 하나다코 있음. 도착하면 직원분이 웨이팅 안내와 함께 메...",
+          "author": "한수환",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "202/03/05 목 오후 12:24부터 점내 식사 줄 서서 12:38에 타코야끼 전달 받음.\n네기마요 타코야끼는 처음 먹어봐서 신선한 경험.\n타코야끼는 츠키지 긴타코처럼 튀기듯이 바삭한 걸 좋아해서 한 번 먹어본 걸로 만족.\n타코야끼 건내주실 때 나이 좀 있으신 어머...",
+          "author": "Yujin Kim",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "호텔 한큐 레스파이어 오사카",
+      "cat": "레스토랑",
+      "lat": 34.7047014,
+      "lng": 135.4961473,
+      "buzz": 75,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 세련된 호텔로 이탈리안 레스토랑, 바, 헬스장을 이용할 수 있습니다.",
+      "summary": "깔끔한 객실을 갖춘 세련된 호텔로 이탈리안 레스토랑, 바, 헬스장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.hankyu-hotel.com/hotel/respire/osaka?utm_source=googlemybusiness&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=4548582871689473998&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6372-8006",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오사카역과 가깝고 각종 시설들이 호텔건물안에 있어 편합니다. 객실도 깔끔하고 사용이 편히합니다. 지하1층 식당가는 꼭 이용하시기 바랍니다. 현지 직장인들이 많아 일본 현지 분위기를 즐기기에 좋습니다. 결제방식이 가게마다 조금씩 다르니 참고하세요",
+          "author": "이대영",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치가 너무 좋았다. 특히 교토나 고베 등을 방문하는 계획이 있다면 난바쪽보다 이쪽이 편리하다. 주변 대형 몰이 여럿 있는데 나는 쇼핑은 관심이 별로 없지만 무난하고 안심할수 있는 식당가가 몰 지하나 고층에 있어서 편리.\n\n호텔은 키오스크로 체크인 체크아웃 짐보관 서비...",
+          "author": "Keehong Seo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이와 둘이 여행.\n확실히 좁긴 좁지만 정신없이 걷고 피곤한 몸을 누이기에는 불편함 없이 잘 지냈어요\n로비에 커피있고, 객실층 자판기있는곳에 얼음자판기도 있어서 아아도 즐겼어요ㅎ\n한국분이 알려주심ㅋㅋ크..동지애..ㅋㅋ\n가장좋은건 위치에요.\n난바는 시끄럽고ㅜ 유니버셜, ...",
+          "author": "권영주",
+          "time": "4주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "카니도라쿠 도톤보리본점",
+      "cat": "일식",
+      "lat": 34.668799299999996,
+      "lng": 135.5014873,
+      "buzz": 75,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://douraku.co.jp/kansai/honten/",
+      "googleMapsUri": "https://maps.google.com/?cid=10320232838878048301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6211-8975",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "직원분들의 친절도나 분위기나 전체적으로 나쁘지는 않았지만 메뉴를 잘못 고른 탓인지 생각보다 음식들 구성이 많이 아쉬웠다.\n\n돈쓰러 간 거여서 돈은 아깝지 않지만 쓴 돈에 비해 메뉴가 많이 아쉬웠던 건 사실\n\n중간에 알이 꽉차있는 저 게 추가 안했으면 정말 별 거 없다고...",
+          "author": "이지은",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "창가 자리에 앉아 도톤보리를 바라보며 저녁 코스를 즐겼어요.\n직원분들이 정말 친절했고, 메뉴나 먹는 방법을 물어보면 자세히 설명해 주셔서 감사했습니다.\n특히 안경 쓰고 머리를 뒤로 묶으신 직원분의 응대가 인상 깊었어요. (아이스크림 준비해주신분)\n손님으로서 제대로 대접...",
+          "author": "Hyejin Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가족 여행에서 저녁식사 예약해서 먹었습니다.\n두 아들은 세트요리 저와 와이프는 단품으로 이것저것 시켰는데 저는 세트요리보다는 단품 그 중에서도 스키야키 추천합니다.\n위치가 위치인지라 여행의 분위기를 느낄 수 있고 음식도 잘 나와서 만족한 식사였습니다",
+          "author": "Minsoo Choi",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "덴푸라 마키노 난바센니치마에점",
+      "cat": "일식",
+      "lat": 34.6664593,
+      "lng": 135.5019007,
+      "buzz": 74,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "카운터 좌석이 있는 좁은 튀김 가게로 야채와 단백질이 풍부한 재료를 주문 즉시 튀겨 맥주와 함께 맛볼 수 있습니다.",
+      "summary": "카운터 좌석이 있는 좁은 튀김 가게로 야채와 단백질이 풍부한 재료를 주문 즉시 튀겨 맥주와 함께 맛볼 수 있습니다.",
+      "websiteUri": "https://www.toridoll.com/shop/makino/",
+      "googleMapsUri": "https://maps.google.com/?cid=15203998873125917188&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6630-6239",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:30",
+        "화요일: AM 11:00 ~ PM 9:30",
+        "수요일: AM 11:00 ~ PM 9:30",
+        "목요일: AM 11:00 ~ PM 9:30",
+        "금요일: AM 11:00 ~ PM 9:30",
+        "토요일: AM 11:00 ~ PM 9:30",
+        "일요일: AM 11:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "TERRIBLE Service👎 + Nice food = Ruined My Entire Day\n\n직원이 손님이랑 기싸움하려는건지 요리하려는 건지 모르겠음. (특히, 베트남어 하시는 쌍커풀 진한 남자 요리사)\n가게는 이 리뷰를 보고 서비스를 개선하세요.\n현장에서 컴플레...",
+          "author": "전서인",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "3월4일 저녁 5시에 방문했습니다! 대기가 있다는 리뷰가 많아서 서둘러갔는데 대기 하나도 없었고 어떤 리뷰에는 브레이크 타임이 있다고 했는데 없는 것 같아요 들어가니 텐동정식쪽이랑 덴푸라쪽에 다 사람들이 먹고있었어요 그리고 텐동보다 덴푸라가 사람 많고 웨이팅 있었습니다...",
+          "author": "수민",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "미친! 대존맛! K-한국인으로써 느끼한거 물려하은데 여기 존맛탱 ㅡㅡ 평일 13시30분 웨이팅 20분있었지만 완전 기달리만했어요. 튀김 얇고 간장 소스도 넉넉해서 밥 먹는게 부족함 없었고, 안내해주시는 직원분들도 친절하고 한국어도 조금 하셔서 주문할때 편했습니다. 웬망...",
+          "author": "이아영",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "리쿠로 오지상노 미세 난바 본점",
+      "cat": "베이커리",
+      "lat": 34.666126999999996,
+      "lng": 135.501566,
+      "buzz": 74,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rikuro.co.jp/shoplist/134.html",
+      "googleMapsUri": "https://maps.google.com/?cid=9250892613011960260&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 120-572-132",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: AM 9:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "📆 2025-01-30\n\n🏠 りくろーおじさんの店\n(리쿠로 오지상노 미세)\n🗺️ 大阪市 中央区 難波\n🍽️ 陸カフェ四大陸ブレンドコーヒー\n(리쿠 카페 4대륙 블렌드 커피)\n& 数量限定 ふわふわ しぼりたてモンブラン\n(수량 한정 폭신폭신한 갓 짜낸 몽블랑)\n& 超 焼きた...",
+          "author": "더러운캔디",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "난바역쪽으로 가다가 우연히 봤는데 줄이 짧길래 샀는데 너무 맛있어요.\n치즈케익한개1065엔 샀어요. 엄청부드럽고 따뜻해요.",
+          "author": "성은정캘리그라퍼",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "사람도 엄청 많고 갈 때마다 엄청 줄 서있네요..\n치즈케이크 막 나온거 샀는데 정말 푹신푹신에 보들보들 끝판왕~!!!\n케이크 두개사서 하나는 바로먹고 또 하나는 냉장고에 넣어 다음날 먹었는데 그 조차도 맛있었네요...",
+          "author": "Rachel Park",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "아지노야 오코노미야끼",
+      "cat": "일식",
+      "lat": 34.668065,
+      "lng": 135.50097599999998,
+      "buzz": 74,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "풍미 가득한 일본 팬케이크인 전통 오코노미야키를 테이블에서 요리해서 먹는 편안한 분위기의 레스토랑입니다.",
+      "summary": "풍미 가득한 일본 팬케이크인 전통 오코노미야키를 테이블에서 요리해서 먹는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ajinoya-okonomiyaki.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13558371125293422542&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1809-4021",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "혼자 방문했고, 아침 10시 반에 도착하니 줄이 이미 길었습니다. 그래도 다행이 11시 오픈하자마자 식당에 들어가서 바 테이블에 앉아 요리과정을 보며 먹을 수 있어서 너무 좋았어요! 오코노미야끼랑 야끼소바 평이 둘 다 좋아 2개를 시켰고, 둘 다 맛있었지만 야끼소바는 ...",
+          "author": "코코",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오코노미야키 야키소바 먹고 타코야키 추가해서 먹었습니다. 친절하고 음식은 상당히 맛잇었습니다. 점심에 방문했는데 한시간가량 대기한듯. 예약한 사람들은 다른 줄로 빨리 들어가는거 보면서 많이 부러웠습니다.",
+          "author": "광수",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "늘 가지만 맛은 있음\n한국인 종업원 있어서 소통도 편했음\n절대 예약하고 가지 말것\n예약도 줄 섬. 가족여행이라 예약하고 갔는데 예약한 사람들만 따로 줄 세움\n점심 시간 지난 시간이라 줄이 길지 않았는데 예약하고 20분 줄 서서 같이 들어감. 그냥 줄 서서 먹는거랑 차이...",
+          "author": "Jacky Seo",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "포켓몬 센터 오사카 DX",
+      "cat": "카페",
+      "lat": 34.6731719,
+      "lng": 135.5007545,
+      "buzz": 73,
+      "area": "Shinsaibashisuji",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.pokemon.co.jp/shop/pokecen/osakadx/",
+      "googleMapsUri": "https://maps.google.com/?cid=12198195759342313551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4256-1125",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원들의 압도적인 친절함 + 친근함!\n내 아이와 함께 왔다면 아이가 정말로 좋아하고 행복해했을듯\n\n남녀노소 불문하고포켓몬을 아는 사람이라면 누구든 즐길 수 있는 곳!",
+          "author": "민밍모리",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "일부러 할 생각은 아니었지만 어쩌다 보니 오픈런이 되었다. 얼마 지나지 않아 사람으로 붐비는데다 계산줄이 점점 길어짐...야돈을 좋아해서 굿즈를 찾았는데 은근 귀여운 야돈이 여기저기 숨어 있었다. 눈사람 야돈을 하나 더 살걸 뒤늦은 후회가! 계산대에서 자체적으로 면세 ...",
+          "author": "Dabin Lyu",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "포켓몬 좋아하는 사람들은\n\n분명 눈이 휘둥그레 해질겁니다 ㅎㅎ\n\n일반적으로 인기 많은 포켓몬들만 있는게 아니라\n\n정말 여러종류의 포켓몬 굿즈들이 넘칩니다.\n\n포켓몬 좋아하시면 꼭 가보세요",
+          "author": "둥룔",
+          "time": "3달 전"
+        }
+      ],
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 몬토레 그라스미아 오사카",
+      "cat": "레스토랑",
+      "lat": 34.666715499999995,
+      "lng": 135.49617580000003,
+      "buzz": 73,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "소박한 객실 중 일부는 영국 교외풍 인테리어로 꾸며진 세련된 호텔로 레스토랑 3곳을 이용할 수 있습니다.",
+      "summary": "소박한 객실 중 일부는 영국 교외풍 인테리어로 꾸며진 세련된 호텔로 레스토랑 3곳을 이용할 수 있습니다.",
+      "websiteUri": "https://www.hotelmonterey.co.jp/grasmere_osaka/?utm_source=google&utm_medium=mybusiness&utm_campaign=website_mongro",
+      "googleMapsUri": "https://maps.google.com/?cid=11801764483374970226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6645-7111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "난바역과도 가깝고 시설면이나 직원분들 모두 완벽했습니다. 트윈금연 룸은 적당히 넓었고 옷장에 shoe polisher까지 있을만큼 세심합니다. 침대 화장실 모든것이 깨끗하고 다양한 어메니티준비도 완벽하구요.   22층에 로비가 있어서 독특하지만 직원분들 친절하고 체크인...",
+          "author": "Eun Jeong Jang",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오사카 여행은 처음이었는데\n호텔을 많이 고민하다가 몬토레 그라스미아로 결정했습니다.\n\n공항버스 ocat정류장이 바로 옆 건물이어서 공항으로 이동이 정말 편리했어요!\n\n난바역이 가까워서 오사카성과 우메다역으로 가는 동선이 정말 좋았습니다.\n도톤보리도 가까워서 자주 갔어요...",
+          "author": "제제",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "I booked this place because I didn't like the general too narrow accommodation in Japan. I'm very satisfied with the location because I can come all a...",
+          "author": "jaeseong kim",
+          "time": "3주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "HIYORI HOTEL OSAKA NAMBA STATION",
+      "cat": "레스토랑",
+      "lat": 34.6627374,
+      "lng": 135.500701,
+      "buzz": 72,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "정갈한 객실을 갖춘 편안한 호텔로, 이탈리안 레스토랑과 카페가 있으며 해피 아워 음료가 무료로 제공됩니다.",
+      "summary": "정갈한 객실을 갖춘 편안한 호텔로, 이탈리안 레스토랑과 카페가 있으며 해피 아워 음료가 무료로 제공됩니다.",
+      "websiteUri": "https://namba.hiyori-hotel.jp/?utm_source=GBP&utm_medium=GBP&utm_term=GBP&utm_content=GBP&utm_campaign=GBP",
+      "googleMapsUri": "https://maps.google.com/?cid=1851029144805162681&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6643-5280",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "난카이난바역에서도 가까워서요\n간사히 공항에서 라피트타고\n숙소 찾아오기 너무 편했어요!!\n숙소에서 도톤보리에서도 많이멀지도 않아서 걸어갈수 있는 거리에요\n저는 오사카여행으로 3박4일  동안 지냈는데도 불편함이 별로 없었어요 직원분들도 응대친절하게 해주시고요 한국어 하실줄...",
+          "author": "엽기토끼",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "발렌타인데이라서 초콜렛을 선물받고 기분좋게 체크인\n친절한 직원들의 응대가 좋았습니다.  한국인 멋진 직원분이 있어서 반가웠습니다!  일본인 직원분들도 한국어 소통도 매우 잘하고 꼼꼼하게 알려줘서 좋았습니다!\n난카이 난바와 무척 가깝습니다. 그래서 첫 오사카 여행 오시는...",
+          "author": "UJ0219",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아이둘과 오사카여행\n난카이난바역에서 도보5분 대신 도톤보리까지는 아이들 걸음으로 걸어서 15분~20분정도\n하지만 타코야키만들기체험 오차즈케 야식제공에 어메디티 셀프로 필요한만큼 챙겨갈 수있고 체크아웃은 방키만 로비에 있는 함에 넣기만 하면 끝임.\n성함은 모르지만 나이 ...",
+          "author": "이영주",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다이마루 우메다점",
+      "cat": "레스토랑",
+      "lat": 34.701789,
+      "lng": 135.4965763,
+      "buzz": 72,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 6.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.daimaru.co.jp/umedamise/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=06",
+      "googleMapsUri": "https://maps.google.com/?cid=198368065973321956&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1780-0000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "프라레일샵이 13층에 있습니다.\n구글(책도) 설명에는 5층으로 되어있어 당황했습니다.\n다만 면세 및 게스트할이 안됩니다.\n13층에 포켓몬샵에 사람 엄청 많네요.\n지하 식품관-도시락 등을 파는곳-은 좀 작아요. 늦게가서인지 스시는 못샀지만, 규동, 가라아게 할인받아 샀고...",
+          "author": "나하나",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "13층이 맞는지 모르겠는데\n아마 제 기억으로는 무기와라 스토어, 닌텐도 스토어, 포켓몬센터 등등 있습니다\n귀여운 것도 많이 파니\n좋아하는 애니메이션이 있거나 그러면 한번쯤은 와보는 것도 좋습니다",
+          "author": "여행객",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "오사카 여행가면 난바와 우메다역이 왜 마궁인지 새삼 깨닫게 되는 크기 입니다. 우메다에서 오사카역 통해 다이마루로 들어갔고요. 예약은 실패했지만 엑스포 기간 한정 건담 팝업이 있다고 하여 구경만 하고 왔습니다. 그거 말고도 캡콤 팝업, 포켓몬 센터, 닌텐도 오사카 등 ...",
+          "author": "Jeonghan Lee",
+          "time": "8달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "551 호라이 본점",
+      "cat": "중식",
+      "lat": 34.6664051,
+      "lng": 135.5013457,
+      "buzz": 72,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "만두, 정식, 딤섬을 주류 무제한 서비스와 함께 즐길 수 있습니다.",
+      "summary": "만두, 정식, 딤섬을 주류 무제한 서비스와 함께 즐길 수 있습니다.",
+      "websiteUri": "https://www.551horai.co.jp/shop/list/13/",
+      "googleMapsUri": "https://maps.google.com/?cid=2120556066066794875&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6641-0551",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:30",
+        "화요일: 휴무일",
+        "수요일: AM 10:00 ~ PM 9:30",
+        "목요일: AM 10:00 ~ PM 9:30",
+        "금요일: AM 10:00 ~ PM 9:30",
+        "토요일: AM 10:00 ~ PM 9:30",
+        "일요일: AM 10:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유명 만두집이라 기대 갖고 근처까지 갔는데 이 만두집 때문에 주위가 엄청 활기찼다.\n\n점원들은 모두 웃으며 응대하고 기운이 넘쳤다\n많이 팔리는만큼 안에서도 열심히 만드신다\n\n니쿠망이랑 딤섬 10개 먹어봤는데\n\n니쿠망은 엄청 맛있고 보일 때마다 사먹으려고 한다\n만두피가 ...",
+          "author": "김승용",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "디게 맛있는지는 모르겠고\n왕만두, 군만두랑 슈마이 다 만두맛입니다.\n유명하대서 가봤네요. 줄이 길었지만 빨리 줄어들어요.\n\n왕만두피는 부드럽고 폭신, 달달한맛,\n군만두는 팬에 잠시 들렀다만 나온것 같은 비주얼,\n슈마이는 다른 조금 비싼메뉴로 어쩐일인지\n다른게 들어있네요...",
+          "author": "유현주",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "테이크아웃 했고요 찍먹으로 기본만두 두개 먹어 봤는데 만두피는 살짝 두꺼운 찐빵느낌이며 속은 담백하면서 단맛이 있는 맛입니다 개인적으로 경험으로 맛보는건 좋지만 줄서서사먹을 맛은 아닌거 같습니다",
+          "author": "SJ",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 라멘",
+      "cat": "일식",
+      "lat": 34.6742741,
+      "lng": 135.50189129999998,
+      "buzz": 71,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/shinsaibashi/",
+      "googleMapsUri": "https://maps.google.com/?cid=9302434002850131002&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2625",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ AM 6:00",
+        "토요일: AM 10:00 ~ AM 6:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오사카 도착 첫날 첫 식사로 이치란 먹고 너무 맛있어서 여행 마지막 날 또 갔어요. 첫날 라멘은 사람들의 추천대로 마늘 1쪽에 매운맛 5단계로 먹었는데 얼큰한게 정말 맛있어서 계속 생각이 났고, 떠나기 전에 또 가서 매운맛만 4로 줄여 먹었더니 생각보다 얼큰하지 않아 ...",
+          "author": "코코",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "6시 넘어서 갔는데 1시간 웨이팅이 있어서 절망했지만 무조건 먹어야겠어서 번호표 뽑았구요. 신사이바시 아케이드 구경하면 시간 잘 가요. 거기에 브랜드 운동화도 많고 백화점도 있어서 시간 보내기 가능해요. 그리고 뽑고나서 알림이 오니까 안심됐어요. 생각보다 친절했고요. ...",
+          "author": "권미정",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "화요일 오전 열시 반쯤 방문했는데도 10분 정도 대기 했너요.\n자리는 칸막이 있는  1인 좌석으로 되어 있는데 이런 좌석에서 라멘을 먹는게 낯설고 특별했어요.\n어른과 초등 고학년 아이 모두 맛있게 먹었습니다.\n반숙 계란은 무조건 추천합니다.",
+          "author": "yewon hong",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "토호시네마 난바본관",
+      "cat": "아메리칸",
+      "lat": 34.6654408,
+      "lng": 135.5013812,
+      "buzz": 71,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hlo.tohotheater.jp/net/schedule/032/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=15750865606414245844&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5043",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "팝콘 냄새가 너무 향기로운 곳\nIMAX나 4D관도 있어서 자주 방문하게 된다",
+          "author": "TAEYOON KIM",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "아... 볼륨이 너무 커서 귀가 아픕니다.\n그런데 또.. 너무 더워요 ㅠ\n땀이 줄줄...\n이런건 좀 컨트롤 해주세요 ㅠㅠ\n팝콘 겁나 짭니다;; 참고하세요\n콜라는 얼음이 반입니다.\n가격은 IMAX　기준 2,600엔 ㅠ",
+          "author": "Minsu KIM",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오등분 신극장판이랑 그대들 어떻게 살 것인가 보러갔어요\n저녁 8시부터 레이트 요금 적용돼서 1500엔이고 이용법은 한국극장이랑 비슷해요\nimax 한국이랑 다르게 별로 안커요!! 굳이 싶었어요\n기계로 예매할수 있고 현금 사용가능해요\n같은층에 작게 굿즈 파는곳도 있어요!!...",
+          "author": "정미정",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "후쿠타로",
+      "cat": "일식",
+      "lat": 34.6655916,
+      "lng": 135.504538,
+      "buzz": 70,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "작지만 북적이는 체인점으로 신선한 고기와 생선으로 만든 오코노미야키를 선보입니다.",
+      "summary": "작지만 북적이는 체인점으로 신선한 고기와 생선으로 만든 오코노미야키를 선보입니다.",
+      "websiteUri": "https://2951.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=806559085317412531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6634-2951",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 5:00~10:45",
+        "화요일: PM 5:00~10:45",
+        "수요일: PM 5:00~10:45",
+        "목요일: PM 5:00~10:45",
+        "금요일: PM 5:00~10:45",
+        "토요일: PM 12:00~10:45",
+        "일요일: PM 12:00~10:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "항상 웨이팅이 있는 인기가게입니다.\n대표메뉴인 오코노미야끼와 네이야끼를 주문하였습니다.\n대파나 파전을 좋아하시는 분이라면 네이야끼를 추천드립니다.\n아삭하고 향긋한 대파향이 느껴져서 맛있었습니다.",
+          "author": "빈자리",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "2025.12.13 방문\n\n우연히 지나가다가 대기줄을 보고 찾은 오코노미야끼 맛집!!\n\n- 새우 오코노미야끼\n- 돼지고기 야끼소바\n\n점심시간이었지만 운이 좋았는지\n20분 정도 기다려서 들어갈 수 있었고,\n바 자리에서 음식 만드는 걸 바로 볼수있었다\n\n야끼소바는 10분 ...",
+          "author": "Jessie Y",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10년전에 오고 드디어 다시왔네요!! 난바는 무조건 여기 오코노미야끼에요! 한국에서 항상 그리웠던 맛!\n진짜 찐 분위기 좋고, 맛나고, 현지인들의 퇴근맛집!\n야끼소바는 처음먹었는데 진짜 추천이고, 오코노미야끼는 믹스 ,해물드세요 진짜 해물 푸짐!\n나마비루에 오꼬노미야끼...",
+          "author": "쏜대표",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "SOT COFFEE ROASTER - Osaka Tenmabashi",
+      "cat": "카페",
+      "lat": 34.6858163,
+      "lng": 135.51501249999998,
+      "buzz": 69,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sotcoffee.jp",
+      "googleMapsUri": "https://maps.google.com/?cid=15361161054551635126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 800-808-8288",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 7:00",
+        "화요일: AM 8:00 ~ PM 7:00",
+        "수요일: AM 8:00 ~ PM 7:00",
+        "목요일: AM 8:00 ~ PM 7:00",
+        "금요일: AM 8:00 ~ PM 7:00",
+        "토요일: AM 8:00 ~ PM 7:00",
+        "일요일: AM 8:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "커피 맛있으나 40분 넘게 기다림. 평일 오후라 사람 없었음 나중에 주문 한팀은 5분 만에 나오는데 우리 주문 누락 된 거 같음. 그러나 커피 맛있음.  드립 커피 좋아하시는 분들은 오사카성 들렸다가 가볍게 산책하면서 들리기 좋을 듯.\n\n엘 파라이소 리치 커피 한국에서...",
+          "author": "정혜똥",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "최근에 마신 커피 중 최고중의 하나다.\n단맛,쓴맛,고소함,바디감 모든 맛이 느껴진다.\n가까운 곳에 있는 케이크 전문점에서 포장해서 같이 먹기를 권장한다. 이 케이크 전문점 또한 최고중 하나다.",
+          "author": "S.H. Shin (Moon night of Silla)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오사카성에서 거리가 멀지만\n그 먼거리를 걸어올만큼 커피의 맛과\n카페 분위기가 훌륭한곳이예요.",
+          "author": "이수비",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "프리미어 호텔 -캐빈 프레지던트- 오사카",
+      "cat": "레스토랑",
+      "lat": 34.6972455,
+      "lng": 135.51067179999998,
+      "buzz": 69,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "지하철역 옆에 자리한 세련된 호텔로 캐주얼하고 세련된 레스토랑, 회의 공간, 무료 Wi-Fi를 이용할 수 있습니다.",
+      "summary": "지하철역 옆에 자리한 세련된 호텔로 캐주얼하고 세련된 레스토랑, 회의 공간, 무료 Wi-Fi를 이용할 수 있습니다.",
+      "websiteUri": "https://cabin.kenhotels.com/osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=9098021643788265576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6363-1201",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이 포함 3명 가족여행 숙소였습니다. 위치는 지하철역 입구 바로 앞이여서 이동하기 좋습니다. 3인 숙소 찾기가 참 어려운데(대부분 트윈이나 더블에 엑스트라베드) 여기는 더블베드+싱글베드로 되어 있어 모두 편하게 잤습니다. 매트리스도 적당히 단단해서 가족 모두 꿀잠 잤...",
+          "author": "Bear Black",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오사카 두 번 방문에 두번째 숙박.\n이번엔 3박했습니다. 갈때마다 객실이야 뭐 워낙 깔끔하고, 창문도 커서 너무 좋습니다. 어메니티는 1층에 두둑히 쌓여있고 청소도 매일 깔끔하게 해주십니다.\n3층엔 코인세탁룸 있고 1층에서 동전교환가능.\n2층 레스토랑에서는 6:30~1...",
+          "author": "안승환",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "작년에 갔었는데 앨범을 보다가 호텔 사진이 있어서 리뷰를 남겨요! 당시에 밤 늦게 도로 공사 중이어서 약간 시끄러웠던 기억은 있지만 숙소 자체는 너무나 좋고 특히 뷔페가 아주 만족스러웠습니다. 뷔페 건강주스가 정말 맛있었는데 아직도 메뉴에 있나요? 다음에도 오사카를 가...",
+          "author": "hoho",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "스시 사카바 사시스 난바점",
+      "cat": "일식",
+      "lat": 34.6670162,
+      "lng": 135.5051444,
+      "buzz": 68,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥6,000",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17374332037517770750&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6214-5230",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스시는 참 맛있습니다. 특히 참치김초밥 너무 맛있어요. 그리고 생맥주가 오사카에서 먹었던 생맥주중 가장 제취향이었습니다. 근데 나이드신 여성 서버분이 제가 외국인이라 그런지 반말로 말씀하시더라구요. 별로 기분 좋진 않았습니다. 외국인도 일본인 응대할때와 마찬가지로 해주...",
+          "author": "Scooterology Shm",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "하도 유명하다고 해서 50분 대기 후 들어갔는데\n엄청난 맛은 아닌듯..\n참치뱃살은 원래도 살살 녹기 때문에 밥으로 판단해 봤는데 밥이 그닥인 느낌이었음...\n입구부터 비린내가 많이 났는데 원인은 새우 같음.. 새우육회에서 그 냄새가 나는것 같았고 맛도 그닥..\n와규는 ...",
+          "author": "김태연",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "✔️2025년 9월 말 방문\n후쿠오카에서 맛있게 먹었던 초밥집\n스시사카바 사시스!! 오사카에서도\n방문했는데 오사카가 더 저렴했어요\n참치뱃살은 여전히 맛있었네요🤍\n봉은 후쿠오카가 더 맛있는 듯 ??\n여행 중에 2번 방문했는데 확실히\n식사시간에 맞춰가면 웨이팅이 길어요",
+          "author": "씬",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "츠루통탄 소에몬쵸점",
+      "cat": "일식",
+      "lat": 34.6692112,
+      "lng": 135.50598309999998,
+      "buzz": 68,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tsurutontan.co.jp/shop/soemoncho/",
+      "googleMapsUri": "https://maps.google.com/?cid=12563860394098208989&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6211-0021",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 6:00",
+        "화요일: AM 11:00 ~ AM 6:00",
+        "수요일: AM 11:00 ~ AM 6:00",
+        "목요일: AM 11:00 ~ AM 6:00",
+        "금요일: AM 11:00 ~ AM 8:00",
+        "토요일: AM 11:00 ~ AM 8:00",
+        "일요일: AM 11:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행 마지막날 아침 우동이 먹고싶어서\n11시 오픈런했습니다.\n10시45분부터 줄섰는데 2번째 대기였습니다.\n15분사이에 대기인원이 엄청 많이 생겼지만\n내부가 굉장히 넓고 좌석수가 많아서\n다들 금방들어갈 수 있더라고요\n\n저는 착석하자마자\n유부우동 1.5배\n냉우동과 튀김 ...",
+          "author": "Lavy Eom",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "리뷰가 좋아서 40분 기다려서 들어가서 우동, 모둠 튀김, 소고기 우엉 치즈 튀김을 시켰어요. 우동이랑 모둠 튀김은 그냥 평범했습니다. 우동의 양이 많아 배가 많이 고픈 상태에서 우동을 먹고 싶다면 가볍게 먹기엔 괜찮을수도 있다고 생각했습니다.\n소고기 우엉 치즈 튀김이...",
+          "author": "Chloe Lim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제가 총대매고 한국인으로써 리뷰 달겠습니다\n양 설명이 없어서..들어가면 자리 안내해주시고 자리에 있는 키오스크로 주문하는데 우동 면굵기 설정과 양 설정이 있어요\n굵기는 굵은면 하시고 양이 문제인데 양은 사진에 보이는 나무 통에 들어있는게 1개(260그램) 차가운 얼음위...",
+          "author": "정이",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "미야코 시티 오사카혼마치",
+      "cat": "레스토랑",
+      "lat": 34.6797994,
+      "lng": 135.5067238,
+      "buzz": 67,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 세련된 호텔로 레스토랑과 라운지를 이용할 수 있으며 일부 객실에서는 시내가 보입니다.",
+      "summary": "깔끔한 객실을 갖춘 세련된 호텔로 레스토랑과 라운지를 이용할 수 있으며 일부 객실에서는 시내가 보입니다.",
+      "websiteUri": "https://www.miyakohotels.ne.jp/hommachi/",
+      "googleMapsUri": "https://maps.google.com/?cid=5095975291468783110&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6263-0385",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "니뽄바시역에서 좀 떨어진 곳이라 조용하고\n북적되지 않는 차분한 호텔.\n주변 현지마트도 있고, 편의점 도 있어서 좋았습니다\n\n호텔 회원가입도 하면 연장체크아웃(12시)도 가능해요\n중요한건 객실이 조용하고\n침구에서 (특유한 표백제??)냄새가 전혀 안났어요\n그부분이 너무 굳...",
+          "author": "KIMスウヨン",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "가격대비 방이 너무 작아도 괜찮으면 좋음. 걸어서 20분 도톤보리. 근데 그냥  개인적인 생각으론 어차피 교통비 생각하고 간거라면… 어나덜 찾는것도 괜찮음. 편의점에서 산것을 먹을 공간이 없음. (방에 테이블이 있는데 장기투숙객에겐 작았음.)",
+          "author": "Jeongho park",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무너무 좋았어요! 양치하다가 컵을 놓쳐서 깨뜨렸는데 괜찮다고 해주셔서 감사했어요\n다음에 오사카 오면 또 올 것 같아요. 주변에 편의점도 있고 이온atm도 가까워서 정말 좋았습니다!",
+          "author": "박현지",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Royal Park Canvas Osaka Kitahama",
+      "cat": "카페",
+      "lat": 34.6909208,
+      "lng": 135.5069232,
+      "buzz": 67,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "무료 Wi-Fi, 세련된 카페 겸 바, 24시간 피트니스 센터를 이용할 수 있는 실용적인 호텔입니다.",
+      "summary": "무료 Wi-Fi, 세련된 카페 겸 바, 24시간 피트니스 센터를 이용할 수 있는 실용적인 호텔입니다.",
+      "websiteUri": "https://www.royalparkhotels.co.jp/canvas/osakakitahama/",
+      "googleMapsUri": "https://maps.google.com/?cid=6543990710798281602&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6220-1111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "크리스마스때라 창문으로 벽보이는 방을 피할려고 디럭스 더블룸 시티뷰라고 분명히 써있어서 예약했는데  직원분이 시티뷰가 아니라고 해서 한참\n로비에 서서 설명해야 했습니다.\n아고다 문제인지 호텔 문제인지 모르겠지만 예약한걸 보여드려도 직원분이 계속 시티뷰가 아니라고 해서 ...",
+          "author": "OK Y",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Young&Casual함이 특징인 숙소입니다. 지하철 역에서 숙소까지 바로 이어진 계단이 있을 정도도 위치가 좋습니다. 숙소 바로 앞에 산책로가 엄청 잘 조성된 섬이 있는데 아침이나 밤에 산책하기 너무 좋았습니다.\n\n방 크기는 꽤 작지만 전반적인 부대 시설이 좋아 용서...",
+          "author": "김종민",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "별 하나 뺀 이유는 객실 안 인테리어가 저하고는 잘 맞지 않는거 딱 하나.\n위치 깡패. 바로 아래 지하철 역과 편의점.\n이제는 뻔한 오사카 번화가가 별로이거나 밤에 조용히 지내고픈 분들에겐 최고. 그렇지만 근처에 있을건 다 있음. 카페 ,식사, 산책, 괜찮은 관광지 및...",
+          "author": "GoQuma",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 우메다시바타점",
+      "cat": "일식",
+      "lat": 34.705546999999996,
+      "lng": 135.49757599999998,
+      "buzz": 66,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/umeda-shibata/",
+      "googleMapsUri": "https://maps.google.com/?cid=12867106344743023226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2579",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "일본은 많이 방문했지만 이치란은 처음 가보았습니다. 현지인들은 자신만의 동네 맛집 다닌다던데 이해는 갈거같아요. 누구나 좋아할 무난한맛의 라멘이지만 가격과 현지 라멘을 생각하면... 라멘의 본고장나라라 맛집이 진짜 많아서 한번 경험하기 좋은 이치란이었습니다🫠\n웨이팅은...",
+          "author": "정나미있는 하루",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "도톤보리에도 이치란이 있는데 주변에 쇼핑몰을 구경하기 위해 도톤보리에서 여기까지 지하철 타고 가서 먹었는데요. 웨이팅은 있었으나 그리 오래 기다리지는 않았어요. 개인적으로 제 입맛에는 평범했으며 서울에서도 먹을 수 있는 그런 맛이었어요~^^;; 다만 우메다시바타점은 식...",
+          "author": "하이제이 Hi - J",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "엄청난 대기가 있었지만 참고 기다려 맛있는 라멘을 먹었다.\n\n세세하게 메뉴를 선택하고 나온 라멘은 맛이 좋았다.",
+          "author": "Bart Chang",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 우메다한큐히가시도리점",
+      "cat": "일식",
+      "lat": 34.7027281,
+      "lng": 135.5029438,
+      "buzz": 64,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/umeda-hankyu/",
+      "googleMapsUri": "https://maps.google.com/?cid=5962647570248382069&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2490",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 6:00",
+        "화요일: AM 11:00 ~ AM 6:00",
+        "수요일: AM 11:00 ~ AM 6:00",
+        "목요일: AM 11:00 ~ AM 6:00",
+        "금요일: AM 11:00 ~ AM 6:00",
+        "토요일: AM 11:00 ~ AM 6:00",
+        "일요일: AM 11:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "[음식]\n이치란라멘(Ichiran ramen) ★★★★\n국물의 농도나 면의 익힘을 고를 수 있는 돈코츠 라멘이다. 맵기를 냅다 x10해버렸더니 고춧가루 풋내가 살짝 난다. 국물의 맛을 위해 적당한 맵기로 고르는 것을 추천. 다른 라멘집과 비교했을때 차슈의 퀄리티가 그리...",
+          "author": "름식",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오사카 도착한 첫날 점심! 역시 이치란 맛있긴 하다.\n평일 2시 정도인데도 외국인 반 일본인 반 정도의 대기.\n밖에서 대기할 때는 엄청 더웠지만, 실내에도 줄이 있어서 약간 시원하게 대기 가능.\n요리 스타일 선택 가능. 풍부한맛 맵기1단 이정도로 하면 깊은 국물맛을 느...",
+          "author": "SJ",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우메다에 있는 이치란 지점 중에서 여기가 대기가 제일 짧다는 말이 있어서 다녀왔어요 !!\n근데 확실히 시바타점보다는 대기가 짧아요\n이치란은 어딜가서 먹어도 같은 맛이라서 대기 짧은 여기 괜찮은 것 같아요.\n\n근데 가게가 무척 협소하고, 약간 호스트바 많은 유흥가? 골목...",
+          "author": "라멘먹고살찐이",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Lively Osaka Honmachi",
+      "cat": "바",
+      "lat": 34.6828297,
+      "lng": 135.507686,
+      "buzz": 63,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "995",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 995건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 현대적인 호텔로 바, 레스토랑, 테라스, 라운지를 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 현대적인 호텔로 바, 레스토랑, 테라스, 라운지를 이용할 수 있습니다.",
+      "websiteUri": "https://www.livelyhotels.com/thelivelyosaka/?utm_source=google&utm_medium=gmb&utm_campaign=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=15782742866602751444&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3138-1988",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "호텔 분위기도 엄청 좋고 세련됐어요\n직원분들도 엄청 친절하시고 영어도 잘하셔서 소통도 문제없었구용 ~\n객실 또한 깨끗하고 넓어서 다음에도 오면 꼭 다시 이용할 숙소!!",
+          "author": "시온",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "프론트 직원분들 거의 외국인분들이라 영어가 잘통해서 너무 편했어요! 룸이 사진보다 작을까봐 걱정을 좀 했는데 크기도 너무 괜찮고 깨끗해서 편하게 잘썼습니다~! 일정이 바빠서 호텔 1층에 있는 식당?바 같은 곳은 이용을 못해봤는데 투숙객이 아닌 현지인들도 꽤 많이 오는 ...",
+          "author": "Sujeong Lee",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아랫층은 카페. 루프탑도 좋은데 본인은 못가봤습니다..\n장점:룸 컨디션 좋음, 침구 상태 상, 츄리닝 줌, 채광, 뭐 먹기 좋은 넓은 탁상. 위치도 좋아요.\n도톤보리까지 택시로 8백엔 나왔어요. 좋아요.\n특이한 디자인이라 사진상으로 나온것 말고도 공간이 넓게 있었는데 ...",
+          "author": "강규이",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ASAKARA GOOD STORE",
+      "cat": "아메리칸",
+      "lat": 34.6784253,
+      "lng": 135.5251265,
+      "buzz": 63,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.6",
+      "reviews": "598",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 598건",
+          "time": "1d"
+        }
+      ],
+      "menu": "트렌디한 분위기가 느껴지는 아늑한 카페로 종일 조식 메뉴와 샌드위치, 밀크셰이크를 맛볼 수 있습니다.",
+      "summary": "트렌디한 분위기가 느껴지는 아늑한 카페로 종일 조식 메뉴와 샌드위치, 밀크셰이크를 맛볼 수 있습니다.",
+      "websiteUri": "https://asakara-gs.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5977027880276584335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6467-4009",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 6:00",
+        "화요일: 휴무일",
+        "수요일: AM 8:00 ~ PM 6:00",
+        "목요일: AM 8:00 ~ PM 6:00",
+        "금요일: AM 8:00 ~ PM 6:00",
+        "토요일: AM 7:00 ~ PM 6:00",
+        "일요일: AM 7:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아늑하고 아기자기한 분위기에요. 혼자 와도 전혀 어색하지 않고 아사이볼 진짜 맛있어요. 아사이볼에 메이플시럽 뿌려져있어서 꿀추가 안해도돼요.",
+          "author": "eugene",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인 한명도 못봄\n그도 그럴게 좀 붐비는 지역에서 거리가 꽤 있음 아사이볼이 제일 유명해보였지만 내 눈엔 망고 산도가 더 들어와서 후기 하나 없는 망고 산도로 주문.\n결론은 너무너무너무 맛있고 양도 꽤 푸짐해서 행복한 디저트 타임이였다.. 💛\n다음에 오사카 가면 또...",
+          "author": "소윤최",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국어를 할 수 있는 직원분이 계신가? O\n카드가 사용 가능한가? O\n일본어를 못해도 소통이 가능한가? O\n음식이 맛있는가? O\n정말 추천드려요. 일본에 와서 일본 음식만 먹어야지 라고 생각했는데 제일 맛있게 먹은 식당이예요. 현지 일본인분들, 특히 여성분들이 많이 오...",
+          "author": "Dae Woong Oh",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "스타벅스 오사카성공원 모리노미야점",
+      "cat": "카페",
+      "lat": 34.6831904,
+      "lng": 135.5317644,
+      "buzz": 63,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-1592/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=1592",
+      "googleMapsUri": "https://maps.google.com/?cid=17190691925475213724&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6910-1645",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:00",
+        "화요일: AM 7:00 ~ PM 9:00",
+        "수요일: AM 7:00 ~ PM 9:00",
+        "목요일: AM 7:00 ~ PM 9:00",
+        "금요일: AM 7:00 ~ PM 9:00",
+        "토요일: AM 7:00 ~ PM 9:00",
+        "일요일: AM 7:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본오사카성을 오게되어서 입구에 오자마자 들어오게 되었어요. 정확히 커피를 한잔하는데 5분간 눈이 펑펑 오네요. 분위기도 좋고 쿠키나 베이커리류도 맛있네요. 한가지! 사람이 너무 많아서 주문할때 입구밖에서...그리고 의자에 앉으려면 엄청난 눈치게임이 시작됩니다. ^^;",
+          "author": "오푸TV",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "외국인임에도 불구하고 친절하고 편하게 응대해주셨어요\n커피와 케이크 맛이야 한국에서 보지 못하던 음식들을 먹으니 더할나위 없이 좋았고요\n\n공원 한가운데까지는 아니더라도 녹림 사이에 있는 카페에서 쉬니 좋았습니다\n청소 캠페인을 하고 있어서 칭찬해주고 싶은 마음은 덤",
+          "author": "민밍모리",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "많이 다녀본 스타벅스 중 가장 마음에 들었던 장소였습니다. 위치는 공원 입구에서 100m 들어가면 좋은 자리에 위치해 있어서 앞이 탁 트여서 좋습니다. 늦은 시간에 방문했음에도 자리가 꽉 차여 있습니다. 기념품도 독특한게 있어서 구매하기 좋은 거 같아요. 디저트도 기존...",
+          "author": "소소한한라봉 (소소)",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "GRAND GREEN OSAKA",
+      "cat": "레스토랑",
+      "lat": 34.7024579,
+      "lng": 135.4913958,
+      "buzz": 62,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "922",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 922건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://umekita.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7593428275278623927&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "그냥 작은 잔디밭이에요. 날씨 좋고 시간 여유 많으면 잠시 앉아서 쉬어도 좋구요  어린 애들은 발못 정도 물에 잠긴채로 걸을수 있어요.",
+          "author": "WOOHYUK YUN (DFDC_Boss)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "앞으로 오사카 여행의 중요 랜드마크 중 한 곳으로 급부상할 것 같습니다. 빌딩숲 한가운데 자리한 녹색 잔디와 분수를 포함한 광장이 매우 인상적입니다. 아이를 동반한 가족들이 시간을 보내는 모습도 보기 좋습니다. 우메다 스카이빌딩도 한눈에 같이 들어오는데, 광장을 둘러싸...",
+          "author": "Hansaem Samantha Kim",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "도심 속에서 힐링이 되는 공간이에요.",
+          "author": "Fwan Lee",
+          "time": "1주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Magic Cafe & Bar Shinsekai",
+      "cat": "바",
+      "lat": 34.6504792,
+      "lng": 135.5065119,
+      "buzz": 62,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.7",
+      "reviews": "160",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 160건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.magicshinsekai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9290898958369899818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4395-5441",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 6:00~10:00",
+        "수요일: PM 6:00~10:00",
+        "목요일: 휴무일",
+        "금요일: PM 6:00~10:00",
+        "토요일: PM 2:00~10:00",
+        "일요일: PM 2:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평소 마술에 관심이 있어서 방문했습니다\n제가 방문시 한국사람은 전혀 없었어요\n일본어가 안되지만 간단한 영어랑 어플통역을 하여 보는데 큰 지장은 없었습니다\n총 1시간정도 관람한거 같고 여러 마술사 분이 계시고 돌아가면서 2~3가지 마술을 보여주시고 다른 마술사분이랑 교대...",
+          "author": "누구?",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 놀랍고 아름다운 곳이에요. 오사카에 가신다면 꼭 한번 방문해 보시길 강력 추천합니다.",
+          "author": "Deus Castillo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "마술에 관심 있는 분이라면, 어떤 종류의 마술이든 이곳은 당신에게 완벽한 곳입니다. 단 1,000엔으로 프로 마술사들의 30분짜리 클로즈업 마술을 즐길 수 있습니다. 엔터테인먼트는 최고였고, 영어도 정말 유창했습니다!\n특히 슈 고와 MK는 정말 재밌게 봤던 마술사들이었...",
+          "author": "Danielle Veluz",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 몬토레 오사카",
+      "cat": "레스토랑",
+      "lat": 34.6994979,
+      "lng": 135.4917808,
+      "buzz": 62,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오스트리아 궁전 스타일의 고급스러운 호텔로 아늑한 객실과 우아한 프렌치 레스토랑을 갖추고 있습니다.",
+      "summary": "오스트리아 궁전 스타일의 고급스러운 호텔로 아늑한 객실과 우아한 프렌치 레스토랑을 갖추고 있습니다.",
+      "websiteUri": "https://www.hotelmonterey.co.jp/osaka/?utm_source=google&utm_medium=mybusiness&utm_campaign=website_monosa",
+      "googleMapsUri": "https://maps.google.com/?cid=3400176565240626758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6458-7111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사실 리뷰가 많지않아 기대를 1도 안하고 간 호텔이였는데 너무 좋았어요.\n우선 마루 바닥이여 좋았고 호텔자체가 분위기가 너무 좋아요. 객실도 넓구요. 역이랑도 걸어갈만한 거리라 넘 좋았습니다-!",
+          "author": "한연희",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치도, 분위기도, 서비스도 모두 만점인 호텔\n친절하고 섬세한 서비스에 몇 번이고 놀랐습니다.\n위치도 너무 좋아서 관광객으로서 더할 나위 없었네요",
+          "author": "임선영",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우메다에서 쇼핑및 여행하기 너무좋은위치라 생각합니다 2박3일간 너무 편했습니다\n\n방 크기는 여느 일본숙소와 비슷한 크기이며\n숙소자체 컨셉이 독특하여 상당히 맘에들었고\n직원분들 전부 친절하시고 도움이 필요한 부분에서는 최대한 도와주려고 하셨고 많이 도움 받았습니다\n\n타월...",
+          "author": "찰진스키",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Henry's PIZZA",
+      "cat": "피자",
+      "lat": 34.680596699999995,
+      "lng": 135.5184751,
+      "buzz": 61,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "591",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 591건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/henrys_pizza_osaka",
+      "googleMapsUri": "https://maps.google.com/?cid=17737086142384880007&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6766-4312",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:30",
+        "화요일: AM 11:30 ~ PM 9:30",
+        "수요일: AM 11:30 ~ PM 9:30",
+        "목요일: AM 11:30 ~ PM 9:30",
+        "금요일: AM 11:30 ~ PM 9:30",
+        "토요일: AM 11:30 ~ PM 9:30",
+        "일요일: AM 11:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "오사카성 방문 후 주변 산책하다 방문한 피자집입니다. 일본 젊은 분들이 운영하는 가게입니다. 오븐에 구운 Thin 피자 스타일이며, 세트메뉴 구성으로 편하게 즐기실 수 있습니다. 매장 분위기 또한 음식, 직원분들처럼 케주얼합니다. 다음에 또 방문하겠습니다.",
+          "author": "Nick Kwon",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "오사카성 근처에 있는 조용한 동네에 있는 피자집 입니다. 1층에서 주문하고 2층으로 올라가서 먹으면 됩니다. 런치세트 가성비가 좋은거 같고 피자도 무난하게 먹을만 합니다.",
+          "author": "정성원",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "동네에서 거기 좀 맛있는곳이야 !!\n맛은 이정도 입니다. 하지만 분위기도 가는 이유중에 하나라고생각합니다. 맛은 비슷하더라도 그 분위기를 만들어내는것은 쉽지않으니까요 방문해볼만한 가치는 있다고 생각합니다.",
+          "author": "bae bae",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "신가부기자",
+      "cat": "레스토랑",
+      "lat": 34.6647716,
+      "lng": 135.5199412,
+      "buzz": 60,
+      "area": "Tennoji Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "콘서트, 뮤지컬, 연극이 공연되는 넓은 극장으로 레스토랑과 선물 가게도 갖추고 있습니다.",
+      "summary": "콘서트, 뮤지컬, 연극이 공연되는 넓은 극장으로 레스토랑과 선물 가게도 갖추고 있습니다.",
+      "websiteUri": "http://www.shinkabukiza.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=17648343201511664047&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-7730-2121",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 4:00",
+        "화요일: AM 10:00 ~ PM 4:00",
+        "수요일: AM 10:00 ~ PM 4:00",
+        "목요일: AM 10:00 ~ PM 4:00",
+        "금요일: AM 10:00 ~ PM 4:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오사카 신카부키자, 전석에서 관극했습니다만, 무대와의 거리가 가까워 박력이 있어, 배우씨의 표정이나 세세한 행동까지 제대로 보였습니다. 목소리의 울림도 몸에 전해지는 느낌으로, 현장감 가득했습니다.\n좌석도 생각했던 것보다 느긋하고 있어, 장시간이라도 피곤하지 않았습니다...",
+          "author": "akemi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전통과 격식을 느끼면서도 누구나 부담없이 즐길 수 있는 극장.\n건물은 당당하게 아름답고, 좌석도 보기 쉬운 설계. 음향도 훌륭하고, 무대의 박력이 그대로 전해져 옵니다.\n배우씨의 연기나 목소리에 소름이 끼고, 시간이 순식간에 지났습니다.\n\n극장 스탭의 대응도 정중하고,...",
+          "author": "S Honda",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "빌딩 6층에 있는 홀에서 메인은 가부키입니다만, 콘서트도 많이 개최되고 있다고 합니다.\n3층석이었습니다만, 스테이지로부터 의외로 가까운 느낌으로, 후일 모리타카씨도 라디오에서 객석이 매우 가까웠다고 코멘트되고 있었습니다.\n3층석은 각도가 가파르므로, 입견은 무서워서 할...",
+          "author": "坂部勇人",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 한신 아넥스 오사카",
+      "cat": "레스토랑",
+      "lat": 34.6964217,
+      "lng": 135.4852516,
+      "buzz": 59,
+      "area": "Fukushima Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "749",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 749건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실을 갖춘 세련된 호텔로 레스토랑과 미니멀한 로비 라운지를 이용할 수 있습니다.",
+      "summary": "편안한 객실을 갖춘 세련된 호텔로 레스토랑과 미니멀한 로비 라운지를 이용할 수 있습니다.",
+      "websiteUri": "https://www.hankyu-hotel.com/hotel/hs/hanshinannex?utm_source=googlemybusiness&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=15611443162684131332&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6344-1662",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유니버셜 가려고 이틀 숙박했는데 아주 만족 스럽습니다. 난바 쪽 호텔보다 현지 분위기 나는 호텔 주변이 아주 좋았구요 호텔 주변으로 맛집들이 많아요 관광객 거의없는 그 분위기에서 식사하고 술한잔 한 것 코메다 커피가서 조식먹고 가까운 곳에 고급 식자재 마트 ( 코메다커...",
+          "author": "siena Lee",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "JR후쿠시마 역에서 3분내 거리라 매우 접근성이 좋습니다. 한국어 가능한 직원분도 계셔서 (항상 상주는 모름) 의사 소통이 편리했습니다. 바로 옆이 JR 선로지만 높은 층이라 생각보단 시끄럽지 않았습니다. 유니버셜 스튜디오가는 오사카 순환선이 가까워서 해당 여행 계획이...",
+          "author": "케이티에스",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실방은 크지 않지만 프론트 직원들이 친절하고\n역에서 가까워서 좋아요\n호텔 1층 앞과 주변 상권에 먹을곳도 많고\n세븐일레븐 편의점도 가까워서 좋습니다",
+          "author": "자자",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "APA HOTEL＆RESORT OSAKA NAMBA EKIMAE TOWER",
+      "cat": "일식",
+      "lat": 34.666213299999995,
+      "lng": 135.4960658,
+      "buzz": 59,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.apahotel.com/resort/osaka-namba-ekimae-tower/",
+      "googleMapsUri": "https://maps.google.com/?cid=14096027177771112911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 570-010-711",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "이 호텔의 최대 장점은 JR 난바역 바로 앞에 있다는 것이다.간사이 공항에서 올 때 매우 편하게 올 수 있으며,교통이 편한 것은 이동 동선을 짤 때 매우 좋다.또,도톤보리•신사이바시 등 오사카의 주요 상점가와 거리가 가까운 것 역시 큰 장점이다.TV연동도 되고,지하에 ...",
+          "author": "Viator_001",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "3박을 묵고 나와보니 호텔 사진을 찍은게 우선 JR난바역으로 기차를 타고 온다, 간사이공항에서 리무진 버스를 타고 오간다면 최고의 위치입니다. 버스 승하차장에서 1층으로 내려와서 로또가게 앞 출구를 나오면 바로 호텔 로비 입구가 보입니다. 체크인아웃도 무인이라 오히려 ...",
+          "author": "김한중",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 일본어를 하나도 모르는 사람도 예약만 잘하면 편하게 지낼수있는 호텔이라고 생각함.\n위치도 난바역에 바로 붙어있지만 또 완전 중심부는 아니고 유흥가에서도 조금떨어진 상태라 밤에는 조용해서 좋았음\n사우나도 남탕은 욕조 6개+사우나실이라 적당히 거리두고 사용하기 좋았음...",
+          "author": "Freyer (프레이어)",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "라멘 츠지",
+      "cat": "일식",
+      "lat": 34.6828222,
+      "lng": 135.5158505,
+      "buzz": 58,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "No-frills, compact stop known for foamy, soy & salt-based broth made from chicke",
+      "summary": "No-frills, compact stop known for foamy, soy & salt-based broth made from chicken & pork.",
+      "websiteUri": "https://instagram.com/ramentsuji",
+      "googleMapsUri": "https://maps.google.com/?cid=95778445716286493&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:30~9:15",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:30~9:15",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:30~9:15",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:30~9:15",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:30~9:15",
+        "토요일: AM 11:30 ~ PM 9:15",
+        "일요일: AM 11:30 ~ PM 9:15"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "오사카성 들렀다 난바역으로 가는 길에\n난바는 웨이팅이 길거 같아서 근처에서\n해결하고 가려고 라멘집 검색해서 찾아갔습니다.\n점심시간때라 여기도 웨이팅이 있었는데\n20분 정도 기다렸습니다.\n준특제간장라멘과 차슈덮밥 먹었는데\n둘 다 맛있었습니다.\n간장베이스 라멘이라 마지막에...",
+          "author": "Lee Won Hong Lee",
+          "time": "4주 전"
+        },
+        {
+          "rating": 3,
+          "text": "라멘츠지의 메인메뉴인 토리파이탄이\n내 취향은 아니어서 한동안 잊고 지내다\n여름 한정메뉴를 맛보러 간만에 재방문\n\n흔히들 먹는 히야시츄카와는 전혀 다름\n국물없이 간장타레에 비벼먹는 버전인데\n간장의 은은한 산미에 스다치의 산미가\n더해져 꽤 매력적인 맛을 보여준다\n\n간장의 ...",
+          "author": "kkk_drawing",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쟝멘이 먹고싶어서 갔는데 시즌오프인건지(?) 불가능했고 대신 추천메뉴 먹었는데 진짜 맛있었어요\n강츄입니데이 👅",
+          "author": "김깨동",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "슈하리",
+      "cat": "레스토랑",
+      "lat": 34.6822642,
+      "lng": 135.5146063,
+      "buzz": 58,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shuhari.site/",
+      "googleMapsUri": "https://maps.google.com/?cid=17506773134811792869&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6944-8808",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "토요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "일요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오후 6시 넘어서 가니 웨이팅 5-10분 정도에 들어갈 수 있었습니다. 한국 메뉴판 있으며 몇몇술은 일본어 메뉴판밖에 없었습미다.\n온육수 소바와 자루소바, 튀김 모둠 한개 주문하였고\n튀김은 무난히 맛있었습니다. 자루소바 면의 질감은 거칠며 쫄깃했는데 크게 맛있단 생각은...",
+          "author": "SH JUNG",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛은 좋습니다 가격은 조금 소바치고는 비쌉니다 재방의사 개인적으로는 있습니다 분위기 좋고 튀김이 맛있다고 하나 전 소바가 더 낫다고 봅니다",
+          "author": "w vitor",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "23년도 방문 이후 다시 방문한 집\n오픈 20분 정도 전부터 기다려서 첫손님으로 들어갈 수 있었음.\n쯔유는 조금 짤수도 있지만 한국처럼 엄청 달지가 않아서 메밀맛을 느끼기 더 좋았다.\n튀김은 예전이나 지금이나 최고\n다만 옛날에는 직접 생와사비를 갈아서 먹었는데 이제는 ...",
+          "author": "flare storm",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 가든 오리엔탈 오사카",
+      "cat": "카페",
+      "lat": 34.6940205,
+      "lng": 135.5240561,
+      "buzz": 57,
+      "area": "Miyakojima Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "행사 장소로 쓰이는 역사적인 건물로 제철 요리를 선보이는 이탈리안 레스토랑이 있습니다.",
+      "summary": "행사 장소로 쓰이는 역사적인 건물로 제철 요리를 선보이는 이탈리안 레스토랑이 있습니다.",
+      "websiteUri": "https://www.gardenoriental.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9933459859778790744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6358-5533",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 5:00",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 5:00",
+        "목요일: AM 11:00 ~ PM 5:00",
+        "금요일: AM 11:00 ~ PM 5:00",
+        "토요일: PM 12:00~5:00",
+        "일요일: PM 12:00~5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "발렌타인데이 점심으로 이용했고, 예약하면서 디저트플레이트에 메세지 부탁드렸는데 예쁘게 꾸며주셨어요\n디저트8종류 다 시켰는데 다 맛있었고\n음식도 물론 맛있었습니다!\n스탭분들은 모두 친절하셨는데 코스 나오는 속도가 살짝 느렸지만 손님이 많았어서 감안할 정도였어요\n화장실도 ...",
+          "author": "익명의P",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "산책도 조금 할수 있고\n친절한 접객이 좋은곳 입니다👍",
+          "author": "Terry Cho",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있었습니다\n파스타는 양이 좀 적던데\n런치세트(스테이크+칩)나 런치프리픽스가\n스테이크 먹기에 가성비는 좋을듯 합니다\n\n런치프리픽스(+안창살) + 런치시그니쳐로\n둘이가서 맛있게먹었습니다\n\n바깥쪽 뷰를 볼수없는 자리라 좀 아쉬웠습니다",
+          "author": "ogjaya옥자야",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "R 오사카 성 공원점",
+      "cat": "베이커리",
+      "lat": 34.6831405,
+      "lng": 135.5322373,
+      "buzz": 57,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.2",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://r-baker.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11527139351323540683&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6926-4950",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 5:00",
+        "화요일: AM 7:00 ~ PM 5:00",
+        "수요일: AM 7:00 ~ PM 5:00",
+        "목요일: AM 7:00 ~ PM 5:00",
+        "금요일: AM 7:00 ~ PM 5:00",
+        "토요일: AM 7:00 ~ PM 6:00",
+        "일요일: AM 7:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "토요일 아침.. 오사카성 입구 R BAKEY는 정말 위치가  신의 한 수와 같네요.  커피와 빵도 맛있었는데요.  특히, 매장을 둘러 싼 숲, 참새들, 이른 아침부터 운동하는 분들..  살랑살랑 부는 바람 등 정말 힐링할 수 있는 곳이었습니다.\n옆에 스타벅스가 있는데,...",
+          "author": "용환성",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "생각보다 커피 괜찮았음. 바닐라라떼가 없어서 카라멜라떼 마심. 규모에 비해 내부 좌석 공간이 충분하지 않음. 대신 카페 뒤편에 야외 좌석이 넉넉히 있음. 모기와 비둘기는 조심하셔야 함.",
+          "author": "Mincho Park",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "빵이 종류가 많고\n맛있고 가격도 합리적\n내부에 비해 손님이 많고 자리가 좁음\n너무 더운날 가서 사람들이 다 쉬러 들어와서 더 그런듯\n날 좋은날 야외 테이블에서 즐기면 진짜 좋을듯",
+          "author": "삼삼",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "R Baker 오사카 성 공원점",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "리쿠로 치즈케이크",
+      "cat": "베이커리",
+      "lat": 34.7016519,
+      "lng": 135.496192,
+      "buzz": 57,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "646",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 646건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rikuro.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16677757776721371066&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 120-572-132",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "웨이팅은 별로 길지 않았고 친절하게 대해주셔서 사는 데는 문제 없었어요. 대신 굽고 사자마자 먹어야 맛있을 맛입니다.. 저는 오후 1시에 사서 오후 9시쯤 먹었는데 별로였습니다 ㅠㅠ 꼭꼭 사자마자 드세요! 그럼 입에서 사르르 녹고 맛있어요",
+          "author": "강나현",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "인기만점의 치즈케익 가게로\n줄서서 구매해야하며\n\n대신 구워진 즉시 포장되어\n판매되어 따뜻하고 신선한\n케익을 먹을 수 있습니다.",
+          "author": "배태천",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격 2024년 12월 기준 965엔으로 저렴합니다\n\n보통 줄을 많이 서있지만 따끈따끈하게 방금 만든 것을\n기다리는 줄과 만들어놨던 것을 사는 줄로 나뉘어져있는데\n시간적 여유의 여부에 따라 선택하시면 될 것 같습니다.\n\n사서 바로 드시지 마시고 냉장고에 하루에서 이틀정...",
+          "author": "김태민",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "木津市場",
+      "cat": "일식",
+      "lat": 34.65735600000001,
+      "lng": 135.50000509999998,
+      "buzz": 55,
+      "area": "Naniwa Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "291",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 291건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kizu-ichiba.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16839957347020356573&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-6631-1139",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "크지 않지만 신선한 해산물을 바로 살수 있어 좋았음\n횟거리 사서 시장내 슈퍼에서 곁들일 음식 사서 숙소에서 먹으니 꿀맛\n짧은시간 시장구경하고 먹거리 사기 좋고, 위치도 좋고 추천 합니다",
+          "author": "Jacky Seo",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "一大早就先來這邊報到\n市場的規劃區域很棒 動線很好 海鮮區 乾貨區\n外面還附有座位區可至一旁享用餐點\n沒有奇怪的市場味道 環境整潔都很乾淨\n\n來到熱門的75號及47號商店做採買\n檯面上琳瑯滿目的即食海鮮 非常充足的量\n當天的人潮也是絡繹不絕\n\n海鮮每個都非常的新鮮（沒鬧肚子痛及不舒服）\n而外都還會附...",
+          "author": "鵝鵝",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "관광객이 많은 시장에서는 일부 상인들이 부정직할 수 있으니 기분 망치지 않도록 조심하세요. ~ 처음 방문했을 때는 늦은 시간, 밤 11시가 넘어서였는데, 저렴하고 맛있는 해산물을 많이 찾을 수 있었습니다. 고향에서는 다 맛있었는데 말이죠. 바로 그 자리에서 싱싱하고 바...",
+          "author": "Michi Huang",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee - Osaka Castle Park",
+      "cat": "카페",
+      "lat": 34.6896112,
+      "lng": 135.5321525,
+      "buzz": 55,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.2",
+      "reviews": "725",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 725건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-1513/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=1513",
+      "googleMapsUri": "https://maps.google.com/?cid=15242657543799656732&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4790-6161",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원분들이 매우 친절하신 오사카성 근처 스타벅스입니다. 컵홀더에 한국어로 감사합니다라고 써주신 걸 뒤늦게 발견했는데 너무 감동이였습니다. 덕분에 여행 첫 날을 행복하게 시작할 수 있었습니다 :)",
+          "author": "졍졍",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "더 많은 정보는 검색창에 '해리주니'를 검색하세요~👉\n\n오사카 자유여행을 계획하고 있다면,\n누구나 한 번쯤 들르게 되는 명소가 바로 오사카성(大阪城) 이죠.\n\n도시 한복판에 위치한 이 웅장한 성은\n과거 도요토미 히데요시 시대의 중심지로,\n일본 역사와 문화를 엿볼 수 ...",
+          "author": "Harryjuni (해리주니)",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인 관광객입니다! 점원분들이 다들 웃는 얼굴로 친절하게 인사해주셔서 너무 좋은 시간이었습니다~",
+          "author": "한한한",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "오사카 신우메다 by",
+      "cat": "레스토랑",
+      "lat": 34.7005684,
+      "lng": 135.4889907,
+      "buzz": 54,
+      "area": "Fukushima Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "심플한 객실을 갖춘 깔끔한 호텔로 무료 대여용 스마트폰과 Wi-Fi를 이용할 수 있습니다.",
+      "summary": "심플한 객실을 갖춘 깔끔한 호텔로 무료 대여용 스마트폰과 Wi-Fi를 이용할 수 있습니다.",
+      "websiteUri": "https://www.daiwaroynet.jp/shinumeda/",
+      "googleMapsUri": "https://maps.google.com/?cid=15512884787276080597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 6-4797-6186",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4박5일동안 묵었어요.\n특히 저녁에 계시는 남성 직원분이 엄청 친절하세요~\n방 청결 상태도 좋았어요\n다만 방음문제가 약간 있었는데 불편할 정돈 아니였어요\n싼값에 정말 좋은 숙소 입니다",
+          "author": "Jae Hoon",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역에서 좀 애매한 거리지만 방도 분위기 있고 무엇보다도 화장실이 커서 맘에 들었습니다!!!!!\n1층에 어매니티를 가져올 수 있고요 특히 물 여분도 넉넉하게 챙겨갈 수 있어 좋았습니다\n그리고 바로 옆에 세븐일레븐이 있어 굉장히 편했어요",
+          "author": "ᄋᄋ",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위치- 오사카역, 니시우메다역, 후쿠시마역 어느 방향을 가도 다 갈 수 있는 거리입니다.\n문제는 이제 하루에 18,000보-25,000보를 걷다보면 숙소로 돌아갈때 죽을 맛이예요...\n\n객실- 10층 객실 이용, 객실 상태는 아주 좋았고, 스모킹룸이 아니어도 4층 9층...",
+          "author": "동재",
+          "time": "11달 전"
+        }
+      ],
+      "nameOriginal": "DEL style 오사카 신우메다 by Daiwa Roynet Hotel",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "River station Hachiken'ya",
+      "cat": "일식",
+      "lat": 34.6905497,
+      "lng": 135.5145167,
+      "buzz": 47,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "372",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 372건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://8ken-ya.osaka/",
+      "googleMapsUri": "https://maps.google.com/?cid=12081088170244680820&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:00",
+        "화요일: AM 7:00 ~ PM 6:00",
+        "수요일: AM 7:00 ~ PM 6:00",
+        "목요일: AM 7:00 ~ PM 6:00",
+        "금요일: AM 7:00 ~ PM 6:00",
+        "토요일: AM 7:00 ~ PM 6:00",
+        "일요일: AM 7:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "산책하기좋고 주변에 맛있는 초밥집이 있음",
+          "author": "Youngkoo Lee",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "카와노역 하치켄야(오사카・텐만바시 지역)를 이용했습니다.\n\n텐만바시역에서 바로, 야겐겐 하마가에 있는 시설로,\n강변의 경치를 즐기면서 들를 수 있는 명소입니다.\n오사카 시내 중심부에 있으면서,\n물가의 개방감을 느낄 수 있는 것이 매력이라고 생각합니다.\n\n건물 내에는 관...",
+          "author": "あきやん",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "수도 오사카에서 정평의 크루즈🛳️💨\n「야겐 겐 하마 선착장」에서 오사카 성 천수각으로\n가장 가까운 항구 「오사카 성항」까지\n약 25분간의 구간 승선 크루즈! 🚢\n\n날씨도 좋았기 때문에 기분 좋았다!\n선내 판매에서 맥주와 안주 구입 버렸다 🍺\n\n조폐국 근처도 통과...",
+          "author": "meme",
+          "time": "3주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

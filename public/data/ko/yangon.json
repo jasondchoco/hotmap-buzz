@@ -1,0 +1,1115 @@
+{
+  "id": "yangon",
+  "name": "Yangon",
+  "nameKo": "양곤",
+  "lat": 16.8661,
+  "lng": 96.1951,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:38.475Z",
+  "brief": [
+    "<strong>Burbrit Craft Beer @North Dagon, Yangon</strong>이(가) 양곤에서 Buzz 86으로 가장 뜨겁습니다. <strong>Wake n' Bake</strong> (Buzz 77)과 <strong>Mya Nandar Thai Food & BBQ</strong> (Buzz 74)이 뒤를 잇고 있습니다.",
+    "양곤의 핫존: U Wisara Rd 일대. Buzz 80 이상 <strong>1곳</strong>.",
+    "양곤 인기 카테고리: <strong>레스토랑</strong> (8곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Burbrit Craft Beer @North Dagon, Yangon",
+      "cat": "바",
+      "lat": 16.8667144,
+      "lng": 96.1784875,
+      "buzz": 86,
+      "area": "U Wisara Rd",
+      "price": "K",
+      "rating": "4.4",
+      "reviews": "757",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 757건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 757건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.burbrit.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10156796261714011520&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 44995 0395",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:30",
+        "화요일: PM 12:00~10:30",
+        "수요일: PM 12:00~10:30",
+        "목요일: PM 12:00~10:30",
+        "금요일: PM 12:00~10:30",
+        "토요일: PM 12:00~10:30",
+        "일요일: PM 12:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "강가에 있은 수제 맥주집. 분위기가 좋으나 가격이 비싸고 음식 나오는 속도가 느림. 에일 종류의 맥주를 좋아 한다면 추천",
+          "author": "Jaeil Jeong",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "빈티지풍의 미니멀한 인테리어와 수제맥주가 맛난 집",
+          "author": "Jeongho Lee",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있는 수제맥주집..깔끔한 안주, 특히 수제 쏘시지 강추",
+          "author": "Donald Park",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wake n' Bake",
+      "cat": "카페",
+      "lat": 16.8480998,
+      "lng": 96.18179640000001,
+      "buzz": 77,
+      "area": "No. 941 (A Thitsar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K40,000",
+      "rating": "4.1",
+      "reviews": "468",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 468건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/wakenbake.ygn.mm",
+      "googleMapsUri": "https://maps.google.com/?cid=2681817537230251395&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 798 407510",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "두리안 맛있게 잘먹었습니다.",
+          "author": "CHA CHA RYU",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "그~냥 조금만 구멍가게",
+          "author": "종원",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "양곤 남부 오칼라파 티차르 로드에 위치해 있습니다. 주차 공간은 크지 않지만 버스 정류장 근처에 있습니다. 가게 내부는 멋지게 꾸며져 있으며 1층과 2층 좌석이 마련되어 있습니다. 두리안 케이크를 비롯한 다양한 케이크와 커피를 즐길 수 있는 좋은 곳입니다. 음식은 정말...",
+          "author": "Aye Aung Ko",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mya Nandar Thai Food & BBQ",
+      "cat": "태국식",
+      "lat": 16.8457663,
+      "lng": 96.17888049999999,
+      "buzz": 74,
+      "area": "1228 Thitsar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K50,000",
+      "rating": "4.1",
+      "reviews": "269",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 269건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13607238692278311136&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 40377 3944",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "소박한 태국 음식점입니다.\n\n음식은 평범하고 현지 입맛에 잘 맞습니다.\n\n서비스는 조금 느리지만 직원들은 친절합니다.\n\n분위기: 야외 테이블이 좋지만 날씨가 너무 덥고 모기가 많습니다.",
+          "author": "Akkarin Borihankijpiboon",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "신선하고 맛있는 음식 메뉴, 쾌적한 공기와 야외 환경, 저녁 식사 및 모임, 회의, 약속 장소로도 좋습니다. 편안하고 여유로운 시간을 보내세요. 웨이터들도 친절하고 모든 직원들이 겸손하며 소통 능력이 뛰어납니다. 훌륭한 서비스와 맛있는 그릴 요리, 태국 음식을 제공하는...",
+          "author": "aungkhaing thaw",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있고 가격도 적당한 태국 음식…\n주말에는 좀 붐빌 수 있지만, 서비스는 여전히 훌륭합니다…",
+          "author": "eddie ykk",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "K2 KTV",
+      "cat": "바",
+      "lat": 16.8812106,
+      "lng": 96.17617179999999,
+      "buzz": 73,
+      "area": "No 206-A Minyekyawswar Street",
+      "price": "K",
+      "rating": "4.1",
+      "reviews": "253",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 253건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2026960260016624313&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 787 872999",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "시설은 깨끗하고 아가씨는 없고",
+          "author": "김이수",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "K2 KTV에 도착해서 방이 있는지 물어봤습니다. 청소 중인 방이 있다고 하더군요. 45분 동안 기다렸지만 방을 얻지 못했습니다. 처음부터 방이 없으면 안 된다고 분명히 말했습니다. 방을 달라고 할 때마다 청소를 해줬는데, 안 될 거면 굳이 대놓고 말하지 않았습니다. ...",
+          "author": "Ei Phyu",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "꽤 좋아요. 꽤 오래 된 것 같아요. 예전 노래는 여전히 찾을 수 있어요. 하지만 가끔은 최신 노래를 찾을 수 없을 때도 있어요. 😜😜",
+          "author": "李专一",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Pentagon",
+      "cat": "카페",
+      "lat": 16.8850527,
+      "lng": 96.1925,
+      "buzz": 70,
+      "area": "Maharbandula Road",
+      "price": "K",
+      "priceRange": "K1~K60,000",
+      "rating": "4.1",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 193건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/CafePentagon.NorthDagon/",
+      "googleMapsUri": "https://maps.google.com/?cid=2292759572179656414&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 979 732781",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "𝗤𝘂𝗶𝗲𝘁 & 𝗣𝗲𝗮𝗰𝗲𝗳𝘂𝗹 𝗣𝗹𝗮𝗰𝗲 🍀\n\n이곳은 이 지역에서 조용하고 평화로운 곳입니다. 편안하게 시간을 보낼 수 있어요. 아늑하고 편안한 곳이지만, 피아노 연주자가 🎹🥴 연주를 시작하면 시끄럽고 짜증스러워집니다. [악의는 없...",
+          "author": "Dr.OG-ACKoKoMAR",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "최근 카페 펜타곤에 방문해서 미얀마 전통 음악 라이브 공연을 즐겼는데, 정말 멋진 경험이었습니다. 아늑한 분위기에 음악은 마치 시간을 거슬러 올라가는 듯한 향수를 불러일으켰습니다. 실력 있는 연주자들은 시대를 초월하는 노래들을 완벽하게 소화해내며 잊지 못할 밤을 선사했...",
+          "author": "Ko Oo",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "양곤에서 제가 가장 좋아하는 커피숍입니다. 음식이 맛있고 깨끗하고 아름다워요. 시원한 맥주, 와인, 칵테일, 위스키도 판매합니다. 애피타이저, 디저트, 메인 코스, 샐러드, 수프까지 준비되어 있어요. 인스타그램에 올리기 좋은 최고의 장소입니다.",
+          "author": "Jack NayLa",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pyinnyar Lan Htate - A Thote Sine",
+      "cat": "레스토랑",
+      "lat": 16.849924700000003,
+      "lng": 96.1775686,
+      "buzz": 69,
+      "area": "Nandawin Market",
+      "price": "K",
+      "priceRange": "K1~K10,000",
+      "rating": "3.9",
+      "reviews": "447",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 447건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4898634830570347159&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 45001 0398",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 7:00",
+        "화요일: AM 10:30 ~ PM 7:00",
+        "수요일: AM 10:30 ~ PM 7:00",
+        "목요일: AM 10:30 ~ PM 7:00",
+        "금요일: AM 10:30 ~ PM 7:00",
+        "토요일: AM 10:30 ~ PM 7:00",
+        "일요일: AM 10:30 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "미얀마 길거리 음식을 좋아한다면 꼭 드셔보세요. 특히 미얀마식 국수 샐러드에 곁들이는 칠리 & 터미레 소스가 최고입니다. 맛도 좋고 가격도 합리적이에요. 전체적으로 별 4개를 드립니다.",
+          "author": "Thet Tun Oo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "꼬치 종류가 정말 많았어요 (정확한 명칭은 모르겠지만요, 하하). 주말이라 꽤 붐볐는데, 자리가 나서 기다려야 했고 결국 모르는 사람들이랑 테이블을 같이 쓰게 됐는데, 재밌는 경험이었어요! 하하\n샐러드는 맛있었고, 꼬치도 괜찮았어요.",
+          "author": "Patricia",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "미얀마식 간식 종류가 다양하지만 가게가 좀 좁아요. 현지인들에게 인기가 많을 때는 일찍 가야 해요. 금방 매진되거든요. 길거리 음식을 좋아하는 사람이라면 분명 좋아할 거예요.",
+          "author": "May",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK"
+    },
+    {
+      "name": "Parisian Cake & Coffee",
+      "cat": "베이커리",
+      "lat": 16.870574299999998,
+      "lng": 96.1914145,
+      "buzz": 68,
+      "area": "1225 Pinlon Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4.2",
+      "reviews": "59",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 59건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7546570149963367743&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 295280",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 7:30",
+        "화요일: AM 7:30 ~ PM 7:30",
+        "수요일: AM 7:30 ~ PM 7:30",
+        "목요일: AM 7:30 ~ PM 7:30",
+        "금요일: AM 7:30 ~ PM 7:30",
+        "토요일: AM 7:30 ~ PM 7:30",
+        "일요일: AM 7:30 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1. 맛과 품질:\n\n한 리뷰어는 요거트 케이크를 \"놀랍도록 맛있다\"라고 극찬하며 특히 돋보였습니다. 초콜릿, 커피, 블루베리 케이크도 맛있고 만족스럽다는 평을 받았습니다.\n\n딸기 아이스크림도 긍정적인 평가를 받았지만, 커피나 주스 같은 음료는 일부 고객들에게는 그다지 ...",
+          "author": "Han Sak",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 빵집 정말 좋아해요. 집 근처에 있어서 자주 가는데 케이크는 언제나 맛있어요. 커피도 훌륭하고, 가게 내부도 깨끗하고 편안해서 매장에서 먹기에도 좋아요.",
+          "author": "NayNay",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "우리는 말 한마디 하지 않고 인사도 하지 않는 웨이터들과, 테이블이 두 개밖에 차 있지 않았는데도 주문을 받지 않는 계산원들을 만났습니다.\n그들의 잘못은 아니었습니다. 그들은 마치 로봇처럼 일하는 것 같았습니다. 아마도 경영진의 문제일 수도 있습니다. 음식은 맛있었지만...",
+          "author": "Hein Thet Aung",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chilli Pot ( North Dagon)",
+      "cat": "레스토랑",
+      "lat": 16.8671134,
+      "lng": 96.18544519999999,
+      "buzz": 67,
+      "area": "St",
+      "price": "K",
+      "rating": "4.4",
+      "reviews": "44",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 44건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17461428065291077245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 955 223874",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 8:30",
+        "화요일: AM 10:30 ~ PM 8:30",
+        "수요일: AM 10:30 ~ PM 8:30",
+        "목요일: AM 10:30 ~ PM 8:30",
+        "금요일: AM 10:30 ~ PM 8:30",
+        "토요일: AM 10:30 ~ PM 8:30",
+        "일요일: AM 10:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "양곤의 매콤한 핫팟은 맛있어요",
+          "author": "dexian zhao",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "칠리팟 애호가들을 위한 아늑한 장소\n2층 건물에 가게 앞에 주차 공간이 있습니다.\n직원들이 너무 친절하고 서빙 시간도 길지 않습니다.\n한 가지 아쉬운 점은 치킨 치즈 소시지와 미트볼이 부족하다는 것입니다.",
+          "author": "Alicia",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있는 마라샹궈를 맛볼 수 있는 최고의 장소입니다. 분위기도 아늑하고 서비스도 훌륭해요. 직원분들이 정말 친절하고 손님을 진심으로 배려해 주십니다. 꼭 한번 방문해 보세요!",
+          "author": "Aye Nyein",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Steak Village",
+      "cat": "레스토랑",
+      "lat": 16.8731419,
+      "lng": 96.1758024,
+      "buzz": 66,
+      "area": "529 U Wisara Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4.1",
+      "reviews": "82",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 82건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2687789409465446909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 776 685122",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~9:30",
+        "화요일: PM 12:00~9:30",
+        "수요일: PM 12:00~9:30",
+        "목요일: PM 12:00~9:30",
+        "금요일: PM 12:00~9:30",
+        "토요일: PM 12:00~9:30",
+        "일요일: PM 12:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "작년에 비해서 매장이 커지고 깨끗합니다 ㆍ\n\n음식은 일류급은 아니지만 먹을만 하고 가격이 무척 저렴합니다ㆍ",
+          "author": "younghwan Shin",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "점심시간에 근처에 있다가 '스테이크 빌리지'라는 이름이 눈에 띄어 들어가 봤습니다. 알고 보니 스테이크만 파는 곳이고 스테이크 외에도 다양한 음식을 팔고 있더군요.\n스테이크는 그럭저럭 괜찮았습니다. 너무 연하게 익혀져 있었고, 블랙페퍼 소스는 맛있었습니다. 현지 소고기...",
+          "author": "Theha Khant",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있는 😋 음식과 다양한 스테이크를 합리적인 가격에 맛볼 수 있습니다. 특히 저녁에는 미리 예약하는 것이 좋습니다. 좋은 자리를 잡기 어렵거나 기다려야 할 수도 있으니까요 😁.",
+          "author": "Aung Aung",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ဝိုင်းခြုံမ (အကြော်ဆိုင်)",
+      "cat": "레스토랑",
+      "lat": 16.8801344,
+      "lng": 96.1957304,
+      "buzz": 63,
+      "area": "Shwe Gon Thiri St",
+      "price": "K",
+      "priceRange": "K1~K10,000",
+      "rating": "3.8",
+      "reviews": "195",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 195건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7344368569266309340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 321226",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ PM 5:30",
+        "수요일: AM 11:00 ~ PM 5:30",
+        "목요일: AM 11:00 ~ PM 5:30",
+        "금요일: AM 11:00 ~ PM 5:30",
+        "토요일: AM 11:00 ~ PM 5:30",
+        "일요일: AM 11:00 ~ PM 5:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "ဘူးသီးကြော် အကောင်းဆုံး\n다양한 버마식 튀김을 맛볼 수 있습니다.\n호박, 양파, 병풀, 오크라, 죽순, 감자, 옥수수, 두부, 여러 종류의 콩과 반죽을 튀김가루에 섞어 튀깁니다.\n정성껏 준비되었고 위생적으로 보였으며 직원들은 모두 친절하고 도움이 되었...",
+          "author": "Ei Mon Naing",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "별로 좋지 않다. 기름지다",
+          "author": "Zaw Moe Han",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "길가에 있는 아담하고 신선한 야채 가게입니다. 야외 테이블도 있고요. 주차는 길가에 해야 하는데, 좀 불편할 수 있습니다.",
+          "author": "Aung Than Oo",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lu Lar Lar Lay",
+      "cat": "바",
+      "lat": 16.881605,
+      "lng": 96.1768644,
+      "buzz": 62,
+      "area": "Min Ye Kyaw Swar Rd",
+      "price": "K",
+      "rating": "4.3",
+      "reviews": "34",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 34건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4058480804313449185&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 44053 5535",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "라이브 공연에 대한 가격도 적당했습니다. 웨이터들도 친절했고, 공연장도 깨끗하고 새것 같았습니다.",
+          "author": "Nyan Win",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "\"사운드 시스템은 특히 가격에 비해 인상적인 품질을 제공합니다.\"",
+          "author": "Cueen Pearl Myanmar",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고 중 최고\n사운드 시스템이 정말 좋습니다. 소리를 중요하게 생각하는 분들께 추천합니다.",
+          "author": "zawmyo naing",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dragon Pot Malatang (South Okkalapa)",
+      "cat": "중식",
+      "lat": 16.8507179,
+      "lng": 96.1766768,
+      "buzz": 62,
+      "area": "1175a Thu Mingalar Rd",
+      "price": "K",
+      "rating": "4.2",
+      "reviews": "39",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 39건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5994219989542550267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 880 005286",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2단계도 맵지 않아서 괜찮으시면 가장 높은 단계로 하세요. 메인 요리 다 먹고 나서 반찬이 나오거든요, 하하",
+          "author": "Patricia",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "뼈탕, 마라탕, 사천 마라탕, 마라판판 등 매운 정도와 국물 옵션을 선택할 수 있습니다(이곳은 국물이 포함되지 않으며 마라샹궈와 비슷합니다). 고기와 채소는 신선하고, 계란볶음밥을 추천합니다. 에어컨도 시원하고 음식도 깔끔합니다. 금요일과 주말 저녁에는 예약 없이 방문...",
+          "author": "Aung Phyo Wai",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "마라탕 맛집인데, 뼈탕도 꽤 맛있어요. 다음에는 좀 덜 짜게 해달라고 부탁해야겠어요. 다시 갈 것 같아요.",
+          "author": "Mai Aye Aye Aung",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Green House Cafe & Lounge",
+      "cat": "카페",
+      "lat": 16.853826899999998,
+      "lng": 96.17444839999999,
+      "buzz": 61,
+      "area": "5 Wards",
+      "price": "K",
+      "priceRange": "K20,000~K50,000",
+      "rating": "4.1",
+      "reviews": "54",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 54건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5960852148737059339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 944 222666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 8:00",
+        "화요일: AM 7:00 ~ PM 8:00",
+        "수요일: AM 7:00 ~ PM 8:00",
+        "목요일: AM 7:00 ~ PM 8:00",
+        "금요일: AM 7:00 ~ PM 8:00",
+        "토요일: AM 7:00 ~ PM 8:00",
+        "일요일: AM 7:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "분위기 좋은 장소",
+          "author": "김Mattia",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식과 실내 환경이 정말 훌륭합니다. 버마 음식과 서양 음식을 모두 맛볼 수 있는데, 정말 맛있고 신선합니다. 주인은 레스토랑에 향기를 더하는 오렌지 재스민을 포함하여 많은 식물을 내부에 심었습니다. 영어와 중국어 메뉴가 있으며 직원들은 영어를 구사할 수 있으므로 주문...",
+          "author": "kohyi Pung",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "양곤 사우스 우칼랍 타운십의 그린 카페 라운지🍀\n\n푸른 녹음으로 가득한 커피숍💚\n\n\"커피 데이트를 즐기며 아름다운 사진을 찍을 수 있는 커피숍\"\n\n럭셔리한 분위기\n\n그린 하우스 카페 & 라운지🍀\n\n아름다운 인테리어뿐만 아니라 커피, 케이크, 그리고 다양한 음식도 ...",
+          "author": "Hein Htet",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ဝက်ဘုရင်(ပြိုင်စံရှား)",
+      "cat": "레스토랑",
+      "lat": 16.8905669,
+      "lng": 96.19104310000002,
+      "buzz": 61,
+      "area": "Myay tine",
+      "price": "K",
+      "priceRange": "K5,000~K10,000",
+      "rating": "4",
+      "reviews": "67",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 67건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4947228227465662848&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 42529 9446",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:01~5:00",
+        "화요일: PM 12:01~5:00",
+        "수요일: PM 12:00~5:00",
+        "목요일: PM 12:01~5:00",
+        "금요일: PM 12:01~5:00",
+        "토요일: PM 12:01~5:00",
+        "일요일: PM 12:01~5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이 레스토랑의 포크 스틱은 정말 훌륭합니다. 크고 맛있어서 한 입 베어 물 때마다 만족감을 줍니다. 너무 맛있어서 많은 사람들이 찾는 메뉴입니다. 점심으로 꼭 먹고 싶다면 미리 주문하거나 정오까지 가는 것이 좋습니다. 모든 손님에게 타마린드 주스 웰컴 드링크를 제공하는...",
+          "author": "Khin Yupar Thinn",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "고기는 부드럽고 냄새도 없지만, 맛은 카라멜화된 기름 맛보다는 삶은 맛에 가깝습니다... 서비스도 좋고, 웰컴 드링크인 타마린드 주스가 매력적입니다.",
+          "author": "Su Thet Paing",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "돼지갈비가 정말 맛있어요. 오셔서 드시는 모든 분께 타마린드 주스를 무료로 드립니다.",
+          "author": "Kki Gyi",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Star Indian Restaurant",
+      "cat": "레스토랑",
+      "lat": 16.8393949,
+      "lng": 96.1929698,
+      "buzz": 61,
+      "area": "15 Yadanar Rd",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "3.8",
+      "reviews": "156",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 156건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17113608192688567527&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 40153 7873",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 맛있고 정통 인도 음식을 맛볼 수 있는 곳입니다. 직원분들도 매우 친절하고 서비스도 훌륭합니다. 몇몇 커리(특히 생선 머리 커리)에는 타마린드 소스 맛이 조금 과하게 느껴지지만, 제 입맛에는 잘 맞았습니다.",
+          "author": "Tin Ko",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "양고기 튀김과 양곱창 요리를 강력 추천합니다. 12시쯤 방문하시면 자리가 많지 않으니 참고하세요. 대부분의 세트 메뉴는 2025년 7월 5일 기준으로 약 9000MMK 정도입니다. 이 인도 레스토랑에 꼭 다시 방문할 거예요.",
+          "author": "Aung Phyo Wai",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 좋은 레스토랑이에요. 포장뿐만 아니라 원하는 건 뭐든지 주문할 수 있어요. 좌석 공간도 넓어서 원하는 시간에 편하게 먹을 수 있어요. 다만 너무 늦게 먹으면 조금 늦을 수도 있어요. 1시간이 지나면 음식이 준비되지 않을 수도 있지만, 그래도 맛있어요.",
+          "author": "LearnEnglishWith KYA",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Black Beard Bar B3",
+      "cat": "바",
+      "lat": 16.8683042,
+      "lng": 96.1789503,
+      "buzz": 59,
+      "area": "No.844/845/846 U Wisara Rd",
+      "price": "K",
+      "rating": "3.8",
+      "reviews": "132",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 132건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/BlackBeardBarB3",
+      "googleMapsUri": "https://maps.google.com/?cid=12040827913077724258&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 885 998833",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "여자친구와 함께 편안하고 즐겁게 시간을 보내기 좋은 곳이에요.",
+          "author": "Aung bai",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "슈웨 팔린 푸드 센터에서 맛있는 음식과 음료를 마음껏 즐겼어요.... 😁",
+          "author": "zar ni",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 즐거운 경험이었어요! 레스토랑과 바는 활기찬 분위기를 자아내 어떤 모임에도 완벽하게 어울립니다. 메뉴에는 다채롭고 맛있는 요리와 독창적인 칵테일이 준비되어 있어요. 친절한 직원들이 흠잡을 데 없는 서비스를 제공해 줍니다. 맛과 분위기가 아름답게 조화를 이루는 꼭 ...",
+          "author": "Zaw Min Htay",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pinlon Lounge Bar & Restaurant",
+      "cat": "바",
+      "lat": 16.8659007,
+      "lng": 96.1845329,
+      "buzz": 59,
+      "area": "Thin Win Street",
+      "price": "K",
+      "priceRange": "K20,000~K30,000",
+      "rating": "4.1",
+      "reviews": "41",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 41건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4695909001437306742&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 940 400666",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식맛이 좋고, 장소가 편안하고, 가격도 적당합니다.",
+          "author": "Stella Su",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "분위기는 좋지만 식사 수준이 그다지 높지 않습니다.\n또한 커피가 없거나 메뉴에있는 스무디가 전혀 없거나 부탁한 망고 소다는 시럽이 너무 힘들거나, 음식, 음료 모두 부족합니다.",
+          "author": "Oji 3",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "핀론 라운지는 편안한 좌석과 은은한 조명으로 기분 좋은 야외 분위기를 선사합니다. 세련된 인테리어와 아늑한 공간들이 돋보이는 실내 공간도 매력적이지만, 라운지 안에서도 따뜻한 분위기를 느낄 수 있습니다. 함께 제공되는 사이드 메뉴와 스낵도 훌륭합니다. 미식 경험을 더욱...",
+          "author": "Hein Thaw (ဟိန်း‌သော်)",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "O Sushi South Okkala",
+      "cat": "일식",
+      "lat": 16.848974,
+      "lng": 96.1932231,
+      "buzz": 58,
+      "area": "သံသုမာလမ်း",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "4",
+      "reviews": "56",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 56건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Osushi-Tamwe-102845429236866/",
+      "googleMapsUri": "https://maps.google.com/?cid=9685946607870653585&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 792 952781",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스시 뷔페! 스시 세트 메뉴에 비해 가격이 합리적이에요.\n일반 스시 바에서 보는 모든 메뉴를 기대할 수는 없지만, 가성비는 괜찮은 편이에요!\n처음 가봤는데 이 카페가 정말 마음에 들어요.\n사랑하는 사람과 함께 식사할 수 있어서요. 그래서 5*를 줬어요.",
+          "author": "Naywon thar1997",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "공간은 조금 좁지만 맛과 서비스는 좋습니다.",
+          "author": "MinThant Hein",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "초밥/마키/니기리에서 마요네즈와 밥보다 연어/참치 같은 고기를 더 좋아하신다면, 이곳은 밥을 너무 많이 넣어주는 경향이 있어서 추천하지 않습니다.",
+          "author": "Su Myat Min Khin",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "ကရင်မလေးဇလုံထမင်းနယ်",
+      "cat": "레스토랑",
+      "lat": 16.8767453,
+      "lng": 96.1819493,
+      "buzz": 49,
+      "area": "Street Bo Min Yaung Road",
+      "price": "K",
+      "rating": "4",
+      "reviews": "5",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 5건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9752299442281578214&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+95 9 42010 6259",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 7:00",
+        "화요일: AM 10:00 ~ PM 7:00",
+        "수요일: AM 10:00 ~ PM 7:00",
+        "목요일: AM 10:00 ~ PM 7:00",
+        "금요일: AM 10:00 ~ PM 7:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "흰쌀밥에 닭튀김과 국수가 곁들여 나오고, 다양한 채소도 함께 제공됩니다. 고기는 미얀마식 요리를 선택할 수 있습니다. 단티(닭다리)가 맛있습니다. 가격은 21,000원(닭다리 + 단티 + 커피)입니다.",
+          "author": "Leo Tao",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MMK",
+      "priceLevel": 2
+    },
+    {
+      "name": "မင်းသားကြီး (ထမင်းဆိုင်)",
+      "cat": "레스토랑",
+      "lat": 16.8670734,
+      "lng": 96.1840672,
+      "buzz": 45,
+      "area": "미얀마(버마) 양곤 V58M+RHQ",
+      "price": "K",
+      "priceRange": "K10,000~K20,000",
+      "rating": "3.6",
+      "reviews": "17",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 17건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10695343260980373316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 7:00",
+        "화요일: AM 9:00 ~ PM 7:00",
+        "수요일: AM 9:00 ~ PM 7:00",
+        "목요일: AM 9:00 ~ PM 7:00",
+        "금요일: AM 9:00 ~ PM 7:00",
+        "토요일: AM 9:00 ~ PM 7:00",
+        "일요일: AM 9:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "가게는 작지만 맛이 좋고 가격도 적당합니다.",
+          "author": "Climber Poe Pin",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "좋아요 좋아요 떡이 이빨 안 아프고 한 숟갈 먹어도 떡 하나에 12,000원이에요.",
+          "author": "Shwe Min Thar",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "생선에 위가 없어서 쓴맛이 납니다.",
+          "author": "ကို နန္ဒ",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "MMK",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,2809 @@
+{
+  "id": "taipei",
+  "name": "Taipei",
+  "nameKo": "타이페이",
+  "lat": 25.033,
+  "lng": 121.5654,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:43.416Z",
+  "brief": [
+    "<strong>Chin Huajiao Taipei Zhongshan North</strong>이(가) 타이페이에서 Buzz 92으로 가장 뜨겁습니다. <strong>HaiDiLao Taipei Breeze NanShan Branch</strong> (Buzz 91)과 <strong>Haidilao Qingcheng</strong> (Buzz 88)이 뒤를 잇고 있습니다.",
+    "타이페이의 핫존: Zhongshan District, Xinyi District, Songshan District 일대. Buzz 80 이상 <strong>9곳</strong>.",
+    "타이페이 인기 카테고리: <strong>레스토랑</strong> (16곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Chin Huajiao Taipei Zhongshan North",
+      "cat": "레스토랑",
+      "lat": 25.051733,
+      "lng": 121.522787,
+      "buzz": 92,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$1,400",
+      "rating": "4.7",
+      "reviews": "19.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 19.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.chinhuajiao.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3932790915366355724&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2511 1097",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 1:00",
+        "화요일: AM 11:30 ~ AM 1:00",
+        "수요일: AM 11:30 ~ AM 1:00",
+        "목요일: AM 11:30 ~ AM 1:00",
+        "금요일: AM 11:30 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친구 추천으로 와봤는데 소고기가 진짜 맛있고 국물도 진짜 맛있음\n양도 엄청많음~  한국이였음 몇십만원 나왔을듯\n가격도 한국에 비하면 엄청  가성비 짱임",
+          "author": "Pololi Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고의 훠궈. 가격대는 좀 있지만 강남 하이디라오, 불이아보다 싸게 더 맛있게 먹을 수 있음.\n훠궈는 결국 재료 신선도 싸움인데 흠 잡을 곳 없고 타이베이 다시 가더라도 무조건 재방문 하고 싶다.\n백주 콜키지 값 받는 거 좀 열받긴 하지만 너무 맛있어서 웃음ㅎ",
+          "author": "Jihwan Yun",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마라맛 세지도 않고, 진짜 부드러운 양선지랑 두부 무한리필에 서비스도 좋고 콜키지도 싸서 너무 맛있어요!",
+          "author": "이소영",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "HaiDiLao Taipei Breeze NanShan Branch",
+      "cat": "레스토랑",
+      "lat": 25.0344145,
+      "lng": 121.56607749999999,
+      "buzz": 91,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "rating": "4.8",
+      "reviews": "14.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 14.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional cook-your-own hot pot dishes are served at this contemporary, roomy ",
+      "summary": "Traditional cook-your-own hot pot dishes are served at this contemporary, roomy restaurant.",
+      "websiteUri": "https://inline.app/booking/-LamXb5SAQN7JcJfyRKi:inline-live-2a466/-LaoSi9XquFvKWJ0eron?language=zh-tw",
+      "googleMapsUri": "https://maps.google.com/?cid=5970809412175292994&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8780 1866",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 4:00",
+        "화요일: AM 11:00 ~ AM 4:00",
+        "수요일: AM 11:00 ~ AM 4:00",
+        "목요일: AM 11:00 ~ AM 4:00",
+        "금요일: AM 11:00 ~ AM 4:00",
+        "토요일: AM 11:00 ~ AM 4:00",
+        "일요일: AM 11:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "대만에서 가본 지점 중 가장 깨끗하고 서비스도 만족스러운 지점! 이 지점엔 카페도 있어서 밀크티 등 카페 음료도 훠궈와 함께 즐길 수 있어요👍\n\n이번 방문에는 Jhonny가 친절히 서비스 해주어서 편히 맛있는 훠궈를 즐겼습니다☺️\n\n주차 할인도 되나 백화점 운영 시간...",
+          "author": "단단",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분들이 정말 친절합니다! 가격대는 살짝 있지만 그걸 상쇄하는 맛과 서비스 였습니다 ㅎ 그리고 식사중간 펼쳐지는 변검 공연은 특별한 경험이였어요 ㅎ",
+          "author": "Ko Go",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 곳 HaidiLao 브랜치가 다른 곳보다 서비스도 좋고 맛도 더 있는 듯 합니다. 개인적으로 토마토베이스 수프, 수제 국수 조합 최고네요. 다 맛있었습니다:)",
+          "author": "브릭스",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Haidilao Qingcheng",
+      "cat": "레스토랑",
+      "lat": 25.0527995,
+      "lng": 121.54443719999998,
+      "buzz": 88,
+      "area": "Songshan District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$1,600",
+      "rating": "4.7",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 12.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://inline.app/booking/-LamXb5SAQN7JcJfyRKi:inline-live-2a466/-LaoGLzfFssLTxPqiY2N?language=zh-tw",
+      "googleMapsUri": "https://maps.google.com/?cid=3646508975314301394&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2719 3155",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 3:00",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: AM 11:00 ~ AM 3:00",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 4:00",
+        "토요일: AM 11:00 ~ AM 4:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아동친화적인 식당이에요! 맛은 물론이고 직원들의 친절함에 기분좋게 식사할 수 있었습니다.",
+          "author": "웨더르네",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "내사랑 하이디라오!!!!! 모든 지점이 예약하는건 정말 너무너무너무 어렵지만..😅 그래두 맛있으니까 계속 먹을거얏 갠적으로 닭고기육수탕?이랑 마라탕 진짜 존맛 ㅠㅠ 근데 우유훠궈는 맛나긴했는데 닭고기육수탕이 훨~씬 맛나요! 서비스는 부담스러운정도로 친절하규 음식 정말...",
+          "author": "쩝쩝박사",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "훠궈중 제일 향 강하지 않지만 맛의 특색은 강하고 맛도 좋은 유일한 훠궈...\n\n가격은 높으나, 가끔 가서 먹을만하다...그리고 먹을때마다 만족하는곳",
+          "author": "쿠파",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "딘타이펑 101점",
+      "cat": "중식",
+      "lat": 25.033337099999997,
+      "lng": 121.56465960000001,
+      "buzz": 86,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4.5",
+      "reviews": "13.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 13.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dintaifung.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=5895780768888079129&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8101 7799",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:45 ~ PM 8:30",
+        "화요일: AM 10:45 ~ PM 8:30",
+        "수요일: AM 10:45 ~ PM 8:30",
+        "목요일: AM 10:45 ~ PM 8:30",
+        "금요일: AM 10:45 ~ PM 8:30",
+        "토요일: AM 10:45 ~ PM 8:30",
+        "일요일: AM 10:45 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "일요일 오후 3시에 정확히 1시간 기다려서 입장했습니다. 직원들 친절도는 탑급입니다.\n\n한국이 살짝 더 맛있는데 대만이 피가 살짝 더 두꺼워서 그런거 같습니다. 그래서 찢어지진 않는데 뭐 아무튼 한국이 개당 1,500원이고 대만이 1,300원 정도니 굳이 이걸 여기와서...",
+          "author": "노재규",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "세계적으로 유명한 딤섬 전문점인 딘타이펑의 프리미엄 지점으로 고급스러운 분위기와 뛰어난 음식으로 사랑받는 가게.\n\n타이베이 101내 가장 유명한 음식점이자 전망대를 방문하는 수많은 관광객들까지 찾아 오는 맛집이라 식사를 하려면 긴 시간을 기다려야 하니 식사를 할 계획이...",
+          "author": "마지마타",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "기대를 너무 했던걸까요? 맛있지만 뭔가 기대보단 아쉬웠어요...) 그래도 대만을 오신다면 한번쯤은 꼭 방문하실 기치가 있는거 같습니다. 방문한다면 101점을 제일 추천합니다. 딘타이펑 메인셰프가 현재 101점에 근무하기 때문이죠. 하지만 역시 사람도 제일 많습니다. 전...",
+          "author": "익명",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "HaiDiLao Q Square Branch",
+      "cat": "레스토랑",
+      "lat": 25.0496268,
+      "lng": 121.51697659999999,
+      "buzz": 86,
+      "area": "Section 1",
+      "price": "NT$",
+      "rating": "4.6",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 12.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://inline.app/booking/-LamXb5SAQN7JcJfyRKi:inline-live-2a466/-LamXbrHgLYzPCKRO3QD?language=zh-tw",
+      "googleMapsUri": "https://maps.google.com/?cid=15962383779520217772&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2559 0125",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 3:00",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: AM 11:00 ~ AM 3:00",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 3:00",
+        "토요일: AM 11:00 ~ AM 3:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "반드시 구글 예약 하고 가시길 바랍니다.\n가서 대기표 뽑는 경우 2시간 정도 웨이팅 하신다고 생각하시면 됩니다. (실제로 2시간 기다림 ㅠㅠ)\n로봇이 자리까지 안내해주며 식당 내부 분위기는 쾌활하며, 흥겹습니다.\n특제면 주문시에 직원이 해주는 퍼포먼스가 매우 흥미로워요...",
+          "author": "Sally Sally",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "서비스가 정말 좋아요! 특히 수타면 쇼 보여주신 분이 아주 친절하고 프로페셔널 했어요. 제가 지금까지 몇 개 국가의 하이디라오를 다니면서 본 것 중에 제일 실력이 뛰어나셨어요🪄 대만에 온 걸 환영한다고 돼지고기 완자도 서비스로 주셨어요🥹 감사합니다~~\n服務真的太棒了...",
+          "author": "재희박",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "서울에 있는 하이디라오 대기시간 긴거빼고는  만족스러운데 여기는 대기없이 와서 더 만족스러워요. 혼자왔다니 팬더 인형을 친구만들어주시네여. 친절하고 경극공연도 즐거웠어요. 테이불 담당하시는 분께서 제가 편안히 먹고 갈 수 있도록 맘을 많이 써주셨어요. 정말 감사해요!!",
+          "author": "jisun youm",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "더 하워드 플라자 호텔 타이베이",
+      "cat": "레스토랑",
+      "lat": 25.0374653,
+      "lng": 121.54297249999998,
+      "buzz": 85,
+      "area": "Da’an District",
+      "price": "NT$",
+      "rating": "4.4",
+      "reviews": "14.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 14.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실을 갖춘 세련된 숙박시설로 계절별 야외 수영장, 전 세계 음식을 제공하는 레스토랑, 헬스장이 있습니다.",
+      "summary": "편안한 객실을 갖춘 세련된 숙박시설로 계절별 야외 수영장, 전 세계 음식을 제공하는 레스토랑, 헬스장이 있습니다.",
+      "websiteUri": "https://www.howard-hotels.com.tw/zh_TW/HotelBusiness/91",
+      "googleMapsUri": "https://maps.google.com/?cid=367806052830537826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2700 2323",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "첫 대만 여행, 1월 24일부터 3박 4일 7층 슈피리어룸 머물렀습니다. 체크인 Riley님 환대와 미소 감사드립니다! 객실 2개 커넥팅룸으로 미리 부탁드렸는데 잘 준비해 주셨습니다.\n춥다는 후기를 보고 은근히 걱정했는데 추운 정도는 아니었어요. 시설은 오래되었지만 객...",
+          "author": "CH Lee",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "타이베이의 번화가인 중샤오푸싱역과 가까워 주변에 맛집도 많고 두개의 MRT역에 가까워 이동이 편리하다. 특히 공항버스가 바로 호텔 앞에 서서 최고의 위치라고 말할 수 있다. 비록 지은지 오래됐지만 시설이 클래식하고 조식도 훌륭할뿐 아니라 다들 프로패셔널하게 서비스도 좋...",
+          "author": "김민경",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "블루라인과 레드라인의 정확한 중간에 위치한 호텔. 두 노선을 이용하여 모든 시내 관광지들에 접근하기 수월했다. 길 건너 병원 뒤쪽 주택지역 안에 있는 작은 상점과 카페들은 휴식을 주기에 충분했다. 두번의 타이페이 방문 시 시먼딩 숙소보다 충분한 만족감을 준 호텔.",
+          "author": "hongsik bang",
+          "time": "3주 전"
+        }
+      ],
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "딘타이펑 신의점",
+      "cat": "테이크아웃",
+      "lat": 25.0335035,
+      "lng": 121.53011799999999,
+      "buzz": 83,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4.4",
+      "reviews": "13.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 13.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dintaifung.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=10663098530229991004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2321 8928",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:30",
+        "화요일: AM 11:00 ~ PM 8:30",
+        "수요일: AM 11:00 ~ PM 8:30",
+        "목요일: AM 11:00 ~ PM 8:30",
+        "금요일: AM 11:00 ~ PM 8:30",
+        "토요일: AM 10:30 ~ PM 8:30",
+        "일요일: AM 10:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "딘타이펑 본점 중 테이크아웃 점이에요.\n샤오롱바오 5점, 새우쇼마이 5점 시켰고 15분 기다리라고 했지만 10분 만에 나왔어요.\n젓가락,간장,식초,티슈도 같이 줘서 바로 먹어볼 수 있고, 어느 정도 식혀서 주기 때문에 입천장 데일 일도 없어요.\n맛은 본점이라고 남다르기...",
+          "author": "Woohyuk Cho",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "사람 명수에 따라 웨이팅 번호 발급해주시는데 3시에 방문했음에도 한시간이나 넘게 기다렸어요,,,ㅎ 가시려면 미리 웨이팅 번호부터 뽑고 확인하시고 큐알찍으면 대기정보랑 다 나오니까 확인하시고 다른데 갔다가 식당다시가는거 추천~!\n갈비밥도 트러플만두도 땅콩비빔면도 진짜 다...",
+          "author": "공공이",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "내인생 첫 식당 오픈런\n새로운 맛에 즐거웠습니다\n가시면 대기표 받는데 중간에 큐알로 미리주문 하시면 편하고요 한글 메뉴 잘 되어 있어요",
+          "author": "SJ",
+          "time": "4달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Taipei",
+      "cat": "일식",
+      "lat": 25.036185399999997,
+      "lng": 121.56925339999998,
+      "buzz": 81,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.2",
+      "reviews": "21.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 21.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 21.7K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://zh-cht.ichiran.com/shop/oversea/taiwan/taipei-honten/",
+      "googleMapsUri": "https://maps.google.com/?cid=3153630272792140271&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2758 8918",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 12:00~5:00, AM 10:00 ~ AM 5:00",
+        "화요일: AM 10:00 ~ AM 5:00",
+        "수요일: AM 10:00 ~ AM 5:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "밤이 가면 대기 없이 빠르게 먹을수 있어요ㅎㅎ 일본에서 먹던거랑 맛 똑같아요 완전 맛있습니다",
+          "author": "호고삐",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대기표를 일단 받은 후 한시간 있다가 다시 방문하세요 신이구에서 구경하다 가시면 됩니다\n라멘사리까지 해서 드셔야 포만감을 느끼십니다 그래도 부족할수도 🤣🤣\n맛은 일본에서 먹어보지 않아 모르겠으나 비슷하거나 같지 싶습니다\n직원분들 엄청 친절하고 app다운 방법도 알려...",
+          "author": "Edward Jeon",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "어쩌다보니 대만에 와서 먹게 된 이치란.\n일본에서 먹던 것과 거의 비슷한 맛이었다. 다만 이 곳은 엄청난 대기를 자랑한다.\n굳이 대만에 와서 올 이유는 없지만 그래도 맛은 보장된 느낌.\n한국인도 쉽게 주문할 수 있는 주문용지가 따로 있다, 다만 중국어를 모르면 안내받을...",
+          "author": "Jaehyuk Lee",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "치아더 펑리수",
+      "cat": "베이커리",
+      "lat": 25.0512434,
+      "lng": 121.5614407,
+      "buzz": 80,
+      "area": "Songshan District",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "15.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 15.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.6K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "기념품을 구매하려는 방문객의 발길이 끊이지 않는 유명 베이커리로 파인애플 케이크와 여러 전통 페이스트리를 판매합니다.",
+      "summary": "기념품을 구매하려는 방문객의 발길이 끊이지 않는 유명 베이커리로 파인애플 케이크와 여러 전통 페이스트리를 판매합니다.",
+      "websiteUri": "https://www.chiate88.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13078429289685368818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8787 8186",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 8:30",
+        "화요일: AM 8:30 ~ PM 8:30",
+        "수요일: AM 8:30 ~ PM 8:30",
+        "목요일: AM 8:30 ~ PM 8:30",
+        "금요일: AM 8:30 ~ PM 8:30",
+        "토요일: AM 8:30 ~ PM 8:30",
+        "일요일: AM 8:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평일 점심 쯤 갔는데요, 입장하는데 5분정도 걸렸네요. 맛이야 말할 것도 없고요. 저는 차를 몰고 갔는데, 바로 앞 노면 주차장은 세우기 어려우니 뒷쪽에 마트나 공원 주차장 이용하세요.",
+          "author": "BJ Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "샤오판vs치아더 는 결국엔 취향차이네요. 부드러은ㅅ것을 좋아하면 샤오판, 조금 단단한 식감을 원하면 치아더. 개인적으론 부드러운빵을 더 선호하는데도 불구하고 치아더도 맛있네요. 그냥 여유있으면 둘다 사가는걸로",
+          "author": "윤느YOONNE",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국에서도 유명한 펑리수 브랜드라 왔는데, 치아더 펑리수보가 가격대가 낮고 맛도 무난해서 선물용으로 구매하기 좋음.\n월요일 낮 2시 정도에 갔는데, 웨이팅이 3분? 이라서 좋았음.\n맛은 개인적으로는 치아더가 좀 더 맛있었음. 박스포장 된 펑리수를 구매시에는 매장입구에 ...",
+          "author": "안은경",
+          "time": "9달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "써니힐",
+      "cat": "베이커리",
+      "lat": 25.0578988,
+      "lng": 121.5571641,
+      "buzz": 79,
+      "area": "Section 5",
+      "price": "NT$",
+      "rating": "4.5",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.sunnyhills.com.tw/index/zh-tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=13164802168439189630&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2760 0508",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "토욜 11시쯤 도착했는데 주택가 같은곳에 있어서 잘 봐야 찾을수 있어요.\n점원분들 너무 친절하고 시식도 후하고\n펑리수 가격은 비싸지만 달지 않고 맛있어요.\n바나나 웨하스도 너무 귀여웠지만 펑리수만 구입했습니다.\n담에 와도 재구매 의사 100프로예요.\n방부제나 첨가물이 ...",
+          "author": "여행가고싶다",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "조금 대기했다가 시식 후 구매했습니다. 주변에 볼 거리가 없어서... 바쁜 일정에 시간내서 정말 이 가게 하나보고 먼 길 찾아갔는데... 맛있긴 한데... 뭔가 좀 부족하네요. 시식은 일단 애플펑리수만 가능했습니다. 선물용 6개들이 작은 박스는 애플펑리수만 있었고 파인...",
+          "author": "한경숙",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "조용하고 부촌 느낌 나는 동네 아파트 건물에 있습니다. 맞이해주시는 분은 친절하시지만 주문받고 음료 가져다 주시는 분들은 무표정에 불친절하다 느껴졌습니다. 펑리수는 과육이 많이 씹히고 신맛이 나며 버터의 풍미로 맛있었습니다. 굳이 찾아갈 맛은 아니지만 여러번 타이베이를...",
+          "author": "해피어니",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "푸항또우장",
+      "cat": "레스토랑",
+      "lat": 25.0442333,
+      "lng": 121.5248433,
+      "buzz": 78,
+      "area": "Section 1",
+      "price": "NT$",
+      "priceRange": "NT$1~NT$200",
+      "rating": "4.1",
+      "reviews": "23.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 23.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "두유와 도넛 등 전형적인 아침 식사를 판매하는 편안한 분위기의 식당입니다.",
+      "summary": "두유와 도넛 등 전형적인 아침 식사를 판매하는 편안한 분위기의 식당입니다.",
+      "websiteUri": "https://www.facebook.com/pages/%E8%8F%AF%E5%B1%B1%E5%B8%82%E5%A0%B4-%E9%98%9C%E6%9D%AD%E8%B1%86%E6%BC%BF/154088941341874",
+      "googleMapsUri": "https://maps.google.com/?cid=11496230489420672286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2392 2175",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 5:30 ~ PM 12:30",
+        "수요일: AM 5:30 ~ PM 12:30",
+        "목요일: AM 5:30 ~ PM 12:30",
+        "금요일: AM 5:30 ~ PM 12:30",
+        "토요일: AM 5:30 ~ PM 12:30",
+        "일요일: AM 5:30 ~ PM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "화요일날 아침 6시 10분쯤 방문했던것 같고, 웨이팅 하나도 없어서 가게 찾는데 살짝 헤맸어요😅\n맛은 3번 따뜻한 순두부탕 진짜 맛있었고, 1번 아이스에 요우띠아오 넣어서 먹었는데 먹을만 했습니다. 그리고 계란 빵? 같은것도 맛있었어요. 웨이팅이 없다면 두 번 방문하...",
+          "author": "roumyy",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "대만온지가 나름 오래되었음에도 불구하고 언젠간 가봐야지 하다가 드디어 다녀왔어요, 대만 여행와서 대만식 아침을 먹어보고 싶다! 하시는분들은 꼭 한번 다녀와보시길 추천해요✨ 웨이팅이 길어서 좀 힘들긴하나 여긴 대만 현지분들도 줄서서 먹을만큼 기본적으로 맛은 보장되는거 같...",
+          "author": "sᴜsᴀɴ 明明",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "엄청나게 유명해서 방문했다. 타이페이시 중정구의 화산시장 건물 2층에 위치하는데, 지하철 샨다오사역 5번출구로 나오면 바로앞에 있다. 현지인들의 아침식사 장소로 알려져 있다고 해서 일부러 11시 넘은 시간에 방문했지만 기다리는 행렬이 건물을 돌아 길게 뻗어 있어서 당황...",
+          "author": "YJ Oh",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "TWD"
+    },
+    {
+      "name": "Din Tai Fung Xinsheng Branch",
+      "cat": "중식",
+      "lat": 25.033889,
+      "lng": 121.5321338,
+      "buzz": 76,
+      "area": "Zhongzheng District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4.6",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dintaifung.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=6292126131638321145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2395 2395",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:30",
+        "화요일: AM 11:00 ~ PM 8:30",
+        "수요일: AM 11:00 ~ PM 8:30",
+        "목요일: AM 11:00 ~ PM 8:30",
+        "금요일: AM 11:00 ~ PM 8:30",
+        "토요일: AM 10:30 ~ PM 8:30",
+        "일요일: AM 10:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "✏️서비스: 진짜 최고였어요. 5성급 호텔도 이정도까지는 못해줄듯 싶을정도로 직원분들 전부 다 친절하시고 계속 세심하게 챙겨주시고 식사하는 내내 대접받는 기분이었어요. 직원분들 급여 많이주셨음 좋겠어요,,하하😅 진짜 최고!!\n✏️맛: 많이 느끼하지도 않고 맛있었는데 ...",
+          "author": "roumyy",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "대만여행에서 하루쯤은 편안하고 분위기있는 식사가 하고 싶다면 추천드립니다. 저는 미리 한국에서 마이리얼트립에서 식사권을 구입해가서 그런지  오래 기다리지 않았습니다.  오래 기다리게 될것을 고려해서 5시쯤갔는데 20분만에 입장했습니다. 식사는 국제적으로 성공한 프랜차이...",
+          "author": "SH Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역시 👍 대만에 왔으면 딘타이펑은 꼭 가야죠. 타이베이 101과 묶어서 가기에 동선이 좋아요. 트러플 샤오롱바오 이건 무조건 픽 해야합니다. 융캉제 쇼핑 해야해서 신의점 갔는데 테이크아웃 전문이라 길건너 200미터 정도 떨어져있는 신생점 갔어요. 일단 대기표부터 받고...",
+          "author": "⃢ ⃢s ⃢o ⃢u ⃢",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "딘타이펑 남서점",
+      "cat": "중식",
+      "lat": 25.0523074,
+      "lng": 121.5211037,
+      "buzz": 76,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4.4",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rsv.skm.com.tw/groups/skm-xinyi/companies/-KNf3CgtuFU5cea5_nVg/restaurants/-KNf3CgtuFU5cea5_nVh/preorder",
+      "googleMapsUri": "https://maps.google.com/?cid=16094901985538208302&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2511 1555",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:30",
+        "화요일: AM 11:00 ~ PM 8:30",
+        "수요일: AM 11:00 ~ PM 8:30",
+        "목요일: AM 11:00 ~ PM 8:30",
+        "금요일: AM 11:00 ~ PM 9:00",
+        "토요일: AM 10:50 ~ PM 9:00",
+        "일요일: AM 10:50 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "새로나온 차가운 아롱사태수육은 정말 맛있어요. 후추도 살짝 뿌려드시면 더 맛있습니다. 딤섬은 말할것도 없고 우육면도 볶음밥도 군만두까지 나 맛있어요. 오래 기다랴야하지만 3시이후에 가면 비교적 괜찮습니다. 친절한 직원분들도 좋구요, 다시 또 가서 먹고 싶네요.",
+          "author": "신대장",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "그래도 한번은 가야지! 하며 방문. 그냥 맛있음. 산라탕은 후기보고 두려웠으나 도전. 안매운거 시켰는데 매운거라도 할걸. 맛술넣는다는게 잘못해서 식초넣은 것 같은 맛. 볶음밥은 고슬고슬 삼삼함. 기름지지 않은 것 좋음. 양념비빔만두? 젤 맛있으나 마라향 싫어하면 비추....",
+          "author": "김효정",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 10:30에 도착했고, 백화점이 11시 오픈이라 대기줄은 1층 디올 앞 철문닫힌곳에 서있으면 된다.\n\n처음에 도착했을때 아무도 없어서 어디로 가야하는지 몰라 헤매다가 (우리가 1등이라 줄이 없어서 그랬던것) 검색해보고 알게 된 줄서는 지점.\n\n헤매다 다시 10:3...",
+          "author": "혜령안",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rosemary",
+      "cat": "이탈리안",
+      "lat": 25.051764199999997,
+      "lng": 121.52196949999998,
+      "buzz": 76,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.3",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 레스토랑으로 예술 작품이 가득한 밝은 공간에서 유럽식 빵, 요리, 디저트를 맛볼 수 있습니다.",
+      "summary": "활기찬 레스토랑으로 예술 작품이 가득한 밝은 공간에서 유럽식 빵, 요리, 디저트를 맛볼 수 있습니다.",
+      "websiteUri": "http://www.rosemary.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=17655218574165337102&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2521 9822",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "토요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30",
+        "일요일: AM 11:30 ~ PM 2:30, PM 5:30~8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "맛도 별로고, 서비스도 별로입니다. 그리고 테이블 정리를 기다리는데 30분이나 기다려야 합니까? 다른테이블은 우리보다 늦게 왔는데 정리하고 디저트도 다먹고 나가네요. 아직도 빈접시는 우리 테이블에 그대로 있습니다.\n정리하기 귀찮으면 디저트제공 포기하고 가격이나\n낮추세요...",
+          "author": "JONGHO BAEK",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "면이 좀 별로지만, 가격 대비 ok.\n기대 없이 가면 괜찮은 곳",
+          "author": "minji ko",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "내부 인테리어만 보면 유아용 가게 같지만 파스타 맛이 꽤 괜찮아서인지 만석이었습니다.",
+          "author": "Joncryl",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Aunt Su's Pizza House",
+      "cat": "피자",
+      "lat": 25.0391419,
+      "lng": 121.5574355,
+      "buzz": 75,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$600",
+      "rating": "4.2",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 11.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "환한 조명이 빛나는 캐주얼 음식점으로 다양한 토핑을 얹은 피자, 프라이드치킨, 튀김 요리를 맛볼 수 있습니다.",
+      "summary": "환한 조명이 빛나는 캐주얼 음식점으로 다양한 토핑을 얹은 피자, 프라이드치킨, 튀김 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.facebook.com/Auntsupizza0316/",
+      "googleMapsUri": "https://maps.google.com/?cid=5753864442734266646&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2740 2328",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맛있는 집임. 다만 일부러 여행와서 줄서서 먹기엔 메뉴 종류가 뜬금없어서 추천하지 않는다는거지 피자 먹고 싶다면 가서 먹기를 추천한다. 도우 딱딱하지 않고, 아마 씬피자를 드셨거나 그랬을거 같은데, 여기는 무조건 (후라이)팬피자로 주문하면 됨. 치킨은 옛날치킨 바이브로...",
+          "author": "gregg dh li",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "한국사람 필독. 피자 드셔보시면 실망할 것입니다. 육즙은 전혀 느껴지지 않으며 빵은 부드럽기만 합니다 토마토 베이스는 없으며 감자튀김은 시켜도 괜찮습니다",
+          "author": "June-ho Lee",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "유명하다고해서 먹어봤는데요 완전 옛날 스타일 피자입니다 도우가 벽돌같아요 근데 치킨은 또 맛있네요 ㅋㅋ 치킨추천!",
+          "author": "JJ",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yang Shin Vegetarian Songjiang Main Restaurant",
+      "cat": "채식",
+      "lat": 25.0527859,
+      "lng": 121.53279260000001,
+      "buzz": 75,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$600~NT$800",
+      "rating": "4.3",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 8.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale eatery offering classic vegetarian dishes & dim sum in a refined dining ",
+      "summary": "Upscale eatery offering classic vegetarian dishes & dim sum in a refined dining room.",
+      "websiteUri": "https://www.ysvege.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9388692945119673168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2542 8828",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:20, PM 2:30~4:30, PM 5:30~9:30",
+        "화요일: AM 11:30 ~ PM 2:20, PM 2:30~4:30, PM 5:30~9:30",
+        "수요일: AM 11:30 ~ PM 2:20, PM 2:30~4:30, PM 5:30~9:30",
+        "목요일: AM 11:30 ~ PM 2:20, PM 2:30~4:30, PM 5:30~9:30",
+        "금요일: AM 11:30 ~ PM 2:20, PM 2:30~4:30, PM 5:30~9:30",
+        "토요일: AM 11:00 ~ PM 1:00, PM 1:30~3:30, PM 5:00~7:00, PM 7:30~9:30",
+        "일요일: AM 11:00 ~ PM 1:00, PM 1:30~3:30, PM 5:00~7:00, PM 7:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "딤섬 경험하기에는 좋아요.\n가격대에 비해 양이 적어서 아쉽. 네명이서 나눠먹기 애매해서 아쉽.",
+          "author": "전지윤",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "Hard to choose yummy foods. Vegetable dumplings and vegetable noodles were nice. But shaorongbao was not. Very busy place. So many people eating. Tea ...",
+          "author": "MJ Cho",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "플레이팅이 예쁘게 나오고 위치도 좋고 분위기도 점심먹기 괜찮음. 하지만 여기보다 더 맛있는 채식 음식점이 많다는게 함정.",
+          "author": "Woomin",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "A Cheng Goose",
+      "cat": "레스토랑",
+      "lat": 25.056375300000003,
+      "lng": 121.5303319,
+      "buzz": 75,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.4",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://imenu.com.tw/ACheng_JL/AC_JiLin/menu",
+      "googleMapsUri": "https://maps.google.com/?cid=694526374424343264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 930 105 668",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 9:00",
+        "토요일: AM 11:20 ~ PM 9:00",
+        "일요일: AM 11:20 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "길건너편 테이크아웃 전용 매장이 있으니 헷갈리지 않고 식사용 매장에 가야합니다.\n\n11:30에 가자마자 거의 바로 3층 안내 받아서 착석했어요. 한국어 메뉴판이 있어 주문하기 편했고 직원분들도 친절하십니다.\n\n2명이서 선지, 계절야채볶음, 1~2인 훈제 거위, 1~2인...",
+          "author": "Geon Kang",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "거위맛 궁금해서 먹으러감.\n1-2인분에, 날개, 간 시킴\n1.날개는 싼이유가 있음. 살적고 조금 질긴편\n2.살은 조금 질긴느낌 껍질은 쫄깃한데 소스가 기름베이스라 찍어먹으면 잘 맞음, 기대보단 질겨서 아쉬웠음.\n3.간 안줘서 나가려는데 나옴. 살짝 짜증이 난 상태에서 ...",
+          "author": "임동만",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "웨이팅이 상당하다(금요일 저녁 1시간).\n\n메인인 훈제 거위고기(燻鵝)는 비주얼과 담백한 식감은 좋았으나,\n아래에 생강채를 깔았음에도 익숙치 않은 향이 있어서\n한국인 누구나 즐길 수 있는 맛은 아닌 것 같았다.\n그럼에도 개인적으로는 맛있게 먹었다.\n​\n거위족발 수육은 ...",
+          "author": "injoong kim",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "인파라다이스시티홀역 3번출구",
+      "cat": "레스토랑",
+      "lat": 25.0405099,
+      "lng": 121.56716370000001,
+      "buzz": 75,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 11.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 뷔페 레스토랑으로 현지와 세계 각국의 메인 메뉴와 사이드 메뉴를 먹으며 도시 전망을 감상할 수 있습니다.",
+      "summary": "세련된 뷔페 레스토랑으로 현지와 세계 각국의 메인 메뉴와 사이드 메뉴를 먹으며 도시 전망을 감상할 수 있습니다.",
+      "websiteUri": "http://inparadise.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=8708757869771384842&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8780 9988",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "화요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "수요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30",
+        "일요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가족들과 이용했어요. 내부는 깔끔하고 분위기 있고, 요리는 메인인 양갈비와 새우 철판구이 당연히 맛있고, 칵테일도 좋고, 스시\n, 꼬치, 디저트까지 맛있어요. 그리고 친절한 직원분들까지 (Jerry!) 완벽한 삼박자였습니다. Nice place!",
+          "author": "Wang Ryan",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "깔끔하고 고급스러운분위기.\n아주 다양한 메뉴가 많이 있어서 아주좋았습니다\n남자직원 Jerry라는분은  생일인 저희가족 사진도 찍어주시고 인화도 해주셔서  좋은추억을 남겼습니다\n아주 만족스러운 음식과  굉장히 친절한직원의 서비스에 아주만족했습니다\n다음에 다시 대만을 온다...",
+          "author": "song seungeun",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Jerry님의 서빙이 아주 친절하고 음식도 맛있었습니다. 생일이 한달이나 지났는데 감사히도 생일자 이벤트를 도와주셨습니다. 대만에서 잊지 못할 좋은 추억을 많이 만들고 갑니다. 감사합니다.",
+          "author": "명수민",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "인파라다이스(시티홀역 3번출구)",
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Luckstar 24Hr HK Style Restaurant",
+      "cat": "중식",
+      "lat": 25.0519063,
+      "lng": 121.5260228,
+      "buzz": 74,
+      "area": "Section 1",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4.1",
+      "reviews": "13.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 13.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.citystar.com.tw/branch",
+      "googleMapsUri": "https://maps.google.com/?cid=3855694160910012833&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "가격은 있는 편인데 맛은 보통, 식당 내부 공기에 먼지가 너무 많아서 목이 칼칼해짐",
+          "author": "D F",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "와! 맛있다. 대만에 홍콩식당은 나름 현지 못지않음 . 이름이 기억안나는데 저 오징어랑새우 들어간 볶음면은 두번 먹으셈",
+          "author": "Huiseop Sim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "중산에서 가격이 합리적이고 맛있는 요리 집이다.\n대만에 오면 한 번씩 찾는 곳임.",
+          "author": "James Won",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chan Chi Hot Pot Lab - Dunnan Branch",
+      "cat": "레스토랑",
+      "lat": 25.0243099,
+      "lng": 121.54908420000001,
+      "buzz": 73,
+      "area": "106 대만 Taipei City",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$1,400",
+      "rating": "4.4",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "테이블에서 조리하는 중국식 훠궈 요리를 맛볼 수 있는 캐주얼한 분위기의 인기 레스토랑입니다.",
+      "summary": "테이블에서 조리하는 중국식 훠궈 요리를 맛볼 수 있는 캐주얼한 분위기의 인기 레스토랑입니다.",
+      "websiteUri": "https://www.facebook.com/%E8%A9%B9%E8%A8%98%E9%BA%BB%E8%BE%A3%E7%81%AB%E9%8D%8B-%E6%95%A6%E5%8D%97%E5%BA%97-366973803387000/?ref=settings",
+      "googleMapsUri": "https://maps.google.com/?cid=1624488636966579571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2377 7799",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "너무 유명하다고 그래서 너무 기대했지만 생각보다 평범했던 훠궈가게 🍲 예약을 꼭 하는게 좋지만 하기 힘들고 꼭 먹어야겠다면 현장에서 기다렸다가 먹을수도 있습니다! 단 얼마나 기다려야 할지는 장담못할정도로 사람 엄청 많습니다 🫠 제일 유명한 메뉴는 마라탕안에 오리선지...",
+          "author": "sᴜsᴀɴ 明明",
+          "time": "3년 전"
+        },
+        {
+          "rating": 3,
+          "text": "현지인 말로는 예약하기 힘들다 하던데 그정도 맛은 아닌듯 . 물론 현지인에게는 최고겠지만. 재료의 신선도는 다른 괜찮은 훠궈식당도 만만치 않게 좋음 고기질도 비슷함. 단 소스가 참기름,간장,식초,바베큐소스? , 파썰은거 이것밖에 없어서 소스가 너무 아쉬움 . 마늘이 좀...",
+          "author": "Huiseop Sim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "대만에 유명한 훠궈집은 많지만 개인적으로 정점이라고 생각함!화룡정점으로 산매탕을 꼭 주문해서 식사 중간 및 후에 마셔보세요.",
+          "author": "BOBOS",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "브라더 호텔",
+      "cat": "레스토랑",
+      "lat": 25.0520507,
+      "lng": 121.5445961,
+      "buzz": 73,
+      "area": "Songshan District",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 9.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "조식이 무료로 제공되는 편안한 분위기의 숙박 시설로 이탈리안 레스토랑과 일식당을 포함한 식당 7곳이 있습니다.",
+      "summary": "조식이 무료로 제공되는 편안한 분위기의 숙박 시설로 이탈리안 레스토랑과 일식당을 포함한 식당 7곳이 있습니다.",
+      "websiteUri": "http://www.brotherhotel.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=3377040977481924528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2712 3456",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "조용하고 편한 로비를 기대하심 안되고 앉을곳도 부족. 전형적 비지니스 호텔이라 방 크기는 작음.\n그렇지만 친절하고 교통편도 좋고 가까운 위치에 대만 식당이 많은 편 입니다.\n조식은 평범합니다.",
+          "author": "소나기",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2박 3일간 해당 호텔에 머물렀습니다. 외관은 낡아보이지만 내부 객실은 리모델링을 하였는지 깔끔하고 편리하였습니다. (물도 매일 인당 2개씩 제공해주셨습니다)\n\n체크인시에는 영어도 설명을 도와주시고 13층에서는 대만스타일 뷔페식 조식, 1층에서는 아메리칸 조식을 제공한...",
+          "author": "자라",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "오래됐지만 그래도 4성이고 관리 잘했음. 위치 좋고 전철앞이라 이동 편함. 한가지 아쉬운건 본토 중국인이 많아 시끄럽고 유튜브가 느린점?? 1박에 4500 대만 달라 줄만함. 뭐 사람마다 달리 느끼겠지만... 난 또 올 의사 있음!!!",
+          "author": "이정민",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "용도주루",
+      "cat": "중식",
+      "lat": 25.050353899999998,
+      "lng": 121.5244483,
+      "buzz": 72,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 8.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.dragon.taipei/",
+      "googleMapsUri": "https://maps.google.com/?cid=3858098876205658435&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2563 9293",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:30, PM 5:30~9:30",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:30~9:30",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:30~9:30",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:30~9:30",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:30~9:30",
+        "토요일: AM 11:20 ~ PM 12:50, PM 1:10~2:30, PM 5:30~7:10, PM 7:30~9:30",
+        "일요일: AM 11:20 ~ PM 12:50, PM 1:10~2:30, PM 5:30~7:10, PM 7:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "대만에 지인한테 부탁해서 예약을 했다. 컴 덱스 쇼가 있기 하루전이다. 이것은 예약을 안하면 못 들어 온다고 해서 사전에 부탁 하였다. 우리는 6시 예약을 했고 와보니 풀 예약이 돼 있었다. 기분 좋게 들어와서 기분 좋게 먹고 있다.\n\n베이징 코야를 먹고 난후 주기 나...",
+          "author": "부명국",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 테이블이 베이징덕을 시킴. 가격은 한마리 기준 한화 13만원정도 됨. 구성은 오리고기 두 접시, 전병임. 양은 대략 2~3인분 정도됨.\n\n+딤섬이나 스프도 맛있음.",
+          "author": "ks k",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "북경오리와 죽이 맛있지만 2인이서 먹기엔 양이 과할수 있습니다. 한국인이 먹기에 짜고 매콤한 밑반찬이 없어서 오리고기는 먹다보면 물리거든요. 세명 이상 가셔서 죽까지 먹는걸 추천드립니다.",
+          "author": "냠냠",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Shin Yeh Japanese Buffet Jiankang Branch",
+      "cat": "일식",
+      "lat": 25.0533768,
+      "lng": 121.5574342,
+      "buzz": 70,
+      "area": "Songshan District",
+      "price": "NT$",
+      "priceRange": "NT$600~NT$1,200",
+      "rating": "4.1",
+      "reviews": "10.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 10.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.shinyeh.com.tw/content/zh/brand/Index.aspx?BrandId=4",
+      "googleMapsUri": "https://maps.google.com/?cid=3239642106334692543&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2766 3666",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "접시를 들자마자 선택지가 너무 많아서 한참을 고민하게 되는 곳.\n한식, 양식, 중식, 디저트까지 전반적으로 종류가 다양해서 취향 상관없이 만족하기 좋았다. 음식은 전반적으로 간이 세지 않고 깔끔한 편이라 여러 접시를 먹어도 부담이 덜했고, 인기 메뉴들은 계속 리필이 잘...",
+          "author": "강주현",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있고, 위생적이고, 무엇보다 직원분들이 엄청 친절해서 기분좋게 식사할수있습니다.",
+          "author": "민정",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "뷔페의 한계라고 할까요?\n\n뭔가 음식은 많은데 막상 먹으려고하면 손이 가는게 얼마 없습니다 물론 신예 뷔페의 문제라기 보다는 뷔페를 선호하지 않는 제 취향 같습니다\n\n물가 상승으로 모든 재료가 비싸지는 시점 최대한 타협 한 흔적이 음식에서 보였습니다\n물론 예전과 많이 ...",
+          "author": "Edward Jeon",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "M One Cafe Daan",
+      "cat": "아메리칸",
+      "lat": 25.0388681,
+      "lng": 121.54506889999999,
+      "buzz": 69,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$600",
+      "rating": "4.4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오픈 샌드위치, 버거, 푸짐한 미국 가정식을 판매하는 느긋한 분위기의 레스토랑입니다.",
+      "summary": "오픈 샌드위치, 버거, 푸짐한 미국 가정식을 판매하는 느긋한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://orangeshabu.com/zh-TW/brand/m-one-cafe",
+      "googleMapsUri": "https://maps.google.com/?cid=708211114617327747&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8773 2136",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: AM 7:30 ~ PM 10:00",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "🔄 교통 수단 : 택시\n🔄 방문 시간대 : 주말 오후 2시 이후\n🔄 동행 여부 : 본인 외 1명\n🔄 소비 금액 : 990\n🔄 재방문 의사 : 있음\n\n조용한 주택가에 위치한 브런치 카페입니다.\n예약이 너무 어려워서 2주 전에 예약을 필수로 해야 합니다 ㅋㅋㅋ 워...",
+          "author": "맛집탐방가",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "압구정동 느낌의 대만 브런치 카페",
+          "author": "홍정기",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "조이언니 고마워요\n여기 서비스가 왕 좋음~~!!!!!!!!!",
+          "author": "김윤지",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "코스모스호텔타이베이",
+      "cat": "중식",
+      "lat": 25.0463786,
+      "lng": 121.51825430000001,
+      "buzz": 69,
+      "area": "100 대만 Taipei City",
+      "price": "NT$",
+      "rating": "4.1",
+      "reviews": "10.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 10.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 4곳, 헬스장, 사우나, 무료 조식, Wi-Fi를 이용할 수 있는 캐주얼한 호텔입니다.",
+      "summary": "레스토랑 4곳, 헬스장, 사우나, 무료 조식, Wi-Fi를 이용할 수 있는 캐주얼한 호텔입니다.",
+      "websiteUri": "http://www.cosmos-hotel.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=12866776767633765474&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2361 7856",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "타이페이 메인역(Taipei Main Station) 바로 옆에 위치해 있어서 교통의 최적지이다. 이 호텔은 위치가 모든 불편한 조건을 상쇄할 정도로 위치는 아주 좋다. 타이페이 메인역은 시내 어디든지 연결 가능한 전철도 가능하고 기차 탑승도 가능하다. 호텔 방에는 킹...",
+          "author": "YoungMeen Chung",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대만 가족여행으로 방문했는데 정말 잘 묵고 갑니다!\n우선 위치는 타이베이 호텔 중 최고이구요. 지하철이랑도 연결되어 있어서 어디든지 이동하기 편합니다. 그리고 확실히 직원분들이 너무 친절하셔서 너무 기분 좋은 여행이 될 수 있었습니다.\n한국인 직원분도 계셔서 언어도 전...",
+          "author": "Brad Park",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사진은 다른 후기들이나 호텔 예약 홈페이지에 있어 따로 찍어둔게 없지만, 최근 지어진 건물은 아니라는 것은 확실함. 찾아보면 나올거임. 12월 3일~7일까지 숙박했지만 불편한 점은 전혀 없었음. 오히려 어디로든 이동하기에 가장 최적의 위치 중 하나였다는게 본인 생각임....",
+          "author": "H.W Kim",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ichiran Taipei Second Branch",
+      "cat": "일식",
+      "lat": 25.0360959,
+      "lng": 121.5670503,
+      "buzz": 68,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.2",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 7.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/oversea/taiwan/taipei-honten-a11/",
+      "googleMapsUri": "https://maps.google.com/?cid=13711174706372388663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2729 9866",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 12:00~5:00, AM 10:00 ~ AM 5:00",
+        "화요일: AM 10:00 ~ AM 5:00",
+        "수요일: AM 10:00 ~ AM 5:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "코로나 이후로 오랜만에 맛보는 이치란은 역시 만족스럽습니다. 맵기 10배로 주문했는데 꽤 매콤해요. 라밥까지 클리어. 대기표를 뽑고 QR코드 스캔을 한뒤, 원격으로 대기하다가 본인 순서가 다가오면 가게로 입장하는 시스템입니다.",
+          "author": "Jay K",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본과 같은 분위기와 맛도 똑 같음.( 일본에서 10번 넘게 먹어봄 )\n대만 음식으로 조금 지쳤을때 한국 음식은 먹기 싫고 뭔가 킥을 차는 맛이 필요 할때 추천!",
+          "author": "Seoul Hong",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이치란은 어느 지점을 가나 늘 맛있는것 같습니당!\n대기가 긴 경우가 많은데, 대기표를 미리 끊고 가면 내 번호가 지나가도 다시 불러주니 미리 뽑고 쇼핑 또는 할 일하러 다니시면 될 것 같습니다.",
+          "author": "Kyungsik Shin",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "향식천당",
+      "cat": "레스토랑",
+      "lat": 25.03531,
+      "lng": 121.5660665,
+      "buzz": 67,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$800~NT$1,000",
+      "rating": "4.2",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 7.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.eatogether.com.tw/zh-TW/home",
+      "googleMapsUri": "https://maps.google.com/?cid=1143981965851870293&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 7737 5889",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "화요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "수요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30",
+        "일요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "8년만에 또 온 향식천당, 맛은 괜찮았지만 손님응대가 정말…. 가격 사기침. 들어갈 때 카운터에 1인 1800이라는 팻말 없다가 밥먹고 나가니까 팻말생김\n\n대기표 받는 곳에 단발머리 여성분께 영어로 물어보면 못알아들으시는건지 딴짓하시고, 번역기 써서 궁금한 걸(웨이팅 ...",
+          "author": "K Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약못해 평일 오픈런함 11시부터 대기손님생기고 11:30까지 대기줄 엄청 길어져요\n이 지점은 클룩으로 예약할 수 가 없음😭\n한국ip라 안되는건지 뭔지 잘 모르겠어요\n\n한중일식 요리 다양하고 남녀노소 호불호 없을 것 같음\n삼겹살이랑 김치 마늘 고추장비슷한 것도 있어요...",
+          "author": "bo3om J",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "설 연휴에 방문했는데, 금액안내 고지가 제대로 안되었습니다. 카운터에있는 여직원(리뷰애서 자꾸 언급되는 짧은머리 여자인거같음) 이 분명히 금액을 고지할때 2인식사가격이라했으나,(저도 for 2? 냐고 물어봤습니다.) 1인당 금액이였어서 토탈 4000NTD 정도 낸것같습...",
+          "author": "MOTV",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Tiramisu",
+      "cat": "베이커리",
+      "lat": 25.051712,
+      "lng": 121.5174179,
+      "buzz": 66,
+      "area": "Datong District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.5",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tiramisu.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=7502565886112509337&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2558 6758",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 7:30",
+        "화요일: AM 10:30 ~ PM 7:30",
+        "수요일: AM 10:30 ~ PM 7:30",
+        "목요일: AM 10:30 ~ PM 7:30",
+        "금요일: AM 10:30 ~ PM 7:30",
+        "토요일: AM 10:30 ~ PM 7:30",
+        "일요일: AM 10:30 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "삼일 지내는동안 매일 아침저녁으로 가던곳이에요 전통 티라미수 치즈케익 쵸코케익 다 맛나고 커피도 맛나고 편히쉬다 나온 맛집이예요 직원분들 서비스도 너무 좋았답니다 😉",
+          "author": "Jiyeon Park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "티라미수 존맛이예요ㅠ 치즈케이크도 퐁실하게 맛있는데 티라미수가 진짜 맛있어요 아메리카노도 맛있고 앉아서 쉬다가기도 좋아요",
+          "author": "yeryeong Yoo",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "슈: 편의점 슈가 더 맛있음\n까만빵: 편의점 초코빵이 더 맛있음\n치즈케이크: 치즈맛이 거의 안남 치즈케이크인줄 모르겠는 맛",
+          "author": "Jyy kkk",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD"
+    },
+    {
+      "name": "Sunrise Xinyi Branch",
+      "cat": "일식",
+      "lat": 25.036873699999997,
+      "lng": 121.5679503,
+      "buzz": 66,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "rating": "4.1",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 8.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현대적인 분위기에서 고급 일식 요리를 즐길 수 있는 세련된 뷔페 레스토랑입니다.",
+      "summary": "현대적인 분위기에서 고급 일식 요리를 즐길 수 있는 세련된 뷔페 레스토랑입니다.",
+      "websiteUri": "http://www.xujisunrise.com.tw/zh-TW/home",
+      "googleMapsUri": "https://maps.google.com/?cid=207262815826650137&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 8780 3366",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "화요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "수요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30",
+        "일요일: AM 11:30 ~ PM 2:00, PM 2:30~4:30, PM 5:30~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "해산물 위주의 뷔페. 신선함. 주류와 음료는 다양하고 바에서 주문 가능함. 동선이 길어서 다양한 음식을 맛볼 수 있음.  가격은 비쌈. 이용시간 2시간. 생일인 사람 선물줌",
+          "author": "Mark Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무너무너무 가고싶었는데 다 꽉차서ㅠㅠ 두달전에 예약해서 다녀왓어요!\n주말 저녁(1890원?)으로 갔는데 진짜,,,,먹었던 뷔페중에 제일 최고에요❤️\n진짜 먹을거 너무너무 다양하고 음식 하나하나 다 진짜 신선해요 튀김도 그자리에서 튀긴거라 엄청 바삭하고 속이 알차요\n글...",
+          "author": "쩝쩝박사",
+          "time": "5년 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식 종류도 많습니다 가격도 적정하며 길거리 음식에 입은 내상을 여기서 치료 받았습니다 직원들의 친절도가 대만 평균 이상입니다 다시 방문 할 의사가 있습니다",
+          "author": "Doo The",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Taipei Leechi",
+      "cat": "베이커리",
+      "lat": 25.0485971,
+      "lng": 121.53403209999999,
+      "buzz": 65,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "rating": "4.3",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "월병, 태양병, 페이스트리, 간식을 판매하는 깔끔한 베이커리입니다.",
+      "summary": "월병, 태양병, 페이스트리, 간식을 판매하는 깔끔한 베이커리입니다.",
+      "websiteUri": "https://www.taipeileechi.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=8740241307729042675&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2506 2255",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "펑리수가 꽤나 맛있다.\n그외에도 다양한 제과를 판매하고,\n시식도 통 크게 제공한다.\n쇼핑백을 튼튼한 것으로 주는 점도 좋았다.",
+          "author": "injoong kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "유명한 곳들도 다 가서 시식해봤지만, 이곳의 펑리수가 최고였습니다. 조금 더 사올걸 후회할 정도입니다. 주변에 고마운 분들께 나눠주면 좋습니다. 펑리수는 파인애플, 무화과, 크렌베리, 계란이 있었는데 파인애플이 제일 맛있었습니다. 다른 것도 맛있어서 먹는 사람마다 취향...",
+          "author": "병선",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "펑리수 종류가 다양하고 펑리수 외에도 다양한 대만 전통과자를 판매하는 곳! 펑리수가 부드럽고 담백하고 덜 달아요. 고급스러운 패키지도 그렇고 나이대 있는 어르신들용 여행기념품으로 제격입니다. 낱개로 담을 경우 상자로 따로 포장해주시고 선물하기 좋게끔 나온 패키지 상품도...",
+          "author": "sunny",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "라뜰리에 루터스",
+      "cat": "베이커리",
+      "lat": 25.0313393,
+      "lng": 121.5299031,
+      "buzz": 64,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/%E7%94%9C%E6%BB%BF-LAtelier-Lotus-1259061334143391/",
+      "googleMapsUri": "https://maps.google.com/?cid=16663649875436227512&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:30",
+        "화요일: AM 9:00 ~ PM 8:30",
+        "수요일: AM 9:00 ~ PM 8:30",
+        "목요일: AM 9:00 ~ PM 8:30",
+        "금요일: AM 9:00 ~ PM 7:30",
+        "토요일: AM 9:00 ~ PM 7:30",
+        "일요일: AM 9:00 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가보면 알겠지만 굉장한 위생적임. 모자에 위생복에 거의 딘타이펑과 비슷함. 대만에서 본 음식점 중에 손에 꼽음.\n선물받아서 먹고 맛있어서 대만 여행올 정도로 맛있음ㅠ 누가크래커가 별거 아닌 것처럼 보이지만, 비율과 배합이 굉장히 중요한 디저트같음(타 브랜드 2곳 더 먹...",
+          "author": "Mm Kk",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "줄이 길지만 20분 이내로 샀어요.\n11개 샀는데 작은 종이백 5개 줘서 더 달라고 하니 돈내고 사라고 하네요.\n사실 본인 먹을거 아니면 선물은 종이백이 필요한데... 아쉬운 마음~\n다행히 뒤에 줄서신 분이 남으니까 종이백 주신다고 해서 고마운 마음으로 겟!\n그래도 1...",
+          "author": "박현진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "르꼬르동블루 출신 셰프가 만들었다.\n확실히 필링이 안 딱딱하고 부드럽다.\n살 생각도 없었는데 먹다보니 계속 먹는 중.\n\n오리지날 1박스당 220달러.\n공원쪽으로 줄서는 길이 있는데 생각보다 빨리 줄어든다.",
+          "author": "Woohyuk Cho",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "돈돈돈키 중샤오신성점",
+      "cat": "테이크아웃",
+      "lat": 25.0443545,
+      "lng": 121.53222249999999,
+      "buzz": 64,
+      "area": "Section 1",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dondondonki.com/tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=1779382135666500123&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2321 8911",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일본에서 돈키호테를 타이베이로 그대로 들여다 놓왔네요. 지난 달에 나고야에서 돈키호테 갔었는데, 수입해서 그런지 일본에서보다 비싼 것 같아서 구경만하고 빈손으로 나왔습니다.",
+          "author": "Zhseki",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "일본의 까르푸 돈키호테가 있다해서 들렷어요\n일단 가격이 정말비싸요\n한국에서 직구하는게 조금 더 쌈\n술도 여기서 사지말고 밖에서 사는게 더쌉니다\n\n면세되고 봉투값받아요\n입구에서 바로 3층올라가서 한층씩 내려오는 쇼핑방식을 추구하고있어요\n\n가격짱비쌈",
+          "author": "이서",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "대만은 정말 일본을 많이 좋아하는구나! 느꼈어요 ㅋㅋㅋ여기서 동키호테라니ㅋㅋㅋㅋ들어가니 내부도 정말 일본 그잡채….\n일본 안가도 될거 같은 느낌.. 잘 만들어놨네요\n진짜 음식이며 화장품이며 없는게 없네요!\n보는것도 너무 재밌었어요!",
+          "author": "스리",
+          "time": "2년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seasons Garden Restaurant",
+      "cat": "중식",
+      "lat": 25.035319599999998,
+      "lng": 121.54847570000001,
+      "buzz": 64,
+      "area": "106 대만 Taipei City",
+      "price": "NT$",
+      "priceRange": "NT$600~NT$1,800",
+      "rating": "4.2",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 5.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "넓은 사천 요리 전문점으로 편안한 식사 공간에서 여러 가지 매콤한 요리를 맛볼 수 있습니다.",
+      "summary": "넓은 사천 요리 전문점으로 편안한 식사 공간에서 여러 가지 매콤한 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://www.facebook.com/pages/%E9%A9%A5%E5%9C%92%E5%B7%9D%E8%8F%9C%E9%A4%90%E5%BB%B3/174569459253402",
+      "googleMapsUri": "https://maps.google.com/?cid=5818085717581657876&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2708 3110",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "화요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "수요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00",
+        "일요일: AM 11:30 ~ PM 2:00, PM 5:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "닭의 머리까지 들어가있어요 ㅋㅋㅋ 약간 무서웠어요ㅠㅋㅋㅋ\n타로를 넣은 부침개가 정말 고소하고 맛있었습니다.\n초대해준 친구들 정말 고마워! 5인이서 각각 900원씩 냈어요ㅎ\n그래도 양이 많아요ㅎㅎ",
+          "author": "hithere",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "한국분은 여기 가지마세요 중국식 보양음식 같은데.... 삼계탕 같은건줄 알았더니.... 흠 닭은 맛있는데.... 가격이 너무 사악",
+          "author": "Daytona",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 좋고\n대부분의 음식이 맛있는 곳입니다",
+          "author": "Dongho Lee",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "IKEA Swedish Restaurant Neihu",
+      "cat": "레스토랑",
+      "lat": 25.060852,
+      "lng": 121.57831569999999,
+      "buzz": 63,
+      "area": "Neihu District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.3",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.ikea.com.tw/zh/store/nei-hu/index",
+      "googleMapsUri": "https://maps.google.com/?cid=16575352268846188378&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 412 8869#1",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "전보다 냉동식품 느낌이 더 많이 나네요. 쾌적한 공간에서 맛있는 차와 커피까지가 별 다섯개입니다. 이케아 네이후 지점만의 문제가 아니므로 별 다섯개를 드립니다만 맛 개선에 대해 조금만 더 신경써 주세요. 감사합니다.",
+          "author": "Shawn Ji",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이케아 중에서 여기가 가장 물건이 다양하고 많은 듯하다.",
+          "author": "Jerry Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고양 이케아에서 먹던 고향의 맛",
+          "author": "진쩐시옌",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gandou Zhongshan Branch",
+      "cat": "일식",
+      "lat": 25.057935200000003,
+      "lng": 121.52484039999999,
+      "buzz": 62,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$600",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 인테리어로 꾸며진 넓고 여유로운 분위기의 식당으로 다양한 볶음 요리 메뉴를 제공합니다.",
+      "summary": "깔끔한 인테리어로 꾸며진 넓고 여유로운 분위기의 식당으로 다양한 볶음 요리 메뉴를 제공합니다.",
+      "websiteUri": "http://www.gandou.com.tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=4599081031685318637&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2522 1918",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 1:00",
+        "화요일: PM 5:00 ~ AM 1:00",
+        "수요일: PM 5:00 ~ AM 1:00",
+        "목요일: PM 5:00 ~ AM 1:00",
+        "금요일: PM 5:00 ~ AM 1:00",
+        "토요일: PM 5:00 ~ AM 1:00",
+        "일요일: PM 5:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "작년에 가이드 추천으로 갔었는데 너무 맛있어서 또 갔어요. 작년보다 음식이 맛이 조금 떨어졌지만 그래도 여전히 맛있습니다. 농어 강추",
+          "author": "Rumi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "굳\n밥 배불리 먹고 2차 3차로 가기 좋아요\n대만 르오차오熱炒 중에 제일 깔끔하고 화장실도 깔끔하고 최고!",
+          "author": "Lil Lil",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일요일 저녁 6시 반쯤 6명이서 방문했습니다.\n관광객은 전혀 없었으며 중국어를 잘 하지 못해도 전자메뉴판에 한국어 있어서 아무렇게나 주문 할 수 잇습니다.\n기본적인 술과 움료는 직접 냉장고에서 들고오는 방식이며 고급 술류는 전자메뉴로 주문 하면 됩니다.\n가장 중요한 맛...",
+          "author": "함츄츄",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fake Sober Taipei",
+      "cat": "카페",
+      "lat": 25.0352052,
+      "lng": 121.56745029999998,
+      "buzz": 61,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$1~NT$800",
+      "rating": "4.5",
+      "reviews": "942",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 942건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/fakesobertaipei?igshid=YmMyMTA2M2Y=",
+      "googleMapsUri": "https://maps.google.com/?cid=9443478479194190557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2722 0723",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 2:00",
+        "화요일: AM 8:00 ~ AM 2:00",
+        "수요일: AM 8:00 ~ AM 2:00",
+        "목요일: AM 8:00 ~ AM 2:00",
+        "금요일: AM 8:00 ~ AM 2:00",
+        "토요일: AM 8:00 ~ AM 2:00",
+        "일요일: AM 8:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "타이베이에서 이쁘고 잘생긴 사람은 다 여기 오는 거 같습니다.\n또 먼저 말 걸어주고 같이 노는 문화가 활발한 거 같아요, 혼자 갔는데 재밌게 즐긴 거 같습니다.\n음악은 현지음악+팝송+kpop 고르게 나옵니다",
+          "author": "하대원",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 한국말하는 직원분이있는데, 엄청 친절하고 잘 대해주셔서 기분이 좋네요. 피자랑 맥주 한잔 했는데 진짜 맛있어요 4번 강추",
+          "author": "유지훈",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "여기 골목오면 그냥 대만 20대 다 모여있어요\n분위기는 넘 좋네요. 야외에서도 음악을 들을 수 있어서 답답하지 않아요. 클럽말고 이런데 추천 합니다. 케이팝은 옛날꺼 위주로 엄청 자주 나오는편",
+          "author": "pictures Tarona",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chi Chia Chuang (Changchun Road)",
+      "cat": "중식",
+      "lat": 25.055024,
+      "lng": 121.52608839999999,
+      "buzz": 61,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$1,200",
+      "rating": "4.2",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "캐주얼한 공간에서 현지 전통 치킨 요리를 선보이는 유서 깊은 레스토랑.",
+      "summary": "캐주얼한 공간에서 현지 전통 치킨 요리를 선보이는 유서 깊은 레스토랑.",
+      "websiteUri": "https://www.facebook.com/%E9%9B%9E%E5%AE%B6%E8%8E%8A-279425032095/",
+      "googleMapsUri": "https://maps.google.com/?cid=2767152867885774195&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2581 5954",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:30",
+        "화요일: AM 11:30 ~ PM 9:30",
+        "수요일: AM 11:30 ~ PM 9:30",
+        "목요일: AM 11:30 ~ PM 9:30",
+        "금요일: AM 11:30 ~ PM 9:30",
+        "토요일: AM 11:30 ~ PM 9:30",
+        "일요일: AM 11:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "음식은 끝내줍니다. 원탁에서 먹었습니다. 추천해주는 음식을 주문했는데 돌아와서 솔드아웃이라고 미안해 하는 일이 여러번 있었습니다(장사가 잘 되는 모양). 다만, 2층은 엄청 시끄러운 편입니다",
+          "author": "고로쇠",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "대만여행에서 가장 실망했던 식당입니다. 일단 대만인 및 일본관광객이 주로 가는식당같고요. 닭요리 좋아하고 미슐랭 식당이라 가격대가 다소 비싸도 방문했던건데 여러모로 아쉬웠습니다. 비용은 2인기준 한화 7만원 가량 나왔고요.\n\n메인 요리인 삼색 치킨은 사진과 달리 비주얼...",
+          "author": "James Jo",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "닭요리 전문점이지만, 전체적으로 대만요리가 많아요, 일본 관광객이 많이 찾아서인지 서비스도 만족스럽습니다. 세가지 닭요리가 한접시에 나오는 메뉴가 인상적이었어요. Good Taste, Very Good Service.",
+          "author": "Jung Lee",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Partyworld Taipei Songjiang",
+      "cat": "바",
+      "lat": 25.0569444,
+      "lng": 121.5333333,
+      "buzz": 61,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,400",
+      "rating": "4.1",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 5.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.cashboxparty.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1873820250330911776&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2503 1688",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "건물에 비해 너무 오래되었어요. 청소가 잘되어 있으나 공기가 좋지 않아요.",
+          "author": "Soyeon Kim",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "너무 갇어있어 공기별로 안조음",
+          "author": "dong wook bang",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "2026년 1월 28일에 방문했습니다. \"비싸다\"는 평일에는 실제로 그렇게 비싸지 않습니다.",
+          "author": "楊鎔駿",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "PARTYWORLD Sogo Store",
+      "cat": "바",
+      "lat": 25.041397999999997,
+      "lng": 121.5442413,
+      "buzz": 61,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$400~NT$1,600",
+      "rating": "4.1",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 5.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.cashboxparty.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1433785045997273501&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2771 5000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "타이페이 직원들과 회식 후 방문\n\n음향시설 좋은 것 같고, 직원들 친절\n\n술을 마시지않아 주문한 키위쥬스 신선하고 맛있음\n\n이름모를 차 맛있음\n\n식전대보탕같은 느낌",
+          "author": "Irene Park",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "좋은 노래방인데 한국노래가 거의 없기때문에 별점 하나",
+          "author": "홍준오",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "🍗솔직히 첸구이 KTV 음식은 정말 맛있어요. 특히 닭튀김은 야시장에서 파는 것보다 훨씬 바삭하고 퍽퍽했어요. 저희 가족 모두 만두와 소고기 국수도 극찬했답니다.\n\n🎤음향 시스템은 좀 오래된 편이에요. 중앙 무대 조명 조절이 어려워서 가끔 완전히 어두워지기도 하고요...",
+          "author": "Carol’s Travel Notes",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "曾家豆漿",
+      "cat": "중식",
+      "lat": 25.0604932,
+      "lng": 121.5288198,
+      "buzz": 60,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "priceRange": "NT$1~NT$200",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3310661988019231744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2560 1927",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 4:00 ~ AM 1:00",
+        "수요일: PM 4:00 ~ AM 1:00",
+        "목요일: PM 4:00 ~ AM 1:00",
+        "금요일: PM 4:00 ~ AM 1:00",
+        "토요일: PM 4:00 ~ AM 1:00",
+        "일요일: PM 4:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "또우장과 요우티아오는 맛있었는데 아주머니가 정말 불친절… 한번에 못 알아들으면 혼납니다…\n\n유명한 에그타르트는 뜨거울때 먹을땐\n무난하게 맛있었지만  차갑게 먹으니\n더욱 맛있었어요!\n\n燒餅 사오빙이라는 음식은 페스츄리처럼 바삭했지만 너무 목 막히고 무슨 맛으로 먹는지 몰...",
+          "author": "Ivy",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "타이베이 맛집입니다.\n에그타르트가 특히 유명하지만 다른 것들도 맛있어요.\n燒餅沙拉는 안에 채소가 있어서 달달하니 맛있고, 에그타르트는 포르투갈 식이에요. 煎包는 고기, 부추, 배추 등 세 가지 종류가 있는데 부추는 짭조름한 건새우 맛이 나요. 고기랑 배추가 맛있는데 혹...",
+          "author": "몽상몽상",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "대만은 아침만 장사하는곳이 많아서 ㅜㅜ\n태풍으로인해 호텔에서 조식을 먹고 나오면 아침 먹을곳이 없었다.\n때마침 이곳이 오후에 장사를 해서 찾아갔다.\n\n직원분들 열씸히 일하고 계시고 언어는 영어, 한국어 다 안되신다.\n\n휴대폰으로 사진 보여드리면서 원, 투 이렇게 주문을...",
+          "author": "Ho (참이슬1004)",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD"
+    },
+    {
+      "name": "Howard Civil Service International House",
+      "cat": "레스토랑",
+      "lat": 25.023716099999998,
+      "lng": 121.53421809999998,
+      "buzz": 60,
+      "area": "Da’an District",
+      "price": "NT$",
+      "rating": "4.2",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "아늑한 객실과 스위트룸을 갖춘 현대적인 호텔로 편안한 레스토랑, 헬스장, 실내 수영장을 이용할 수 있습니다.",
+      "summary": "아늑한 객실과 스위트룸을 갖춘 현대적인 호텔로 편안한 레스토랑, 헬스장, 실내 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.howard-hotels.com.tw/zh_TW/HotelBusiness/96",
+      "googleMapsUri": "https://maps.google.com/?cid=14921018721573764093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 7712 2323",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "숙소가 넓어서 좋은데 연식이 있어서 그런지 컨디션은 쫌 떨어집니다 조식 먹는 연회장 직원분들이 친절해서 인상에 남아요 수영장과 자쿠지도 있어 좋습니다",
+          "author": "sooji",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "왜이렇게 평점이 높은지 모르겠음. 방이나 화장실(특히 샤워실)이 엄청 낡았고, 아침식사 자리에서는 이틀 연속 바퀴벌레를 세마리 봄.",
+          "author": "Seyoung Han",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "친절하고 아침 부페도 먹을만하고 위치도 좋고 다 좋았어요.",
+          "author": "이주희",
+          "time": "8년 전"
+        }
+      ],
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cashbox Partyworld Taipei Linsen",
+      "cat": "바",
+      "lat": 25.0564227,
+      "lng": 121.5253554,
+      "buzz": 59,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "rating": "4.1",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 5.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.cashboxparty.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10254902636302013303&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2531 5288",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 8:00",
+        "화요일: PM 3:00 ~ AM 8:00",
+        "수요일: PM 3:00 ~ AM 8:00",
+        "목요일: PM 3:00 ~ AM 8:00",
+        "금요일: PM 3:00 ~ AM 8:00",
+        "토요일: PM 12:00 ~ AM 8:00",
+        "일요일: PM 12:00 ~ AM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국에 있는 노래방과 아주 다르다. 외관을 보고 호텔인 줄 알았음. 층이 여러개고 1층엔 로비가 있음. 한국의 평범한 노래방은 입장하기 위한 예약은 따로 필요없고 안에서 음식을 팔지 않는다(술 종류만 판다). 한시간에 1.5달러 정도고 사람 수는 크게 중요하지 않음. ...",
+          "author": "김은우",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "비흡연자인 저에게는 방 안에서 담배냄새가 없어서 좋았어요.지금은 어떨지 저도 잘...함께한 친구들이 고맙게도 화장실에서 흡연을 해줘서 즐겁게 잘 놀았답니다.위스키 한 병 하이네켄 두 상자 그리고 음식은 만두랑 마라탕 우육면 이렇게 주문해서 먹었어요..\n만두는 무난했던걸...",
+          "author": "윤은주",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "비엣남  이발소를 여기 화시지예 야시장에서 저렴한 가격에 만나보세요\n기가맥히네요 ~~",
+          "author": "RRGSKOREA Kong",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "사해두장대왕",
+      "cat": "레스토랑",
+      "lat": 25.050362399999997,
+      "lng": 121.51984379999999,
+      "buzz": 59,
+      "area": "Datong District",
+      "price": "NT$",
+      "priceRange": "NT$1~NT$200",
+      "rating": "4.2",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17232148673440171155&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2556 2785",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 8:30",
+        "화요일: AM 6:00 ~ PM 8:30",
+        "수요일: AM 6:00 ~ PM 8:30",
+        "목요일: AM 6:00 ~ PM 8:30",
+        "금요일: AM 6:00 ~ PM 8:30",
+        "토요일: AM 6:00 ~ PM 8:30",
+        "일요일: AM 6:00 ~ PM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일본분들 정말 많았음\n평일 낮에 갔더니 웨이팅 없었고,\n만두? 촉촉하고 맛있어요\n나머지는\n그냥 저냥 배고플 때 먹을만 할 듯",
+          "author": "hori",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "현지인 맛집\n일본인 많고\n먹는다고함  한국 메뉴판줌\n체크후  직원주면  호출기받고  음식나오면  그때  돈  줌\n\n300위안 나왔어요",
+          "author": "jungwu lee (유루스)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "웨이팅이 좀 있어지만 샤오롱바오는 4개 반판만 시켜는데 더 한판 시킬것 후회했어요\n딴삥 맛있어요두부 음료는 호불호 있을듯합니다",
+          "author": "김진호",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD"
+    },
+    {
+      "name": "핀두꼬치",
+      "cat": "레스토랑",
+      "lat": 25.041614,
+      "lng": 121.55532,
+      "buzz": 58,
+      "area": "Da’an District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$400",
+      "rating": "4.2",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 시장의 분위기를 느끼며 다양한 고기 꼬치 요리를 맛볼 수 있는 깔끔한 식당입니다.",
+      "summary": "활기찬 시장의 분위기를 느끼며 다양한 고기 꼬치 요리를 맛볼 수 있는 깔끔한 식당입니다.",
+      "websiteUri": "https://m.facebook.com/PinDuSkewer/",
+      "googleMapsUri": "https://maps.google.com/?cid=5826967470642208716&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 989 711 178",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:30 ~ AM 12:00",
+        "화요일: PM 5:30 ~ AM 12:00",
+        "수요일: PM 5:30 ~ AM 12:00",
+        "목요일: PM 5:30 ~ AM 12:00",
+        "금요일: PM 5:30 ~ AM 12:00",
+        "토요일: PM 5:30 ~ AM 12:00",
+        "일요일: PM 5:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현금 결제만 가능, 직원들이 다 영어를 잘해서 편했다. 평일 저녁 6시에 도착해서 40~50분 기다린거같다.\n식당 이용 방식이 독특하다. 일단 줄도 서야하고 큐알코드로 대기 등록도 해야한다. 줄은 꼬치 주문하는 줄이고 큐알코드는 테이블 대기 등록용이다. 꼬치를 담고 결...",
+          "author": "이주현",
+          "time": "3달 전"
+        },
+        {
+          "rating": 2,
+          "text": "포장 주문 하시는 분들은 꼬치 갯수 꼭 확인해보세요~\n금요일 밤이라 포장 주문도 꽤 기다렸어요. 대기가 길어져서 받아서 바쁘게 호텔 도착해 펼쳐보니 옥수수 2개 주문했는데 한 개만 있었어요. 바빠서 그런거라 믿고 싶네요.",
+          "author": "Rael Kos",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있는 꼬치와 맥주를 합리적인 가격에 먹을 수 있다. 대로변에 있어 처음 방문한다 해도 찾기 쉽다.\n\n다양한 종류의 꼬치가 진열되어 있고, 손님이 많아 회전이 빨라서 인지 모든 재료가 신선하다. 그릇을 들고 줄을 서서 원하는 꼬치를 골라 그릇에 담으면 된다. 그뒤 가게...",
+          "author": "MAX",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TWD"
+    },
+    {
+      "name": "암바 타이베이 중산",
+      "cat": "아메리칸",
+      "lat": 25.055720899999997,
+      "lng": 121.52306779999999,
+      "buzz": 57,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "rating": "4.3",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "스타일리시한 객실을 갖춘 세련된 호텔로 현대적인 레스토랑과 트렌디한 지하 바가 있습니다.",
+      "summary": "스타일리시한 객실을 갖춘 세련된 호텔로 현대적인 레스토랑과 트렌디한 지하 바가 있습니다.",
+      "websiteUri": "https://www.amba-hotels.com/en/zhongshan/",
+      "googleMapsUri": "https://maps.google.com/?cid=13857591590381727834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2565 2828",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2박 묵었습니다.객실이 청결했고 직원분들도 호텔로 들어올때마다 인사도 늘 해주시고 특히 침구 침대가 편안했습니다.욕조가 없는 것이 살짝 아쉬웠고 조식 또한 기대를 안했기에 무난했습니다.단점 한 가지는 슬리퍼 대신 주는 쪼리가 발가락이 너무 아팠습니다.차라리 일반 일회용...",
+          "author": "maya",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "타이베이역에서 걸어서 20여분 거리이지만 주변에 맛집이나 카페가 많다.\n특히 가까운 로컬 아침식사 식당은 맛있었어요.\n그리고 호텔 바로옆 편의점 앞에서 타오위안국제공항으로 가는 버스가 새벽 4시40여분부터 있어서 아침 항공기 이용하기에 편리합니다. 이동 시간은 1시간....",
+          "author": "SeungFeel Hur (관리자)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "현대적인 인테리어는 좋았으나 코러룸이었는데…\n에어컨 소리가 너무 커서 잠을 못잤어요… 재방문 의사는 없어요.",
+          "author": "Hyeji K",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "UR LIVING生活美學",
+      "cat": "레스토랑",
+      "lat": 25.0529686,
+      "lng": 121.5215745,
+      "buzz": 57,
+      "area": "Zhongshan District",
+      "price": "NT$",
+      "rating": "4.4",
+      "reviews": "610",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 610건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.urliving.com/zh-tw/",
+      "googleMapsUri": "https://maps.google.com/?cid=4682605681246738558&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2562 1322",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다양한 브랜드와 스타일을 판매하는 의류 매장입니다. 6층 건물입니다.\n\n쇼핑하기 정말 편해요. 매장이 넓고 엘리베이터도 있어요.\n\n1층과 2층은 가격이 좀 더 비싼 편이고, 3층과 4층은 중간 가격대에 가깝습니다.\n\n옷의 품질이 아주 좋고, 면 소재라 입었을 때 정말 ...",
+          "author": "Wai Bei",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미국의 가필드, 일본의 헬로키티에 이어 한국에도 엄청난 인기 고양이가 출시됐네요. 너무 귀여워요! 지드래곤의 고양이는 행운의 고양이일 것 같아요.",
+          "author": "翁謙涵",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오랜만에 방문했는데, 새롭게 단장한 매장에서 정말 좋은 경험을 했어요! 제시 씨, 친절한 서비스 감사드립니다 ☺️ 꼭 다시 방문할게요.",
+          "author": "Nehs Na",
+          "time": "2달 전"
+        }
+      ],
+      "delivery": false,
+      "nameOriginal": "UR LIVING生活美學｜南西一店",
+      "currency": "TWD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zhucun Izakaya Restaurant",
+      "cat": "일식",
+      "lat": 25.0256063,
+      "lng": 121.5692927,
+      "buzz": 49,
+      "area": "Xinyi District",
+      "price": "NT$",
+      "priceRange": "NT$200~NT$1,200",
+      "rating": "4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://zhucun.weebly.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12275701353992152861&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+886 2 2720 7305",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 12:00",
+        "화요일: PM 5:00 ~ AM 12:00",
+        "수요일: PM 5:00 ~ AM 12:00",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 1:00",
+        "토요일: PM 5:00 ~ AM 1:00",
+        "일요일: PM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "타워101 야경사진찍는데~ 사람들 많이 와서 찍네요\n그런데 여기는 잘 안들어오지???\n맥주는 셀프로 가져다먹고~ 메뉴판에 꼬치 골라서 시키면되는데...\n먼저 자리잡고 음식 시키고 그리고 사진많이찍고 와서 먹으면됨~ 꼬치 대만에서 어디서나 먹을수 있는 맛 기본은 합니다....",
+          "author": "DM J (문형)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "타이베이 101 인스타샷 명소 이자카야\n\n주류는 셀프 음식은 주문하는 시스템\n나오는데 시간이 좀 걸리니 미리 많이 주문할 것\n\n꼬치구이며 안주 하나하나 다 맛있었어요\n아이랑 같이 갔는데 아이도 엄청 잘 먹음ㅋㅋ",
+          "author": "Myeonjiniya",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "포토스팟이래서 찾아갔다가 맥주마시러 들어갔는데 안경쓴 여자알바생은 아무리 불러도 쳐다도안보고 들은척도 안하고 우리쪽으로 오지도않고 남자알바생만 우리를 상대했음. 장갑낀 손으로 핸드폰만지고 음식하고~ 음식이 뭐 특별히 맛있거나 그렇진않았고 무난함. 메뉴판에 술과 음료를 ...",
+          "author": "냠냠냐미",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TWD",
+      "priceLevel": 2
+    }
+  ]
+}

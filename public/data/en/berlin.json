@@ -1,0 +1,2272 @@
+{
+  "id": "berlin",
+  "name": "Berlin",
+  "nameKo": "베를린",
+  "lat": 52.52,
+  "lng": 13.405,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:52.920Z",
+  "brief": [
+    "<strong>Rüyam Gemüse Kebab</strong> is the hottest in Berlin with Buzz 94. <strong>Dussmann das KulturKaufhaus</strong> (Buzz 88) and <strong>Coccodrillo</strong> (Buzz 87) follow closely.",
+    "Hot zones in Berlin: Schönhauser Allee 44A, Friedrichstraße 90, Veteranenstraße 9. <strong>9</strong> places with Buzz 80+.",
+    "Top category in Berlin: <strong>Bar</strong> (13 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Rüyam Gemüse Kebab",
+      "cat": "Vegetarian",
+      "lat": 52.5405338,
+      "lng": 13.412581399999999,
+      "buzz": 94,
+      "area": "Schönhauser Allee 44A",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.9",
+      "reviews": "41.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 41.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 41.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rueyamdoener.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=6372691634904795930&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 41717017",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We decided to try this place thinking that a restaurant with a 4.9 rating from over 40k reviews cannot be successful by coincidence. We ordered the cl...",
+          "author": "silent1",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was really amazing, definitely a must-try. During our four-day trip, we kept thinking about having it again. It’s also very good value for money. I...",
+          "author": "Ezgi Vural",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely delicious! The flavors and textures of the sauce, bread, and vegetables are in perfect balance. This is definitely not one of your average,...",
+          "author": "Chien-Chih Pan",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Dussmann das KulturKaufhaus",
+      "cat": "Cafe",
+      "lat": 52.5183386,
+      "lng": 13.3888971,
+      "buzz": 88,
+      "area": "Friedrichstraße 90",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "21.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 21.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 21.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Massive bookshop offering a variety of literary genres, plus gifts, records, eve",
+      "summary": "Massive bookshop offering a variety of literary genres, plus gifts, records, events & a cafe.",
+      "websiteUri": "https://www.kulturkaufhaus.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=18254321842426326569&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 20251111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 11:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Staying open until midnight, Dussmann das KulturKaufhaus is an ideal place to spend a late evening in Berlin if you need a spacious, clean public envi...",
+          "author": "Shuren Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The most amazing bookstore I’ve ever been to.\nYou can find anything and everything you desire, as long as it’s related to books, movies, music, media ...",
+          "author": "Kiarash Radmehr",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visit this bookstore regularly. It is by far the best bookstore in Berlin. There is a large English literature section, a music section in the base...",
+          "author": "Marek Machac",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Coccodrillo",
+      "cat": "Italian",
+      "lat": 52.532335499999995,
+      "lng": 13.401728499999999,
+      "buzz": 87,
+      "area": "Veteranenstraße 9",
+      "price": "€",
+      "priceRange": "€20~€80",
+      "rating": "4.7",
+      "reviews": "17.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 17.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Roomy trattoria serving mostly vegetarian Italian fare in vibrant, playful surro",
+      "summary": "Roomy trattoria serving mostly vegetarian Italian fare in vibrant, playful surrounds with a terrace.",
+      "websiteUri": "https://bigsquadra.com/restaurants/coccodrillo-berlin?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=10051073389024106374&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 2:30 PM, 5:15 – 11:45 PM",
+        "Tuesday: 12:00 – 2:30 PM, 5:15 – 11:45 PM",
+        "Wednesday: 12:00 – 2:30 PM, 5:15 – 11:45 PM",
+        "Thursday: 12:00 – 2:30 PM, 5:15 – 11:45 PM",
+        "Friday: 12:00 – 3:15 PM, 5:00 PM – 12:00 AM",
+        "Saturday: 12:00 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came there for the interiors but I will be coming back for the whole experience:) Drinks were really top notch, the food was very good, there were s...",
+          "author": "Karolina Trybulska",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely restaurant in Prenzlauer Berg! I did not expect the interior to look the way it did and I was pleasantly surprised 🥳 The food was delicious an...",
+          "author": "Jette Wittenberg",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful experience at this Italian restaurant in Berlin. The food was absolutely delicious, and the atmosphere was very pleasant. Our waitr...",
+          "author": "Άννα Πανόπουλου",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Burgermeister Schlesisches Tor",
+      "cat": "American",
+      "lat": 52.501092,
+      "lng": 13.442424899999999,
+      "buzz": 87,
+      "area": "Oberbaumstraße 8",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.7",
+      "reviews": "16.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 16.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.burgermeister.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7792055640729160722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 403645331",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 4:00 AM",
+        "Saturday: 11:00 AM – 4:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The Burger deserves a 5/5 but it gets a 4/5 because the cookie was horrible!\n\nCheeseburger = 5/5\nDelicious, good size, great taste and texture, everyt...",
+          "author": "Abdullah Al-H",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "By far one of the best burgers I have tried in Germany. The “Fleischmeister” was juicy, fresh and delicious. Fries with cheese sauce spectacular. Stan...",
+          "author": "Hidayat Rzayev",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Came on Thursday around 11:50 and it wasn’t busy. Ordered a cheese burger and it came out after ~15min. You can either order at the front or online vi...",
+          "author": "Justine Yiu",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Holzmarkt 25",
+      "cat": "Bar",
+      "lat": 52.511313699999995,
+      "lng": 13.4268387,
+      "buzz": 84,
+      "area": "Holzmarktstraße 25",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 12.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Park known for its riverside views, dotted with bohemian bars & food stands for ",
+      "summary": "Park known for its riverside views, dotted with bohemian bars & food stands for pizzas or burgers.",
+      "websiteUri": "https://www.holzmarkt.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12701421295237764332&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 47361686",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Artsy, a little offbeat, and pleasantly cozy. A great spot for a work meet-up where you can each order something different without overthinking it. Th...",
+          "author": "Nicolás Anzellini",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a cute little market! Loads of different stalls and plenty of space to walk around. We had a great afternoon here.",
+          "author": "Rosy Nesbitt",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of my favourite places that we visited in Berlin- very on brand with its surroundings. Think grungy river-side market with a bar that opens in the...",
+          "author": "Kal Sigman",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Berlin TV Tower",
+      "cat": "Bar",
+      "lat": 52.520815,
+      "lng": 13.409419,
+      "buzz": 83,
+      "area": "Panoramastraße 1A",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "50.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 50.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 50.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "368m-tall tower, opened in 1969, with a viewing gallery at 203m and revolving re",
+      "summary": "368m-tall tower, opened in 1969, with a viewing gallery at 203m and revolving restaurant at 207m.",
+      "websiteUri": "https://tv-turm.de/?utm_source=google&utm_medium=organic&utm_campaign=gmb-website&utm_content=website_button",
+      "googleMapsUri": "https://maps.google.com/?cid=14482164939060012193&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 247575875",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Berlin TV Tower (Fernsehturm) is an absolute must-see attraction for anyone visiting the city. Its impressive height and modern design immediately...",
+          "author": "Kristi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "While the Berliner Fernsehturm is an iconic part of the skyline, the actual visitor experience leaves much to be desired. For a ticket price of 28€, t...",
+          "author": "NEEL SHAH",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Berlin TV Tower is such a cool landmark and honestly unmissable when you’re walking around Berlin. It towers over Alexanderplatz and you can spot ...",
+          "author": "Tom Courtney",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Azzam Restaurant",
+      "cat": "Restaurant",
+      "lat": 52.4849569,
+      "lng": 13.4328568,
+      "buzz": 82,
+      "area": "Sonnenallee 54",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.8",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 6.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious destination serving flatbreads, kebabs & shawarma in a down-to-ear",
+      "summary": "Unpretentious destination serving flatbreads, kebabs & shawarma in a down-to-earth atmosphere.",
+      "websiteUri": "https://www.instagram.com/azzam_restaurant",
+      "googleMapsUri": "https://maps.google.com/?cid=3131413885354076643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 60977541",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The place is famous for their gigantic group plates. The food is tasty.\n\nTheir shawarma is different than what surrounding Syrian shops serve. They us...",
+          "author": "Emre Yilmaz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Azzam Restaurant is an absolute gem and quickly became one of my favorite spots for authentic Middle Eastern cuisine. I recently went for dinner and h...",
+          "author": "Jimmy Wastape",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Unpretentious place with really good food and well priced. The food was really fresh and delicious. Generous portion sizes too.",
+          "author": "kayennat toofany",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Rausch Schokoladenhaus",
+      "cat": "Cafe",
+      "lat": 52.512052999999995,
+      "lng": 13.391205800000002,
+      "buzz": 81,
+      "area": "Charlottenstraße 60",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 9.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated chocolatier showcasing unique confections in an expansive space wi",
+      "summary": "Sophisticated chocolatier showcasing unique confections in an expansive space with an upstairs cafe.",
+      "websiteUri": "https://www.rausch.de/schokoladenhaus/",
+      "googleMapsUri": "https://maps.google.com/?cid=13313457736000054127&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 757880",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 12:00 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a wonderful store. The selection of chocolates is huge, and everything I tried was delicious. One of the highlights is the beautiful chocolate di...",
+          "author": "Abdulrahman Alzaeim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "My favorite chocolatier apart from the Leonidas in Brussels town square! Sublime flavors, fresh stocks, and endless selection to satisfy your taste bu...",
+          "author": "Prasad Saraph",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went to the cafe, very decadent, great variety of types of hot chocolate i.e. 70% from ecuador or 85% from Trinidad. Christmas tree mousse was beau...",
+          "author": "Will Leung",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Maximilians Berlin",
+      "cat": "Bar",
+      "lat": 52.511405499999995,
+      "lng": 13.3892688,
+      "buzz": 80,
+      "area": "Friedrichstraße 185-190",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bavarian-style bar & restaurant with traditional dark wood paneling, copper pipi",
+      "summary": "Bavarian-style bar & restaurant with traditional dark wood paneling, copper piping & outdoor seats.",
+      "websiteUri": "https://www.maximilians-berlin.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=17181815897205505261&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 20450559",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 11:30 PM",
+        "Tuesday: 11:30 AM – 11:30 PM",
+        "Wednesday: 11:30 AM – 11:30 PM",
+        "Thursday: 11:30 AM – 11:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Enjoy Bavarian hospitality at its finest at Maximilians. Even though you're in the center of Berlin, you feel like stepping into a true Bavarian resta...",
+          "author": "Beat A. Schwendimann",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Maximilian is a Bavarian-style restaurant in Berlin. We didn’t have a reservation and the indoor seating was fully booked, so we were seated outdoors ...",
+          "author": "Steph G",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "During our three-day visit to Berlin, we went twice for dinner and once for a few beers. Even though the restaurant was full, the service was really g...",
+          "author": "Kenneth J",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Aldimashqi الدمشقي",
+      "cat": "Restaurant",
+      "lat": 52.4869444,
+      "lng": 13.4291667,
+      "buzz": 78,
+      "area": "Reuterstraße 28",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "14.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 14.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious eatery for Syrian mezes, plus grilled meats, doner kebabs & a huge",
+      "summary": "Unpretentious eatery for Syrian mezes, plus grilled meats, doner kebabs & a huge range of juices.",
+      "websiteUri": "https://aldimashqi-resturant.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=16980532231200827579&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 176 61065784",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Too much crowded and the food was ok but didn’t deserve the reputation or the super high reviews I see, I are three times a row in the restaurant as I...",
+          "author": "M.B S",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Send her taste buds to Heaven! If you want to enjoy some of the best Syrian food (maybe even better than in Syria) with the feel of walking into a res...",
+          "author": "Sam D. (Баба Яга)",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Best food but worst service, I booked a table for Iftaar this week using their given phone no, once we reached half hour before Iftaar the guy who boo...",
+          "author": "Adeel Ramzan",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Hofbräu Wirtshaus Berlin",
+      "cat": "Restaurant",
+      "lat": 52.5247247,
+      "lng": 13.4137705,
+      "buzz": 78,
+      "area": "Karl-Liebknecht-Str. 30",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "29.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 29.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bar-restaurant with wooden benches, Bavarian-style food & beer, show band & staf",
+      "summary": "Bar-restaurant with wooden benches, Bavarian-style food & beer, show band & staff in regional dress.",
+      "websiteUri": "https://www.hofbraeu-wirtshaus.de/berlin",
+      "googleMapsUri": "https://maps.google.com/?cid=15801232146737204509&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 679665520",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 1:00 AM",
+        "Saturday: 11:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an amazing experience at this restaurant!👍Alex provided us with nearly perfect service — he was warm, attentive, and incredibly proactive. He ...",
+          "author": "Stella Gao",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We ordered pork knuckle, beer, mashed potatoes, and fried chicken. Everything was truly delicious and freshly prepared. The flavors were rich and sati...",
+          "author": "Tina Kapanadze",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a fantastic experience at Hofbräu Berlin. The place is massive and has a great atmosphere.\n\nAt first, I wasn’t entirely sure about it with the ...",
+          "author": "Ezequiel Cabral",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ZAGROS Veggie Kebabs",
+      "cat": "Restaurant",
+      "lat": 52.4994662,
+      "lng": 13.428486800000002,
+      "buzz": 77,
+      "area": "Skalitzer Str. 100",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.8",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14004807006567313164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best chicken gemüse döner in Berlin!!! Ticks off every box:\n- Meat is juicy, well-seasoned with nice crusted edges\n- Perfectly cut & grilled veggies w...",
+          "author": "Maya Nguyễn",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great kebab with very fresh ingredients! I love that they make their own bread, but unfortunately it's a bit unstable and lost a lot of the content. T...",
+          "author": "mathifonseca",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This looks like an incredible falafel sandwich! Here is a possible 100-word Google review based on what can be seen in the image:\n🥙 Amazing Falafel S...",
+          "author": "M L",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Zeit für Brot",
+      "cat": "Cafe",
+      "lat": 52.5280152,
+      "lng": 13.4086068,
+      "buzz": 75,
+      "area": "Alte Schönhauser Str. 4",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.6",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://zeitfuerbrot.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=81937325099938836&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 28046780",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 8:00 PM",
+        "Tuesday: 7:00 AM – 8:00 PM",
+        "Wednesday: 7:00 AM – 8:00 PM",
+        "Thursday: 7:00 AM – 8:00 PM",
+        "Friday: 7:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I visited \"Zeit für Brot\" in Berlin Mitte this afternoon and once again it reminded me why this bakery is so popular. Even though it was later in the ...",
+          "author": "Christian Klesper",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "An overrated place…\nThe food and drinks are quite expensive, while the quality is good but nothing exceptional.\n\nA big minus for the lack of an Englis...",
+          "author": "Weronika",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A beautiful chain spot of Berlin. I have heard about their ‘Zimtschnecke’ (Cinnamon roll) and it lived up to its hype. I ordered the classic one while...",
+          "author": "Nimet Selin Sevindik",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Park Inn by Radisson Berlin Alexanderplatz",
+      "cat": "Bar",
+      "lat": 52.522811,
+      "lng": 13.4131023,
+      "buzz": 75,
+      "area": "Alexanderpl. 7",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "28.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 28.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern lodging offering streamlined rooms with free Wi-Fi, plus 3 restaurants, a",
+      "summary": "Modern lodging offering streamlined rooms with free Wi-Fi, plus 3 restaurants, a spa & base jumping.",
+      "websiteUri": "https://www.radissonhotels.com/en-us/hotels/park-inn-berlin-alexanderplatz?cid=a:se+b:gmb+c:emea+i:local+e:pii+d:cese+h:DEBERALX",
+      "googleMapsUri": "https://maps.google.com/?cid=12495903461550622625&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 23890",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "This hotel has both pros and cons. In my opinion, it does not really deserve a 4-star rating.\nThey have a spa, but you have to pay extra (5€ pp) even ...",
+          "author": "Hürcan Tarhan (Dr. Hurricane)",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "This definitely is not a 4 star hotel. The room was decently nice and very clean. Staff seemed nice, and although i wanted my housekeeping during my s...",
+          "author": "Luke Goldman",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We stayed for 3 nights as a long weekend to visit Berlin. The location in Alexanderplatz was idéal for getting around by public transport and was on t...",
+          "author": "Paul Elvidge",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Klunkerkranich",
+      "cat": "Bar",
+      "lat": 52.482195,
+      "lng": 13.431852399999999,
+      "buzz": 74,
+      "area": "Karl-Marx-Straße 66",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 8.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling cultural venue featuring a roof terrace, casual food & concerts, plus ",
+      "summary": "Sprawling cultural venue featuring a roof terrace, casual food & concerts, plus a cocktail bar.",
+      "websiteUri": "http://www.klunkerkranich.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=17956245712628775218&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 4:00 PM – 2:00 AM",
+        "Friday: 4:00 PM – 3:00 AM",
+        "Saturday: 4:00 PM – 3:00 AM",
+        "Sunday: 4:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really cool spot in Berlin with the full creative rooftop-garden vibe. Authentic and laid-back, with lots of artistic details, great views over the ci...",
+          "author": "Luka Grgurić",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My most favourite bar in the area. Infact one of my fav bars in the city. You get to enjoy the perfect view of the city . They have a big capacity so ...",
+          "author": "Blaren D'Silva",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Half-price admission for people with 50%+ recognized disability. Stunning views of Berlin, live music, and a cute photo booth (€3 for 4 pics). Drinks ...",
+          "author": "Paola",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oggi’s Gemüsekebab",
+      "cat": "Restaurant",
+      "lat": 52.529447999999995,
+      "lng": 13.368902199999999,
+      "buzz": 72,
+      "area": "Döberitzer Str. 1",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.8",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.oggiskebab.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=6392238927278057011&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 179 2039400",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Every kebab place in Berlin claims to be the best. After trying more than a few of those so-called “best,” I can say most of them are… not. Truth is, ...",
+          "author": "Leonardo G.",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Berlin has truly become a place where you can find some of the best Döner and Oggi's definitely does not disappoint. Every time we passed by the place...",
+          "author": "Nikoloz Gachechiladze",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "amazing, simply one of the best that I tried, if not THE best. fresh ingredients, tasty meat, everything is connecting to each other, you have to try ...",
+          "author": "Łuki Słoma",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Birgit",
+      "cat": "Bar",
+      "lat": 52.497805199999995,
+      "lng": 13.449983399999999,
+      "buzz": 71,
+      "area": "Schleusenufer 3",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.6",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eclectic hangout with a terrace & carousel, serving wood-fired Neapolitan pizza ",
+      "summary": "Eclectic hangout with a terrace & carousel, serving wood-fired Neapolitan pizza & draft beer.",
+      "websiteUri": "https://www.birgit.club/",
+      "googleMapsUri": "https://maps.google.com/?cid=12550250387524508361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 814560910",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 2:00 PM – 6:00 AM",
+        "Saturday: 10:00 AM – 6:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Big beer garden, perfect for big groups… we were a big group of 22 people and there was more than enough space for all of us. Or tables big enough for...",
+          "author": "Juliette Brown",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's a place that always offers fun and unique concepts together.\nPrices are around the Berlin average — neither cheap nor expensive.\nYou can enjoy de...",
+          "author": "Deniz Öztürk",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic spot! Birgit gives you that unique Berlin vibe with a creative theme park twist. The upcycled interiors are super cool—crafted from all sort...",
+          "author": "Onkar Gaikwad",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Leonardo Royal Hotel Berlin Alexanderplatz",
+      "cat": "Bar",
+      "lat": 52.5273914,
+      "lng": 13.4233692,
+      "buzz": 71,
+      "area": "Otto-Braun-Straße 90",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern rooms with free Wi-Fi in an urban hotel featuring a Mediterranean restaur",
+      "summary": "Modern rooms with free Wi-Fi in an urban hotel featuring a Mediterranean restaurant & a spa area.",
+      "websiteUri": "https://www.leonardo-hotels.de/berlin/leonardo-royal-hotel-berlin-alexanderplatz?utm_source=gmb&utm_medium=link_site_gmb&utm_campaign=leonardo-royal-hotel-berlin-alexanderplatz",
+      "googleMapsUri": "https://maps.google.com/?cid=3014236999757992124&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 7554300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a really splendid stay at Leonardo Hotel Alexanderplatz. The location is great, the room was clean and comfortable, and honestly, I couldn’t fau...",
+          "author": "Ragavan Mangaleswaran",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Some rooms looked great, however ours was not the best. Slightly tired and needs a slight touch up. Still very modern and has all required amenities.\n...",
+          "author": "Finlay Brookes",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was the place that genuinely made our trip even better. We visited Berlin in the middle of winter, and it was absolutely freezing—one of those tr...",
+          "author": "Romain",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Scandic Berlin Potsdamer Platz",
+      "cat": "Bar",
+      "lat": 52.5047089,
+      "lng": 13.3750371,
+      "buzz": 71,
+      "area": "Gabriele-Tergit-Promenade 19",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern Scandinavian-inspired lodging with refined rooms & casual dining, plus a ",
+      "summary": "Modern Scandinavian-inspired lodging with refined rooms & casual dining, plus a sauna & a gym.",
+      "websiteUri": "https://www.scandichotels.com/en/hotels/scandic-berlin-potsdamer-platz?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=potsdamerplatz",
+      "googleMapsUri": "https://maps.google.com/?cid=18283822771063680697&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 7007790",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were amazed throughout! The room was lovely, with good beds and nice and clean bathroom. Breakfast was tasty with lot of good options. Absolutely n...",
+          "author": "Nita Pajunen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was, by a lot, my favorite hotel of our entire 3+ week trip through Poland and some of Germany. Location is subjective but in my opinion this loc...",
+          "author": "Susannah Ziegler",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I was on a quick trip in Germany to purchase some things. I stayed at this hotel for 3 days.\n\nWhen I arrived and bough the family room (not Presidenti...",
+          "author": "Skully_Max",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Berlin Mitte",
+      "cat": "Cafe",
+      "lat": 52.525197999999996,
+      "lng": 13.391382199999999,
+      "buzz": 70,
+      "area": "Oranienburger Str. 65",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish rooms & dorms in a trendy hostel offering a 24/7 lounge, a cafe/bar & re",
+      "summary": "Stylish rooms & dorms in a trendy hostel offering a 24/7 lounge, a cafe/bar & regular social events.",
+      "websiteUri": "https://staygenerator.com/hostels/berlin/mitte?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Mitte",
+      "googleMapsUri": "https://maps.google.com/?cid=3989708630583417620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 921037680",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Leo was our bartender at the Generator and absolutely crushed it. From the moment we walked up, he was friendly and welcoming.  Drinks came out fast, ...",
+          "author": "James Mattison",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Leo made our visit unforgettable. From the moment we sat down, he was friendly, attentive, and clearly passionate about what he does. He gave great dr...",
+          "author": "Alberto Ortega",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is wonderful. The bar is super and clean has incredible service, good drinks and food options. Leo is an amazing bartender and person. We c...",
+          "author": "Cosette Criss",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "RAW-Gelände",
+      "cat": "Restaurant",
+      "lat": 52.5076567,
+      "lng": 13.452027999999999,
+      "buzz": 69,
+      "area": "Revaler Str. 99",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trackside cluster of nightclubs, snack bars & business spaces in repurposed indu",
+      "summary": "Trackside cluster of nightclubs, snack bars & business spaces in repurposed industrial buildings.",
+      "websiteUri": "https://raw-gelaende.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=5002856006054467230&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 551 547450",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Berlin fleamarket. A good mix of handmade items, food stalls, „pro“-sellers of curated vintage clothes, and people who are downsizing their closets (t...",
+          "author": "Adam Craft",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Traditional xmas market at RAW is a nice place to go to. Entry is 4€ for adults, children until certain age are free. Prices for food an drinks are fi...",
+          "author": "JS W",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very very interesting place. Not for the faint-hearted if you are alone and are not from Berlin 😅\n\nBerlin knows how to party, and this place is no di...",
+          "author": "Suresh Kumili",
+          "time": "8 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Buya Ramen Factory",
+      "cat": "Japanese",
+      "lat": 52.4971335,
+      "lng": 13.4233648,
+      "buzz": 67,
+      "area": "Reichenberger Str. 36 Backyard",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.6",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious venue for Japanese soups with homemade noodles & vegan options, plus sa",
+      "summary": "Spacious venue for Japanese soups with homemade noodles & vegan options, plus sake & small plates.",
+      "googleMapsUri": "https://maps.google.com/?cid=10917749140279513186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 64461073",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 9:30 PM",
+        "Tuesday: 12:00 – 9:30 PM",
+        "Wednesday: 12:00 – 9:30 PM",
+        "Thursday: 12:00 – 9:30 PM",
+        "Friday: 12:00 – 9:30 PM",
+        "Saturday: 12:00 – 9:30 PM",
+        "Sunday: 12:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I don't eat Ramen or noodle soups alot so this spot was kind of a pleasant surprise in my reviewing journey.\n\nI had this one on my list for some time ...",
+          "author": "Hoang V N",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ramen Buya in Berlin is a great place to enjoy a meal. The décor and atmosphere are really nice, and the restaurant is very spacious, making it comfor...",
+          "author": "Javier Méndez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great, tasty, unique ramen. The first time I tried Tan Tan; this time I went for the duck option.\nBoth are delicious and unique.\nThe Vorspeise is not ...",
+          "author": "Juliana Libreros",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Maison Berlin",
+      "cat": "Cafe",
+      "lat": 52.4933315,
+      "lng": 13.431093899999999,
+      "buzz": 66,
+      "area": "Paul-Lincke-Ufer 17",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sandwiches, quiche, soup & pastries, plus smoothies, coffee & tea, in a casual c",
+      "summary": "Sandwiches, quiche, soup & pastries, plus smoothies, coffee & tea, in a casual cafe with a terrace.",
+      "websiteUri": "https://lamaison.berlin/",
+      "googleMapsUri": "https://maps.google.com/?cid=9599043608412000913&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 61656186",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food and pastries are good. Although the salad dressing was too vinegar to our taste. The croissant with salmon was also a little acidic, but fine...",
+          "author": "Nastya Koshko",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It looks little hyped up and I didn't expect much, but the food we tried there was actually really good. They have some typical french breakfast items...",
+          "author": "N O U",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stopped by on a late afternoon and enjoyed their fantastic almond croissant, pear/apple pastry and carrot cake! Really loved the vibes, sitting under ...",
+          "author": "Rowin",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kaufland Berlin-Mitte",
+      "cat": "Bakery",
+      "lat": 52.522326799999995,
+      "lng": 13.40808,
+      "buzz": 65,
+      "area": "Karl-Liebknecht-Str. 13",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.filiale.kaufland.de/?cid=F3183B02C1200K01000W01030000D1000E1000F1000G1000H1000",
+      "googleMapsUri": "https://maps.google.com/?cid=16362476008219284534&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 240888290",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I really like Kaufland and especially paying with a gift card is so simple and convenient. I buy my Kaufland gift cards through the Flizpay mobile app...",
+          "author": "Peyman",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "I just wanted to eat my porridge, I go to see the expiration date and something starts to come out from above. It was already open so I threw away the...",
+          "author": "Asia “4sialub” Luberti",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My preferred supermarket in Berlin-Mitte is conveniently situated within a 5-minute walk from Alexanderplatz and Hackescher Markt. Spread across two s...",
+          "author": "Analyst",
+          "time": "2 years ago"
+        }
+      ],
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zenner Biergarten und Bistro",
+      "cat": "Bar",
+      "lat": 52.487488,
+      "lng": 13.4778311,
+      "buzz": 65,
+      "area": "Alt Treptow 15",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Seasonal venue on the Spree river, offering classic bar bites, grill-style fare ",
+      "summary": "Seasonal venue on the Spree river, offering classic bar bites, grill-style fare & craft beers.",
+      "websiteUri": "https://www.zenner.berlin/",
+      "googleMapsUri": "https://maps.google.com/?cid=2513236253461174413&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 5337370",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: 12:00 – 6:00 PM",
+        "Saturday: 11:00 AM – 6:00 PM",
+        "Sunday: 11:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Large Biergarten in the park, very convenient for grabbing a bite while spending a summer day in Treptower Park.\n\nHowever, it’s quite expensive and th...",
+          "author": "L S",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "LNestled in the stunning surroundings of Treptower Park, this beer garden is a true oasis for anyone looking to enjoy a leisurely lunch or dinner in t...",
+          "author": "Paulina S",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super chill spot to enjoy craft beer🍺 on the hot day, you can also rent a boat and go for a ride on Spree or enjoy the bio ice cream at their Eisdiel...",
+          "author": "Emiliya G.",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "goldies",
+      "cat": "American",
+      "lat": 52.495293999999994,
+      "lng": 13.4196821,
+      "buzz": 64,
+      "area": "Graefestraße 93",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.goldies-smashburger.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=13920543070905662533&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The smash burger was so flavorful, the meat was crispy and tender, the cheese was melting in your mouth and the bun suited the meat very well. Just be...",
+          "author": "Yulos Schöner Garten",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing service! Very fast and tasty!!\nThe space was clean and sanitary. People were very nice.\nHaven ate such a good cheeseburger in a long time.",
+          "author": "Popa Naomi",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I like the taste of the meat, but this patty has too many spices. And the burger itself isn’t very big.",
+          "author": "Navsegda Mitya",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ankerklause",
+      "cat": "Bar",
+      "lat": 52.4958362,
+      "lng": 13.4205592,
+      "buzz": 63,
+      "area": "Kottbusser Damm 104",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unfussy canalside venue with a terrace & a lively vibe serving breakfast, burger",
+      "summary": "Unfussy canalside venue with a terrace & a lively vibe serving breakfast, burgers & toasties.",
+      "websiteUri": "http://www.ankerklause.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=9451783809316608205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 3:00 AM",
+        "Thursday: 10:00 AM – 3:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Busy spot with a super nice view of the river. Seating inside and outside. Had the fish and chips, schnitzel, and currywurst. The Currywurst was the f...",
+          "author": "Kyle Rich",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Kreuzberg legend. I used to come here late at night on so many occasions in the past. This time I came for an early afternoon wine. Prices are still g...",
+          "author": "Christian Breitkreutz",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "super cute spot. got the vegan burrito. as a person with mexican blood, I can say it was amazingly delicious!! it was nice seeing the birds outside to...",
+          "author": "sol c",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Nhas City Chicken",
+      "cat": "Restaurant",
+      "lat": 52.5298407,
+      "lng": 13.400596300000002,
+      "buzz": 63,
+      "area": "Torstraße 125",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.7",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.citychickennhas.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=10870274707334102720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 69508575",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 4:00 AM",
+        "Saturday: 11:00 AM – 4:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The juiciest halal grilled chicken in Berlin. Very tasty and flavorful. We went with Special grilled chicken. Tender wings were ok. But special grille...",
+          "author": "Abdul Rehman",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The chicken was tasty and freshly cooked. The place is quite small with limited seating, especially during busy hours, but the staff handled everythin...",
+          "author": "Uraiwan Schultheis",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The chicken is decent but it's not worth waiting 45 minutes in queue. The line didn't seem long. Yes it was extending out of the store but there were ...",
+          "author": "Adnan Waheed",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Blumental",
+      "cat": "Brunch",
+      "lat": 52.50584,
+      "lng": 13.421303799999999,
+      "buzz": 62,
+      "area": "Engeldamm 64",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.blumental-berlin.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=2820130911858027437&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 54688201",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 5:00 PM",
+        "Tuesday: 10:00 AM – 5:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Absolutely gorgeous ambience, most lovely interior and even the bathrooms are insanely nice, but thats it for the good part. It took about 15 Minutes ...",
+          "author": "Lisa M",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Never knew I needed these pistachio raspberry pancakes in my life. So good! The tartness from the raspberries balances the sweetness of the pancakes a...",
+          "author": "Zahra Rahimova",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Really nice food and a variety of extraordinary drinks (with and without coffee). What’s also nice is that they offer small portions of some meals. Ne...",
+          "author": "LL. MG",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Michelberger Hotel",
+      "cat": "Cafe",
+      "lat": 52.5045667,
+      "lng": 13.447854099999999,
+      "buzz": 61,
+      "area": "Warschauer Str. 39-40",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy rooms, some with sleeping lofts, in a quirky hotel offering a vegetarian ca",
+      "summary": "Cozy rooms, some with sleeping lofts, in a quirky hotel offering a vegetarian cafe/bar.",
+      "websiteUri": "http://michelbergerhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6636721743572944101&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 29778590",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 11:00 PM",
+        "Tuesday: 6:00 AM – 11:00 PM",
+        "Wednesday: 6:00 AM – 11:00 PM",
+        "Thursday: 6:00 AM – 11:00 PM",
+        "Friday: 6:00 AM – 11:00 PM",
+        "Saturday: 6:00 AM – 11:00 PM",
+        "Sunday: 6:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Ugh. Terrible bed. Saggy. Too soft. Minimalist room design to the point of absurdity. No shelves to store your stuff. Two hooks to hang thinks. Lighti...",
+          "author": "Harry By the Beach",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "loved stayed at the michelberger hotel, great location and comfy rooms. only wish the bathroom had better lighting. if you have mobility issues, some ...",
+          "author": "Loïc",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was consistently blown away during my three-day stay at the Michelberger. The staff are all super friendly and accommodating. The room was beautiful...",
+          "author": "Luke Leighfield",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "annelies",
+      "cat": "Cafe",
+      "lat": 52.4985549,
+      "lng": 13.4349271,
+      "buzz": 59,
+      "area": "Görlitzer Str. 68",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chill, daytime diner for creative breakfast & lunch fare, plus mimosas & homemad",
+      "summary": "Chill, daytime diner for creative breakfast & lunch fare, plus mimosas & homemade pastries.",
+      "googleMapsUri": "https://maps.google.com/?cid=10930317815281645186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 4:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 10:00 AM – 4:00 PM",
+        "Thursday: 10:00 AM – 4:00 PM",
+        "Friday: 10:00 AM – 4:00 PM",
+        "Saturday: 9:00 AM – 4:00 PM",
+        "Sunday: 9:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Love love love this place! Quaint little cafe with great coffee and really good food. Came in a Monday afternoon and didn’t have to wait at all, with ...",
+          "author": "Eunice",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was the best breakfast I’ve had in a long time. Every plate was unique, thoughtfully prepared, and incredibly delicious. The dishes were top-tier, ...",
+          "author": "Av. ÖZGE ACURMAN",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best breakfast we had in Berlin. The granola was OK, the pancakes were great, and the scrambled eggs were incredible. Perfectly fluffy and creamy and ...",
+          "author": "Malte Holm",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "urban apes Fhain Berlin",
+      "cat": "Cafe",
+      "lat": 52.5225429,
+      "lng": 13.436736,
+      "buzz": 58,
+      "area": "Friedenstraße 91 B",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "393",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 393 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.urbanapes.de/fhain/",
+      "googleMapsUri": "https://maps.google.com/?cid=2277394274164279704&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 69515784",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:45 PM",
+        "Tuesday: 9:00 AM – 9:45 PM",
+        "Wednesday: 9:00 AM – 9:45 PM",
+        "Thursday: 9:00 AM – 9:45 PM",
+        "Friday: 9:00 AM – 9:45 PM",
+        "Saturday: 9:00 AM – 9:45 PM",
+        "Sunday: 9:00 AM – 9:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hige bouldering gym with lots of fun problems across 8 dofferent difficulty levels so boulderers of all levels can have fun! The layout makes it feels...",
+          "author": "Hoang Anh Nguyen",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "You enter and immediately stand in a very unique design of a boulder hall. It looks super cool, has a lot of wallspace and in my opinion it is nicely ...",
+          "author": "Olivia K.",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best climbing gyms I've been to. Tons of unique, creative routes. There's also a decent workout room, locker rooms, changing rooms, and a c...",
+          "author": "Larissa Boring",
+          "time": "9 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Soda Club Berlin",
+      "cat": "Restaurant",
+      "lat": 52.539406,
+      "lng": 13.4143311,
+      "buzz": 56,
+      "area": "Schönhauser Allee 36",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant spot with a spacious terrace serving comfort food, veggie options & happ",
+      "summary": "Vibrant spot with a spacious terrace serving comfort food, veggie options & happy-hour specials.",
+      "websiteUri": "http://www.soda-berlin.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=10458093044149195930&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 44315155",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 7:00 PM – 2:00 AM",
+        "Friday: 10:00 PM – 6:00 AM",
+        "Saturday: 10:00 PM – 6:00 AM",
+        "Sunday: 7:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went to the latest Halloween festival and it was incredibly impressive and well-produced. There were many stages, each with a different music style...",
+          "author": "Alon Danino",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Thursday and Sunday for Bachata wow. This made it a bit better being in Berlin. A top notch dance spot for Bachata, Salsa and Kizomba all have differe...",
+          "author": "Om Lakhan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Halloween 2025\nWe had tickets, like many, but we needed to stay almost an hour to get in, well didn’t expect that.\nI thought maybe there will be two l...",
+          "author": "Danial H.J",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "SOFI",
+      "cat": "Bakery",
+      "lat": 52.526224799999994,
+      "lng": 13.400907,
+      "buzz": 56,
+      "area": "Sophienstraße 21",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular, minimalist bakery offering artisanal bread, pastries & cakes, plus coff",
+      "summary": "Popular, minimalist bakery offering artisanal bread, pastries & cakes, plus coffee.",
+      "websiteUri": "http://www.sofiberlin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11153270229857999676&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:30 PM",
+        "Tuesday: 7:30 AM – 6:30 PM",
+        "Wednesday: 7:30 AM – 6:30 PM",
+        "Thursday: 7:30 AM – 6:30 PM",
+        "Friday: 7:30 AM – 6:30 PM",
+        "Saturday: 8:30 AM – 5:30 PM",
+        "Sunday: 8:30 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Love that chocolate sourdough! I even bought three slices on my last day in Berlin just to enjoy this delicious treat at home. The flat white is also ...",
+          "author": "bonnie_discovery",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Coffee roast was nice, nice tastes.\nIt is a really really nice bakery, offering really appealing trendy baked goods.\nNice personal with a really great...",
+          "author": "CroustilleTotale",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a lovely place. It smelled like freshly baked bread. (because they actually bake bread right there). We absolutely loved the ham and cheese sandw...",
+          "author": "Mária Candráková",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Club der Visionäre",
+      "cat": "Bar",
+      "lat": 52.4967903,
+      "lng": 13.4504597,
+      "buzz": 50,
+      "area": "Am Flutgraben 1",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Riverside bar with a wooden sun terrace & electronic music, known for Sunday aft",
+      "summary": "Riverside bar with a wooden sun terrace & electronic music, known for Sunday afternoon parties.",
+      "websiteUri": "http://www.clubdervisionaere.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3107949149342581576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 69518942",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a fun night of highs! Dancy electro housey beats and drinks not overly priced. Lots of mature people there for a good time, and boy was it had!! ...",
+          "author": "R B",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Back again after several years in this club . Well simply one of the best , still the same love for music and the underground culture . No fussy , no ...",
+          "author": "Damiano Zambon",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best places for a night out and the DJ was incredible. The view of the river is lovely. I just wish security was more strict with drug use ...",
+          "author": "Sugar Pop",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Premier Inn Berlin Alexanderplatz Hotel",
+      "cat": "Restaurant",
+      "lat": 52.5239103,
+      "lng": 13.4175084,
+      "buzz": 50,
+      "area": "Theanolte-Bähnisch-Straße 2",
+      "price": "€",
+      "rating": "4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious rooms, some with sofabeds, in a low-key hotel featuring a relaxed ",
+      "summary": "Unpretentious rooms, some with sofabeds, in a low-key hotel featuring a relaxed bar & Wi-Fi.",
+      "websiteUri": "https://www.premierinn.com/de/de/hotels/deutschland/berlin/berlin/berlin-alexanderplatz.html?cid=GLBC_BERALX",
+      "googleMapsUri": "https://maps.google.com/?cid=8793015352002043126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 69 8500690",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Stayed for 3 nights and we booked 3 rooms for our party. We were able to check in 1 room early at an additional cost of around €21 which wasn't a prob...",
+          "author": "Stuart Springett",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great hotel very close to heart of Berlin, yet away from the noise and in the edge of one of the calmest and safest neighborhoods. Just outside the ho...",
+          "author": "Kalina Tsoneva",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great stay. Efficient service and great location. Staff were attentive and polite. We asked for a room cleaning. And came back to a clean room, ...",
+          "author": "Lucas Fingleton",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "SchwuZ",
+      "cat": "Bar",
+      "lat": 52.4794165,
+      "lng": 13.4337682,
+      "buzz": 48,
+      "area": "Rollbergstraße 26",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.1",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Club nights & parties honoring queer icons like Madonna at a veteran gay venue i",
+      "summary": "Club nights & parties honoring queer icons like Madonna at a veteran gay venue in a former brewery.",
+      "websiteUri": "https://www.schwuz.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=8544901650572179749&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 30 57702270",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great gay club with a very mixed crowd. Door staff not intimidating. Drinks reasonably priced. 3 rooms with the largest playing pop music. I had a gre...",
+          "author": "Carl Lane",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The club is nice and has a good atmosphere but sometimes the songs don’t really fit the vibe and seem a little random. However, I still recommend goin...",
+          "author": "Mike Barry",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Awesome establishment and great music. I am so glad that I had the opportunity to check it out while in Berlin. Several rooms with different vibes, al...",
+          "author": "Jamel C.",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Neue Zukunft",
+      "cat": "Bar",
+      "lat": 52.4975412,
+      "lng": 13.465913899999999,
+      "buzz": 45,
+      "area": "Alt-Stralau 68",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "142",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 142 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kino-zukunft.de/",
+      "googleMapsUri": "https://maps.google.com/?cid=18424674314003773957&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+49 176 57861079",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:30 PM – 1:00 AM",
+        "Tuesday: 5:30 PM – 1:00 AM",
+        "Wednesday: 5:30 PM – 1:00 AM",
+        "Thursday: 5:30 PM – 1:00 AM",
+        "Friday: 5:30 PM – 1:00 AM",
+        "Saturday: 3:30 PM – 1:00 AM",
+        "Sunday: 3:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "There venue was really cool, easy to reach, staff was very kind and helpful, and it fit a great crowd without feeling too much. Hosted absolutely grea...",
+          "author": "Flor de Matos",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I don't recommend this place for movies. The seats were uncomfortable, the popcorn machine was broken, and music blasting from the event outside was s...",
+          "author": "Christena Jethwa",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "More like the good old past, because places like this are not the norm anymore.\n\nlove it here :)))\n\n😘",
+          "author": "Papu Kaja",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,2962 @@
+{
+  "id": "tokyo",
+  "name": "Tokyo",
+  "nameKo": "도쿄",
+  "lat": 35.6762,
+  "lng": 139.6503,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:55.749Z",
+  "brief": [
+    "<strong>Age.3 GINZA</strong> is the hottest in Tokyo with Buzz 91. <strong>Asakusa Gyukatsu</strong> (Buzz 88) and <strong>Ginza Itoya</strong> (Buzz 87) follow closely.",
+    "Hot zones in Tokyo: Chuo City, Taito City, Meguro City. <strong>10</strong> places with Buzz 80+.",
+    "Top category in Tokyo: <strong>Japanese</strong> (21 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Age.3 GINZA",
+      "cat": "Cafe",
+      "lat": 35.6727584,
+      "lng": 139.77129449999998,
+      "buzz": 91,
+      "area": "Chuo City",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.7",
+      "reviews": "16.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 16.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://fruits-sand-three.com/pages/age-3",
+      "googleMapsUri": "https://maps.google.com/?cid=17877937646834081470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 70-1317-7334",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 7:00 PM",
+        "Tuesday: 11:00 AM – 7:00 PM",
+        "Wednesday: 11:00 AM – 7:00 PM",
+        "Thursday: 11:00 AM – 7:00 PM",
+        "Friday: 11:00 AM – 7:00 PM",
+        "Saturday: 11:00 AM – 7:00 PM",
+        "Sunday: 11:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Some desserts make you detour.\nThis one made us march twenty minutes through Ginza, in the cold, questioning our life choices — which, in hindsight, w...",
+          "author": "Angus C",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Omg dont even talk about it. You cant miss this thing when you come to Tokyo, to be honest. I went by myself and was in line for 30 mins in -1 degree ...",
+          "author": "chammee The sour bear",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "WORTH. THE. WAIT.\n\nI didn’t know if the line was worth it. I waited maybe 30 minutes. Well, it was. I got the short rib, the curry, and the original w...",
+          "author": "Natalie Lutmer",
+          "time": "a week ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "sandwich",
+      "currency": "JPY"
+    },
+    {
+      "name": "Asakusa Gyukatsu",
+      "cat": "Japanese",
+      "lat": 35.7107673,
+      "lng": 139.7959519,
+      "buzz": 88,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.8",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 12.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tabelog.com/tokyo/A1311/A131102/13172454/",
+      "googleMapsUri": "https://maps.google.com/?cid=15133757769088164000&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3842-1800",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We loved it! A bit of a wait to get in. We came about 1:30ish pm on a Sunday and there were maybe 5 people in front of lined up. Not bad. We waited ma...",
+          "author": "Jeff Turk",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a 30 minute wait but it was worth it. The beef was super tender. A quick sear of the beef slice on the hot plate and my personal favorite is ju...",
+          "author": "Frances Monette (Monymony)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re in Asakusa and love good food, Asakusa Gyukatsu is a must-try! 🥩🔥\n\nThe gyukatsu was absolutely delicious—perfectly crispy on the outside a...",
+          "author": "Carlo Gabriel Calado",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "japanese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Reserve® Roastery Tokyo",
+      "cat": "Cafe",
+      "lat": 35.6492642,
+      "lng": 139.69259069999998,
+      "buzz": 88,
+      "area": "Meguro City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "13.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 13.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-2381/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=2381",
+      "googleMapsUri": "https://maps.google.com/?cid=2392264685855697580&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6417-0202",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I would say Starbucks Reserve® Roastery Tokyo is truly one of the best Starbucks locations in the world. That said… it is always crowded :) Every time...",
+          "author": "Linh Nguyen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a beautiful place!\nWe visited over the weekend and had to scan a QR code and wait for an entry time (this doesn’t happen on weekdays, so keep tha...",
+          "author": "Sivan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visiting this place is an EXPERIENCE. It's unbelievable how big this place is, I believe it's 3 floors, huge variety of coffee beans and types, and al...",
+          "author": "Dre",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "internet_access": "wlan",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ginza Itoya",
+      "cat": "Cafe",
+      "lat": 35.6731273,
+      "lng": 139.7672138,
+      "buzz": 87,
+      "area": "Chuo City",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "18.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 18.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Expansive retailer offering a wide selection of stationary, writing instruments ",
+      "summary": "Expansive retailer offering a wide selection of stationary, writing instruments & desktop objects.",
+      "websiteUri": "http://www.ito-ya.co.jp/ginza/",
+      "googleMapsUri": "https://maps.google.com/?cid=9979308774657714368&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3561-8311",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Amazing stationery destination in Ginza!\n\nGinza Itoya is one of the best stationery stores I’ve ever visited — a must-stop in Ginza for anyone who lov...",
+          "author": "Aman Sidhu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent stationery shop with a wide variety across many levels. I was delighted to buy really special Christmas cards as well as unique and beautifu...",
+          "author": "Teresa Ironside",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent stationary shop with probably the most variety I've seen. The prices are average though(at least for the fountain pens and inks), but that's...",
+          "author": "Antares Satya (.y)",
+          "time": "3 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ramen Kamo to Negi Ueno Okachimachi Main Store",
+      "cat": "Japanese",
+      "lat": 35.708376799999996,
+      "lng": 139.7752537,
+      "buzz": 87,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.kamotonegi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16545202979838677239&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6803-2334",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Duck noodle was good and price was reasonable. The dusk is soft, cooked onion was so sweet, noodle was good with good volume.\nThe employees were very ...",
+          "author": "David Wang",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Quick, efficient and tasty. Greeter #32 is nice/smile :) you can reserve or not, it’s fast! They let us 3 order 2 meals instead of one each and #17 ga...",
+          "author": "michiiimich",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This duck ramen shop is so good that people are willing to line up and wait — and honestly, it’s absolutely worth it.\n\nI didn’t know this place at all...",
+          "author": "Chub Bieboi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "japanese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gyukatsu Motomura Ueno Branch",
+      "cat": "Japanese",
+      "lat": 35.7104455,
+      "lng": 139.7744533,
+      "buzz": 87,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.8",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 9.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.gyukatsu-motomura.com/store/Ueno?utm_source=google&utm_medium=GBP_ueno",
+      "googleMapsUri": "https://maps.google.com/?cid=6534178951041514028&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1721-9684",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is awesome! You cook the meat on a hot stone and it’s incredible. Such a relaxing, intimate meal with portions that were extremely generous...",
+          "author": "_Framos_",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The queue goes up to the second storey, and they will ask you to requeue if they see that your whole party is not present. There will be someone comin...",
+          "author": "Gina Hoh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Don’t get discouraged by those saying the wait is long, the meal is worth it! We had a smaller appetite at the time so we got the small meal set with ...",
+          "author": "Britney Ly",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "thai",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Imperial Hotel Tokyo",
+      "cat": "Restaurant",
+      "lat": 35.672454,
+      "lng": 139.7579015,
+      "buzz": 86,
+      "area": "Chiyoda City",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale hotel featuring 13 restaurants & 4 bars, plus a pool, a sauna & event fa",
+      "summary": "Upscale hotel featuring 13 restaurants & 4 bars, plus a pool, a sauna & event facilities.",
+      "websiteUri": "https://www.imperialhotel.co.jp/tokyo?cid=gmap_tokyo&utm_source=gmap&utm_medium=gmap&utm_campaign=gmap_tokyo",
+      "googleMapsUri": "https://maps.google.com/?cid=14282979487433625254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3504-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We stayed at the Imperial Hotel Tokyo, and honestly, the service alone makes it worth booking. The staff are consistently warm, attentive, and genuine...",
+          "author": "Ansa Razzaq",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very convenient location, right next to the palace and the view is magnificent! The hotel itself is very old school, you won’t have the latest technol...",
+          "author": "Ellie Z",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Staff were exceptional with service and courtesy. The hotel feels quietly elegant. Our room was a little dated but stately and comfortable. Though the...",
+          "author": "Staci Ganje",
+          "time": "3 months ago"
+        }
+      ],
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tower Records Shibuya",
+      "cat": "Cafe",
+      "lat": 35.661904899999996,
+      "lng": 139.7010906,
+      "buzz": 85,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "13.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 13.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://towershibuya.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=14445492609854821616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3496-3661",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This Tower Records location was on my travel list! I was excited to see the Taylor Swift posters on the wall of the escalators. I loved looking throug...",
+          "author": "Lindsey Pfeiffer",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing place where the records of all possible genres can be found!!! Very well thought on floor arrangement for customers’ convenience. Located in S...",
+          "author": "Thantakorn Lakanasirorat",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Basically a haven for anyone who wants physical music media, or just enjoy music in general. Has a wide variety of music, from j-pop to hip-hop, old a...",
+          "author": "Ryan Leng",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haidilao Shinjuku Branch",
+      "cat": "Japanese",
+      "lat": 35.695231799999995,
+      "lng": 139.7013087,
+      "buzz": 84,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥8,000",
+      "rating": "4.7",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 8.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shinjukuhaidilao.owst.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16666789700786032438&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6278-9799",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 7:00 AM",
+        "Tuesday: 11:00 AM – 7:00 AM",
+        "Wednesday: 11:00 AM – 7:00 AM",
+        "Thursday: 11:00 AM – 7:00 AM",
+        "Friday: 11:00 AM – 7:00 AM",
+        "Saturday: 11:00 AM – 7:00 AM",
+        "Sunday: 11:00 AM – 7:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Decided to check out this place while visiting Japan and we are so glad we did!! The food was just simply amazing, great service and staff, and the re...",
+          "author": "Xinyu P",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I've eaten at branches in other countries, but the service in Japan was the worst I've experienced; it was quite disappointing. The staff only served ...",
+          "author": "Meanna",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Can't really go wrong with HaidiLao but the ones in Asia are just so much better. Bring Mala milk broth to the US please! Food was excellent, meat qua...",
+          "author": "Michael Nicolaysen",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "ramen",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tsutaya Books Daikanyama",
+      "cat": "Cafe",
+      "lat": 35.6488866,
+      "lng": 139.6997888,
+      "buzz": 84,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Charming shop in a modern complex with a large, diverse selection of books, musi",
+      "summary": "Charming shop in a modern complex with a large, diverse selection of books, music, movies & a cafe.",
+      "websiteUri": "https://store.tsite.jp/daikanyama/",
+      "googleMapsUri": "https://maps.google.com/?cid=15490653164204088489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3770-2525",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the most wholesome and beautifully designed bookstores I’ve ever visited. It’s made up of three separate but connected buildings, and the whole...",
+          "author": "Tiana",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "So many variety books from travel guides to specialty books to even large art books! There is a Starbucks inside so you can buy a drink and browse lei...",
+          "author": "Pailong Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely love this place ! Especially the car section, it's basically a bookstore heaven for car enthusiasts. From European, American, to Japanese c...",
+          "author": "Arga Pradipta Wijanarko",
+          "time": "2 months ago"
+        }
+      ],
+      "cuisine": "coffee_shop",
+      "internet_access": "wlan",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Omoide Yokocho Memory Lane",
+      "cat": "Restaurant",
+      "lat": 35.6927011,
+      "lng": 139.6995778,
+      "buzz": 79,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "14.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 14.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Landmark alleyway featuring a selection of food stalls for simple fare & alcohol",
+      "summary": "Landmark alleyway featuring a selection of food stalls for simple fare & alcoholic drinks.",
+      "websiteUri": "http://shinjuku-omoide.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10416638554535967955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Just a short walk from Shinjuku Station, Omoide Yokocho (often called \"Memory Lane\") is an absolute gem. The alleyway is incredibly bustling and livel...",
+          "author": "Swati Singh K",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m not exactly sure how I stumbled upon this random street, probably on TripAdvisor. We were in Shibuya and thought, why not take the train here? It ...",
+          "author": "Tawny V",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our visit through Omoide Yokocho Memory Lane was so special! Absolutely adored walking through the alleyways and taking in the smells, ambiance, and e...",
+          "author": "Jamie Oakland",
+          "time": "2 months ago"
+        }
+      ],
+      "cuisine": "ramen",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shinjuku Golden-Gai",
+      "cat": "Japanese",
+      "lat": 35.6941118,
+      "lng": 139.70476109999998,
+      "buzz": 79,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Festive, popular city district famed for its narrow, winding alleys & numerous s",
+      "summary": "Festive, popular city district famed for its narrow, winding alleys & numerous snug taverns.",
+      "websiteUri": "http://goldengai.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=8189163570396404367&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3209-6418",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "At first glance, Golden Gai looks almost too small and quiet to be significant. Narrow alleyways crisscross a compact block filled with over 200 tiny ...",
+          "author": "Edgar Monroy",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I finally made it to Golden-Gai and I’m honestly obsessed. This was my first time visiting and even though I’m usually not a fan of crowded, loud part...",
+          "author": "Chen E.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great Spot to go out for drinks in Shinjuku. It’s like a labyrinth of tiny cozy bars with a very local vibe. Most of them are foreigners-friendly. Eit...",
+          "author": "S K",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "MARUZEN Marunouchi",
+      "cat": "Cafe",
+      "lat": 35.6835155,
+      "lng": 139.7666676,
+      "buzz": 78,
+      "area": "Chiyoda City",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 8.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://honto.jp/store/detail.html?shcd=72000&shgcd=HB310&extSiteId=maruzen",
+      "googleMapsUri": "https://maps.google.com/?cid=13934615491403162587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-5288-8881",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is one of the best places I have visited while in Tokyo, it's a Barnes & Nobles on steroids! Perfect place to find Japanese high-end stationary p...",
+          "author": "The Whole Traveler",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very nice bookstore that also has a large section of English books that span a wide variety of different themes. There's also stationary, stamps, stic...",
+          "author": "SMR",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I went to the Military Books section after searching for some titles using website, and was absolutely satisfied with selection. One book stood out sp...",
+          "author": "Arseny Chernov",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Uobei Shibuya Dogenzaka Store",
+      "cat": "Japanese",
+      "lat": 35.6594349,
+      "lng": 139.6979207,
+      "buzz": 76,
+      "area": "Dōgenzaka",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "8.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Busy sushi joint with plates delivered via conveyor belt, plus noodle dishes & f",
+      "summary": "Busy sushi joint with plates delivered via conveyor belt, plus noodle dishes & fried sides.",
+      "websiteUri": "https://www.uobei.info/?utm_source=gmb&utm_medium=referral&utm_campaign=map&utm_content=U312",
+      "googleMapsUri": "https://maps.google.com/?cid=5886746596086835007&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3462-0241",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 10:30 AM – 11:00 PM",
+        "Sunday: 10:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My wife really wanted to come here — honestly, I wasn’t super convinced at first. Turns out I ended up loving it, probably even more than her.\n\nI didn...",
+          "author": "Yusuf Koylu",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I like this sushi place. The sushi comes on a quick conveyor belt — it’s fun and a new experience for me.\n\nThe prices are really good and the quality ...",
+          "author": "Nichakorn Chaikumharn",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Second visit to Uobei Shibuya Dogenzaka, and it didn’t disappoint. I finally tried natto, which was an interesting experience. The highlights for me w...",
+          "author": "Charm Fatima Campollo",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "sushi",
+      "internet_access": "wlan",
+      "currency": "JPY"
+    },
+    {
+      "name": "Daimaru Tokyo",
+      "cat": "Restaurant",
+      "lat": 35.6814742,
+      "lng": 139.76892859999998,
+      "buzz": 76,
+      "area": "Chiyoda City",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "22.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 22.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.daimaru.co.jp/tokyo/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=02",
+      "googleMapsUri": "https://maps.google.com/?cid=17121555650926573336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1782-0000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:00 PM",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Daimaru Tokyo is the ultimate one-stop shop—especially if you’re heading to the airport. The department store has everything: souvenirs, snacks, high-...",
+          "author": "Giovanni A.",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very recommended place in Tokyo if you want to find JP snack/ cosmetics/ clothes/ etc.\n\nDont forget to get 5% discount for foreigner.",
+          "author": "Muew Varissara",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A shopping plaza building next to Tokyo Station, and if you don't have an actual item you are looking for to shop, then you may end up spending foreve...",
+          "author": "Luke L'sk",
+          "time": "2 years ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nihonbashi Takashimaya Shopping Center",
+      "cat": "Cafe",
+      "lat": 35.6808238,
+      "lng": 139.77343489999998,
+      "buzz": 74,
+      "area": "Chuo City",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 12.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Department store with multiple floors for fashion & accessories, with numerous d",
+      "summary": "Department store with multiple floors for fashion & accessories, with numerous dining options.",
+      "websiteUri": "https://www.takashimaya.co.jp/nihombashi/index.html",
+      "googleMapsUri": "https://maps.google.com/?cid=6814899307248303714&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3211-4111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 7:30 PM",
+        "Tuesday: 10:30 AM – 7:30 PM",
+        "Wednesday: 10:30 AM – 7:30 PM",
+        "Thursday: 10:30 AM – 7:30 PM",
+        "Friday: 10:30 AM – 7:30 PM",
+        "Saturday: 10:30 AM – 7:30 PM",
+        "Sunday: 10:30 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It was quite a fancy mall with a real variety of items. In fact, an ideal place if you're looking to buy some gifts.\n\nThe food options within the mall...",
+          "author": "Joey R",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic mix of old and new. We shopped here for some food in the basement and children's clothing. The sushi shop (can't recall its name but it's ri...",
+          "author": "Clare Milford",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was here early February and was mostly on the food floor.  There are a TON of vendors and everything looks good but found out pretty quickly some thin...",
+          "author": "Briyu",
+          "time": "2 weeks ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 4
+    },
+    {
+      "name": "ICHIRAN Shinjuku Station Central East Exit",
+      "cat": "Japanese",
+      "lat": 35.690612,
+      "lng": 139.70281699999998,
+      "buzz": 74,
+      "area": "Shinjuku",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/tokyo/shinjuku/",
+      "googleMapsUri": "https://maps.google.com/?cid=4141491719837936982&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2529",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ramen was great and you get seated individually. Even when I went with kids, we were able to sit next to each other and they enjoyed the experience. T...",
+          "author": "Nikko Mandanas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had been meaning to visit Ichiran for awhile but put it off because I felt it was more about the experience and less going to have actual good ramen...",
+          "author": "Justin Nofar",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best Japanese ramen experiences I’ve ever had—the broth was incredibly rich, I even ordered a second round of noodles just to savour every ...",
+          "author": "Sofia Oulad",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "japanese",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Blue Note Tokyo",
+      "cat": "Bar",
+      "lat": 35.6611386,
+      "lng": 139.7160849,
+      "buzz": 73,
+      "area": "Minato City",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated, dark jazz club offering a refined, seasonal menu of French-inspir",
+      "summary": "Sophisticated, dark jazz club offering a refined, seasonal menu of French-inspired dishes.",
+      "websiteUri": "http://www.bluenote.co.jp/?utm_source=google&utm_medium=google_map&utm_campaign=tech_01",
+      "googleMapsUri": "https://maps.google.com/?cid=15661077281002319952&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-5485-0088",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 – 10:30 PM",
+        "Tuesday: 4:30 – 10:30 PM",
+        "Wednesday: 4:30 – 10:30 PM",
+        "Thursday: 4:30 – 10:30 PM",
+        "Friday: 4:30 – 10:30 PM",
+        "Saturday: 3:00 – 9:30 PM",
+        "Sunday: 3:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very fancy venue where you can eat whilst watching the artist perform.\nThey open an hour before the show starts which is how long you can order food -...",
+          "author": "Gluttonous Traveler",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic experience watching the legendary Count Basie Orchestra!\n\nReservations recommended. This is the view from the house right side of the stage,...",
+          "author": "Rachel Quek",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had such a great night with Ibrahim Maalouf and the Trumpets of Michel-Ange!\n\nThe service was super friendly and attentive, and the live show was j...",
+          "author": "Malika",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Nihonbashi Kaisen Donburi Tsujihan Nihonbashi",
+      "cat": "Japanese",
+      "lat": 35.6807167,
+      "lng": 139.7715771,
+      "buzz": 73,
+      "area": "Chuo City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.4",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Compact spot with counter seats facing an open kitchen serving rice bowls with f",
+      "summary": "Compact spot with counter seats facing an open kitchen serving rice bowls with fish & sea urchin.",
+      "websiteUri": "https://www.tsujihan-jp.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2386807723085252126&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6262-0823",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "⭐ 3/5\n\nThe meal itself was good, but it definitely wasn’t worth waiting an hour and a half in line for. The line wrapped around the corner, and with o...",
+          "author": "Ian Macdonald",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried this place recommended by my sis in law. Food was great but had to wait 2 hours in the cold. We were there at 940am and there was already a long...",
+          "author": "E Goh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "Sometimes the long line doesn't mean great reward at the end.\n\nThis place pretty much requires a 1h waiting period due to long lines even before openi...",
+          "author": "Robert Häggström",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "japanese",
+      "wheelchair": "no",
+      "currency": "JPY"
+    },
+    {
+      "name": "ICHIRAN Shibuya",
+      "cat": "Japanese",
+      "lat": 35.6611185,
+      "lng": 139.7009846,
+      "buzz": 73,
+      "area": "Shibuya",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/tokyo/shibuya/",
+      "googleMapsUri": "https://maps.google.com/?cid=1092125928485198446&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2546",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The first time I visited Japan, trying Ichiran Ramen was an unforgettable experience. The rich tonkotsu broth, perfectly cooked noodles, and the uniqu...",
+          "author": "Ly",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I came here at around 5pm after leaving Haneda since i had a long layover (20hrs). First time in Japan, and the first thing i wanted was ramen. Most w...",
+          "author": "Brandon",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We understand why people argue so much about Ichiran. Some say it’s overrated, others say it’s just hype, and plenty of people absolutely swear by it....",
+          "author": "MouthfulSG",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "ramen",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Gracery Shinjuku",
+      "cat": "Restaurant",
+      "lat": 35.695358299999995,
+      "lng": 139.7020345,
+      "buzz": 72,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed rooms in a contemporary high-rise hotel featuring a cafe & an Italian ea",
+      "summary": "Relaxed rooms in a contemporary high-rise hotel featuring a cafe & an Italian eatery.",
+      "websiteUri": "http://gracery.com/shinjuku/",
+      "googleMapsUri": "https://maps.google.com/?cid=11364248213360716905&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6833-1111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a fantastic stay at this property. The rooms were clean, modern, and very comfortable, and the showers had excellent water pressure with consis...",
+          "author": "D",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chose this place because the location is very good, the limo bus from NRT drops off right near the movie theater and its a easy walk even carrying lug...",
+          "author": "E L",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "A. There were only 8 coin-operated washing machines and 6 dryers. For a hotel with over 900 rooms, this was far too few. The coin-operated machines ha...",
+          "author": "p p",
+          "time": "3 weeks ago"
+        }
+      ],
+      "cuisine": "japanese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gyu Tongue Lemon Shinjuku",
+      "cat": "Japanese",
+      "lat": 35.6961364,
+      "lng": 139.6978751,
+      "buzz": 71,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "priceRange": "¥3,000~¥4,000",
+      "rating": "4.6",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Grilled beef tongue is the focus at this hip yakiniku restaurant with street art",
+      "summary": "Grilled beef tongue is the focus at this hip yakiniku restaurant with street art on the walls.",
+      "websiteUri": "https://www.tablecheck.com/ja/gyutannolemon?datetime=2023-06-05T03%3A00%3A00.000Z&distance=100km&lat=35.68083&locationText=%E6%9D%B1%E4%BA%AC&lon=139.76694&people=2&serviceMode=dining",
+      "googleMapsUri": "https://maps.google.com/?cid=92595154301114888&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6279-3997",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:30 PM, 5:00 – 8:45 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:00 – 8:45 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:00 – 8:45 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:00 – 8:45 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Saturday: 11:30 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Sunday: 11:30 AM – 2:30 PM, 5:00 – 8:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The gyutan (beef tongue) is amazing ! Very delicious. It was my first time to try this restaurant. The thick one is unexpectedly soft. The one I chose...",
+          "author": "Candy SK Yeung",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We made the table reservation weeks ahead. When we arrived before 5:00pm, there is a queue outside.  We seat, order and finish the food within 30 minu...",
+          "author": "Adrian Leung",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here around 7:30 pm, and waited for about 10 mins. The staff was friendly and professional. Especially the pretty young girl who was very attenti...",
+          "author": "Wendemi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "ramen",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gonpachi Nishi-Azabu",
+      "cat": "Japanese",
+      "lat": 35.6601742,
+      "lng": 139.7235797,
+      "buzz": 71,
+      "area": "Minato City",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Storied restaurant with traditional Japanese dishes & live entertainment in old-",
+      "summary": "Storied restaurant with traditional Japanese dishes & live entertainment in old-world surroundings.",
+      "websiteUri": "https://gonpachi.jp/nishi-azabu/",
+      "googleMapsUri": "https://maps.google.com/?cid=1337614840498094983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-5443-1691",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:30 AM",
+        "Tuesday: 11:30 AM – 3:30 AM",
+        "Wednesday: 11:30 AM – 3:30 AM",
+        "Thursday: 11:30 AM – 3:30 AM",
+        "Friday: 11:30 AM – 3:30 AM",
+        "Saturday: 11:30 AM – 3:30 AM",
+        "Sunday: 11:30 AM – 3:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The restaurant has a distinctive atmosphere that feels traditional and full of character, which is the main reason we chose to dine here. We reserved ...",
+          "author": "Abdul Rahman Alsafadi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A local family member recommended Gonpachi Nishi-Azabu (権八 西麻布) to us, and once I learned it inspired a famous Kill Bill fight scene set, I was hooked...",
+          "author": "KakuBites",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow!! Fantastic experience all around.\n\nMade reservations about a month in advance for New Year's Eve night (2 adults). Very busy & strict on the 2 ho...",
+          "author": "Jamie Oakland",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "cuisine": "japanese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOHO Cinemas Shinjuku",
+      "cat": "American",
+      "lat": 35.6951588,
+      "lng": 139.70205389999998,
+      "buzz": 71,
+      "area": "Kabukichō",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "10.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 10.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hlo.tohotheater.jp/net/schedule/076/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=5627263652638490600&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5063",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "So this review is on the hotel, not cinema.  When leaving the East exit from Shinjuku station, you only have to walk straight about 500m to the hotel,...",
+          "author": "dollface187",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's a large cinema complex with Godzilla! It offers great location and many movies in different formats. They also serve food and drinks including al...",
+          "author": "DNA K",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an absolute blast here! Went to see Tron: Ares cause was listed as Sub (So knew it would be in English). The concession prices were fair, and they...",
+          "author": "Praxis Aki",
+          "time": "4 months ago"
+        }
+      ],
+      "cuisine": "japanese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "ICHIRAN Shinjuku Kabukicho",
+      "cat": "Japanese",
+      "lat": 35.6943605,
+      "lng": 139.7015567,
+      "buzz": 71,
+      "area": "Shinjuku City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/tokyo/kabukicho/",
+      "googleMapsUri": "https://maps.google.com/?cid=17641287503749035709&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3733-3393",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ichiran is often interpreted as “one person, one bowl” — simple, focused, individual. Long queue. Halfway through the line, we were asked to place ord...",
+          "author": "jenny shao",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ichiran in Shinjuku was honestly one of the best ramen experiences I’ve had. After walking around the busy streets and neon lights all day, sitting do...",
+          "author": "Ricardo Cruz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ichiran is that ramen experience you have to do at least once when you’re in Japan and honestly, you’ll probably want to do it more than once.\n\nI went...",
+          "author": "Stephanie Denisov",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "japanese;ramen",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pokémon Center Tokyo DX",
+      "cat": "Cafe",
+      "lat": 35.6802902,
+      "lng": 139.7742695,
+      "buzz": 70,
+      "area": "Chuo City",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.pokemon.co.jp/shop/pokecen/tokyodx/",
+      "googleMapsUri": "https://maps.google.com/?cid=17206393884080941756&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6262-6452",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 9:00 PM",
+        "Tuesday: 10:30 AM – 9:00 PM",
+        "Wednesday: 10:30 AM – 9:00 PM",
+        "Thursday: 10:30 AM – 9:00 PM",
+        "Friday: 10:30 AM – 9:00 PM",
+        "Saturday: 10:30 AM – 9:00 PM",
+        "Sunday: 10:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came very early hoping to be the first in line. At 9.15am they started opening progressively. The staff accommodate a series of lines as it gets bus...",
+          "author": "Renzo Linares",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is one of the most iconic Pokémon Centers, featuring an impressive Mewtwo display and a massive selection of toys. While the atmosphere is great,...",
+          "author": "Shay Kempler",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a Pokemon fan it was a nice place to shop. Plenty of merchandise. Was a very nice and pleasant experience.\nStaff were kind and offered help, locati...",
+          "author": "Hei Strawberry",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": false,
+      "wheelchair": "yes",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ichiran Asakusa",
+      "cat": "Japanese",
+      "lat": 35.711182799999996,
+      "lng": 139.79761639999998,
+      "buzz": 70,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/tokyo/asakusa/",
+      "googleMapsUri": "https://maps.google.com/?cid=10896094143831599582&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2518",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 10:00 PM",
+        "Tuesday: 9:30 AM – 10:00 PM",
+        "Wednesday: 9:30 AM – 10:00 PM",
+        "Thursday: 9:30 AM – 10:00 PM",
+        "Friday: 9:30 AM – 10:00 PM",
+        "Saturday: 9:30 AM – 10:00 PM",
+        "Sunday: 9:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tucked away below street level, Ichiran is a small, cozy ramen shop that you reach by walking downstairs. The space is compact, which often means a wa...",
+          "author": "Sly Fox",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious ramen. Highly recommended.\nThe restaurant is in the basement of the building (you need to walk one level underground) and gets extremely cro...",
+          "author": "Linus Castelino",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Classic Ichiran experience done perfectly. The tonkotsu ramen here is rich, creamy, and incredibly flavourful without being too heavy. I chose level 5...",
+          "author": "Shawn Ng",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "japanese;asian",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Prince Park Tower Tokyo",
+      "cat": "Bar",
+      "lat": 35.655449,
+      "lng": 139.7470914,
+      "buzz": 69,
+      "area": "Minato City",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished rooms & suites in an upscale property with 7 restaurants, an indoor poo",
+      "summary": "Polished rooms & suites in an upscale property with 7 restaurants, an indoor pool & a sleek bar.",
+      "websiteUri": "http://www.princehotels.co.jp/parktower/",
+      "googleMapsUri": "https://maps.google.com/?cid=16935356292708963318&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-5400-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing stay with a stunning Tokyo Tower view.\nCheck-in policy is quite strict at 3:00pm, but the staff were kind and efficient — I managed to check i...",
+          "author": "Shawn Ng",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "I stayed here expecting the luxury of a 5-star hotel, but compared to Hotel Sosei Sapporo (modern, spotless, efficient), this felt like a relic and wa...",
+          "author": "Matt Schneider",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "The rooms are nice, however the location is inconvenient and the hotel is not family friendly. For instance, kids cannot use the pool. Children 6 and ...",
+          "author": "Jane Radstrom",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Royal Park Hotel Tokyo Shiodome",
+      "cat": "Restaurant",
+      "lat": 35.6642408,
+      "lng": 139.7605355,
+      "buzz": 65,
+      "area": "Minato City",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined quarters in a upscale lodging offering modern dining, a spa & a hip ",
+      "summary": "Streamlined quarters in a upscale lodging offering modern dining, a spa & a hip bar.",
+      "websiteUri": "https://www.royalparkhotels.co.jp/ic/tokyoshiodome/",
+      "googleMapsUri": "https://maps.google.com/?cid=12287529666164752058&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6253-1111",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Great location. Swanky fancy vibes with good views, generally professional but cold service. Nice rooms. However, the showers are ancient where you ha...",
+          "author": "Angeline Tan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I scored a great deal for this spot-on Cyber Monday, so I didn’t have high expectations, especially since it was my first time in Japan. Many friends ...",
+          "author": "Tawny V",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our Iconic room on 36th floor was extremely small per American standard. But we couple survived with two checked in luggage’s and two carryons and two...",
+          "author": "Aggie CH",
+          "time": "2 weeks ago"
+        }
+      ],
+      "cuisine": "burger",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tokyo Prince Hotel",
+      "cat": "Restaurant",
+      "lat": 35.658961999999995,
+      "lng": 139.7481391,
+      "buzz": 65,
+      "area": "Minato City",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed quarters in an upscale hotel with Tokyo Tower views, plus 5 restaurants ",
+      "summary": "Relaxed quarters in an upscale hotel with Tokyo Tower views, plus 5 restaurants & an outdoor pool.",
+      "websiteUri": "http://www.princehotels.co.jp/tokyo/",
+      "googleMapsUri": "https://maps.google.com/?cid=14448621432890386176&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3432-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We booked this hotel mainly for the cherry blossom garden. We visited in March, and although it was quite cold, rainy, and the blossoms were not fully...",
+          "author": "珈琳",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Customer service was excellent, staff were very friendly and always ready to help. I love how there’s a convenience store right downstairs for snacks....",
+          "author": "Xeno-Jacob",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall excellent hotel. Solid location with a short walk to Hamamatsucho Station and plenty of food options nearby. Staff were nice, and spoke Englis...",
+          "author": "Eric Hoover",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOHO Cinemas Hibiya",
+      "cat": "American",
+      "lat": 35.6737436,
+      "lng": 139.75917619999998,
+      "buzz": 65,
+      "area": "Chiyoda City",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hlo.tohotheater.jp/net/schedule/081/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=2545113634289879067&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5068",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went to see the new Tron: Ares at the Hibiya Toho location and it was quite an experience. Got tickets for the IMAX laser showing and the sound and pi...",
+          "author": "Mike Kim",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "TOHO Cinema Hibiya was very nice, modern and clean. Located in the TOHO Midtown Hibiya mall on the 4th floor.  Easy to find and walkable from the Toky...",
+          "author": "Edna G",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Zootopia Theater is awesome- seats a sea of characters- and the whole Midtown area, from entrance, Christmas trees to decals on elevators and arou...",
+          "author": "SUZANNE KELSALL",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cerulean Tower Tokyu Hotel",
+      "cat": "Japanese",
+      "lat": 35.6564093,
+      "lng": 139.6993541,
+      "buzz": 64,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic high-rise lodging with upscale dining & live jazz, plus a fitness center & ",
+      "summary": "Chic high-rise lodging with upscale dining & live jazz, plus a fitness center & an indoor pool.",
+      "websiteUri": "https://www.tokyuhotels.co.jp/cerulean-h/",
+      "googleMapsUri": "https://maps.google.com/?cid=9913510466022137652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3476-3000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Beautiful hotel with really nice rooms. The view from the hotel is amazing and they have great restaurants. The location is located near many things a...",
+          "author": "Amy Lauria",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The hotel rooms are very comfortable and well maintained, and the service throughout the stay was excellent. Staff were consistently polite, professio...",
+          "author": "Bosco",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cerulean Tower Tokyu Hotel is really a top-notch hotel. It is clean, the staff were very helpful and polite. The location is just at the fringe of Shi...",
+          "author": "Andrew Ng",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fuglen Tokyo",
+      "cat": "Cafe",
+      "lat": 35.6666181,
+      "lng": 139.6923999,
+      "buzz": 64,
+      "area": "Shibuya",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cocktails, coffee & Scandinavian baked goods in a trendy, wood-paneled space wit",
+      "summary": "Cocktails, coffee & Scandinavian baked goods in a trendy, wood-paneled space with vintage decor.",
+      "websiteUri": "https://fuglencoffee.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=17164645774726874279&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 1:00 AM",
+        "Thursday: 7:00 AM – 1:00 AM",
+        "Friday: 7:00 AM – 1:00 AM",
+        "Saturday: 7:00 AM – 1:00 AM",
+        "Sunday: 7:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is my most favorite coffee chain now in Tokyo, beats Blue bottle hands down.\n\nThe atmosphere is calm and soothing on a Friday morning, no crowd. ...",
+          "author": "ZR Toh",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fuglen Tokyo ☕✨\nis a stylish and cozy café with a unique Scandinavian–Japanese vibe. The atmosphere feels warm, relaxed, and effortlessly cool, making...",
+          "author": "Orathai Boonrossak",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fuglen Tokyo is the café that made me appreciate coffee more. Forget your average cup of joe — this stuff hits different. I got what I think was an es...",
+          "author": "KJ",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "coffee_shop",
+      "wheelchair": "no",
+      "outdoor_seating": "yes",
+      "internet_access": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Asakusa Kagetsudō Melon Bread",
+      "cat": "Japanese",
+      "lat": 35.7146332,
+      "lng": 139.7951685,
+      "buzz": 63,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy place known for its creme-filled \"melonpan\" sweet buns, ice cream & shaved ",
+      "summary": "Cozy place known for its creme-filled \"melonpan\" sweet buns, ice cream & shaved ice with toppings.",
+      "websiteUri": "http://www.asakusa-kagetudo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4451824583051951723&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3847-5251",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 4:30 PM",
+        "Tuesday: 9:00 AM – 4:30 PM",
+        "Wednesday: 9:00 AM – 4:30 PM",
+        "Thursday: 9:00 AM – 4:30 PM",
+        "Friday: 9:00 AM – 4:30 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4.5 stars\nA must get in Asakusa!\n\nWhenever we’re in Asakusa, we always make it a point to stop by here—they truly have the best melonpan. It’s best en...",
+          "author": "Korean KitKat",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We tried the warm bread with ice cream here, and it ended up being one of those simple but perfect treats. The bread came out hot and soft, with a lig...",
+          "author": "Lilly B",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Before anything else, please note that they take CASH ONLY.\n\nIt is difficult to find melon pan better than these because they are served hot. Tokyo ha...",
+          "author": "Derrick Wong",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "Shibuya Excel Hotel Tokyu",
+      "cat": "Japanese",
+      "lat": 35.6585773,
+      "lng": 139.6998213,
+      "buzz": 63,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern rooms, some with city views, in a polished hotel, plus a French & a Japan",
+      "summary": "Modern rooms, some with city views, in a polished hotel, plus a French & a Japanese restaurant.",
+      "websiteUri": "https://www.tokyuhotels.co.jp/shibuya-e/index.html",
+      "googleMapsUri": "https://maps.google.com/?cid=18345569282918056042&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-5457-0109",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great experience so far, decent room size for the executive double bedroom and great view on the 22nd floor. Breakfast is alright with views of Shibuy...",
+          "author": "Jinh Ha",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent stay at Shibuya Excel Hotel. Some say it’s old but we found it very comfortable with amazing views of the Shibuya Scramble. The airport limo...",
+          "author": "Hiba Zaidi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 2,
+          "text": "If you're arriving from Haneda Airport, the airport limousine bus conveniently drops off directly at the hotel. Located in the heart of Shibuya, the h...",
+          "author": "Pauline Villarin",
+          "time": "2 months ago"
+        }
+      ],
+      "cuisine": "coffee_shop",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "internet_access": "wlan",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "SHIBUYA TSUTAYA",
+      "cat": "Cafe",
+      "lat": 35.6598578,
+      "lng": 139.7003513,
+      "buzz": 63,
+      "area": "Udagawachō",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shibuyatsutaya.tsite.jp/?utm_source=web&utm_medium=_map&utm_campaign=24_map",
+      "googleMapsUri": "https://maps.google.com/?cid=1616194752408106420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6837-3000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This location is a perfect place to chill, relax and hang out with some peace and quite whilst watching the chaos and action unfolding on the streets ...",
+          "author": "gevs",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "***STAR WARS POP-UP 12.24.25 - 2.1.2026 !!!***\n*Located In Basement + 3F*\n\nAttention SW fans, this is the way.\n\nCome see some SW Celebration Tokyo 202...",
+          "author": "Eric Miller",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "On the third floor, there’s a time based cafe where you can view the Shibuya Scramble in peace. It’s ¥2500/hour with all you can eat/drink. The drink ...",
+          "author": "Grazeradinfinitum",
+          "time": "3 months ago"
+        }
+      ],
+      "delivery": false,
+      "cuisine": "coffee_shop",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "internet_access": "wlan",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "pain･maison Ginza",
+      "cat": "Bakery",
+      "lat": 35.6715607,
+      "lng": 139.7705344,
+      "buzz": 62,
+      "area": "Chuo City",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shiopan-maison.com/?fbclid=IwAR3yuUxgVWXI5obrGuK70An9gzUN40rtGvMy26sW4bk9KZmbVhICtL1lZyM",
+      "googleMapsUri": "https://maps.google.com/?cid=17159700221412295500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6264-0679",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 7:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 8:30 AM – 7:00 PM",
+        "Thursday: 8:30 AM – 7:00 PM",
+        "Friday: 8:30 AM – 7:00 PM",
+        "Saturday: 8:30 AM – 7:00 PM",
+        "Sunday: 8:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "9/1/26 - 5 stars\n\nA very welcome pleasant surprise whilst wandering the streets of Ginza. I had been looking for some elite salt bread for my entire t...",
+          "author": "Ronnyeats0ut",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a infamous bakery which is well known as the birthplace of salt bread. Obviously, the flavors are plenty for the salt bread. From the original...",
+          "author": "Cindy C Rahardjo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This famous salt bread shop has been trending all over social media, and they say it’s the very first place to create “shio pan.” The bread here is in...",
+          "author": "Wacharin Chandrachesdakorn",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "Ichiran Shimbashi",
+      "cat": "Japanese",
+      "lat": 35.6675081,
+      "lng": 139.7560198,
+      "buzz": 62,
+      "area": "Minato City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://ichiran.com/shop/tokyo/shimbashi/",
+      "googleMapsUri": "https://maps.google.com/?cid=1837282406170052598&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-8967",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Was staying nearby so walked over and got to experience this since heard about it and seeing it online.  This place is open 24/7 so anytime but was he...",
+          "author": "Christopher T",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ramen at Ichiran Shimbashi was really good, honestly, Ichiran never disappoints. This was my 4th time coming back to Ichiran, and the taste is alw...",
+          "author": "Davis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Japanese ramen franchise that is very popular among Thai tourists. I’ve been there a couple of times when visiting Tokyo. It’s very suitable for a q...",
+          "author": "Sukawan R.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "noodle",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Conveyor Kaiten Sushi Ginza Onodera HONTEN",
+      "cat": "Japanese",
+      "lat": 35.665813299999996,
+      "lng": 139.7100441,
+      "buzz": 62,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://onodera-group.com/kaitensushi-ginza/",
+      "googleMapsUri": "https://maps.google.com/?cid=3486944511450221147&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3085-1700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:30 PM",
+        "Tuesday: 10:30 AM – 10:30 PM",
+        "Wednesday: 10:30 AM – 10:30 PM",
+        "Thursday: 10:30 AM – 10:30 PM",
+        "Friday: 10:30 AM – 10:30 PM",
+        "Saturday: 10:30 AM – 10:30 PM",
+        "Sunday: 10:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Kaiten Sushi Ginza Onodera HONTEN – Premium Sushi Worth the Wait\n\nWe arrived before opening to get a queue number, and there were already many tourist...",
+          "author": "Nana Relax",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Don’t let the sleek Ginza decor fool you—this high-end conveyor belt sushi spot is more about the brand than the bite. While the presentation is refin...",
+          "author": "HonestBao",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "This sushi restaurant is a super hotspot in Harajuku as everyone had to wait for at least 1.5 to 2 hours for the table. As such, the expectation is bu...",
+          "author": "Kelvin Wong",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "sushi",
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Udon Shin",
+      "cat": "Japanese",
+      "lat": 35.686489,
+      "lng": 139.697001,
+      "buzz": 61,
+      "area": "Shibuya",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "3.9",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Compact venue for crispy tempura & house-made udon noodles with a range of accom",
+      "summary": "Compact venue for crispy tempura & house-made udon noodles with a range of accompaniments.",
+      "websiteUri": "http://www.udonshin.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5413784674946717542&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "The way they set up the wait for the restaurant was a bit misleading. When you initially take a ticket number to wait, you are actually taking a ticke...",
+          "author": "Polo Cheng (PC)",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place makes udon & tempura differently. One, they fry their food to perfection - their batter is just thin & layered enough to give crisp & textu...",
+          "author": "Gil John Domingo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were here 3 times: twice in late 2024 and once in late 2025.\n\nYou grab a ticket from the vending machine, scan the QR code and see when you should ...",
+          "author": "Maks",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "wheelchair": "no",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Tourist Hotel & Cafe Akihabara",
+      "cat": "Cafe",
+      "lat": 35.700829,
+      "lng": 139.7770898,
+      "buzz": 60,
+      "area": "Taito City",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "681",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 681 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined quarters in an informal hotel offering a contemporary cafe/bar & par",
+      "summary": "Streamlined quarters in an informal hotel offering a contemporary cafe/bar & parking.",
+      "websiteUri": "https://www.tourist-hotel.com/akihabara/",
+      "googleMapsUri": "https://maps.google.com/?cid=1362432029353315237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6806-0308",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff don’t speak much English, but they are incredibly kind and helpful. They really made an effort to make me feel comfortable during my stay. M...",
+          "author": "Jinnawat Makwisai",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel on a quiet street worked well for our family of three: friendly staff, very clean room, easy 12-minute walk to a subway station, and it was...",
+          "author": "David G",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Location:\nVery convenient. About an 8-minute walk to central Akihabara, close to shopping, food, and train stations, yet still relatively quiet.\n\nStaf...",
+          "author": "robert sutanto",
+          "time": "a month ago"
+        }
+      ],
+      "cuisine": "chinese",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOKYO KAIKAN Main Building",
+      "cat": "Japanese",
+      "lat": 35.6774528,
+      "lng": 139.7610968,
+      "buzz": 59,
+      "area": "Marunouchi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kaikan.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=14147177414121806649&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3215-2111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "① Restaurant Features\nAt one of Japan's leading wedding and party venues. Located in front of the Imperial Palace and about 10 minutes from Tokyo Stat...",
+          "author": "44 G",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Used for meetings\nFamous as the venue for press conferences and award ceremonies for the Akutagawa Prize and Naoki Prize 😆 As it is the stage for man...",
+          "author": "仁仁",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I ordered a glass of champagne on their “champagne menu.” What they offered me turned out to be “sparkling wine.” What a disappointment for the instit...",
+          "author": "KATO Asako",
+          "time": "5 years ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOHO Cinemas Nihonbashi",
+      "cat": "American",
+      "lat": 35.6869002,
+      "lng": 139.7748527,
+      "buzz": 59,
+      "area": "Chuo City",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hlo.tohotheater.jp/net/schedule/073/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=14623343231990621114&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5060",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I went to the TCX Dolby Atmos part of the theater, and so my experience may be different from yours if you choose a different screen option. I must sa...",
+          "author": "Ivo Meixner",
+          "time": "3 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had watched Free-Guy at the Nihombashi Toho cinema it was very fun. They have many good restaurants nearby and We also found a neon light for the m...",
+          "author": "Rugawa Khoid",
+          "time": "4 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Luxury Nice place for restaurant shop and cinema in the building first floor ppl are freindly",
+          "author": "Oxygen abdo",
+          "time": "2 years ago"
+        }
+      ],
+      "cuisine": "curry",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tokyu Plaza Harajuku\"HARAKADO\"",
+      "cat": "Restaurant",
+      "lat": 35.6683935,
+      "lng": 139.7047092,
+      "buzz": 55,
+      "area": "Shibuya",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "980",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 980 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tokyu-plaza.com/harakado/",
+      "googleMapsUri": "https://maps.google.com/?cid=8567568301111815145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Mall with nice rooftop gardens that spans the 5th to 7th floors, and where people can sit along the stairs or benches to enjoy a very nice view of the...",
+          "author": "Roy Yi Ling Ngerng",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Don't miss the rooftop garden up there with a starbucks. Good mall, clean and with many shopping opportunities. In 2nd floor I found a shop selling kn...",
+          "author": "Achraf Oudini",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is a great building to explore. Each floor has something a little different to enjoy. The second floor has artsy shops and the fourth has gorgeous ...",
+          "author": "Joy Fraser Cooper",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pokemon Cafe Tokyo Nihombashi",
+      "cat": "Cafe",
+      "lat": 35.6806385,
+      "lng": 139.7744332,
+      "buzz": 55,
+      "area": "Chuo City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥7,000",
+      "rating": "4.1",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorful eatery featuring main dishes & sweets shaped like Pokémon characters, p",
+      "summary": "Colorful eatery featuring main dishes & sweets shaped like Pokémon characters, plus souvenirs.",
+      "websiteUri": "https://www.pokemon-cafe.jp/ja/cafe/",
+      "googleMapsUri": "https://maps.google.com/?cid=4725603843889793061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6262-3439",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Pokémon Café in Nihombashi is truly a dream come true for Pokémon lovers. From the moment you walk in, the atmosphere feels playful, warm, and full of...",
+          "author": "Bina Sapkota",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Pokémon Café Tokyo\n\nVisiting the Pokémon Café in Tokyo was a wonderful experience. The food was surprisingly delicious, both in taste and presentation...",
+          "author": "Roland Gruber",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing experience.\nWe attempted to wait towards the end of the day, incase of people canceling. It was totally worth it. Many of the group who also w...",
+          "author": "Hei Strawberry",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "wheelchair": "yes",
+      "currency": "JPY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Hatoya Asakusa",
+      "cat": "Cafe",
+      "lat": 35.7145375,
+      "lng": 139.8014641,
+      "buzz": 54,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "834",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 834 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/8108asakusa_shibuya/",
+      "googleMapsUri": "https://maps.google.com/?cid=11813678027075621249&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-5830-6824",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:00 PM",
+        "Tuesday: 9:00 AM – 5:00 PM",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 5:00 PM",
+        "Friday: 9:00 AM – 5:00 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely, small place with great matcha. Phenomenal and friendly service. You can expect long queues, but orders are processed very quickly. Amazing atm...",
+          "author": "kejt isgrejt",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "​I arrived 30 minutes before closing, but the staff were still very energetic and welcoming. Language is no issue here as the staff speak English; one...",
+          "author": "wan r",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the best matcha i've ever had in my life. I got the hojicha and blended matcha iced latte. I usually like sweetener in my drinks and asked for...",
+          "author": "alexa",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel sardonyx ueno",
+      "cat": "Restaurant",
+      "lat": 35.7087163,
+      "lng": 139.7760908,
+      "buzz": 54,
+      "area": "Taito City",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Understated rooms in a casual hotel with a modern vibe, plus complimentary break",
+      "summary": "Understated rooms in a casual hotel with a modern vibe, plus complimentary breakfast & a cafe.",
+      "websiteUri": "http://www.hotel-sardonyx.com/ueno/",
+      "googleMapsUri": "https://maps.google.com/?cid=3294728709102935245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3833-7200",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Located in the heart of Ueno, you’re surrounded by an endless choice of shops and restaurants, and being so close to the station makes hopping around ...",
+          "author": "HonestBao",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I would like to offer this review as a Thai person traveling in Tokyo. I was very impressed with this hotel. The staff provided great care, and import...",
+          "author": "Wasu Sungvaraporn",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Have a pleasant and comfortable stay in this hotel.\n\nThe breakfast isn't free flow but it is sufficient  for us and also we need to quick and fast mea...",
+          "author": "khaikhai123",
+          "time": "2 months ago"
+        }
+      ],
+      "cuisine": "barbecue",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Asakusa Unana",
+      "cat": "Japanese",
+      "lat": 35.7147372,
+      "lng": 139.79445669999998,
+      "buzz": 53,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.2",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://unana.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=11420205971391832317&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3503-7253",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 5:30 PM",
+        "Tuesday: 9:30 AM – 5:30 PM",
+        "Wednesday: 9:30 AM – 5:30 PM",
+        "Thursday: 9:30 AM – 5:30 PM",
+        "Friday: 9:30 AM – 5:30 PM",
+        "Saturday: 9:30 AM – 6:30 PM",
+        "Sunday: 9:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came 5-10mins before they start operating at 9.30am and there was a short queue of about 5-6pax in front of me. It was very fast moving and I got th...",
+          "author": "neo shuhui",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The unagi onigiri (rice ball) was delicious but just eat it immediately.\n\nIf you get there very early the process is rather simple and fast. You use a...",
+          "author": "Ernie P.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We tried the eel onigiri here and it turned out to be one of the best onigiri we’ve had. The eel was incredibly flavorful — rich, slightly sweet, and ...",
+          "author": "Lilly B",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "crepe",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sotetsu Fresa Inn Ginza-Nanachome",
+      "cat": "Restaurant",
+      "lat": 35.668182099999996,
+      "lng": 139.7632573,
+      "buzz": 51,
+      "area": "Chuo City",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Streamlined rooms in a relaxed property offering a breakfast buffet & a coin-ope",
+      "summary": "Streamlined rooms in a relaxed property offering a breakfast buffet & a coin-operated laundry.",
+      "websiteUri": "https://sotetsu-hotels.com/fresa-inn/ginza7/",
+      "googleMapsUri": "https://maps.google.com/?cid=11387497512078262662&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-6891-0203",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Really great value for the location and amenities! The small size of the room was expected, but the staff were very friendly and helpful. For multiple...",
+          "author": "Stephanie W.",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The rooms were clean and the location was perfect!   As per usual in Japan, the rooms are small. However, as a tourist, you are mainly outdoor explori...",
+          "author": "Malissa T",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great location.  Beds and pillows are perfect.   Service is high quality.  Ginza is all around it.\n\nFamily mart right next door which is super conveni...",
+          "author": "CD",
+          "time": "a month ago"
+        }
+      ],
+      "cuisine": "chinese;ramen",
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Benizuru Pancake",
+      "cat": "Cafe",
+      "lat": 35.7119043,
+      "lng": 139.79188159999998,
+      "buzz": 51,
+      "area": "Taito City",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "A selection of sweet & savory pancakes are offered at this easygoing restaurant ",
+      "summary": "A selection of sweet & savory pancakes are offered at this easygoing restaurant with counter seats.",
+      "websiteUri": "https://www.instagram.com/benizuru_homemade_pancake?igsh=MWx1NHdyZjg5ZDk=",
+      "googleMapsUri": "https://maps.google.com/?cid=6236813020373834353&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 3-3841-3910",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 4:30 PM",
+        "Tuesday: 9:30 AM – 4:30 PM",
+        "Wednesday: 9:30 AM – 4:30 PM",
+        "Thursday: 9:30 AM – 4:30 PM",
+        "Friday: 9:30 AM – 4:30 PM",
+        "Saturday: 9:30 AM – 4:30 PM",
+        "Sunday: 9:30 AM – 4:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We ordered the bacon and eggs with pancakes and the matcha red bean pancakes.  The presentation is stunning, but the texture and taste of the pancakes...",
+          "author": "Daniel Wong",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Believe the hype. The pancakes were phenomenal. We tried both savoury and sweet, both hit the spot. The pancakes are so fluffy like bitting a cloud. A...",
+          "author": "Alexander Gkikas",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I arrived at 10:00 am and there was no space left. They tell you that you have to come at 7:00 am to get a reservation for that same day. So I returne...",
+          "author": "Rodrigo Ibarzabal",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "chinese",
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

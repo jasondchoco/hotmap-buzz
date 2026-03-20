@@ -1,0 +1,1187 @@
+{
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "nameKo": "암스테르담",
+  "lat": 52.3676,
+  "lng": 4.9041,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:51.842Z",
+  "brief": [
+    "<strong>Van Stapele Koekmakerij</strong> is the hottest in Amsterdam with Buzz 91. <strong>Winkel 43</strong> (Buzz 87) and <strong>The Pantry</strong> (Buzz 83) follow closely.",
+    "Hot zones in Amsterdam: Rokin 17, Noordermarkt 43, Leidsekruisstraat 21. <strong>4</strong> places with Buzz 80+.",
+    "Top category in Amsterdam: <strong>Bar</strong> (6 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Van Stapele Koekmakerij",
+      "cat": "Bakery",
+      "lat": 52.371969799999995,
+      "lng": 4.8933504,
+      "buzz": 91,
+      "area": "Rokin 17",
+      "price": "€",
+      "rating": "4.8",
+      "reviews": "14.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 14.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 14.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Buzzing neighborhood bakeshop in snug surrounds, known for its signature chocola",
+      "summary": "Buzzing neighborhood bakeshop in snug surrounds, known for its signature chocolate cookie.",
+      "websiteUri": "http://www.vanstapele.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15200072436387562803&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 777 9327",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Finally got my hands on the famous Van Stapele cookie!\nHonestly, I was a bit skeptical when I saw the massive queue wrapping around the corner, but I ...",
+          "author": "Emiliano Andrei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Van Stapele Koekmakerij is a popular stop. They bake fresh cookies all day from 10:00 AM until they sell out (often before the end of the day), so it’...",
+          "author": "Yati",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Staff were lovely, building was like wonkas chocolate factory!! Only 1 type of cookie which was interesting, cookie was very nice but did taste like s...",
+          "author": "Bill Hitchcock",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Winkel 43",
+      "cat": "Cafe",
+      "lat": 52.3790944,
+      "lng": 4.8862844999999995,
+      "buzz": 87,
+      "area": "Noordermarkt 43",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "15.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 15.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 15.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Known for its apple pie, this lively cafe/bar serves hearty European snacks, lun",
+      "summary": "Known for its apple pie, this lively cafe/bar serves hearty European snacks, lunches and dinners.",
+      "websiteUri": "http://www.winkel43.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=16418887331371252674&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 623 0223",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 1:00 AM",
+        "Tuesday: 8:00 AM – 1:00 AM",
+        "Wednesday: 8:00 AM – 1:00 AM",
+        "Thursday: 8:00 AM – 1:00 AM",
+        "Friday: 8:00 AM – 2:00 AM",
+        "Saturday: 7:00 AM – 2:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had heard the best things about the apple pie here, so we decided to come and try it—especially since it’s so famous. And honestly, we really loved...",
+          "author": "Michalis Komis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Heard a lot about this place from friends which is famous for the apple pie. The place was almost full when i went but was lucky to find a spot but pe...",
+          "author": "abijith munikannan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I heard about a shop with delicious apple pie and came to try it.\nAfter tasting it, it was the best apple pie I've ever had! The cream is also recomme...",
+          "author": "Akira",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Pantry",
+      "cat": "Restaurant",
+      "lat": 52.3634845,
+      "lng": 4.8849427,
+      "buzz": 83,
+      "area": "Leidsekruisstraat 21",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 9.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hearty portions of housemade, traditional cuisine served in a homestyle space wi",
+      "summary": "Hearty portions of housemade, traditional cuisine served in a homestyle space with a terrace.",
+      "websiteUri": "https://www.thepantry.nl/?redirect=yes",
+      "googleMapsUri": "https://maps.google.com/?cid=12767831181282150353&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 620 0922",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:30 PM",
+        "Tuesday: 10:30 AM – 10:30 PM",
+        "Wednesday: 10:30 AM – 10:30 PM",
+        "Thursday: 10:30 AM – 10:30 PM",
+        "Friday: 10:30 AM – 10:30 PM",
+        "Saturday: 10:30 AM – 10:30 PM",
+        "Sunday: 10:30 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We chose The Pantry for dinner on the last day of our stay in Amsterdam, as we wanted to try some traditional Dutch food, and it turned out to be a ve...",
+          "author": "Maria MM",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "waited about 20mins or less, they gave out number cards in order. Tried Dutch steak and ham, both of them were really good. Friendly staffs and good f...",
+          "author": "Suyeon Kim",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best and most delicious! All the time is busy so book in advance, the food is absolutely delicious, every single plate so no worries about the selecti...",
+          "author": "Solomon Daniel",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe Amsterdam",
+      "cat": "American",
+      "lat": 52.3620587,
+      "lng": 4.8829907,
+      "buzz": 82,
+      "area": "Max Euweplein 57-61",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.3",
+      "reviews": "25.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 25.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 25.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American cl",
+      "summary": "Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+      "websiteUri": "https://cafe.hardrock.com/amsterdam/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=9758339633093310426&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 888 1358",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:30 PM",
+        "Tuesday: 9:00 AM – 10:30 PM",
+        "Wednesday: 9:00 AM – 10:30 PM",
+        "Thursday: 9:00 AM – 10:30 PM",
+        "Friday: 9:00 AM – 11:30 PM",
+        "Saturday: 9:00 AM – 11:30 PM",
+        "Sunday: 9:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Cool atmosfere and decor. Service very quick, sometimes too quick like when they took my drink that wasnt fully finished and I didnt have the time to ...",
+          "author": "Nina van der Lei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I visited Hard Rock Cafe for dinner during my trip to Amsterdam. The highlight of my experience here was the staff, who were amazing and couldn’t do m...",
+          "author": "Aaron",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hard Rock Cafe Amsterdam – Rock’n’Roll on the Canals with a Burger Encore\n\nHard Rock Cafe Amsterdam delivers everything a true fan expects – a café, a...",
+          "author": "No frills",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Eye Filmmuseum",
+      "cat": "Restaurant",
+      "lat": 52.384347999999996,
+      "lng": 4.901276,
+      "buzz": 79,
+      "area": "IJpromenade 1",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "11.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 11.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Huge collection of Dutch & foreign movies & film posters in contemporary, waters",
+      "summary": "Huge collection of Dutch & foreign movies & film posters in contemporary, waterside culture center.",
+      "websiteUri": "https://www.eyefilm.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=12908095405107003065&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 589 1400",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "EYE Filmmuseum in Amsterdam feels designed to be a landmark rather than just a museum. The building itself stands out with its sharp angles, fractured...",
+          "author": "Ibrahim N",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Eye Museum is quite small, and the permanent exhibition alone isn’t really worth a dedicated visit. If you have a museum card, though, it could be a n...",
+          "author": "Stella Maris Casella",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Located right next to the A'DAM Lookout, this building is a futuristic masterpiece. Even just walking around the exterior and the lobby is impressive....",
+          "author": "Aarjav Jain",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fabel Friet Runstraat",
+      "cat": "Takeout",
+      "lat": 52.3688273,
+      "lng": 4.8840617,
+      "buzz": 77,
+      "area": "Runstraat 1",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed outpost producing fried potatoes & croquettes, plus locally sourced & ho",
+      "summary": "Relaxed outpost producing fried potatoes & croquettes, plus locally sourced & homemade toppings.",
+      "websiteUri": "https://fabelfriet.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=5796399719670204058&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 303 1422",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:00 PM",
+        "Saturday: 11:00 AM – 9:00 PM",
+        "Sunday: 11:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a great experience at Fabel Friet. The fries were incredible, perfectly crispy and full of flavor. The cheese was also excellent. I especially r...",
+          "author": "José Sampaio",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "First of all, I wanted to say that the staff were so friendly and helpful. I can see that they tried to minimise the impacts of huge customers to neig...",
+          "author": "CAR T",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was our first time here, and we had a great experience.\n\nThe wait was very short, around ten minutes, and the line moved quickly and efficiently....",
+          "author": "Truth & Taste By Juli",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Prix d'Ami.",
+      "cat": "Cafe",
+      "lat": 52.3768702,
+      "lng": 4.897145699999999,
+      "buzz": 77,
+      "area": "Haringpakkerssteeg 3",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 10.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Breakfast, toasted sandwiches & milkshakes served in a vast, easygoing hangout w",
+      "summary": "Breakfast, toasted sandwiches & milkshakes served in a vast, easygoing hangout with a cinema.",
+      "websiteUri": "https://www.prixdami.nl/?utm_source=GMB&utm_medium=organic&utm_campaign=website",
+      "googleMapsUri": "https://maps.google.com/?cid=6838805495389945681&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 1:00 AM",
+        "Tuesday: 7:00 AM – 1:00 AM",
+        "Wednesday: 7:00 AM – 1:00 AM",
+        "Thursday: 7:00 AM – 1:00 AM",
+        "Friday: 7:00 AM – 1:00 AM",
+        "Saturday: 7:00 AM – 1:00 AM",
+        "Sunday: 7:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Not only was this coffee shop open early, their customer service is stellar. They have food and various Ganja products as well as accessories.  Being ...",
+          "author": "Rani",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best coffee shop in Amsterdam! Amazing smoothies, tables with games, and last floor with long sofas to lay down and movies on the screens. Sometimes h...",
+          "author": "Carlota Crespo",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a vibe. Visited here again and again. It was nearby our hotel and loved the huge selection and lounge area. Awesome they have a full kitchen on s...",
+          "author": "Lauren Koff",
+          "time": "a month ago"
+        }
+      ],
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xtracold Icebar Amsterdam",
+      "cat": "Cafe",
+      "lat": 52.3664368,
+      "lng": 4.8999302,
+      "buzz": 75,
+      "area": "Amstel 194",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorfully-lit bar where everything from the walls to the glasses are made out o",
+      "summary": "Colorfully-lit bar where everything from the walls to the glasses are made out of ice.",
+      "websiteUri": "https://www.xtracold.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3860678788094793762&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 320 5700",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:45 – 10:45 PM",
+        "Tuesday: 3:45 – 10:45 PM",
+        "Wednesday: 3:45 – 10:45 PM",
+        "Thursday: 11:45 AM – 1:00 AM",
+        "Friday: 11:45 AM – 1:00 AM",
+        "Saturday: 11:45 AM – 1:00 AM",
+        "Sunday: 11:45 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "On arrival we were given a ticket and told we would be called from the holding area into the ice bar. This was the last bit of clear direction we rece...",
+          "author": "Graeme Lynch",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If buying tickets online, you can safe a few euros, but generally both prices are valid for such an unforgettable experience. Three drinks are include...",
+          "author": "Polina Popelianska",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Brrrrrr!!! It’s fantastic but brrrrr haha be prepared to feel the cold what a welcoming experience from when we came in with the warm welcome from Chl...",
+          "author": "Chris Duys",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "DoubleTree by Hilton Amsterdam Centraal Station",
+      "cat": "Bar",
+      "lat": 52.376571600000005,
+      "lng": 4.905489,
+      "buzz": 72,
+      "area": "Oosterdoksstraat 4",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 8.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed quarters in a high-end riverside property with a rooftop lounge, a resta",
+      "summary": "Relaxed quarters in a high-end riverside property with a rooftop lounge, a restaurant & a gym.",
+      "websiteUri": "https://www.hilton.com/en/hotels/amscsdi-doubletree-amsterdam-centraal-station/?SEO_id=GMB-EMEA-DI-AMSCSDI",
+      "googleMapsUri": "https://maps.google.com/?cid=5290486066160925256&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 530 0800",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Check in was unfriendly and not welcoming at all. Greeting guests when seen seems to be impossible for the hotel staff. Room was okay-ish but nothing ...",
+          "author": "Karsten Paaris",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I love this hotel! The location is amazing and very convenient. The cookie is even better than the one in the USA — it’s bigger and has 200 more calor...",
+          "author": "natallia sherwin",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Our recent stay at the hotel was very comfortable. The location is fantastic as you are a few minutes walk for literally everything. The hotel is over...",
+          "author": "karina anand",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Volkshotel",
+      "cat": "Cafe",
+      "lat": 52.353840899999994,
+      "lng": 4.911496,
+      "buzz": 71,
+      "area": "Wibautstraat 150",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish hotel offering modern rooms with free Wi-Fi, plus a restaurant, a bar & ",
+      "summary": "Stylish hotel offering modern rooms with free Wi-Fi, plus a restaurant, a bar & a rooftop terrace.",
+      "websiteUri": "https://www.volkshotel.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=3718753829332162652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 261 2100",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I loved this place!\nThe reason I booked here is; hot tubs and optional yoga, but the cool decor, hip vibe, and friendly helpful staff made it one of m...",
+          "author": "scott s",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing hotel. We stayed friday-Monday. Very quirky and different to hotels we’ve stayed in previously. Would highly recommend here. It’s close to a l...",
+          "author": "Gemma Brittain",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our stay at Volkshotel in Amsterdam was very pleasant. The staff was extremely friendly and welcoming, and the service was truly outstanding. The pric...",
+          "author": "Emilija Ristic",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hotel Casa Amsterdam",
+      "cat": "Bar",
+      "lat": 52.3499527,
+      "lng": 4.9186039,
+      "buzz": 71,
+      "area": "Eerste Ringdijkstraat 4",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple, colorful rooms in a canalside hotel featuring a casual restaurant, a roo",
+      "summary": "Simple, colorful rooms in a canalside hotel featuring a casual restaurant, a rooftop bar & a cafe.",
+      "websiteUri": "http://www.hotelcasa.nl/?utm_source=GMB&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=6558817380194148651&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 665 1171",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a lovely stay at Hotel Casa Amsterdam! I arrived on 14 February and stayed in room 535 — the room was spotless, a great size, and made me feel im...",
+          "author": "Goran Krajcar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful stay at Hotel Casa Amsterdam! From the moment we arrived, everything was just so pleasant. Our room felt very comfortable — the bed...",
+          "author": "Beliz Y",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at Hotel Casa Amsterdam! I checked in on 14/02/2025 and stayed in room 435 — the reception team was incredibly welcoming and he...",
+          "author": "Patrick Patrick",
+          "time": "4 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LAB111",
+      "cat": "Bar",
+      "lat": 52.363589399999995,
+      "lng": 4.8673630999999995,
+      "buzz": 64,
+      "area": "Arie Biemondstraat 111",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lab111.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=6548101870624861687&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 616 9994",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:45 AM – 12:00 AM",
+        "Tuesday: 9:45 AM – 12:00 AM",
+        "Wednesday: 9:45 AM – 12:00 AM",
+        "Thursday: 9:45 AM – 12:00 AM",
+        "Friday: 9:45 AM – 12:00 AM",
+        "Saturday: 9:45 AM – 12:00 AM",
+        "Sunday: 9:45 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love the experience of this cinema, plus the restaurant. We had a really good time. Enjoyed some pizza before the movies had a drink. The ambience w...",
+          "author": "Arturo Santos",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fabulous place to enjoy an evening at! Cool retro vibes. Funky selection of movies. Great non-alcoholic beer options in the vending machine.",
+          "author": "Veronika Hniličková",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a gem in Amsterdam. Every time I come back to the city, my boyfriend and I come to watch a movie here. It has an unmatched vibe, some truly co...",
+          "author": "Inés Cueli",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Banketbakkerij Het Koekemannetje",
+      "cat": "Bakery",
+      "lat": 52.3688213,
+      "lng": 4.8839941,
+      "buzz": 63,
+      "area": "Runstraat 3",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "White-chocolate cookies served warm or sold in souvenir tins at a longstanding b",
+      "summary": "White-chocolate cookies served warm or sold in souvenir tins at a longstanding bakery/confectionery.",
+      "websiteUri": "http://www.hetkoekemannetje.nl/?utm_source=GMB&utm_medium=GMB&utm_campaign=GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=4157502304480148342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 775 0510",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 6:30 PM",
+        "Tuesday: 10:30 AM – 6:30 PM",
+        "Wednesday: 10:30 AM – 6:30 PM",
+        "Thursday: 10:30 AM – 6:30 PM",
+        "Friday: 10:30 AM – 6:30 PM",
+        "Saturday: 10:30 AM – 6:30 PM",
+        "Sunday: 10:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing cookies ! We bring them from Amsterdam to Spain through flights. They are very good, need to reheated in the oven.\n\nWhen you bought them fresh...",
+          "author": "Frederique De Sousa",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "the cookie i had was so so so good!! so soft and chewy, and the dark chocolate complemented the dough really well. i want to go back and try all the o...",
+          "author": "amanda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m a baker myself and I can say that, they have one of the best cookies I’ve tried!\nThis was given to me as gift last year. So happy to visit Amsterd...",
+          "author": "Dani Alamares",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Hoxton, Amsterdam",
+      "cat": "Bar",
+      "lat": 52.3718724,
+      "lng": 4.8874276,
+      "buzz": 62,
+      "area": "Herengracht 255",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish rooms in a hip lodging occupying former canal houses, offering casual di",
+      "summary": "Stylish rooms in a hip lodging occupying former canal houses, offering casual dining & a trendy bar.",
+      "websiteUri": "https://thehoxton.com/amsterdam/herengracht/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonamsterdam",
+      "googleMapsUri": "https://maps.google.com/?cid=13445019940647713965&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 888 5555",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We arrived early, having easily found this wonderfully located Hotel on the banks of a canal. It warm and welcoming as were the staff, our room was a ...",
+          "author": "Dave Clarke",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "i like to think of myself as pretty easygoing, but i’ll admit i’m a bit of a hotel snob. while i’m laid back about most things, hotels is not one of t...",
+          "author": "Kristen Kho",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Mostly great - buzzy lobby/bar, lovely location, super nice reception staff. Slightly annoying that the restaurant is a destination for other people, ...",
+          "author": "Eliza Goodpasture",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holland Casino",
+      "cat": "Restaurant",
+      "lat": 52.3626138,
+      "lng": 4.8823020999999995,
+      "buzz": 62,
+      "area": "Max Euweplein 62",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek, contemporary casino with casual ambience for roulette, poker & slots, plu",
+      "summary": "Sleek, contemporary casino with casual ambience for roulette, poker & slots, plus live DJ nights.",
+      "websiteUri": "https://hc.nl/vestigingen/amsterdam-centrum",
+      "googleMapsUri": "https://maps.google.com/?cid=8600040317836762737&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 88 090 0500",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:30 AM – 4:00 AM",
+        "Tuesday: 10:30 AM – 4:00 AM",
+        "Wednesday: 10:30 AM – 4:00 AM",
+        "Thursday: 10:30 AM – 4:00 AM",
+        "Friday: 10:30 AM – 4:00 AM",
+        "Saturday: 10:30 AM – 4:00 AM",
+        "Sunday: 10:30 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Everything is calm and accessible, except for the background music from playlists from two decades ago.\nThe payout level on the slot machines is decen...",
+          "author": "M Z",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "First major poker tournament! Beautiful clean facility and great table games and video poker as well as live games.",
+          "author": "Buddy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We didn't get to spend a lot of time here but we did have a good time. Live tables with dealers were open on a monday afternoon (so I expect they are ...",
+          "author": "Bronke Noben",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "SAINT-JEAN Bakery",
+      "cat": "Vegan",
+      "lat": 52.3803056,
+      "lng": 4.884282400000001,
+      "buzz": 60,
+      "area": "Lindengracht 158h",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.saintjean.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=1072463508424207136&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 5:00 PM",
+        "Tuesday: 8:00 AM – 5:00 PM",
+        "Wednesday: 8:00 AM – 5:00 PM",
+        "Thursday: 8:00 AM – 5:00 PM",
+        "Friday: 8:00 AM – 5:00 PM",
+        "Saturday: 8:00 AM – 5:00 PM",
+        "Sunday: 8:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I always come back to Saint-Jean for their legendary pistachio cruffins, they’re seriously the real deal! Flaky, buttery, and soft inside, each cruffi...",
+          "author": "Yati",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here out of curiosity, because this bakery is so hyped, that people fly from all over the world just to try. Came on a sunday afternoon, it was n...",
+          "author": "Amanda Yoga",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The it girl bakery of Amsterdam 🍵🇳🇱 they have a lot of interesting menu such as the strawberry matcha ube (might try that again one day!!) and plen...",
+          "author": "Mahira Priharta",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Generator Amsterdam",
+      "cat": "Cafe",
+      "lat": 52.3608673,
+      "lng": 4.919017600000001,
+      "buzz": 58,
+      "area": "Mauritskade 57",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern rooms & dorms in a former university building, plus a funky cafe & a base",
+      "summary": "Modern rooms & dorms in a former university building, plus a funky cafe & a basement bar.",
+      "websiteUri": "https://staygenerator.com/hostels/amsterdam?utm_source=google-my-business&utm_medium=organic&utm_campaign=hostel-Amsterdam",
+      "googleMapsUri": "https://maps.google.com/?cid=6578058689886109369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 708 5600",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My friends and I were at the Generator for a pub crawl and we had an amazing time! Very cool location and the staff was super fun. Special shout out t...",
+          "author": "Manasvi Pandloore",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good experience. We stayed in “The lux king” and it was exactly what we saw in the picture. Very clean and spacious. Staff really nice and attent...",
+          "author": "Justina Aranda",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I stayed at Generator Amsterdam for 28 days in a pod and overall I had a very good experience.\n\nThe pod is comfortable even for a long stay, and the r...",
+          "author": "luca",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chun Café Berenstraat",
+      "cat": "Restaurant",
+      "lat": 52.3704688,
+      "lng": 4.8839422,
+      "buzz": 57,
+      "area": "Berenstraat 8",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Petite bubble tea shop offering a variety of creative milk teas, plus coffee & s",
+      "summary": "Petite bubble tea shop offering a variety of creative milk teas, plus coffee & specialty drinks.",
+      "websiteUri": "https://chun-amsterdam.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6954035114121923986&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 5:00 PM",
+        "Tuesday: 10:00 AM – 5:00 PM",
+        "Wednesday: 10:00 AM – 5:00 PM",
+        "Thursday: 10:00 AM – 5:00 PM",
+        "Friday: 10:00 AM – 5:00 PM",
+        "Saturday: 10:00 AM – 5:00 PM",
+        "Sunday: 10:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I recently tried a sandwich that was truly exceptional! The rib eye bulgogi was unlike anything I've tasted before and I would wholeheartedly recommen...",
+          "author": "King Vlogs",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "In November, three of my girlfriends and I visited Amsterdam to explore the city and try different culinary spots. Chun was highly recommended, so of ...",
+          "author": "Yasemin Acar",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "CHUN is a truly wonderful spot with a great atmosphere and incredibly good food. Honestly, it serves one of the best toasties I’ve ever had in Amsterd...",
+          "author": "Karim Fahmi",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Aloha",
+      "cat": "Bar",
+      "lat": 52.3777847,
+      "lng": 4.9096384,
+      "buzz": 57,
+      "area": "De Ruijterkade 151",
+      "price": "€",
+      "rating": "4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hawaiian-themed play center with 10-pin bowling, UV minigolf & laser tag, plus a",
+      "summary": "Hawaiian-themed play center with 10-pin bowling, UV minigolf & laser tag, plus a cocktail bar.",
+      "websiteUri": "https://www.aloha.nl/",
+      "googleMapsUri": "https://maps.google.com/?cid=8484685651093652112&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 760 7600",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 11:00 AM – 1:00 AM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited Amsterdam for a weekend and ended up coming here both nights. The bowling was super fun, and we also tried the golf, which was just as enjo...",
+          "author": "Alexander Ford",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went here for a children’s party, and the kids had a great time playing laser tag and bowling. The venue is spacious and didn’t feel crowded, even ...",
+          "author": "Gus",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "the glow in the dark golf was so fun!!!! the illustrations were so good and added to the experience",
+          "author": "Amelia Geogy",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Leonardo Eden Hotel Amsterdam City Center",
+      "cat": "Bar",
+      "lat": 52.3668376,
+      "lng": 4.8986899,
+      "buzz": 57,
+      "area": "Amstel 144",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy rooms in a riverside hotel offering a laid-back lobby bar & a brasserie, pl",
+      "summary": "Cozy rooms in a riverside hotel offering a laid-back lobby bar & a brasserie, plus free Wi-Fi.",
+      "websiteUri": "https://www.leonardo-hotels.com/amsterdam/leonardo-eden-hotel-amsterdam-city-center",
+      "googleMapsUri": "https://maps.google.com/?cid=11105840629229533852&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+31 20 530 7878",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Location is good, easy walking to many locations\nRoom I had was a double bedroom, it was cleverly laid out with efficient but economic space.\nI'd pack...",
+          "author": "Rick Browne",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "My recent stay at the Leonardo Hotel Amsterdam City Center was nothing short of exceptional. From the moment I arrived, the atmosphere felt sophistica...",
+          "author": "Tomas Osvald",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We had a three night stay with my 14 yr old daughter.  The aparthotel room was perfect. Loads of space, great kitchen facilities and brilliant having ...",
+          "author": "caitriona murphy morgan",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

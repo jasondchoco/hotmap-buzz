@@ -1,0 +1,1204 @@
+{
+  "id": "kathmandu",
+  "name": "Kathmandu",
+  "nameKo": "카트만두",
+  "lat": 27.7172,
+  "lng": 85.324,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:41.736Z",
+  "brief": [
+    "<strong>Local Thakali</strong> is the hottest in Kathmandu with Buzz 87. <strong>Trisara</strong> (Buzz 82) and <strong>Jasper Restaurant</strong> (Buzz 78) follow closely.",
+    "Hot zones in Kathmandu: Gairidhara, Lazimpat Rd. <strong>2</strong> places with Buzz 80+.",
+    "Top category in Kathmandu: <strong>Restaurant</strong> (5 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Local Thakali",
+      "cat": "Restaurant",
+      "lat": 27.717499300000004,
+      "lng": 85.3289087,
+      "buzz": 87,
+      "area": "Gairidhara",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.8",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 5.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4208881029998684867&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 976-7320001",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "​We visited this place with high expectations because of the 4.8-star rating on Google Maps, but it was a huge letdown. It honestly feels like the rat...",
+          "author": "Nirmal",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Everything thing was top notch; be it seating arrangements, the vibes, the decorations, the cleanliness, the services, the ambiences, and last but not...",
+          "author": "Shekhar Bhakta Malla",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "While the pricing is relatively higher compared to other establishments, the experience justifies the cost from the moment you take your first bite. T...",
+          "author": "Razu Lama",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trisara",
+      "cat": "Restaurant",
+      "lat": 27.7197113,
+      "lng": 85.3191604,
+      "buzz": 82,
+      "area": "Lazimpat Rd",
+      "price": "Rs",
+      "rating": "4.5",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.trisaranepal.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12543376837683170023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4510200",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:30 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Top class restaurant. Good food. Good Ambience. Great service. Good Music. Ample parking. Love this place. Highly recommended.",
+          "author": "Silver Lining",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Excellent Ambience, vibe and DJ.\nSome enjoyable music, drinks and good food, and absolutely RUBBISH service!\nMy initial tendency was to rate 2 stars b...",
+          "author": "Tushar Gupta",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful place to enjoy! Ambience is so much fun and specially DJ Vijay. He just made the evening amazing! We went on Tuesday evening and was not exp...",
+          "author": "Neeraj Malik",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Jasper Restaurant",
+      "cat": "Japanese",
+      "lat": 27.7141684,
+      "lng": 85.31195319999999,
+      "buzz": 78,
+      "area": "Thabahi Road",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.7",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jasperrestaurantthamel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13034386467821876057&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 980-3050739",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 1:00 AM",
+        "Friday: 10:00 AM – 1:00 AM",
+        "Saturday: 10:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a wonderful place to visit! I found this restaurant judging the reviews from the Google and it was such a right decision! Went here two times to ...",
+          "author": "Aleksandr Dilmukhametov",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "As soon as we walked in we were greeted and directed warmly. The staff were welcoming, friendly and helpful. The food took a while but music was nice ...",
+          "author": "Bib",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had got late for dinner and Google Maps threw up this place. Walked from  Rising Star Mall to Jasper. It was worth the walk.\n\nHad one Thakali and it w...",
+          "author": "Sandeep Mahajan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jimbu Thakali by Capital Grill, Tangal",
+      "cat": "Pizza",
+      "lat": 27.7171654,
+      "lng": 85.330556,
+      "buzz": 78,
+      "area": "Gahana Pokhari Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.3",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jimbuthakali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5784408030257298118&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4537674",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a lovely dining experience at Jimbu Thakali. The food was absolutely delicious and comforting. We enjoyed Dhido with both fish thali and chicken t...",
+          "author": "Thahseen Nassar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The staff were friendly, and the service was quick. We had lunch out on the rooftop, & I was glad to see they have plenty of shade so you can actually...",
+          "author": "Riya Mathew",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The name of the restaurant is very interesting, and since it was just a few steps from my hotel, I decided to go there for dinner. I ordered the Nepal...",
+          "author": "Travelandtaste USA",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Walnut Bistro - Restaurant in Kathmandu",
+      "cat": "Pizza",
+      "lat": 27.7306402,
+      "lng": 85.3272636,
+      "buzz": 75,
+      "area": "Do-Cha Marga",
+      "price": "Rs",
+      "rating": "4.7",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://walnutbistronepal.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7389056048689400311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4510484",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Walnut Bistro in Panipokhari, Kathmandu is a pleasant place known for its good food and relaxing ambience. One of the best parts of this restaurant is...",
+          "author": "Raunak Maskay",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came to this place after checking out from Nagarkot. We were hungry and expecting good food for lunch.\nWalnut Bistro impressed us with good food. I...",
+          "author": "Rifat Mahmud",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food was nice.. not as per the amount we pay but yass food was tasty\nThe service were great.. Very helpful staff and friendly\nSince We went during...",
+          "author": "Ranju Shrestha",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yala Cafe & Coffee Shop",
+      "cat": "Vegetarian",
+      "lat": 27.7123197,
+      "lng": 85.31144479999999,
+      "buzz": 74,
+      "area": "Thamel Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.8",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://yalacafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7238208510763618946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5367554",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:45 AM – 10:00 PM",
+        "Tuesday: 7:45 AM – 10:00 PM",
+        "Wednesday: 7:45 AM – 10:00 PM",
+        "Thursday: 7:45 AM – 10:00 PM",
+        "Friday: 7:45 AM – 10:00 PM",
+        "Saturday: 7:45 AM – 10:00 PM",
+        "Sunday: 7:45 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place was very nice. The interior felt warm and inviting. The food was worth the price. We ordered chicken momos, pork thali, and grilled chicken,...",
+          "author": "LOYD123hihihi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly Impressed!\n\nFirst time in Nepal did not disappoint with Yala Cafe's Nepali Thali set. As you can see, I finished it all. The chicken sauce tho ...",
+          "author": "Minnijie",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had breakfast here everyday during my stay and it was perfect ✨ The staffs were so friendly and welcoming, breakfasts were hot and delicious and ver...",
+          "author": "Tessa Pietsch",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Purple Haze Rock Bar",
+      "cat": "Bar",
+      "lat": 27.7147936,
+      "lng": 85.310526,
+      "buzz": 73,
+      "area": "Paryatan Marg",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "A large stage for live, American-style rock shows anchors this buzzy nightspot f",
+      "summary": "A large stage for live, American-style rock shows anchors this buzzy nightspot for drinks & dancing.",
+      "websiteUri": "https://www.facebook.com/PurpleHazekathmandu/",
+      "googleMapsUri": "https://maps.google.com/?cid=8124082135790583011&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5910126",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 PM – 1:30 AM",
+        "Tuesday: 7:00 PM – 1:30 AM",
+        "Wednesday: 7:00 PM – 1:30 AM",
+        "Thursday: 7:00 PM – 1:30 AM",
+        "Friday: 7:00 PM – 1:30 AM",
+        "Saturday: 7:00 PM – 1:30 AM",
+        "Sunday: 7:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Purple Haze Rock Bar was probably one of the best Rock bars I’ve ever been to. We visited the place on a suggestion by our friend and truly loved the ...",
+          "author": "Utkersh Bora ubmuse",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Purple Haze Rock Bar is one of Kathmandu's top spots for live rock music, known for its energetic atmosphere, local bands, and classic rock and metal ...",
+          "author": "santosh Ghimire",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Decent priced drinks. Pretty much free to enter. Different singers/band everyday. You may or may not enjoy the band depending the types of music. Othe...",
+          "author": "Om Gurung",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fire And Ice Pizzeria",
+      "cat": "Italian",
+      "lat": 27.713779799999998,
+      "lng": 85.31350739999999,
+      "buzz": 73,
+      "area": "Thamel",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs1,500",
+      "rating": "4.3",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.fireandicepizzeria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2265337188124440969&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5350210",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I didn’t think being in the middle of Kathmandu. I would find a pizzeria that made me feel like I was back inside New York. That’s how delicious this ...",
+          "author": "Vacation Joe",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried Fire & Ice Pizza in Kathmandu and really enjoyed the experience. Ordered two pizzas with mixed flavours - Fire & Ice and Pizza Adeline, Terra E ...",
+          "author": "Saw Hui Ying",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "hands down one of the best spots for Italian food. The pizzas, bruschetta, and pasta are absolutely amazing. A must-try is the glass bottle Coke, whic...",
+          "author": "Mohit Agarwal",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Roadhouse Cafe",
+      "cat": "Pizza",
+      "lat": 27.7143996,
+      "lng": 85.31033289999999,
+      "buzz": 72,
+      "area": "Chaksibari Road",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs3,500",
+      "rating": "4.5",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/roadhousecafenepal/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=5677810770351821659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5367885",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Warm welcome by the whole team. Love the cosy lights. Love the food. Very light pizza dough. Best lasagna since a long time. Delicious soup.\nI totally...",
+          "author": "Sylvie BRUN",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is my third visit here at roadhouse. It’s my second time staying at Hotel Roadhouse and I will definitely keep coming back not only because of th...",
+          "author": "林錦總管理處",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had a really lovely time at Roadhouse Cafe. The place has a warm, cozy vibe that instantly makes you feel relaxed. The atmosphere is beautiful, especi...",
+          "author": "Pallavi Sahani",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ALWAYS HAPPY FOOD VEG-VEGAN RESTAURANT",
+      "cat": "Indian",
+      "lat": 27.7151966,
+      "lng": 85.3085258,
+      "buzz": 69,
+      "area": "Saat Ghumthi Near",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.9",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://alwayshappy.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=16616710829927063581&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5917643",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:30 PM",
+        "Tuesday: 7:00 AM – 9:30 PM",
+        "Wednesday: 7:00 AM – 9:30 PM",
+        "Thursday: 7:00 AM – 9:30 PM",
+        "Friday: 7:00 AM – 9:30 PM",
+        "Saturday: 7:00 AM – 9:30 PM",
+        "Sunday: 7:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited this amazing vegan place during our trip to Kathmandu and absolutely loved it! The menu had so many options that we couldn’t resist and it was...",
+          "author": "Sukanya Talukdar",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\n\nI recently visited **ALWAYS HAPPY FOOD – Veg & Vegan Restaurant**, and it was truly a wonderful experience from start to finish. We ordered a w...",
+          "author": "Akshay Patel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful vegan haven in Thamel.\nWe loved the courtyard seating, a peaceful escape from the bustle outside. The staff were so welcoming and attentiv...",
+          "author": "Wayne Horo",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Apricus Garden Restaurant",
+      "cat": "Cafe",
+      "lat": 27.716211599999998,
+      "lng": 85.33259509999999,
+      "buzz": 69,
+      "area": "P88M+F2Q",
+      "price": "Rs",
+      "rating": "4.7",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.apricuscafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3189545073768610336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 976-1888741",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 10:30 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I chose this place for our Christmas Day lunch, hoping it would live up to the beautiful food photos I had seen online. When we arrived, the atmospher...",
+          "author": "Stubbypasty1",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great breakfast at the cafe. The food was so good. The staff were very polite and friendly. Overall a lovely experience. Definitely recommended ...",
+          "author": "Liza Maharjan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I went here in New year eve 2026 .I have never been to such a worst place with food with worst service. At least something used to be nice on other pl...",
+          "author": "Nimisha Khadka",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ramada Encore by Wyndham Kathmandu Thamel",
+      "cat": "Restaurant",
+      "lat": 27.7167496,
+      "lng": 85.3091896,
+      "buzz": 66,
+      "area": "16 Z Street",
+      "price": "Rs",
+      "rating": "4.6",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upmarket hotel featuring eateries, a spa & a gym, plus a rooftop pool with mount",
+      "summary": "Upmarket hotel featuring eateries, a spa & a gym, plus a rooftop pool with mountain views.",
+      "websiteUri": "https://www.wyndhamhotels.com/en-uk/ramada/kathmandu-nepal/ramada-encore-kathmandu-thamel/overview?CID=LC:wmcic5n98gs1g0r:50652&iata=00093796",
+      "googleMapsUri": "https://maps.google.com/?cid=13126176809976823602&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4700601",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an awesome experience at Ramada! From the moment I arrived, the staff was incredibly kind, welcoming, and professional. Everyone made me feel ge...",
+          "author": "Yoanna Lazarova",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a great stay at the Ramada Encore, Kathmandu either side of our trek to Everest Base Camp. We found the rooms to be great with comfortable beds...",
+          "author": "James Woodcock",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently stayed at Ramada Encore Kathmandu and had an amazing experience. The overall service was top-notch and the staff was incredibly welcoming. ...",
+          "author": "Samyak Jain",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yangtaru Sekuwa Corner",
+      "cat": "BBQ",
+      "lat": 27.725476399999998,
+      "lng": 85.3501002,
+      "buzz": 66,
+      "area": "P9G2+52X",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://yangtaru.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=13865593980719308516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4812110",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We recently visited this restaurant for a family dinner, and overall, it was a delightful experience. Most of the sekuwa items were delicious, with th...",
+          "author": "Sulochana Panta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "The food is tasty with plenty of options to choose from, and the prices are similar to other sekuwa places. However, this place is always packed — fro...",
+          "author": "Saksham Shrestha",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The mutton sekuwa had slightly more skin than I would have liked but it would be unfair not to commend the chefs and owners for running such a fine es...",
+          "author": "Subigya Khatiwada",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "European Bakery",
+      "cat": "Bakery",
+      "lat": 27.727823299999997,
+      "lng": 85.33425670000001,
+      "buzz": 63,
+      "area": "484 Lamatangin Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.3",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/eurobakery7",
+      "googleMapsUri": "https://maps.google.com/?cid=15951739549488929946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4522047",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:15 AM – 7:45 PM",
+        "Tuesday: 6:15 AM – 7:45 PM",
+        "Wednesday: 6:15 AM – 7:45 PM",
+        "Thursday: 6:15 AM – 7:45 PM",
+        "Friday: 6:15 AM – 7:45 PM",
+        "Saturday: 6:15 AM – 7:45 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Best bakery in the city 👌 😋 🙌\n​The European Bakery has long been a favorite stop in Kathmandu, upholding a reputation for consistent quality, parti...",
+          "author": "Sashank Upadhaya",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Min. order for cake is 1kg. But they do not provide any plastic or bag for it. They we we do not have that big of a plastic. I think it's necessary fo...",
+          "author": "Smriti Backup",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Here we can get varieties of bakery items, smoothies, cakes, muffins, cookies, breads to go. They are closed on Sundays. They have varieties of glazed...",
+          "author": "Richa Shakya",
+          "time": "2 years ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "PUMPERNICKEL BAKERY",
+      "cat": "Cafe",
+      "lat": 27.714662099999998,
+      "lng": 85.31089109999999,
+      "buzz": 62,
+      "area": "Paryatan Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pumpernickel.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=18064107344014777442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 982-6045931",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 9:30 PM",
+        "Tuesday: 6:30 AM – 9:30 PM",
+        "Wednesday: 6:30 AM – 9:30 PM",
+        "Thursday: 6:30 AM – 9:30 PM",
+        "Friday: 6:30 AM – 9:30 PM",
+        "Saturday: 6:30 AM – 9:30 PM",
+        "Sunday: 6:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had an absolute blinding breakfast here with my family. I'm not much of a coffee guy but even I know this is up there with the best. Food wise there i...",
+          "author": "Charlie Pomroy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "While strolling through the streets of Thamel on my Kathmandu trip, I randomly came across Pumpernickel Bakery and it catched my attention as I am a B...",
+          "author": "Ladybug Tattoo, Piercing & PMU",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful dining experience. The food was absolutely delicious, fresh, and beautifully presented. Every dish was full of flavor and perfectly ...",
+          "author": "Surabhi Stha",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "4Stories",
+      "cat": "Restaurant",
+      "lat": 27.715412399999998,
+      "lng": 85.30901759999999,
+      "buzz": 59,
+      "area": "Saat Ghumti Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/4stories.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=6970374769270151595&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 980-8790813",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:00 AM",
+        "Tuesday: 7:00 AM – 2:00 AM",
+        "Wednesday: 7:00 AM – 2:00 AM",
+        "Thursday: 7:00 AM – 2:00 AM",
+        "Friday: 7:00 AM – 2:00 AM",
+        "Saturday: 7:00 AM – 2:00 AM",
+        "Sunday: 7:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is amazing!\nAte here multiple times during my time in Thamel and it was a wonderful experience every time. Cozy vibes on every floor, good ...",
+          "author": "Bethany Linse",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had the momos, the aglio olio pasta, and chocolate mousse for food, and iced hazelnut latte, iced hazelnut cappuccino, and the iced mocha for drink...",
+          "author": "Mariam L",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Such a lovely spot! I dropped by for coffee, and we got seated on the first floor, which features traditional floor seating. It’s a great experience, ...",
+          "author": "Riya Mathew",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "WanderThirst Hostel",
+      "cat": "Bar",
+      "lat": 27.717106599999997,
+      "lng": 85.30695899999999,
+      "buzz": 59,
+      "area": "Kaldhara Marg",
+      "price": "Rs",
+      "rating": "4.6",
+      "reviews": "588",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 588 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual dorms & rooms in a low-key hostel offering a restaurant & a game room, pl",
+      "summary": "Casual dorms & rooms in a low-key hostel offering a restaurant & a game room, plus a tattoo studio.",
+      "googleMapsUri": "https://maps.google.com/?cid=3754734459954526785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4984434",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff here took really good care of me. I was booking one night at a time and they would rearrange their bookings to keep me in the same room. The...",
+          "author": "Ben Wenger",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The room was nice, clean, and had good WiFi. I came here in November which is a relatively popular season and while people were staying there the atmo...",
+          "author": "Daxter Roanoke",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The rooms were clean, the only downside is they were a bit cramped. The breakfast was unbelievable good! Buffet breakfast with eggs, toast, coffee etc...",
+          "author": "Ruben Overduin",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dhuku Sports Hub",
+      "cat": "Cafe",
+      "lat": 27.731403999999998,
+      "lng": 85.3350155,
+      "buzz": 53,
+      "area": "4 Lamingtan Marg",
+      "price": "Rs",
+      "rating": "4.3",
+      "reviews": "876",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 876 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/dhukufutsal",
+      "googleMapsUri": "https://maps.google.com/?cid=10073276028899730384&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4535832",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:00 PM",
+        "Tuesday: 6:00 AM – 9:00 PM",
+        "Wednesday: 6:00 AM – 9:00 PM",
+        "Thursday: 6:00 AM – 9:00 PM",
+        "Friday: 6:00 AM – 9:00 PM",
+        "Saturday: 6:00 AM – 9:00 PM",
+        "Sunday: 6:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "One of the oldest futsal grounds in Kathmandu, now upgraded with a swimming pool, fitness center, and a small restaurant—all within the same venue. Th...",
+          "author": "Deepak Pokhrel",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Took my daughter for a swim at this place near our home. They have separate pools for kids and adults, which is great. The pool area was big and not c...",
+          "author": "Sajeeb Chand",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A place where i have been since i was a child. This place has holded alot of memorises inter-school/inter-house alot. this place is very huge and suit...",
+          "author": "Vision “Gng” Moehdel",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Gardens Panipokhari",
+      "cat": "Restaurant",
+      "lat": 27.7304191,
+      "lng": 85.3277308,
+      "buzz": 46,
+      "area": "P8JH+44W",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "323",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 323 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14333646479557466161&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5400080",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I celebrated my birthday here, and it turned out to be one of the most beautiful and memorable nights. The cozy outdoor setup with fairy lights and wa...",
+          "author": "Jenisha Khadka",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Gardens at Panipokhari stands out as one of Kathmandu’s most versatile dining destinations, offering multiple food outlets under one roof. This co...",
+          "author": "Siddhartha Maharjan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "They seem trying to set a standard. However, lots needs doing. Draft beer is not to its standard. Foods too oily,  unnecessary dressings on salads. Se...",
+          "author": "Michelle Brown",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "CHABAHIL PLAZA",
+      "cat": "Cafe",
+      "lat": 27.716973399999997,
+      "lng": 85.34727509999999,
+      "buzz": 44,
+      "area": "Chowk Ring Rd",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "55",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 55 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/bhindyainvestment/",
+      "googleMapsUri": "https://maps.google.com/?cid=6411458731463549667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 – 10:00 AM",
+        "Tuesday: 6:00 – 10:00 AM",
+        "Wednesday: 6:00 – 10:00 AM",
+        "Thursday: 6:00 – 10:00 AM",
+        "Friday: 6:00 – 8:30 AM",
+        "Saturday: 7:30 – 10:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Our task was to find the door of this mirror maze but we ended up finding each other😂 Sometimes you would bump yourself into the mirror.😂\n\nIf you ar...",
+          "author": "prashreeti wasti",
+          "time": "4 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "It's incomplete. I checked two floors got disappointed and left.",
+          "author": "ferus habitus",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good place with parking, food court multiple banks, clothing stores and even gym. This place is so good even I moved my studio there. For fun there is...",
+          "author": "Santu Lama",
+          "time": "2 years ago"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    }
+  ]
+}

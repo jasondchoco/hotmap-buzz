@@ -1,0 +1,2886 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "nameKo": "파리",
+  "lat": 48.8566,
+  "lng": 2.3522,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:04.598Z",
+  "brief": [
+    "<strong>Printemps Haussmann</strong>이(가) 파리에서 Buzz 92으로 가장 뜨겁습니다. <strong>Pizzeria Popolare</strong> (Buzz 92)과 <strong>Bouillon République</strong> (Buzz 91)이 뒤를 잇고 있습니다.",
+    "파리의 핫존: 64 Bd Haussmann, 111 Rue Réaumur, 39 Bd du Temple 일대. Buzz 80 이상 <strong>12곳</strong>.",
+    "파리 인기 카테고리: <strong>프렌치</strong> (14곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Pizzeria Popolare",
+      "cat": "이탈리안",
+      "lat": 48.8680344,
+      "lng": 2.34349,
+      "buzz": 93,
+      "area": "111 Rue Réaumur",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "42.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 42.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 42.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.circolopopolare.com/fr/restaurants/pizzeriapopolare-paris?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=2832844203071077109&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 9 73 03 43 91",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ PM 2:15, PM 6:00~10:00",
+        "화요일: AM 11:45 ~ PM 2:15, PM 6:00~10:00",
+        "수요일: AM 11:45 ~ PM 2:15, PM 6:00~10:00",
+        "목요일: AM 11:45 ~ PM 2:15, PM 6:00~10:15",
+        "금요일: AM 11:45 ~ PM 2:15, PM 6:00~10:15",
+        "토요일: PM 12:00~4:15, PM 6:00~10:15",
+        "일요일: PM 12:00~4:15, PM 6:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "파리에서 먹은 음식 중 최고였어요! 트러플 파스타는 꾸덕한 크림 파스타 좋아하는 사람이라면 다 좋아할 것 같아요.\n파스타가 좀 느끼한 편이어서 피자는 매콤한 핫라인으로 시켰는데 조합이 너무 좋아서 싹싹 비웠습니다👍\n그리고 첫 유럽이라 인종차별 걱정도 많이 했었는데 여...",
+          "author": "김채연",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 맛있고 즐거운 시간이었습니다 … ㅠㅠ 예약하고 갔는데 바로 입장도 가능해보엿어요 트러플파스타와 마르게리따 피자 한국인에게 너무 강추합니다 티라미수도 맛있었어요 🫰🏻🫰🏻결제는 큐알로 진행하여, 팁문화 부담없었습니다 직원분께서도 너무 친절하셨어요! 성함은 기억...",
+          "author": "바칸별",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "트러플 파스타 너무 맛있게 먹었습니다. 파리에서 먹은 음식 중 최고에요 !! 그리고 peter(?) pietro(?) 서버분 너무 친절하시구 유쾌해서 너무 즐거운 경험이었습니다 감사합니다",
+          "author": "도녁",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "pizza",
+      "outdoor_seating": "yes",
+      "internet_access": "wlan",
+      "currency": "EUR"
+    },
+    {
+      "name": "Printemps Haussmann",
+      "cat": "프렌치",
+      "lat": 48.8737795,
+      "lng": 2.3281392,
+      "buzz": 92,
+      "area": "64 Bd Haussmann",
+      "price": "€",
+      "rating": "4.7",
+      "reviews": "36.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 36.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 36.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant department store in an iconic building with 10 domes selling fashion, be",
+      "summary": "Elegant department store in an iconic building with 10 domes selling fashion, beauty & luxury items.",
+      "websiteUri": "https://www.printemps.com/fr/fr/printemps-paris-haussmann?utm_source=google&utm_medium=organic&utm_campaign=yext_google_my_business",
+      "googleMapsUri": "https://maps.google.com/?cid=17601178807905149187&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 71 25 26 01",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 11:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "면세점이랑 가격 같아요. 하지만, 첫 방문은 5프로 할인이라서 여기가 더 이득이에요. 180유로 이상 구매하면 음려도 줘요",
+          "author": "이건우",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 친절한 직원 덕분에 고트를 기분좋게 구매 후 택스리펀까지 받고 한국으로 돌아왔어요. 입고 나가려고 보니까 코트 끈에 도난방지택이 그대로 붙어있네요 이거 제거하는 방법 알려주세요",
+          "author": "강성숙",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "파리 시내와 오페라하우스를\n좋은 전망에서 무료로 볼 수 있어서 좋았어요. 화장실도 무료라 들리실 때 참고하세요!ㅎㅎ",
+          "author": "요롱요롱",
+          "time": "5달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bouillon République",
+      "cat": "프렌치",
+      "lat": 48.8660129,
+      "lng": 2.3647516,
+      "buzz": 92,
+      "area": "39 Bd du Temple",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "35.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 35.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 35.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고풍스러운 분위기의 화려한 레스토랑에서 전통 부용, 해산물 요리, 디저트를 맛볼 수 있습니다.",
+      "summary": "고풍스러운 분위기의 화려한 레스토랑에서 전통 부용, 해산물 요리, 디저트를 맛볼 수 있습니다.",
+      "websiteUri": "https://bouillonlesite.com/bouillon-republique",
+      "googleMapsUri": "https://maps.google.com/?cid=16487012426854492634&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 59 69 31",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "식당 분위기가 좋고 제 테이블 담당 직원인(rocky)가 너무 친절해서 기분좋게 팁도 내고 나왔었어요. 가격이 저렴한건 맞지만 음식도 가격에 맞춰 조금은 복잡하지 않게 만들어진 느낌이에요. 처음 프랑스 요리를 접하시는 분들이 가기엔 좋지만 뭐랄까.. 고급스러움을 느끼긴...",
+          "author": "배수진",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식은 맛있어요 근데 정말 넘 사람이 많아 테이블 간격은 없다시피하고 직원들도 불어못하면 서양인이고 뭐고 정말 다 불친절하게 굴지만 동양인들에게는 특히 더 불친절합니다 ㅎㅎ ^^~~~ 식전빵 소금 후추 이런 기본적인거 우리테이블만 없고 이미 음식나왔는데도 식전빵 안나와...",
+          "author": "mango choi",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "공화국 광장 앞 유명한 레스토랑. 보시는 바와 같이 줄 서서 먹어야 하는 집인데, 맛도 좋지만 가격이 굉장히 저렴한 집.",
+          "author": "권종현",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "reservation": "yes",
+      "payment_cards": "yes",
+      "currency": "EUR"
+    },
+    {
+      "name": "Maslow 1er",
+      "cat": "브런치",
+      "lat": 48.8581712,
+      "lng": 2.3442631,
+      "buzz": 89,
+      "area": "14 Quai de la Mégisserie",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.9",
+      "reviews": "17.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 17.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 17.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://maslow-restaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9452558009354261089&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: PM 12:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: AM 11:15 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "진짜 개맛있다. 2인 3접시 먹고 너무 맛있어서 1접시 더시켜 배터지게 먹음. 한국에서 비건음식 먹다가 프랑스 와서 먹으니 진짜 개맛있음… 심지어 칵테일도 비건이 있음. 배터지게 먹고 술까지 50유로의 행복",
+          "author": "김도희",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "별점 4.9 까지는 모르겠지만 기대빼고 먹으면 아주 충분히 맛있고 새롭습니다\n기츠는 큰  버섯을 돈카츠 처럼 튀긴 거고\n빈대떡 같이 생긴건 무를 얇게 썰고 소스를 올린  거입니다\n칵테일도 다 맛있고 모든 메뉴가 10유로가 안됩니다\n단 1인 2~3개 시켜야 배가 차는건 ...",
+          "author": "박종현",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "포토벨로 카츠랑 파전같은거 맛있다 아시안 퓨전 같음 한국인으로 입맛에 꽤 맞다",
+          "author": "최동희",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "reservation": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Crème de Paris Notre-Dame",
+      "cat": "레스토랑",
+      "lat": 48.853054799999995,
+      "lng": 2.3465361,
+      "buzz": 87,
+      "area": "1 Quai Saint-Michel",
+      "price": "€",
+      "rating": "4.8",
+      "reviews": "15.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 15.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Old-fashioned crêperie serving ice creams, pancakes & waffles, as well as gluten",
+      "summary": "Old-fashioned crêperie serving ice creams, pancakes & waffles, as well as gluten-free options.",
+      "websiteUri": "https://www.lacremedeparis.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7341988817271811784&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 26 16 37",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 1:30",
+        "토요일: AM 8:00 ~ AM 1:30",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "노틀담을 보며 먹는 크레페.\n맛있어요. 친절했어요.\n주문 어려우면 서버에게 드시고 싶은 것 사진 찍으세요",
+          "author": "wooram yi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리에서 아침식사 저녁식사로 좋았습니다일단 위치가 노테르담성당 바로 앞에 있어요\n크레페 맛은 잘 모르겠지만 양도 많고 식감도 이런 맛에 먹는구나 하게 되네요 그리고 핫초콜릿이 진짜 최고입니다 너무 좋아요 단맛에 살짝 물린다면 오렌지 쥬스도 추천합니다 한국분들은 라떼를 ...",
+          "author": "Eunyong Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "크레페 먹어본 것 중 제일 맛있었네요\n든든하고 양도 많아요\n딸기쉐이크도 진짜 맛있었음 :)",
+          "author": "레몬",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "wheelchair": "no",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Felicità",
+      "cat": "이탈리안",
+      "lat": 48.8334295,
+      "lng": 2.3718736,
+      "buzz": 87,
+      "area": "5 Parv. Alan Turing",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.5",
+      "reviews": "32.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 32.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 32.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "전통 이탈리아 파스타, 피자, 칵테일, 디저트를 맛볼 수 있는 넓은 시장 분위기의 레스토랑입니다.",
+      "summary": "전통 이탈리아 파스타, 피자, 칵테일, 디저트를 맛볼 수 있는 넓은 시장 분위기의 레스토랑입니다.",
+      "websiteUri": "https://www.lafelicita.fr/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=4890699243263458192&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 11:30",
+        "화요일: AM 8:30 ~ AM 12:00",
+        "수요일: AM 8:30 ~ AM 12:00",
+        "목요일: AM 8:30 ~ AM 12:00",
+        "금요일: AM 8:30 ~ AM 1:30",
+        "토요일: PM 12:00 ~ AM 1:30",
+        "일요일: PM 12:00~11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맛은 뭐 평범하게 맛있고 분위기도 이탈리아 시장같은 느낌나서 괜찮은 대형 식당.\n서비스랄게 없는것에 비해서 음식가격이 싼편은 아닙니다. 또 몇 안되는 직원들이 계속해서 다먹었냐고 재촉하고 음식이 남았는데도 치우려했습니다. 다른 테이블에 이미 다 먹고 수다만 떠는 사람들...",
+          "author": "Punch Miao",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "내부가 멋있고 인스타그램용 사진찍기 좋다고 생각했어요.\n시끌벅적한 분위기고, 아이들도 많이 오는 곳이라서 데이트 장소로는 별로라고 생각되지만,\n공연도 있고 놀거리도 많아서 친구들이랑 여러명이서 시간 보내기 좋았습니다.\n이 그룹이 하는 다른 레스토랑들에 있는 메뉴들이 있...",
+          "author": "Miji LEE",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "파리에서 맘에 드는 장소 중 하나, 조금 시끌벅적 하지만 공부하기도 좋고 (카페, 펍&바, 이탈리안 요리)가 있음. 트러플 파스타는 살짝 향이 강하지만 맛있고 today main dish로 먹은 토마토 파스타는 꽤 맛있었음.\n\n맥주는 IPA demi 사이즈 추천 4유로...",
+          "author": "Okie Mr",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Procope",
+      "cat": "프렌치",
+      "lat": 48.852991300000006,
+      "lng": 2.3387975,
+      "buzz": 86,
+      "area": "13 Rue de l'Ancienne Comédie",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "24.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 24.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 24.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "전통 코코뱅, 달팽이 요리, 스테이크를 선보이는 빈티지한 인테리어의 1600년대 브라세리로 노천 좌석도 있습니다.",
+      "summary": "전통 코코뱅, 달팽이 요리, 스테이크를 선보이는 빈티지한 인테리어의 1600년대 브라세리로 노천 좌석도 있습니다.",
+      "websiteUri": "https://www.procope.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3253010436057311620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 46 79 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "1600년대 파리에서 처음 생긴 캬페, 지인 추천으로 방문했습니다. 평일 저녁인데요 예약없으면 무조건 웨이팅 해야될 정도로 인기있는 집입니다. 7시30분 도착해서 약 30분 이상 기다린 후 식사했고 나오는 시간 10시가까운 시간까지 웨이팅하는 사람들이 많았습니다. 예약...",
+          "author": "goodday.everywhere",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "어니언 수프, 에스까르고, 꼬꼬뱅, 크림브륄레 먹었어요. 어니언 수프 첫입은 맛있었으나 식어갈수록 짠건 어쩔 수 없네요.. 에스까르고 맛있었어요. 전날 시킨 건 너무 짜서 먹기 힘들었는데 여기 건 간이 적당해서 좋았습니다. 꼬꼬뱅이 제일 별로였어요. 맛도 그냥 그렇고 ...",
+          "author": "인",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1. 여름에 방문한 관광객이어도 프랑스겨울음식 coq au vin 꼬꼬뱅을 먹어볼 수 있어서 좋습니다.\n\n2. 결제는 앉은 자리에서 qr코드로 할 수 있습니다.\n\n3. 미리 구글 예약하면 대기없이 들어갈 수 있습니다.\n(급하게 당일 20분전에 원하는 낮시간을 예약했고 ...",
+          "author": "mini",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kozy",
+      "cat": "브런치",
+      "lat": 48.8524077,
+      "lng": 2.3462799,
+      "buzz": 84,
+      "area": "6 Rue du Petit Pont",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.8",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 12.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.kozy.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=18029291340998194098&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 85 09 45 19",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 3:30",
+        "화요일: AM 8:30 ~ PM 3:30",
+        "수요일: AM 8:30 ~ PM 3:30",
+        "목요일: AM 8:30 ~ PM 3:30",
+        "금요일: AM 8:30 ~ PM 3:30",
+        "토요일: AM 9:00 ~ PM 5:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "무난함 이상의 맛.\n아보카도 베니를 메었는데 그렇다고 극찬할정도는 아니었어요.\n\n전반적으로 맛있으나 썬드라이 토마토의 맛이 너무 강렬해서 이거 먹고 다른걸 먹으면 혀가 마비되어 다른맛이 잘 안느껴지는 느낌입니다.\n\n개인적으로는 차라리 이게 없었으면 더 맛있었을 것 같아...",
+          "author": "토모 트래블",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "아보카도토스트, 연어베니, 치킨 와플 베니 주문 했어용 아보카도토스트는 다 시키시길래 먹어봤는데 맛은 나쁘진 않았는데 제 취향은 아니었어요! 그리고 연어베니는 연어가 생각보다 짭잘했구 시금치와 조합이 좋았어요 제일 맛있었던 건 치킨 와플 베니인데 이건 꼭 시키세요 진짜...",
+          "author": "aklzx.n",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분들 친절하시고 한국어 메뉴판도 있어서 주문하기 편했습니다! 분위기도 가게명답게 너무 좋고, 음식도 빨리 나오고 무난하게 맛있어요! 근데 12시쯤에는 웨이팅이 있어서 11시 전후로 오시는 거 추천합니다~ 근데 웨이팅이 오래 걸리진 않는 것 같아요!",
+          "author": "손민경",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Au Pied de Cochon",
+      "cat": "프렌치",
+      "lat": 48.863517599999994,
+      "lng": 2.3437221,
+      "buzz": 83,
+      "area": "6 Rue Coquillière",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "22.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 22.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "아침 식사, 현지 요리, 샤르퀴트리 요리, 생맥주, 칵테일을 판매하는 편안한 분위기의 브라세리입니다.",
+      "summary": "아침 식사, 현지 요리, 샤르퀴트리 요리, 생맥주, 칵테일을 판매하는 편안한 분위기의 브라세리입니다.",
+      "websiteUri": "https://www.pieddecochon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4241596888782436485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 13 77 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ AM 4:00",
+        "화요일: AM 8:30 ~ AM 4:00",
+        "수요일: AM 8:30 ~ AM 4:00",
+        "목요일: AM 8:30 ~ AM 4:00",
+        "금요일: AM 8:30 ~ AM 4:00",
+        "토요일: AM 8:30 ~ AM 4:00",
+        "일요일: AM 8:30 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 좋고 직원분들도 친절하셔서 좋습니다! 홍합이랑 어니언수프 맛있어요! 홍합은 술맛이 좀 나고, 나머지도 다 먹어볼 만 했어요. 바게트도 맛있고 한 번 더 받아 먹었어요.",
+          "author": "213 P",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "아침이라 아침메뉴밖에 안돼서 토스트를 먹었다. 꽤나 맛있었지만 양파수프를 먹고팠는데... 가게가 정말 예쁘고 직원분도 나이스하셔서 다음에는 꼭 제대로 가보아야겠다. 퐁피두와 루브르 근처라 위치도 좋다. 앞에 웨스트필드도 있어서 첫날 가기 좋은 식당인듯 하다.",
+          "author": "정희석",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "밤 10시 이후에 방문해도 사람이 많은 편이에요. 족발 요리가 메인이라고하는데 간단히 먹을 것이라 어니언스프, Beef Fondant, 와인 2잔을 주문했어요. 사실 비프 부르기뇽을 먹고 싶었는데 메뉴판에 없어서 설명이 비슷한 걸 주문했더니 다행히 맞았음(비프 브루기뇽...",
+          "author": "eunho ko",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Bouillon Chartier Montparnasse",
+      "cat": "프렌치",
+      "lat": 48.844290799999996,
+      "lng": 2.3233219,
+      "buzz": 83,
+      "area": "59 Bd du Montparnasse",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "20.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 20.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 20.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "클래식한 프랑스 요리를 선보이는 정통 파리 스타일의 브라세리로 화려한 아르누보풍 인테리어가 돋보입니다.",
+      "summary": "클래식한 프랑스 요리를 선보이는 정통 파리 스타일의 브라세리로 화려한 아르누보풍 인테리어가 돋보입니다.",
+      "websiteUri": "https://www.bouillon-chartier.com/bouillon-chartier-montparnasse/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=11079798069525092004&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 49 19 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "프랑스에서 일하고 있는 한국분이 강추하면서 데리고간 곳 입니다. 평일 저녁 6시에 갔더니 간신히 대기없이 들어갔습니다. 달팽이, 아보카도 요리 외에 메인으로 스파게티와 고기류를 주문했는데 엄청난 맛이라고 할 정도는 아니어도 다 괜찮았습니다. 가격이 저렴해서 와인과 디저...",
+          "author": "Jake Kim",
+          "time": "8달 전"
+        },
+        {
+          "rating": 1,
+          "text": "맛도 별로 서비스 최악 깨끗하지도 않음 남자종업원은 인종차별인지 정말 불친절의 끝판왕. 팔로 툭 치면서 주문하라고 하고 질문해도 대답도 안함. 메뉴는 던지듯이 가져다주고 계산도 대충 수기로 계산함. 맞는지 계산해볼 틈도 없이 결제하고 나옴",
+          "author": "Kyoungjin Seo",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "두명이라 별로 대기 안 하고 들어갔습니다. 에스카르고, 토마토 스파게티, 오리 confit, profiterole을 시켜 먹었는데, 에스카르고가 맛있었어요. 토마토 스파게티는 밍밍했지만, 오리 confit은 괜찮았습니다. 그리고 profiterole!! 옆 테이블이 먹...",
+          "author": "Suyeon Hwang",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "reservation": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kodawari Ramen (Yokochō)",
+      "cat": "일식",
+      "lat": 48.854633899999996,
+      "lng": 2.3381035999999997,
+      "buzz": 83,
+      "area": "29 Rue Mazarine",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.5",
+      "reviews": "16.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 16.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 16.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.kodawari-ramen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16662473853684625669&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 29 37 67",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ PM 11:00",
+        "화요일: AM 11:45 ~ PM 11:00",
+        "수요일: AM 11:45 ~ PM 11:00",
+        "목요일: AM 11:45 ~ PM 11:00",
+        "금요일: AM 11:45 ~ PM 11:00",
+        "토요일: AM 11:45 ~ PM 11:00",
+        "일요일: AM 11:45 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "시오파이톤에 레몬이 5장이나 들어가는데 신 라멘 싫어하면 빼고 시켜야 할 듯..\n육수 맛있었는데, 먹다보면 레몬맛이 점점 더 과해져서 마지막엔 너무 셨네요. 그거 아니었으면 육수 싹싹 긁어먹었을 듯 합니다\n닭 부드럽고 맛있어요 다만 한국인입맛에 좀 짜게 느껴질 수 있을...",
+          "author": "effy",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리에서 나만의 또간집을 소개하라면 top3에 자신있게 드는 최애 라멘집.\n2019년 도쿄에서 온 교환학생 친구들따라 추운날씨에 2시간 기다려 줄서서 먹은 이후로, 생각날때마다, 축하할일이 있을때, 위로받고싶을때 등 수없이 찾은 오랜 단골집.\n인테리어로 어시장을 재현해...",
+          "author": "김오리",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "분위기 아주 좋음. 외국인들이 일본말하는거 재밌음. 근데 맛은.. 음.. 한국에서의 라멘집 생각하면 안될듯.. 짠맛이 많이 강함, 생각보다 가격대가 있음. 면과 차슈는 훌륭하지만, 국물은 애매했음. 사골의 진한맛도 아니고 애매하달까.. 하지만 현지인에게 굉장히 인기많아...",
+          "author": "김영제",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "cuisine": "japanese;ramen",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brasserie Dubillot",
+      "cat": "프렌치",
+      "lat": 48.868079099999996,
+      "lng": 2.3519853,
+      "buzz": 80,
+      "area": "222 Rue St Denis",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.7",
+      "reviews": "9.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 9.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "계절별 메뉴, 지역 요리, 칵테일을 선보이는 화려한 브라세리로 길가 테라스 좌석도 마련되어 있습니다.",
+      "summary": "계절별 메뉴, 지역 요리, 칵테일을 선보이는 화려한 브라세리로 길가 테라스 좌석도 마련되어 있습니다.",
+      "websiteUri": "https://nouvellegardegroupe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3700682515556655165&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 88 61 51 24",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: AM 9:00 ~ AM 12:00",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "비프 브루기뇽, 콤테 치즈, 에스카르고와 와인을 주문했고,\n모든 메뉴가 괜찮았어요. 중간에 실수로 주문하지 않은\n어니언 스프가 나왔는데, 서버분이 서비스로 주셨어요.\n주문할 생각이 없던 이 스프가 너무 맛있어서 놀랐던-\n덕분에 어니언 스프에 입문하게 된 집. 스프 추천...",
+          "author": "BB",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 19시로 예약하고 갔습니다. 여기선 좀 이른 저녁 시간이었는데도 테이블이 금방 다 찼습니다. 주변 보니까 관광객들이 많이 보였고 직원 분들도 영어를 잘 하시는 것 같았어요.\n\n두 명으로 가서 메인으로 오리 스테이크, 소고기 타르타르에 레드랑 화이트 와인 한 잔씩 ...",
+          "author": "Marie Choi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "수제 생맥주 탄산이 쫙 살아있어서 완전 시원하고 트러플 소시송도 트러플향이 가득해서 좋아요!\n\n쁠라 두개 중 소시송에 감자 퓨레가 불향이 나서 더 맛있게 먹었습니다👍\n\n가격대도 좋아서인지 주말 저녁은 웨이팅이 어마어마해요! 예약 필수! 🥂\n\n오픈주방이 깔끔하고 예뻤...",
+          "author": "JIN",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french;traditional",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "payment_cards": "yes",
+      "payment_cash": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eataly",
+      "cat": "이탈리안",
+      "lat": 48.8585827,
+      "lng": 2.3546289,
+      "buzz": 80,
+      "area": "37 Rue Sainte-Croix de la Bretonnerie",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "4.3",
+      "reviews": "19.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 19.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Food center with Italian restaurants, cooking classes & a store selling cheeses,",
+      "summary": "Food center with Italian restaurants, cooking classes & a store selling cheeses, meats & wine.",
+      "websiteUri": "https://eataly.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=11304869842740273624&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 83 65 81 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:30",
+        "화요일: AM 10:00 ~ PM 10:30",
+        "수요일: AM 10:00 ~ PM 10:30",
+        "목요일: AM 10:00 ~ PM 10:30",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "사람 12:30만 되어도 엄청 많음. 거의 사람 없는 12시에 갔는데 구석에 앉혀놓고 너무 안 쳐다봐서 계산 하기까지 너무 오래걸렸음. 스파게티인줄 알았는데 동그란 파스타라서 실망했음 주의하길 바람. 분위기는 그럭저럭. 이탈리아식으로 해서 재미있음.",
+          "author": "주은",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "마레지구의 EATALY .. 전 세계에 있는 프랜차이즈? 이태리 식재료와 피자, 와인을 판다. 0층에는 식재료와 햄, 과일을 파는 데, 가운데에 간단한 식음료를 할 수 있는 공간이 있다. 파리 식당들이 테이블 간격이 좁은데 비해서 여기는 넓고 간격이 넉넉해서 개방감이 ...",
+          "author": "JH Ha",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "아쉬워요. 5시정도에 방문 했는데 피자, 스타게티 주문이 안된다고 합니다. 그래서 추천 메뉴 먹었는데 맛은 있었어요",
+          "author": "이원우",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "italian",
+      "wheelchair": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "안젤리나",
+      "cat": "프렌치",
+      "lat": 48.8650898,
+      "lng": 2.3284434,
+      "buzz": 79,
+      "area": "226 Rue de Rivoli",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "18.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 18.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1903년 문을 연 전설적인 티 룸으로 벨 에포크풍 공간에서 고급 페이스트리와 핫초콜릿을 맛볼 수 있습니다.",
+      "summary": "1903년 문을 연 전설적인 티 룸으로 벨 에포크풍 공간에서 고급 페이스트리와 핫초콜릿을 맛볼 수 있습니다.",
+      "websiteUri": "https://www.angelina-paris.fr/adresses/paris-rivoli",
+      "googleMapsUri": "https://maps.google.com/?cid=1363937141080808774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 60 82 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 7:00",
+        "화요일: AM 7:30 ~ PM 7:00",
+        "수요일: AM 7:30 ~ PM 7:00",
+        "목요일: AM 7:30 ~ PM 7:00",
+        "금요일: AM 7:30 ~ PM 7:30",
+        "토요일: AM 8:00 ~ PM 7:30",
+        "일요일: AM 8:00 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "18시 정도에 방문을 했는데, 약 20분 정도 기다리고 입장했습니다.\n1. 내부 인테리어가 이뻐서 아내가 좋아했고, 대부분의 여성분들은 좋아할 것 같습니다.\n2. 몽블랑(2), 에클레어(2), 핫초코, 아메리카노를 주문했습니다.(밀푀유를 먹고 싶었는데, Sold-out...",
+          "author": "YONGJUN KIM",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "자리가 편하고 직원분들 모두 친절하시고 좋아요! 아침메뉴는 그냥 그렇고.. 핫초코랑 몽블랑이 괜찮습니다. 엄청 특별한 맛이라기 보단 분위기랑 서비스가 좋아요. 화장실도 깨끗해서 좋습니다~",
+          "author": "213 P",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "월요일 12시 30분 쯤 방문 하였습니다. 사람이 많을 것으로 예상 하였는데, 생각보다 길게 대기 하지 않고 자리를 배정 받았습니다. 주문을 받은 서버 Mike 도 친절하였습니다.\n이 카페 시그니처 라고 하는 몽블랑 케익은 가격은 조금 비싸지만 진한 밤의 맛이 계속 생...",
+          "author": "Myung Lee",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop;teahouse",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Bouillon Chartier Grands Boulevards",
+      "cat": "프렌치",
+      "lat": 48.871922399999995,
+      "lng": 2.3430304,
+      "buzz": 78,
+      "area": "7 Rue du Faubourg Montmartre",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "31.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 31.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "우아한 아르누보 양식의 유서 깊은 레스토랑으로 지역 요리, 와인, 디저트를 선보입니다.",
+      "summary": "우아한 아르누보 양식의 유서 깊은 레스토랑으로 지역 요리, 와인, 디저트를 선보입니다.",
+      "websiteUri": "https://www.bouillon-chartier.com/bouillon-chartier-grands-boulevards/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+      "googleMapsUri": "https://maps.google.com/?cid=17691421677029071208&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 47 70 86 29",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "(한국어 리뷰 있음)\n\nI visit with my Bf in Valentine day. And we heard it’s quite great restaurant even with reasonable price:)\n\nHowever, the server was so ru...",
+          "author": "JIP",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "생각보다 한국인들 평이 안좋은 것들이 있는데\n본인이 미식가입맛이다 이런게 아닌이상 이보다 좋은 음식점은 찾기 어려운거 같습니다. 한끼에 10-15만원씩 태워가며 찾던 카페테리아 이런데만 다니다가 배터지게 먹고 반도 안하는 가격에 솔직히 맛 괜찮아요.\n\n당연히 가성비 음...",
+          "author": "몽딘",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "서비스도 좋고 음식도 맛있었어요. 특히 소고기 부르기뇽 추천해요. 달팽이를 꺼내다가 바닥에 떨어뜨렸는데 새로 또 갖다주셔서 감사했습니다. 가격 대비 좋은 레스토랑 같아요.\n\n한가지 마음에 걸리는 건 저희를 맡으셨던 웨이터 분이 인터넷이 안된다고 카드 결제가 안된다고 했...",
+          "author": "이채현",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "smoking": "no",
+      "reservation": "no",
+      "payment_cards": "yes",
+      "currency": "EUR"
+    },
+    {
+      "name": "Ground Control",
+      "cat": "카페",
+      "lat": 48.8438517,
+      "lng": 2.3816725,
+      "buzz": 77,
+      "area": "81 Rue du Charolais",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.4",
+      "reviews": "13.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 13.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "야외 좌석과 상점을 갖춘 특이하고 산업적인 분위기의 장소로, 현지 음식과 세계 요리를 선보이는 푸드홀이 있습니다.",
+      "summary": "야외 좌석과 상점을 갖춘 특이하고 산업적인 분위기의 장소로, 현지 음식과 세계 요리를 선보이는 푸드홀이 있습니다.",
+      "websiteUri": "https://www.groundcontrolparis.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15656559845704327655&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:30",
+        "토요일: PM 12:00 ~ AM 12:30",
+        "일요일: PM 12:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "친구들이랑 여러명이서 가서 좋았어요.\n가격은 그냥 딱 파리 가격 수준이었어요.\n주말에 가서 사람들이 진짜 많았어요.\n데이트 장소로는 그닥 추천하지 않고,\n친구들과 술마시고 놀러가기엔 좋은 분위기였어요.",
+          "author": "Miji LEE",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "유휴공간에 푸드코트와 함께 바, 오락실, 보드게임 대여 등 다양한 컨텐츠\n\n파리지앵들의 핫플 중 하나이지만 에어컨과 선풍기 없어서 여름에는 비추, 그리고 소음 주의",
+          "author": "Lucy Ahn",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "친구들과 한잔하기 딱 좋음 나름 핫플",
+          "author": "K K",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "L'As du Fallafel",
+      "cat": "레스토랑",
+      "lat": 48.8574067,
+      "lng": 2.3591962,
+      "buzz": 77,
+      "area": "34 Rue des Rosiers",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "14.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 14.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 중동식 레스토랑으로 팔라펠, 샤와르마, 케밥을 이스라엘 와인과 곁들여 먹을 수 있습니다.",
+      "summary": "깔끔한 중동식 레스토랑으로 팔라펠, 샤와르마, 케밥을 이스라엘 와인과 곁들여 먹을 수 있습니다.",
+      "websiteUri": "https://asdufallafel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8143357663097373890&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 48 87 63 60",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:30",
+        "화요일: AM 11:00 ~ PM 11:30",
+        "수요일: AM 11:00 ~ PM 11:30",
+        "목요일: AM 11:00 ~ PM 11:30",
+        "금요일: AM 11:00 ~ PM 3:30",
+        "토요일: 휴무일",
+        "일요일: AM 11:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "팔라펠을 먹어보셨거나 중동 음식을 좀 먹어봤다면 꽤나 만족스러운 맛입니다.  전반적으로 밸런스도 좋고 가격도 합리적이예요.\n\n다만 중동 음식이 처음인분들이라면 고개가 갸우뚱해질수 있는 맛입니다.",
+          "author": "토모 트래블",
+          "time": "2주 전"
+        },
+        {
+          "rating": 1,
+          "text": "- 웨이팅 30분 이상하면서 먹을 만한 수준의 음식은 아닌듯\n- 실내 좌석이 없어서 테이크 아웃해서 먹어야 함\n- 양은 많은데 도무지 무슨 맛인지 모르겠음\n- 안에 들어가는 튀김볼 맹맛\n- 소스도 부족, 겉에 빵도 양념안되었고 두껍기만 해서 다 못먹음\n- 뉴욕의 할랄가...",
+          "author": "YJ Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "쇼핑하다가 사람들 줄서있길래 걍 가서 먹었는데 할렐루야. 존맛! 팔라펠 슈와르마 한개식 먹었고 아마도 팔라펠이 고기였고 슈와르마가 미트볼?? 이었는데 한끼식사로 엄청 든든함. 무조건 먹기.",
+          "author": "Seungyu Son",
+          "time": "12달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "falafel;israeli",
+      "wheelchair": "limited",
+      "currency": "EUR"
+    },
+    {
+      "name": "Kodawari Ramen (Tsukiji)",
+      "cat": "일식",
+      "lat": 48.864342099999995,
+      "lng": 2.3362452,
+      "buzz": 76,
+      "area": "12 Rue de Richelieu",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.4",
+      "reviews": "11.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 11.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "생선 육수 라면 전문점으로 과거 도쿄 수산물 시장 테마의 인테리어가 돋보입니다.",
+      "summary": "생선 육수 라면 전문점으로 과거 도쿄 수산물 시장 테마의 인테리어가 돋보입니다.",
+      "websiteUri": "https://kodawari-ramen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1727592373647959246&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 61 34 60",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ PM 11:00",
+        "화요일: AM 11:45 ~ PM 11:00",
+        "수요일: AM 11:45 ~ PM 11:00",
+        "목요일: AM 11:45 ~ PM 11:00",
+        "금요일: AM 11:45 ~ PM 11:00",
+        "토요일: AM 11:45 ~ PM 11:00",
+        "일요일: AM 11:45 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "내부 인테리어가 정말 신기하고 보는 재미가 있었습니다😊 메뉴 중에는 가장 맨 위에 있는 시그니처 라멘을 먹었는데 생선맛이 아주 좋았습니다🐟 정어리 간장 라멘이라는데 면도 꼬들꼬들하고 좋았어요. 한번쯤은 가보기 좋은 식당~~",
+          "author": "예림",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "수산시장 컨셉에 호기심이 생겨 방문한 식당.\n해산물 위주의 라멘인 걸 몰랐어서 비건 라면으로\n라면으로 시켰으나 생각보다 너무 짜다고 느껴짐\n라면에 양파가 없었다면 먹기 힘들었을 거 같음.\n\n너무 많은 사람으로 인해 음식을 제공 받는데 30분 이상 걸림.",
+          "author": "taste_lord_kr",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "왤캐 맛있지 여긴...\n웨이팅이 싫다면 평일 15-17시에 가거나 구글맵에 올라와있는 사이트에서 file d'attente 보면 웨이팅 걸어둘 수 있고 현재 얼마나 기다려야하는지 뜨니 참고해서 가셔요",
+          "author": "effy",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "cuisine": "japanese;ramen",
+      "wheelchair": "limited",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Grande Épicerie de Paris",
+      "cat": "베이커리",
+      "lat": 48.850295499999994,
+      "lng": 2.3240062999999997,
+      "buzz": 75,
+      "area": "38 Rue de Sèvres",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "8.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명 푸드홀로 식료품점, 페이스트리 매장, 델리, 레스토랑이 입점해 있으며 와인 저장고도 있습니다.",
+      "summary": "유명 푸드홀로 식료품점, 페이스트리 매장, 델리, 레스토랑이 입점해 있으며 와인 저장고도 있습니다.",
+      "websiteUri": "https://www.lagrandeepicerie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8437774687360517163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 44 39 81 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 9:00",
+        "화요일: AM 8:30 ~ PM 9:00",
+        "수요일: AM 8:30 ~ PM 9:00",
+        "목요일: AM 8:30 ~ PM 9:00",
+        "금요일: AM 8:30 ~ PM 9:00",
+        "토요일: AM 8:30 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "🛍️ La Grande Épicerie, Paris\n파리 여행 중 꼭 들러야 하는 곳이에요!\n고급 식료품부터 디저트, 와인까지 정말 다양하게 구경할 수 있어서 보는 재미가 가득합니다.\n한국에서는 정말 비싸게 샀던 제품들을 여기서는 훨씬 저렴하게 살 수 있어서 깜짝 놀...",
+          "author": "Jinyoung Jung",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "사람이 많아서 너무 정신이 없음. 그래도 보다보면 시간 가는 줄 모를 만큼 물건이 많아서 구경하는 재미가 있었음. 다만 사람이 많은 곳이라 계산대 직원들이 썩 친절하진 않음. 유명한 보르디에 버터는 비교적 늦게(19시 30분 이후) 갔는데도 많이 남아 있어서 종류별로 ...",
+          "author": "비비",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리 남쪽에 위치한 가장 큰 규모의 백화점 식료품점. 다양한 식재료들과 기념품으로 들고 갈 만한 제품들을 판매한다. 현지인들도 물론 많이 들리지만, 특히 관광객들에게 들려보길 추천한다.\n\n지하 층계에서는 와인과 양주를 비롯한 다양한 주류를 판매하고 있으며, 와인 종류별...",
+          "author": "love lim",
+          "time": "2년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Brasserie des Prés",
+      "cat": "프렌치",
+      "lat": 48.8529451,
+      "lng": 2.3391987,
+      "buzz": 74,
+      "area": "6 Cr du Commerce Saint-André",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.7",
+      "reviews": "7.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://lanouvellegarde.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12232674330008008055&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 03 44 13",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저녁에 오픈하자마자 갔어요. 테이블이 많아서 생각보다 오래 기다리지 않았어요. 에그 마요를 포함한 모든 음식은 맛있었고 분위기도 좋았어요. 파리 6구의 멋진 감성을 느낄 수 있어요.",
+          "author": "Yae Hyeong Shon",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아내와 점심식사를 위해 방문했습니다. 강아지를 데리고 갔는데 실내에 자리로 안내받았고, 친절한 서비스, 맛있는 음식과 좋은 분위기로 아주 만족스러운 식사를 했습니다. 직원들이 정말 친절합니다. 강아지에게 물까지 제공해주었습니다.\n메인디쉬로 스테이크와 소시지를 먹었는데,...",
+          "author": "Gear Nam",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "생제르맹 데 프레 지역에 위치한 최고의 핫플 브라세리. 파리에서 거주하며 2023년 8월에 식사차 한번, 이후 커피와 차 등 음료를 마시러 최소 5번 이상 더 들렸었어요. 생제르맹 데 프레에 아침부터 여는 카페가 거의 없는데 이곳은 9시부터 열어서 가기 좋아요.\n\n음료...",
+          "author": "love lim",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "오 쁘띠 그렉",
+      "cat": "테이크아웃",
+      "lat": 48.8427933,
+      "lng": 2.3495547,
+      "buzz": 73,
+      "area": "68 Rue Mouffetard",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://auptitgrec.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10349607429051766291&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 6 50 24 69 34",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ AM 2:00",
+        "화요일: AM 10:30 ~ AM 2:00",
+        "수요일: AM 10:30 ~ AM 2:00",
+        "목요일: AM 10:30 ~ AM 2:00",
+        "금요일: AM 10:30 ~ AM 2:00",
+        "토요일: AM 10:30 ~ AM 2:00",
+        "일요일: AM 10:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "몽쥬 광장 근처 줄 서서 사 먹는 크레페리, 머무는 숙소 옆이어서 왜 저렇게 사람들이 모여있나 궁금증에 못 이겨 방문했다. 가격표를 보니 가성비가 좋단 이유를 찾을 수 있었다.\n\n크레페가 한국에선 디저트로 널리 알려져 있지만 프랑스에선 식사용으로도 흔하게 만나볼 수 있...",
+          "author": "Chanwook Lee",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "저렴하고 맛있는 로컬 맛집. 간편하게 먹을 수 있다는 가장 큰 장점이 있다. 이런 곳에 이런 가게가? 싶을 정도로 가게앞은 휑하고 도로정비도 제대로 되어있지 않다. 그럼에도 많은 관광객과 방문객들이 꾸준히 방문하고 있다.",
+          "author": "Andrew Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리 와서 먹은 음식 중 가장 맛있는 크레페집이에요. 브이로 표시한 거 먹었는데 한국어를 너무 잘하셔서 편하게 주문했어요. 파리 오면 꼭 와봐야 할 곳이에요!!!",
+          "author": "hyojin ju",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "crepe",
+      "outdoor_seating": "no",
+      "currency": "EUR"
+    },
+    {
+      "name": "Galeries Lafayette Le Gourmet",
+      "cat": "베이커리",
+      "lat": 48.873153699999996,
+      "lng": 2.3304052,
+      "buzz": 72,
+      "area": "35 Bd Haussmann",
+      "price": "€",
+      "priceRange": "€10~€70",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "식빵, 페이스트리, 델리 요리, 디저트를 판매하는 유명한 대규모 푸드 코트입니다.",
+      "summary": "식빵, 페이스트리, 델리 요리, 디저트를 판매하는 유명한 대규모 푸드 코트입니다.",
+      "websiteUri": "https://gourmet.galerieslafayette.com/?utm_campaign=gmb&utm_content=Fiche_GLGourmet&utm_medium=seo&utm_source=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=11013723770035174018&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 23 52 67",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:30 ~ PM 9:30",
+        "화요일: AM 9:30 ~ PM 9:30",
+        "수요일: AM 9:30 ~ PM 9:30",
+        "목요일: AM 9:30 ~ PM 9:30",
+        "금요일: AM 9:30 ~ PM 9:30",
+        "토요일: AM 9:30 ~ PM 9:30",
+        "일요일: AM 11:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "가격은 전반적으로 비싸진 않으나 라파예트에 입점한 빵집이라고는 믿기지 않는 퀄리티 오전에 방문했는데 밀푀유가 매우 눅눅함 직원들은 프랑스어 사용자에겐 친절하나 관광객에게는 친절하지 않다 평일 오전이라 최소 80%의 고객이 프랑스인이 아니었다",
+          "author": "모도",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국의 백화점 밑 식료품점이 떠오르는 마트입니다! ㅎㅎㅎ 개인적으로는 지하1층의 온갖 재료가 있는 마트가 좋았어요. 0층의 입구 근처 빵집에 갔는데 낫밷..",
+          "author": "Sebin Choi",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전 버터 사려고 식품관 구경간건데 0층에도 디저트매장이 많아서 구경하기 좋았어요! 르봉마르쉐도 가봤는데 라파예트가 덜 북적이는 느낌? 근데 피크타임에는 많긴 많아요 ㅎㅎ 여유롭게 구경 원하시면 10-11시쯤 가세요\n보르디에 버터는 지하로 에스컬레이터 타고 내려가서 치즈...",
+          "author": "Haneul",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "갤러리 비비엔느",
+      "cat": "레스토랑",
+      "lat": 48.8663533,
+      "lng": 2.3394854,
+      "buzz": 72,
+      "area": "4 Rue des Petits Champs",
+      "price": "€",
+      "rating": "4.6",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "건축가 장 들라누와의 설계에 따라 1823년 지어진 실내 쇼핑몰로 현재 명품 매장이 입점해 있습니다.",
+      "summary": "건축가 장 들라누와의 설계에 따라 1823년 지어진 실내 쇼핑몰로 현재 명품 매장이 입점해 있습니다.",
+      "websiteUri": "http://www.galerie-vivienne.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2977335040268206399&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 8:00",
+        "화요일: AM 8:30 ~ PM 8:00",
+        "수요일: AM 8:30 ~ PM 8:00",
+        "목요일: AM 8:30 ~ PM 8:00",
+        "금요일: AM 8:30 ~ PM 8:00",
+        "토요일: AM 8:30 ~ PM 8:00",
+        "일요일: AM 8:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1860년대 설계작\n정말 호화스럽고 지금봐도 전혀 어색하지않은 외장요소들이 눈을 현혹시킨다\n주말에 간거라 대부분의 샵이 열지 않고 이제는 대형 백화점에 위상을넘겨주었지만 아케이드는 파리였고 파리는 아케이드의 도시였다\n많이 사라졌지만 비비앤느는 잘 보존되고 있는 듯보였고...",
+          "author": "sarada사라다",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아름답고 역사적인 파샤쥬아케이드에서의 쇼핑과 미식여행은 늘 즐거워요 갈때마다 늘 그자리에있는 와인바 르그랑도 넘좋구요",
+          "author": "비노플라워",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "주말이라 문연데가 없네요. 예쁜데 상점가가 크지는 않아요. 많이 걷는 날이면 굳이 들리지 않으셔도 괜찮을거 같네요. 꼭 가고싶은 상점이 없으시면 팔레르와이얄 앞마당에서 사진찍고 뛸르리 공원으로 가시길 추천드립니다. 일정이 길어서 여유로우실 경우에는 한번쯤 들르셔도 괜찮...",
+          "author": "김용경",
+          "time": "8달 전"
+        }
+      ],
+      "cuisine": "french",
+      "wheelchair": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Les Deux Magots",
+      "cat": "프렌치",
+      "lat": 48.854051999999996,
+      "lng": 2.3331062,
+      "buzz": 71,
+      "area": "6 Pl. Saint-Germain des Prés",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "11.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 11.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1885년 문을 연 상징적인 브라세리로 매력적이면서도 쾌적한 공간에서 전통 프랑스 요리를 선보입니다.",
+      "summary": "1885년 문을 연 상징적인 브라세리로 매력적이면서도 쾌적한 공간에서 전통 프랑스 요리를 선보입니다.",
+      "websiteUri": "https://lesdeuxmagots.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=18029711228931295926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 48 55 25",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ AM 1:00",
+        "화요일: AM 7:30 ~ AM 1:00",
+        "수요일: AM 7:30 ~ AM 1:00",
+        "목요일: AM 7:30 ~ AM 1:00",
+        "금요일: AM 7:30 ~ AM 1:00",
+        "토요일: AM 7:30 ~ AM 1:00",
+        "일요일: AM 7:30 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "웨이팅 라인은 주출입구쪽 테라스 옆에서 대기하면 자리 안내해줌(출입구 몰라서 옆쪽 문에서 서성였더니 웨이트리스는 들은 척도 안하고 동양인 웨이터는 저리로 가라고 손짓하는데 기분 좀 별로)\n자리는 테라스/가든/ 실내로 구성되어 있는데 야외의 시원함을 느끼면서 프라이빗하게...",
+          "author": "Mijin Jung",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "워낙 분주한 가게다보니 서비스가 좋다고 할 순 없지만 그래도 전반적으로는 만족합니다. 잠시나마 보부아르와 같은 시대에 다녀온 듯한 느낌을 받았어요. 역사가 있는 장소에 오는 일은 언제나 즐겁죠.\n\n쇼콜라쇼가 11유로나해서 너무 비싸다고 생각했는데 저렇게 사진처럼 주전자...",
+          "author": "비비",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "👎🏻👎🏻👎🏻👎🏻👎🏻  If you want to be treated like a nuisance, come here. The waiter quite threw our cutlery on the table and refused to listen to o...",
+          "author": "BR Kim",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "La Jacobine",
+      "cat": "프렌치",
+      "lat": 48.853381899999995,
+      "lng": 2.3389252,
+      "buzz": 70,
+      "area": "59-61 Rue Saint-André des Arts",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "4.6",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 5.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "유서 깊은 골목에 자리한 아늑한 음식점에서 양파 수프, 코코뱅 등의 전통 프랑스 요리를 즐길 수 있습니다.",
+      "summary": "유서 깊은 골목에 자리한 아늑한 음식점에서 양파 수프, 코코뱅 등의 전통 프랑스 요리를 즐길 수 있습니다.",
+      "websiteUri": "https://lajacobine.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=2832206728249268059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 46 34 15 95",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:00~4:30, PM 7:00~10:30",
+        "수요일: PM 12:00~4:30, PM 7:00~10:30",
+        "목요일: PM 12:00~4:30, PM 7:00~10:30",
+        "금요일: PM 12:00~4:30, PM 7:00~10:30",
+        "토요일: PM 12:00~4:30, PM 7:00~10:30",
+        "일요일: PM 12:00~4:30, PM 7:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "토요일 점심시간대 예약 후 방문해서 기다리지 않았어요. 한국인/동양인 관광객 외에도 현지인 단체테이블도 있었어요.\n메뉴는 에스카르고, 양파수프, 오리콩피, 비프브루기뇽으로 시켰고 모두 다 만족스러웠습니다.\n\n이 식당에 가실려는 분은 예약하고 가심을 추천드립니다. 여행객...",
+          "author": "달맘",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "양파 스프 향 좋고 한국인에게는 뭔가 익숙하니.. 지금처럼 추워지는 계절에 좋은 맛이예요.\n\n코코뱅 따로 뭐 할 필요 없이 푹 익혀져 고기가 뼈에서 쉽게 분리됩니다. 와인의 풍미가 살아있고요.\n\n뭣보다도 코코뱅에 들어간 야채들이 맛있습니다. 절묘한 두께로 잘려진 애호박...",
+          "author": "계명",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Friendly staff, nice food, reasonable price👍\n남자 직원분이 진짜 세상 superstar hospitality man👍👍\nThank you for your amazing service.\n\n에스카르고 처음먹어보는데\n정말 큰 소라맛이...",
+          "author": "SHUNUT KIM",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "카페 드 플로르",
+      "cat": "카페",
+      "lat": 48.8541588,
+      "lng": 2.3326046,
+      "buzz": 69,
+      "area": "172 Bd Saint-Germain",
+      "price": "€",
+      "priceRange": "€10~€60",
+      "rating": "3.9",
+      "reviews": "13.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 13.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명인들이 자주 찾는 오래된 커피하우스로 익숙한 프랑스 요리를 선보이며 매력적인 건물 모퉁이에 자리해 있습니다.",
+      "summary": "유명인들이 자주 찾는 오래된 커피하우스로 익숙한 프랑스 요리를 선보이며 매력적인 건물 모퉁이에 자리해 있습니다.",
+      "websiteUri": "https://cafedeflore.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1782201546845549567&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 48 55 26",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ AM 2:00",
+        "화요일: AM 7:30 ~ AM 2:00",
+        "수요일: AM 7:30 ~ AM 2:00",
+        "목요일: AM 7:30 ~ AM 2:00",
+        "금요일: AM 7:30 ~ AM 2:00",
+        "토요일: AM 7:30 ~ AM 2:00",
+        "일요일: AM 7:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "역사느끼며 먹는 재미. 에끌레어랑 차를 마셨고 센스있는 서비스도 좋았어요. 다만 사람이 많아서 대기는 있을 수 있습니다",
+          "author": "Judy N",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리에서 먹는 첫번째 카페네요\n브런치도 가능한가봐요 저희는 식사를 하고 카페를 방문한거라서 커피를 마셨답니다\n직원분들 바쁜데도 정말 친절하시고 접시드는거보고 놀랐어요\n피카소랑 헤밍웨이가 즐겨찾던 곳이라고 해서 꼭 와보고 싶었는데 여유있게 맛있게 먹었어요 ~",
+          "author": "구미가땡기네마이구미",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "카페 드 플로르와 카페 레 뒤 마고 중 어디에 갈까?하다가, 레 뒤 마고는 매장의 반이 비어있는데 드 플로르에는 대기줄을 서 있기에 드 플로르에 갔습니다\n\n그러나 커피가 향도 없고 맛도 없어요\n관광지의 일부로 생각하고 갔다고 생각하더라도 너무 심한 것 같아요\n\n원두를 ...",
+          "author": "엘레",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Chez Janou",
+      "cat": "프렌치",
+      "lat": 48.8567159,
+      "lng": 2.3671983,
+      "buzz": 68,
+      "area": "2 Rue Roger Verlomme",
+      "price": "€",
+      "priceRange": "€20~€70",
+      "rating": "4.3",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "프로방스식 요리를 판매하는 아늑한 식당으로 밝은 분위기와 다양한 파스티스 목록이 인상적입니다.",
+      "summary": "프로방스식 요리를 판매하는 아늑한 식당으로 밝은 분위기와 다양한 파스티스 목록이 인상적입니다.",
+      "websiteUri": "http://www.chezjanou.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2909814959004247245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 72 28 41",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ AM 2:00",
+        "화요일: AM 8:30 ~ AM 2:00",
+        "수요일: AM 8:30 ~ AM 2:00",
+        "목요일: AM 8:30 ~ AM 2:00",
+        "금요일: AM 8:30 ~ AM 2:00",
+        "토요일: AM 8:30 ~ AM 2:00",
+        "일요일: AM 8:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약하고 가면 입장이 빠르고 현장 대기는 자리 날 때까지 20~30분 기다려야 해요. (운이 좋지 않다면 더 기다릴 수도) 10여년 전 기억까지 다 털어도 파리에서 먹은 프랑스식 음식점 중에 최고였어요. 에스까르고와 오리스테이크를 특히 추천합니다❤️ 다들 친절하시고 음...",
+          "author": "Kyu-yeon Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약 필수입니다.\n파리에서의 마지막 식사입니다. 마지막이기에 더 특별한 곳에서 먹고 싶어서 선택한 곳입니다.\n영어 구사 가능한 직원분이 주문을 받아주셨고 친절한 직원들의 관심도 감사했습니다. 프랑스 특유의 기다림에 대해 각오하고 갔는데 한국처럼 빠른 서빙과 센스에 놀랐...",
+          "author": "하나둘셋넷다섯",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "오픈 시간 거의 맞춰 와서 다행히 예약 없이 야외 테이블에 앉았어요. 그래도 예약은 미리 하시는 게 좋을 것 같습니다. 친절하시고 좋았어요. 음식은 저와 일행 입맛엔 잘 안맞았습니다..ㅎ",
+          "author": "213 P",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "regional;french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "제너레이터 파리",
+      "cat": "카페",
+      "lat": 48.878247599999995,
+      "lng": 2.3696032,
+      "buzz": 67,
+      "area": "9-11 Pl. du Colonel Fabien",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 깔끔한 도미토리를 갖춘 트렌디한 호스텔로 루프탑 테라스와 활기 넘치는 식당을 이용할 수 있습니다.",
+      "summary": "세련된 객실과 깔끔한 도미토리를 갖춘 트렌디한 호스텔로 루프탑 테라스와 활기 넘치는 식당을 이용할 수 있습니다.",
+      "websiteUri": "https://staygenerator.com/hostels/paris?lang=fr-FR",
+      "googleMapsUri": "https://maps.google.com/?cid=1295287798572481903&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 70 98 84 00",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This place is a total mess, completely different from the photos. It's dirty, noisy, unfriendly, and unsafe. Never book here. It's the worst experienc...",
+          "author": "justin k",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "싼값에 가기 좋은 호스텔. 가성비로 가기 좋습니다. 직원들은 친절합니다. 나름 근처에 지하철 역도 많고, 좀 무서운 호스텔이지만 나름 잘 다녀왔습니다.",
+          "author": "브나",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "직원들친절한편\n위치는 걸어서 5분거리 지하철있음\n파리 중심지 가려면 지하철타고 최소 30분 이상걸림(무조건환승해야됨)\n\n그리고 다른 리뷰에도 적혀있듯이\n중학생? 고등학생? 수련회 ? 무리들 많이봄\n선생들이 제지를 안하는가 새벽에 복도에서 뛰어다니고 소리지르고 난리임\n\n...",
+          "author": "JANG GC",
+          "time": "5달 전"
+        }
+      ],
+      "cuisine": "chinese",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "베르티용",
+      "cat": "레스토랑",
+      "lat": 48.851723199999995,
+      "lng": 2.3567354,
+      "buzz": 66,
+      "area": "31 Rue Saint-Louis en l'Île",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "목조 패널로 꾸민 고풍스러운 공간에서 아이스크림, 셔벗, 페이스트리를 즐길 수 있는 유명한 찻집입니다.",
+      "summary": "목조 패널로 꾸민 고풍스러운 공간에서 아이스크림, 셔벗, 페이스트리를 즐길 수 있는 유명한 찻집입니다.",
+      "websiteUri": "http://www.berthillon.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=3697878718076448074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 54 31 61",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "3월 3일\n구글맵에 영업종료라고 되어있지만 방문하였는데 닫혀있었습니다.\n문 앞에 안내를 번역해보니 주변 가게헤서 이곳의 아이스크림을 납품받아서 판매하고있었습니다.\n덕분에 아이스크림을 맛볼수 있었습니다.\n패션푸르트과 커피 아이스크림 모두 재료의 진한 맛을 느낄수 있었습니...",
+          "author": "Myung Lee",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "딸기, 초콜렛 먹었는데 맛있었어요. 꾸덕한 초코 좋아하면 환장하는 맛이에요 ㅋㅋㅋㅋㅋ 딸기도 진짜 찐해서 속 느끼할때 적절해요 ㅋㅋ 추천합니다.",
+          "author": "sh e",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "문닫혀있는데 좀옆에 다른곳많음\n4덩이 먹었는데 딸기가 제일맛있었음\n(머리카락나와서 서비스 1)",
+          "author": "ᄏᄏᄏ",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "ice_cream",
+      "wheelchair": "yes",
+      "outdoor_seating": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Relais de l'Entrecôte",
+      "cat": "프렌치",
+      "lat": 48.854620999999995,
+      "lng": 2.3328647,
+      "buzz": 66,
+      "area": "20 Rue Saint-Benoît",
+      "price": "€",
+      "priceRange": "€30~€40",
+      "rating": "4.2",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 8.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.relaisentrecote.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15961505073561605271&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 45 49 16 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~2:30, PM 6:30~11:00",
+        "화요일: PM 12:00~2:30, PM 6:30~11:00",
+        "수요일: PM 12:00~2:30, PM 6:30~11:00",
+        "목요일: PM 12:00~2:30, PM 6:30~11:00",
+        "금요일: PM 12:00~2:30, PM 6:30~11:00",
+        "토요일: PM 12:00~3:00, PM 6:30~11:00",
+        "일요일: PM 12:00~3:00, PM 6:30~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "기다릴 가치가 충분해요 스테이크와 감자는 리필해주고 소스가 느끼하지 않고 좋았어요 디저트는 프로피테롤도 마무리로 좋았어요",
+          "author": "Judy N",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "워낙 유명한 곳이라 40분 정도 기다리고 들어갈 수 있었다. 메뉴는 스테이크와 감자튀김 딱 하나라 굽기만 선택하면 된다. 스테이크가 나오기 전엔 식전 샐러드가 나오는데 머스타드 드레싱을 듬뿍 넣어서 조금 맵고 자극적이었다. 메인인 스테이크와 감자튀김은 두번 나눠서 주는...",
+          "author": "Haru하루",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "권혁수 스테이크맛집이라고해서 갔는데 디너시간 오픈이 한시간 정도 남았더라구요~ 시간이 애매해 미리 갔더니 줄 보고 깜짝 놀랐습니다 ㅋㅋ\n파리외식물가에 비하면 적당한편이구 다른 리뷰데로 고기는 보통인데 소스가 바질향나면서 맛있네요!\n먹고있으면 직원분들이 알아서 리필해주시...",
+          "author": "Jea da",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Maison d'Isabelle",
+      "cat": "베이커리",
+      "lat": 48.8498436,
+      "lng": 2.3482751,
+      "buzz": 66,
+      "area": "47ter Bd Saint-Germain",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.5",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13943011342094876664&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 6:00 ~ PM 8:00",
+        "수요일: AM 6:00 ~ PM 8:00",
+        "목요일: AM 6:00 ~ PM 8:00",
+        "금요일: AM 6:00 ~ PM 8:00",
+        "토요일: AM 6:00 ~ PM 8:00",
+        "일요일: AM 6:00 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "파리에서 먹었던 여러 크로와상 맛집 중 제일 맛있었어요!!! 뭔가 발란스가 제일 좋아요!\n쇼송오뽐므도 같이 먹었는데 그건 별로였구요\n아침 6시 오픈때 나이드신 여자분은 정말 친절하셨는데 오전 9시쯤 갔을 때 젊은 여자 세분 계실때는 손으로 빵을 꺼내주셨습니다….. 버젓...",
+          "author": "Min",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "탄 빵은 판매하지말고 버리세요. 뒤로 따로 빼놓고 아시아계에게만 판매하지 말고. 그냥 색이 진한 건가 하고 먹어보니 그냥 탄 빵입니다. 직원  태도가 최악이에요. 그동안 친절한 파리분들만 만나서 기분 좋다가 한순간에 파리에 대한 이미지가 나락갔습니다.",
+          "author": "유희연",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아침에 갔는데 줄이 너무 길고 두줄이어서 당황했는데. , 왼쪽줄이 인기많은 제품만 인상 좋으신 여사님이 취급하셔서 빠르게 브리오슈랑 크로와상을 살수 있었다!!!\n근데….. 어쩌다보니 크로와상을 이틀뒤에 먹었는데 이렇게 훌륭할수가!!!!!!  물론 막 부서지는 크로와상과...",
+          "author": "박혜영",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "UGC Cine Cite les Halles",
+      "cat": "한식",
+      "lat": 48.8627791,
+      "lng": 2.3428139,
+      "buzz": 65,
+      "area": "7 place de la rotonde",
+      "price": "€",
+      "rating": "3.9",
+      "reviews": "10.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 10.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.ugc.fr/cinema.html?id=10",
+      "googleMapsUri": "https://maps.google.com/?cid=16105863628885510708&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 826 88 07 00",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 1:00",
+        "화요일: AM 9:00 ~ AM 1:00",
+        "수요일: AM 9:00 ~ AM 1:00",
+        "목요일: AM 9:00 ~ AM 1:00",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2년연속 여행와서 베를리너 레알점에서 점심으로 먹는거실화.. 내년에도 건승해줘요 베를리너 👍🏻",
+          "author": "OLIVIA AN",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "보헤미안 랩소디....봤음. 공항가기 전. 파리에서 영화 한편 혼자 봐주는 센스....^^\n샤틀 레 알 RER역  지하 쇼핑몰과 이어져 있음.",
+          "author": "Jongho Lee",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "관이 좀 작은 대신에 관댓수가 많다",
+          "author": "K K",
+          "time": "6년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Le Petit Bouillon Pharamond",
+      "cat": "프렌치",
+      "lat": 48.8630418,
+      "lng": 2.3485454999999997,
+      "buzz": 64,
+      "area": "24 Rue de la Grande Truanderie",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 8.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "꽃무늬 벽지와 식각 장식 거울로 꾸며진 고풍스러운 공간에서 전통 프랑스 요리를 선보입니다.",
+      "summary": "꽃무늬 벽지와 식각 장식 거울로 꾸며진 고풍스러운 공간에서 전통 프랑스 요리를 선보입니다.",
+      "websiteUri": "http://www.petitbouillonpharamond.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7007874078264309140&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:45 ~ AM 12:00",
+        "화요일: AM 11:45 ~ AM 12:00",
+        "수요일: AM 11:45 ~ AM 12:00",
+        "목요일: AM 11:45 ~ AM 12:00",
+        "금요일: AM 11:45 ~ AM 12:00",
+        "토요일: AM 11:45 ~ AM 12:00",
+        "일요일: AM 11:45 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "유튜브 보고 왔다.\n\n-자리에 앉고 나서 안내를 잘 해주는가?\nㄴ 20분만에 물어봄. 시킨것도 제대로 안해줌\n\n-음식이 맛있는가?\nㄴ소금 그 자체. 농담아니라 차별인가 싶을 정도.\n\n-다 먹고 나서 안내를 잘 해주는가?\nㄴ 영수증 달라고 한 후, 20분동안 안와서 결국...",
+          "author": "JG J",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식은 괜찮았지만 주문하고 난 뒤 음식이 나오기까지 좀 오래 걸렸어요.\n그래서 빨리 먹어야 하는 분 에게는 추천을 안 드립니다.하지만 음식은 맛있었어요.",
+          "author": "YHSIZTHEBEST__south korea",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기 좋고 모두가 친절합니다. 유명한 스테이크와 역사적인 전골스프를 먹었습니다\n(TripesA Mode de Caen Depuis 1832)\n파리 쌀쌀한 날씨에 잘 어울리는 전골스프 추천합니다",
+          "author": "송레오",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "limited",
+      "outdoor_seating": "pedestrian_zone",
+      "smoking": "outside",
+      "reservation": "no",
+      "phone": "+33 1 40 28 45 18",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "BO&MIE Louvre-Rivoli",
+      "cat": "카페",
+      "lat": 48.8607103,
+      "lng": 2.3409906,
+      "buzz": 63,
+      "area": "91 Rue de Rivoli",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "4.2",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 7.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "고급 수제 빵, 페이스트리를 판매하는 밝은 분위기의 빵집으로 복층 구조로 되어 있습니다.",
+      "summary": "고급 수제 빵, 페이스트리를 판매하는 밝은 분위기의 빵집으로 복층 구조로 되어 있습니다.",
+      "websiteUri": "https://www.boetmie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11855237556483498226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 33 49 84",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 8:00",
+        "화요일: AM 7:30 ~ PM 8:00",
+        "수요일: AM 7:30 ~ PM 8:00",
+        "목요일: AM 7:30 ~ PM 8:00",
+        "금요일: AM 7:30 ~ PM 8:00",
+        "토요일: AM 7:30 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "퀸아망 먹어보려고 방문했는데.. 너무 기대를 했나봐요.\n사람이 너무 많아 주문하는데만 30분 걸렸고ㅠㅠ 먹고 갈 수 있는 공간도 사람이 가득.. 그렇다고 빵이 엄청 맛있냐..? 잘 모르겠습니다..... 세 종류 정도 시켜서 먹어봤는데 딱히 기억에 남는 맛은 아니에요. ...",
+          "author": "Dabin Han",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "무난하게 시도하기 좋은 유명 체인점\n💚tried raspberry croissant( 그러나 개인적으로는 페이스트리를 느끼지 못해 아쉬웠음 )\n💚pistacho Paris Brest ( 너무 존맛임 …. 크로와상 먹으러 갔다가 파리브리스트에 반함 😻 피스타치오+헤...",
+          "author": "Chloe",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "루브르 입장 전 시간이 촉박해서 들어간 곳. 리뷰도 많고 평점도 좋길래 갔는데 사람이 많아서 그런가 무인기계로 주문했는데 15분 정도 기다린 것 같아요. 빵만 살거면 그냥 진열대 줄 서서 사는게 빠를지도 모르겠네요.\n\n빵은 뭐 엄청 달았어서 그렇다 쳐도 커피는 아이스 ...",
+          "author": "Nakyeong Kim",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cedric Grolet Opéra",
+      "cat": "베이커리",
+      "lat": 48.867852199999994,
+      "lng": 2.3332981999999998,
+      "buzz": 60,
+      "area": "35 Av. de l'Opéra",
+      "price": "€",
+      "rating": "3.4",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.4 · 리뷰 8.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세드릭 그롤레가 운영하는 세련된 유명 제과점에서 고급스러운 케이크와 페이스트리를 즐길 수 있습니다.",
+      "summary": "세드릭 그롤레가 운영하는 세련된 유명 제과점에서 고급스러운 케이크와 페이스트리를 즐길 수 있습니다.",
+      "websiteUri": "https://cedric-grolet.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17037326640025769829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 9:00 ~ PM 6:00",
+        "목요일: AM 9:00 ~ PM 6:00",
+        "금요일: AM 9:00 ~ PM 6:00",
+        "토요일: AM 9:00 ~ PM 6:00",
+        "일요일: AM 9:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사람들 다 줄서있길래 저도 얼떨결에 줄서서 들어갔는데 고급빵집 같았어요\n가격도 상당하지만 빵크기가 어마어마하고 극강의 빵맛이었어요 버터의 풍미가 미쳤습니다.\n직원분들 친절하고 도어맨분이 매우 친절하셔서\n가게 이미지가 좋은 느낌이었어요\n빵의 크기와 퀄리티를 보면 비싼느낌...",
+          "author": "M J",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약하고 방문해서 바로 입장했다\n바닐라랑 헤이즐넛 고민하다가 헤이즐넛으로 픽\n헤이즐넛 본연의 맛이 잘 느껴져 좋았고,\n페스츄리 결도 너무 좋았다.ᐟ",
+          "author": "안수정",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Gousse de Vanille를 먹기 위해 달려간 곳. 웨이팅을 조금 했지만 쉽게 구매할 수 있었다. 정말 풍부한 맛을 느낄 수 있고 정말 고급스럽다✨🍫",
+          "author": "Jeong yeon Kim",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameEn": "Cedric Grolet Cafe",
+      "currency": "EUR",
+      "priceLevel": 4
+    },
+    {
+      "name": "Le Caveau de la Huchette",
+      "cat": "바",
+      "lat": 48.8527634,
+      "lng": 2.3462818,
+      "buzz": 59,
+      "area": "5 Rue de la Huchette",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.3",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "작지만 유명한 1900년대 중반 분위기의 지하 재즈클럽으로 음료를 마시며 정기 음악 공연을 즐길 수 있습니다.",
+      "summary": "작지만 유명한 1900년대 중반 분위기의 지하 재즈클럽으로 음료를 마시며 정기 음악 공연을 즐길 수 있습니다.",
+      "websiteUri": "http://www.caveaudelahuchette.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=6399405877439815158&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 26 65 05",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 9:00 ~ AM 2:00",
+        "화요일: PM 9:00 ~ AM 2:00",
+        "수요일: PM 9:00 ~ AM 2:00",
+        "목요일: PM 9:00 ~ AM 2:00",
+        "금요일: PM 9:00 ~ AM 4:00",
+        "토요일: PM 9:00 ~ AM 4:00",
+        "일요일: PM 9:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "첨에 앞쪽에 갔는데 줄이 별로 없어서 좋아했는데 길 건너에 엄청난 줄이 있어서 놀랬어요 그래도 줄을 섰는데 20분 안에 들어갈정도로 줄이 빠르게 줄었고 들어가서 20분 기다린건 생각도 안날만큼 너무 좋았어요 분위기도 너무 좋고 최고였습니다. 아래층에서 공연을 하고 1층...",
+          "author": "Seojineeey",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스위스 호스텔에서 추천 받아서 갔어요!\n분위기도 너무 좋았고 라이브 공연도 너무 즐거웠습니다 약간 조용한 클럽 느낌이에요\n오픈 전에 먼저 가서 기다렸는데 제 뒤로 대기 줄이 엄청 길었습니다 미리 가시는 걸 추천 드릴게요!\n추천해주신 분 감사해요 덕분에 즐겁게 다녀갑니다...",
+          "author": "yun__hs",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "라라랜드에 나온 재즈바\n사람들이 어울려 춤추고잇는 모습을 보고 있으면 미소를 자아낸다. 다만, 공간이 쾌적하거나 그렇진않아",
+          "author": "한국인",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "french",
+      "wheelchair": "no",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "메르시",
+      "cat": "카페",
+      "lat": 48.860721399999996,
+      "lng": 2.3668318999999998,
+      "buzz": 58,
+      "area": "111 Bd Beaumarchais",
+      "price": "€",
+      "rating": "4.1",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "천장이 유리로 되어 있고 넓은 공간의 트렌디한 3층짜리 건물에서 패션 아이템과 인테리어 소품 등을 판매합니다.",
+      "summary": "천장이 유리로 되어 있고 넓은 공간의 트렌디한 3층짜리 건물에서 패션 아이템과 인테리어 소품 등을 판매합니다.",
+      "websiteUri": "https://merci-merci.com/collections/toutes-les-nouveautes/?utm_source=GMB&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=2892717646480357157&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 77 00 33",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 7:30",
+        "화요일: AM 10:30 ~ PM 7:30",
+        "수요일: AM 10:30 ~ PM 7:30",
+        "목요일: AM 10:30 ~ PM 8:00",
+        "금요일: AM 10:30 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 7:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "메르시 메르시 하길래 가봤는데 사람 진짜 많고 살 것도 진짜 많구.. 옷에 커틀러리에 접시 가방 카펫 이렇게 다양하게 있는데 예쁜거 진짜 많아요 근데 문제는 뭐다? 내가 돈이 없다?! 돈 많이 벌어서 오세요 든든하게 카드 충전해서 오세요.. 안 되면 신용카드 긁어요😉",
+          "author": "별혜는밤",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "[25.05.10] 프랑스 파리 여행\n유명한 메르시 에코백을 사러 방문하는 사람들이 많은 곳이죠. 저도 그 에코백을 구매하기 위해 들렀습니다. 다양한 물건들과 옷들이 세련되게 진열되어 있어 구경하는 재미도 있었습니다.\n\n에코백의 가격이 좀 비싸긴 했지만, 그래도 프랑스...",
+          "author": "SEONGUK CHOI",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "생각보다 구경할 다양한 물건이 많아서 선물용 기념품사기 좋았어요",
+          "author": "Judy N",
+          "time": "1주 전"
+        }
+      ],
+      "delivery": true,
+      "cuisine": "seasonal",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "스타벅스 카푸친스",
+      "cat": "브런치",
+      "lat": 48.8709,
+      "lng": 2.33378,
+      "buzz": 58,
+      "area": "3 Bd des Capucines",
+      "price": "€",
+      "priceRange": "€1~€10",
+      "rating": "3.9",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 5.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15158410512185120301&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 68 11 20",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 11:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "확실히 예쁜 매장.\n여기서 공부하면 집중 안될거 같음.\n쿠키엔크림 카푸치노 주문했는데 매우 맛있었음. 강추. (위에 휘핑크림 한국보다 고소하고 맛있어서 추천)",
+          "author": "Théo Choi",
+          "time": "6달 전"
+        },
+        {
+          "rating": 1,
+          "text": "유럽 여행 20일 동안 인종차별 못겪다가, 여기 와서 인종차별 겪었네요. 그란데 사이즈로 주문하여 매장컵으로 마시다가, 금방 나가야 해서 테이크 아웃 요청했더니 안경쓴 피부 까무잡잡한 인도계? 라틴계? 젊은 남자 직원이 제 커피를 절반을 버리고 바꿔줬네요ㅋㅋ 그래서 프...",
+          "author": "헨츠의 필수 경제상식",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "노트북하는 테이블 한번도 안닦아서\n물적신 휴지로 닦아도 닦아도 계속 새까맣게 회색 먼지 묻어나옵니다. 2026년 1월 13일 기준.\n테이블 정말 더럽습니다.\n\n콘센트가 많다.\n주문받는 직원들 중 한두명은 가끔 엄청 지쳐서 짜증을 낸다.\n\n벌써 3번째 방문인데 커피제조 ...",
+          "author": "totoro donarino",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "스타벅스 (카푸친스)",
+      "cuisine": "steak_house",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "아랍 세계 연구소",
+      "cat": "레스토랑",
+      "lat": 48.848925699999995,
+      "lng": 2.3572313,
+      "buzz": 56,
+      "area": "1 Rue des Fossés Saint-Bernard",
+      "price": "€",
+      "rating": "4.2",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "격자무늬 창이 돋보이는 웅장한 10층 건물로 이슬람 문화 전시가 열리며 카페도 있습니다.",
+      "summary": "격자무늬 창이 돋보이는 웅장한 10층 건물로 이슬람 문화 전시가 열리며 카페도 있습니다.",
+      "websiteUri": "http://www.imarabe.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=13750991344241872500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 51 38 38",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 7:00",
+        "일요일: AM 10:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "파리식물원 왔다 걸어서 15분이라  다녀왔어요.\n무료입장 아니고 뮤지엄 8유로입니다\n9층 건물이고  도서관.뮤지엄.레스토랑 있습니다. 굳이 시간들여  올 필요는 없어요. 장누벨의 건축물을 보는 것으로 만족",
+          "author": "아이리쉬(보배)",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "장 누벨의 초기 건축을 대표하는 작품으로 이번 답사를 계획했을 때 내부를 방문할 수 있다는 사실을 처음 확인하고 여기 답사를 결정했다. 비록 장 누벨의 의도가 제대로 실현되지는 못했지만, 이런 과정이 있었기에 그가 세계적인 건축가 되었겠지? 그리고 굳이 여기 박물관을 ...",
+          "author": "Hyo Sik Choi (Afei)",
+          "time": "3년 전"
+        },
+        {
+          "rating": 3,
+          "text": "상설전의 소장품 수준이 엄청 높은 건 아니고, 영어 설명이 잘 되어 있는 것도 아니어서 - 아랍권 이민자들 또는 아랍권 베이스 국민이 많은 프랑스 자국민들 대상으로 하는 아랍권에 대한 이해를 돕기 위한 개요 전시 정도이다  오히려 때마다 하는 특설전이 관광객에게는 더 ...",
+          "author": "N KIM",
+          "time": "6년 전"
+        }
+      ],
+      "cuisine": "arab",
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Maxime Frédéric chez Louis Vuitton",
+      "cat": "카페",
+      "lat": 48.8584664,
+      "lng": 2.3432307999999997,
+      "buzz": 54,
+      "area": "2 Rue du Pont Neuf",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "시그니처 모노그램 핸드백과 여행 가방 등을 판매하는 명품 브랜드입니다.",
+      "summary": "시그니처 모노그램 핸드백과 여행 가방 등을 판매하는 명품 브랜드입니다.",
+      "websiteUri": "https://fr.louisvuitton.com/fra-fr/magasin/france/louis-vuitton-cafe-maxime-frederic",
+      "googleMapsUri": "https://maps.google.com/?cid=18337378611809553557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 6 47 73 16 47",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 7:00",
+        "화요일: AM 11:00 ~ PM 7:00",
+        "수요일: AM 11:00 ~ PM 7:00",
+        "목요일: AM 11:00 ~ PM 7:00",
+        "금요일: AM 11:00 ~ PM 7:00",
+        "토요일: AM 11:00 ~ PM 7:00",
+        "일요일: AM 11:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약하고 방문했어요. 디저트가 너무 귀엽고 달았지만 정말 맛있었어요. 센강 뷰도 잘 보이고, 사마리텐 백화점 바로 앞이라 찾기 쉬웠습니다. 직원분들도 친절하셔서 전체적으로 좋은 경험이었어요. :)",
+          "author": "Kyurie Dan",
+          "time": "8달 전"
+        },
+        {
+          "rating": 1,
+          "text": "진짜 최악의 식사였습니다. 아이스바닐라라떼는 하수구 맛이나서 다 남겼고, 16 유로였던 에페메랄은 짜고 느끼했어요. 모노그램플라워 라비올리 씨푸드(46유로)는  4조각이었는데 깊은 맛이 났지만 그 이상으로 짜고 느끼했어요. 케이크는 괜찮았지만 앞에서 먹은 것들 때문에 ...",
+          "author": "오멘원툴",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "헤드쉐프가 대단하신 막심 프레드릭 파티시에님. 와우. 가격대는 조금 있지만 전혀 아깝지않은 맛. 나는 루.이.비.통입니다~~ 하는 고급진 디자인이 아주 눈길을 사로잡는다. 엉트르메들은 다양한 레이어로, 한 입에 느낄 수 있는 바삭함과 부드러운 두가지 모든 식감 너무 좋...",
+          "author": "mo mo (모모)",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Loulou",
+      "cat": "이탈리안",
+      "lat": 48.8628946,
+      "lng": 2.333481,
+      "buzz": 54,
+      "area": "107 Rue de Rivoli",
+      "price": "€",
+      "rating": "4",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "장식미술관 내에 위치한 우아한 레스토랑으로 이탈리아 및 프랑스 요리를 선보입니다.",
+      "summary": "장식미술관 내에 위치한 우아한 레스토랑으로 이탈리아 및 프랑스 요리를 선보입니다.",
+      "websiteUri": "http://loulou-paris.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3546945626225410611&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 42 60 41 96",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~3:00, PM 7:00~11:00",
+        "화요일: PM 12:00~3:00, PM 7:00~11:00",
+        "수요일: PM 12:00~3:00, PM 7:00~11:00",
+        "목요일: PM 12:00~3:00, PM 7:00~11:30",
+        "금요일: PM 12:00~3:00, PM 7:00~11:30",
+        "토요일: PM 12:00~3:30, PM 7:00~11:30",
+        "일요일: PM 12:00~3:30, PM 7:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "야외를 기대했지만, 기상상황으로 실내만 가능했어요. 실내는 너무 비좁고 답답했어요. 식전빵은 맛있었구요, 봉골레 파스타와 트러플피자 추천해요~ 실내 테이블을 몇개빼서 간격을 좀 주면 편안하게 식사할 수 있겠어요. 바로 붙어있어서 정말 시끄럽고, 신경쓰입니다.",
+          "author": "cyder",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1년만에 재방문입니다! 이번에도 예약하고 방문했고 테라스가 열기 전이였어서 예약이 그렇게 어렵진 않았어요.\n\n일년사이 서버분들의 친절도가 많이 좋아진 것 같아요.\n\n테라스 에펠탑뷰로 유명한 파리의 이탈리아 레스토랑이지만 문어요리와 파스타, 티라미슈만으로도 충분히 방문해...",
+          "author": "JIN",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "맑은 날이라면 분위기는 좋습니다. 좌석 간격이 좁고 이동 통로가 좁습니다. 트러플 피자가 맛있고 밀푀유도 맛있었지만 (파스타는 평범) 고급 호텔 레스토랑 가격이라 가격 대비 맛이나 서비스를 생각했을 땐 아쉽습니다. 테라스 석도 자리마다 뷰 차이가 큽니다.",
+          "author": "Just Walk",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "italian",
+      "currency": "EUR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Terra Nera",
+      "cat": "이탈리안",
+      "lat": 48.845401599999995,
+      "lng": 2.3442824,
+      "buzz": 53,
+      "area": "18 Rue des Fossés Saint-Jacques",
+      "price": "€",
+      "priceRange": "€20~€30",
+      "rating": "4.2",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://terranera.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=4690526668540782970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 54 83 09",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~2:00, PM 7:00~10:00",
+        "화요일: PM 12:00~2:00, PM 7:00~10:00",
+        "수요일: PM 12:00~2:00, PM 7:00~10:00",
+        "목요일: PM 12:00~2:00, PM 7:00~10:00",
+        "금요일: PM 12:00~2:00, PM 7:00~10:00",
+        "토요일: PM 12:00~2:00, PM 7:00~10:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "넷플릭스 '에밀리 파리에 가다' '에밀리 인 파리' 의 가브리엘 레스토랑이에요\n와서 드셔보세요 진짜 맛있음!\n파스타 미쳤어요 진짜 맛있어요\n데이트 코스로도 최고일 정도로 분위기 좋고 파스타 진짜 맛있음\n사장님도 친절하시고 파스타 좋아한다면 여기 무조건 오세요",
+          "author": "김건",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "넷플릭스 시리즈 에밀리 파리에 가다에 등장하는 식당이 바로 이곳이다. 식당내 손님보다도 외부에서 기념촬영하는 관광객이 더 많았다. 드라마를 재미있게 본 사람이라면 내부에서 식사를 해봐도 좋은 경험이 될 것이다.",
+          "author": "Andrew Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "사장님도 친절하시고 완전 스윗해요💜💜💜 어느 나라인지 물어보고 번역기 돌려주셨어요 메뉴 추천해달라고 했는데 파스타 진짜 맛있습니다 같이 나오는 파마산 치즈도 진짜... 완전 JMT... 꼭 가보세요 파리에 더 머무를 예정이었으면 또 방문했을 겁니다 진짜 제가 살면...",
+          "author": "김민정",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "cuisine": "italian",
+      "wheelchair": "yes",
+      "outdoor_seating": "yes",
+      "reservation": "recommended",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Baguette du Relais",
+      "cat": "레스토랑",
+      "lat": 48.857567499999995,
+      "lng": 2.3544852,
+      "buzz": 52,
+      "area": "10 Rue des Archives",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "4.1",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.labaguette.relaisdevenise.fr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1095318649036982905&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 40 09 72 11",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좌석은 많지 않지만 기본 15유로 사이즈로 이렇게 배부르게 먹을 수 있다니 .... 두 사람 노나먹었습니다 ! 스테이크 굽기도 정할 수 있고 아주 좋네용",
+          "author": "Anna",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "매우 빠르게 나오며 친절하게 알려줌.\n양이 매우 많음. 서브웨이 30cm정도 크기? 나는 두번에 걸쳐나눠먹었음.  들어간건없는데 왜 맛있지? 싶다.\n굳이 찾아올정도늡 아니지만 숙소가 옆인 나로써는 재방문의사있음!",
+          "author": "이미래",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "XL 사이즈\n전반적으로 기름지고 위에 올라간 감자튀김이 눅눅하다\n20유로 주고 먹을 맛은 아님",
+          "author": "JH",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "french;sandwich",
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Carrefour Market",
+      "cat": "베이커리",
+      "lat": 48.85351,
+      "lng": 2.3371,
+      "buzz": 51,
+      "area": "79 Rue de Seine",
+      "price": "€",
+      "rating": "4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.carrefour.fr/magasin/market-paris-seine",
+      "googleMapsUri": "https://maps.google.com/?cid=2154276733802671779&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 43 25 65 03",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 11:00",
+        "화요일: AM 8:30 ~ PM 11:00",
+        "수요일: AM 8:30 ~ PM 11:00",
+        "목요일: AM 8:30 ~ PM 11:00",
+        "금요일: AM 8:30 ~ PM 11:00",
+        "토요일: AM 8:30 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 1:00, PM 1:15~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "계산하면서 비닐로 된 봉투에 물건 담고 있었는데 남자 직원이 오더니 말도 없이 바코드로 막 뭘 찍음\n우린 당연히 비닐봉투라고 생각했는데 가격이 완전 달랐음(비닐봉투 0.5유로정도? 근데 찍힌건 2.몇유로)\n그래서 이상해서 둘러보니깐 뒤쪽에 타포린백? 가격이랑 같은거임\n...",
+          "author": "rani",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "안심은 비싼물가대비 한국이랑 비슷하고 좋았어요",
+          "author": "Chang Yong Ha",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "웬만한건 다 있는\n줄 알았으나 아니이게없다고?싶은게 종종 잇음",
+          "author": "소민",
+          "time": "3달 전"
+        }
+      ],
+      "delivery": true,
+      "outdoor_seating": "yes",
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Pâtisserie du Meurice par Cedric Grolet",
+      "cat": "베이커리",
+      "lat": 48.86566,
+      "lng": 2.3278399999999997,
+      "buzz": 51,
+      "area": "6 Rue de Castiglione",
+      "price": "€",
+      "priceRange": "€10~€20",
+      "rating": "3.7",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.dorchestercollection.com/paris/le-meurice/dining/la-patisserie-du-meurice-par-cedric-grolet?utm_source=google&utm_medium=lmp_local_profile&utm_campaign=cedric_grolet&utm_content=paris_dining",
+      "googleMapsUri": "https://maps.google.com/?cid=9985657198189949825&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+33 1 44 58 69 19",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: PM 12:00~6:00",
+        "목요일: PM 12:00~6:00",
+        "금요일: PM 12:00~6:00",
+        "토요일: PM 12:00~6:00",
+        "일요일: PM 12:00~6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "명성이 자자해서 가보고 싶었는데 드디어 먹어본 세드릭 셰프의 디저트. 가게 분위기와 서비스는 좋았지만 디저트는 생김새에 비해 맛이 17유로나 받을 정도는 아니라고 생각한다. 쌀 디저트는 쌀이 부드럽지 않고 퍽퍽했고 복숭아 디저트는 복숭아 꽁포트가 너무 많은 비중을 차지...",
+          "author": "Haru하루",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "파리에 와서 한번쯤은 경험해볼만한 가치가 있는 오리지널한 디저트였습니다. 튈르리 공원을 즐기면서 맛보시는것을 추천드립니다 :)",
+          "author": "Moni HA",
+          "time": "4년 전"
+        },
+        {
+          "rating": 2,
+          "text": "모양은 예쁘지만 맛이 너무 없다…\n리올레는 정말 맛이 없었고,\n납작복숭아는 평범했다.\n값에 비해 불만족",
+          "author": "Owaa",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 4
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "id": "sapporo",
+  "name": "Sapporo",
+  "nameKo": "삿포로",
+  "lat": 43.0621,
+  "lng": 141.3544,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:16.017Z",
+  "brief": [
+    "<strong>에비소바 이치겐</strong>이(가) 삿포로에서 Buzz 83으로 가장 뜨겁습니다. <strong>삿포로 맥주원</strong> (Buzz 82)과 <strong>다이마루 삿포로점</strong> (Buzz 81)이 뒤를 잇고 있습니다.",
+    "삿포로의 핫존: Chuo Ward, Higashi Ward 일대. Buzz 80 이상 <strong>5곳</strong>.",
+    "삿포로 인기 카테고리: <strong>일식</strong> (11곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "에비소바 이치겐",
+      "cat": "일식",
+      "lat": 43.051269999999995,
+      "lng": 141.345472,
+      "buzz": 83,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.ebisoba.com/ig2649/",
+      "googleMapsUri": "https://maps.google.com/?cid=133821498680476131&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-513-0098",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 3:00",
+        "화요일: AM 11:00 ~ AM 3:00",
+        "수요일: AM 11:00 ~ AM 3:00",
+        "목요일: AM 11:00 ~ AM 3:00",
+        "금요일: AM 11:00 ~ AM 3:00",
+        "토요일: AM 11:00 ~ AM 3:00",
+        "일요일: AM 11:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "조잔케이 넘어가는 길에 일부러 들렸습니다. 오후 3시임에도 대기줄이 엄청.. 40분 대기 후 입장했습니다. 강한 새우 향과 함께 뒤에 밀려오는 진한 감칠맛은 정말 압도적인 맛입니다. 깔끔함과는 차이가 있고 마치 진한 시골 곰탕 처럼 입안을 감돕니다. 부족할거 같아 오니...",
+          "author": "T.Y. Kang (Ptero)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "워낙 인기있는 식당이다 보니, 언제나 대기는 필수. 유명인사들의 사인들로 매장 내부가 빼곡히 채워져 있다. 모든 좌석은 주방을 바라보고 앉는 Bar 테이블 형식. 덕분에 라면을 만드는 모습을 자세히 볼 수 있다. 에비소바 이치겐의 대표라멘을 주문(면의 굵기를 정해서 주...",
+          "author": "찰기남 Chalginam",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "소위 줄서는 한국인맛집에 대한 반감이 있는 사람입니다만 그래도 궁금하니 한번은 먹어보자주의의 생각으로 방문하였고 11시에 도착하였으나 첫 식사타임의 만석 인원안에 들지못했고 결과적으로 11시40분경 식사를 할 수 있었다. 큰 기대없이 방문한 곳이었으나 생각외로 맛이 좋...",
+          "author": "jcr dij",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "삿포로 맥주원",
+      "cat": "바",
+      "lat": 43.071334199999995,
+      "lng": 141.3690782,
+      "buzz": 82,
+      "area": "Higashi Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥7,000",
+      "rating": "4.2",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 8.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.2K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "공장을 개조한 넓은 현대적인 공간에서 생맥주와 바비큐 뷔페를 즐길 수 있습니다.",
+      "summary": "공장을 개조한 넓은 현대적인 공간에서 생맥주와 바비큐 뷔페를 즐길 수 있습니다.",
+      "websiteUri": "https://sapporo-bier-garten.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=637930090976473508&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 9:00",
+        "토요일: AM 11:30 ~ PM 9:00",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "​삿포로 여행의 하이라이트였던 삿포로 맥주원에서 '무한리필(타베호다이)' 코스를 이용했습니다! 웅장한 붉은 벽돌 건물 안에서 즐기는 분위기부터 압도적이라 식사 내내 축제 기분을 만끽할 수 있었습니다.\n​가장 만족스러웠던 점은 역시 양고기(징기스칸)의 신선함입니다. 무한...",
+          "author": "강민구",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로맥주의 역사를 볼수있고 생맥주또한 즐길수있어서 정말특별한 곳이었다. 맥주를 좋아한다면 그리고 삿포로에 온다면 꼭 들러보길 추천 ! 특히 이곳에서만 마실수있는 개척사맥주 굿굿",
+          "author": "K.M Ryu",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "합리적 가격에 삿포로 맥주(에비스 흑맥주, 삿포로 클래식 포함), 다양한 사워도 무한리필에, 질 괜찮은 징키스칸도 배 터지게 먹을 수 있는 곳입니다.\n무조건 다시 방문할 생각입니다.",
+          "author": "임종범",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다이마루 삿포로점",
+      "cat": "레스토랑",
+      "lat": 43.0675864,
+      "lng": 141.3493125,
+      "buzz": 81,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "13.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 13.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.4K건 돌파",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.daimaru.co.jp/sapporo/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=07",
+      "googleMapsUri": "https://maps.google.com/?cid=7779771215124676674&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1780-6000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "대형 백화점.\n지하철 쪽 지하상가와도 연결이 잘 되어있고 갖출거 다 갖추고 쇼핑 동선도 좋은 장소.\n\n지하 마트도 깔끔하고 살게 많으며 한국 백화점과 구조나 층 구조도 비슷해서 쇼핑하기 편리함.",
+          "author": "BONG",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로 다이마루 백화점에서 다양한 디저트 구매했어요.☺️\n\n지하 백화점 입구에서 1시간 넘게 대기해서 '스노우치즈' 구입하고 8층에 위치한 텍스리펀 받고 알뜰하게 쇼핑하고 왔어요.👋",
+          "author": "Gyeong Hoon E",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "지하식품관에 맛나보이는것이 많으니 마감때 사서 숙소에서 드세요. 아쉬운건 구매한걸 바로 먹을 좌석이 안보이던데.. 공간이 좁아서그런가. 푸드코트같이 좌석만 좀 있어서 많이들 먹을텐데",
+          "author": "맛있는거사줘",
+          "time": "4달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "수프카레 스아게+",
+      "cat": "일식",
+      "lat": 43.0557369,
+      "lng": 141.3512699,
+      "buzz": 81,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.suage.info/",
+      "googleMapsUri": "https://maps.google.com/?cid=10502422655510800755&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-233-2911",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 8:00",
+        "화요일: AM 11:30 ~ PM 8:30",
+        "수요일: AM 11:30 ~ PM 8:30",
+        "목요일: AM 11:30 ~ PM 8:00",
+        "금요일: AM 11:30 ~ PM 8:30",
+        "토요일: AM 11:00 ~ PM 8:30",
+        "일요일: AM 11:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "26.02.22(일) 저녁 식사를 위해 도착했고 약 45분 대기 후 입장했습니다.\n본점에서 대기표 뽑고 라인으로 확인하면서 기다렸고, 호출시 본점 계단에서 스아게2로 안내 받았습니다.(바로 스아게2로 가시면 안되고 본점에서 안내 받고 가야 합니다!)\n\n저는 첫 스프카레...",
+          "author": "김호현",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "11/12(수) 5시 10분쯤 방문했고 이미 웨이팅이 있어서 30분 정도 기다린 후 입장했습니다. 큐알코드로 주문하는 방식인데 메뉴 하나하나 토핑, 맵기 선택 등 커스터마이징 해서 먹는 방식이라 아무 준비 없이 갔다가 살짝 당황했어요 ㅋㅋ(나중에 여행 끝나고 들어보니 ...",
+          "author": "JK Kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "삿포로 왔으니 스프카레는  한번쯤 먹어봐야해서  니카상 구경하고 가까운 스아게+로 왔어요.\n대기줄이  문앞까지 있었는데 30분정도 기다리니 들어갈수 있었어요.\n기다리는 동안 메뉴판 같은걸 주시는데  QR로 찍어서 주문하는 방식이라 한참 봤어요.\n4인 가족이라  튀긴닭고...",
+          "author": "이정미",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "스프카레 가라쿠 삿포로 본점",
+      "cat": "일식",
+      "lat": 43.058399699999995,
+      "lng": 141.3588997,
+      "buzz": 80,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.s-garaku.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16775367457305999515&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-252-9843",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "수요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "목요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "토요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "일요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "가라쿠 스프카레 본점. 전반적으로 균형잡힌 스프커리이다. 브로콜리와 버섯을 추가해서 먹었는데, 전반적인 야채의 식감이 상당했다. 카레의 맛 자체는 크게 특별하지는 않았지만, 전반적으로 밸런스가 잘 잡혀있었다. 특히 안에 들어간 채소들이 매우 신선했음. 매장이 매우 넓은...",
+          "author": "SUNGKYU YOO",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로에서 첫끼는 스프카레로 먹고싶었어요. 스아게가 워낙 유명하길래 여긴 덜하지 않을까 싶어서 멀리 왔는데 어짜피 이렇게 대기할거면 다른데 갈걸 그랬나 싶었습니다.\n건물밖에까지 대기줄이 있다면 대기시간이 1시간 이상이라고 보시면 됩니다. 바깥에도 계단에도, 가게 내에도...",
+          "author": "Spicapika",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "10월말 삿포로 가자마자 이른 체크인 하고 첫끼로 방문.\n후기로 웨이팅 감수 필수라는 말 듣고 갔으나 13-14시 즈음이어서 그런지 웨이팅 없이 바로 입장했어요\n키오스크 한국어로 주문 가능하고 와이파이 필요하시다면 직원분께 문의하면 핸드폰으로 찍어두신 아이디비번 사진 ...",
+          "author": "콩",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "라멘 신겐",
+      "cat": "일식",
+      "lat": 43.0522777,
+      "lng": 141.3475432,
+      "buzz": 77,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 7.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11307649988743543203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-530-5002",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "미소라멘 맛집은 인정! 지금까지 미소 된장으로 만든 라멘이나 돈카츠는 내 스타일이 아니라고 생각 했는데 거칠지 않은 미소 된장 국물이 너무 부드럽고 맛있었습니다. 양이 많지 않은 분들은 하프 사이즈 드셔도 충분합니다. 짜다는 평도 있던데 일본 라멘 기준으론 평범한 것 ...",
+          "author": "홍개구리",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "호텔앞에있는 라면집이였는데 찾아보니 유명한 일본 라멘집이였어요 우선 웨이팅이 진짜 장난없습니다.\n호텔앞이라 왔다갔다 하며 많이봤는데 진짜 웨이팅이 없는걸 보기 힘들더라구요.\n우선 웨이팅은 기본 한시간정도 생각하시면 될거같아요.\n맛은 맛집답게 맛있었어요",
+          "author": "이선규",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": ">>\n\n숙소가 신겐 근처라 구글에서 저장해놨다가 여행 마지막날에 점심으로 먹으려고 방문했습니다.\n오픈시간 10분 전에 갔고 이미 40명정도의 사람들이 줄 서 있더라고요.\n\n회전하면 30분정도 기다려서 먹을 수 있을 줄 알고 줄섰는데 왠걸.. 거의 2시간 기다렸어요;;;...",
+          "author": "ssuny j",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "토리톤스시 키타8조 코우세이점",
+      "cat": "일식",
+      "lat": 43.072736299999995,
+      "lng": 141.3614178,
+      "buzz": 76,
+      "area": "Higashi Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥6,000",
+      "rating": "4.3",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://toriton-kita1.jp/shop/kita8/",
+      "googleMapsUri": "https://maps.google.com/?cid=1403429751979837764&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-374-8666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "손에 꼽을만한 스시는 아니고 전체적으로 부드러운 맛이 강합니다. 밥 양을 고를 수 있어서 좋았고, 와사비 있음으로 선택해도 맛이 나나...? 싶은 정도였습니다.\n토요일 오전 11시에 와서 웨이팅 번호 48번 받았고 오후 1:40분쯤 착석했습니다~\n마무리로 홋카이도 아이...",
+          "author": "이지희",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "10시에 이미 6번째 대기중.\n각팀 선발대가 먼저 와 대기중이라,11시 오픈때 중간중간 사방에서 지원군들이 합류하기에 안심하긴 이르다.\n마지막까지 긴장 늦추지 말것.\n2월 25일 26일 휴무라 되어 있음.\n날짜 확인 하세요.\n가격 생각 안하고 기분대로 주문한 결과 15...",
+          "author": "빅웨이즈 (웨이즈)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "평일 오전 10시 40분쯤 도착했는데도 줄이\n엄청나더군요. 대기번호 36번이어서 삿포로팩토리에서 구경하다가 알림 받고 이동했습니다. 그런데 실내에 들어가서도 1시간 넘게 또 기다린거 같아요. 그 시스템을 미리 알았다면 더 놀다가 갔을텐데 좀 아쉬웠어요. 음식 맛이 좋고...",
+          "author": "열꽃",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "산도리아",
+      "cat": "레스토랑",
+      "lat": 43.049428299999995,
+      "lng": 141.3457879,
+      "buzz": 75,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.5",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "지역 명소인 샌드위치 포장 전문점으로 달콤하거나 짭짤한 종류를 구비하고 있으며 간식으로 인기가 많습니다.",
+      "summary": "지역 명소인 샌드위치 포장 전문점으로 달콤하거나 짭짤한 종류를 구비하고 있으며 간식으로 인기가 많습니다.",
+      "websiteUri": "http://www.s-sandwich.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8407431263604113708&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-512-5993",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "여기를 줄서서 먹는다구요?\n24시간 운영중이니 야간에 가시면 기다림없이 구매 가능합니다\n맛은 그저 평범 합니다\n그냥 편의점 샌드위치맛 정도\n밤새도록 조리하시는 분들이 기계처림 샌드위치 만들고 있어요~\n여기서 만들어서 삿포로 곳곳에 납품하는듯 합니다\n기대하지말고 가세요\n...",
+          "author": "정열의펑크라이더",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "다양한 샌드위치가 있고 비싸진 않지만 엄청나게 저렴하지도 않다. 맛은 무난. 가격만큼이라고 생각. 일부러 갈 이유는 전혀 없다. 편의점에서 사먹거나 좀 더 고급 샌드를 사먹거나 하라.",
+          "author": "jcr dij",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "투숙한 호텔근처에 24시간 산도집이라니 너무 좋음.\n야식용 먹거리로 3개 구매했습니다. 고구마, 에그, 베이컨에그.\n세개다 맛있었어요, 종류도 많고 가격도 3-400엔 사이라서 가성비도 좋습니다.\n\n내용물도 꽉차있어서 만족도도 높았어요~ 매장식사는 안되고 포장만 되는데...",
+          "author": "김나현",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "토리톤스시 토요히라점",
+      "cat": "일식",
+      "lat": 43.0506336,
+      "lng": 141.3721361,
+      "buzz": 74,
+      "area": "Toyohira Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥6,000",
+      "rating": "4.3",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://toriton-kita1.jp/shop/toyohira/",
+      "googleMapsUri": "https://maps.google.com/?cid=172791602120061703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-817-7788",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "월요일 오전 9시55분 도착. 앞에 4명이 이미 대기중이었습니다. 10시 45분쯤 직원이 인원수 물어보고 번호표 나눠줍니다 10시20분 전에만 도착하면 첫입장때 들어갈수 있을것 같아요 그 이후로 급격히 대기인원이 늘더라구요. 정각 11시쯤에는 이미 줄이 3줄정도라 건물...",
+          "author": "Sunsun",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로에 도착해서 먹은 첫끼입니다\n오후 4시쯤 식사할 곳이 마땅치않아서 리뷰가 좋은 초밥집으로 왔는데, 목요일이라 그런지 대기도 없고 여유좌석이 있었습니다\n\n기대했던 것보다 훨씬 맛있네요~~\n참치랑 장어랑 이것저것 다 맛있었고(리뷰 참고해서 추천메뉴 시켜봤어요), 후식...",
+          "author": "이찬희",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 웨이팅 개빡셈\n오픈하는 시간 맞춰서 갔는데도 한 시간 기다림 ㅠ\n최소 30분-1시간 정도는 더 미리 가있어야할듯\n\n아 그리고 우리는 몰라서 걍 밖에서 기다렸는데 알고보니까 매장 안에 들어가서 테블릿에 대기 등록했어야 됐음.. 대기 등록하고 근처에 세이코마트 있길래...",
+          "author": "고구마구마",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "게이오 플라자 호텔 삿포로",
+      "cat": "일식",
+      "lat": 43.066489399999995,
+      "lng": 141.34544130000003,
+      "buzz": 73,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 8곳, 스파 시설, 헬스장, 실내 수영장을 갖춘 세련된 고층 숙박시설입니다.",
+      "summary": "레스토랑 8곳, 스파 시설, 헬스장, 실내 수영장을 갖춘 세련된 고층 숙박시설입니다.",
+      "websiteUri": "https://www.keioplaza-sapporo.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=5681110938072784523&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-271-0111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본에서 전통있는 호텔 중 한 곳.\n객실관리를 나름 깨끗하게 하고 있는 듯하고,조식도 좋음.삿포로역과 가까워서 근교지역으로 나가기도 좋고 스스키노지역과는 조금 거리가 있지만 걷는걸 좋아하시는 분들은 좋은 위치라 생각함.",
+          "author": "tobu911",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "게이오 플라자 삿포로 호텔에서 가족과 함께 최고의 시간을 보냈습니다\nFamily room은 매우 넓고 화장실과 욕조가 두개씩 있어서 정말 편했습니다. 지하철이 다니는 모습을 볼 수 있어서 아이들이 좋아했어요(시끄럽지는 않았습니다)\n조식도 훌륭했고 1층은 디저트가 많아 ...",
+          "author": "Juseok Yang",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로 역에서 도보 10분 정도 거리에 위치하고, 조잔케이로 가는 도난버스 정류장이나 다른 주요 관광지로 가는 교통편과의 거리도 도보 15분 내에 있어서 접근성이 좋습니다.\n\n데스크 분들은 친절하시고, 방도 따듯하고 샤워 물도 잘 나오네요.",
+          "author": "이대연",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "토리톤스시 마루야마점",
+      "cat": "일식",
+      "lat": 43.0624065,
+      "lng": 141.3204304,
+      "buzz": 72,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥5,000",
+      "rating": "4.3",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://toriton-kita1.jp/shop/maruyama/",
+      "googleMapsUri": "https://maps.google.com/?cid=7075063398402297340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-633-5500",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오도리에서 지하철타고 다녀왔어요 웨이팅 길면 돌아올 생각으로 갔는데 실내대기자 뿐이라서   16시20분 접수하고 16시50분 착석! 어중간한 시간대에 간 게 오히려 럭키했네요 직원분들이 너~무 친절하셨고 저희 입맛에 베스트는 두꺼운 장어구이와 계절꽁치였어요 장어가 살살...",
+          "author": "정",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "토 저녁 7:30 대기표 받아 8:30에 입장\n라인으로 메세지 보내준다해서 근처카페갈까하다가\n라인으로 처음 10분만에 알림와서 빠지나보다하고 기다렸는데 전혀 아님...\n라인으로 실시간 상황 볼수있으니 자기 번호에 벨표시 뜨면 그때 이동하는걸 추천\n안에 앉아있을 수 있다...",
+          "author": "SAPPOROJISAN",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "필수방문은 아니지만 시간과 일정이 맞으면 들러볼만한 곳인 것 같아요. 추아저씨 유투브 보고 찜해놨는데 시로이코이비토 파크 갓다가 숙소 가는 지하철 경로에 있길래 방문했습니다. 11/13 1시 19분쯤 웨이팅 걸었고, 한 30분 웨이팅 후에 자리 안내받았는데 내부에 대기...",
+          "author": "JK Kim",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "삿포로 프린스 호텔",
+      "cat": "레스토랑",
+      "lat": 43.056033199999995,
+      "lng": 141.3408313,
+      "buzz": 71,
+      "area": "일본 〒060-8615 홋카이도 삿포로시 주오구 미나미 2 조니시 11 조메",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "우아한 객실과 스위트룸을 갖춘 원통형 호텔로 레스토랑 4곳, 바, 대중탕을 이용할 수 있습니다.",
+      "summary": "우아한 객실과 스위트룸을 갖춘 원통형 호텔로 레스토랑 4곳, 바, 대중탕을 이용할 수 있습니다.",
+      "websiteUri": "http://www.princehotels.co.jp/sapporo/",
+      "googleMapsUri": "https://maps.google.com/?cid=1714590544399136141&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-241-1111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치는 니시주잇초메에서 걸어서 7분정도\n매일 장 청소 깔끔하게 해주십니다 4성급 호텔답게 시설도 정말 좋은데 가격까지 합리적이라 다음에도 또 묵을것 같습니다",
+          "author": "김대원",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "삿포로 시내에 위치한 실린더 형태의 호텔, 일본 시내 호텔의 특징 그대로 객실이 좁음. 장점은 도보로 20분이면 삿포로시 중심에 도달 가능하다는 점, 1층 식당 조식 좋음.",
+          "author": "이걸영상이라고?걍 (어제도 그제도 파스)",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "번화가에서는 다소 거리가있다.\n조식 맛있다. 커피와 빵 다른 메뉴들도 평균이상.\n온천 이용시 별도의 요금 지불해야 함.",
+          "author": "Cookie H",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "삿포로 파크 호텔",
+      "cat": "일식",
+      "lat": 43.0477002,
+      "lng": 141.35620699999998,
+      "buzz": 66,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실을 갖춘 고급 숙박시설로 정원 테라스, 바, 레스토랑 3곳이 있습니다.",
+      "summary": "편안한 객실을 갖춘 고급 숙박시설로 정원 테라스, 바, 레스토랑 3곳이 있습니다.",
+      "websiteUri": "https://park1964.com/?utm_source=google&utm_medium=maps",
+      "googleMapsUri": "https://maps.google.com/?cid=17110469355055139396&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-511-3131",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치는 나카지마공원역 3번 출구로 나오면 에스컬레이터를 이용해 정말 빠르고 편하게 호텔로 들어올 수 있습니다. 주차장은 야외에 있고 넓은 편이라 주차에 어려움 없습니다.\n난방 너무 잘 되고, 오래되었지만 깔끔하고 편리하게 모든 것이 구비되어 있습니다.\n직원분들 친절한 ...",
+          "author": "조은영",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "조식뷔페 웨이팅있어요.. 비수기인데.. 한시간 기다려서 먹었어요.ㅠㅠ하지만 그거 빼고 다 무난무난 큰 불편함없고 청결하고 뷰조 좋고 괜찮습니다. 직원분들이 엄청 친절해요. 창문은 전화해서 열어달라고 해야 열어줍니다.",
+          "author": "Yeon Ju Son",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "나가시마공원이 호텔이랑 연결되어서 편의성, 공원의 여유 ... 겨울 눈의 환타지가 바로 삿포로 파크 호텔 입니다~\n\n다만, 대욕장 / 피트니스 공간 / 숙소 공간 의 아쉬움은 마이너스 입니다.",
+          "author": "김호승",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "솔라리아 니시테츠 호텔 삿포로",
+      "cat": "바",
+      "lat": 43.0655469,
+      "lng": 141.3485191,
+      "buzz": 64,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warm rooms in a polished hotel offering a restaurant & a bar, plus indoor & outd",
+      "summary": "Warm rooms in a polished hotel offering a restaurant & a bar, plus indoor & outdoor communal baths.",
+      "websiteUri": "https://nnr-h.com/solaria/sapporo/?utm_source=google&utm_medium=google_map&utm_campaign=02",
+      "googleMapsUri": "https://maps.google.com/?cid=7172379445626926623&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-208-5555",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "트윈룸에서 3박 했는데 일본치고 방이 엄청 넓고 좋아요!!\n뷰도 예쁘고 침구도 편해요. 대욕장은 작은야외탕도 있고 새벽 1시까지 열어서 일정 마치고 가기 좋습니다.\n삿포로 역이랑도 가까워서 공항가기도 편하고 쇼핑하기도 좋아요.\n삿포로 오면 여기 또 올거에요.",
+          "author": "jen",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "전체적으로 만족스로웠던 호텔입니다. 특히 삿포로역 아피아와 가까워서 다른 도시 이동이나 식당방문, 간단한 쇼핑에 매우 유리합니다. 체크인때 원하는 식당예약도 도와준 직원덕분에 맛있는 식사도 가능했습니다",
+          "author": "sejin song",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "한국말 가능한 프론트직원분 계셨고요.\n삿포로역에서 도보 5분이내에 있습니다.\n공항 이동시에는 편리하나 맛집들은 스스키노 근처에 많아서 겨울에는 도보로 이동이 힘들어요.\n대욕탕도 있고 무난합니다. 조식은 가짓수는 적으나 괜찮습니다.",
+          "author": "강태진",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "삿포로 그랜드 호텔",
+      "cat": "카페",
+      "lat": 43.062686899999996,
+      "lng": 141.3509469,
+      "buzz": 61,
+      "area": "일본 〒060-0001 홋카이도 삿포로시 주오구 기타 1 조니시 4 조메",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 4곳, 바 2곳, 베이커리, 스파, 비즈니스 센터를 갖춘 고급 비즈니스 숙박시설입니다.",
+      "summary": "레스토랑 4곳, 바 2곳, 베이커리, 스파, 비즈니스 센터를 갖춘 고급 비즈니스 숙박시설입니다.",
+      "websiteUri": "https://www.grand1934.com/?utm_source=google&utm_medium=maps",
+      "googleMapsUri": "https://maps.google.com/?cid=8925788322469674582&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-261-3311",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "삿포로 시내 중앙에 위치하고 있습니다. 어디를 가든 도보 30분이면 도착하는 최고의 장소. 객실도 깨끗하고 조식뷔페도 엄청 기대이상으로 잘 나옵니다. 객실 면적 보시고 좁지 않은 곳을 추천드리며,, 조식은 꼭 드셔보시길 추천, 그리도 객실 선택시 유로 옵션인 라운지 이...",
+          "author": "T.Y. Kang (Ptero)",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 것이 좋았습니다. 체크인 시간 전에 도착했지만 짐을 보관해 주어서 고마웠습니다. 조용하고 고급스러운 분위기도 매우 좋았습니다. 조식은 두가지 타입입니다. 두곳 모두 맛있었습니다. 객식은 늘 따스하고, 추워서 중간에 들러 쉬어가기에도 좋은 위치입니다. 출국일에 눈이...",
+          "author": "MUNSSO",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실도 너무 깨끗하고 청소도 매번 선택 가능해서 너무 좋았어요~직원들의 친절은 정말 최고였어요 마주친 직원분들 그 어느누구도 친절하지 않은 분들이 없었어요.\n그리고 한국인 직원분께는 특히나 도움을 많이\n받았어요~ 제가 알려드리기로 한 정보가 있는데 따로 메일주소도 모르...",
+          "author": "장해정",
+          "time": "2주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "HOTEL MYSTAYS PREMIER Sapporo Park",
+      "cat": "레스토랑",
+      "lat": 43.04953,
+      "lng": 141.357002,
+      "buzz": 58,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "캐주얼한 객실을 갖춘 소박한 숙박 시설로 깔끔한 레스토랑과 온천 스파가 있습니다.",
+      "summary": "캐주얼한 객실을 갖춘 소박한 숙박 시설로 깔끔한 레스토랑과 온천 스파가 있습니다.",
+      "websiteUri": "https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/?utm_source=google&utm_medium=GBP&utm_campaign=MSPSapporoPark",
+      "googleMapsUri": "https://maps.google.com/?cid=15575116323051841806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-512-3456",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "\"역시 려행의 의식주에서 주가 주는 주요함\"\n\n*혹여 내방하시는분들을 위한 상세 안내\n\n가격은 할인적용 대략 일당 6만원/인 정도로 가늠하면 됨(할인미적용시 일당 7만원/인)\n\n근처 스스키노지역에 삿포로역에서 15분가량\n도보로 걸어서, 나름 다리가 튼튼 건강해집니다.\n...",
+          "author": "shine twinkle",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "객실과 서비스는 다 좋고 특히 호텔 위치가 개인적으로 넘 좋은 것 같네요^^한산하고 시끄럽지 않아서 좋아요!근데 객실에 따로 주는 물이 없어서 좀 아쉽네요..ㅜ세면대 수돗물을 먹을 수 있게 되있는데 좀 낯설어서 그냥 물을 사서 들어왔네요..하지만 다른건 다 좋아요!!!",
+          "author": "Yonggoo Yeo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가성비 굿\n스스키노 까지 걸어가도 좋고\n바로앞 나카지마코엔 역에서 지하철타두되고 공원산책도 좋음\n온천물 깨끗하고 좋아요\n여탕만 노천탕이있음",
+          "author": "ᄌ호준",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "징기스칸 다루마 본점",
+      "cat": "일식",
+      "lat": 43.0538364,
+      "lng": 141.3524624,
+      "buzz": 56,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥7,000",
+      "rating": "4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://sapporo-jingisukan.info/",
+      "googleMapsUri": "https://maps.google.com/?cid=6385867004414801027&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-552-6013",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 5:00",
+        "화요일: PM 5:00 ~ AM 5:00",
+        "수요일: PM 5:00 ~ AM 5:00",
+        "목요일: PM 5:00 ~ AM 5:00",
+        "금요일: PM 5:00 ~ AM 5:00",
+        "토요일: PM 5:00 ~ AM 5:00",
+        "일요일: PM 5:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "\"북해도 4박 5일 여행의 기분 좋은 시작을 열어준 곳이다! 워낙 유명해서 대기가 좀 있었지만, 한 입 먹는 순간 기다린 보람이 느껴지는 맛이었다. 3인 가족이 술까지 곁들여 실컷 먹었는데도 10만 원 초반대라니, 생각보다 가성비가 훌륭해서 놀랐다. 고기 질이 끝내주고...",
+          "author": "배민채",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "밤 아홉시에 갔는데 웨이팅이 있었습니다.\n좁은식당에 웨이팅까지 있고하니 음식을 즐기기 보다 후다닥 먹고 나가야될거 같아서 아쉬웠어요\n고기 맛은 괜찮으나 가격생각하면 쏘쏘해요",
+          "author": "참마을주민",
+          "time": "5달 전"
+        },
+        {
+          "rating": 2,
+          "text": "3,5,7인이 이동한다면 절대 가지마세요. 무조건 짝수만 들어갑니다. 어디에도 짝수 인원으로만 들어간다는 표지 없습니다. 이런 경우는 처음입니다. 정말 횡포적입니다. 다만 주위 동일 점포가 많으니 잘 선택해서 가세요..본점이라 더 맛있으나요?..\n음..고기 품질은 왜 ...",
+          "author": "김한복",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "ICHIRAN Sapporo Susukino",
+      "cat": "일식",
+      "lat": 43.0561365,
+      "lng": 141.3508939,
+      "buzz": 55,
+      "area": "Chuo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.1",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/hokkaido/sapporo-susukino/",
+      "googleMapsUri": "https://maps.google.com/?cid=1696693790263357061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-3733-3064",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "연말은 연말인가봅니다. 일요일 저녁에 방문했는데 대기가 2시간 이상 예상되어서 대기 잡아놓고 돈키호테 쇼핑 후 방문했습니다! 여자 직원분이 정말 친절하셨고 잘 안내해주셨습니다. 어머니와 함께 방문했는데 후쿠오카 이치란에서 비법소스를 기본으로만 넣었을 때 기름지고 느끼해...",
+          "author": "zudi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스스키노 유명한 라멘집 많은데 웨이팅하기 싫어서 이치란으로왔어요.\n11시도착 2분 기다림ㅋ\n국물이 찐하고 너무 맛있습니다.\n맵기 6으로하니 얼큰하고 해장하기 좋아요.\n담백하고 반숙계란 고소하니 최고에요.",
+          "author": "HAN NA KIM",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우리집 아기들 최애 일본 음식입니다. 아장아장 걷기시작 할때부터 후쿠오카든 오사카든 나고야든 어딜가도 첫 식사와 마지막 식사로 두번 꼭 먹습니다. 이번 삿포로 여행에서도 두번째 방문 했습니다. 아기들이 이치란 먹으러 일본가자고 합니다. 여전히 맛 있습니다. 다음번엔 어...",
+          "author": "MinKi JAMES",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 몬토레 에델호프 삿포로",
+      "cat": "레스토랑",
+      "lat": 43.0644685,
+      "lng": 141.3556164,
+      "buzz": 55,
+      "area": "일본 〒060-0002 北海道札幌市中央区北２条西１丁目１",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "아늑한 객실을 갖춘 세련된 호텔로 레스토랑은 물론 대중탕이 있는 웰니스 센터까지 이용할 수 있습니다.",
+      "summary": "아늑한 객실을 갖춘 세련된 호텔로 레스토랑은 물론 대중탕이 있는 웰니스 센터까지 이용할 수 있습니다.",
+      "websiteUri": "https://www.hotelmonterey.co.jp/edelhof/?utm_source=google&utm_medium=mybusiness&utm_campaign=website_monedl",
+      "googleMapsUri": "https://maps.google.com/?cid=15962390469759463657&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-242-7111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "7년전 혼자 온적이 있는데 가격대비 좋은 기억이 있어 이번에는 5살된 아기와 아내와 함께 왔습니다.\n오래된 호텔이지만 클래식한 인테리어에 매우 관리가 잘 되어있습니다. 위치도 삿포로를 즐기기에 좋습니다.\n직원들도 친절한 편입니다.\n삿포로 온다면 아마 또 여기를 1순위 ...",
+          "author": "Nk Park",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "2년 전 5박 했었습니다.\n조금 낡은듯하지만 클래식한 분위기가 좋고 높은 층수에 숙박하면 경관이 좋습니다\n그리고 대욕장도 만족스럽고 호텔의 위치도 좋습니다.\n무엇보다  조식이 너무 맛있었기에 좋은 기억으로 다시 4박 재방문하였습니다\n하지만 재방문의 큰 이유였던 조식 메...",
+          "author": "구성희",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매일 근교로 나가신다면 삿포로역을 추천드립니다.\n조용하고 이동하기가 편해요\n단, 식사와 쇼핑을 하려면 30분씩 걸어야한다는 단점이...\n숙소는 좋았습니다. 한겨울에도 히팅이 잘되었고 가습기가 있어서 너무 좋았어요\n냉장고 파워가 엄청나게 약한데, 리셉션 옆에있는 만남의장...",
+          "author": "이인화",
+          "time": "4주 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "삿포로 호텔 by",
+      "cat": "바",
+      "lat": 43.0698388,
+      "lng": 141.3575334,
+      "buzz": 45,
+      "area": "Higashi Ward",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "585",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 585건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.granbellhotel.jp/sapporoby/",
+      "googleMapsUri": "https://maps.google.com/?cid=10523562427468545726&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 11-214-0914",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "삿포로역에서 10분정도 걸어야해요. 눈이 많이 와서 수트케이스를 끌고 걷는게 쉽지 않았어요. 그래서 가격이 저렴한거겠죠? 가성비 최고의 호텔입니다.\n방도 넓고 너무 쾌적하고 좋아요, 조식도 다양하고 먹을게 많아요. 모든 일회용품들 넉넉하게 사용하게 되어있고 무엇보다 대...",
+          "author": "킁틍따핳",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "체크인 하는날 눈보라로 택시도 버스도 안다녀서\n길건너 라면집에서 첫 식사를 했네요.\n나름 맛있었습니다.\n밤에는 바로 건너에 있는 마트에서 쇼핑했어요.\n드럭스토어도 같이 있고 11시까지 영업해서\n쇼핑하는 여행객들이 많았어요.\n\n청소얘기가 많았는데 일본 호텔들과 다르게 청...",
+          "author": "츄스",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "로비부터 청결하지 않았구요. 체크인 하는 직원분은 손님이 없어서 그냥 서있는데도 탭으로 셀프 체크인을 하게 했어요. 대욕장에 갈때 방에 있는 수건을 가져가야 했는데 큰수건 작은수건 1개씩만 제공되어서 부족하기도 했고, 불편하기도 헀어요. 대욕장은 좋았어요. 하지만 위치...",
+          "author": "K Lim",
+          "time": "2주 전"
+        }
+      ],
+      "nameOriginal": "삿포로 호텔 by GRANBELL",
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,2961 @@
+{
+  "id": "bangkok",
+  "name": "Bangkok",
+  "nameKo": "방콕",
+  "lat": 13.7563,
+  "lng": 100.5018,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:07.652Z",
+  "brief": [
+    "<strong>Kodtalay The Riverfront Seafood Buffet</strong> is the hottest in Bangkok with Buzz 94. <strong>King Power Mahanakhon</strong> (Buzz 91) and <strong>Pathumwan Princess Hotel</strong> (Buzz 84) follow closely.",
+    "Hot zones in Bangkok: Khet Sathon, Khet Bang Rak, Pathum Wan. <strong>8</strong> places with Buzz 80+.",
+    "Top category in Bangkok: <strong>Restaurant</strong> (17 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Kodtalay The Riverfront Seafood Buffet",
+      "cat": "Seafood",
+      "lat": 13.7143961,
+      "lng": 100.5110752,
+      "buzz": 94,
+      "area": "Khet Sathon",
+      "price": "฿",
+      "priceRange": "฿600~฿800",
+      "rating": "4.9",
+      "reviews": "45.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 45.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 45.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/KodTalay?locale=th_TH",
+      "googleMapsUri": "https://maps.google.com/?cid=15507976099119307269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 82 925 9979",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 2:00 – 11:00 PM",
+        "Tuesday: 2:00 – 11:00 PM",
+        "Wednesday: 2:00 – 11:00 PM",
+        "Thursday: 2:00 – 11:00 PM",
+        "Friday: 2:00 – 11:00 PM",
+        "Saturday: 2:00 – 11:00 PM",
+        "Sunday: 2:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Felt like a small seafood carnival set right along the river. The moment you walk in, the place radiates that relaxed Bangkok riverside charm while ta...",
+          "author": "Richard Isleta",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a popular seafood restaurant that clearly caters to international guests. There are a few steps and rules to follow before dining, which can f...",
+          "author": "Dao Phalida",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "In terms of variety of food, the quality, the freshness and cleanliness, the location and customer service along with the price, Kodtalay The Riverfro...",
+          "author": "Alfred Romeo",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "King Power Mahanakhon",
+      "cat": "Bar",
+      "lat": 13.7237677,
+      "lng": 100.52864849999999,
+      "buzz": 91,
+      "area": "Khet Bang Rak",
+      "price": "฿",
+      "rating": "4.7",
+      "reviews": "28.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 28.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 28.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "A 78-floor mirrored skyscraper used for hotel rooms & retail with a viewing deck",
+      "summary": "A 78-floor mirrored skyscraper used for hotel rooms & retail with a viewing deck at 1,030 feet.",
+      "websiteUri": "https://kingpowermahanakhon.co.th/",
+      "googleMapsUri": "https://maps.google.com/?cid=5665740806921291380&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 677 8721",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was my second time at the Mahakhon Tower and I loved it! I can truly never get bored of this beautiful view over Bangkok. We went there on a Satu...",
+          "author": "nat",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The experience was very good and memorable. The views from the top are amazing, especially of the Bangkok skyline. The glass floor is exciting and a b...",
+          "author": "Debabrat Sharma (debu)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Impressive skywalk observation deck offering stunning views over Bangkok. Even though there are taller buildings like the one at Iconsiam, this place ...",
+          "author": "Ryan GLOBETROTTER",
+          "time": "2 months ago"
+        }
+      ],
+      "nameEn": "vilas",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pathumwan Princess Hotel",
+      "cat": "Korean",
+      "lat": 13.7431972,
+      "lng": 100.53013870000001,
+      "buzz": 84,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "11.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 11.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished lodging with Italian & Korean dining, plus a spa & a rooftop cocktail b",
+      "summary": "Polished lodging with Italian & Korean dining, plus a spa & a rooftop cocktail bar with a terrace.",
+      "websiteUri": "https://www.pprincess.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "googleMapsUri": "https://maps.google.com/?cid=15041261411393447796&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 216 3700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a fantastic stay at the hotel. The room was spacious, nice, clean and comfortable. The staff were warm and attentive, and the overall atmospher...",
+          "author": "Ng Kc",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our family stayed at Pathumwan Princess Hotel during this trip (DATE 2026/2/3-2026/2/7  Booking Number:\n5762795891), and it truly gave us one of the m...",
+          "author": "17_日中",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed at Pathumwan Princess Hotel and it was truly an outstanding 5-star experience. The hotel is luxurious, elegant, and very comfortable, with a...",
+          "author": "meir moshe",
+          "time": "a month ago"
+        }
+      ],
+      "cuisine": "steak_house",
+      "nameEn": "Eat Am Are MBK Center",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Centara Grand & Bangkok Convention Centre at Central World",
+      "cat": "Bar",
+      "lat": 13.747718299999999,
+      "lng": 100.5387477,
+      "buzz": 84,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale high-rise lodging with an outdoor pool, a tennis court & a spa, plus roo",
+      "summary": "Upscale high-rise lodging with an outdoor pool, a tennis court & a spa, plus rooftop dining & bars.",
+      "websiteUri": "http://www.centarahotelsresorts.com/centaragrand/cgcw/",
+      "googleMapsUri": "https://maps.google.com/?cid=14753881233295921716&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 100 1234",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our 3-day family stay at the Centara Grand at CentralWorld has been nothing short of exceptional, largely thanks to the incredible team at the Club Lo...",
+          "author": "sedredine Doubi",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an absolutely outstanding experience at the Club Lounge at Centara Grand at CentralWorld — truly five-star in every sense.\n\nA heartfelt thank y...",
+          "author": "rabz giri",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at this hotel and would happily give it 5 stars. From the moment we arrived, everything was comfortable and well taken care of....",
+          "author": "Peter Li",
+          "time": "2 weeks ago"
+        }
+      ],
+      "nameEn": "Red Sky Bar",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Saxophone Pub & Restaurant",
+      "cat": "Bar",
+      "lat": 13.7636497,
+      "lng": 100.53805489999999,
+      "buzz": 82,
+      "area": "Khet Ratchathewi",
+      "price": "฿",
+      "priceRange": "฿200~฿1,400",
+      "rating": "4.6",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular hangout offering a full bar & regular live jazz & blues performances unt",
+      "summary": "Popular hangout offering a full bar & regular live jazz & blues performances until late.",
+      "websiteUri": "http://www.saxophonepub.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14768729016744348951&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 246 5472",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 2:00 AM",
+        "Tuesday: 6:00 PM – 2:00 AM",
+        "Wednesday: 6:00 PM – 2:00 AM",
+        "Thursday: 6:00 PM – 2:00 AM",
+        "Friday: 6:00 PM – 2:00 AM",
+        "Saturday: 6:00 PM – 2:00 AM",
+        "Sunday: 6:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely place, great atmosphere, good service and great live music. The cocktails were very good and reasonable price considering the place. The menu w...",
+          "author": "Eduardo Salomon Raydan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was looking forward to go to the legendary jazz pub weeks before my arrival in Bangkok. Boy old boy this place did not disappoint. The music, althou...",
+          "author": "Lenthiss Du Pont",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "A Timeless Gem: An Unforgettable Night at Saxophone Pub\n\nIf you're looking for an authentic Bangkok experience that transcends the usual tourist trail...",
+          "author": "Sueb-sakula Tim",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "outdoor_seating": "yes",
+      "smoking": "outside",
+      "nameLocal": "색소폰바",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Anantara Siam Bangkok Hotel",
+      "cat": "Brunch",
+      "lat": 13.740860399999999,
+      "lng": 100.5399556,
+      "buzz": 81,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant rooms & suites in an upscale hotel with 8 dining options, a posh spa & a",
+      "summary": "Elegant rooms & suites in an upscale hotel with 8 dining options, a posh spa & an outdoor pool.",
+      "websiteUri": "https://www.anantara.com/siam-bangkok?utm_source=GoogleMyBusiness&utm_medium=GMB&utm_term=Siam&utm_content=Home&utm_campaign=Google_GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=13954950632957006186&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 126 8866",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Hotel is located near city center close to shopping centers like Siam Paragon, Central World. Close to BTS station. Beautifully decorated interior. Ho...",
+          "author": "Betty Hill",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "As a founder who has spent over 14 years building a brand, I have an immense appreciation for establishments that lead with consistent excellence. Ana...",
+          "author": "Tyffanie Short",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Overall a great visit with great service and a great location. The check in process and staff were wonderful throughout my entire stay though like oth...",
+          "author": "Stephanie Peng",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Peninsula Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.7231212,
+      "lng": 100.5108006,
+      "buzz": 80,
+      "area": "Khet Khlong San",
+      "price": "฿",
+      "rating": "4.7",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxury riverfront hotel with 3 chic restaurants, 2 bars & a posh spa, plus an ou",
+      "summary": "Luxury riverfront hotel with 3 chic restaurants, 2 bars & a posh spa, plus an outdoor pool.",
+      "websiteUri": "https://www.peninsula.com/en/bangkok/5-star-luxury-hotel-riverside?htl=pbk&utm_medium=organic&utm_source=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=6320093061142400311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 020 2888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We recently stayed at The Peninsula Bangkok for our very first visit to Bangkok, and even after seeing several other luxury hotels during our trip, we...",
+          "author": "Iconic Concierge",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Peninsula Bangkok sits comfortably in my top five hotel stays globally. From the moment I arrived, the service and attention to detail from the st...",
+          "author": "Joshua Bayly",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed 3 nights at The Peninsula Bangkok and had a very comfortable and relaxing experience. The service was consistently warm, professional, and a...",
+          "author": "Bagus Teja",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kin Lom Chom Saphan",
+      "cat": "Thai",
+      "lat": 13.766126,
+      "lng": 100.4976464,
+      "buzz": 80,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Khinlomchomsaphan",
+      "googleMapsUri": "https://maps.google.com/?cid=6004122854765418568&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 893 5552",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "The menu looks very exciting, but the food to me tastes like it's geared to western tastes. Beautiful setting on the Chao Phraya River, many staff but...",
+          "author": "Geordie boy lost in Asia",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice place. All food we ordered was delicious. Nice view in the evening for jaopraya river cruses and you can even order cruise from this restaur...",
+          "author": "Pawel",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Is my first visit in this restaurant along the Chaophraya river...\nThe night view is fantastic with all the big dining boats sailing across the river....",
+          "author": "Ricky Hwan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Old Siam Plaza",
+      "cat": "Thai",
+      "lat": 13.745681699999999,
+      "lng": 100.5000172,
+      "buzz": 78,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "rating": "4.2",
+      "reviews": "12.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cheerful, traditional venue with 3 levels of stalls & boutiques selling food, si",
+      "summary": "Cheerful, traditional venue with 3 levels of stalls & boutiques selling food, silks, jewelry & more.",
+      "websiteUri": "https://theoldsiam.co.th/",
+      "googleMapsUri": "https://maps.google.com/?cid=1730564428251516194&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 0156",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: 9:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Old Siam Plaza is a charming and nostalgic stop in Bangkok’s historic old town — a welcome contrast to the big modern malls elsewhere in the city....",
+          "author": "Benji Harrison",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great little stop after the Flower Market!\nI stumbled upon this small plaza after visiting the Flower Market, and it was the perfect place to cool dow...",
+          "author": "Esther Chow",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is silk heaven with many shops on the upper floors catering excellent events wear, particularly for women.\n\nThe clothes are simply exquisit...",
+          "author": "DP",
+          "time": "4 months ago"
+        }
+      ],
+      "cuisine": "coffee_shop",
+      "internet_access": "wlan",
+      "nameEn": "Café Amazon",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kuay Jab Mr. Joe",
+      "cat": "Restaurant",
+      "lat": 13.709182499999999,
+      "lng": 100.5141618,
+      "buzz": 77,
+      "area": "Khet Bang Kho Laem",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.5",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11856941294525804647&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 213 3007",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 4:30 PM",
+        "Tuesday: 7:30 AM – 4:30 PM",
+        "Wednesday: 7:30 AM – 4:30 PM",
+        "Thursday: 7:30 AM – 4:30 PM",
+        "Friday: 7:30 AM – 4:30 PM",
+        "Saturday: 7:30 AM – 4:30 PM",
+        "Sunday: 7:30 AM – 4:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best restaurants I’ve visited in Bangkok. The soup was incredibly flavorful—rich, savory, and perfectly peppery. The crispy pork was outsta...",
+          "author": "willsbubble",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The crispy pork skin here is next level – perfectly crunchy and flavorful, a true highlight of the dish! The kway jap itself is rich and comforting, w...",
+          "author": "Lau Guan Zhen (Sean)",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Michelin-recommended for good reason. Outstanding crispy pork belly with perfect crunch, paired with a rich, deeply comforting pork bone soup. We adde...",
+          "author": "DC",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "noodle;thai",
+      "nameEn": "Mr Joe Crispy Pork",
+      "currency": "THB"
+    },
+    {
+      "name": "Thipsamai Padthai Pratoopee",
+      "cat": "Thai",
+      "lat": 13.7527976,
+      "lng": 100.504823,
+      "buzz": 77,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.2",
+      "reviews": "12.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thipsamai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7605461113463140286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 6666",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: Closed",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I saw this Thai restaurant in Bangkok and ended up having one of the best Pad Thai meals I’ve ever had. I ordered the Pad Thai with jumbo shrimp, and ...",
+          "author": "Obie Rodriguez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "the fried noodle is excellent! very tasty and authentic thai style. and the best of the best was, choice of \"no noodle\" version available. so that i c...",
+          "author": "Giami Lee",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is the most famous Pad Thai in Thailand (at least for me). 🇹🇭🔥\n\nWhen you walk in — or even just wait in the queue — you’ll hear all kinds of l...",
+          "author": "Pakawat Piampatiparn",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "thai",
+      "nameLocal": "팁사마이 팟타이",
+      "nameEn": "Thip Samai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nana Plaza",
+      "cat": "Bar",
+      "lat": 13.7413718,
+      "lng": 100.55330819999999,
+      "buzz": 76,
+      "area": "Khet Khlong Toei",
+      "price": "฿",
+      "rating": "4.1",
+      "reviews": "15.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 15.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://nanaplazabkk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14792938806492497049&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 PM – 2:00 AM",
+        "Tuesday: 7:00 PM – 2:00 AM",
+        "Wednesday: 7:00 PM – 2:00 AM",
+        "Thursday: 7:00 PM – 2:00 AM",
+        "Friday: 7:00 PM – 2:00 AM",
+        "Saturday: 7:00 PM – 2:00 AM",
+        "Sunday: 7:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Looking for nightlife than Nana Plaza has everything to offer you. A variety of restaurants and bars, entertainment options and massages for blocks. T...",
+          "author": "Nakisha Green",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "All there is to find can be found ✨️ 🙌 🤣😂\nCame here just to see what the hype was about. It is definitely an eye-opening experience! The neon light...",
+          "author": "Sashank Upadhaya",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Atmosphere: While some visitors find the interior \"run-down\" or \"deserted\" during the day, others appreciate its quietness compared to the bustling ni...",
+          "author": "Theja Buddhika Rodrigo",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mont NomSod",
+      "cat": "Bakery",
+      "lat": 13.754154199999999,
+      "lng": 100.501137,
+      "buzz": 75,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mont-nomsod.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14524406422905206115&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 224 1147",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 1:00 – 10:00 PM",
+        "Tuesday: 1:00 – 10:00 PM",
+        "Wednesday: 1:00 – 10:00 PM",
+        "Thursday: 1:00 – 10:00 PM",
+        "Friday: 1:00 – 10:00 PM",
+        "Saturday: 1:00 – 10:00 PM",
+        "Sunday: 1:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A true legendary spot! I’ve been coming here since I was young back when the parents still ran the shop and it stayed open until 2 AM with huge queues...",
+          "author": "Putt Te",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Often a crowded spot with people lining up for seats, but this time I managed to walk right in. At first glance, you might wonder what’s so special ab...",
+          "author": "Farangondiet",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Oh, this was amazing experience! We visited Mont Nom Sod in the afternoon. The ladies making the toast behind the counter, a humongous pile of butter ...",
+          "author": "Monty",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "nameEn": "Mont Nomsod",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Centara Watergate Pavilion Hotel Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.751392700000002,
+      "lng": 100.542261,
+      "buzz": 74,
+      "area": "Khet Ratchathewi",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek hotel offering a fitness center, a spa & refined dining, plus a chic rooft",
+      "summary": "Sleek hotel offering a fitness center, a spa & refined dining, plus a chic rooftop bar with DJs.",
+      "websiteUri": "http://www.centarahotelsresorts.com/centara/cwb",
+      "googleMapsUri": "https://maps.google.com/?cid=11145293531983192410&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 625 1234",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a really wonderful stay here as a family.\nThe breakfast spread was excellent, with plenty of options, and the hospitality truly stood out. The ...",
+          "author": "Raghav Kabra",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently stayed at Watergate Pavilion Bangkok Hotel. The hotel is in a prime location, which makes it very convenient for shopping and exploring Ban...",
+          "author": "Namrata Bhagawati",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing stay with a top notch service.\n\nI really loved my stay at this hotel this time I was in Bangkok.\n\nThe drop off point is at Level 1, which is t...",
+          "author": "Marz Across Miles",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amara Bangkok Hotel",
+      "cat": "Bar",
+      "lat": 13.7290317,
+      "lng": 100.5274579,
+      "buzz": 73,
+      "area": "Khet Bang Rak",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale hotel with streamlined rooms, a rooftop infinity pool & a hip bar, plus ",
+      "summary": "Upscale hotel with streamlined rooms, a rooftop infinity pool & a hip bar, plus casual dining.",
+      "websiteUri": "https://bangkok.amarahotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5528136695270616821&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 021 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We stayed at this hotel for 4 days and overall had a very good experience. The hotel itself is beautiful, very clean, and clearly well maintained. The...",
+          "author": "Maria Shman",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were at this hotel two and a half years ago, and now we’ve come back again. The first time we stayed only one night, and they gave us a much better...",
+          "author": "Tamara Ristić",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at Amara Bangkok. The hotel is modern, very clean, and perfectly located — easy to get around the city, yet calm and comfortabl...",
+          "author": "Ginas Daugininkas",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Go-Ang Kaomunkai Pratunam",
+      "cat": "Restaurant",
+      "lat": 13.749586299999999,
+      "lng": 100.5420894,
+      "buzz": 73,
+      "area": "Khet Ratchathewi",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 7.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Straightforward restaurant offering traditional poultry & rice dishes, plus soup",
+      "summary": "Straightforward restaurant offering traditional poultry & rice dishes, plus soups.",
+      "websiteUri": "https://www.facebook.com/GoAngPratunamChickenRice/?ref=bookmarks",
+      "googleMapsUri": "https://maps.google.com/?cid=11429574275127970787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 252 6325",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Tuesday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Wednesday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Thursday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Friday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Saturday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM",
+        "Sunday: 6:00 AM – 2:00 PM, 3:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We chose the non-air-conditioned location and although it was quite busy, the turnover was fast, so we didn’t wait too long. We ordered three servings...",
+          "author": "Mrs. T Journey",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you find yourself wandering the humid, neon-lit streets of Pratunam, your nose will eventually lead you to Go-Ang Kaomunkai. It’s a Bangkok institu...",
+          "author": "Hảo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have visited this restaurant back in 2024. I’m not sure this was my how many visit. Overall the food is good. TBH, I had tried many others chicken r...",
+          "author": "77841978",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Jeh O Chula Banthatthong",
+      "cat": "Thai",
+      "lat": 13.742499599999999,
+      "lng": 100.5225179,
+      "buzz": 73,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.1",
+      "reviews": "8.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 8.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Buzzing, down-to-earth eatery specializing in street food snacks, tom yam & seaf",
+      "summary": "Buzzing, down-to-earth eatery specializing in street food snacks, tom yam & seafood dishes.",
+      "websiteUri": "https://www.facebook.com/RanCeXow/",
+      "googleMapsUri": "https://maps.google.com/?cid=15238757142073429372&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 682 8816",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:00 AM",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 4:00 PM – 12:00 AM",
+        "Sunday: 4:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Jeh O Chula Banthatthong ร้านเจ๊โอว definitely lives up to the hype! The famous Mama noodle hotpot is packed with flavor – rich, spicy, and loaded wit...",
+          "author": "Lau Guan Zhen (Sean)",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "As an experience, ordering a bowl of tom yum loaded with everything — from seafood to crispy pork and instant noodles — is fun and definitely worth tr...",
+          "author": "Nikita Babushkin",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Jeh O Chula is absolutely worth the hype, but be prepared to wait. We waited for around 90 minutes, so I highly recommend downloading the QueQ app in ...",
+          "author": "Loren Andres",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "thai",
+      "nameEn": "Jae O",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "NAAM 1608",
+      "cat": "Thai",
+      "lat": 13.7360369,
+      "lng": 100.50994870000001,
+      "buzz": 72,
+      "area": "Khet Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿200~฿1,200",
+      "rating": "4.6",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/naam1608",
+      "googleMapsUri": "https://maps.google.com/?cid=3060492051798961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 91 936 1632",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is a riverside Thai restaurant with a lovely atmosphere and consistently delicious food. The prices are reasonable, making it a great place for f...",
+          "author": "Tongz NP",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Set directly by the sea, this restaurant offers a deeply relaxing dining experience defined more by atmosphere than by culinary ambition. Open views o...",
+          "author": "TT Medici",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Naam 1608 is surprisingly good. Having a fantastic lunch which is recommended by an English friend. It is hidden away from Chinatown yet walking dista...",
+          "author": "Apichart Dausiri",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "thai",
+      "nameEn": "NAAM 1608",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Somboon Seafood",
+      "cat": "Seafood",
+      "lat": 13.745208000000002,
+      "lng": 100.52389799999999,
+      "buzz": 72,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.somboonseafood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11627939264029982890&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 216 4203",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Somboon Seafood has been my family’s number one favorite seafood restaurant in Bangkok since 1998.\n\nWe have been coming here for years, and the qualit...",
+          "author": "Riza Saputra",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "very good authentic Thai Chinese food. the food was delicious and the portion was genrousous. we especially loved the curry crab and the chilli crab. ...",
+          "author": "Sam Goh SE",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Chinese Thai owner started the yummy restaurant since 1969. It's a hot spot with terrific food especially its curry crab. Local Thai told me Singapore...",
+          "author": "Albert Liou",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "cuisine": "seafood",
+      "nameEn": "Somboon Seafood",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sindhorn Kempinski Hotel Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.736727700000001,
+      "lng": 100.5439428,
+      "buzz": 71,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.8",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plush, contemporary hotel offering a bar & a restaurant, plus an infinity pool &",
+      "summary": "Plush, contemporary hotel offering a bar & a restaurant, plus an infinity pool & a fitness center.",
+      "websiteUri": "https://www.kempinski.com/en/sindhorn-hotel?utm_medium=organic&utm_source=google&utm_campaign=KIBKK3&utm_content=gmb&source=S308962248",
+      "googleMapsUri": "https://maps.google.com/?cid=487671488644984313&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 095 9999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dear Management and Team at Sindhorn Kempinski Hotel Bangkok,\nI am writing this letter to express my sincere gratitude and appreciation for the outsta...",
+          "author": "CHAS LEE",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a wonderful dining experience at Flourish – Sindhorn Kempinski.\nSpecial thanks to Visuda (Mod) for her exceptional service — extremely attentive, ...",
+          "author": "Songwit Ngamsinpasthien",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a truly wonderful stay at this hotel. The service provided by all staff members was exceptional from start to finish. From the very moment we s...",
+          "author": "Pradini Sugiharto",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Factory Coffee - BKK",
+      "cat": "Cafe",
+      "lat": 13.7569298,
+      "lng": 100.53461399999999,
+      "buzz": 71,
+      "area": "Khet Ratchathewi",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.5",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.factorybkk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2821489783822483826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 80 958 8050",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:30 PM",
+        "Tuesday: 8:00 AM – 3:30 PM",
+        "Wednesday: 8:00 AM – 3:30 PM",
+        "Thursday: 8:00 AM – 3:30 PM",
+        "Friday: 8:00 AM – 3:30 PM",
+        "Saturday: 8:00 AM – 3:30 PM",
+        "Sunday: 8:00 AM – 3:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is phenomenal!\nI first saw it on YouTube and wanted to try it however the location was a bit inconvenient and the queue was so long that we...",
+          "author": "Hazal",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "UPDATE: we went back to give it another shot and the coffee is good… I think if your very basic with you coffee order in general try to stay away from...",
+          "author": "Farwah Sheikh",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "i ordered the salted egg croissant, mrs. cold, and supreme. everything was really good, especially the drinks! the milk in both drinks was super cream...",
+          "author": "Nidyati",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "nameEn": "Factory",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nai Ek Roll Noodle",
+      "cat": "Restaurant",
+      "lat": 13.7401053,
+      "lng": 100.5099369,
+      "buzz": 71,
+      "area": "Khet Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7584758512616911578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 226 4651",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Was walking by and saw it was packed with locals at 8AM. Decided to stop in for a quick bite.\n\nGood lord. Whoever said “I want soup for breakfast” - m...",
+          "author": "jade mark",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nai Ek Roll Noodles is Yaowarat boiled down to one dependable bowl. By 1989 it was already running from Soi Yaowarat 9, turning out guay jub with the ...",
+          "author": "Loo Yeo",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nak Ek's roll noodles are a must-try! The broth is peppery and flavorful, and the noodles have that perfect chewy texture. I especially enjoyed the po...",
+          "author": "Irene Tin (TinTin)",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "chinese",
+      "nameEn": "Kuay Jab Nai Ek",
+      "currency": "THB"
+    },
+    {
+      "name": "Capella Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.713104699999999,
+      "lng": 100.5110225,
+      "buzz": 70,
+      "area": "Khet Sathon",
+      "price": "฿",
+      "rating": "4.8",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant riverfront hotel featuring 2 restaurants, a bar & a tearoom, plus an out",
+      "summary": "Elegant riverfront hotel featuring 2 restaurants, a bar & a tearoom, plus an outdoor pool & a spa.",
+      "websiteUri": "https://www.capellahotels.com/en/capella-bangkok?utm_source=google&utm_medium=gmb&utm_campaign=CapellaBangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=3618450629827623144&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 098 3888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went to try their Valentine’s lunchtime set and really enjoyed the experience.\nThe savory dishes were excellent — well balanced, refined, and definite...",
+          "author": "Kantawat Yeh",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited Capella Bangkok today with my friends rather spontaneously. We were simply looking for a place to enjoy some drinks, as many places were clo...",
+          "author": "Boosarakorn Saelee",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stayed here for my birthday with my wife in October last year. I wanted a special memorable birthday and that’s exactly what I got. The staff are incr...",
+          "author": "Dom",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hong Sieng Kong",
+      "cat": "Cafe",
+      "lat": 13.7347953,
+      "lng": 100.5115915,
+      "buzz": 70,
+      "area": "Khet Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/hongsiengkong",
+      "googleMapsUri": "https://maps.google.com/?cid=3133854231122515847&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 95 998 9895",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 10:00 AM – 8:00 PM",
+        "Wednesday: 10:00 AM – 8:00 PM",
+        "Thursday: 10:00 AM – 8:00 PM",
+        "Friday: 10:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We visited Hong Sieng Kong in Talat Noi after seeing it recommended in several guides and social media posts. The place has quite a lot of hype, so we...",
+          "author": "Alexander Cillan",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant offers a relaxing and inviting ambiance, made even more special by its beautiful view of the river. We were seated right beside it, whi...",
+          "author": "Ramie Shean Pradas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Strictly 1 order per person. We didn’t have high expectations but surprisingly, the creme brulee was really good. We paid 320 THB (~600 PHP) for the b...",
+          "author": "Krystyna Palafox",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "breakfast;cake;coffee_shop;oriental",
+      "internet_access": "wlan",
+      "nameLocal": "홍시엥꽁",
+      "nameEn": "Hong Sieng Kong",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Central Park Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.728526899999999,
+      "lng": 100.5371419,
+      "buzz": 70,
+      "area": "Khet Bang Rak",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.centralparkbangkok.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16967850050701664316&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 407 0111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came into the Central Park Bangkok with zero expectations, and it absolutely blew me away. A true modern-day retail masterpiece.\n\nYes, it has every ...",
+          "author": "Bernie",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "My Experience at Central Park Mall – Bangkok 🇹🇭\n\nDuring my visit to Bangkok, I made a memorable stop at Central Park Bangkok, one of the city’s refi...",
+          "author": "M. Ahmed",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Central Park Dusit 🌿🍽️\nI really love the atmosphere of the dining area here. There are plenty of restaurants, the layout is easy to walk around, and...",
+          "author": "Mieispalmmie",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sky Bar",
+      "cat": "Bar",
+      "lat": 13.721423099999999,
+      "lng": 100.5168806,
+      "buzz": 69,
+      "area": "Khet Bang Rak",
+      "price": "฿",
+      "rating": "3.9",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 6.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Rooftop cocktail bar located on the 63rd floor of a 250m-high skyscraper & hotel",
+      "summary": "Rooftop cocktail bar located on the 63rd floor of a 250m-high skyscraper & hotel with city views.",
+      "websiteUri": "http://www.lebua.com/sky-bar",
+      "googleMapsUri": "https://maps.google.com/?cid=6421553283667762893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 624 9555",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:30 AM",
+        "Tuesday: 5:00 PM – 12:30 AM",
+        "Wednesday: 5:00 PM – 12:30 AM",
+        "Thursday: 5:00 PM – 12:30 AM",
+        "Friday: 5:00 PM – 12:30 AM",
+        "Saturday: 5:00 PM – 12:30 AM",
+        "Sunday: 5:00 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The view was breathtaking and I did not know beforehand that The Hangover 2 was filmed here, which is a fun detail that probably attracts many visitor...",
+          "author": "Michael",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The views from rooftop were amazing. Make sure you visit at the right hour to see the sunset and then move to other side of the rooftop when it gets d...",
+          "author": "Taha Hosseini",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "I've had a very disappointing experience here. I wouldn't visit again.  It started with a 10 min  queue/wait just to use the elevator. Apon arriving a...",
+          "author": "paul forsdike",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameEn": "Sky Bar",
+      "currency": "THB",
+      "priceLevel": 4
+    },
+    {
+      "name": "BaanPuen Café & Creative Space",
+      "cat": "Cafe",
+      "lat": 13.7713261,
+      "lng": 100.48037780000001,
+      "buzz": 67,
+      "area": "Khet Bangkok Noi",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.9",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61552276964051&mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=15593646453923999750&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 93 256 1451",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 7:00 PM",
+        "Tuesday: 10:30 AM – 7:00 PM",
+        "Wednesday: 10:30 AM – 7:00 PM",
+        "Thursday: 10:30 AM – 7:00 PM",
+        "Friday: 10:30 AM – 7:00 PM",
+        "Saturday: 10:30 AM – 8:00 PM",
+        "Sunday: 10:30 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great creative space and cafe around Bangkok! From painting your own canvas to creating beaded accessories, from designing your own shirt to taking a ...",
+          "author": "Jaymee Sablaya",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I love coming here and paint all day !\nThe beautifull setting with vegetation and misty atmosphere is really inspiring.\nThey have different sizes of c...",
+          "author": "Laurent Demettre",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Coffee soso, cake good but they have art activities for free paint if u buy all their stuff for painting like tshirt , canvas. Good for kids and so ma...",
+          "author": "Nuttawan K. (cherry)",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nouvo City Hotel - โรงแรมนูโว ซิตี",
+      "cat": "Indian",
+      "lat": 13.7627875,
+      "lng": 100.4994304,
+      "buzz": 67,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual rooms & suites in a relaxed hotel featuring a rooftop pool & bar, plus 2 ",
+      "summary": "Casual rooms & suites in a relaxed hotel featuring a rooftop pool & bar, plus 2 halal restaurants.",
+      "websiteUri": "https://www.nouvocityhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=476143131538209370&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 282 7500",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We recently stayed at this hotel and it was one of the best stays we have ever had. The hotel is conveniently located near the Chao Phraya river so ea...",
+          "author": "Zayd B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Top Class Hotel\nSpent 5 days over the Christmas break at this amazing hotel.\nThe staff were fantastic from the moment the taxi arrived at the door inc...",
+          "author": "Elyaas Makki",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a good three night stay here. The room was good. Although it was a superior twin, we didn't realise there was no window, a small frosted one in th...",
+          "author": "Heather Eves",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Siam@Siam Design Hotel Bangkok",
+      "cat": "Bar",
+      "lat": 13.7474361,
+      "lng": 100.52697219999999,
+      "buzz": 67,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip lodging with sleek, colorful rooms, buzzy bars & rooftop dining, plus a pool",
+      "summary": "Hip lodging with sleek, colorful rooms, buzzy bars & rooftop dining, plus a pool with city views.",
+      "websiteUri": "https://www.siamatsiam.com/bangkok/?utm_content_GMB",
+      "googleMapsUri": "https://maps.google.com/?cid=11776921437725108806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 217 3000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Siam @ Siam Design Hotel is a total mood. It’s that rare \"urban sanctuary\" tucked into a trendy neighborhood, perfectly placed right by the BTS Skytra...",
+          "author": "Robert Wonneberger",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "5*****Stars: The hotel itself, location and the rooms were artfully unique and charming.\n\n4**** Stars: (I do not fault the rest of the staff for this ...",
+          "author": "Victoria Westmoreland",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "We stayed one night at the Siam Design Hotel in Bangkok. The room and bathroom were clean, spacious, and well maintained. Unfortunately, the room was ...",
+          "author": "Marty",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baan Kuay Tiew Ruathong",
+      "cat": "Restaurant",
+      "lat": 13.765751799999999,
+      "lng": 100.5394974,
+      "buzz": 66,
+      "area": "Khet Phaya Thai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10102067303692698210&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 86 422 4932",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 9:00 AM – 8:30 PM",
+        "Wednesday: 9:00 AM – 8:30 PM",
+        "Thursday: 9:00 AM – 8:30 PM",
+        "Friday: 9:00 AM – 8:30 PM",
+        "Saturday: 9:00 AM – 8:30 PM",
+        "Sunday: 9:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Probably one of the best Thai boat noodles restaurants in the area.\n\nIt was our first try on the authentic style Thai boat noodles (given our first im...",
+          "author": "Nathanael Y",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came to this place while there was a promo THB 18/bowl, lucky me. The room was so full at dinner time.\nI love the concept. They serve noodles in small...",
+          "author": "Rbw dinata",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Grub 🍜 🍜 🍜\nDricka\nPrice 🔪\nVibes 🏮 🏮 🏮\nLook-out 🙇 🙇 🙇 🙇\nSpot\nOverall 🏆 🏆 🏆\n\nOriginal boat noodles that origin from this place as per folk...",
+          "author": "Benedict Chan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameEn": "Ruathong noodle",
+      "currency": "THB"
+    },
+    {
+      "name": "K. Panich Sticky Rice",
+      "cat": "Restaurant",
+      "lat": 13.7520958,
+      "lng": 100.4983613,
+      "buzz": 65,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple storefront, open since 1947, known for classic Thai desserts, particularl",
+      "summary": "Simple storefront, open since 1947, known for classic Thai desserts, particularly mango sticky rice.",
+      "websiteUri": "https://www.facebook.com/Kor-Panich-193628510706972",
+      "googleMapsUri": "https://maps.google.com/?cid=1879480900184167701&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 221 3554",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 5:00 PM",
+        "Friday: 7:00 AM – 5:00 PM",
+        "Saturday: 7:00 AM – 5:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is recognized by The Michelin Guide's Bib Gourmand.\nAs of February 2026, their Mango Sticky Rice costs 130THB.\n\nVery different from the Man...",
+          "author": "Crystallene Grace Ragot",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I found this small little shop  in Bangkok that serves mango sticky rice, and I’m really glad I stopped by. I originally saw it online, and apparently...",
+          "author": "Obie Rodriguez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Overall really tasty, yet NGL, I’ve had mango sticky rice in Thailand that was even better. The sticky rice was soft, moist, and not dry at all, and t...",
+          "author": "Annisa Arifin",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "noodle",
+      "currency": "THB"
+    },
+    {
+      "name": "Akara Sky Hanuman Bangkok",
+      "cat": "Bar",
+      "lat": 13.742032499999999,
+      "lng": 100.54625150000001,
+      "buzz": 65,
+      "area": "58fl.-61fl",
+      "price": "฿",
+      "rating": "4.5",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://akaraskyhanuman.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6533284287355372917&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 888 6332",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My family and I enjoyed a wonderful sunset dinner at Akara Sky Hanuman, and it truly exceeded our expectations. The skyline view was stunning, and we ...",
+          "author": "SJnMD",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time to try this roof top and it did not disappoint. It was close to our hotel so we decided to give it a try at 11pm. There is an entrance fee ...",
+          "author": "jay matta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Entrance is a but tricky, would have to walk all the way into the next building then take the escalator down. Check in at the reception and the staff ...",
+          "author": "dontwaitdate",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "internet_access": "wlan",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "On Lok Yun",
+      "cat": "Restaurant",
+      "lat": 13.746988499999999,
+      "lng": 100.50063089999999,
+      "buzz": 64,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic Western & Asian breakfast & brunch dishes served in a humble, old-school",
+      "summary": "Classic Western & Asian breakfast & brunch dishes served in a humble, old-school restaurant.",
+      "websiteUri": "https://www.facebook.com/onlokyun/",
+      "googleMapsUri": "https://maps.google.com/?cid=7367601749156057973&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 85 809 0835",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 2:30 PM",
+        "Tuesday: 6:00 AM – 2:30 PM",
+        "Wednesday: 6:00 AM – 2:30 PM",
+        "Thursday: 6:00 AM – 2:30 PM",
+        "Friday: 6:00 AM – 2:30 PM",
+        "Saturday: 6:00 AM – 2:30 PM",
+        "Sunday: 6:00 AM – 2:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A true Bangkok classic with amazing food\n\nOn Lok Yun is a wonderful old-school restaurant that gives you a real taste of classic Thai breakfast cultur...",
+          "author": "Abdulaziz Karimy",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Finally got to try this popular old school style Thai coffee shop. There was a queue when I arrived but with a queue card system and two floors of din...",
+          "author": "C K Leong (Ah Leong San)",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "01/November/2025\nHad coffee & toast here, was good. Long queue cleared relatively fast & well organized. 2 levels of dining area. Wanted to takeaway t...",
+          "author": "T greensake",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameEn": "On Lok Yun",
+      "currency": "THB"
+    },
+    {
+      "name": "NANA Coffee Roasters Ari",
+      "cat": "Cafe",
+      "lat": 13.7826347,
+      "lng": 100.54198,
+      "buzz": 64,
+      "area": "Khet Phaya Thai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern spot in a funky building, offering roasting lessons & beans from around t",
+      "summary": "Modern spot in a funky building, offering roasting lessons & beans from around the world.",
+      "websiteUri": "http://www.nanacoffeeroasters.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5348182387316994536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:00 PM",
+        "Tuesday: 7:00 AM – 6:00 PM",
+        "Wednesday: 7:00 AM – 6:00 PM",
+        "Thursday: 7:00 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had the pleasure of brunching at Nana Coffee during our stay in Bangkok, and we even returned a second time. The place is magnificent: a beautiful ...",
+          "author": "Laurent Ibanez",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were looking for a breakfast place with good coffee and delicious breakfast meal, and NANA Coffee Roasters Ari did not disappoint! Apart from the e...",
+          "author": "Arnold Mendoza",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "★★★★☆ (4/5)\n\nNana Coffee Roasters near Ari Station is so famous it almost feels like a celebrity cafe. I’ve occasionally ordered their drip coffee bag...",
+          "author": "yesran",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Mercury Ville @ Chidlom",
+      "cat": "Restaurant",
+      "lat": 13.743445399999999,
+      "lng": 100.5441462,
+      "buzz": 64,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.2",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip, contemporary mall featuring trendy fashion boutiques, restaurants & a rooft",
+      "summary": "Hip, contemporary mall featuring trendy fashion boutiques, restaurants & a rooftop bar.",
+      "websiteUri": "https://www.themercuryville.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3585121809883875254&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 658 6218",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It’s been over a decade since my last visit, and I was pleasantly surprised by how much Mercury Tower has changed. The place now feels lively and full...",
+          "author": "Joey NoProblem",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Max Exchange is now open in The Mercury Ville 3 Floor, - BTS  Chidlom Station ,Visit our new branch for competitive rates and professional currency ex...",
+          "author": "Max Exchange 1999",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mercury Ville (เมอร์คิวรี่ วิลล์) at Chidlom is a modern shopping mall located in the heart of Bangkok. It offers a variety of shopping, dining, and l...",
+          "author": "Hathairat Samaikul",
+          "time": "a year ago"
+        }
+      ],
+      "takeout": true,
+      "cuisine": "thai",
+      "smoking": "no",
+      "nameEn": "Kalpapruek",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Raan Jay Fai",
+      "cat": "Thai",
+      "lat": 13.7525912,
+      "lng": 100.50481889999999,
+      "buzz": 64,
+      "area": "Khet Phra Nakhon",
+      "price": "฿",
+      "rating": "3.6",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 5.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/jayfaibangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=15540702247320146498&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 223 9384",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 9:00 AM – 7:30 PM",
+        "Thursday: 9:00 AM – 7:30 PM",
+        "Friday: 9:00 AM – 7:30 PM",
+        "Saturday: 9:00 AM – 7:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was nearby and noticed there were only five people in line, so I decided to queue up. From waiting to ordering, eating, and paying, the whole experi...",
+          "author": "DJ Mosaken",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I arrived aroud 11am and the queue was shown on the picture. Good thing, the daughter was listing our pre order menu. If you queue long, get some fres...",
+          "author": "Cindyani Lauw",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Jay Fai’s crab omelette is legendary—a mountain of crab, worth the 45-min wait. But more than the meal, it’s the passion you taste. That fire needs to...",
+          "author": "Chan May May",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "cuisine": "thai",
+      "nameEn": "Raan Jay Fai",
+      "currency": "THB",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pa Nee Kung Chae Nam Pla",
+      "cat": "Seafood",
+      "lat": 13.7428894,
+      "lng": 100.5237008,
+      "buzz": 63,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://lin.ee/M7WSF4x1",
+      "googleMapsUri": "https://maps.google.com/?cid=15588411079948792466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 90 646 9224",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 4:00 – 9:00 PM",
+        "Wednesday: 4:00 – 9:00 PM",
+        "Thursday: 4:00 – 9:00 PM",
+        "Friday: 4:00 – 9:00 PM",
+        "Saturday: 4:00 – 9:00 PM",
+        "Sunday: 4:00 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Honestly the best marinated seafood I’ve ever had! Super fresh shrimp and oysters with an amazing sauce - wrapping it with perilla leaves and onions w...",
+          "author": "Andy Guacamole",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time trying raw shrimp (got the combo with salmon). Liked it quite a bit! I don't think the sauce was too spicy but I am also fairly used to Tha...",
+          "author": "Pietro",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super fresh shrimp, bold flavors, and pairs perfectly with herbs 🌿\nDefinitely worth trying if you’re around Chula! Loved how refreshing and well-seas...",
+          "author": "Vanna Pham",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Centara Life Hotel Bangkok Phra Nakhon",
+      "cat": "Restaurant",
+      "lat": 13.761678799999999,
+      "lng": 100.50412229999999,
+      "buzz": 63,
+      "area": "Phantom",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Laid-back hotel featuring an outdoor pool & a fitness room, along with an airy r",
+      "summary": "Laid-back hotel featuring an outdoor pool & a fitness room, along with an airy restaurant.",
+      "websiteUri": "https://www.centarahotelsresorts.com/centra/cbp",
+      "googleMapsUri": "https://maps.google.com/?cid=17573329859420819607&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 022 6336",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a great experience at Centara Life Bangkok Phra Nakhon. The bar atmosphere was relaxed and welcoming, and the drinks were excellent — I especial...",
+          "author": "Taksin No. 1",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We stayed at this hotel on our first night arriving in Bangkok, and overall it was a good experience and value for the price. The gym was decent — sma...",
+          "author": "Erika Gudnason",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a great Time here! Really good Service and clean and modern Rooms! I can fully recommend it for Business and for Holiday Trips! I always come ba...",
+          "author": "Felix Schulze",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rosewood Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.743345500000002,
+      "lng": 100.54896269999999,
+      "buzz": 61,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale hotel offering luxury quarters, 2 restaurants & a trendy bar, plus a poo",
+      "summary": "Upscale hotel offering luxury quarters, 2 restaurants & a trendy bar, plus a pool & a spa.",
+      "websiteUri": "https://www.rosewoodhotels.com/en/bangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=8558863544405539321&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 080 0088",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our stay at Rosewood Bangkok was nothing short of exceptional. From the moment we arrived, the level of service, courtesy, and attention to detail was...",
+          "author": "k Escribano",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Average start, impeccable finish. In a city where 5 star hotels can be $100 or less a night, charging 4-5 times that should really stand out, and Rose...",
+          "author": "Arun A",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "🌿 SENSE OF PLACE\n\nAn exceptional stay from start to finish.\nRosewood Bangkok perfectly balances contemporary luxury with Thai soul. The design is str...",
+          "author": "PRISMA Consulting",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baan Suan Sathon",
+      "cat": "Thai",
+      "lat": 13.7195684,
+      "lng": 100.55131329999999,
+      "buzz": 59,
+      "area": "Khet Sathon",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100063890090273&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=11289889600224676308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 99 282 4777",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 11:00 PM",
+        "Tuesday: 10:30 AM – 11:00 PM",
+        "Wednesday: 10:30 AM – 11:00 PM",
+        "Thursday: 10:30 AM – 11:00 PM",
+        "Friday: 10:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 8:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "This place truly stands out for its exceptional atmosphere. The garden is beautifully designed, lush, and unique — a very special setting that clearly...",
+          "author": "Murataki T",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I've read other people's reviews prior to coming here and it was pretty mixed. I was a bit skeptical prior to coming but after giving this place a try...",
+          "author": "Tom Nguyen",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definitely recommend this place — it feels like paradise. Lush vegetation, statues, birds, and fish everywhere create a very pleasant and relaxing atm...",
+          "author": "Desislava Dimitrova",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameEn": "Baan Suan Sathorn",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Quarter Hua Lamphong by UHG",
+      "cat": "Chinese",
+      "lat": 13.7374762,
+      "lng": 100.51540849999999,
+      "buzz": 59,
+      "area": "Khet Samphanthawong",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish rooms & suites in a slick hotel with Chinese dining & 2 bars, plus a poo",
+      "summary": "Stylish rooms & suites in a slick hotel with Chinese dining & 2 bars, plus a pool, a gym & a spa.",
+      "websiteUri": "http://www.quarterhualamphong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7861415625989440574&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 092 7999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place on the very edge of Chinatown that offers clean affordable rooms and great service. A 3 minutes walk to the mrt and steps from Yaowarat Rd...",
+          "author": "James Hann",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The rooms are spacious and the beds are comfortable. However, the Superior Room has only one small window facing the car park, which makes the room fe...",
+          "author": "Eric Chin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Rooms were okay size. Simple mini fridge. Had all the necessary amenities. Room had a small window but if your on the lower floors, your looking at th...",
+          "author": "William Lau",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Copper Beyond Buffet Gaysorn Amarin",
+      "cat": "Restaurant",
+      "lat": 13.743693799999999,
+      "lng": 100.5413349,
+      "buzz": 57,
+      "area": "3F-s07 502",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/CopperBeyondBuffet",
+      "googleMapsUri": "https://maps.google.com/?cid=14382095416208227983&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 61 140 1819",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Tuesday: 11:30 AM – 2:00 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Wednesday: 11:30 AM – 2:00 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Thursday: 11:30 AM – 2:00 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Friday: 11:30 AM – 2:00 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Saturday: 12:30 – 2:30 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM",
+        "Sunday: 12:30 – 2:30 PM, 5:00 – 7:00 PM, 7:30 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "this is a buffet with excellent quality! despite the wait at outside and a little mess during admission. first of the it's very spacious inside, so ev...",
+          "author": "Giami Lee",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Finally checked out them after seeing it all over social media & YouTube 😮‍💨✨ The hype is real.\n\nBooked Pack A through HungryHub (super popular in T...",
+          "author": "Zozo",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I enjoyed eating here even though I didn't get my money worth because I didn't eat much. The food was well presented for a buffet. It was like eating ...",
+          "author": "Tak Yeung",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Market Bangkok",
+      "cat": "Restaurant",
+      "lat": 13.7477612,
+      "lng": 100.5412712,
+      "buzz": 57,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4.1",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual, trendy mall offering fashion boutiques, restaurants & cafes, plus a bust",
+      "summary": "Casual, trendy mall offering fashion boutiques, restaurants & cafes, plus a bustling food court.",
+      "googleMapsUri": "https://maps.google.com/?cid=165576976950314130&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 209 5555",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The Market Bangkok: New Mall, Prime Location, Bright Future Ahead!\nThe Market Bangkok (เดอะมาร์เก็ต แบ็งค็อก) is a shopping destination that still fee...",
+          "author": "Toon Tran",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is a relatively new shopping mall but the mall does not seem to have it's full complement of tenants. Some shop space is still vacant during my v...",
+          "author": "Dennis Tan",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "The mall was currently undergoing renovation the time i passed by. The location of the mall was actually very good as it is situated in an area with o...",
+          "author": "Jerome Abad",
+          "time": "8 months ago"
+        }
+      ],
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "BBQ RoofTop River View",
+      "cat": "Restaurant",
+      "lat": 13.7396479,
+      "lng": 100.500344,
+      "buzz": 55,
+      "area": "Khet Samphanthawong",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100095313998321&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=2342567601280569335&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 789 9545",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 PM – 12:00 AM",
+        "Tuesday: 3:00 PM – 12:00 AM",
+        "Wednesday: 3:00 PM – 12:00 AM",
+        "Thursday: 3:00 PM – 12:00 AM",
+        "Friday: 3:00 PM – 12:00 AM",
+        "Saturday: 3:00 PM – 12:00 AM",
+        "Sunday: 3:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "❣️🙌 ❣️Rare find 🔝 🔝 🔝\n👉👉👉  do you want to go out and eat like you dream you would ? 😋💓😎 It’s the place to be. An unforgettable evening with ...",
+          "author": "Susanne Prahl",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Moo Krata experience with average taste and 100% good vibes. Recommend to come before sunset. No reservation available here. Walk-in only.\n\nThe taste ...",
+          "author": "Visanu Kadanchak",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A MUST in Bangkok. Not only is quite affordable, but the views while eating are amazing (mostly if you're on the 3rd floor). It's a buffet so you can ...",
+          "author": "mery",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "cuisine": "thai",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chula 50 Kitchen",
+      "cat": "Thai",
+      "lat": 13.734214800000002,
+      "lng": 100.5273656,
+      "buzz": 55,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100089610135872&locale=th_TH",
+      "googleMapsUri": "https://maps.google.com/?cid=10178305840772027972&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 87 295 5929",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 7:00 PM",
+        "Tuesday: 7:00 AM – 7:00 PM",
+        "Wednesday: 7:00 AM – 7:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Wanted to visit this place last October 25 for dinner but they were closed at 7pm.\n\nThis time, I managed to come before the crowd builds up, around 10...",
+          "author": "Joshua Wong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This Thai restaurant is authentic! The tom yum soup is packed with ingredients, sour and spicy, and it’s so addictive. The yellow curry with shrimp is...",
+          "author": "罗兰",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I'd had this place saved for a long time, and when I arrived at 1 pm, the line outside was packed with people, including many locals.\n\nI recommend the...",
+          "author": "Mona",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameEn": "Chula 50 Kitchen",
+      "currency": "THB"
+    },
+    {
+      "name": "Som Som Seafood",
+      "cat": "Seafood",
+      "lat": 13.7466887,
+      "lng": 100.5237356,
+      "buzz": 54,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "priceRange": "฿400~฿600",
+      "rating": "4.3",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.wongnai.com/restaurants/393576lQ-%E0%B8%AA%E0%B9%89%E0%B8%A1%E0%B8%AA%E0%B9%89%E0%B8%A1-%E0%B8%8B%E0%B8%B5%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94",
+      "googleMapsUri": "https://maps.google.com/?cid=5617696477233151&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 98 996 5328",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:30 – 10:00 PM",
+        "Tuesday: 12:30 – 10:00 PM",
+        "Wednesday: Closed",
+        "Thursday: 12:30 – 10:00 PM",
+        "Friday: 12:30 – 10:00 PM",
+        "Saturday: 12:30 – 10:00 PM",
+        "Sunday: 12:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My visit to Somsom Seafood was an absolute delight. I tried the crabmeat curry, cheese scallops, and salted egg squid, and every dish impressed me wit...",
+          "author": "Annisa Shalsa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Som Som, a well-known Thai restaurant situated in the city center, carries the Chinese name \"Song Song Restaurant.\" The venue features a vibrant orang...",
+          "author": "Happitel Apartment",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re looking for a place that serves fresh seafood with bold flavors, Som Som Seafood is a must-visit! The highlight for me was their curry crab—...",
+          "author": "YippieYaYa",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameEn": "Tao Huai Jae Noi",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nueng Nom Nua Banthat Thong",
+      "cat": "Bakery",
+      "lat": 13.7422279,
+      "lng": 100.52293189999999,
+      "buzz": 52,
+      "area": "Pathum Wan",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/nueng.nom.nua/",
+      "googleMapsUri": "https://maps.google.com/?cid=5829930960288491277&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 093 9111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 1:00 AM",
+        "Tuesday: 4:00 PM – 1:00 AM",
+        "Wednesday: 4:00 PM – 1:00 AM",
+        "Thursday: 4:00 PM – 1:00 AM",
+        "Friday: 4:00 PM – 1:00 AM",
+        "Saturday: 4:00 PM – 1:00 AM",
+        "Sunday: 4:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stopped by Nueng Nom Nua (Banthat Thong) and it definitely lives up to the hype. The toast was crispy on the outside and soft inside, paired perfectly...",
+          "author": "Lau Guan Zhen (Sean)",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nueng Nom Nua completely lived up to the hype.\n\nThe flavoured milk drinks were the standout. Smooth, rich, and perfectly balanced without being overly...",
+          "author": "Robin Soon",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I recently visited Nueng Nom Nua and had a mixed experience. The bread was not bad and had a nice fragrance, and I really enjoyed the variety of sauce...",
+          "author": "Ronald",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Nueng Nom Nua (Banthat Thong)",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Royal Benja Hotel",
+      "cat": "Thai",
+      "lat": 13.7450485,
+      "lng": 100.55464169999999,
+      "buzz": 52,
+      "area": "39 ถนน สุขุมวิท ซอย 5 แขวง คลองตันเหนือ Watthana",
+      "price": "฿",
+      "rating": "4",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant high-rise hotel offering an outdoor pool, a restaurant & a lobby bar, pl",
+      "summary": "Elegant high-rise hotel offering an outdoor pool, a restaurant & a lobby bar, plus breakfast.",
+      "websiteUri": "https://www.royalbenjahotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14783424578807116989&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 2 655 2920",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We stayed at Royal Benja Hotel in Bangkok and had a mixed but overall decent experience.\n\nThe location is very good and convenient, especially for sho...",
+          "author": "Abhishek Patil",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "BEWARE OF THE SNEAKY CHARGES LIKE A SCAM!!!!!\n\nWhen we booked the room through Agoda, we did not request an extra bed. However, the system somehow add...",
+          "author": "Son Vu",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "We stayed at Royal Benja Hotel as a group of three. At first glance, the hotel looks good and offers most of the basic amenities you would expect. Our...",
+          "author": "Bala Bhargav Rao Yellumahanthi (Balu)",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "LV The Place Bangkok - Le Café Louis Vuitton",
+      "cat": "Cafe",
+      "lat": 13.7439979,
+      "lng": 100.5413947,
+      "buzz": 52,
+      "area": "5th Floor Gaysorn Amarin",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "956",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 956 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://th.louisvuitton.com/tha-th/magazine/articles/lv-the-place-bangkok",
+      "googleMapsUri": "https://maps.google.com/?cid=2119687589987002712&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 98 279 5240",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:30 PM",
+        "Tuesday: 10:00 AM – 7:30 PM",
+        "Wednesday: 10:00 AM – 7:30 PM",
+        "Thursday: 10:00 AM – 7:30 PM",
+        "Friday: 10:00 AM – 7:30 PM",
+        "Saturday: 10:00 AM – 7:30 PM",
+        "Sunday: 10:00 AM – 7:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited both LV and Dior cafe. The experience in LV cafe really stands out in many aspects. The limited seatings for the cafe is exclusive and makes i...",
+          "author": "Tian Lau",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "4.5/5 Reservations are essential for this highly sought-after cafe, where prices reflect its premium status. Guests are afforded ample time to appreci...",
+          "author": "Julius Tan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Managed to secure a reservation at the LV Café — note that bookings open two months in advance and a deposit is required.\nFrom the moment you step in,...",
+          "author": "Aileen Chin",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "cuisine": "coffee_shop",
+      "internet_access": "wlan",
+      "smoking": "no",
+      "nameEn": "Starbucks Coffee",
+      "currency": "THB",
+      "priceLevel": 4
+    }
+  ]
+}

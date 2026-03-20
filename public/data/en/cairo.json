@@ -1,0 +1,1186 @@
+{
+  "id": "cairo",
+  "name": "Cairo",
+  "nameKo": "카이로",
+  "lat": 30.0444,
+  "lng": 31.2357,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:12.494Z",
+  "brief": [
+    "<strong>InterContinental Cairo Semiramis by IHG</strong> is the hottest in Cairo with Buzz 94. <strong>حلواني العبد - El Abd Patisserie</strong> (Buzz 88) and <strong>il Nilo</strong> (Buzz 87) follow closely.",
+    "Hot zones in Cairo: Qasr El Nil, 1085 Nile Corniche, Dokki. <strong>6</strong> places with Buzz 80+.",
+    "Top category in Cairo: <strong>Restaurant</strong> (12 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "InterContinental Cairo Semiramis by IHG",
+      "cat": "Bar",
+      "lat": 30.042987,
+      "lng": 31.2324871,
+      "buzz": 94,
+      "area": "Qasr El Nil",
+      "price": "E£",
+      "rating": "4.8",
+      "reviews": "55.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 55.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 55.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Luxe river-view lodging offering polished rooms & suites, plus a rooftop pool & ",
+      "summary": "Luxe river-view lodging offering polished rooms & suites, plus a rooftop pool & restaurants.",
+      "websiteUri": "https://www.ihg.com/intercontinental/hotels/gb/en/cairo/croha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-EG-_-CROHA",
+      "googleMapsUri": "https://maps.google.com/?cid=12631169901786588477&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 27988000",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "had a wonderful experience at the restaurant in Semiramis Hotel. The atmosphere was elegant and relaxing, the food was absolutely delicious, and the s...",
+          "author": "Ahmed Sherif",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Special Thanks to Zakaria\nI would like to give a special thank you to Zakaria for his outstanding service and professionalism. He was extremely helpfu...",
+          "author": "3mr Zakaria",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hotel is wonderful .. staff is friendly and accommodating. Excellent dining choices. Sabayeh bungee Nike … dining al fresco!   Overlooking the Nile. L...",
+          "author": "Karen Hibey",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "حلواني العبد - El Abd Patisserie",
+      "cat": "Bakery",
+      "lat": 30.0495747,
+      "lng": 31.2399952,
+      "buzz": 88,
+      "area": "Qasr El Nil",
+      "price": "E£",
+      "rating": "4.5",
+      "reviews": "20.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 20.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 20.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modest shop making European-style & traditional Middle Eastern pastries, plus ic",
+      "summary": "Modest shop making European-style & traditional Middle Eastern pastries, plus ice cream, since 1974.",
+      "websiteUri": "https://elabdfoods.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8428319090917282603&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 21600102",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I really loved the desserts of this place and visited them multiple times during my stay. Eclairs, Icecream, Kunafa Pastry were so good and fairly pri...",
+          "author": "VIPUL TALWARIA",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It’s a nice place to buy sweets to take home to your loved ones concluding your visit to Egypt. Staff were nice and helpful when I bought at night tim...",
+          "author": "Leo Artista",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is an amazing spot in downtown Cairo is an absolute must-visit. They offer beautiful local sweets that are perfect for bringing home to loved one...",
+          "author": "Enoch Lam",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "il Nilo",
+      "cat": "Italian",
+      "lat": 30.0350407,
+      "lng": 31.229154299999998,
+      "buzz": 87,
+      "area": "1085 Nile Corniche",
+      "price": "E£",
+      "rating": "4.9",
+      "reviews": "14.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 14.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 14.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.ilnilo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10709392405898554064&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 11 28080507",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 AM",
+        "Tuesday: 9:00 AM – 2:00 AM",
+        "Wednesday: 9:00 AM – 2:00 AM",
+        "Thursday: 9:00 AM – 2:00 AM",
+        "Friday: 9:00 AM – 2:00 AM",
+        "Saturday: 9:00 AM – 2:00 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a truly wonderful experience. The service was outstanding from the moment we arrived. The staff deserve special thanks — they were incredibly fr...",
+          "author": "Doha Alaa",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Incase you didn't see pictures, there are animals like birds, rabbits and cats that roam around and it's highly likely they'll touch your feet but the...",
+          "author": "A Seal Amin",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place is amazing! The vibes, service, attention and welcoming atmosphere. I was wondering about the 4.9 rating pf google of 13.5k reviews, and whe...",
+          "author": "Abdelrahman Farahat",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Koshary Abou Tarek",
+      "cat": "Restaurant",
+      "lat": 30.0501531,
+      "lng": 31.237834,
+      "buzz": 86,
+      "area": "Qasr El Nil",
+      "price": "E£",
+      "priceRange": "E£1~E£200",
+      "rating": "4.3",
+      "reviews": "41.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 41.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 41.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.koshary-aboutarek.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4382149306164785495&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 25775935",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Forget everything you know about casual dining. Abou Tarek is a five-floor, packed-to-the-max experience! The energy is electric, and the service is v...",
+          "author": "Klau Pao",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant is a classic gem and has multiple floors. When we went it was very busy but we were seated within 20 minutes. To be put on a wait list...",
+          "author": "Shahd Baradei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my first time trying koshari, and Koshari Abou Tarek did not disappoint. Despite the place being extremely busy and spread across five floors...",
+          "author": "Alketa",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kempinski Nile Hotel Garden City Cairo",
+      "cat": "Restaurant",
+      "lat": 30.038695,
+      "lng": 31.230881399999998,
+      "buzz": 82,
+      "area": "Qasr El Nil",
+      "price": "E£",
+      "rating": "4.7",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 12.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale hotel with Ottoman & Italian restaurants, plus a rooftop pool, a 24-hour",
+      "summary": "Upscale hotel with Ottoman & Italian restaurants, plus a rooftop pool, a 24-hour gym & a spa.",
+      "websiteUri": "https://www.kempinski.com/en/nile-hotel?utm_medium=organic&utm_source=google&utm_campaign=KICAI1&utm_content=gmb&source=S308962248",
+      "googleMapsUri": "https://maps.google.com/?cid=6471557006648838520&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 27980000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "First - what I loved about the hotel - nice rooms, good bathroom layout, beyond excellent service on the floor (I don’t recall names but the 4th floor...",
+          "author": "medo pes",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a truly extraordinary stay. The hotel is perfectly located in the heart of the city, just a few minutes’ walk from downtown and many of the mai...",
+          "author": "Irina",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "All staff great! We had an issue with the room on the 3rd night and they reacted perfectly. We enjoyed the breakfast and food in the executive lounge ...",
+          "author": "Simon Loxham",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Semsema",
+      "cat": "Restaurant",
+      "lat": 30.033404299999994,
+      "lng": 31.2117925,
+      "buzz": 80,
+      "area": "Dokki",
+      "price": "E£",
+      "priceRange": "E£1~E£200",
+      "rating": "4.2",
+      "reviews": "18.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 18.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.7K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12796284185217822087&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 10 10005100",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:30 AM",
+        "Friday: 10:00 AM – 2:30 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Definitive review for this popular place:\n\nBread: below average. Seems industrial and not fresh. Chewy.\n\nMeat: below average. Beef and lamb that were ...",
+          "author": "vincent g",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A very nice place for street food and to bring home too. Very hygienic, nice staff who can speak  English with no problems (not my mother tongue, I'm ...",
+          "author": "Paulo Lobão",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "✅Amazingly tasty food they make! 💯\nWe ate beef shawarma/doner they were famous for and hawawshi, and they were very very good, the best ones we ate i...",
+          "author": "Nemanja Pavlović",
+          "time": "5 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Neama",
+      "cat": "Restaurant",
+      "lat": 30.051605100000003,
+      "lng": 31.216643500000004,
+      "buzz": 78,
+      "area": "Agouza",
+      "price": "E£",
+      "priceRange": "E£1~E£200",
+      "rating": "4.2",
+      "reviews": "18.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 18.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/cafeterianeema/",
+      "googleMapsUri": "https://maps.google.com/?cid=5367471297557186058&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 33365555",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Man the burger with eggs is must try, also the liver sandwich, wait the fries were amazing as well, customer service is fabulous. I just wished you ca...",
+          "author": "ДƵ ǤФ Ҝяάʑɏ",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I had really high hopes for this place, but it didn’t quite live up to my expectations. It’s just like any other Egyptian restaurant I’ve been to - no...",
+          "author": "夏召汉",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very Good local fast food 👌 , the burger was delicious",
+          "author": "Hassan Alemadi",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Beggah",
+      "cat": "Restaurant",
+      "lat": 30.041035299999997,
+      "lng": 31.2437294,
+      "buzz": 78,
+      "area": "Abdeen",
+      "price": "E£",
+      "priceRange": "E£200~E£400",
+      "rating": "4.1",
+      "reviews": "19.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 19.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Regional meat dishes & a renowned kaware soup at a bustling cafe known for gener",
+      "summary": "Regional meat dishes & a renowned kaware soup at a bustling cafe known for generous portions.",
+      "websiteUri": "https://www.elmenus.com/ar/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/%D8%A8%D8%AC%D9%87-6ra89",
+      "googleMapsUri": "https://maps.google.com/?cid=8639676463370255196&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 10 30777134",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 2:00 AM",
+        "Tuesday: 12:00 PM – 2:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 2:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came here for dinner on a Friday evening. The place was almost full, but they still found a spot for me. A polite staff member who spoke good Englis...",
+          "author": "Andrei Streletskii",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Restaurant is a top-tier traditional local restaurant located on the outskirts of Cairo.\nI ordered a vegetarian mixed platter. Honestly, I expected it...",
+          "author": "Nader bin Mohammed Al zoghbi",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best places to offer Egyptian-style offal and grill where you can eat liver, heart meat, brain, bone marrow. Very traditional and authentic...",
+          "author": "AbdAllah Gad",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Stage El Nile",
+      "cat": "Cafe",
+      "lat": 30.0406166,
+      "lng": 31.220051299999998,
+      "buzz": 74,
+      "area": "Dokki",
+      "price": "E£",
+      "priceRange": "E£200~E£400",
+      "rating": "4.6",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16785973306114563904&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 10 16030207",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Thank you to the awesome staff and service. Ramadan meal was excellent with good portions. My only feedback is that the soup was more on the saltier s...",
+          "author": "Jasmine",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing location and view\nThis restaurant really stands out because of its prime location. The view on the Nile is absolutely stunning, especially aro...",
+          "author": "Abdelrahman Emad",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic food and service. Asmaa was very nice and kind to me and my family. Highly recommended, if you visit Cairo this place is a must.",
+          "author": "Fares Amer",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nile City",
+      "cat": "Restaurant",
+      "lat": 30.0483019,
+      "lng": 31.228364100000004,
+      "buzz": 69,
+      "area": "River Street - Zamalek القاهرة",
+      "price": "E£",
+      "rating": "4.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4764971024007157395&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 AM",
+        "Tuesday: 11:00 AM – 3:00 AM",
+        "Wednesday: 11:00 AM – 3:00 AM",
+        "Thursday: 11:00 AM – 3:00 AM",
+        "Friday: 11:00 AM – 3:00 AM",
+        "Saturday: 11:00 AM – 3:00 AM",
+        "Sunday: 11:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Late at night, we were craving coffee, so the driver took us to this spot. From a distance it didn’t look very flashy, but once we arrived, it turned ...",
+          "author": "Zaheer Sidd",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Don’t go here, tourist watch out! The view is nice but you should definitely not visit the place. Today my wife visited Cavo with her friend, after be...",
+          "author": "Lars Langedijk",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Beautiful ambience right by river nile! We ate at studio masr and everything was perfection!\n\nThey have these cute grill boxes that they use to serve ...",
+          "author": "CK N.",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 3
+    },
+    {
+      "name": "Latino Cafe & Restaurant - مطعم و كافيه لاتينو",
+      "cat": "Japanese",
+      "lat": 30.045294399999996,
+      "lng": 31.218848100000002,
+      "buzz": 69,
+      "area": "Dokki",
+      "price": "E£",
+      "rating": "4.1",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 10.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Laid-back spot along the Nile River featuring local & global eats, plus outdoor ",
+      "summary": "Laid-back spot along the Nile River featuring local & global eats, plus outdoor seating.",
+      "websiteUri": "https://www.facebook.com/LatinoRestaurantCairo/",
+      "googleMapsUri": "https://maps.google.com/?cid=5479865795775060297&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 12 84177773",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:30 AM",
+        "Tuesday: 10:00 AM – 1:30 AM",
+        "Wednesday: 10:00 AM – 1:30 AM",
+        "Thursday: 10:00 AM – 1:30 AM",
+        "Friday: 10:00 AM – 1:30 AM",
+        "Saturday: 10:00 AM – 1:30 AM",
+        "Sunday: 10:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Liked the food, good portion size. Friendly staff and the guy at the reservation area was extremely helpful. They rearranged our sitting to a warmer a...",
+          "author": "Warsi Nish",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "One star for the avg view\nService is so bad and rude\nDon't recommend Iftar there items is very limited and doesn't tast wow. No organisation and buffe...",
+          "author": "Mahmoud Salama",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good view, tasty juices... A good choice if you're looking for nile view Cafe",
+          "author": "Amir Fares",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seekh Mashwy Dokki",
+      "cat": "Restaurant",
+      "lat": 30.0449362,
+      "lng": 31.2189683,
+      "buzz": 69,
+      "area": "Dokki",
+      "price": "E£",
+      "rating": "3.9",
+      "reviews": "12.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 12.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Laid-back riverfront establishment with a terrace offering barbecued meats & tra",
+      "summary": "Laid-back riverfront establishment with a terrace offering barbecued meats & traditional dishes.",
+      "websiteUri": "http://seekhmashwy.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7993843752950914685&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 12 84188887",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "First time to try Seekh Mashwy Dokki and the food was good. We had no reservation so we had to wait like 30 min to enter the place and get a table whi...",
+          "author": "Moose",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was an absolute highlight of our time in Cairo. We loved everything about it this restaurant; the beautiful view of the Nile, the friendly staff wh...",
+          "author": "Maram Othman",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "What a great experience we had.\nThe food was delicious and the staff were very polite.\nThe view was great and the open area are good too.\nAlso, you ca...",
+          "author": "Mahmoud El Deeb",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Karam El Sham",
+      "cat": "Restaurant",
+      "lat": 30.050431199999995,
+      "lng": 31.2406848,
+      "buzz": 66,
+      "area": "Abdeen",
+      "price": "E£",
+      "priceRange": "E£200~E£400",
+      "rating": "3.9",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 12.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11443822819199100986&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We tried their chicken shawarma served in two different types of bread—flatbread and burger bun—and both were absolutely delicious and flavorful.\n\nDes...",
+          "author": "Hooman Mojahedi",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "📍 Karam El Sham – Cairo 🇪🇬🍽️\n\n🔥 Awesome place for authentic local food at affordable prices — a true eat like a local experience 🧍‍♂️🧍‍♀️.\n\nThe...",
+          "author": "theurbanhermits",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Finally, got to go today for the first time after trying multiple times because it was super crowded, but when I went today, ended up eating almost 45...",
+          "author": "chandni hussain",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Al Refaei Butcher and Hawawshi",
+      "cat": "Restaurant",
+      "lat": 30.040602000000003,
+      "lng": 31.2473367,
+      "buzz": 65,
+      "area": "Abdeen",
+      "price": "E£",
+      "priceRange": "E£1~E£200",
+      "rating": "4.3",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14882163541096121587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 11 20213388",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "One of most famous places to try egyption local traditional hawashi, not very clean pickles, please staff if you read this change source of pickles",
+          "author": "Abdelrahman Ellithy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must visit if you want to try the best hawawshi. We ordered every different meat option and it did not disappoint. Fresh ingredients and the staff a...",
+          "author": "Constantinos Kanellakos",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Good clean meat (small amount in sandwich)and a very crunchy bread (hard to be eaten)",
+          "author": "Sandy Grant",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "حضرموت شيخ المندي - فرع المهندسين",
+      "cat": "Restaurant",
+      "lat": 30.056089200000002,
+      "lng": 31.2113968,
+      "buzz": 65,
+      "area": "Agouza",
+      "price": "E£",
+      "rating": "4",
+      "reviews": "8.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 8.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Kebabs, mandi & other traditional dishes in a lively outpost with colorful patte",
+      "summary": "Kebabs, mandi & other traditional dishes in a lively outpost with colorful patterned upholstery.",
+      "websiteUri": "https://www.facebook.com/HadramoutShekhElMandy",
+      "googleMapsUri": "https://maps.google.com/?cid=7810256845566208998&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 2 33024144",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited for iftar with 5–6 friends. The place is very photogenic with a stylish atmosphere and an upscale crowd — great for pictures and ambiance. The...",
+          "author": "MR310",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely one of the best restaurant experiences I have had!\nWelcomed and greeted, escorted to a table.\nEmployees are dressed in suits and uniforms, ...",
+          "author": "Eman K",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing experience with my friend\nThe food was so tasty , juicy 😋😋😋😋\nSo fresh\nGentle waitress 🤍🤍🤍\nThey r so cheerful 😊😊😊\nRecommend for tasti...",
+          "author": "ahmed shewail",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "B.Laban",
+      "cat": "Cafe",
+      "lat": 30.050492699999996,
+      "lng": 31.240572500000003,
+      "buzz": 64,
+      "area": "Abdeen",
+      "price": "E£",
+      "rating": "4.1",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 6.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://blaban.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=10869947715493840688&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 10 07350267",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 4:00 AM",
+        "Tuesday: 9:00 AM – 4:00 AM",
+        "Wednesday: 9:00 AM – 4:00 AM",
+        "Thursday: 9:00 AM – 4:00 AM",
+        "Friday: 9:00 AM – 4:00 AM",
+        "Saturday: 9:00 AM – 4:00 AM",
+        "Sunday: 9:00 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "This is a popular dessert shop. We tried one of the famous Egyptian desserts Om Ali here but didn’t like it. Not sure if it’s the dessert itself or th...",
+          "author": "VIPUL TALWARIA",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "B.Laban is an Egyptian dessert shop known for its creamy dairy sweets and traditional flavors.\nIt offers rice pudding, ice cream, and unique milk-base...",
+          "author": "عبدالرزاق البرهمي",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ice cream here is cheap, and the portions are huge! 🍦 The staff are really nice too, when they saw me waiting but blocked by the crowd in front, ...",
+          "author": "Weiting Tang",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Viola Rooftop&Restaurant",
+      "cat": "Cafe",
+      "lat": 30.025105899999996,
+      "lng": 31.218378599999998,
+      "buzz": 63,
+      "area": "Al Giza",
+      "price": "E£",
+      "rating": "4.3",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=879857692945136522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 12 79677774",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 6:00 AM",
+        "Tuesday: 1:00 PM – 6:00 AM",
+        "Wednesday: 1:00 PM – 6:00 AM",
+        "Thursday: 1:00 PM – 6:00 AM",
+        "Friday: 1:00 PM – 6:00 AM",
+        "Saturday: 1:00 PM – 6:00 AM",
+        "Sunday: 1:00 PM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I ordered mussels, strawberry juice and fattoush. Everything was delicious, I didn’t have to wait long & I wouldn’t have mind if I did because the vie...",
+          "author": "Shykelas",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place really nice with friends to enjoy the the DG and service was great",
+          "author": "Randa Shaban",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We received the best service from Sayeed Magdi. He was fast and so efficient. He got us everything that we needed and even tried to accommodate us by ...",
+          "author": "nonhlanhla ngwenya",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cavo Island",
+      "cat": "Cafe",
+      "lat": 30.048354099999997,
+      "lng": 31.228449299999998,
+      "buzz": 54,
+      "area": "Nile City Boat River، Street، Zamalek",
+      "price": "E£",
+      "rating": "4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cavo-island.com/index.html",
+      "googleMapsUri": "https://maps.google.com/?cid=7370544616719038992&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 12 12011201",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely amazing experience at Cavo Restaurant!\nThe food was fantastic—every dish was full of flavor and perfectly prepared. The staff were extremel...",
+          "author": "A Attayeb",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cavo Island Cafe Restaurant was the beesstt cafe-restaurant I visited during my time in Cairo. Even though I didn’t have a reservation, they kindly we...",
+          "author": "Aslı Atalay",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The service isn’t always perfect but the Nile view kind of makes up for it - the view is absolutely stunning! Also, atmosphere is full of great vibes....",
+          "author": "Noura Amin",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Malfoof",
+      "cat": "Restaurant",
+      "lat": 30.053687099999998,
+      "lng": 31.242709299999998,
+      "buzz": 46,
+      "area": "Al Azbakeya",
+      "price": "E£",
+      "priceRange": "E£200~E£400",
+      "rating": "3.7",
+      "reviews": "531",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 531 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=795332524441435959&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+20 11 27723772",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 4:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "It was tasty and spicy of u love spicy u will love it so much , the quality, quantity were so good !\nAnd big sandwiches\nI was expecting to be same as ...",
+          "author": "Esraa Elbaz",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "While the shawarma was a 10/10 and easily some of the best I've ever eaten, the dine-in experience was disappointing. The tables were too small for th...",
+          "author": "Mohamed Megale",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "i ordered tandoori ½ a meter\nit had sm felling and tasted great\na lil on the dry side but other than that all good\nalso we waited abt half an hour for...",
+          "author": "adam addams",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wahmy Burger Egypt - وهمي برجر مصر",
+      "cat": "Restaurant",
+      "lat": 30.0504166,
+      "lng": 31.240828299999993,
+      "buzz": 43,
+      "area": "Qasr El Nil",
+      "price": "E£",
+      "priceRange": "E£200~E£400",
+      "rating": "3.4",
+      "reviews": "396",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 396 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/share/t8iLJhSHDUCbBoeX/?mibextid=qi2Omg",
+      "googleMapsUri": "https://maps.google.com/?cid=11069674908353434960&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I didn’t like the food; the quality of the meat is poor, and the bread as well. It’s takeaway only. I feel they intentionally delay orders to create a...",
+          "author": "Rehab",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is more of friends outing than a family lunch since its sooo crowded especially on holidays, the food is really good and I recommend you tr...",
+          "author": "person",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Food was good , the quality of bread was great and the beef burger was delicious,  the only issue was that the food was cold although the order was a ...",
+          "author": "Nour Zidan",
+          "time": "a year ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "EGP",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,2577 @@
+{
+  "id": "shanghai",
+  "name": "Shanghai",
+  "nameKo": "상하이",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:49.668Z",
+  "brief": [
+    "<strong>Starbucks Reserve Roastery 星巴克臻选上海烘焙工坊</strong>이(가) 상하이에서 Buzz 77으로 가장 뜨겁습니다. <strong>Cejerdary</strong> (Buzz 76)과 <strong>Xiejia Courtyard</strong> (Buzz 76)이 뒤를 잇고 있습니다.",
+    "상하이 인기 카테고리: <strong>중식</strong> (21곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Starbucks Reserve Roastery 星巴克臻选上海烘焙工坊",
+      "cat": "카페",
+      "lat": 31.2305679,
+      "lng": 121.4614034,
+      "buzz": 77,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "676",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 676건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://roastery.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=2024586190124213720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "더 많은 정보는 검색창에 '해리주니'를 검색하세요~👉\n\n상하이 자유여행을 준비 중이라면 꼭 들러야 할 명소가 바로 난징시루 스타벅스 리저브 로스터리(Starbucks Reserve Roastery Shanghai)예요.\n\n이곳은, 세계 최대 규모의 스타벅스 플래그십 ...",
+          "author": "Harryjuni (해리주니)",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "상하이 여행하면서 빼놓을 수 없는 곳인데\n전 세계에서 3번째로 큰 스타벅스입니다\n커피를 좋아하신다면 빼놓을 수 없는 곳!!\n\n​상하이에서만 판매하는 한정 음료도 있어서\n여행할 때 가기 좋더라고요 ☕\n\n⏰ 시간 안내 8AM ~ 11PM\n금요일, 토요일은 오후 12시까지 ...",
+          "author": "Yu jeong lee",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "상하이에서 먹은 음식중 가장비쌌어요!\n분위기는 좋아요\n바로 옆 루이비통 뮤지엄과 함께 방문하시면 좋아요\n리저브 로스터리라 커피외에 베이커리 짱종류가 엄청다양하고 맛있어요",
+          "author": "Yoonkyoung Kim",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cejerdary",
+      "cat": "레스토랑",
+      "lat": 31.233940299999997,
+      "lng": 121.4899597,
+      "buzz": 76,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "164",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 164건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=704557026448222961&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "두번째 방문인 해가대원!\n게살국수랑 트러플 게살밥이 정말정말 맛있어요!\n깔끔한 식당이고 고급스러운 분위기에 직원분들도 아주 친절하시고 에비앙, 매실주스, 탄산수 등 음료도 무료제공이고 면이나 밥이 모자르면 리필이 됩니다!\n특히 땅콩이 정말정말정말 맛있어요👍",
+          "author": "장미리",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진찌 맛있어요 ㅎㅎ 그리고 서비스도 좋고 다시 오고 싶네요.무엇보다 직원들이 너무 친절합니다 가격이 싸진 않지만 너무 맛있게 잘먹었습니다 그래서 하나도 안아까웠어요 ㅎㅎ",
+          "author": "Damian Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "게살로 만든 면요리를 먹었는데, 가격은 매우 비싸지만, 생수를 병째 공짜로 주고, 기념배지와 호리병도 줌.",
+          "author": "홍성한SEONG HAN HONG",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xiejia Courtyard",
+      "cat": "중식",
+      "lat": 31.233919999999994,
+      "lng": 121.48995000000001,
+      "buzz": 76,
+      "area": "59",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "164",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 164건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5393555840280527554&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6969 7777",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "돈값함 갑각류 러버면 꼭 와봐야합니다 첫 입 넣었을 때의 충격 잊지못해 담에 게 좋아하는 사람이랑 오면 또 올거에요 음료도 다 고급으로 무제한인 점도 좋아요!! 담엔 여러명이 와서 다 시켜먹을거에요👍👍",
+          "author": "이수민",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "----절대 가게 잘못은 없습니다 지극히 개인적인 평가입니다---\n일단 가게 자체는 정말 서비스, 응대 모두 좋았습니다 그점에선 높은 점수를 드립니다.\n게살국수2, 게1, 맥주2 이렇게 해서 30만원 정도 나왔고 다 버리고 나왔습니다. 정말...왜 맛집인지 모르겠습니다...",
+          "author": "하미정",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미친맛입니다. 게살과 알을 발라서 라드에 볶아주는데, 처음에는 게향이 담겨진 라드에 국수를 살짝먹고, 두번째는 라드와 게살 게알을 섞어서 같이먹고, 세번째는 라드 게살 초간장과 같이먹으면 질릴세없이 먹습니다. 밑에 맛없다고 남긴사람들은 도대체 이세상에 뭐가 맛있을까요?...",
+          "author": "최동영",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Fellas",
+      "cat": "레스토랑",
+      "lat": 31.23247,
+      "lng": 121.49128,
+      "buzz": 75,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 193건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3993443004035399025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6316 9119",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "야경과 맛있는 음식을 동시에 즐길 수 있는 완벽한 장소였습니다. 동광명주의 아름다운 야경이 한눈에 들어오는 조용한 분위기..☺ 덕분에 더욱 특별한 시간을 보낼 수 있었어요. 무엇보다 스테이크가 정말 훌륭했습니다. 부드러운 식감과 풍미가 일품이라 다시 찾고 싶어질 정도예...",
+          "author": "안라희",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 개추천 동방명주 보면서 걍 힐링할수있음\n한국인 1두 없고 오로지 서양인들만 있음ㅋㅋㅋㅋㅋㅋ우리가 유일한 동양인급 패션후루츠 술이랑 다른거 시켯는데 맛있음 알쓰에게 딱 달달구리한 맛! 여긴 뷰가 다함 가격은 비싼 편이고 물도 탄산수로 돈받음 하지만 가볼만함!",
+          "author": "히히",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 맛있는 경험이었어요!\n상하이에 와서 최고의 음식을 맛보고 갑니다.\n아름다운 야경과 맛있는 음식\n최고의 상하이 여행이 되었습니다! 감사합니다.",
+          "author": "wooyoung",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Qingmeiju Muslim Restaurant",
+      "cat": "중식",
+      "lat": 31.233617,
+      "lng": 121.47002099999999,
+      "buzz": 74,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "135",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 135건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15423943080162567649&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6358 2969",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:00",
+        "화요일: AM 10:30 ~ PM 10:00",
+        "수요일: AM 10:30 ~ PM 10:00",
+        "목요일: AM 10:30 ~ PM 10:00",
+        "금요일: AM 10:30 ~ PM 10:00",
+        "토요일: AM 10:30 ~ PM 10:00",
+        "일요일: AM 10:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "좋았어요. 쇠고기라면.\n맛있는 밥은 질리지 않는다. 30위안의 차슈 쇠고기 국수를 받았습니다.\n이 퀄리티로 30위안은 싸다. 맛있는 것.\n박치도 효과가 있어 너무 힘들지 않아.\n좋은 소금 매화를 자아내고 있습니다.\n할랄 가게와 함께 술은 두지 않습니다. 반입도 금지입니...",
+          "author": "I E",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "칭메이주 무슬림 레스토랑에서 식사를 했는데 정말 만족스러웠습니다. 소고기 볶음밥과 케밥을 먹었는데, 맛이 풍부하고 정말 맛있었어요.\n\n레스토랑 분위기도 조용하고 좋았고, 시설도 깨끗하고 잘 관리되어 있었습니다. 가격도 합리적이어서 여행객들에게 특히 추천할 만해요.\n\n직...",
+          "author": "The Explorer",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "할랄 란저우 소고기 국수와 소고기 만두는 양이 푸짐했습니다. 소고기 조림은 절인 양배추 국수보다 훨씬 맛있었습니다. 오이 샐러드는 상큼하고 아삭했습니다. 모든 게 다 맛있었습니다.",
+          "author": "Mana Jalali",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Speak Low",
+      "cat": "레스토랑",
+      "lat": 31.214838999999998,
+      "lng": 121.465899,
+      "buzz": 73,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "168",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 168건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1053824712565143297&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 좋고 칵테일 퀄리티 높고 음식은 맛있네요.",
+          "author": "Suh Brian",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상해 칵테일을 마셔보고 싶다면 무조건 여기",
+          "author": "정유진",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구가 이 바를 추천해 줘서 찾아가 봤어요! 숨겨진 바일 줄은 몰랐는데, 도로 공사 때문에 더 어려웠어요!\n\n밖에서 지도를 보며 어리둥절해하는 사람들이 많을 거예요. 문 안으로 들어가면 뒤에 가짜 캐비닛이 있어요. 2층과 3층이 있는데 컨셉이 다르다고 하더군요. 2층까...",
+          "author": "Jeremy Teng",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jia Jia Tang Bao",
+      "cat": "중식",
+      "lat": 31.234576999999998,
+      "lng": 121.47082099999999,
+      "buzz": 72,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4297225289912619030&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6327 6878",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:30",
+        "화요일: AM 9:00 ~ PM 9:30",
+        "수요일: AM 9:00 ~ PM 9:30",
+        "목요일: AM 9:00 ~ PM 9:30",
+        "금요일: AM 9:00 ~ PM 9:30",
+        "토요일: AM 9:00 ~ PM 9:30",
+        "일요일: AM 9:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "입맛은  주관적이니까....\n평생 먹을  게내장  여기서  다  먹었어요\n저  해산물  완전  러버인데\n게딤섬에  게살국수는  많이  갔어요\n먹고나면  삼각김밥에  김치땡김...🤣\n매장은  깨끗해요\n딤섬이던   국수던  한가지만  시켜서  쪼끔만  드셔보세요\n여기  ...",
+          "author": "안윤령",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식 맛 인정!\n게살국수, 딤섬과 기억이 가물한 음식들 주문했습니다.\n정말 맛있게 식사했어요. 재방문의사 100%있어요.\n\n단, 맛집입니다. 대기가 살짝있어요.\n2025년 12월첫주에 방문했었습니다.\n점심,저녁시간에 현지분들과 관광객이 섞여서 혼잡했어요. 여행짐을 가지...",
+          "author": "이종찬 (Jongchan Lee)",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "늦은 비행 시간때문에 새벽 1시쯤 도착 했는데 첫 중국 음식으러 너무 완벽했습니다. 수타면으로 면을 뽑으시는데 너무 만족합니다",
+          "author": "최영민",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY"
+    },
+    {
+      "name": "CAPTAIN BAR",
+      "cat": "바",
+      "lat": 31.235313,
+      "lng": 121.48944999999999,
+      "buzz": 72,
+      "area": "福州路37号",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "209",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 209건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15938323592789770625&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 5053",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 6:00",
+        "화요일: PM 5:00 ~ AM 6:00",
+        "수요일: PM 5:00 ~ AM 6:00",
+        "목요일: PM 5:00 ~ AM 6:00",
+        "금요일: PM 5:00 ~ AM 6:00",
+        "토요일: PM 5:00 ~ AM 6:00",
+        "일요일: PM 5:00 ~ AM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "덥고 지치는 여행 마지막 일정으로 최고의 선택이었습니다>",
+          "author": "김여름",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "상해 숨겨진 뷰 맛집\n\n12년만에\n방문했는데, 변한 인테리어가\n무척 만족스러웠어요.\n\n게스트하우가\n있던 시절의\n낭만은\n아니지만 여전히\n이곳의\n야경은\n아름다웠습미다.",
+          "author": "Mark HONG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격 너무 다른곳 비해 비싸지는 않음 캌테일 약 16,000원 부근.  외부 쪽은 야경 나쁘지 않음.",
+          "author": "BAE BRIAN",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lailai Snack Dumpling",
+      "cat": "중식",
+      "lat": 31.236185000000003,
+      "lng": 121.47731299999998,
+      "buzz": 71,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "374",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 374건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17297651906908957208&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:30",
+        "화요일: AM 8:00 ~ PM 9:30",
+        "수요일: AM 8:00 ~ PM 9:30",
+        "목요일: AM 8:00 ~ PM 9:30",
+        "금요일: AM 8:00 ~ PM 9:30",
+        "토요일: AM 8:00 ~ PM 9:30",
+        "일요일: AM 8:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "첫날 산책 겸 구경하다가 유독 사람많은 식당이 있어서 구글맵에 체크해두고 그 다음날 아침일찍 오픈시간에 맞춰가서 먹어봤습니다.\n제가 만두를 엄청 좋아해서 맛있게 잘 먹었네요.\n회전율도 엄청 빠르고 가족여행 특히 어린아기들이 있으면 이 곳으로 가셔도 좋을것같아요.\n저 혼...",
+          "author": "JAESEONG AHN",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "헌지우이치엔에서 점심을 헤비하게 먹어서 가볍게\n끼니만 때울까 하고 갔다. 유명한 곳인 만큼 줄이 길었지만, 의외로 평소보다 줄이 적어 20분 정도만에 들어갔다. (원래는 1시간 이상 기다리니 참고!) 게살 샤오롱바오와 일반 샤오롱바오, 그리고 완탕을 시켰다. 샤오롱바오...",
+          "author": "The Fantasy",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "한국에서도 유명한 만큼 웨이팅이 있었지만, 회전율이 제법 빠른 편이라 금방 들어갈 수 있었어요.\n그래도 합석해서 먹었는데, 중국은 합석 문화가 자연스럽다고는 하던데 막상 겪어보니 쪼끔 어색하고 당황스럽긴 했어요ㅋㅋㅋ\n\n새우랑 게살 샤오롱바오, 그리고 완탕 이렇게 주문해...",
+          "author": "꼬마양파",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hakkasan",
+      "cat": "중식",
+      "lat": 31.2383985,
+      "lng": 121.48969169999998,
+      "buzz": 70,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "234",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 234건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hakkasan.com/shanghai/",
+      "googleMapsUri": "https://maps.google.com/?cid=7027879537208080111&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 5888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 5:00~11:00",
+        "화요일: PM 5:00~11:00",
+        "수요일: PM 5:00~11:00",
+        "목요일: PM 5:00~11:00",
+        "금요일: AM 11:00 ~ PM 2:30, PM 5:00~11:00",
+        "토요일: AM 11:00 ~ PM 2:30, PM 5:00~11:00",
+        "일요일: AM 11:00 ~ PM 2:30, PM 5:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있는데 가격까지 합리적인 미슐랭 스타 레스토랑.\n베이징덕은 멋진 경험이었습니다.\n베이징덕 주문할 때 사이드를 고르게 되어있는데, 뼈에 붙은 고기를 주문했고 이게 참 맛있었습니다. 맥주랑 조합이 훌륭합니다.\n딤섬플래터는 정말 맛있어서 두 번 시킴.\n다시 가도 또 먹을 ...",
+          "author": "Dasom Yoon",
+          "time": "9달 전"
+        },
+        {
+          "rating": 1,
+          "text": "흑백요리사 좋아하는 아이들과 일년에 세네번 해외 미슐랭 투어여행 합니다\n급하게 알아보느라 스타가 없는지도 모르고 예약하고 왔는데 최악중 최악이네요\n아주 맛있는것도 아니고 퀄리티 대비 가격이 도랏 ....\n서비스도 별로..\n딤섬 뭐지.......어이없는맛\n베이징덕이 그나...",
+          "author": "김나연",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "크리스피도후는 정말 고소 한맛이네요\n하카산 누들  추천합니다\n핑크 모히또 베리이 맛니 물씬하니 여성분들에게 추천~~",
+          "author": "이상규",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Lost Heaven Bar",
+      "cat": "중식",
+      "lat": 31.2324333,
+      "lng": 121.4906521,
+      "buzz": 69,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "512",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 512건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15652975185761125642&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6330 0967",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "화요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "수요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "목요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "금요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "토요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00",
+        "일요일: AM 11:00 ~ PM 1:30, PM 5:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "맛있지 않았고 단지 \"보이는\" 음식. 보기보다 인상깊지 않은 맛이었고, 음식 가격이 매우 비쌉니다.\n지도로 위치를 찾는데 어려움이 있었고, 안내 데스크에서는 정확한 안내를 하지 않았습니다. 예약을 하고갔으나 예약할만큼 손님이 많지 않았고, 분위기가 생각보다 썰렁했습니다...",
+          "author": "sim choi",
+          "time": "6년 전"
+        },
+        {
+          "rating": 1,
+          "text": "사천식 코스요리 + 특유의 클럽분위기. 현지에서 분위기 잡기위해 갈곳. 관광객이 갈만한 곳은 아니예요",
+          "author": "jaeho Kim",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이 느끼지 하지 않고 담백하며 풍미가 좋습니다.\n다양한 음식이 있지만 중국 음식 특유의 향신료가 적서서인지 외국인들이 부담없이 즐길 수 있는 메뉴로 구성된 레스토랑입니다.\n분위기도 아늑하고 특히 화장실이 깨끗해서 좋습니다.\n주위에 추천할 만한 곳입니다.\nI do n...",
+          "author": "이정훈",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mr&Mrs Bund",
+      "cat": "레스토랑",
+      "lat": 31.23844,
+      "lng": 121.48979000000001,
+      "buzz": 69,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "125",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 125건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10753692364766140349&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 9898",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "2025.10.11.(토) 저녁 7시 40분쯤 호주산 블랙페퍼 스테이크, 버섯요리, 시트터스 소다수를 주문.\n시트러스 소다수는 나와서 다 마셨는데 저녁 8시 30분이 되어도 음식이 안 나옴. 홀 서번트는 주방에\n다녀오더니 “5분 있으면 음식이 나온다”고.\n8시 40분 ...",
+          "author": "BEN JO",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "와이탄 야경명소!!!\n레몬소르베 꼭 먹어주기",
+          "author": "류하우",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "크리스마스 당일, 30분 전에 예약하고 방문했습니다. 다이닝룸은 화려하고 분위기가 좋았으며, 직원들은 청바지를 입고 있어 격식 있는 파인 다이닝 분위기와는 달리 편안하고 친근한 느낌을 주었습니다. 크리스마스 특선 3코스 메뉴를 주문했습니다. 전채 요리로 에스카르고를, ...",
+          "author": "Dr Clarence Tan",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bella Napoli",
+      "cat": "이탈리안",
+      "lat": 31.230081,
+      "lng": 121.456704,
+      "buzz": 69,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 203건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bellanapoli-sh.com/?a=Gallery",
+      "googleMapsUri": "https://maps.google.com/?cid=16162906190510717926&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 5289 0806",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "클래식 이탈리안 레스토랑이에요. 파스타, 화덕 피자, 라지냐가 맛있었고 실패할일 없어서 데이트로도, 지인 데려가기에 딱이에요.",
+          "author": "Mei Yin",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "우리가족 상하이 사는 6년동안 엄청 자주갔던 레스토랑.\n일요일  오전에 가면, 아이들을 위한 이벤트를 해주는데, 직접 피자도우 만들어 토핑얹으면,\n그걸 직원이 구워 아이에게 가져다줬어요.\n애들이 이걸 참 좋아했다는...\n메뉴는 다양한데, 실사진이 없어서 이태리음식을 자...",
+          "author": "H",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "혼자와서 라자냐바께 못먹은게 아쉬울뿐..",
+          "author": "응응응",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "海底捞",
+      "cat": "레스토랑",
+      "lat": 31.235577900000003,
+      "lng": 121.4747182,
+      "buzz": 68,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "142",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 142건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.haidilao.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13040316310122253969&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6361 7188",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:30",
+        "화요일: AM 11:00 ~ PM 10:30",
+        "수요일: AM 11:00 ~ PM 10:30",
+        "목요일: AM 11:00 ~ PM 10:30",
+        "금요일: AM 11:00 ~ PM 10:30",
+        "토요일: AM 11:00 ~ PM 10:30",
+        "일요일: AM 11:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예원 가기 전에 저녁을 먹으려고 들어갔다. 과연 중국 본토 하이디라오의 맛은 어떨까, 하고 홍탕, 버섯탕, 그리고 토마토탕을 시켰다. 토마토탕은 토마토의 감칠맛이 나며 맛있었고, 버섯탕은 버섯의 진한 향이 잘 느껴졌다. 그리고 홍탕은… 엄…. 잠시 사후세계를 경험하고 ...",
+          "author": "The Fantasy",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "b5층입니다. 서비스 친절하고 직원분들이 신경써주는 모습이 좋네요..  토마토탕 맛있어요~ 수타면은 시간이 엄청 짧네요! 대체적으로 만족스러웠구요 토요일 점심시간 지나서 갔는데 대기 없이 바로 먹었습니다. 손님이 많이 없어요.. 빈 테이블이 있었음..",
+          "author": "00 jeon",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "위챗으로 미리 예약하고, 현장대기 5분정도 후에 들어갔습니다. 예약할 때 생일이라고 하니까 생일자리 세팅해주셨어요!\n그리고 제 중국인친구가 미리 하이디라오에 연락해서 와이마이로 케이크를 보냈더라고요..ㅎㅎ 직원분께서 케익 받고 초까지 꽂아서 생일축하 노래 불러주셨어요\ud83e...",
+          "author": "양양",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shanghai Grandmother Restaurant",
+      "cat": "중식",
+      "lat": 31.235477,
+      "lng": 121.489036,
+      "buzz": 68,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "813",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 813건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://citynotes.me/2017/shanghaigrandmother",
+      "googleMapsUri": "https://maps.google.com/?cid=14598701782296057142&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 6613",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:00",
+        "화요일: AM 10:30 ~ PM 10:00",
+        "수요일: AM 10:30 ~ PM 10:00",
+        "목요일: AM 10:30 ~ PM 10:00",
+        "금요일: AM 10:30 ~ PM 10:00",
+        "토요일: AM 10:30 ~ PM 10:00",
+        "일요일: AM 10:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "홍소육(훙사우러우)이 아주 맛있어요. 동파육과는 식감과 맛이 달라요. 그래서 질기다는 사람도 보이는것같네요.\n주문은 알리페이로 찍으면 한글메뉴도 나와서 아주 편합니다.",
+          "author": "Tom",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "유명한 곳에서 중국음식을 먹음.\n\n홍소육, 토마토 계란 볶음 추천!\n\n파기름 국수는 평범하고\n\n후추땅콩은 짜고 맥주 안주로 딱임. 양 많음.\n\n물도 안주기 때문에 음료 시키셔야해요.",
+          "author": "최호영",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "대체 누가 여길 추천한거냐...?\n와... 상하이 음식 달다고는 들었는데\n내가 중국에서 먹어본 음식중 최악이에요\n\n그냥 엄청 단 한국 돼지갈비찜  그 이하... 고기 질김..  연육작용 그딴거 일절없음\n그냥 한점먹고 느끼하고 달아서 된장찌개나 김치찌개 찾고 싶어짐......",
+          "author": "이경민",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Weixiangzhai",
+      "cat": "중식",
+      "lat": 31.220724999999995,
+      "lng": 121.46987499999999,
+      "buzz": 68,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "339",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 339건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.timeoutshanghai.com/venue/Restaurants-Chinese-Chinese/56716/Wei-Xiang-Zhai.html",
+      "googleMapsUri": "https://maps.google.com/?cid=3149463789255130782&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6482 8236",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:30",
+        "화요일: AM 10:00 ~ PM 9:30",
+        "수요일: AM 10:00 ~ PM 9:30",
+        "목요일: AM 10:00 ~ PM 9:30",
+        "금요일: AM 10:00 ~ PM 9:30",
+        "토요일: AM 10:00 ~ PM 9:30",
+        "일요일: AM 10:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "신티엔디를 둘러보고 임시정부청사로 가기 전 점심 식사를 하러 들른 80년 전통의 국숫집이다. 비싼 물가에 관광객들로 넘쳐나던 신티엔디와 달리 여긴 상하이 현지인들로 가득했다.\n\n미쉐린 가이드 빕 구르망에 올라있고 마장면을 시그니처로 내세우는데 일단 운영 체계에 대해 안...",
+          "author": "Chanwook Lee",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음..일단 적절한 금액에 먹을만한 음식이었슴다. 합석 문화는 좋았어여. 워낙 사람이 많고 자리는 협소하니까여. 주문은 사진 보여주면서 했슴다. 다 알아들으심. 저랑 합석하신 중국분은 뜨거운 국물?만 주문해서 드시더라구여. 그거 시캬볼걸.. 암튼 먹을 만 했다! 정도 입...",
+          "author": "홍수기",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "미쉐린 가이드 선정의 저렴한 상하이 로컬 식당입니다.\n\n마장면이 유명하고 식초소스가 버무려진 중국 돈까스 요리도 일품입니다. 그리고 탕류의 깊이감도 상당히 좋기 때문에\n\n꼭 마장면을 좋아하지 않는다면 국물있는 국수도 좋은 선택이 될거라고 생각합니다.\n\n1인 기준 마장면...",
+          "author": "iiis good",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Di Shui Dong",
+      "cat": "중식",
+      "lat": 31.221214300000003,
+      "lng": 121.4601398,
+      "buzz": 68,
+      "area": "56 Mao Ming Nan Lu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "185",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 185건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7259603311533757686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6253 2689",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:00",
+        "화요일: AM 10:30 ~ PM 10:00",
+        "수요일: AM 10:30 ~ PM 10:00",
+        "목요일: AM 10:30 ~ PM 10:00",
+        "금요일: AM 10:30 ~ PM 10:00",
+        "토요일: AM 10:30 ~ PM 10:00",
+        "일요일: AM 10:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "조금 시끄러운 분위기이긴 하지만, 개인적으로는 상해 여행중 가장 맛있었던 곳입니다!\n특히 가지튀김 꼭꼭 드세요 정말 맛있어요.\n바나나튀김은 후식으로 먹기에 딱 좋아요~!",
+          "author": "김효진",
+          "time": "8년 전"
+        },
+        {
+          "rating": 4,
+          "text": "무난하게 괜찮습니다!\n대단한 맛집은 아니지만 무난하게 시도해보기 좋아요.\n한국분들도 크게 가리지 않고 잘 드실 듯 합니다.\n점심에 가면 워크인으로 대기 없이 식사 가능해요.",
+          "author": "Junho Song",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "3년전에 혼자갔다가 너무 맛있었던 기억에 친구들을 데리고 또 다녀왔습니다.\n가지볶음 정말 너무 맛있어요...\n다들 엄청 친절하구요..!\n그리고 블로그에서 추천받은 디저트도 추천드립니당\n흑임자가 들어간 달달한 떡인데 정말 맛있어요!",
+          "author": "땅콩",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nanjing Dumpling Spicy Hot Pot",
+      "cat": "중식",
+      "lat": 31.200901999999996,
+      "lng": 121.44647400000001,
+      "buzz": 67,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "63",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 63건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5162686740278679622&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6473 5648",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:30",
+        "화요일: AM 10:00 ~ PM 9:30",
+        "수요일: AM 10:00 ~ PM 9:30",
+        "목요일: AM 10:00 ~ PM 9:30",
+        "금요일: AM 10:00 ~ PM 9:30",
+        "토요일: AM 10:00 ~ PM 9:30",
+        "일요일: AM 10:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "프랑스 조계지 갔다가 구글맵 검색해보고 평점 높길래 갔는데요. 진짜 맛있는 딤섬집입니다. 가게 안에 자리 없어 보여도 안내해주시는 옆으로 쭉 들어가면 뒤뜰에 테이블 있고 의자 놓고 먹을 수 있습니다. 골고루 주문했는데 다 맛있었습니다. 가격도 저렴하고 사장님, 직원분들...",
+          "author": "Clare Shin",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상해에서 로컬이 가는 딤섬집 가고싶은 사람 그냥 택시잡고 여기오시면 됩니다 ㅋㅋ\n딤섬이 녹진~하고 향이 강해서 맛있어요\n\n일반 소룡포 / 야채 소룡포 / 게살+생선 소룡포 3판 시키고 습(soup) 도 시켜서 먹어도 50,000원 안나와요 ㅋㅋㅋ\n\n그리고 old duc...",
+          "author": "Shinyoung P",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이의 최고 딤섬 맛집 ! 너무 맛있어 여러번 방문하였습니다. 중국의 다른 지역을 많이 가봤지만 여기보다 맛있는 딤섬은 없었습니다. 여길 안 오면 손해보는 것입니다. 리뷰들을 믿고 꼭 들려주세요. 도심에서 그렇게 멀지도 않습니다. 제발 꼭 들리세요. (호볼호가 없는 ...",
+          "author": "Inyoung Hwang",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercato",
+      "cat": "레스토랑",
+      "lat": 31.23417,
+      "lng": 121.49076000000001,
+      "buzz": 66,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.7",
+      "reviews": "78",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 78건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6263213587228080897&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6321 9922",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "와이탄 뷰를 즐기며 파스타+피자 먹기엔 좋아요. 레스토랑이 꾀 크기때문에 엄청 조용하게 데이트하기보단 소셜모임하기에 더 좋아보였구요.다양하게 먹어봤는데 트러플 피자가 제일 추천할만해요. 의외로 디저트가 꾀 맛있었습니다. 트러플 스텝분이 와서 잘라서 올려주시는데 도구가잘...",
+          "author": "shino zion",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "크리스마스 코스를 먹어서 평소의 mercato 식사가 어떤지는 모르겠습니다. 푸와그라 훌륭했고 스테이크도 좋았어요. 약간 테이블간격이 좁은편입니다. 서비스 신속하고 친절해요.",
+          "author": "Min-Ho Jung",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "피자, 파스타 먹으러 메르카도에 갔습니다. 예약하고 창가자리에 갔으면 상하이 야경도 함께 즐길 수 있습니다. 분위기 너무 좋구요, 데이트하는 분들도 있고, 친구나 가족들과 함께 하기에도 좋습니다. 맛은 잘 평가 못하겠지만 평타  또는 그 이상인데, 분위기와 야경은 매우...",
+          "author": "HJ77XK",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Eli Falafel",
+      "cat": "레스토랑",
+      "lat": 31.234752000000004,
+      "lng": 121.47761599999998,
+      "buzz": 66,
+      "area": "686 Jiu Jiang Lu",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "412",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 412건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12039295578905525499&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "소스가 좀 부족하지만 근본 맛은 좋았음\n아이란 salty한거 맛있게 드링킹\n중동 음식 좋아한다면 추천",
+          "author": "HANSY",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "매우 붐빕니다.\n저렴하고, 매우 맛있지는 않습니다.",
+          "author": "DoYoon Ji",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 최고의 경험이었어요. 엘리 팔라펠은 상하이의 보석 같은 곳으로, 정통 레바논 음식을 찾는 사람들에게 더할 나위 없이 좋은 곳입니다.\n\n문을 열고 들어서는 순간부터 레바논의 정취를 느낄 수 있어요. 음식은 놀랍도록 신선하고 풍미 가득하며, 정성과 정통성을 담아 만든...",
+          "author": "Mohammed Chaouk",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bread N Butter",
+      "cat": "베이커리",
+      "lat": 31.217914,
+      "lng": 121.46211100000001,
+      "buzz": 66,
+      "area": "淮海路中段 Lu Wan Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "66",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 66건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3503956967400716361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "흔히 '초록색 봉투를 든 빵집'으로 불리는 이 브랜드는 프랑스식 고급 빵으로 중국과 한국에서 폭발적인 인기를 얻고 있습니다. 특히 사워도우 크루아상과 블루베리 치즈 크루아상은 바삭한 겹겹이 쌓인 식감과 풍부한 버터 향으로 유명합니다. 세련되고 고급스러운 매장 디자인 덕...",
+          "author": "Arief Ramon",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고의 프랑스 베이커리에 걸맞은 훌륭한 페이스트리! 제품들은 아름다운 만큼 맛도 훌륭합니다. 신선하고, 푸짐하고, 완벽하게 만들어져서 매번 진정한 즐거움을 선사합니다. 빵과 페이스트리부터 케이크와 다른 달콤한 간식까지, 선택의 폭이 매우 넓습니다.\n\n서비스는 최고 수준...",
+          "author": "Nisrina Bouanani",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이에서 버터풀 앤 크리머러스(Butterful & Creamorous)는 과감하면서도 정교한 기술을 바탕으로 한 페이스트리로 단연 돋보입니다. 그중에서도 비프 웰링턴 페이스트리는 단연 최고의 메뉴입니다. 바삭하고 겹겹이 쌓인 페이스트리 사이사이에 풍부하고 고소한 속...",
+          "author": "Paul Leong",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chongqing Gaolaojiu Hot Pot",
+      "cat": "레스토랑",
+      "lat": 31.235719000000003,
+      "lng": 121.48246799999998,
+      "buzz": 65,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "113",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 113건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15828204027816703142&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6330 9993",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "와이탄 야경보고 하이디라오 가려다가 너무 멀어서...구글지도로 찾아놨던 사천요리로 목적지를 정햇는데..\n도착하고 보니..망햇는지..없더라고요ㅎ...\n그래서 그냥 건물 2층에 있던 훠궈집으로 가자!!해서 대기하고 있는데\n검색해보니 후기가 엄청 좋더라구요~\n찾아보니 웨이팅...",
+          "author": "정연수",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "1. 위챗으로 메뉴 선택 및 주문 해야함\n2. 친절함!!\n3. 홍탕은 마라맛이 좀 강해 얼얼하지만 나쁘지 않음\n4. 중간중간 육수 리필해줌\n5. 저녁 6시 이후엔 웨이팅 필수! 현지인이 대다수임\n\n맛도 있고 친절하고 즐겁게 식사하고 나옴😊",
+          "author": "만월",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "하이디라오와 함께 훠궈 프랜차이즈의 양대산맥이라는 충칭 가오라오주 훠궈에 찾아갔다. 우리가 방문한 곳은 난징동루점.\n\n여기 가오라오주의 직원들은 매우 친절해서 말이 전혀 통하지 않아도 성심성의껏 접객하고 설명해주려 애쓰는 것이 느껴져서 만족스러웠다. 토마토탕이 없다는 ...",
+          "author": "김둘둘",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taotaoju",
+      "cat": "중식",
+      "lat": 31.234530000000003,
+      "lng": 121.47326,
+      "buzz": 65,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "82",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 82건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11360901797246104218&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "영어 소통은 거의 안되었지만 직원들이 너무 친절했고, 음식이 너무 맛있었다. 네 디쉬를 시켰는데 생선요리는 너무 오래걸려서 못 먹고 나왔다.\n음식이 너무 깔끔해서 다음에도 가보고 싶다..",
+          "author": "Ellie",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식사진을 못 찍어서 메뉴판을 찍었네요. 음식맛은 평타이상입니다. 음식과 음식사이의 간격이 너무 길어 짜증났었는데 마지막 음식이 나온후 서비스로 양쯔간르를 주셔서 기분이 좋아졌습니다.ㅎ\n그리고 직원분들은 참 친절하십니다.\n현지인 맛집인지 현지인이 많았습니다. 음식지연에...",
+          "author": "Kyunga CHOI",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이에서의 마지막 밤, 가족과 저는 딤섬을 먹기로 하고 타오타오주(Taotaoju)를 먹었습니다.\n\n이 식당은 멋진 쇼핑몰에 위치해 있습니다. 직원들이 영어를 잘 못하긴 했지만, 메뉴를 주문하는 데는 전혀 문제가 없었습니다.\n\n음식이 나왔을 때, 각 요리의 품질과 맛...",
+          "author": "Joseph Tan",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Latina Brazil Barbecue Music Restaurant",
+      "cat": "레스토랑",
+      "lat": 31.223373000000002,
+      "lng": 121.45133,
+      "buzz": 65,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "61",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 61건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6268203981559793677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:30",
+        "화요일: AM 10:00 ~ PM 10:30",
+        "수요일: AM 10:00 ~ PM 10:30",
+        "목요일: AM 10:00 ~ PM 10:30",
+        "금요일: AM 10:00 ~ PM 10:30",
+        "토요일: AM 10:00 ~ PM 10:30",
+        "일요일: AM 10:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최근 선전에 있는 Latina Brazilian Steakhouse에서 식사를 했는데, 정말 잊을 수 없는 경험이었습니다. 셔커우 시월드에 위치한 아름답게 디자인된 공간에 들어서는 순간, 직원들의 따뜻한 환대와 함께 Latina만의 활기찬 브라질 분위기를 바로 느낄 수...",
+          "author": "Ronny Oliveira",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "É bem caro, não sai menos de 300 reais!\nPorém o Ambiente bom com música brasileira, comida boa gostosa tinha (feijão,rodízio de carne bovina, pão de a...",
+          "author": "Daynne Duarte da Costa Day",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "서비스가 좋았습니다. 레스토랑은 손님이 많았지만 서비스는 여전히 빨랐습니다.\n음식은 맛있고 신선하게 준비되었습니다.\n즐거운 시간을 보냈고 다음에 상하이에 오면 꼭 다시 올 것입니다.",
+          "author": "Shinta J",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Goodfellas",
+      "cat": "레스토랑",
+      "lat": 31.232580000000002,
+      "lng": 121.49143000000001,
+      "buzz": 65,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "116",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 116건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18141389773191315348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 2188",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "상하이에 있는 훌륭한 이탈리안 레스토랑입니다. 영화 속 배경이 있는 매우 따뜻한 분위기입니다. 서비스는 빠르고 세심합니다. 최고급 재료를 사용하여 마치 고향에 온 듯한 기분을 느낄 수 있습니다! 와인 셀러도 최고 수준입니다. 상하이에 오신다면 꼭 방문해 보세요.",
+          "author": "Fabio Grimoldi",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저희는 두 번 방문했어요. 첫 번째는 아래층에 앉았고, 두 번째는 위층에서 경치를 감상했어요. 아래층 서비스도 정말 훌륭했어요. 티라미수는 꼭 드셔보세요!!",
+          "author": "EMilY",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이에 갈 때마다 꼭 여기서 식사해요!\n\n음식은 항상 맛있고, 서비스도 좋고, 호스트도 최고예요. 클라우디오 씨는 정말 친절하고 박식하셔요!\n\n와인 리스트도 훌륭하고 종류도 정말 많아요!",
+          "author": "Christopher O'Connor",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Masala Art",
+      "cat": "인도식",
+      "lat": 31.225444999999997,
+      "lng": 121.46677,
+      "buzz": 65,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "426",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 426건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16873314706121735061&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6327 3571",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:30",
+        "화요일: AM 11:00 ~ PM 10:30",
+        "수요일: AM 11:00 ~ PM 10:30",
+        "목요일: AM 11:00 ~ PM 10:30",
+        "금요일: AM 11:00 ~ PM 10:30",
+        "토요일: AM 11:00 ~ PM 10:30",
+        "일요일: AM 11:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋은 곳이에요. 고기와 생선 요리가 훌륭하고, 치즈케이크도 맛있어요. 직원들도 성실하고 유능해요. 정말 만족스러운 경험이었어요. 서비스는 조금 느리지만 가격대는 중간 정도예요.",
+          "author": "Johnny Jean",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식 맛은 훌륭합니다. 버터 난, 파니르 버터 마살라, 알루고비 커리를 먹어봤는데 가격이 좀 비싼 것 같습니다. 망고 라씨를 추천합니다. 분위기도 좋았습니다.",
+          "author": "S Mendis",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "멋진 인테리어와 쾌적한 분위기가 인상적입니다. 중국인 여성 직원들과 인도인 남성 직원 한 명으로 구성된 팀은 전반적으로 예의 바르고 전문적입니다. 가격대는 다소 높은 편입니다. 음식의 질과 양은 훌륭하며, 대기 시간이 최대 40분까지 걸릴 수 있지만 음식은 실망시키지 ...",
+          "author": "rohan nag",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "弄堂面馆",
+      "cat": "레스토랑",
+      "lat": 31.226445,
+      "lng": 121.45895800000001,
+      "buzz": 64,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "55",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 55건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14994062956404798421&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "진짜 맛있었습니다. 근처 건물에 직장인들도 다 점심 드시러 오는 곳이라 점심시간에 가면 입으로 먹는지 코로 먹는지 엄청 바빠요~ 직원들이 눈치 주는건 전혀 없는데 사람이 않다보니 분위기가 어수선 해서요~ 관광객이시면 점심 피크 시간 피해가길 추천드려요~~저는 중국어를 ...",
+          "author": "Jung-yoon Choi (YooN)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구들이 여기 정말 인기 많고 맛있다고 해서 가보고 싶어 했어요. 저희는 수요일 저녁 7시 45분쯤 갔는데, 사람이 꽤 많았지만 기다리지 않고 바로 들어갈 수 있었어요. 카운터 뒤 벽에 메뉴가 적혀 있었는데, 정말 귀여워요. 첫눈에 보기에도 이미 많은 국수가 매진된 게...",
+          "author": "lydia bae",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "파기름 국수는 7위안으로 저렴하면서도 맛있어서, 저처럼 고명 없는 국수를 좋아하는 사람에게 딱이에요.\n\n소스는 진하고 풍미가 깊으며, 면발은 쫄깃쫄깃쫄깃해요.\n\n평일 오후 1시쯤 갔는데 줄 서 있는 사람이 8명 정도였고, 3층으로 된 매장이라 금방 나왔어요.\n\n직원분들...",
+          "author": "chi chi",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Polux by Paul Pairet",
+      "cat": "프렌치",
+      "lat": 31.220902000000002,
+      "lng": 121.475109,
+      "buzz": 64,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "112",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 112건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.poluxbypp.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5537133814252139612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6333 9897",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "❌서비스도 음식도 아쉬웠던 방문이었습니다.\nDisappointing Service and Underwhelming Food❌\n\n최근 Ploux 야외 테이블에서 식사했는데, 그 공간을 담당하던 동양인이 아닌 여자 매니저의 응대 때문에 많이 불편했습니다. 처음 직원분이 식...",
+          "author": "신수정",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 오픈시간 맞춰서 가서 웨이팅이 없었습니다 . 아이스크림이랑 프렌치 토스트 오믈렛을 주문 했습니다.\n\n프렌치 토스트가 정말 맛있었어요 크림브릴레같은 맛이였고 다른 곳에서 먹을 수 없는 맛이여서 한번 드셔보시는걸 추천 드립니다!",
+          "author": "전여재",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "한국 분들, 그리고 아시아 분들은 이곳 방문을 다시 한 번 생각해보시는 게 좋겠습니다.\n여행 내내 행복했던 기억 속에서 단 한 번, 이곳에서의 경험이 모든 것을 무너뜨렸습니다.\n\n제가 앉은 자리는 계산대와 통로 바로 옆이어서, 지나가는 사람들이 제 어깨와 등을 계속 치...",
+          "author": "June N",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "The House of Roosevelt",
+      "cat": "중식",
+      "lat": 31.240389999999998,
+      "lng": 121.489972,
+      "buzz": 64,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "78",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 78건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://27bund.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14456014193795215472&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 2322 0800",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "짧은 시간에 상하이를 가장 많이 느낄 수 있는 공간은\n와이탄인 것 같아요 난징동루에서 와이탄 다왔을때 우회전 도보 2-3분 거리에 있는 루프탑바입니다.\n\n음악이 조금 별로였는데.. 가격은 그냥 한잔에 2만원 잡으면되요 ㅎㅎ\n\n위스키와 맥주 마셨고 생맥주 괜찮았어요",
+          "author": "임정호",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이 야경 스팟. 오후 11시되면 빌딩 불 꺼지니 그 전에 가야함.",
+          "author": "최심장",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최근에 이 스카이바를 발견하고 방문했는데 전망이 정말 좋았어요. 음악도 훌륭했고요. 시그니처 칵테일인 골든 번드도 맛있었습니다. 직원분들도 정말 친절했어요. 감사합니다.",
+          "author": "Ozan Sezen",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xibo",
+      "cat": "중식",
+      "lat": 31.217208600000003,
+      "lng": 121.4478702,
+      "buzz": 63,
+      "area": "Jing An Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "109",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 109건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12975093594234032164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 5403 8330",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~2:30, PM 6:00~11:00",
+        "화요일: PM 12:00~2:30, PM 6:00~11:00",
+        "수요일: PM 12:00~2:30, PM 6:00~11:00",
+        "목요일: PM 12:00~2:30, PM 6:00~11:00",
+        "금요일: PM 12:00~2:30, PM 6:00~11:00",
+        "토요일: PM 12:00~2:30, PM 6:00~11:00",
+        "일요일: PM 12:00~2:30, PM 6:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최고의 맛입니다. 친절하고 매콤한 생선찜 드셔보세요! 두부들어간 탕도 좋습니다",
+          "author": "손동현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "양고기가 맛있습니다. 상하이나 중국에 양고기 대부분 맛있는데 여긴 더 맛있습니다. 양고기 찾으시면 추천 합니다.",
+          "author": "David Park",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이에서 제가 제일 좋아하는 레스토랑이에요! 상하이에 올 때마다 꼭 여기로 오는데, 채식 메뉴를 찾기가 너무 어려워서요! 여기는 모든 메뉴를 채식으로 주문할 수 있어요! ❤️🌱 정말 맛있어요! 채식 메뉴를 제공해주셔서 너무 감사해요! 😍",
+          "author": "Loreen Joana",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paulaner Brauhaus Shanghai At Binjiang Branch",
+      "cat": "레스토랑",
+      "lat": 31.2341496,
+      "lng": 121.4985921,
+      "buzz": 63,
+      "area": "Lujiazui",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "184",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 184건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=140750423288324221&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6888 3935",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맥주 한 잔에 70위안 정도. 100ml 3종류가 나오는 샘플러는 80위안. 서비스차지는 없었고 알리페이 가능. 이 뷰에, 이 바람, 이 가격은 reasonable하네요.",
+          "author": "Suzi Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식이 비싸긴 한데 전체적으로 맛있었어요 분위기도 아주 좋습니다! ㅎㅎ 슈바인학센 강추",
+          "author": "Y Jin",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "싸지는 않으나 강바람 시원하고 음식도 괜찮음.",
+          "author": "Yw Park",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "卡露东北四季饺子王",
+      "cat": "중식",
+      "lat": 31.205070000000003,
+      "lng": 121.44005999999999,
+      "buzz": 63,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "27",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 27건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2199652891211690047&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6433 0349",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우캉멘션 왔다면 무조건 여기!!!!! 직원분들 다 엄청 친절하시고 음식도 다 맛있어요.\n가격도 착하고 현지음식 많아서 좋았습니다.\n특히 만두랑 토마토계란은 꼭드세요 고구마빠스도 먹었는데 양많아서 옆자리 한국분 나눠드렸어요.\n다 맛있어서 싹싹 먹고 왔어요.",
+          "author": "joy jung",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 친절하고 쿼바로우 너무 너무 맛있어요 계란볶음밥도 강추강추!!!!?",
+          "author": "yoon ha",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우연히 근처 음식점 찾다가 들어왔어요 꿔바로우 돼지고기만두 토달볶 다 너무 맛있구요 사장님이 영어는 잘 못하시지만 너무 친절하십니다. 즐거운 식사였어요",
+          "author": "김동훈",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lillian Cake Shop",
+      "cat": "베이커리",
+      "lat": 31.2349037,
+      "lng": 121.47364719999999,
+      "buzz": 63,
+      "area": "People's Square",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "99",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 99건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8136056416060742086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6359 1678",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "더 많은 정보는 검색창에 '해리주니'를 검색하세요~👉\n\n🥧 상해여행 중, 에그타르트로 체력 회복한 날\n난징동루 걷다 버터 향에 발걸음 멈춘 곳👇\n릴리안베이커리(Lillian Bakery · 莉莲蛋挞)\n📍 위치\n인민광장역 연결 신세계성 B1 (포장 전용)\n지하철 ...",
+          "author": "Harryjuni (해리주니)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "⏰️운영시간  10am - 10pm\n\n신세계 백화점 이름은 新世界城 참고하세요 ㅎㅎ\n\n​고덕 지도에 다른 체인점 찾을 때 Lilian Cake 莉莲蛋挞\n검색하시면 돼요~\n\n​신세계 백화점 지하 1층에 있고 에스컬레이터 내리면 바로 근처라\n접근성도 굳 👍\n상하이 여행하...",
+          "author": "Yu jeong lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "에그타르트 3개 치즈타르트 3개 총 6개를 주문했다. 현재 사진은 벌써 2개 먹은 상태다 ㅋㅋ 어쨌든 에크타르트 계란이 몽글몽글해서 좋았고 겉에 페이스트리는 굉장히 바삭바삭했다. 또 가격도 무난했다. 6개에 10000원 정도면 한국에서 똑같이 샀을 때의 2분의 1 가격...",
+          "author": "The Fantasy",
+          "time": "3달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taier Old Jar Fish With Chinese Sauerkraut",
+      "cat": "중식",
+      "lat": 31.19336,
+      "lng": 121.43972,
+      "buzz": 62,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.9",
+      "reviews": "16",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 16건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8697563446525424269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "폐업함",
+          "author": "우지연",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "중국 최고의 사워크라우트 생선 전문점 중 하나입니다. 모든 요리가 한결같고 풍미가 뛰어납니다. 생선은 부드럽고 양도 푸짐해서 정말 좋습니다. 밥 한 그릇을 주문하면 무제한 리필이 가능합니다.\n생선 요리 하나로 2~3명이 충분히 먹을 수 있습니다.",
+          "author": "E Y",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "모든 게 훌륭했어요. 전체적인 맛도 맛있었고, 생선은 부드럽고 매콤했어요. 볶은 소고기는 매콤한 맛을 완벽하게 잡아냈어요. 다만 생선 맛이 잘 느껴지지 않았다는 게 아쉬웠어요.\n\n그래도 맛있게 먹었어요.\n\n꽃차도 맛있고, 서비스도 훌륭했어요. 👍",
+          "author": "MY T",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garlic Turkish Restaurant",
+      "cat": "레스토랑",
+      "lat": 31.204154099999997,
+      "lng": 121.4475087,
+      "buzz": 62,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "120",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 120건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.garlicshanghai.com/index.php",
+      "googleMapsUri": "https://maps.google.com/?cid=2422844264165271331&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이곳은 분위기가 정말 좋고, 음식도 맛있고, 양도 푸짐하고, 직원들도 친절해요.",
+          "author": "Noura Safar",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "엄선된 와인(터키식 옵션 포함)과 일반적인 후무스와 케밥을 넘어선 독특한 요리를 선보이는 고급 지중해 레스토랑입니다. 따뜻한 양고기 후무스는 정말 놀라운 발견이었어요! 맛있는 푹신한 빵과 다양한 양념도 함께 나오는데, 배부르게 드실 수 있으니 주의하세요!\n사장님은 매우...",
+          "author": "HANE Xxxx",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "갈릭은 상하이 최고의 레스토랑 중 하나입니다! 맛있는 음식, 훌륭한 서비스, 그리고 터키인 사장님은 정말 친절하고 상냥하세요. 강력 추천합니다. 한 번 방문하시면 분명 다시 오게 되실 거예요!",
+          "author": "Ohoud Aziz",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "House Of Blues & Jazz",
+      "cat": "바",
+      "lat": 31.235457999999994,
+      "lng": 121.489206,
+      "buzz": 61,
+      "area": "Waitan",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "128",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 128건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Intimate, wood-paneled venue featuring global jazz & blues acts, drinks & casual",
+      "summary": "Intimate, wood-paneled venue featuring global jazz & blues acts, drinks & casual bites.",
+      "googleMapsUri": "https://maps.google.com/?cid=4205830833311835309&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6323 2779",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 2:00",
+        "화요일: PM 4:00 ~ AM 2:00",
+        "수요일: PM 4:00 ~ AM 2:00",
+        "목요일: PM 4:00 ~ AM 2:00",
+        "금요일: PM 4:00 ~ AM 2:00",
+        "토요일: PM 4:00 ~ AM 2:00",
+        "일요일: PM 4:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "되게 전통있는 곳이었다. 공연 1시간 전 쯤 갔더니 자리 여유가 있었다. 독일 재즈밴드 공연을 봤는데 좋았다. 스페셜공연이라 입장료가 100위안정도 있었다.",
+          "author": "Sooyeoun Song",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "와이탄 재즈바\n\n고풍스러운 내부 올드한 느낌이 물씬 나는 재즈바\n음식은 비추천\n음료나 술 칵테일은 ok\n9시 30분 공연 시작 하고\n한시간 간격 텀이 있습니다. 간혹 재즈를 즐기지 않는 분은 지루할수 있습니다. 영어 잘하시는 남자 매니저분의 서비스는 매우 명료합니다. ...",
+          "author": "J J",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "와이탄에서 야경 구경하고 들러서 한 잔 하고 가기 좋아요",
+          "author": "자코정",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pasha Turkish Restaurant",
+      "cat": "레스토랑",
+      "lat": 31.21728,
+      "lng": 121.46360000000001,
+      "buzz": 61,
+      "area": "125 Nan Chang Lu",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "142",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 142건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9009730563569140871&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6473 8113",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "파샤 터키 레스토랑은 훌륭한 경험을 선사합니다. 지난주 점심 식사를 위해 방문했는데 만족스러웠습니다.\n서비스가 신속해서 주문 후 오래 기다릴 필요가 없습니다. 편안한 분위기 덕분에 점심 식사 장소로도 좋습니다.\n정통 터키 요리의 풍미를 제대로 느낄 수 있었습니다. 고기...",
+          "author": "Shafiq Chowdhury",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "우아하고 세련된 인테리어가 돋보이는 터키식 고급 레스토랑으로, 고급스러운 분위기를 자아냅니다. 따뜻하고 세련된 분위기 속에서 세심하고 전문적인 서비스와 따뜻한 환대가 돋보였습니다.\n\n다양한 메뉴를 통해 다채로운 맛을 경험해 보세요. 특히 문어는 완벽하게 조리되어 부드럽...",
+          "author": "Nisrina Bouanani",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "할랄 터키 음식이 정말 맛있어요.\n아름다운 거리에 위치해 위치가 좋아요.\n정육점도 있어요.\n아쉽게도 할랄에 맞지 않는 주류는 판매하지 않아요.\n1인당 가격은 약 250위안/인입니다.",
+          "author": "Husam Khanji",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vue Bar",
+      "cat": "바",
+      "lat": 31.2455237,
+      "lng": 121.4933637,
+      "buzz": 61,
+      "area": "Hong Kou Qu",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "155",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 155건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shanghaithebund.hyatt.com/zh-Hans/hotel/dining/VueBar.html",
+      "googleMapsUri": "https://maps.google.com/?cid=14794650205234449673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6393 1234 ext. 6348",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:30 ~ AM 1:00",
+        "화요일: PM 5:30 ~ AM 1:00",
+        "수요일: PM 5:30 ~ AM 1:00",
+        "목요일: PM 5:30 ~ AM 1:00",
+        "금요일: PM 5:30 ~ AM 1:00",
+        "토요일: PM 5:30 ~ AM 1:00",
+        "일요일: PM 2:30 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "상해 최고의 야경스팟,, 동방명주과 와이탄을 동시에 볼 수 있어요. 심지어 황푸강이 굽이치는 것을 보면서🤭 입장료에 샴페인 한잔 약 4만원인데, 샴페인은 가격 높은 것도 선택할 수 있어요! 굿.. 2층으로 되어있는데 1층은 편하게 창가 자리에서 야경 즐길 수 있도 2...",
+          "author": "송요정",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이 최고의 야경 스팟. 상하이 왔으면 꼭 와봐야 할 곳.\nShanghai's top night view spot. A must-see destination for every traveler.",
+          "author": "Moonsung Yang",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "상해 와이탄이랑 동방명주를 한 눈에 볼 수 있는 곳 ㅠ 야경 보러 와이탄쪽 가려다가 상해 사는 친구가 데려와줘서 알았어요 😋 분위기는 말해 뭐해 외국인 혼자서도 많이 오고 해서 시끄럽지도 않음 입장료 198위안에 음료 한 잔 포함이여서 혜자이기도 함!!",
+          "author": "soob _2",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Xinjiang Pamir Restaurant",
+      "cat": "중식",
+      "lat": 31.233217000000003,
+      "lng": 121.479203,
+      "buzz": 60,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "77",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 77건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5066315552841807075&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6322 5664",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "곤충이 물에서 나왔어요. 양꼬치는 꼬치 1개에 8위안입니다. 근데 너무 짜서 힘들었어요. 맥주는 너무 미지근했어요. 나보고 그냥 모기 들어간거라고 했는데 메뚜기같이 생겼어요. 다시는 안가요",
+          "author": "안준영",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인잘하시는 현지직원분이 계세요. 양꼬치 넘넘 맛있어요. 중국에서는 처음 먹어보는데 한국과는 비교가 안되네요. 기회가 되시면 꼭 와보세요!",
+          "author": "유수정",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "이곳은 메디나 레스토랑으로도 알려져 있는데, 좀 이상하긴 하지만 같은 식당이거나 아니면 두 개의 레스토랑이 합쳐진 듯한 느낌이 들었습니다. 파미르 산맥에서 온 할랄 중국 음식이라고요? 매콤한 야채를 곁들인 맛있는 구운 콩, 새콤한 소스에 담긴 오이, 그리고 피망과 양파...",
+          "author": "***______Berberykoツ [PL]______***",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thai Gallery Restaurant",
+      "cat": "레스토랑",
+      "lat": 31.22163,
+      "lng": 121.44614999999999,
+      "buzz": 60,
+      "area": "189 Hua Shan Lu",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "48",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 48건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9548323426477005589&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6217 9797",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2026년 2월 업데이트: 현재는 전체 지역 재개발 사업으로 인해 영업을 중단했습니다.\n\n분위기 좋은 곳에서 정통 태국 음식을 즐길 수 있는 곳입니다. 고급스러운 디자인과 과감한 인테리어, 그리고 밤에는 야외 테라스에서 로맨틱한 시간을 보낼 수 있습니다. 가격 대비 만...",
+          "author": "HANE Xxxx",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "저와 가족은 저녁 먹으러 두 번이나 갔어요. 저희가 제일 좋아하는 태국 요리들이 완벽하게 만들어졌어요. 똠얌, 팟타이, 바질 새우, 게살 라이스, 볶은 야채까지.",
+          "author": "Maryam The Traveller",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아름다운 위치와 분위기.\n\n음식은 훌륭합니다. 신선한 재료, 풍부한 맛, 그리고 다양한 태국 전통 요리를 선보이는 메뉴가 있습니다. 카레는 풍부하고 향긋했고, 똠얌 수프는 매콤함과 신맛의 완벽한 균형을 이루었으며, 망고 스티키 라이스는 달콤한 마무리로 완벽했습니다.\n가...",
+          "author": "Ksana",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Renhe Restaurant",
+      "cat": "중식",
+      "lat": 31.204751,
+      "lng": 121.449297,
+      "buzz": 59,
+      "area": "Xu Hui Qu",
+      "price": "¥",
+      "rating": "4.8",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 4건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6766533730827629069&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 6467 1516",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "음식은 전반적으로 괜찮았습니다. 하지만 저희가 주문한 치킨은 따뜻하지 않았습니다. 마치 데워서 나온 것 같았습니다. 갓 조리한 것처럼 보이지 않았습니다.",
+          "author": "Joyce Agustina",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고풍스러운 앤틱 스타일의 인테리어와 함께 노래를 따라 부를 수 있는 무대가 마련되어 있습니다. 음식은 훌륭하게 조리되어 상하이 요리의 익숙한 맛과 조화를 이룹니다.",
+          "author": "Justin Wang",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이 정말 맛있어요. 풍미가 가득해요.\n예약하시는 걸 추천합니다.",
+          "author": "Design P.",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "New Sukiyaki",
+      "cat": "레스토랑",
+      "lat": 31.192033,
+      "lng": 121.442419,
+      "buzz": 58,
+      "area": "Xujiahui",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "40",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 40건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9544337063426484866&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "상하이에 가신다면 이 곳을 절대 놓치지 마세요! 가격 대비 정말 훌륭하고, 품질도 최고입니다. 하겐케이크, 아이스크림, 그리고 신선한 새우 완자는 정말 맛있어요. 음료 종류도 아주 다양합니다. 저는 definitely 다시 방문할 거예요. 1~2시간 정도 기다려야 할 ...",
+          "author": "เลิฟบู",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "1시간 30분 기다린 보람이 있었어요! 태국 사람들이 정말 많았어요. 전복은 정말 최고였어요! 너무 맛있었어요. 재료도 고급스럽고, 짭짤한 맛부터 달콤한 맛까지 모든 게 완벽했어요. 과일도 맛있었고요. 찍어 먹는 소스 종류가 너무 많아서 만드는 게 조금 헷갈리긴 했지만...",
+          "author": "Aon Ant",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "뷔페를 즐기기에 완벽한 곳이에요! 세 가지 가격대가 있어요. 저희는 148엔으로 갔는데, 디저트, 음료, 맥주까지 뷔페에 있는 모든 걸 먹을 수 있었어요!!\n\n직원분들도 친절하고 도움이 많이 됐어요.\n\n다음에 또 방문하고 싶어요.\n\n🤩🫶",
+          "author": "Korn Wirun",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yuxing Ji Noodle Restaurant (People's Square Branch)",
+      "cat": "중식",
+      "lat": 31.23311,
+      "lng": 121.48088,
+      "buzz": 58,
+      "area": "151",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "110",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 110건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13632719952700205996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 186 0166 8883",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "현지인 맛집이라고 해서 들렸습니다.\n메인 요리는 게살 내장 국수입니다.\n한국에서는 접하기 어려운 음식이기 때문에 상당히 흥미로웠으며, 먹어본 결과 맛은 좋았습니다.\n다만, 비린 맛에 약하신 분들은 불호 일수도 있으며, 비치되어 있는 고추기름하고 같이 곁들어 먹으면 훨씬...",
+          "author": "김호윤",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "난징동루 메인스트릿중 미니소 맞은편 먹거리 골목으로 들어오시면있어요 ( 구글주소틀림)\n\n매장 엄청 깨끗하고직원들도 모두 깔끔청결친절\n국수 한번은 꼭  드셔보세요.!",
+          "author": "Joo han Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "국수 정말 맛있는데 여기 위치가 잘못나와있어요",
+          "author": "살자즐기며",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Laojishi",
+      "cat": "중식",
+      "lat": 31.228329999999996,
+      "lng": 121.46323,
+      "buzz": 57,
+      "area": "중국 Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "22",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 22건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15066822357372761270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 21 5276 2260",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "유명 관광지 근처 식당이다. 아무래도 유명한 식당이다 보니 한국인 관광객들도 많았지만 현지인들도 많았다. 동파육,유린기,파기름 볶음면을 먹었는데 특히 유린기가 맛있었다. 향신료는 강하지 않았으며 중국향을 부담스러워하는 사람들도 쉽게 먹을수 있을만한 맛!\n하지만 물가치고...",
+          "author": "rRalph",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "홍소육 밥 물티슈 146위안\n\n처음먹는 홍소육. 기름부분이 엄청 찐득찐득하다. 맛 자체는 그냥 평범한 간장베이스. 물티슈 값도 따로 받음. 중국인한테는 별말안하고 그냥 물티슈 수거하는데 난 왜 수거 안해줌 ㅋ",
+          "author": "킹은석",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "老吉士(环贸iapm店)\n지점 방문\n따종디엔핑 필수",
+          "author": "david chang",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Quanjude",
+      "cat": "중식",
+      "lat": 31.218612,
+      "lng": 121.463057,
+      "buzz": 56,
+      "area": "786 Huai Hai Zhong Lu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "64",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 64건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15019017942207821135&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "베이징덕 반마리랑, 야채익힌것, 짜장면같이 생긴 면 하나 주문 했는데 두명이서 아주 맛있게 잘 먹었어요! 가격도 좋고 와볼만 합니다~! 짜지않고 간도 좋아요 :)",
+          "author": "SY Jang",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "1. 같이 간 일행이 모두 맛있다고 함.\n\n2. 중식을 좋아하지 않는 나에게는 그냥 그랬음.",
+          "author": "Kcis",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "맛있는 오리, 생각보다 저렴해요.",
+          "author": "Hoony Kwak",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Yuxing Ji",
+      "cat": "중식",
+      "lat": 31.22525,
+      "lng": 121.45613999999998,
+      "buzz": 56,
+      "area": "830",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "45",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 45건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18196091370158446551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 188 6224 4725",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가격은 아주 비싸다. 사람이 붐벼서 합석해서 먹음\n불도장이 같이나오는 세트를 먹었는데 시에황미엔(게알국수)이 아주 맛있었음. 세트는 비싸니까 그냥 국수만 먹는게 좋을듯.",
+          "author": "Tom",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "푸동 공항 1터미널 루이싱 커피 안 골목에서 발견했어요! ✌️🤩\n\n처음 주문했을 땐 냉이완탕 + 게알 국수였어요.\n\n두 번째 주문했을 땐 새우 3마리 + 게알 국수에 돼지 간 볶음, 갓절임, 죽순까지 추가했어요.\n\n냉이완탕은 그냥 그럭저럭 괜찮았어요. 특별한 건 없었...",
+          "author": "Miguel Chi",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "숙박처의 컨시어지씨에게 추천해 주셔서 왔습니다.\n게면 기타 모두를 주문. 양도 많아서 맛있고 대만족이었습니다. 또한 여기 게면을 먹고 싶습니다.",
+          "author": "Foo T",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mietal Hands Shanghai Branch",
+      "cat": "카페",
+      "lat": 31.217869999999998,
+      "lng": 121.46500999999999,
+      "buzz": 54,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "55",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 55건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16412623979890977505&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "중국에서 먹는 분위기 좋은 커피\n후회되지 않는",
+          "author": "woohee park",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이곳은 정말 맛있는 커피를 제공합니다. 커피 머신에 대해 조금이라도 아시는 분이라면, 사용하는 기계를 보면 고급 머신이라는 걸 바로 알아차리실 겁니다. 물론 좋은 머신만으로 맛있는 커피를 만들 수 있는 건 아니죠. 커피 장인의 솜씨가 중요합니다. 그리고 이곳 커피는 정...",
+          "author": "Layar Jaring",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "상하이에서 핫한 카페예요. 분위기는 좋은데, 방문하실 때 조심하세요. 저녁에는 사람이 엄청 많아요. 늦게 가면 좀 더 개방적이고 편하게 앉을 수 있어요. 피스타치오 더티는 정말 맛있어요. 빙글빙글 돌면서 마셨어요. 비엔나를 주문하는 사람들이 많길래 다음에 꼭 한번 가봐...",
+          "author": "Gracelicious (Kaegrace)",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lebanon Food",
+      "cat": "레스토랑",
+      "lat": 31.234530000000003,
+      "lng": 121.47785,
+      "buzz": 54,
+      "area": "700",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "87",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 87건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=904185486118883270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "레스토랑은 매우 붐벼요. 레스토랑 옆 이 특이한 위치에 줄을 서서 기다려야 할 정도예요. 일단 통과만 하면, 따뜻한 기내식 없이 긴 비행을 마치고 나면 음식이 딱 필요해요. 맛도, 품질도… 호텔 근처에서 이런 보석 같은 곳을 발견하게 되어 얼마나 감사한지 말로 다 표현...",
+          "author": "Nayla H",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 레스토랑에 네 번이나 갔는데, 중국 음식이 아닌 다른 음식을 찾는다면 할랄 음식을 먹기에 아주 좋은 선택입니다. 샤와르마와 함께 나오는 후무스는 꼭 드셔보세요! 피자는 7/10, 에이쉬 베 알라흐마는 9/10, 샤크슈카는 8/10, 삼보사는 10/10, 샤와르마는 ...",
+          "author": "Amal Mohammed",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식(할라)은 괜찮은데 서비스는 최악이에요. 10분 만에 전채 요리와 식기가 나왔고, 웨이트리스에게 몇 번이나 말했는데도 식사가 끝날 무렵 음료가 나왔어요.",
+          "author": "Nourdine El",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "海底捞 外滩店（上海三十八店）",
+      "cat": "레스토랑",
+      "lat": 31.238302,
+      "lng": 121.48747999999999,
+      "buzz": 53,
+      "area": "Huang Pu Qu",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "42",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 42건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9065712679033741338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "늦은 밤 비행기로 도착해 갈 만한 음식점을 찾다가,\n한국인 손님들도 많이 찾는 곳이고 새벽에도 운영해서 엄마랑 같이 하이디라오를 방문했어요.\n하이디라오는 보통 한국인에게도 친절한 편이라고 알고 있는데,\n이 지점에서는 웨이팅과 자리 안내를 담당하시던 한 분의 태도가 조금...",
+          "author": "김세은",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분들이 엄청 친절하셔서 기분 좋은 식사를 했습니다.",
+          "author": "YONA",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분이 엄청 친절하시다.\n밤늦게까지 영업을 해서 자정쯤 방문했는데 사람이 꽤 있었다. 하지만 웨이팅은 없어서 좋았다.\n쇼핑몰 5층에 있어서 엘리베이터 타고 가면 바로 하이디라오",
+          "author": "하경진",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Found 158 West Gate",
+      "cat": "레스토랑",
+      "lat": 31.22303,
+      "lng": 121.46426,
+      "buzz": 52,
+      "area": "중국 Shang Hai Shi",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "41",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 41건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17995942494682876955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "뭔가 여행은 오고 싶은데 너무 비싸요. 그렇다고 안 올 수 없다. 이 곳은 영어로 대화가 돼요. 그들은 친절합니다.",
+          "author": "김성근",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "기대했는데 생각보다 특별한 건 없었던 것 같아요. 그냥 펍이랑 클럽들 몰려있는 곳입니다.",
+          "author": "a bc",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "여러 개의 바와 레스토랑이 있는 곳에서\n시샤와 술을 즐길 수 있다.\n나이트 라이프에 딱 맞는 장소.",
+          "author": "ゆみゆみグルメトラベル",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    }
+  ]
+}

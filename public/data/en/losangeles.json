@@ -1,0 +1,2407 @@
+{
+  "id": "losangeles",
+  "name": "Los Angeles",
+  "nameKo": "LA",
+  "lat": 34.0522,
+  "lng": -118.2437,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:22:02.415Z",
+  "brief": [
+    "<strong>Philippe The Original</strong> is the hottest in Los Angeles with Buzz 90. <strong>L.A. Live</strong> (Buzz 85) and <strong>Bottega Louie</strong> (Buzz 85) follow closely.",
+    "Hot zones in Los Angeles: Los Angeles. <strong>9</strong> places with Buzz 80+.",
+    "Top category in Los Angeles: <strong>Restaurant</strong> (9 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Philippe The Original",
+      "cat": "Restaurant",
+      "lat": 34.059686299999996,
+      "lng": -118.23704889999999,
+      "buzz": 90,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "12.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 12.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Historic deli serving up signature French dip sandwiches & other comfort fare in",
+      "summary": "Historic deli serving up signature French dip sandwiches & other comfort fare in busy communal digs.",
+      "websiteUri": "https://www.philippes.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=722222560848336805&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-628-3781",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:00 PM",
+        "Tuesday: 6:00 AM – 10:00 PM",
+        "Wednesday: 6:00 AM – 10:00 PM",
+        "Thursday: 6:00 AM – 10:00 PM",
+        "Friday: 6:00 AM – 10:00 PM",
+        "Saturday: 6:00 AM – 10:00 PM",
+        "Sunday: 6:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Philippe The Original is a solid stop. We took the family downtown LA on the train, and it is a short walk from LA Union Station. The Beef French Dip ...",
+          "author": "Sam Bawahab",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Philippe's, what can you say about a classic dipped beef sandwich? It's the atmosphere, the delicious sides, I really like the pickled beets, and I pr...",
+          "author": "Jose Hernandez",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I went late at night so there was not many people there.  It was a good sandwhich but not best french dip i ever had.  Thats only thin i oredered but ...",
+          "author": "wbyoure1",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "L.A. Live",
+      "cat": "Bar",
+      "lat": 34.044750799999996,
+      "lng": -118.26536420000001,
+      "buzz": 85,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Massive entertainment complex featuring a theater & The Grammy Museum, plus hote",
+      "summary": "Massive entertainment complex featuring a theater & The Grammy Museum, plus hotels & restaurants.",
+      "websiteUri": "http://www.lalive.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11369049668330358283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 866-548-3452",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 – 11:00 PM",
+        "Tuesday: 4:00 – 11:00 PM",
+        "Wednesday: 4:00 – 11:00 PM",
+        "Thursday: 4:00 – 11:00 PM",
+        "Friday: 2:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went to L.A. Live during All-Star Weekend and the energy was incredible. Everything was well organized, and you could tell a lot of effort went into p...",
+          "author": "Simran Butalia",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We ate at Soul Kitchen restaurant ( Fixin)Socially entertaining. People watching. Ice skating during Winter months. Plenty of Bars & Lounges. Peacocks...",
+          "author": "SheilaE Talley-A",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a nice little plaza to go to especially if you're a tourist 😁 It's clean lol and it's secure",
+          "author": "Lisa Affect",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bottega Louie",
+      "cat": "Italian",
+      "lat": 34.0470524,
+      "lng": -118.2565439,
+      "buzz": 85,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Pizzas, pastas & small plates in a bright, bustling space, plus weekend brunch &",
+      "summary": "Pizzas, pastas & small plates in a bright, bustling space, plus weekend brunch & macarons to-go.",
+      "websiteUri": "http://www.bottegalouie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1773934679941021267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-802-1470",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I really appreciated how unhurried the experience felt here. The energy was calm but engaging, and the space felt like somewhere you could actually si...",
+          "author": "Autumn Strife",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The experience was amazing. Firstly, we arrived earlier than our reservation time but they still seated us right away. The service was exceptional. Ou...",
+          "author": "Enchanted Citrine",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you are looking for a dining spot in downtown Los Angeles that manages to feel both grand and welcoming, Bottega Louie deserves every bit of its re...",
+          "author": "Paul Mark Morris",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Howlin' Ray's Hot Chicken - Chinatown",
+      "cat": "American",
+      "lat": 34.0615425,
+      "lng": -118.23971410000001,
+      "buzz": 84,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.7",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Foodtruck serving Nashville-style hot fried chicken plus sides.",
+      "summary": "Foodtruck serving Nashville-style hot fried chicken plus sides.",
+      "websiteUri": "http://www.howlinrays.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=482792306849415632&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-935-8399",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 11:00 AM – 7:00 PM",
+        "Thursday: 11:00 AM – 7:00 PM",
+        "Friday: 11:00 AM – 7:00 PM",
+        "Saturday: 11:00 AM – 7:00 PM",
+        "Sunday: 11:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Decided to check this place out after watching the hyped up review videos online. Let me start off by saying, the hype is real. Their chicken is tende...",
+          "author": "Fernando Avalos",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The hype is deserved! This chicken sando was amazing. I got the X-Hot and he got the Hot. They gave me gloves with the food so I didn’t burn myself. I...",
+          "author": "Angelique Davis",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my first time trying Howlin’s Ray’s and I can definitely see the hype for this place! This is basically like Dave’s Hot Chicken, but Californ...",
+          "author": "Ryan Nguyen",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Girl & the Goat Los Angeles",
+      "cat": "American",
+      "lat": 34.0402258,
+      "lng": -118.2331693,
+      "buzz": 82,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.8",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Innovative New American dishes with global and local flavors served in a trendy ",
+      "summary": "Innovative New American dishes with global and local flavors served in a trendy restaurant with high ceilings.",
+      "websiteUri": "http://girlandthegoat.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8526069136656805243&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-799-4628",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 9:30 PM",
+        "Tuesday: 5:00 – 9:30 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 10:00 PM",
+        "Friday: 5:00 – 10:00 PM",
+        "Saturday: 5:00 – 10:00 PM",
+        "Sunday: 10:00 AM – 2:00 PM, 5:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everything was so incredible! Freddy was our server and absolutely crushed it. He was so skilled and competent with not only the key but the dynamic o...",
+          "author": "Hunter Hunt",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was easily one of the most memorable meals I’ve had in a long while and it exceeded my expectations. Every dish impressed, but the corn in partic...",
+          "author": "Billy Wilikinson",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Had been wanting to try Girl & the Goat LA for a while and finally made it in for a double birthday dinner. The space is beautiful and the atmosphere ...",
+          "author": "Arash",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Urth Caffe",
+      "cat": "Cafe",
+      "lat": 34.041989199999996,
+      "lng": -118.23546089999999,
+      "buzz": 82,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling chain of coffeehouses serving an extensive American menu with counter s",
+      "summary": "Bustling chain of coffeehouses serving an extensive American menu with counter service and patio seating.",
+      "websiteUri": "https://www.urthcaffe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6200198368856357791&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-797-4534",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We took the buns to our tables and waited for our Panini to be served via a number placed at our table. Service was prompt and the panini was sent to ...",
+          "author": "2bearbear Tom Lim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had the privilege to stop by and check this cafe recently and here it is, the good, this cafe offers a decent selection of coffees, teas, lattes and s...",
+          "author": "SecondaryProtocol1",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was my third Urth Caffé in the city, and at this point it’s honestly turning into a routine. Same order every time for a reason — Eggs Benedict w...",
+          "author": "Vitali Zabelin",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Perch",
+      "cat": "French",
+      "lat": 34.0489961,
+      "lng": -118.25141069999998,
+      "buzz": 81,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.4",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Glamorous rooftop setting with French small plates, handcrafted cocktails & gran",
+      "summary": "Glamorous rooftop setting with French small plates, handcrafted cocktails & grand views of the city.",
+      "websiteUri": "http://perchla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3866628448079004996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-802-1770",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:30 – 1:00 AM, 4:00 PM – 1:00 AM",
+        "Tuesday: 4:00 PM – 1:00 AM",
+        "Wednesday: 4:00 PM – 1:00 AM",
+        "Thursday: 4:00 PM – 1:30 AM",
+        "Friday: 11:30 AM – 1:30 AM",
+        "Saturday: 10:00 AM – 1:30 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very Nice place to go celebrate an occasion. Food was delicious, staff was fantastic & the views were lovely. We ordered a bit of everything on the me...",
+          "author": "Richard Jimenez",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We made reservation right before we arrived this place. Vibe was really good. Live music was really nice but pretty loud in between talking. Wonderful...",
+          "author": "Grace Park (COCO_MAMA)",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Overall a good restaurant with a nice patio with great views and great cocktails and wine list. Tried a number of dishes and they were pretty good. Th...",
+          "author": "Arsalan E",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Fixins Soul Kitchen",
+      "cat": "American",
+      "lat": 34.044466899999996,
+      "lng": -118.26474250000001,
+      "buzz": 80,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Convivial restaurant with outdoor tables serving gumbo, catfish and chicken, plu",
+      "summary": "Convivial restaurant with outdoor tables serving gumbo, catfish and chicken, plus brunch and cocktails.",
+      "websiteUri": "http://www.fixinssoulkitchen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8713284415236671170&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-799-7685",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 10:00 AM – 11:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went there for happy hour and the drinks and food were delicious and affordable. Service is amazing we were helped by Fabian he was super helpful and ...",
+          "author": "Joe Ovalle",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had some downtime for the weekend and stumbled across this great establishment. I usually go to yard house but it was packed due to Super Bowl. Fixi...",
+          "author": "Troyshawn Downey",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The restaurant was nice and felt warm due to the ambiance and the great customer service from the staff. We were seated immediately on the patio, unde...",
+          "author": "Chi Gee",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yard House",
+      "cat": "American",
+      "lat": 34.04512,
+      "lng": -118.2657,
+      "buzz": 80,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 7.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "High-end sports-bar chain with a huge menu of New American fare & an extensive l",
+      "summary": "High-end sports-bar chain with a huge menu of New American fare & an extensive list of draft beers.",
+      "websiteUri": "https://www.yardhouse.com/locations/ca/los-angeles/los-angeles-la-live/8321?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:los-angeles-ca-8321_pl:locurl_rd:1019",
+      "googleMapsUri": "https://maps.google.com/?cid=2663269652518794639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-745-9273",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:30 AM",
+        "Tuesday: 11:00 AM – 12:30 AM",
+        "Wednesday: 11:00 AM – 12:30 AM",
+        "Thursday: 11:00 AM – 12:30 AM",
+        "Friday: 11:00 AM – 1:20 AM",
+        "Saturday: 11:00 AM – 1:20 AM",
+        "Sunday: 11:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Even with how packed the place was, the service was quick and welcoming, giving me just enough time to enjoy a beer while waiting for my takeout. The ...",
+          "author": "William Cormier",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This large restaurant in the city center offers great value for money, with fresh ingredients, a beautiful environment, and excellent hygiene. The ser...",
+          "author": "David Du",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I had a turkey club with onion rings and a Take me to Tokyo to drink. The drink was sweet but good. The onion rings were average, they could have been...",
+          "author": "Heather S.",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bestia",
+      "cat": "Italian",
+      "lat": 34.0338338,
+      "lng": -118.2293287,
+      "buzz": 78,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy Italian restaurant from an acclaimed husband-and-wife team highlights cre",
+      "summary": "Trendy Italian restaurant from an acclaimed husband-and-wife team highlights creative seasonal fare.",
+      "websiteUri": "http://www.bestiala.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6791006917853428336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-514-5724",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 5:00 – 11:00 PM",
+        "Saturday: 5:00 – 11:00 PM",
+        "Sunday: 5:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bastia in Los Angeles is an absolute standout and easily one of the best Italian dining experiences we’ve had. We called the same day on a whim and we...",
+          "author": "Sudeep Chatterjee",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I heard some mix reviews but I’m so glad I came! My fav dishes of the night were the snap peas, octopus, spicy prawns, branzino and squid ink pasta 🤤...",
+          "author": "A C",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "great place with great vibe, open kitchen energy and bold Italian plates perfect for sharing if you like to try things out. The room had great energy ...",
+          "author": "Evert Orn",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "Bakery",
+      "lat": 34.0461171,
+      "lng": -118.25748,
+      "buzz": 77,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eco-minded chain with natural & organic grocery items, housewares & other produc",
+      "summary": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/downtownlosangeles?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=9928825441845572806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-873-4745",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great location and great selection of whole, healthy foods. I have been enjoying the family meal deals lately for an easy meal prep options for the we...",
+          "author": "Ely Sonny Orquiza",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Best Whole Foods near me by far. However, this WF has the worst employees ever. They avoid you and can be a bit abrasive. Of course it’s not all of th...",
+          "author": "Anna V Garibay",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "I have been in many Whole Foods Markets all over California. This location is designed to have a spacious feeling. It's very clean and organized. Ther...",
+          "author": "Steve Uscio",
+          "time": "a year ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Urth Caffe Santa Monica",
+      "cat": "Cafe",
+      "lat": 34.0043734,
+      "lng": -118.48578479999999,
+      "buzz": 76,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling cafe offering a vast menu of American eats, plus a variety of organic c",
+      "summary": "Bustling cafe offering a vast menu of American eats, plus a variety of organic coffee drinks.",
+      "websiteUri": "https://www.urthcaffe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11481030901337874609&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-314-7040",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The margherita pizza was better than expected.\nIt’s a basic, but the sauce that comes with it has a slight kick, so it doesn’t feel heavy.\nThe dough w...",
+          "author": "AJ",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Urth Caffe is one of my favorite places to go get food in Santa Monica!\n\nPure awesomeness and fresh food, atmosphere is awesome, the beach is like a 3...",
+          "author": "David Rincon",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Started my morning at Urth Caffe SM with my eldest daughter, and we absolutely like the outdoor setting on the back patio. It is such a peaceful, grou...",
+          "author": "AhsyanaLi Petrov",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alamo Drafthouse Cinema Downtown Los Angeles",
+      "cat": "Bar",
+      "lat": 34.047930799999996,
+      "lng": -118.2591497,
+      "buzz": 75,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish theater chain for new & classic films features cocktails & creative bite",
+      "summary": "Stylish theater chain for new & classic films features cocktails & creative bites served seat-side.",
+      "websiteUri": "https://drafthouse.com/los-angeles/theater/downtown",
+      "googleMapsUri": "https://maps.google.com/?cid=7978565322004852883&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-217-9027",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "First time watching a movie here. Absolutely loved it! I really liked the interior design. Everything was very clean. Seats recline and are comfortabl...",
+          "author": "Lucy M",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely the best movie theater. They go the extra mile to give you an amazing different experience then your usual movie theater. I love that you c...",
+          "author": "Joe Ovalle",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Went for my birthday and the popcorn machine is broken. Who goes to the movies and not get popcorn. The waiter said well they have fries. Been to the ...",
+          "author": "Melissa Herrera",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bay Cities Italian Deli & Bakery",
+      "cat": "Bakery",
+      "lat": 34.0179847,
+      "lng": -118.48920190000001,
+      "buzz": 74,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Local staple known for its signature overstuffed sandwiches, Italian deli fare &",
+      "summary": "Local staple known for its signature overstuffed sandwiches, Italian deli fare & gourmet groceries.",
+      "websiteUri": "http://www.baycitiesitaliandeli.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17255906066394176874&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-395-8279",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 6:00 PM",
+        "Friday: 9:00 AM – 6:00 PM",
+        "Saturday: 9:00 AM – 6:00 PM",
+        "Sunday: 9:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sandwiches are some of the best you’ll find in LA. We’ve been coming for years and will continue coming for more!\n\nThe favorite is of course the godmo...",
+          "author": "Alex Xander",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "On a monthly basis, I stock up on all the incredible food that they have at Bay Cities. I love their prepared foods (Yams; Garbanzos; Fregola; Pesto)....",
+          "author": "Sergio C. Muñoz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I go here when I'm in the area. The sandwich to get is the spicy Gdmother with the works. People line up for this sandwich. They also make them ahead ...",
+          "author": "Mark Goldsmith",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bavel",
+      "cat": "Restaurant",
+      "lat": 34.041487,
+      "lng": -118.23293129999998,
+      "buzz": 73,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Ori Menashe’s Middle Eastern follow-up to his always-packed Bestia, with a simil",
+      "summary": "Ori Menashe’s Middle Eastern follow-up to his always-packed Bestia, with a similar downtown vibe serving small plates, meat and fish dishes, plus desserts.",
+      "websiteUri": "https://baveldtla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=290678600697202471&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-232-4966",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 11:00 PM",
+        "Tuesday: 5:00 – 11:00 PM",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 5:00 – 11:00 PM",
+        "Saturday: 5:00 – 11:00 PM",
+        "Sunday: 5:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Food: 4.5/5\nService: 4.6/5\nValue: 4.3/5\n\nBavel was really strongly recommended for date nights/celebrations, and it didn’t disappoint. I think the foo...",
+          "author": "Edward Wang",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sat at the bar and the Margarita from Maddy was so perfect I should of order that first. Had the lamb chops with the cauliflower and it did not disapp...",
+          "author": "Eileen Rodriguez",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food was absolutely delicious. The oyster mushroom dish was honestly one of the best I’ve ever had. Overall, the quality of the food was excellent...",
+          "author": "Bonnie",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 4
+    },
+    {
+      "name": "Huntley Hotel Santa Monica Beach",
+      "cat": "Bar",
+      "lat": 34.01884220000001,
+      "lng": -118.5011584,
+      "buzz": 72,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated rooms, some with ocean views, in an upscale hotel with a penthouse",
+      "summary": "Sophisticated rooms, some with ocean views, in an upscale hotel with a penthouse restaurant/bar.",
+      "websiteUri": "https://www.thehuntleyhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13256147352958531958&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 855-998-5323",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the moment we arrived, everything was top-notch! Gracie welcomed us with a huge smile and incredible professionalism — hands down one of the best...",
+          "author": "John Dlouhy",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Highly recommend this hotel. Staff are very welcoming and they are very helpful.  Beautiful, large, clean rooms, free bikes for 4 hours, and car servi...",
+          "author": "Tan F",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The ads said hotel was on the beach and it's not. There are no rooms with full beach view as advertised either. Relaxation, spa area closed not mentio...",
+          "author": "Kristen Hackenberg",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "Bakery",
+      "lat": 34.0011613,
+      "lng": -118.4698813,
+      "buzz": 69,
+      "area": "Venice",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eco-minded chain with natural & organic grocery items, housewares & other produc",
+      "summary": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/venice?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=10580612574408040407&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-566-9480",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "*Update: be sure to check out the new year supplement sales displays lots of great products\n\nThis Whole Foods is such a pleasure to shop at now! I’ve ...",
+          "author": "Mary Rahimkhani",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great Whole Foods in Venice w/ a CVS right next door!",
+          "author": "Nancy Hayssen",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I would like to acknowledge Zoila, an employee in the food preparation department. I often encounter difficulties when ordering a sandwich or burrito ...",
+          "author": "Enoch G",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Manuela",
+      "cat": "American",
+      "lat": 34.046459899999995,
+      "lng": -118.23483369999998,
+      "buzz": 68,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual eatery for seasonal menus, cocktails & housegrown ingredients in a rustic",
+      "summary": "Casual eatery for seasonal menus, cocktails & housegrown ingredients in a rustic-chic arts complex.",
+      "websiteUri": "https://manuela-la.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "googleMapsUri": "https://maps.google.com/?cid=8730212914713626401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 323-849-0480",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:30 – 10:00 PM",
+        "Tuesday: 11:30 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Wednesday: 11:30 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Thursday: 11:30 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Friday: 11:30 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Saturday: 10:00 AM – 2:30 PM, 5:30 – 10:00 PM",
+        "Sunday: 10:00 AM – 2:30 PM, 5:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ambiance ⭐⭐⭐⭐⭐\nLocated in the Arts District, the space is beautiful — semi-outdoor and filled with natural light. There’s an art gallery right next do...",
+          "author": "prezelonline",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Beautiful restaurant! Beautiful dishes! Everything surprised me, tasted amazing, and was presented so well! Currently writing this from my table becau...",
+          "author": "K. M.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Manuela is a solid lunch spot in the Arts District and it’s easy to see why it’s listed in the Michelin Guide. Set inside the Hauser & Wirth Arts Comp...",
+          "author": "John McCartney",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Élephante",
+      "cat": "Italian",
+      "lat": 34.0152447,
+      "lng": -118.4979996,
+      "buzz": 68,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic destination for elevated Italian cuisine in breezy, loungelike dining areas",
+      "summary": "Chic destination for elevated Italian cuisine in breezy, loungelike dining areas with ocean views.",
+      "websiteUri": "https://www.elephanterestaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13975011543267662919&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-320-2384",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Surprisingly not hard to get a booking on a friday night.\n\nOverall the experience was positive but for the price, the food overall fall a bit short of...",
+          "author": "Hungry J",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Beautiful restaurant with great views of the ocean from the windows. We were able to be seated before sunset — highly recommend getting a reservation....",
+          "author": "Shanru",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Horrible experience. Everything was bad, especially the service and the food. First, we asked for iced lattes and they gave us all hot lattes. When we...",
+          "author": "Lily Zhang",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pine and Crane DTLA",
+      "cat": "Restaurant",
+      "lat": 34.0408828,
+      "lng": -118.2623985,
+      "buzz": 66,
+      "area": "Los Angeles",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "808",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 808 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual Taiwanese eatery serving breakfast, noodles, soup and buns, along with be",
+      "summary": "Casual Taiwanese eatery serving breakfast, noodles, soup and buns, along with beer and wine.",
+      "websiteUri": "http://www.pineandcrane.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7209211586548480392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-536-5292",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is great for casual dining of Taiwanese food here in DTLA. I was able to get a table reservation for 20 which is nice but it's also a casua...",
+          "author": "Jimmy Si",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Dan Dan Noodles are a must! Any of the pork bun options are perfect! Always love to come here for birthdays or small celebrations as the atmospher...",
+          "author": "Sarai Hernandez",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "On approach, there was a small line of people waiting to order. I was looking forward to the Dan Dan Noodles, so I join the queue while checking the m...",
+          "author": "J L",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": 34.012091999999996,
+      "lng": -118.494355,
+      "buzz": 65,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "3.8",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com/us/en-us/location/CA/SANTA-MONICA/1540-2ND-AVE/4271.html?cid=RF:YXT:GMB::Clicks",
+      "googleMapsUri": "https://maps.google.com/?cid=4666376952414188466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-458-7700",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:30 AM – 2:00 AM",
+        "Tuesday: 5:30 AM – 2:00 AM",
+        "Wednesday: 5:30 AM – 2:00 AM",
+        "Thursday: 5:30 AM – 2:00 AM",
+        "Friday: 5:30 AM – 3:00 AM",
+        "Saturday: 5:30 AM – 3:00 AM",
+        "Sunday: 5:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This location is incredibly busy as its an inexpensive food and drink option in a very busy area.  However, there are lots of seating here and the sta...",
+          "author": "Topher Ellis",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best McDonald's locations in the area. Fast service, great staff. The only fault I can give is the massive amount of homeless people in the...",
+          "author": "stone newberry",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I've been to various mcdonalds chains before but this stands out unique. The Mcdouble at this fast foot joint has more flavor than the mcdoubles I've ...",
+          "author": "Daniel Jara",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Highland Park Brewery",
+      "cat": "Restaurant",
+      "lat": 34.0656858,
+      "lng": -118.23334409999998,
+      "buzz": 63,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "668",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 668 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Second, spacious location of craft beer bar with plenty on tap & Mexican snacks.",
+      "summary": "Second, spacious location of craft beer bar with plenty on tap & Mexican snacks.",
+      "websiteUri": "http://hpb.la/",
+      "googleMapsUri": "https://maps.google.com/?cid=11156487013702361715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-878-9017",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Didn't recognize the place at first, walked in and it was very nice and smelled good and the vibe was very nice!! Got in line immediately and ordered....",
+          "author": "Kushica Flowers",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was quite nice to chill here and enjoy the breeze this morning. Nearby, Highland Park Brewery opened at 12pm and we headed over to try some of thei...",
+          "author": "2bearbear Tom Lim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic hoppy beers.  Clean, crisp, delicious.  (probably other great beers as well but that’s all I tried 😀).  Food was excellent as well. Relaxed...",
+          "author": "Dave Kinkade",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fairmont Miramar Hotel & Bungalows",
+      "cat": "Restaurant",
+      "lat": 34.0179602,
+      "lng": -118.5016982,
+      "buzz": 63,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh quarters in a 1921 venue with a spa, an outdoor pool & a chic restaurant wi",
+      "summary": "Posh quarters in a 1921 venue with a spa, an outdoor pool & a chic restaurant with a communal table.",
+      "websiteUri": "https://www.fairmont.com/santa-monica/?goto=fiche_hotel&code_hotel=A578&merchantid=seo-maps-US-A578&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=7890260193146024149&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-576-7777",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We absolutely loved our stay at the Fairmont Miramar in Santa Monica. From the moment we arrived, the team made us feel genuinely welcomed and taken c...",
+          "author": "Pamela Longley",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a beautiful property with a great history and gorgeous location. The staff could not be nicer or more accommodating. Food and bar service was ...",
+          "author": "Max Martin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "More than a hotel — A great experience based in an incredible location!\n\nI’ve been lucky enough to stay at the Fairmont on several occasions, but my m...",
+          "author": "Christopher Thomas",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ralphs Fresh Fare",
+      "cat": "Bakery",
+      "lat": 34.045818,
+      "lng": -118.26058499999999,
+      "buzz": 63,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chain grocery offering produce, meat, alcohol & other groceries, plus a bakery &",
+      "summary": "Chain grocery offering produce, meat, alcohol & other groceries, plus a bakery & pharmacy.",
+      "websiteUri": "https://www.ralphs.com/stores/grocery/ca/los-angeles/9th-flower/703/00022?cid=loc_70300022_gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=4907637347856723650&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-452-0840",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 12:00 AM",
+        "Tuesday: 5:00 AM – 12:00 AM",
+        "Wednesday: 5:00 AM – 12:00 AM",
+        "Thursday: 5:00 AM – 12:00 AM",
+        "Friday: 5:00 AM – 12:00 AM",
+        "Saturday: 5:00 AM – 12:00 AM",
+        "Sunday: 5:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Beware of incorrect pricing at check out.\nGreen onion was on special for 0.99 and the machine at self-checkout had it as $1.99.  Unfortunately the sta...",
+          "author": "Eunice",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Recently when I went to Ralph's a few minutes before closing I couldn't even walk in the store without being disturbed by one of the security guards. ...",
+          "author": "Theresa Moreno",
+          "time": "a week ago"
+        },
+        {
+          "rating": 1,
+          "text": "The Absolute WORST.  There's absolutely no reason that this  store should have 1 cashier . It's eleven o'clock at night.There has to be at least sixty...",
+          "author": "Christopher Haddock",
+          "time": "2 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Santa Monica Proper Hotel",
+      "cat": "Restaurant",
+      "lat": 34.020865199999996,
+      "lng": -118.4945242,
+      "buzz": 61,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "981",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 981 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upmarket hotel featuring modern rooms & suites, plus a rooftop pool, dining & a ",
+      "summary": "Upmarket hotel featuring modern rooms & suites, plus a rooftop pool, dining & a bar.",
+      "websiteUri": "https://www.properhotel.com/santa-monica/?utm_source=local-listings&utm_medium=organic&utm_campaign=local-listings",
+      "googleMapsUri": "https://maps.google.com/?cid=17484575418282535870&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-620-9990",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a wonderful stay at the Santa Monica Proper Hotel. Everything about the experience felt thoughtful and elevated, from the design to the service...",
+          "author": "Javier Ernesto Rodriguez Horta",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This hotel is absolutely charming and elegant. We thoroughly enjoyed the rooftop bar and restaurant, as well as the pool area. The aesthetics and over...",
+          "author": "Thu-Nga Ortega, DDS, MAGD",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Santa Monica Proper Hotel is not only place to stay, it's amasterclass in modern and bohemian luxury, immediately establishing itself as the premi...",
+          "author": "Pedrosa Elza",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cobi's",
+      "cat": "Thai",
+      "lat": 34.0061478,
+      "lng": -118.48815719999999,
+      "buzz": 61,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$20~$70",
+      "rating": "4.5",
+      "reviews": "703",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 703 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant eatery serving a menu of South Asian classics such as coconut curries, b",
+      "summary": "Vibrant eatery serving a menu of South Asian classics such as coconut curries, butter chicken and Thai noodles, along with wine.",
+      "websiteUri": "https://www.cobis.la/",
+      "googleMapsUri": "https://maps.google.com/?cid=13767561540007313262&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-238-5195",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 10:00 PM",
+        "Tuesday: 5:00 – 10:00 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 11:00 PM",
+        "Friday: 5:00 – 11:00 PM",
+        "Saturday: 10:30 AM – 2:30 PM, 5:00 – 11:00 PM",
+        "Sunday: 10:30 AM – 2:30 PM, 5:00 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is one of those must try places if you’re in the area.  It’s very unique with tables with mixed chairs, an outdoor patio and a covered outdoor ar...",
+          "author": "Mike Tiffee",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had my first experience at Cobi’s after hearing so much about it and it was incredible. Really such a wonderful meal and dining experience.\nFirst, our...",
+          "author": "Brian Palmer",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an amazing meal at Cobi’s. Definitely lives up to the hype. We had the dumplings, curry puffs, beef curry, papaya salad, and roti. Everything was ...",
+          "author": "Alyssa Federico",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Bungalow Santa Monica",
+      "cat": "Bar",
+      "lat": 34.01745700000001,
+      "lng": -118.501492,
+      "buzz": 61,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling, retro-style space with a handsome bar, a surf-themed billiards room, ",
+      "summary": "Sprawling, retro-style space with a handsome bar, a surf-themed billiards room, a patio & more.",
+      "websiteUri": "http://www.thebungalow.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14737202210588639578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-899-8530",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 1:00 AM",
+        "Saturday: 5:00 PM – 1:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had the most amazing time at Bungalow Santa Monica for Valentine’s Day! My girls and I got bottle service, and it honestly meant so much to us. Thi...",
+          "author": "eileen flores",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The bartenders didn’t seem to be the nicest when we went, but it’s a fun environment with a homey inside section and games like pool and ping pong as ...",
+          "author": "Bill French",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A fun spot to have drinks with friends. We were in a group of 8 and had to meet a minimum amount for our group size and with a limited dinner menu we ...",
+          "author": "Katie D.",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "Bakery",
+      "lat": 34.033300499999996,
+      "lng": -118.4813858,
+      "buzz": 59,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eco-minded chain with natural & organic grocery items, housewares & other produc",
+      "summary": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/santamonica?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=12869526330712788172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-315-0662",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I absolutely love the size of this store and all of the healthy fresh items they have to offer. I am in the store almost every day, picking up fresh f...",
+          "author": "Michelle Mulready",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place is amazing. Well stocked and beautiful. It has everything I needed. Prices are not very high for that quality of food. I like their bread an...",
+          "author": "alex",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very nice market, however I do prefer the smaller one ( a slightly better selection @ smaller one) and a little more intimate, also don't love the bas...",
+          "author": "Sarah Pine",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "Bakery",
+      "lat": 34.022128699999996,
+      "lng": -118.46557259999999,
+      "buzz": 59,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "904",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 904 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eco-minded chain with natural & organic grocery items, housewares & other produc",
+      "summary": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/santamonicapico?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=15619042619386529695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-752-1155",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "The meat and fish section is consistently putting out rotten/expired meats. I’ve chatted with the manager over the last two years and nothing has chan...",
+          "author": "Ben Trumm",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of the smaller ones I've been to but it still has that Whole Foods ambience and products which makes it my favorite supermarket chain. One complai...",
+          "author": "Gary Ma",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I usually come here to grab a quick salad from the salad bar. In the past, it was excellent—great protein options like tuna and shredded chicken, fres...",
+          "author": "Keith",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Soho Warehouse",
+      "cat": "Restaurant",
+      "lat": 34.031422,
+      "lng": -118.22962880000001,
+      "buzz": 58,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "458",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 458 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.sohohouse.com/houses/soho-warehouse?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=9425073515495118264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-205-1000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 2:00 AM",
+        "Saturday: 8:00 AM – 2:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely loved the experience at Berenjak Soho House.\nThe attention to detail, the balance of flavors, and the quality of ingredients were truly exc...",
+          "author": "Mohammadsaber Sadeghizadeh",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Least favourite Soho House in the world. In general less and less I find a reason to keep the global membership and sadly Soho Warehouse is the closes...",
+          "author": "Charlie Iturriaga",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fabulous - dream front desk (Henry and team), spacious rooms, wonderful service throughout, one of the best Soho houses I have stayed in. Coupled with...",
+          "author": "Vivid City",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tartine Santa Monica",
+      "cat": "Cafe",
+      "lat": 34.0300126,
+      "lng": -118.48225180000001,
+      "buzz": 58,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.3",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular cafe in Mid-City turning out breakfast, brunch, and lunch offerings, plu",
+      "summary": "Popular cafe in Mid-City turning out breakfast, brunch, and lunch offerings, plus coffee and desserts.",
+      "websiteUri": "http://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16845509246906496785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-330-2767",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 4:00 PM",
+        "Wednesday: 8:00 AM – 4:00 PM",
+        "Thursday: 8:00 AM – 4:00 PM",
+        "Friday: 8:00 AM – 4:00 PM",
+        "Saturday: 8:00 AM – 4:00 PM",
+        "Sunday: 8:00 AM – 4:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I love this coffee shop but this time I decided to go there  for dinner w my daughter for my birthday. And we absolutely loved it. Beautiful ambience ...",
+          "author": "Ladan Soltani",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Delicious coffee and pastries! Street parking but usually have to walk a block or so / cross a busy street or park in the lot for $. Always crowded on...",
+          "author": "Megan Musquiz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "You can’t not love this place. Instant favourite! And truly upset at myself I didn’t make time to return or visit when I was in the Bay Area\nThe fig s...",
+          "author": "Kama K",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "La La Land",
+      "cat": "Cafe",
+      "lat": 34.0327992,
+      "lng": -118.49426819999998,
+      "buzz": 57,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$1~$10",
+      "rating": "4.4",
+      "reviews": "701",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 701 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bright, stylish small-chain coffee shop with light bites, outdoor seating & an u",
+      "summary": "Bright, stylish small-chain coffee shop with light bites, outdoor seating & an upbeat theme.",
+      "websiteUri": "https://lalalandcafe.com/pages/montana-ave",
+      "googleMapsUri": "https://maps.google.com/?cid=3799732051743452222&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-393-2656",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:30 AM – 7:00 PM",
+        "Tuesday: 6:30 AM – 7:00 PM",
+        "Wednesday: 6:30 AM – 7:00 PM",
+        "Thursday: 6:30 AM – 7:00 PM",
+        "Friday: 6:30 AM – 7:00 PM",
+        "Saturday: 6:30 AM – 7:00 PM",
+        "Sunday: 6:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was looking for a good cooler on a warm winter day here  in Santa Monica. This cafe hit the spot. Don’t let the long line fool you. The service is f...",
+          "author": "Marian Grant",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you want VIBES LaLa Land is your destination. But they don’t sacrifice quality for vibes, which is key. Coming mid week in the morning is the best ...",
+          "author": "Renny Engbring",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "WHAT A CUTE PLACE?! I did not know the hype of this store until I travel to la and saw the line of people at every la la land I saw.\nI chose the match...",
+          "author": "mmi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chick-fil-A",
+      "cat": "Restaurant",
+      "lat": 34.0102209,
+      "lng": -118.48007919999999,
+      "buzz": 57,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.1",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Fast-food chain serving chicken sandwiches & nuggets along with salads & sides.",
+      "summary": "Fast-food chain serving chicken sandwiches & nuggets along with salads & sides.",
+      "websiteUri": "https://www.chick-fil-a.com/locations/ca/lincoln-pacific-drive-thru-only?utm_source=google&utm_medium=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=12676517868062189531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-392-2499",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:30 PM",
+        "Tuesday: 7:00 AM – 11:30 PM",
+        "Wednesday: 7:00 AM – 11:30 PM",
+        "Thursday: 7:00 AM – 11:30 PM",
+        "Friday: 7:00 AM – 11:30 PM",
+        "Saturday: 7:00 AM – 11:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I stopped by the Chick-fil-A drive-thru and ordered a Cookies & Cream milkshake. The service was quick even though it was pretty busy, and the staff w...",
+          "author": "Chris Sung",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I asked for lettuce wrap and they gave me wilted lettuce disgusting. Soggy. Why even put this on someone food. You guys use to have the best service n...",
+          "author": "MR ANONYMOUS",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I don’t usually write reviews, but my experience today with Daniel at Chick-fil-A honestly meant so much that I had to share it. From the moment he he...",
+          "author": "Steve Rodriguez",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Layla Bagels",
+      "cat": "Bakery",
+      "lat": 34.0115635,
+      "lng": -118.46803349999998,
+      "buzz": 55,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.4",
+      "reviews": "506",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 506 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://order.laylabagels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17624069637848263760&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:30 PM",
+        "Tuesday: 7:00 AM – 2:30 PM",
+        "Wednesday: 7:00 AM – 2:30 PM",
+        "Thursday: 7:00 AM – 2:30 PM",
+        "Friday: 7:00 AM – 2:30 PM",
+        "Saturday: 7:00 AM – 2:30 PM",
+        "Sunday: 7:00 AM – 2:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The bagels were absolutely excellent, fresh, flavorful, and perfectly made. I also tried the passion fruit matcha, and it’s simply the best matcha I’v...",
+          "author": "Léa M",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My all time favorite place to grab brunch in LA. The laika bagel, the Scarlett, and the fruit one are chefs kiss. And the coffee! My bf always gets th...",
+          "author": "Anna Berghoff",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve had Laylas so many times and have never left a review because it’s a name that speaks for itself! It’s famous in the area and already has a line ...",
+          "author": "Rachel Russell-Clark",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "ROW DTLA",
+      "cat": "Restaurant",
+      "lat": 34.0341528,
+      "lng": -118.24073949999999,
+      "buzz": 55,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "801",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 801 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Retail outlets, pop-up shops, offices & restaurants in a 30-acre historic distri",
+      "summary": "Retail outlets, pop-up shops, offices & restaurants in a 30-acre historic district.",
+      "websiteUri": "https://rowdtla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3357060674785192941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-988-8890",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "ROW DTLA is a landmark in downtown Los Angeles, transformed from the old American Apparel factory into a modern shopping and lifestyle destination whi...",
+          "author": "Ahacool Kim",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great dining! Unique and sublime shops! A cute tree lined fun stroll. Parking in the structure is validated by some businesses.\n\nWe visited Flask and ...",
+          "author": "Anna V Garibay",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The ROW is great. Love Gladys Tamez’ hat shop, The Scent Bar, all the restaurants are excellent as is the coffee along with a bunch of other interesti...",
+          "author": "Oliver Wilson",
+          "time": "8 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Erewhon",
+      "cat": "Cafe",
+      "lat": 34.0375066,
+      "lng": -118.47522819999999,
+      "buzz": 55,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale health-food store featuring organic, local & sustainable groceries & pre",
+      "summary": "Upscale health-food store featuring organic, local & sustainable groceries & prepared fare.",
+      "websiteUri": "http://erewhonmarket.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10635130132544752828&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-433-8111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was pleasantly surprised by my visit to Erewhon. After hearing all the hype on social media, I decided to check it out for myself. While yes, there ...",
+          "author": "AJ Snyder",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Erewhon Santa Monica is definitely on the expensive side, but it offers a luxury, trendy shopping experience that makes it stand out. They even have c...",
+          "author": "Mariana Moraes",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was so cute and clean! First time here trying Hailey Bieber’s smoothie and it was amazing! We also got the combo plate, the buffalo cauliflower t...",
+          "author": "Calista Gabriel",
+          "time": "2 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Din Tai Fung",
+      "cat": "Chinese",
+      "lat": 34.0132505,
+      "lng": -118.49438210000001,
+      "buzz": 53,
+      "area": "Santa Monica",
+      "price": "$",
+      "priceRange": "$20~$80",
+      "rating": "4.4",
+      "reviews": "319",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 319 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dtf.com/en/locations/santa-monica",
+      "googleMapsUri": "https://maps.google.com/?cid=8522034137997084263&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-737-2088",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 9:00 PM",
+        "Tuesday: 12:00 – 9:00 PM",
+        "Wednesday: 12:00 – 9:00 PM",
+        "Thursday: 12:00 – 9:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an absolutely amazing experience at DTF! The service was exceptional and it has now become one of my favorite restaurants. Erik was our server ...",
+          "author": "Brenda Pena",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Our friends took us here for lunar new year and we had such a great meal! Everything was exceptional and the waiters were all very friendly and attent...",
+          "author": "Sophie Gullett",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I am a huge fan of Din Tai Fung and have pretty much visited all of their locations, but this time I brought my whole family to celebrate a birthday—a...",
+          "author": "karen jimenez",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Din Tai Fung 鼎泰豐",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ralphs Fresh Fare",
+      "cat": "Bakery",
+      "lat": 34.0270416,
+      "lng": -118.47386689999999,
+      "buzz": 53,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "974",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 974 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chain grocery offering produce, meat, alcohol & other groceries, plus a bakery &",
+      "summary": "Chain grocery offering produce, meat, alcohol & other groceries, plus a bakery & pharmacy.",
+      "websiteUri": "https://www.ralphs.com/stores/grocery/ca/santa-monica/olympic-cloverfield/703/00292?cid=loc_70300292_gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=2683478924359575431&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-582-3900",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 5:00 AM – 1:00 AM",
+        "Tuesday: 5:00 AM – 1:00 AM",
+        "Wednesday: 5:00 AM – 1:00 AM",
+        "Thursday: 5:00 AM – 1:00 AM",
+        "Friday: 5:00 AM – 1:00 AM",
+        "Saturday: 5:00 AM – 1:00 AM",
+        "Sunday: 5:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Peter in the fresh fish department was amazing,  so professional,  personable, kind and made the BEST fried fish!\n\nThe lady (wearing glasses, with pin...",
+          "author": "Mish the Fairy FOODMother",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "I have always liked this store. It is located near my old house, and I often stop by on my way to my new home. I often bought flowers here. However, l...",
+          "author": "Андрей Смирнов",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Parking is tight and the multiple parking signs are difficult to decipher on the street. Some cars were being ticketed and towed because of the confus...",
+          "author": "Tracy Saunders",
+          "time": "2 years ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Delphi Downtown LA",
+      "cat": "Bar",
+      "lat": 34.050205,
+      "lng": -118.25697930000001,
+      "buzz": 51,
+      "area": "Los Angeles",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "684",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 684 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip hotel offering understated rooms & suites, plus a retro diner, a chic cafe/b",
+      "summary": "Hip hotel offering understated rooms & suites, plus a retro diner, a chic cafe/bar & a 24-hour gym.",
+      "websiteUri": "https://www.thedelphihotel.com/?utm_medium=organic&utm_source=google&utm_campaign=business-listing",
+      "googleMapsUri": "https://maps.google.com/?cid=6468333468579375469&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-892-8080",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This review is made as someone who stayed 2 nights and didnt really use the hotel for much besides sleeping, so take this review with a grain of salt ...",
+          "author": "Owen",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a wonderful stay at The Delphi Hotel in Downtown Los Angeles. The location is perfect, right in the heart of the city and close to many attracti...",
+          "author": "Fazile Qorri",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stayed last weekend and had a wonderful time. The room was super cute and I loved the transparent bathroom facade. The microwave I got from the front ...",
+          "author": "Marc Peterkin",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holey Moley Golf Club Santa Monica",
+      "cat": "Bar",
+      "lat": 34.0166292,
+      "lng": -118.49704690000002,
+      "buzz": 46,
+      "area": "Santa Monica",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "248",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 248 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bar featuring pizza, snacks and cocktails alongside a mini-golf course with crea",
+      "summary": "Bar featuring pizza, snacks and cocktails alongside a mini-golf course with creatively themed holes.",
+      "websiteUri": "http://holeymoley.com/locations/santa-monica",
+      "googleMapsUri": "https://maps.google.com/?cid=11070098565300315837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-443-7622",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A very great atmosphere. Has security at the entrance to make sure no unwanted guests enter the premises. Staff i super friendly. Bar area is the best...",
+          "author": "Victor Sampayo",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "The service was terrible from the moment we walked in. The staff was rude and did not have a sense of customer service. There is a way to present rule...",
+          "author": "Christina Caulfield",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a great time here, once we got in - as we forgot our id but all was well after the manager intervened. The courses are quite compact and intric...",
+          "author": "Andrew Erskine",
+          "time": "6 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

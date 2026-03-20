@@ -1,0 +1,1548 @@
+{
+  "id": "chengdu",
+  "name": "Chengdu",
+  "nameKo": "청두",
+  "lat": 30.5728,
+  "lng": 104.0668,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:39.003Z",
+  "brief": [
+    "<strong>Maan Coffee</strong> is the hottest in Chengdu with Buzz 76. <strong>Holiland</strong> (Buzz 75) and <strong>Taolin Restaurant</strong> (Buzz 75) follow closely.",
+    "Top category in Chengdu: <strong>Restaurant</strong> (20 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Maan Coffee",
+      "cat": "Cafe",
+      "lat": 30.64595,
+      "lng": 104.067498,
+      "buzz": 76,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "17",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 17 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12603352068919013924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Located below when we stayed at Somerset Riverview.  Huge place, cool and environment.  A great place for breakfast and coffee....and love the overall...",
+          "author": "Mrs Siew",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Just next to the river this cafe has a rustic and charming feel. It has old wooden furniture with ambient lighting. Only con was no food was available...",
+          "author": "AG",
+          "time": "2 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best cafe/restaurant I’ve been to in china! Food and drinks are amazing and the staff and atmosphere is fantastic! 10/10 recommended!",
+          "author": "Tor",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holiland",
+      "cat": "Bakery",
+      "lat": 30.633072,
+      "lng": 104.05959,
+      "buzz": 75,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 4 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.holiland.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14613115612148179620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8553 2952",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great coffee at half of Starbuck's price and egg tarts",
+          "author": "Terry Farrell",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "(During the pandemic) It's been so long since I've seen bustling crowds on the streets where mahjong parlors are being raided. A few scattered individ...",
+          "author": "Z Z",
+          "time": "9 months ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taolin Restaurant",
+      "cat": "Chinese",
+      "lat": 30.64582,
+      "lng": 104.05698,
+      "buzz": 75,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 4 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8261306693919672175&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8525 0252",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "For what it is - a local style chain restaurant - it's very good.  The staff was helpful in overcoming the language challenge.  It is in the wrong loc...",
+          "author": "Bob Schiff",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent place for authentic Sichuan food in a clean setting, full of locals. There are a few outlets across the city",
+          "author": "Dani D",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "That is amazing food",
+          "author": "ken tan (m3.ken)",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jia Pub",
+      "cat": "Bar",
+      "lat": 30.646457199999997,
+      "lng": 104.060672,
+      "buzz": 74,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.7",
+      "reviews": "7",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 7 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16145234342147158721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Jah Bar… Forward\nI came here because Jamaican Reggae artist was performing (don’t be surprised about a Chinese Reggae connection as some of the bigges...",
+          "author": "Hanooman “PAK” Posse",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best bars in Chengdu. Awesome gigs, good beers, nice settings. Jam sessions are super nice.",
+          "author": "Max Coch",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cool cocktails for young 'uns, unusual for Chengdu, enjoyable, stylish.",
+          "author": "Conway Rhodes",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hot pot restaurants in Hong Shu nine new flagship exhibition",
+      "cat": "Chinese",
+      "lat": 30.560328199999997,
+      "lng": 104.0731126,
+      "buzz": 73,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "33",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 33 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9981538668591460228&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8533 0080",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The service provided is Good. Foods are fresh and tasty",
+          "author": "mun yan Ng",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "With many varieties of vegetable, fish. Delicious.",
+          "author": "Khek Ming Tong",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Amazing food and wonderful ambiance",
+          "author": "Helene Louise Emma Sarr",
+          "time": "5 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jincheng Impression",
+      "cat": "Chinese",
+      "lat": 30.647388,
+      "lng": 104.056434,
+      "buzz": 71,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "12",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3246664050063918771&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 6565 9992",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I rarely give five-star. As a native person, I give the highest rate to it. The price is affordable, the flavor can satisfy any fussy gourmet. no pick...",
+          "author": "YS YI",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "Warn yourself if you are not that good at eating hot food:)",
+          "author": "임보미",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The sauce you make yourself is really delicious.\nThe staff were very polite.\n\nOf course, the food tastes great too.\nIt cost just over 2,000 yen for tw...",
+          "author": "Nobuaki",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee",
+      "cat": "Cafe",
+      "lat": 30.645096,
+      "lng": 104.049763,
+      "buzz": 70,
+      "area": "Gaosheng Bridge",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "36",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 36 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=16921564381247572291&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8558 5132",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Very beautiful Starbucks, it has  a spacious outdoor seating at the back. I came here only to buy their been here series tumbler",
+          "author": "Miu Miu",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious coffee and an authentic interior. You can also buy some nice souvenirs here. Loved this place!",
+          "author": "Zarina Kurtnizirova",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Well~ This place always extremely crowded during the weekends or holidays. I can't enjoy coffee break over here at all, only making me more frustrated...",
+          "author": "Angela M.H",
+          "time": "8 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holiland",
+      "cat": "Bakery",
+      "lat": 30.638969999999993,
+      "lng": 104.05543999999999,
+      "buzz": 69,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10038005534300357442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yuanli Hotpot",
+      "cat": "Chinese",
+      "lat": 30.54768,
+      "lng": 104.06593,
+      "buzz": 69,
+      "area": "250",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14046527171736125446&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 6112 5050",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "bus",
+          "author": "劉國平",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "jahbar",
+      "cat": "Restaurant",
+      "lat": 30.646143,
+      "lng": 104.06106899999999,
+      "buzz": 69,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4681088566327364730&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the nest bars of Chengdu, with very good reggae vibes, decent booze.\n\nLives events are the best, along with jam session. Enjoy the cozy terrace...",
+          "author": "Max Coch",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Cool people. Great atmosphere.",
+          "author": "Tianyu Zhang",
+          "time": "5 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sky Bar",
+      "cat": "Bar",
+      "lat": 30.557918,
+      "lng": 104.073786,
+      "buzz": 69,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16599057225229671436&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8534 8888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I haven't been there, no comment",
+          "author": "Zeus",
+          "time": "7 years ago"
+        }
+      ],
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zhongshuijiao",
+      "cat": "Chinese",
+      "lat": 30.645529,
+      "lng": 104.05644500000001,
+      "buzz": 69,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8567692507233358101&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Excellent food",
+          "author": "sabu gopi",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Although it's called Zhong Dumplings, if you come here, you must try the sweet water noodles; they're quite unique, although I personally don't like t...",
+          "author": "F Simon (吹著魔笛的浮士德)",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nantang Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.574159,
+      "lng": 104.061134,
+      "buzz": 67,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "5",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.nantangguan.com.cn/about.aspx?t=1",
+      "googleMapsUri": "https://maps.google.com/?cid=15218492795746754397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8777 6977",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The aunthentic menu's from China,\nThey have a huge restaurant and a lot of space to have a meeting\nThey serve me well\nWith a good atmost and music bac...",
+          "author": "Sandy Rachel",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice restaurant atmosphere is great",
+          "author": "Ronnymushoul",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is a luxurious Sichuan restaurant I visited for a company dinner.\n\nI thought Sichuan cuisine was only about mala, but I ended up trying a variety...",
+          "author": "아임프롬프롬퐁",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shunxinglao Tea House",
+      "cat": "Restaurant",
+      "lat": 30.557917000000003,
+      "lng": 104.073785,
+      "buzz": 66,
+      "area": "Wu Hou Qu",
+      "price": "¥",
+      "rating": "3.9",
+      "reviews": "17",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 17 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1273511847057637594&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8534 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is one of our favorite restaurants in Chengdu, food is great, the best is the show, Bianlian is the best!!!! Totally worth a visit if you are in ...",
+          "author": "Bing She",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Truly well done Sichuan cuisine.",
+          "author": "Konrad Giannò",
+          "time": "8 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a great restaurant with a huge venue. You can enjoy authentic Sichuan Chengdu cuisine and watch Sichuan Opera face-changing performances. It's...",
+          "author": "li jean",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 30.555089,
+      "lng": 104.06783,
+      "buzz": 66,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "7",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 7 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=16344006023492181467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:30 PM",
+        "Tuesday: 8:00 AM – 9:30 PM",
+        "Wednesday: 8:00 AM – 9:30 PM",
+        "Thursday: 8:00 AM – 9:30 PM",
+        "Friday: 8:00 AM – 9:30 PM",
+        "Saturday: 8:00 AM – 9:30 PM",
+        "Sunday: 8:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place for a quick bite after long flight to Chengdu.",
+          "author": "Peter McQuinney",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 2,
+          "text": "Bad taste of veg burger always add jeera on that",
+          "author": "Teja venkata sai",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice speed 👍",
+          "author": "埃及穆穆",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Italian Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.6353379,
+      "lng": 104.0563887,
+      "buzz": 65,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "5",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18097757726727968144&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "This is not a Italian restaurant if just the name",
+          "author": "Joly Aponte",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "鼎泰丰",
+      "cat": "Restaurant",
+      "lat": 30.631307,
+      "lng": 104.066842,
+      "buzz": 64,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "3",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18262977580863361018&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Awesome dumpling restaurant. Very famous for good reason. Not cheap, expect to pay 250 RMB per person. The tea is great here with unlimited refills.",
+          "author": "John Flanagan",
+          "time": "9 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food is delicious and the service is friendly, but the prices are a bit high.",
+          "author": "張國緯",
+          "time": "9 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's like a gift that came when I was getting tired of the spicy taste of Chengdu.",
+          "author": "이수정",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee",
+      "cat": "Cafe",
+      "lat": 30.570539,
+      "lng": 104.065163,
+      "buzz": 63,
+      "area": "Wu Hou Qu",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "4",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=11766734312363683811&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good Starbucks with a good selection, friendly service and definitely enough seating areas.",
+          "author": "Robyn Randell",
+          "time": "9 years ago"
+        },
+        {
+          "rating": 1,
+          "text": "Not good at all, coffee with worms in it, spitting it up my nose",
+          "author": "SAI VLOGS",
+          "time": "6 years ago"
+        },
+        {
+          "rating": 5,
+          "text": "The store clerks are very friendly.",
+          "author": "Tim Hu",
+          "time": "9 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jincheng Impression Hot Pot Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.574316,
+      "lng": 104.060285,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7643639875409144785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fresh Flavor Sichuan Food Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.650265,
+      "lng": 104.060808,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2880924826573868310&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kanan Garden Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.557114000000002,
+      "lng": 104.074648,
+      "buzz": 62,
+      "area": "Sichuan",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1818626951811634743&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nyc garden",
+          "author": "Aditya Kumar",
+          "time": "4 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Luckin Coffee No.1024",
+      "cat": "Cafe",
+      "lat": 30.574479999999998,
+      "lng": 104.06415,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1294562123610084734&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I liked everything, everything was very beautiful and delicious 😋",
+          "author": "yasha Abbasov",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Subway",
+      "cat": "Takeout",
+      "lat": 30.5929227,
+      "lng": 104.071113,
+      "buzz": 62,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual counter-serve chain for build-your-own sandwiches & salads, with health-c",
+      "summary": "Casual counter-serve chain for build-your-own sandwiches & salads, with health-conscious options.",
+      "websiteUri": "http://www.subway.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=6712831267309897038&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8522 1486",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:30 PM",
+        "Tuesday: 8:00 AM – 9:30 PM",
+        "Wednesday: 8:00 AM – 9:30 PM",
+        "Thursday: 8:00 AM – 9:30 PM",
+        "Friday: 8:00 AM – 9:30 PM",
+        "Saturday: 8:00 AM – 9:30 PM",
+        "Sunday: 8:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paradise Island Cafe",
+      "cat": "Cafe",
+      "lat": 30.566896999999994,
+      "lng": 104.06396199999999,
+      "buzz": 62,
+      "area": "Sichuan",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7821162190579174955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Hello, I'm testing it and will rate it later. Thanks.",
+          "author": "York Libra",
+          "time": "4 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holiland Chenghan South Rd Branch",
+      "cat": "Bakery",
+      "lat": 30.586479999999998,
+      "lng": 104.05418999999999,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2285162489757241018&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8523 0121",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Holiland is a large-scale bakery chain enterprise, mainly producing and selling cakes, bread, Western-style pastries, and Chinese-style pastries. Foun...",
+          "author": "atry easy",
+          "time": "3 years ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shen Tang Tian Shui Noodles",
+      "cat": "Restaurant",
+      "lat": 30.631980000000002,
+      "lng": 104.05459,
+      "buzz": 62,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7038330642538249770&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Sweet water noodles are sweet with a hint of spiciness and fragrant with crushed peanuts.\n\nThe long noodles are chewy and springy.\nThe cold noodles ar...",
+          "author": "ImAS",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Sweet and spicy flavor is delicious 😋",
+          "author": "16",
+          "time": "2 years ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chengdu Wuhou Langji Music Pub",
+      "cat": "Bar",
+      "lat": 30.646084600000002,
+      "lng": 104.06098899999999,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "5",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17019355860843322275&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good music and clean friendly relaxed atmosphere. Good selection of beers and whisky at ok prices - Carlsberg @ 20rmb  AU$4.\nBB",
+          "author": "Westoz bb",
+          "time": "7 years ago"
+        }
+      ],
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ziwei Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.583691,
+      "lng": 104.06184599999999,
+      "buzz": 62,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9435874496344862416&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yidianwei Restaurant",
+      "cat": "Chinese",
+      "lat": 30.5515244,
+      "lng": 104.07135509999999,
+      "buzz": 56,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8633224041595869711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A bit expensive",
+          "author": "Caroline Mu",
+          "time": "13 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "It tastes good.",
+          "author": "Alex Luo",
+          "time": "7 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yuhong Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.571240999999997,
+      "lng": 104.062044,
+      "buzz": 55,
+      "area": "Wu Hou Qu",
+      "price": "¥",
+      "rating": "3.3",
+      "reviews": "3",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.3 · 3 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4351052105255212707&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 6873 0185",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I absolutely must visit this restaurant... I need an invitation!\nI'm from the great Kingdom of Saudi Arabia 🩷🤍",
+          "author": "Abo Sarah & Turki",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Relatively stable",
+          "author": "Cuong Vo",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gangjiu Cantonese Teahouse",
+      "cat": "Restaurant",
+      "lat": 30.552527,
+      "lng": 104.075578,
+      "buzz": 54,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "3",
+      "reviews": "3",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3 · 3 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16459935459403657967&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Authentic Hong Kong favour, mostly crowded at mealtimes. Price not cheap, worthy of price for quality of food.",
+          "author": "Marcus Goh",
+          "time": "7 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "Hong Kong-style cuisine is not cheap, but it is a safe haven for those who want to eat Hong Kong-style cuisine such as roast duck rice, chicken rice, ...",
+          "author": "陳俊儒",
+          "time": "10 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Subway",
+      "cat": "Takeout",
+      "lat": 30.645880499999997,
+      "lng": 104.0676459,
+      "buzz": 52,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "3.5",
+      "reviews": "2",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 2 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual counter-serve chain for build-your-own sandwiches & salads, with health-c",
+      "summary": "Casual counter-serve chain for build-your-own sandwiches & salads, with health-conscious options.",
+      "websiteUri": "http://www.subway.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=2463926513435646604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8543 1618",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 8:30 PM",
+        "Sunday: 9:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "More vegetarian options would be great",
+          "author": "Lior Aviv",
+          "time": "9 years ago"
+        },
+        {
+          "rating": 3,
+          "text": "almost",
+          "author": "oo xo",
+          "time": "10 years ago"
+        }
+      ],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC",
+      "cat": "Restaurant",
+      "lat": 30.588773,
+      "lng": 104.06574599999999,
+      "buzz": 50,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant chain known for its buckets of fried chicken, plus combo meals & side",
+      "summary": "Restaurant chain known for its buckets of fried chicken, plus combo meals & sides.",
+      "googleMapsUri": "https://maps.google.com/?cid=14037465243968272787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It's the same at KFC, but the orders here seem to be slower.",
+          "author": "David Xu (David)",
+          "time": "10 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "波提斯意大利餐厅",
+      "cat": "Restaurant",
+      "lat": 30.5604929,
+      "lng": 104.07192599999999,
+      "buzz": 50,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5536610009701920700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8534 9999",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Saved my day as I am not a person who can take the Sichuan spicy",
+          "author": "Tin Hung Wong",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Coffee",
+      "cat": "Cafe",
+      "lat": 30.647734999999997,
+      "lng": 104.061803,
+      "buzz": 50,
+      "area": "Luomashi",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "1",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://www.starbucks.com.cn/",
+      "googleMapsUri": "https://maps.google.com/?cid=15559083259439696474&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 6232 1067",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A place that smells like America. The menu is like everywhere else. But! It's expensive. Compared to other Chinese prices: 20-30 yuan for a coffee. An...",
+          "author": "Владимир Дубовик",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Langui",
+      "cat": "Restaurant",
+      "lat": 30.589284,
+      "lng": 104.076421,
+      "buzz": 45,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "signals": [],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=487865113669214680&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8602 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yangboying Traditional Mixed Sauce Noodles",
+      "cat": "Restaurant",
+      "lat": 30.646759999999997,
+      "lng": 104.05923,
+      "buzz": 45,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "signals": [],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2825469970415938785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "West China Hospital, Sichuan University Dining Hall",
+      "cat": "Restaurant",
+      "lat": 30.640511,
+      "lng": 104.058735,
+      "buzz": 45,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "signals": [],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7091012421163314462&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "陶陶居茶楼",
+      "cat": "Restaurant",
+      "lat": 30.633397999999996,
+      "lng": 104.05183699999999,
+      "buzz": 45,
+      "area": "Cheng Du Shi",
+      "price": "¥",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "signals": [],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6677236287770195601&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lanzhou Muslim Stretched Noodle Restaurant",
+      "cat": "Restaurant",
+      "lat": 30.641242799999997,
+      "lng": 104.0511246,
+      "buzz": 45,
+      "area": "Si Chuan Sheng",
+      "price": "¥",
+      "rating": "N/A",
+      "reviews": "N/A",
+      "signals": [],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10524203832385614167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+86 28 8516 3233",
+      "reviewHighlights": [],
+      "takeout": true,
+      "currency": "CNY",
+      "priceLevel": 2
+    }
+  ]
+}

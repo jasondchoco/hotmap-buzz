@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HotMap — Food Signal Monitor</title>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script async src="https://tally.so/widgets/embed.js"></script>
+</head>
+<body>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="logo">
+      <div class="logo-dot"></div>
+      HOTMAP <span>FOOD SIGNAL MONITOR</span>
+    </div>
+    <div class="top-controls">
+      <div class="city-select" id="citySelect"></div>
+      <div class="time-controls">
+        <button class="time-btn active" data-range="24h">24H</button>
+        <button class="time-btn" data-range="7d">7D</button>
+        <button class="time-btn disabled" data-range="1m">1M</button>
+        <button class="time-btn disabled" data-range="1y">1Y</button>
+      </div>
+      <div class="stats-bar">
+        <div class="stat-chip">CITY <b id="currentCity">Seoul</b></div>
+        <div class="stat-chip">SIGNALS <b id="totalSignals">0</b></div>
+        <div class="stat-chip">HOT <b id="hotZones">0</b></div>
+      </div>
+      <div class="update-badge" id="updateBadge">Updated 0m ago</div>
+      <button class="lang-btn" id="langToggle">EN</button>
+    </div>
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+  <!-- SIGNAL PANEL -->
+  <div class="signal-panel" id="signalPanel">
+    <div class="panel-header">
+      <span class="panel-title">Signal Chain</span>
+      <span class="signal-count" id="signalCount">0</span>
+    </div>
+    <div class="cat-filters" id="catFilters"></div>
+    <div class="signal-feed" id="signalFeed"></div>
+  </div>
+
+  <!-- HOT BRIEF -->
+  <div class="hot-brief">
+    <div class="brief-header">AI Hot Brief — <span id="briefCity">Seoul</span></div>
+    <div class="brief-text" id="briefText"></div>
+  </div>
+
+  <!-- DETAIL CARD -->
+  <div class="detail-card" id="detailCard">
+    <button class="detail-close" id="detailClose">&#10005;</button>
+    <div class="detail-header">
+      <div class="detail-name" id="detailName"></div>
+      <div class="detail-sub" id="detailSub"></div>
+    </div>
+    <div class="detail-body" id="detailBody"></div>
+  </div>
+
+  <!-- FEEDBACK (Tally popup) -->
+  <button class="feedback-btn" id="feedbackBtn">💬</button>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

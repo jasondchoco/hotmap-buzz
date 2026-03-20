@@ -1,0 +1,2944 @@
+{
+  "id": "busan",
+  "name": "Busan",
+  "nameKo": "부산",
+  "lat": 35.1796,
+  "lng": 129.0756,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:19:03.940Z",
+  "brief": [
+    "<strong>지밀레니얼</strong>이(가) 부산에서 Buzz 82으로 가장 뜨겁습니다. <strong>설야멱 부산서면</strong> (Buzz 81)과 <strong>전설의우대갈비 해운대</strong> (Buzz 79)이 뒤를 잇고 있습니다.",
+    "부산의 핫존: 대한민국 부산광역시 남구 진남로 135, 대한민국 부산광역시 부산진구 서전로 25 1층 일대. Buzz 80 이상 <strong>2곳</strong>.",
+    "부산 인기 카테고리: <strong>한식</strong> (27곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "지밀레니얼",
+      "cat": "카페",
+      "lat": 35.138874699999995,
+      "lng": 129.08017189999998,
+      "buzz": 82,
+      "area": "대한민국 부산광역시 남구 진남로 135",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 2.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 2.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/magnate_official_/",
+      "googleMapsUri": "https://maps.google.com/?cid=13463393972549992624&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-635-5005",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "방탄 지민 카페로 유명하죠.\n원래 카페이름은 메그네이트 였는데 지민이 아버지께서 운영하셨다네요.\n메그네이트 단골이였는데  어느날보니 지민이 아버님이 운영하신다고 하시더라구요. 간판도 지밀레니엄으로 바뀐지 얼마 안되었습니다.\n커피 정말 맛있습니다.\n외국인들이 찾아와서 그...",
+          "author": "정예라",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 방탄소년단 팬이에요.  물론 8,000km를 달려도 커피숍은 놓치지 않았습니다.  이곳에서 생일을 축하할 수 있었습니다.  군중이 없습니다.  장소는 넓고 쾌적합니다.  케이크는 맛있고 가격은 완전 공평합니다.  유럽과 마찬가지로 이곳에서는 모든 것이 가격이 비싸...",
+          "author": "Andrea Gönczi",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "BTS 지민아빠 카페로 유명한 이 곳은 부산 대연동 \"MAGNATE\"\n\n입구에서부터 BTS 멤버 지민 아버님이 운영하시는 카페답게 수많은 팬들로부터 전달받은 다양한 선물들이 전시되어 있었습니다.\n\n평소 연예인에 큰 관심이 없던 제가 봐도 지민을 좋아하시는 팬분들의 진심...",
+          "author": "Byeonghyo Kang",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "설야멱 부산서면",
+      "cat": "한식",
+      "lat": 35.157941,
+      "lng": 129.0626363,
+      "buzz": 81,
+      "area": "대한민국 부산광역시 부산진구 서전로 25 1층",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 5 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 1.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sul_ya_muk",
+      "googleMapsUri": "https://maps.google.com/?cid=13530560405426864635&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-2989-7955",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 12:30",
+        "화요일: PM 4:00 ~ AM 12:30",
+        "수요일: PM 4:00 ~ AM 12:30",
+        "목요일: PM 4:00 ~ AM 12:30",
+        "금요일: PM 4:00 ~ AM 12:30",
+        "토요일: AM 11:30 ~ AM 12:30",
+        "일요일: AM 11:30 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "서면역 근처에 있는 고깃집입니다. 캐치테이블 어플을 통해서 웨이팅을 걸 수 있습니다. 고기는 1인분에 14000원으로 가격이 꽤 있는 편입니다. 기본찬들이 잘 나오고, 바질잎도 조금 나오긴 하지만 비싸다고 느껴지긴 했습니다. 고기를 직접 다 구워주시고, 고기 질 자체는...",
+          "author": "ᄋᄋ",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오랜만에 제대로 된 삼겹살 맛집을 찾은 느낌이에요! 고기 질이 정말 좋고 두툼해서 씹는 맛이 살아있어요. 불판에 구우면 육즙이 촥 나오는데 잡내도 전혀 없고 고소함이 진짜 최고였습니다.",
+          "author": "sss S",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "서면에서 고기 먹을 곳 찾다가 방문했는데 기대 이상이었어요!\n고기 퀄리티가 진짜 좋고 숙성 상태도 좋아서 한 입 먹자마자 “아 여기 잘 왔다” 싶었습니다 👍\n\n직원분들이 고기 굽는 타이밍이랑 먹는 방법도 친절하게 알려주셔서 편하게 먹을 수 있었고,\n매장 분위기도 깔끔...",
+          "author": "후야아",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "nameOriginal": "설야멱 부산서면 | Sulyamyeok Seomyeon | 雪夜覓",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "전설의우대갈비 해운대",
+      "cat": "한식",
+      "lat": 35.1599485,
+      "lng": 129.1617164,
+      "buzz": 79,
+      "area": "대한민국 부산광역시 해운대구 해운대해변로 277 3층",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://전설의우대갈비.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2583584192381107826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-715-9030",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:10 ~ PM 9:50",
+        "화요일: AM 11:10 ~ PM 9:50",
+        "수요일: AM 11:10 ~ PM 9:50",
+        "목요일: AM 11:10 ~ PM 9:50",
+        "금요일: AM 11:10 ~ PM 9:50",
+        "토요일: AM 11:10 ~ PM 9:50",
+        "일요일: AM 11:10 ~ PM 9:50"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "네이버로 호텔주변 고기집 찾아서 왔는데 바다 바로 앞이여서 좋고 깔끔하고 서비스가 친절해서 좋아요. 고기를 잘 못굽는데 직원분이 구워주셔서 좋았어요. 의자랑 테이블이 넓어서 여러명이서 또 오고싶어요.",
+          "author": "장윤서",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전설의 우대갈비 정말 맛있네요.\n다른 음식들도 정갈하게 좋고 직원분들도 아주 친절하십니다.\n\n우대갈비 뼈 발라 다시 구운 쫄깃한 갈비살 고기도 정말 맛있습니다.",
+          "author": "Wonseok Jang",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "20160111\n#해운대 #전설의우대갈비 #해운대맛집\n#해운대불빛축제 #해운대해수욕장\n여수 아쿠아플래닛 관람 후 도착한 해운대\n씨뷰와 구글 평점과 리뷰를 보고 오는 중 예약\n일요일 조금 늦은 시간이고 쌀쌀한 날씨 탓인지 더욱 편하고 여유로운 시간을 보냈음\n어딜가나 비슷...",
+          "author": "알로하",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "전설의우대갈비 해운대 ( Legendary Ribs Haeundae )",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "이재모피자 본점",
+      "cat": "피자",
+      "lat": 35.1021046,
+      "lng": 129.0305985,
+      "buzz": 79,
+      "area": "대한민국 부산광역시 중구 광복중앙로 31",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=1341495052099093792&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-245-1478",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:30",
+        "화요일: AM 10:00 ~ PM 8:30",
+        "수요일: AM 10:00 ~ PM 8:30",
+        "목요일: AM 10:00 ~ PM 8:30",
+        "금요일: AM 10:00 ~ PM 8:30",
+        "토요일: AM 10:00 ~ PM 8:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2025년 12월중 화요일 점심에 방문했습니다. 웨이팅은 40분정도 해서 들어갔는데 엄청 크고 사람들이 정말 많았습니다.\n이재모 크러스트피자와 김치볶음밥이 시그니쳐 메뉴라 하여 주문했습니다.\n김치볶음밥은 깔끔하고 적당히 자극적인 술술 들어가는 무난한 맛이었습니다.\n피자...",
+          "author": "ohyes ohyes",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "부산에서 가장 유명한 맛집하면 바로 나오는 곳이 이재모피자다 본점은 매장이 2개있는거 같다 엄청 복잡한 거리이기 때문에 주차가 쉽지 않다 지하에 주차가 가능하다고는 하는데 차가 많아 주변 공영주차장에 대고 걸어오는게 편하다 캐치테이블로 순서를 정하는거 같은데 대기가 엄...",
+          "author": "박현욱",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "피자가 담백합니다. 아침 8시즈음 도착해서 8명 예약을 걸었습니다. 대기순번 30번대였습니다. 맛이 느끼하지는 않아서 어른, 아이모두 편하게 즐길맛입니다. 피자, 파스타를 먹어서인지 의외로 김치볶음밥이 맛있었습니다. 가게는 오래되었지만 시스템이 잘 되어있어서 크게 붐비...",
+          "author": "rrroy",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "꽃살집 전포점",
+      "cat": "한식",
+      "lat": 35.154876099999996,
+      "lng": 129.06465169999998,
+      "buzz": 78,
+      "area": "대한민국 부산광역시 부산진구 서전로46번길 64",
+      "price": "₩",
+      "rating": "5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 5 · 리뷰 1.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/GHvnKM3C",
+      "googleMapsUri": "https://maps.google.com/?cid=13678956341821540338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-6864",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:30",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "肉真的很好吃，店員都很親切又漂亮，推推 👍\n고기 진짜 맛있어요! 직원분들도 다 친절하고 예쁘세요ㅎㅎ 완전 추천해요! 💛",
+          "author": "Angela Chen",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 친절하시구 소고기 진짜 맛있었어요! 분위기도 좋아서 가족들이랑 외식하러오기 좋은 곳이에요. 그리고 제가 정말 좋아하는 된장술밥 메뉴도 있어서 너무 좋았어요! 된장술밥 양이 진짜 많아서 배터지게 먹었네요😆짜파게티랑 고기랑도 같이 먹으면 더 맛있어용👍",
+          "author": "김보영",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이 정말 맛있어요.\n직원들도 아주 친절해요.\n최고의 경험이었어요!",
+          "author": "Xi Teng Yap (Tracy)",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "신촌양푼이갈비찜 서면본점",
+      "cat": "레스토랑",
+      "lat": 35.1564367,
+      "lng": 129.06029279999998,
+      "buzz": 78,
+      "area": "대한민국 부산광역시 부산진구 서전로10번길 27-2",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://naver.me/5KOUFqus",
+      "googleMapsUri": "https://maps.google.com/?cid=3586075099909259255&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-0990",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 10:00",
+        "화요일: AM 11:30 ~ PM 10:00",
+        "수요일: AM 11:30 ~ PM 10:00",
+        "목요일: AM 11:30 ~ PM 10:00",
+        "금요일: AM 11:30 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "국내산 돼지갈비만 사용한다는 서면 맛집입니다. 맵기는 4단계까지 있는데 1단계가 순한맛, 2단계가 신라면보다 좀더 맵습니다.\n\n직원이 뼈를 직접 발라주고 바로 먹을 수 있게 주방에서 미리 익혀서 나옵니다.\n\n성인남성은 고기 양이 부족할 수 있으니 인원 수보다 사이즈를 ...",
+          "author": "bengi koom",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "1시 20분쯤 방문한 한식당. 기다림 없이 바로 입장했습니다.\n\n묵은지 갈비찜과 해물 감자전을 주문했어요.\n\n직원분들이 친절해서 더욱 기분 좋은 식사였습니다.\n\n의외로 해물 감자전이 정말 맛있었어요. 해물과 감자의 조합이 이렇게 잘 어울릴 줄 몰랐네요.\n\n갈비찜은 맛있...",
+          "author": "idemichu",
+          "time": "11달 전"
+        },
+        {
+          "rating": 1,
+          "text": "리뷰와 평점이 많이 높아서 방문해 보았습니다.\n기본 매운맛으로 기본 2만5천원 등갈비로 주문했고, 공기밥이 불포함이라 1천원 2개 추가 했어요.\n둘이 먹을만한 양이고.\n친절하게 해주시고 고기도 모두 먹기좋게 발라주십니다.\n당면 + 콩나물 을 넣어서 끓여먹게 되어 있어요...",
+          "author": "Won Choi",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "술고당",
+      "cat": "한식",
+      "lat": 35.100177699999996,
+      "lng": 129.0291342,
+      "buzz": 77,
+      "area": "대한민국 부산광역시 중구 중구로24번길 11-1 2층",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.sulgodang.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=6318518230075212339&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-244-2607",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 8:00",
+        "화요일: AM 10:30 ~ PM 8:00",
+        "수요일: AM 10:30 ~ PM 8:00",
+        "목요일: AM 10:30 ~ PM 8:00",
+        "금요일: AM 10:30 ~ PM 8:00",
+        "토요일: AM 10:30 ~ PM 8:00",
+        "일요일: AM 10:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A must-visit for vegans in Busan! I stopped by the Sulgodang near BIFF Square and had an incredible experience.\n\nI ordered the vegan ramen and the gri...",
+          "author": "Travel with Vidushi #travelwithvidushi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산 남포동에서 제대로된 한식을 맛 보고 싶으면 강력추천 할께요 ~!! 좋은 국내산 재료만 쓰시고  음식 본연의 맛을 최대한 끌어내 만든 맛이에요. 정말 자극 적이지 않고 맛있으니 꼭 방문 해보세요 ~!! 매장도 청결하고 직원분들도 친절하셔서 좋았습니다😁",
+          "author": "JUUU Lim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "10년된 가게지만 10년전이나 지금이나 가게가 깨끗하게 유지되고 있다는 데서 감동입니다\n음식도 깔끔하고 자극적이지 않아 남녀노소 관계없이 가족들이 먹기에 좋습니다\n자극적이거나 조미료에 익숙하다면 심심할수도 있지만 든든하게 먹고나서도 속이 부대끼거나 부담스럽지 않고 소화...",
+          "author": "shannon byoun",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "수변최고돼지국밥 본점",
+      "cat": "한식",
+      "lat": 35.1567627,
+      "lng": 129.13427900000002,
+      "buzz": 75,
+      "area": "대한민국 부산광역시 수영구 광안해변로370번길 9-32",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.수변최고돼지국밥.kr/%20%20%EB%A7%A4%EC%A3%BC%20%EC%88%98%EC%9A%94%EC%9D%BC%20%ED%9C%B4%EB%AC%B4",
+      "googleMapsUri": "https://maps.google.com/?cid=11207290442782742852&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-754-9222",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "광안리와 해운대 중간에 위치한 수변공원 근처에 있는 유명한 돼지국밥 식당의 본점. 워낙 유명한 전국구 맛집이라서 따로 설명은 필요없고, 아침에 운동삼아서 해안가 따라서 걷다가 들어가서 늦은 아침 식사함.\n주문한 메뉴는 항정살 국밥으로 고기가 부드럽고 푸짐하고 맛있음. ...",
+          "author": "EDDY KIM",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산에서 유명한 돼지국밥집 입니다.\n\n12000₩ 항정국밥을 주문하였습니다. 고기의 양도 넉넉하고, 국물도 진해서 맛있었습니다. 그리고 김치도 맛있었습니다. 새우젓과 정구지를 잔뜩 넣고, 다데기를 풀어내어 밥을 말아 먹으면 금방 한그릇 먹고 나오게 됩니다. 오랜만에 맛...",
+          "author": "Pioneer",
+          "time": "3달 전"
+        },
+        {
+          "rating": 3,
+          "text": "오~~래 기다려먹었지만 맛은 그닥이었습니다. 고기는 얇디얇아서 다 부스러지던데…엄청 기대하고 부산에서는 처음 먹는 돼지국밥이었는데 좀 아쉽습니다.",
+          "author": "_ mam",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "미포집 해운대본점",
+      "cat": "해산물",
+      "lat": 35.160751,
+      "lng": 129.1714544,
+      "buzz": 75,
+      "area": "대한민국 부산광역시 해운대구 달맞이길62번길 3",
+      "price": "₩",
+      "priceRange": "₩30,000~₩40,000",
+      "rating": "4.5",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4346575724147925265&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-2203",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "화요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 5:00~9:00",
+        "토요일: AM 11:00 ~ PM 3:30, PM 4:30~9:00",
+        "일요일: AM 11:00 ~ PM 3:30, PM 4:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "🍚판빙빙 그녀가 다녀간 음식점!!🇨🇳\n맛 : 최고에요\n서비스 : 친절하십니다!\n오픈시간은 오전 11:00 입니다.\n일찍와서 웨이팅 신청하시면 일찍 들어갈수있어요!\n일요일 11시쯤에 왔는데 웨이팅이 13번째 였고\n단체로도 오고 친구 ,애인, 가족들도 많이 왔어요.\n...",
+          "author": "김규남",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "늦으면 줄서는 곳이라 오픈런했어요. 금방 사람이 꽉 찹니다 외 국인손님 대박 해물장인데 짜지고 않고 너무 맛있어서 극찬!!\n반찬도 다 깔끔해요. 해물장이 이렇게 신선한 곳 찾기 힘들죠. 사 람이 몰리는 곳은 다 이유가 있더라고요. 부산 미포에서 가볼만 한 맛집으로 추천...",
+          "author": "Irene MJ",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "따로 찾아보지않고 갑자기 오게된집이었는데요\n해물 장류의 신세계 같은 느낌이네요\n간도 세지않고 레몬이나 유자같은\n산도있는 상큼한 맛이 좋았습니다\n양이 많진않은데 맛있어서 다시오고싶네요",
+          "author": "seokhoon son",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "스무고개",
+      "cat": "한식",
+      "lat": 35.1646492,
+      "lng": 129.1751047,
+      "buzz": 74,
+      "area": "대한민국 부산광역시 해운대구 좌동순환로468번가길 81 1층",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1390003666/home?entry=plt",
+      "googleMapsUri": "https://maps.google.com/?cid=16612299949873961394&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-3590-5006",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~9:30",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:00~9:30",
+        "수요일: AM 11:30 ~ PM 3:00, PM 5:00~9:30",
+        "목요일: AM 11:30 ~ PM 3:00, PM 5:00~9:30",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~9:30",
+        "토요일: AM 11:30 ~ PM 9:30",
+        "일요일: AM 11:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "가격대비 구성이나 퀄리티가\n나쁘지는 않으나\n다른 한우 오마카세 집들 대비\n무난한 수준\n\n1층은 오마카세 2층은 구이집으로\n전용주차장이 있어서 편리하며\n해운대해변쪽 숙소에서\n걸어온다면 골목 안쪽이라\n찾아가기 약간 애매한 위치\n\n1층내부는 생각보다 넓은 편이었으며\n30명정...",
+          "author": "hyun jo park",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "6명이 2층으로 예약후 갔으나  냉장고에 고기가 몇개 없어 소량 주문후 먹고 기다리고 기다려도  고기는 다 품절 상태라 몇점 묵고 나옴.\n\n가격에 비해 고기의 질과 양이 의문시 되고 평점도 과대평가된 느낌.\n\n직원들 대응도 여기가 음식점인지 식량배급소에 왔는지 구분이 ...",
+          "author": "Madison Kwan",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "레스토랑에 들어서자마자 고급스러우면서도 아늑한 분위기가 확 느껴졌어요. 특히, 셰프가 직접 각 부위를 하나하나 소개해 주면서 어떻게 먹으면 가장 맛있는지까지 설명해 줘서 더 특별한 경험이 됐어요.\n\n코스는 가벼운 전채 요리로 시작했는데, 이후로 다양한 부위의 한우를 맛...",
+          "author": "김민주",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "본전돼지국밥",
+      "cat": "한식",
+      "lat": 35.116595000000004,
+      "lng": 129.0414111,
+      "buzz": 74,
+      "area": "대한민국 부산광역시 동구 중앙대로214번길 3-8",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12384458207293339578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-441-2946",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:30",
+        "화요일: AM 9:00 ~ PM 8:30",
+        "수요일: AM 9:00 ~ PM 8:30",
+        "목요일: AM 9:00 ~ PM 8:30",
+        "금요일: AM 9:00 ~ PM 8:30",
+        "토요일: AM 9:00 ~ PM 8:30",
+        "일요일: AM 9:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "본전돼지국밥을 알게된지 10년이 넘었지만\n항상 갈 때마다 만족하고 나오는 곳이죠.\n오늘도 출장길에 점심을 맛있게 먹었네요.",
+          "author": "cheon choi",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "부산역 근처에 자리한 오래된 국밥집입니다.\n외관부터 세월의 흔적이 느껴지는 곳이라 처음부터 기대감이 생겼는데, 역시나 기본이 탄탄한 집이었습니다.\n국밥이 나오자마자 느껴지는 건 국물의 깊이였습니다.\n진하지만 과하지 않고, 기름지지 않으면서도 고소하고 담백한 맛이 살아 ...",
+          "author": "Myungjoon Ahn",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있습니다. 고기 양도 많고, 두툼하고.\n1961년 문을 열어 64년 을 3대가  이어오면서 체인점이 없는곳.\n오전 9시 문 열자마자 60석이 만석, 9시2분 도착했는데도 자리가 없네요. 22 분 기다림속에 맞이한 돼지국밥 정말 굿입니다. 전통의 맛이 느껴지네요. 주변...",
+          "author": "힐스테이정",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "올드맨션",
+      "cat": "한식",
+      "lat": 35.1551648,
+      "lng": 129.06448899999998,
+      "buzz": 73,
+      "area": "대한민국 부산광역시 부산진구 전포대로209번길 17-6 1층",
+      "price": "₩",
+      "priceRange": "₩20,000~₩70,000",
+      "rating": "4.9",
+      "reviews": "926",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 926건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/Grq9EMRd",
+      "googleMapsUri": "https://maps.google.com/?cid=3171132724244278711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-8549-2211",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~10:30",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:00~10:30",
+        "수요일: AM 11:30 ~ PM 3:00, PM 5:00~10:30",
+        "목요일: AM 11:30 ~ PM 3:00, PM 5:00~10:30",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~10:00",
+        "토요일: PM 12:30~11:00",
+        "일요일: PM 12:30~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "這家烤肉真的讓我太驚艷了！肉質非常新鮮且厚實，特別是那盤五花肉，烤得滋滋作響後外酥內嫩。配上大塊的杏鮑菇和新鮮的大蒜、大蔥，口感層次超豐富。\n最加分的是他們的 Highball (威士忌蘇打)，清爽的碳酸感剛好能解掉肉的油膩，這組合簡直是滿分！環境氣氛也很棒，非常適合跟朋友聚餐。\n\n정말 만족스러운...",
+          "author": "James Guo",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "삼겹살을 주문했는데 직원분이 직접 오셔서 고기를 정말 정성스럽게 구워주셔서 편하게 맛있게 먹을 수 있었습니다. 굽기 타이밍도 세심하게 봐주시고, 친절하게 설명까지 해주셔서 더 만족스러운 식사였어요. 고기도 질이 좋아서 육즙 가득했고, 전체적으로 서비스와 맛 모두 훌륭했...",
+          "author": "백은우",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고기 진짜 미쳤어요 😍\n육즙 가득하고 굽는 솜씨도 완벽해서 하나하나 감탄했어요.\n직원분들도 너무 친절하시고, 서비스가 정말 세심했어요.\n매장 분위기도 깔끔하고 아늑해서 식사 내내 기분이 좋았습니다.\n부산 여행 오신다면 꼭 한 번 들러보세요! 강력 추천합니다 💯",
+          "author": "YT Liu",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "올드맨션(Old Mansion)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "신발원",
+      "cat": "중식",
+      "lat": 35.114815199999995,
+      "lng": 129.038688,
+      "buzz": 73,
+      "area": "대한민국 부산광역시 동구 대영로243번길 62",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://blog.naver.com/shinfayuen1951-/222962852709",
+      "googleMapsUri": "https://maps.google.com/?cid=750094086834071590&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-467-0177",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 8:45",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 8:45",
+        "목요일: AM 11:00 ~ PM 8:45",
+        "금요일: AM 11:00 ~ PM 8:45",
+        "토요일: AM 11:00 ~ PM 8:45",
+        "일요일: AM 11:00 ~ PM 8:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "부산에서 유명한 신발원에서 만두를 먹다(I'm having dumplings at a famous sinbalwon in Busan.) 항상 여기는 웨이팅라인이 너무 길어. 그냥 다른곳 가는데 오늘은 웨이팅이 1명이라 기다리다 들어감. 고기만두는 고기원맛이 살아 있고,...",
+          "author": "서성욱",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "주말 저녁 기준 50분가량 대기 후 입장. 기다린 시간이 아깝지 않은 맛이었습니다.\n\n새우만두는 통으로 든 새우가 오동통하니 감칠맛 있어 좋았습니다. 군만두와 고기만두도 풍부한 육즙이 일품이었음. 쿵푸면은 다소 기름지고 만두와 재료가 겹치긴 하지만 따로 놓고 보면 별미...",
+          "author": "Dewani Cage",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "드디어 가게된 신발원\n처음 가봤어요\n\n📍위치 : 부산역 맞은편 차이나타운 안쪽 컴포즈커피 맞은편 골목\n\n📍금액 : 만두류는 ₩10,000원 안팎대였고 월병,우유류는 5,000원 안팎이였어요\n\n📍맛 : 매일매일 수제로 빚은 만두라 쫄깃하소 탄력감있는 만두피였어요!!...",
+          "author": "sung hee hong",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "고래사어묵 해운대점",
+      "cat": "일식",
+      "lat": 35.1625695,
+      "lng": 129.1595472,
+      "buzz": 72,
+      "area": "대한민국 부산광역시 해운대구 구남로 14",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.goraesa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8093800947327207492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 1577-9820",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:30 ~ PM 9:30",
+        "일요일: AM 9:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "고래사어묵 구매후 먹을수 있어요 1층도 공간 있고 2층도 넓습니다. 오뎅국물 무료.\n인터넷 가격과 세트 차이는 없습니다.\n바로 구운 어묵바 먹는게 장점.\n\n2층에서 어묵만들기 체험 있는데\n네이버예약 가능하고 아이기준 12,000₩입니다.\n체험 소요시간 1시간. 먹는거 ...",
+          "author": "Googling",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산 해운대에 오면 꼭 한 번 들러볼만한 곳입니다. 어묵 종류도 상당히 많고 선물용으로도 많은 분들이 구매하고 직접 보고 매장 1층 2층에서 먹을 수 있습니다. 1층에 있는 셀프 어묵 육수는 부산 어묵 육수를 느낄 수 있었고 따로 주문한 어묵 우동은 밀가루가 전혀 첨가...",
+          "author": "달무리",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "매우 만족한곳. 맛도 좋고 메뉴도 다양하고 어묵의 종류가 많아서 이것저것 먹기좋다.\n선물용도 판매하니 선물용 사가도 좋다",
+          "author": "SJ Yoo",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "해운대오복돼지국밥",
+      "cat": "한식",
+      "lat": 35.1626121,
+      "lng": 129.1600382,
+      "buzz": 71,
+      "area": "대한민국 부산광역시 해운대구 구남로 15",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://fiveblessing.willstay.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1335093694487225009&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-731-1488",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "추춘날 밖에서 대기하는것은 쉽지 않은일 입니다\n캐치테이블 앱으로  미리 예약 하는것을 추천드립니다\n매장은 비교적 테이블이 많은편이고 외국인 관광객들의 비중이 높은편 입니다\n\n돼지국밥 맛은 국물이 진하고 잡내가 없으며, 고기에서도 잡내가 없었어요\n밑반찬으로 나오는 김치가...",
+          "author": "제주중고차특파원",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "해운대 한복판에 있어 관광객 식당이 아닐까 싶었는데 의외로 매우 만족스럽게 먹고 온 곳. 늦은 시간까지 영업하다 보니 술 마시기 좋다. 여느 부산 국밥집처럼 안주로 순대수육을 주문하면 서비스로 국물이 나온다. 돼지 누린내가 나지 않아 거부감없이 먹을 수 있었으며 수육도...",
+          "author": "juo",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "수육도 부드럽고 국밥도 진한맛이 난다.\n깍두기는 좀 꼬들한 느낌인데 단점은 관광객이 너무많다.\n아이들이랑 같이같는데 아이들도 맛있게먹음",
+          "author": "최은우",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "맛찬들왕소금구이 서면점",
+      "cat": "한식",
+      "lat": 35.1554917,
+      "lng": 129.0556616,
+      "buzz": 71,
+      "area": "대한민국 부산광역시 부산진구 중앙대로691번가길 24-3",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.matwang.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10128160011307536382&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-6088",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "맛찬들 서면점 동료들이랑 다녀왔어요! 고기가 정말 두툼하고 육즙이 장난 아니더라구요. 삼겹살도 맛있었지만 목살이 진짜 압권이었어요. 직원분이 고기 구워주셔서 편하게 먹을 수 있었고, 새우젓을 돼지기름에 튀겨서 주시는데 이게 진짜 별미였어요! 고소하고 짭조름한 게 고기랑...",
+          "author": "정재욱",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전국 삼겹살집 어디도 맛찬들 서면지점보다 맛있는 곳을 아직도 경험한 적이 없습니다. 여기 삼겹살은 타의 추종을 불허합니다. 오래되었는데 관리도 잘하고 가장 맛있어요.",
+          "author": "national_jiographic",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "직원분들은 친절합니다\n다만 오신지 얼마 안되셨는지.. 고기 굽는 스킬이 타지점에 비해 많이 못 미치더군요\n물론 다 그렇진 않겠지만 솔직히 근래 방문한 맛찬들중에서 식사 만족도가 가장 아쉬웠습니다",
+          "author": "이더",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "해운대 암소갈비집",
+      "cat": "한식",
+      "lat": 35.163246199999996,
+      "lng": 129.1662962,
+      "buzz": 70,
+      "area": "대한민국 부산광역시 해운대구 해운대해변로 333",
+      "price": "₩",
+      "rating": "3.9",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.haeundaegalbi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3464819347378224185&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-746-0033",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "화요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "수요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "목요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "금요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "토요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00",
+        "일요일: AM 11:30 ~ PM 2:00, PM 5:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "캐치테이블 온라인 예약 열렸을때 해보고\n안되면 현장 예약인데 1시간반~2시간은 기다린다 봐야할듯\n\n근처 해운대 구경하고 와야할정도임\n\n고기 구워주시는데 너무 빨리 굽고 식사주문받아 바로 올리고이래서\n\n이야기 하면서 못먹고 빨리 구워지는대로 먹고 나가야함. 생갈비는 어차...",
+          "author": "Googling",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평일 오후 4시 40분쯤 현장대기시작해서\n6시정도에 입장했습니다\n직원들고 친절하시고 반찬도 정갈했습니다\n생갈비는 매진되서 먹지못했고\n양념갈비 먹었는데 양념이나 고기 모두\n만족스럽고 맛있었습니다\n뚝배기된장은 꼭 시켜드시길 추천드리고\n감자사리는 조금 호불호가있는것같습니다\n...",
+          "author": "seokhoon son",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "해운대 암소갈비는 유명한 맛집 으로 환경도 뛰어 나고 음식이 정말 맛있어요. 대기는 필수이고 생갈비는 인기가 많아 품절입니다. 연말 분위기 데코 감상하며 맛있는 음식으로 좋은 사람들과 행복한 식사를 하였네요",
+          "author": "양미숙",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 4
+    },
+    {
+      "name": "무쇠화로",
+      "cat": "바베큐",
+      "lat": 35.157189800000005,
+      "lng": 129.0619121,
+      "buzz": 69,
+      "area": "대한민국 부산광역시 부산진구 동천로95번길 7",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.9",
+      "reviews": "458",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 458건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15723625498020353441&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-817-1075",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 1:00",
+        "화요일: AM 11:20 ~ AM 1:00",
+        "수요일: AM 11:20 ~ AM 1:00",
+        "목요일: AM 11:20 ~ AM 1:00",
+        "금요일: AM 11:20 ~ AM 1:00",
+        "토요일: AM 11:20 ~ AM 1:00",
+        "일요일: AM 11:20 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "서면 소고기 맛집 중의 맛집! ’무쇠화로‘. 1인분에 1만원 정도의 가격인데, 얼마나 맛있겠어? 했는데- 고기의 비린내, 잡내없이 정말 맛있습니다. 마치 고급 레스토랑의 스테이크 먹는 맛이 납니다. 거기에다 직접 만든 한국 전통의 장아찌, 방아잎 넣은 된장찌개, 막국수...",
+          "author": "Eun Young Park (Letoblues)",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "무쇠 화로에 구워 먹는 고기가 확실히 불향이 살아 있어서 첫 입부터 만족스러웠고, 고기 질도 잡내 없이 깔끔했어요. 직원분들이 구워주는 타이밍이나 불 조절도 잘해줘서 편하게 먹을 수 있었고, 기본 찬 구성도 정갈한 편이라 고기랑 잘 어울렸습니다. 매장 분위기는 시끌벅적...",
+          "author": "minqh",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 가격대비 고기 퀄리티 너무 좋아요\n서면 소고기 맛집입니다!!\n반찬도 엄청 다양한데 맛도 너무 맛있고 직원분들도 엄청 친절합니다 ㅎㅎㅎ\n비빔국수 진짜 존맛이니 고기랑 같이 먹는거 추천",
+          "author": "우주문어",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "무쇠화로Busan Korean BBQ Restaurant Musoe Hwaru Seomyeon food Beef | 韓國",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "태태태",
+      "cat": "한식",
+      "lat": 35.157044,
+      "lng": 129.05991219999999,
+      "buzz": 69,
+      "area": "대한민국 부산광역시 부산진구 서전로10번길 22-9",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "609",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 609건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/taetaetae_46/",
+      "googleMapsUri": "https://maps.google.com/?cid=4180733566479068370&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-818-7942",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 2:00",
+        "화요일: PM 3:00 ~ AM 2:00",
+        "수요일: PM 3:00 ~ AM 2:00",
+        "목요일: PM 3:00 ~ AM 2:00",
+        "금요일: PM 3:00 ~ AM 2:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: PM 12:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가게 분위기 좋고 활기차서 좋아요! 안주도 다양하고 중식과 태국 음식이 많네요. 렝쎕이랑 어향가지 먹었는데 둘다 맛있어요!",
+          "author": "ソジュンオ",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가게도 넓고 깔끔해서 좋아요! 베지테리언을 위한 메뉴도 있어서 다양한 사람들이 와서 즐길 수 있는 곳 같네요. 메뉴도 많고 드링크메뉴도 다양해서 술찌도 즐길 수 있는 곳!",
+          "author": "bella hong",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2차로 왔는데 다음엔 1차로 와야겠습니다\n음식이 다 푸짐하고 너무 맛있어요\n부산에서 태국을 느껴뿌리.",
+          "author": "이은호",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "포항돼지국밥",
+      "cat": "한식",
+      "lat": 35.1557935,
+      "lng": 129.0585494,
+      "buzz": 68,
+      "area": "대한민국 부산광역시 부산진구 서면로68번길 27",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16376672885049831735&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-807-5439",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "상온의 뚝배기에 국밥을 주셔서 그런지 미지근한 국밥이다.  셀프바를 운영해서 필요한 반찬은 더 가져다 먹을 수 있다.  돼지냄새가 많이 없는 맑은 국물 베이스에 고기 내장 순대를 다양하게 섞은 메뉴가 있다.  한번정도 가볼만하다.",
+          "author": "Chef on travel",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "다시 찾은 포항돼지국밥\n\n직원분의 안내를 받고 자리에 앉고 주문을 하면\n밑반찬이 바로 나옵니다.\n\n깔끔하게 차려진 잔들은 기본반찬들이지만 부족하면\n셀프바에서 자유롭게 가져다 드시면 된답니다.\n\n조금뒤 수육과 함께 국밥이 나오는데, 국밥은 밥이 말려서 나오지 않고 따로국...",
+          "author": "재남이의 동네한바퀴",
+          "time": "1년 전"
+        },
+        {
+          "rating": 3,
+          "text": "일단 수육 맛집! 1차로 너무 배부르게 먹었서 숙소로 돌아갈까 했지만 부산 온 김에 돼지국밥을 안 먹어 볼 수가 없어서 들어갔는데 역시 “돼지국밥” 배는 따로 있었던 것 같았다.매장은 꽤나 큰 편이였고 늦은시간이여서 손님이 3~4테이블 있어서 쾌적하게 먹을 수 있었고 ...",
+          "author": "서군",
+          "time": "5년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "오반장",
+      "cat": "한식",
+      "lat": 35.1615099,
+      "lng": 129.15916750000002,
+      "buzz": 68,
+      "area": "대한민국 부산광역시 해운대구 구남로24번길 20",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15859114634999843643&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-8085",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 1:00",
+        "목요일: PM 12:00 ~ AM 1:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "해운대 고기집중 가장 좋아하는 고기집 입니다. 돼지고기부터 소고기까지 다양하게 맛볼 수 있으며, 대형 고기집 답게 음식 주문시 서빙 속도가 빨라서 좋습니다. 반찬 리필등 요구사항에 대한 피드백이 빠르며 특히나 불판 사이드에서 구워먹는 콩나물과 김치 전형적인 한국 k-b...",
+          "author": "보글보글",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "고기가 저렴하지만 맛있는 식당\n\n내부는 사람들이 많기도 하고 좁은 느낌이 있어 야외테이블(포장마차 처럼)에서 추위 감수하고 먹었다.\n* 많이 춥지는 않았지만 먹은 날이 하필 강추위\n\n고기들이 신선해서 맛있었고 나오는 반찬들도 깔끔했다.\n\n다만, 3명이서 한테이블에서 먹...",
+          "author": "최현성",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "해운대  호텔촌 한가운데  위치한 영업시간이 새벽 한시까지 운영하는 고기집이었기에 밤늦은 시간에 방문하기 좋았습니다.\n숯불로 불을 피워주시기도 했고, 게다가 워낙 삼겹살도 맛있었고 꽃갈비살(미국산)도 맛있었어요. 시원한 국수도 아주 좋았습니다~",
+          "author": "Amy Han",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "진우린해장 해운대본점",
+      "cat": "한식",
+      "lat": 35.161889300000006,
+      "lng": 129.1633981,
+      "buzz": 67,
+      "area": "대한민국 부산광역시 해운대구 중동1로 44 1층",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "439",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 439건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/1776538517",
+      "googleMapsUri": "https://maps.google.com/?cid=5800783066506445673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71471-0354",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있는 갈비탕.먹으러 왔습니다.~\n일반 갈비팅의 깔끔한 국물맛도 좋고 고기도 아주 부드러워요. 해장식당이 넓어 대기 시간도 적을듯 합니다.갈비해장국은 얼큰하니 해장에 좋을듯 합니다..",
+          "author": "안용석",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오전에 식사하러 들린 24시간 운영하는 음식정입니다.\n스지갈비탕도 맛있었는데 기대했던것보다 사이즈는작았던것 같은 느낌(서울과 비교하면 국물을 좀 줄인것같고 고기량은 안적음), 그리고 수육정식이 이집의 메인, 즉 시그니처라는 생각이 든건 찬 나오고 음식나오면서 그냥 인정...",
+          "author": "대치MSG영재교육",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "반찬도 정갈하고 특히 갈비탕해장국 갈비대도 크고 맛있어요!!!!\n\n서빙해주시는 사장님~~  정말 친절하십니다!!!\n가게 들어올때부터 음식 주실때까지 기분좋게 해주셔서 더 맛있게 식사할 수 있습니다^^\n\n담에 부산오면 또 올게요^^",
+          "author": "이정숙",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "삼오정",
+      "cat": "한식",
+      "lat": 35.1565813,
+      "lng": 129.0584166,
+      "buzz": 67,
+      "area": "대한민국 부산광역시 부산진구 서면로68번길 11",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "928",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 928건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://samojeong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15216317198331684499&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-3533",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "화요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00",
+        "일요일: AM 11:00 ~ PM 3:00, PM 4:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "믿고 먹는 삼오정~~\n\n뜨거운 돌솥에서 지글지글 소리가 나는 순간부터 기대감이 상승\n밥알은 바삭하게 눌어 있고, 나물 하나하나 정성이 느껴지는 엄마밥!!\n마지막엔 누룽지까지 긁어 먹게 되는, 역시 돌솥 비빔밥은 실패가 없다는",
+          "author": "박하나",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "간이 세지 않은 나에게는 딱 맞는 음식점이었다.\n건강한 맛을 추구한다는 느낌이었고, 반찬이나 메인 메뉴 모두가 정성스럽다는 느낌이었다. 가족단위 외식이나 모임에서 자주 방문해야 할 것 같은 느낌이었지만 친구나 연인과 삼계탕이나 전골 한 그릇 해도 좋을 것 같다. 혹시 ...",
+          "author": "쑨SOON",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "좋아하는 동생이 몸이 허해보여\n몸보신하러와서 잘먹고 갑니다\n부산의중심 서면에 자리잡은지\n오랜된 믿고먹는 삼오정",
+          "author": "ROKMC",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "기장손칼국수",
+      "cat": "한식",
+      "lat": 35.1554833,
+      "lng": 129.05828879999999,
+      "buzz": 67,
+      "area": "대한민국 부산광역시 부산진구 서면로 56",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.1",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2445942175720865203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-806-6832",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: AM 9:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "점심시간 웨이팅 있길래 포기할까 생각했었는데, 회전율이 빨라서 금방금방 빠져나갔습니다. 국물칼국수가 대박이고 비빔은 좀 담백한 맛이었고 김밥은 상상 가능한 김밥이었습니다 ㅎㅎㅎ",
+          "author": "하윤찬",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "칼국수 가격이 육천원이지만 시원하고 감칠맛 도는 육수와 쫄깃한 면발이 정말 맛있는 칼국수의 모든 걸 잘 담아내고, 콩국수는 백퍼센트 국산콩으로 엄청 찐한 국물에 끝까지 쫄깃한 면발이 인상 적이였습니다.\n해물 부추전도 맛있습니다. 다만 식사시간에는 웨이팅이 길수도 있으니...",
+          "author": "프리덤키퍼",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "지이이인짜 어릴 때부터 자주 가던 집이고 너무 좋아하던 집인데 예전만 못한 맛,,, 특히 이 집은 마늘 맛이 엄청 좋은데 오래간만에 갔더니 다진 마늘이 듬뿍 올라갔지만 마늘 맛이 잘 안 나서 매우 속상했음,,, 내 입맛이 변한 건지,,,",
+          "author": "Benjamin",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "맛찬들왕소금구이 해운대점",
+      "cat": "한식",
+      "lat": 35.1610861,
+      "lng": 129.1590465,
+      "buzz": 66,
+      "area": "대한민국 부산광역시 해운대구 우동 635-14 맛찬들 왕소금구이",
+      "price": "₩",
+      "priceRange": "₩10,000~₩70,000",
+      "rating": "4.4",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.naver.com/p/entry/place/37704363?lng=129.1590424&lat=35.1610414&placePath=%2Fbooking%3Fentry%3Dplt&entry=plt&searchType=place",
+      "googleMapsUri": "https://maps.google.com/?cid=13087769411770355319&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-742-0106",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~3:00, PM 5:00~11:00",
+        "화요일: PM 12:00~3:00, PM 5:00~11:00",
+        "수요일: PM 12:00~3:00, PM 5:00~11:00",
+        "목요일: PM 12:00~3:00, PM 5:00~11:00",
+        "금요일: PM 12:00~3:00, PM 5:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "너무 맛집이라 대기가 좀있어요\n목살이 진짜 맛있고 새우랑같이 먹으니 진짜맛남\n반찬도 다 맛나고요.\n굴솥밥도 딱좋음 여저네명 6인분 솥밥1개 된장한개 먹고 나왔어욘",
+          "author": "lala meeya",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아기의자:?\n주차:x\n과거 유튜브 영상에 소개하는 걸 보고 한번  가봐야지 했는데 웨이팅의 압박 때문에 못가던 곳\n평일 점심 때 방문 하니 생각 보다 널널했다\n고기를 직접 구워주셔서 무척 편함\n고기는 꼬소하니 맛있고 다른 곳에서 못 먹는 특별한 맛이라기 보다는 아는 맛...",
+          "author": "나도영",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고의 고기 맛집 입니다 메인고기는 당연히 맛있고 곁들임 반찬도 너무나 맛있습니다 짱아치 종류도 다 맛있지만 저는 콩나물무침이 너무나 좋았습니다 딱보면 아는맛인데 그 아는맛을 넘어섰습니다 직원분들의 손님 응대는 호텔 죽빵 날리는 응대 입니다 여기 사장님 이글을 보시면 ...",
+          "author": "oldschool",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 3
+    },
+    {
+      "name": "해쉬테이블",
+      "cat": "브런치",
+      "lat": 35.1576884,
+      "lng": 129.0677287,
+      "buzz": 64,
+      "area": "대한민국 부산광역시 부산진구 서전로 74",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "411",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 411건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/hashtable_brunchcafe",
+      "googleMapsUri": "https://maps.google.com/?cid=18144050535064676469&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 5:00",
+        "화요일: AM 9:00 ~ PM 5:00",
+        "수요일: AM 9:00 ~ PM 5:00",
+        "목요일: AM 9:00 ~ PM 5:00",
+        "금요일: AM 9:00 ~ PM 5:00",
+        "토요일: AM 9:00 ~ PM 5:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "25. 5. 29 방문.\n리뷰이벤트는 5점 강제되므로 감안하고 리뷰 보시길 추천합니다.\n\n프렌치토스트 주문. 폭신하게 굉장히 잘 구우셨고, 시나몬 향이 좋습니다. 아쉬운 점은 샐러드 양이 조금 더 많았으면 좋았을 것 같습니다.\n분위기는 좋습니다. 연인분들이 오셔도 좋을...",
+          "author": "Paulus",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "건강한데 맛있어요~! 분위기도 너무 좋아서 부산 놀러오시면 브런치 먹기 좋은 곳입니다",
+          "author": "-",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "후기가 좋아서 멀리서 왔어요~분위기도 좋고 음식도 너무 맛있네요!!공간은 좀 좁지만 2,3명 와서 아늑하게 즐기고 가기 좋아요!",
+          "author": "홍소연",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "해쉬테이블(Hashtable)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "바다마루전복죽 미포본점",
+      "cat": "한식",
+      "lat": 35.160578799999996,
+      "lng": 129.17124099999998,
+      "buzz": 64,
+      "area": "대한민국 부산광역시 해운대구 중동 971",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.6",
+      "reviews": "512",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 512건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6619304109291141571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-746-0397",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00",
+        "화요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00",
+        "수요일: AM 7:00 ~ PM 3:00",
+        "목요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00",
+        "금요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00",
+        "토요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00",
+        "일요일: AM 7:00 ~ PM 2:30, PM 4:00~8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 맛있는 전복죽집입니다. 내장을 이용해서 더욱 감칠맛을 느낄 수 있습니다. 전복도 씹기 좋은 적당히 두툼한 크기로 썰어 넣어서 함께 먹는 맛이 좋습니다. 전복죽 식당으로는 해운대 일대에서 가장 맛있는 식당입니다. 7시부터 문을 여는 점도 좋습니다. 주말에는 8시부터...",
+          "author": "Joonyoung Kim",
+          "time": "9달 전"
+        },
+        {
+          "rating": 4,
+          "text": "海雲台附近有一家很有名的鮑魚粥小店，店面不大，是那種家庭式的小店，但生意特別好！\n在Naver上看到4.72分，而且好評也很多，想着沒吃過鮑魚粥，所以決定來這邊試一試\n現場很多都是外國遊客，沒想到不光本地人喜歡。\n\n我點了一份中碗的鮑魚粥，附送四碟小菜。不過小菜我個人覺得一般，不太合我口味。\n\n鮑魚...",
+          "author": "lowpanpan",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "기다린 보람이있어요! 전복죽은 신선하고 전혀비리지않고 해장국은 자극적이지 않은 시원한맛이좋았습니다.\n\n전복죽은 꼭 먹는걸추천드리고 특사이즈는 죽 양은 같은데 전복이더많으니 꼭 특으로 추천드립니다",
+          "author": "필립의배스낚시",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔아델라",
+      "cat": "카페",
+      "lat": 35.0940487,
+      "lng": 129.0372874,
+      "buzz": 64,
+      "area": "대한민국 부산광역시 영도구 태종로 45",
+      "price": "₩",
+      "rating": "4.2",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "시내 및 항구가 보이는 편안한 고층 호텔로 레스토랑, 카페 겸 바, 헬스장을 이용할 수 있습니다.",
+      "summary": "시내 및 항구가 보이는 편안한 고층 호텔로 레스토랑, 카페 겸 바, 헬스장을 이용할 수 있습니다.",
+      "websiteUri": "http://www.hoteladela.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2259429731476416744&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-418-8888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치가 좋아 야경보면서 반신욕하기 좋았어요\n객실도 넓은편이였으며 깨끗한편\n위치도 좋았으며 기계식 주차지만 무료 주차가능하고\n주변 유명한 카페도 걸어갈 수 있고\n스페인여행시 필수템 파는 라 치나타가 근처에 있어 쇼핑도 좋았으며 현지인 맛집도 가까워 호텔근처에서 모든게 해...",
+          "author": "까칠한",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원응대가 친철해요..침대쿠션감이 좋아 푹 잘잤어요..체크인시 욕조 필요하면 요청하세요\n지하철,롯데마트 가까워요",
+          "author": "younghyun kim",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "위치 좋고 뷰도 좋은데, 중앙냉난방식이라 객실에서 온도조절 못해 열라 춥게 잤음. 방 춥다고 프런트 가서 봐달라고 했더니 정상이라고 함. 한 겨울에 실내온도 20도가 어케 정상이냐. 다신 안 감.\n아, 하나 더. 조식 절대 먹지 마셈. 나가서 사먹으셈.",
+          "author": "Finn Huckleberry",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "백화양곱창",
+      "cat": "한식",
+      "lat": 35.097008599999995,
+      "lng": 129.0269908,
+      "buzz": 64,
+      "area": "대한민국 부산광역시 중구 자갈치로23번길 6",
+      "price": "₩",
+      "rating": "4",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2363973956107726267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-245-0105",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "양곱창이야 뭐 말해뭐하겠는가.\n맛은 당연히 있지만 약간 폭력적인 비쥬얼이 좀 흠이라면 흠.\n그냥 이런것도 있다 한번 즐겨보고싶으면 방문할 가치가 있는 정도.\n그게아니라면 걍 개인 가게 갑시다. 맛집 많아요....\n\n일단 방송에도 많이 나오고 유튜버니 연예인이니 엄청 찾...",
+          "author": "Jinwoo Kim",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "부산식 양곱창의 레전드?! 그러나 과거 술꾼들의 가성비 안주집이었던 장소가 이젠 관광객용 식당이 되었다. 솔까 가성비는 아닌듯하고?! 소금구이나 양념둘다 맛있다. 찐한 양념의 달고, 맵고, 감칠맛 폭팔하는 내장과 후식이 맛없을수가 없다.",
+          "author": "현철(제주아빠)",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있어요! 양념곱창 먹을 때 우동 사리 꼭 추가해서 드세요! 환기 잘 안되는 거랑 위생이 약간 잉!? 스러운 것도 있지만 맛있긴 정말 맛나요",
+          "author": "박남규",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "대건명가돼지국밥",
+      "cat": "한식",
+      "lat": 35.1176812,
+      "lng": 129.04140759999999,
+      "buzz": 63,
+      "area": "대한민국 부산광역시 동구 중앙대로 232",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "924",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 924건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14599377984349761587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-442-1117",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "부산 여행에서 아침 메뉴로 가장 먼저 떠오르는 건 결국 국밥이다. 특히 부산역 근처라면 선택지는 더 명확해진다. 이동 전후로 빠르게 한 끼를 해결해야 하고, 아침부터 무겁지 않으면서도 든든해야 한다. 그런 조건에서 방문한 곳이 대건명가돼지국밥이다. 12월 13일 아침,...",
+          "author": "産閑",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "The pork soup here is truly delicious. The harmony between the meat and broth is excellent, and it’s the kind of dish you can easily finish in one sit...",
+          "author": "Ryan SH Son",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산역 돼지국밥 맛집입니다.\n사실 부산 돼지국밥은 가게마다 특색이 있는데요.\n저는 개인적으로는 맑은 국물을 선호하긴 합니다.\n대건명가 돼지국밥의 좋은 점은 실비 스타일의 매콤한 배추김치와 달달한 깍두기입니다.\n일반 국밥은 평범하고, 수육백반(수백)에 나오는 고기가 맛있...",
+          "author": "Elly P",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "서면밀면",
+      "cat": "한식",
+      "lat": 35.1579669,
+      "lng": 129.0626033,
+      "buzz": 63,
+      "area": "대한민국 부산광역시 부산진구 서전로 25",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.5",
+      "reviews": "565",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 565건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=7345775097809246537&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-817-2812",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 8:30",
+        "화요일: AM 10:30 ~ PM 8:30",
+        "수요일: AM 10:30 ~ PM 8:30",
+        "목요일: AM 10:30 ~ PM 8:30",
+        "금요일: AM 10:30 ~ PM 8:30",
+        "토요일: AM 10:30 ~ PM 8:30",
+        "일요일: AM 10:30 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "광고) 본 게시물은 제품을 무상 제공받아 작성한 후기입니다.\n\n72시간 사골을 고아 만든 깊은 육수가 인상적인 부산 밀면 맛집이에요.\n쫄깃한 면발과 푸짐한 고명이 완벽하게 어우러지는 진짜 서면역 맛집입니다.\n물밀면·비빔면 모두 만족도 높은, 서면 가면 꼭 들러야 할 곳...",
+          "author": "Joo-Bee PARK",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산 서면역 근처 서면밀면에서 비빔밀면, 물밀면, 만두 먹었어요!밀면은 쫄깃한 면발과 감칠맛 있는 시원한 육수가 잘 어우러져요. 육수가 깔끔한데 깊어서 맛있습니다ㅎㅎ 깔끔하게 한 그릇 뚝딱하기 좋았어요. 비빔밀면은 새콤달콤한 양념이 면에 잘 배어 있어 매콤한 맛이 확 ...",
+          "author": "뽀슈",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "웨이팅 해서 먹는다는 게 이해될 정도로 만족스러웠어요! 밀면 정말 쫄깃하고 만두, 물밀면, 비빔빌면 모두 맛있네요~ 친절하시고 분위기도 맛집느낌 물씬나서 추천드려요!",
+          "author": "이영진",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "고하순",
+      "cat": "바베큐",
+      "lat": 35.1575744,
+      "lng": 129.06398009999998,
+      "buzz": 61,
+      "area": "대한민국 부산광역시 부산진구 서전로 38 고기로하나되는순간 2층",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.8",
+      "reviews": "221",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 221건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://search.naver.com/search.naver?sm=tab_hty.top&where=nexearch&ssc=tab.nx.all&query=%EA%B3%A0%ED%95%98%EC%88%9C&oquery=%EB%84%A4%EC%9D%B4%EB%B2%84%EA%B3%A0%ED%95%98%EC%88%9C&tqi=iopeLlqps8wssPndmdVsssssts8-035578",
+      "googleMapsUri": "https://maps.google.com/?cid=4717687675109789269&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-9243",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "전포에서 고기집 먹으러 항상 가는 단골집입니다. 평일에는 직장 동료들과 점심 식사로, 주말에는 가족과 함께 자주 찾는 곳이에요. 이번에도 와이프, 아기와 함께 방문했는데 역시나 만족스러웠습니다.\n\n분위기가 아늑하면서도 깔끔해서 가족 단위로 오기에 정말 좋고, 아기 의자...",
+          "author": "정재욱",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "광안리고기맛집 고하순 숙성고기 정말 맛있었습니다. 최근 갔던 고기집 중에 제일 맛있었어요. 전문적으로 그릴링 해주셔서 편안하고 즐거운 식사였습니다.점심특선도 좋아요.\n광안리 점심 식사 하기도 좋은곳~",
+          "author": "양갱쓰",
+          "time": "12달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국에서 제일 맛있는 불고기를 먹어봤어요. 10/10 만점! 한입에 깜짝 놀랐고, 환경과 서비스도 정말 좋았습니다! 부산에 오면 또 먹으러가자!",
+          "author": "A/Z",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "자연도소금빵&자연도해",
+      "cat": "베이커리",
+      "lat": 35.1603382,
+      "lng": 129.1706577,
+      "buzz": 61,
+      "area": "대한민국 부산광역시 해운대구 달맞이길62번길 12-1",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "442",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 442건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/saltbread.in.seaside/",
+      "googleMapsUri": "https://maps.google.com/?cid=18127148190779801209&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-741-2245",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "구정연휴에 사람이 많이 몰려있길래 한봉지(4개) 사먹었는데 가족들이 다들 너무 맛있다고 하셔서\n다음날 아침에 9시 오픈런으로 8:30부터 가서 기다렸습니다\n9시쯤 다되니 뒤에 40-50명 정도 줄을 서시더라구요\n버터향이 아주 진~~ 하고 소금 몇개올린 일반 소금빵과 다...",
+          "author": "Mark Kim",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "자연도소금빵 & 자연도해는 이번 부산 여행에서 만난 뜻밖의 작은 행복이었어요. 매장은 크지 않지만 가까이 다가가면 진한 버터 향이 확 느껴져서 바로 한 봉지 사보고 싶어질 정도예요. 이곳의 특징은 단 한 가지 맛의 소금빵만 판매한다는 점인데, 최소 구매 수량이 한 봉지...",
+          "author": "薛婷方",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "소금빵 다른건 팔지않아요. 4개 한셋트 이렇게 판매합니다. 다소 소금빵이  느끼할수 있습니다. 커피나 우유랑 같이 드세요. 그래도 금방 나온 빵이라 맛나게 먹었네요.",
+          "author": "우성호",
+          "time": "3주 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "에그드랍 서면롯데후문점",
+      "cat": "레스토랑",
+      "lat": 35.1557765,
+      "lng": 129.0553859,
+      "buzz": 61,
+      "area": "대한민국 부산광역시 부산진구 부전로66번길 12",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "593",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 593건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.eggdrop.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=2757687831443754102&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-807-2477",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "에그드랍(EGG DROP) 은 부산 여행 중 곳곳에서 쉽게 만날 수 있고, 아침이나 간단한 식사로 딱 좋은 인기 샌드위치 가게예요. 이 지점은 서면 롯데백화점 뒤쪽 골목에 위치해 있어서 조금 숨겨진 곳 같지만, 손님 줄은 절대 숨겨져 있지 않아요 — 늘 사람이 많고 줄...",
+          "author": "薛婷方",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "서면 롯데 백화점 후문에 위치해 있다.\n아시는 분이 맛있다고 추천해 주셔서 바로 가서 갈릭 베이컨 토스토와 커피를 주문했다. 가게는 좀 좁은 편이라 4인이 앉을 수 있는 테이블 한세트와 입구 오른쪽에 바형 테이블에 의자 2개,\n입구에서 주문대쪽으로 바형 테이플에의자 4...",
+          "author": "이주영",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "미쳤다. 왜 이렇게 맛난집을 아직도 몰랐을까?\n정말 저렴하고 맛있고 든든한 한끼를 할 수 있어요. 커피와 함께 에그 토스트 한개 어떠세요?\n주변 지나갈때마다 먹을거에요! 다른맛 먹기전에 오리지날 에그 토스트부터 드셔보세요. 기본이 맛있는 집이 진짜 맛집! JMT!",
+          "author": "Wondeuk Yoon",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "영자면옥 손칼국수 본점",
+      "cat": "한식",
+      "lat": 35.1596063,
+      "lng": 129.0595404,
+      "buzz": 61,
+      "area": "대한민국 부산광역시 부산진구 새싹로8번길 29",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "954",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 954건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=181966367047486787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-6958",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 8:00",
+        "화요일: AM 7:30 ~ PM 8:00",
+        "수요일: AM 7:30 ~ PM 8:00",
+        "목요일: AM 7:30 ~ PM 8:00",
+        "금요일: AM 7:30 ~ PM 8:00",
+        "토요일: AM 7:30 ~ PM 8:00",
+        "일요일: AM 7:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "우연히 방문했는데\n다섯가지... 놀라웠습니다.\n\n첫번째 밖에서 보이는 것과 달리 가게가 상당히 넓습니다.\n두번째 4인석에 합석은 기본인데 1인식사하시러 오는 분들도 많아요.\n세번째 가격! 와우 칼국수가 3500원\n네번째 맛과 양. 가격이 저렴해서 양도 적고 맛도 없을줄...",
+          "author": "EunYoung Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "멸치육수 진한 맛의 육수로 만든 맛있는 칼국수가 3,500원인 \"영자면옥 손칼국수\" 다녀왔네요~^^\n혼자 방문하는 분들은 합석이 기본이니 당황하시거나 쑥스러워하지 마세요~\n입구에서 부터 몇분인지 확인하고 바로 안내해주십니다.\n자리에 앉으면 3분이내에 주문한 음식이 나옵...",
+          "author": "MYUNGWOO OH",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "부전시장 걷다가 막연하게 밀면을 먹어보자해서 방문했습니다!\n웨이팅은 없었고 금방 테이블로 안내받아서 앉아서 주문을 했습니다 일단 메뉴가 엄청나게 저렴해요ㅎㅎ\n밀면을 생에 처음으로 먹어봤는데 음..? 하는 맛이랄까 고기육수인가? 뭔가 약간 밍밍하기도하고 제 입맛에는 맞지...",
+          "author": "종순도리",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "수영본가돼지국밥",
+      "cat": "한식",
+      "lat": 35.1559205,
+      "lng": 129.0584735,
+      "buzz": 60,
+      "area": "대한민국 부산광역시 부산진구 서면로68번길 25",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.3",
+      "reviews": "713",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 713건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14311116424232603231&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-803-2698",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "서면 국밥골목 단골집!\n돼지냄새 전혀 없고 깔끔한 국물 맛이 일품이에요.\n\n처음 오신다면 **오겹국밥** 강력 추천!\n살코기 국밥은 조금 퍽퍽한 편이라\n부드러운 고기를 원하신다면 오겹으로 가세요.\n\n서면 국밥골목 중 제 입맛엔 여기가 딱입니다.",
+          "author": "jasonD kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "2025-10-27 (월) 16시\n\n오랜만의 방문.\n\n1. 돼지국밥 10,000원\n\n: 부산을 대표하는 메뉴 돼지국밥.\n\n부산에 쭉 살면서 여러 돼지국밥을 접해봄 경험으로 리뷰를 간단하게 하자면,\n\n무난 혹은 그 이상의 돼지국밥이 되겠다.\n\n부산 체인 국밥집인 “더도이...",
+          "author": "아잰데요",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아주 깔끔한 돼지국밥 역대 급 맛있는 돼지국밥집 입니다. 양도 푸짐하고 좋아요.",
+          "author": "장문수",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "스트럿커피",
+      "cat": "카페",
+      "lat": 35.1541096,
+      "lng": 129.0668198,
+      "buzz": 60,
+      "area": "대한민국 부산광역시 부산진구 동성로39번길 28",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.7",
+      "reviews": "229",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 229건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://strutcoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12522603370018388818&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8840-2635",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 7:00",
+        "화요일: AM 8:30 ~ PM 7:00",
+        "수요일: AM 8:30 ~ PM 7:00",
+        "목요일: AM 8:30 ~ PM 7:00",
+        "금요일: AM 8:30 ~ PM 7:00",
+        "토요일: AM 9:30 ~ PM 7:00",
+        "일요일: AM 9:30 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "원두구매했어요.\n200그램에 2만원이네요.\n줄이 길게 엉켜있는데 어느 직원도 정리를 안해주고 자기 맡은 것만 하네요.\n테이블 이용하러 몇번 갔었는데\n손님이 항상 많아서 그런지  친절한편은 아니에요.\n\n디카페인 원두는 입맛에는 맞았어요.",
+          "author": "풀사랑",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "기대가 컸는지 뚜렷한 특색은 없다는 인상을 받았지만, 클린컵이 좋고 꾸준히 마시기 좋은 커피. 디저트로는 쿠키만 팔고 있는데 쿠키는 도우같은 식감이 있고 맛은 평범합니다.\n\n매장이 좁아 대기해야할 가능성이 높고, 넓은 테이블에 다른 손님들과 함께 앉아야 할 수 있음. ...",
+          "author": "Dewani Cage",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "스트럿커피는 전포역 8번 출구에서 도보 5분거리에 위치한 커피전문점입니다. CNN에서 공개한 세계100대 카페에 한국에서는 유일하게 38위로 선정되었다고 하네요. 블루리본에도 매년 선정된다고 합니다. 매장은 일반주택을 개조한 곳으로 규모는 아담한 정도로 좌석은 15명정...",
+          "author": "Teacher Kim",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "교촌치킨 서면점",
+      "cat": "테이크아웃",
+      "lat": 35.1592422,
+      "lng": 129.0600543,
+      "buzz": 60,
+      "area": "대한민국 부산광역시 부산진구 중앙대로 745-1",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.1",
+      "reviews": "981",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 981건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kyochon.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10938467251859259857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-808-9981",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "교촌치킨 서면점은 부산 도착 후 제가 먹은 첫 끼였어요. 늦게까지 영업해서 비행기에서 내려 배고픈 여행자들에게 정말 안성맞춤입니다. 매장은 포장 위주라 자리 기다림은 거의 없지만, 배달 주문이 많아서 조금은 기다려야 하는데 완전히 정상적인 대기 시간이에요.\n\n이번에는 ...",
+          "author": "薛婷方",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "네  여기는 부전동  부전시장 인근에 위치한 교촌치킨점 입니다 길을 지나가다가 우연히 가게앞에 광고표지를보고 저렴한가격에 치킨윙즈를 구입 1인용 했습니다 집에서 맛을보니  내생각에 보통이었습니다 하지만 한번씩 지나다보면 가게안은 항시 만원 이었습니다",
+          "author": "김무도",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "잘 먹었습니다.\n오늘 반반콤보 시겼다!\n허니맛과 레드맛 둘 다 맛볼 수 있는 반반 치킨이 있으면 좋겠어.🥹🥹🥹\n진심으로 교춘치킨 너무 좋았어요.",
+          "author": "ألثيا شون",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "고기굽는남자 서면점",
+      "cat": "한식",
+      "lat": 35.157167699999995,
+      "lng": 129.0615061,
+      "buzz": 59,
+      "area": "대한민국 부산광역시 부산진구 동천로95번길 13",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.5",
+      "reviews": "400",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 400건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/FxLXAqn8",
+      "googleMapsUri": "https://maps.google.com/?cid=6377604761441295999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-804-3809",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:30",
+        "화요일: AM 11:30 ~ AM 12:30",
+        "수요일: AM 11:30 ~ AM 12:30",
+        "목요일: AM 11:30 ~ AM 12:30",
+        "금요일: AM 11:30 ~ AM 12:30",
+        "토요일: AM 11:30 ~ AM 12:30",
+        "일요일: AM 11:30 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "주말 저녁이라 1시간 가까이 웨이팅 후 입장요\n고기 별로 안 좋아라 하는데 지인이 사주는 저녁이고 웨이팅 2,30분 넘어가는 매장은 잘 안 가는데 이 집은 맛있다고 기다림이 후회되지 않을 거라고.. 하길래 수다를 떨며 대기..\n직원분이 직접 고기도 구워 주시고 반찬도 ...",
+          "author": "혜윰",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "서면 nc백화점 맞은편 골목에 있는 고기집.\n서면 고기집중엔 꽤 고급스런 고기집이라 할수있다.\n인근의 저렴한 고기집보다 가격은 조금 쎄지만 직원들이 고기를 직접 구워주니 손님들은 편하게 먹기만 하면된다. 실내가 조금 어두워서 분위기가 더 좋다. 너무 밝은거보단 조금 어...",
+          "author": "빼빠",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "서면에  남자 종업원이 고기구버주는 집\n\n예악가능 하며 테이블은 대략 20개 조금안되게 보였다\n\n2019년중반쯤에 리뉴얼했는데 고기판위에 덕트를 없애고 고기판 사이드로 고기연기를 뽑아내어 더 좋았다\n\n1인분 150그램 10500원 삼겹살 목살기준\n\n요즘 대부분고기집이 ...",
+          "author": "남정현",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "어머니간장게장",
+      "cat": "레스토랑",
+      "lat": 35.1035099,
+      "lng": 129.0351385,
+      "buzz": 59,
+      "area": "대한민국 부산광역시 중구 대청로137번길 8-2",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "225",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 225건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2673304274305191711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-254-1150",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "수요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "목요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "토요일: AM 11:30 ~ PM 3:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "게장이 짜지않고 딱 좋은 간 !!!!\n게도 싱싱하고 살도 실하다 !!!\n음식은 다 맛있고 식당도 넓고 손님도 많음\n밑반찬도 잘 나오는  다 괜찮음 .....\n\n근데 밥이 참 아쉽다 ㅡㅡ\n그리고 편히 식사하고 싶은데 계속 말을 걸어오셔서 편히 식사를 할수가 없다 ㅜㅠ\n위...",
+          "author": "Heather",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "사장님이 정말 친절해요.\n간장게장도 정말 맛있었어요.\n다른 반찬들도 적당했어요. 숭늉도 정말 맛있고 북어국도 시원합니다.\n저는 1명에서 와서 어머니집밥 11,000원 1인분, 추가 간장게장 1개 12,000원 시켜서 먹었어요. (총 23,000원)\n간장게장 먹어보고 싶...",
+          "author": "WBWC King",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "우선 여기 부산시 인증 백년가게임.\n간장게장은 개인적으로 비릿한 간장냄새가 나는 경우가 있어 양념을 선호하지만 회사일로 먹어봄.\n비릿함없는 감칠맛으로 매우만족했고 그 외 반찬들에 대한 자부심이 있어보였음. 맛도 준수한 편이고 특히, 사장님 적극적인 촬영 및 음식안내 서...",
+          "author": "이우석",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "제주가",
+      "cat": "해산물",
+      "lat": 35.0987741,
+      "lng": 129.0342243,
+      "buzz": 59,
+      "area": "대한민국 부산광역시 중구 광복로85번길 8",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.2",
+      "reviews": "840",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 840건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tripadvisor.co.kr/Restaurant_Review-g297884-d2037648-Reviews-Jejuga-Busan.html",
+      "googleMapsUri": "https://maps.google.com/?cid=6279682594834072974&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-246-6341",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:00",
+        "화요일: AM 7:00 ~ PM 9:00",
+        "수요일: AM 7:00 ~ PM 9:00",
+        "목요일: AM 7:00 ~ PM 9:00",
+        "금요일: AM 7:00 ~ PM 9:00",
+        "토요일: AM 7:00 ~ PM 9:00",
+        "일요일: AM 7:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우연히 들렸는데 대만족\n아기, 어른 다 만족했던 식사.",
+          "author": "John McLean",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "전복해물 뚝배기, 옥돔구이 소, 전복죽.\n옥돔구이랑 전복죽은 만족.\n전복해물뚝배기에  전복3마리 넣어주신건 좋았는데 맛이 어딘가 모르게 조금 부족한 느낌이다.\n옥돔이 중국산인건 조금 아쉬웠다.\n그래도 적당한 가격에 기분 좋은 식사가 가능한 곳...",
+          "author": "MJ Kim",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "구글엔 아침10시 오픈이라고 되어있는데\n실제로는 아침8시에 오픈함.\n전복죽 녹진하고 맛있고, 옥돔구이도 맛있음\n이모님들도 친절하시고 전체적으로 만족",
+          "author": "총총",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "해운대31cm해물칼국수 해운대시장점",
+      "cat": "레스토랑",
+      "lat": 35.162143799999996,
+      "lng": 129.1630449,
+      "buzz": 59,
+      "area": "대한민국 부산광역시 해운대구 구남로41번길 46",
+      "price": "₩",
+      "priceRange": "₩1~₩30,000",
+      "rating": "4.4",
+      "reviews": "450",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 450건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17875480895709150251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-521-3434",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50",
+        "수요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50",
+        "목요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50",
+        "금요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50",
+        "토요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50",
+        "일요일: AM 10:50 ~ PM 2:50, PM 4:00~8:50"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "처음에는 ‘31cm’가 면의 길이를 말하는 줄 알았는데, 막상 음식이 나오고 보니 그릇 지름이 31cm라는 뜻이었어요! 정말 엄청난 크기의 한 냄비가 나와서 비주얼부터 압도되었고, 왜 해운대 시장에서 그렇게 유명한지 바로 알 수 있었습니다.\n\n이 「해운대31cm해물칼국...",
+          "author": "薛婷方",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "連一顆星都不想給，根本過譽！\n老闆娘態度超差，以為外國人聽不懂韓文，不斷在吃飯期間用韓文說一些難聽的話，像是「因為外國人的關係垃圾很多」，甚至在我朋友剛吃完的時候用韓文趕我朋友離開（才剛吃完不到五分鐘），如果不想做可以不要開店，對當地人超親切小菜也給超多，對外國人超級挑釁，而且小菜給超少，大家千萬不...",
+          "author": "張又儒",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "큰 그릇에 푸짐한 해물 가리비 조개 새우 등등\n국물이 끝내주는듯 어묵사리추가 해서 먹었는데  가성비 괜찮아요 국물이. 맛있어서\n대기 30분이상 있었네요 일요일 12시쯤 방문",
+          "author": "박재성",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "아웃닭 서면점",
+      "cat": "레스토랑",
+      "lat": 35.1562335,
+      "lng": 129.0610618,
+      "buzz": 58,
+      "area": "대한민국 부산광역시 부산진구 동천로85번길 21",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.5",
+      "reviews": "318",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 318건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://blog.naver.com/PostView.naver?blogId=outdark_korea&logNo=222440987827&categoryNo=22&parentCategoryNo=&from=thumbnailList",
+      "googleMapsUri": "https://maps.google.com/?cid=9137075317803977197&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 3:00 ~ AM 2:00",
+        "화요일: PM 3:00 ~ AM 2:00",
+        "수요일: PM 3:00 ~ AM 2:00",
+        "목요일: PM 3:00 ~ AM 2:00",
+        "금요일: PM 3:00 ~ AM 2:00",
+        "토요일: PM 3:00 ~ AM 2:00",
+        "일요일: PM 3:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "순살치킨 가성비 맛집 체인으로 유명한 아웃닭 입니다. 내부 테이블 2인~ 8인까지 정말 다양하게 제공됩니다. 치즈스틱 4개 단위로 팔던데, 5명이서 가서 난처했었습니다. 그런데 사장님께서 5개 주셔서 감동했었습니다. 골목 깊숙히 있는데도 손님 많이 찾고, 가게 정말 잘...",
+          "author": "Jeonghan Lee",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "일단 상당히 시끌시끌합니다.\n가게의 테이블간의 간격이 좁은데 거기에 많은 손님이 몰리다보니 그런듯 합니다.\n일단 기본적으로 주말에 방문하다보니 그런듯 합니다.\n그렇다보니 주문에 오류가 많아요.\n뼈있는 치킨이 먹고싶어서 방문했는데 순살 치킨이 나와서 조금 많이 당황했는데...",
+          "author": "ash won",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식가격은 나름 괜찮지만 삼겹살에서 고기 노린내가 난다.\n하지만 돼지껍데기는 맛있당.\n글구 매콤라면도 맛있당~^^♡",
+          "author": "Sharon Choi",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "푸라닭 부산중동점",
+      "cat": "테이크아웃",
+      "lat": 35.1649621,
+      "lng": 129.1693981,
+      "buzz": 58,
+      "area": "대한민국 부산광역시 해운대구 좌동순환로 494",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 203건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.puradakchicken.com/main",
+      "googleMapsUri": "https://maps.google.com/?cid=13459690069632836470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-747-9208",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 4:00~11:00",
+        "수요일: PM 4:00~11:00",
+        "목요일: PM 4:00~11:00",
+        "금요일: PM 4:00~11:00",
+        "토요일: PM 4:00~11:00",
+        "일요일: PM 4:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "원래도 맛있지만 매장에서 갓나온 치킨을 정말 최고네요\n사장님도 친절하시고 맛있게 잘먹었습니다",
+          "author": "러브피그렛",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "맛 : 2.5\n재방문의사 : X\n\n&배달업체를 이용하신다면 당장 다른곳으로 바꾸길 권해드릴정도로 배달 점수는 0점이라고 생각합니다. 배달을 시키는 이유는 문 앞까지 와주기 때문인데 호텔 로비까지 오라고 부탁도아닌 당당하게 요구하시는건 그냥 배달 건수 많이 채우려는 것으...",
+          "author": "성지슐랭",
+          "time": "5년 전"
+        },
+        {
+          "rating": 5,
+          "text": "해운대 안에서는 중동점이 제일 맛있습니다.\n매장에서 먹으면 더 맛있어요",
+          "author": "류기니아",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "부산관광호텔",
+      "cat": "레스토랑",
+      "lat": 35.100459,
+      "lng": 129.034592,
+      "buzz": 58,
+      "area": "대한민국 부산광역시 중구 광복로97번길 23",
+      "price": "₩",
+      "rating": "3.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "바다 전망의 바와 식당이 있는 편안한 호텔로 남녀 대중탕과 노래방도 이용할 수 있습니다.",
+      "summary": "바다 전망의 바와 식당이 있는 편안한 호텔로 남녀 대중탕과 노래방도 이용할 수 있습니다.",
+      "websiteUri": "http://www.busanhotel.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=14663211383855587689&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-241-4301",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "깡통시장, 비프광장에서 살짝 거리가있는 용두산공원 근처위치.\n주차장 사용이 편리해서 차 가지고 갔을때 이용하기 좋습니다.\n오래전에 지어진것이라 낡았지만 객실 큼직해서 답답하지않은게 장점.\n\n환경보호한다고 일회용품 제공않되고, 침대시트교체는 2~3일에 한번.\n수건은 매일...",
+          "author": "심재광",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "오랜만의 부산 여행을 다녀왔습니다.부산의 원도심에 위치해있어서 교통이 좋아서 부산역 서면 해운대 영도등 이동이 편리했고 오래되고 낡았다고해서 걱정했는데 저는 리모델링이 된 객실을 배정  받아서 너무 좋았습니다. 다음에도 부산을 오게되면  또 이용 할 거 같네요. 강추~...",
+          "author": "최용준",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격대비 너무 좋은 호텔임 자갈치시장 용두산 공원 보수동 등 걸어서 이동하기 최적의 위치 방은 깨끗하고 침대도 깔끔 하여 너무 좋았음",
+          "author": "방황식객",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "목구멍 남포점",
+      "cat": "레스토랑",
+      "lat": 35.098583,
+      "lng": 129.02579509999998,
+      "buzz": 57,
+      "area": "대한민국 부산광역시 중구 광복로6번길 11",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "200",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 200건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/mgm_np/profilecard/?igsh=MTU3am41c281ZjQ2OQ==",
+      "googleMapsUri": "https://maps.google.com/?cid=7271563682552362361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-242-9240",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 12:00",
+        "화요일: PM 4:00 ~ AM 12:00",
+        "수요일: PM 4:00 ~ AM 12:00",
+        "목요일: PM 4:00 ~ AM 12:00",
+        "금요일: PM 4:00 ~ AM 12:00",
+        "토요일: PM 4:00 ~ AM 12:00",
+        "일요일: PM 4:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매장 들어가자마자 직원분들이 너무 친절하게 맞아주셔서 첫인상부터 좋았어요.\n자리 안내도 빠르게 해주시고, 고기 굽는 것도 계속 신경 써주셔서 편하게 먹을 수 있었어요.\n\n고기 퀄리티가 진짜 좋았고 잡내 하나도 없고 부드러웠어요.\n같이 나오는 반찬들도 대충 나온 느낌이 ...",
+          "author": "박예진",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "고기가품질이 좋은것 같습니다.\n부드럽고 비계도 쫀득쫀득  한게  맛있습니다.\n구워주니  더  맛나고 한잔하기 좋습니다.\n환기는 잘 안되는것 같습니다~.\n환기통이 천장쪽에 있는것 같은데 단점이 실내 전체에 뿌옇게 기름섞인 연기가 자욱 합니다.\n고기는 맛나고 구워주니 일정...",
+          "author": "Hong Ju Seo",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "今天來吃喉嚨烤肉真的超滿意！一開始同一位男店員先跟我們簡單介紹瑪格麗酒要怎麼喝，讓我們第一次喝也不會手忙腳亂。\n後來幫我們烤肉的女生店員人超好又超有趣，我們問她怎麼喝才不會看起來很蠢，她直接笑著回我們一句「one shot」，真的超好笑，而且她還送了我們一瓶雪碧，超貼心！\n那位男店員也一直協助烤肉，...",
+          "author": "王蓁霖",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "우정돌솥비빔밥 서면점",
+      "cat": "한식",
+      "lat": 35.156238,
+      "lng": 129.0620248,
+      "buzz": 56,
+      "area": "대한민국 부산광역시 부산진구 동천로85번길 3",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "380",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 380건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/woojungs_bibimbap_1979/",
+      "googleMapsUri": "https://maps.google.com/?cid=9532508064157759633&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-803-0303",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:30",
+        "화요일: AM 9:00 ~ PM 8:30",
+        "수요일: AM 9:00 ~ PM 8:30",
+        "목요일: AM 9:00 ~ PM 8:30",
+        "금요일: AM 9:00 ~ PM 8:30",
+        "토요일: AM 9:00 ~ PM 8:30",
+        "일요일: AM 9:00 ~ PM 8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "돌솥밥도 맛있고 김치국밥도 맛있어요👍👍\n예전엔 흔했지만 요즘 좀처럼 찾기 힘든 메뉴라 감사하는 마음으로 먹었어요🙏🏻\n혼밥하기도 좋고, 직원분들도 친절하시고, 간도 세지 않고 집밥 느낌이라 좋아요😁 추천합니다✌️",
+          "author": "룰루랄라",
+          "time": "11달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우정돌솥비빔밥은 서면역 2번출구에서 도보5분 거리에 위치하고 있으며,  nc백화점 맞은편 골목길입구에 있습니다. 운영시간은 매일 09:00~21:00이며, 매장규모는 일반식당에 비해 조금넓은 편이며, 혼밥 테이블도 비치되어 있습니다. 매장컨디션은 우수한편이며, 직원분들...",
+          "author": "Teacher Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격이 저렴해서 좋았고요 따뜻한 돌솥비빔밥 맛있습니다.\n물이랑 반찬은 전부셀프구요 셀프라서 많이 먹을수 있는 장점이 있습니다. 치즈알밥이랑 제육돌솥먹었는대 둘다 만족스러웠어요",
+          "author": "박태형",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "제주가 부산역직영점",
+      "cat": "한식",
+      "lat": 35.113565699999995,
+      "lng": 129.0399026,
+      "buzz": 55,
+      "area": "대한민국 부산광역시 동구 중앙대로196번길 6-9",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.3",
+      "reviews": "430",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 430건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2229872890616509990&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-466-6341",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "제주음식전문점이지만 재료는 제주가 아닌듯합니다. 일단 옥돔은 중국산이고 전복도 국내산이라고만 표기되어 있네요. 그럭저럭 먹을만은 한데 엄청난 맛집은 또 아닌듯요.",
+          "author": "MJ Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "부산역 인근이라 급하게 찾아간 식당인데 전복과 옥돔구이 전문점입니다. 굳물이 시원하고 맛닜습니다. 전복도 먹기 편히구요 깔끔합니다. 강추입니다.",
+          "author": "dongsoo Lim",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산역 방문하시면 꼭 가봐야할 식당이라 해도 과언이 아닌 곳! 전복해물뚝배기는 (대)사이즈를 시켰는데 전복 3마리와 다양한 해산물이 들어있어 국물의 깊이가 다릅니다 가격도 합리적이고요. 옥돔구이에는 성게미역국을 같이 주는데.. 부산에 가면 무조건 재방문할 식당입니다",
+          "author": "시그시그",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "이재모피자 서면점",
+      "cat": "피자",
+      "lat": 35.1553369,
+      "lng": 129.0640056,
+      "buzz": 53,
+      "area": "대한민국 부산광역시 부산진구 전포대로209번길 21",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "203",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 203건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3807983414345320390&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-809-1478",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:10",
+        "화요일: AM 10:00 ~ PM 9:10",
+        "수요일: AM 10:00 ~ PM 9:10",
+        "목요일: AM 10:00 ~ PM 9:10",
+        "금요일: AM 10:00 ~ PM 9:10",
+        "토요일: AM 10:00 ~ PM 9:10",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "치즈 쌈을 먹는 기분. 한국식 피자가 끝으로 가면 이런 느낌일까? 빵이 매우 얇고 빵 특유의 느낌이 없다. 비유하자면 마분지에 가깝지 않을까? 시카고 딥 디쉬 피자를 먹는 기분이 드는 피즈량. 하지만 토핑이 있다는 것이 차이점. 개인적인 선호로는 피자는 도우의 맛도 크...",
+          "author": "마음편히",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부산 서면에 위치한 이재모피자 서면점에서 방문포장으로 피자를 이용했는데, 역시 왜 유명한지 바로 느낄 수 있었습니다.\n포장해서 숙소로 가져왔는데도 피자가 따뜻하게 잘 유지되어 있었고, 박스를 여는 순간 고소한 치즈 향이 정말 인상적이었습니다. 치즈가 아낌없이 듬뿍 올라...",
+          "author": "seung hum Park",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "2시간 웨이팅있었어요. 주변에 구경거리 많아서 돌다보면 2시간은 생각보다 금방 지납니다. 김치볶음밥, 크러스트피자, 파스타, 샐러드 시켰어요. 볶음밥 진짜 맛있구요. 피자와 파스타는 치즈가 진짜 맛있더라구요. 포장할때 치즈추가했는데 그게 더 맛나더라구요.",
+          "author": "김교희 (언이라)",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "이삭토스트 부산롯데서면점",
+      "cat": "레스토랑",
+      "lat": 35.1578928,
+      "lng": 129.0569553,
+      "buzz": 52,
+      "area": "대한민국 부산광역시 부산진구 가야대로 779-2",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.2",
+      "reviews": "368",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 368건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.isaac-toast.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=7581430607525820948&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 51-816-0430",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: AM 9:00 ~ PM 8:00",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "내부는 좀 좁지만 먹고갈 수 있어서 간단히 한끼 때우기 좋았음",
+          "author": "음식위의나그네",
+          "time": "5년 전"
+        },
+        {
+          "rating": 3,
+          "text": "이삭은 오래전 달콤한 소스를 버리고 빨간 소스로 대체해 나아가지만 난 예전의 달콤한 소스가 참 좋다 그래서인지 이삭짭이 더 맛있다 여튼 이 가게는 늘 바쁘고 늘 불친절하다 또한 매장에 먹고 갈 수 있는 작은 부분은 청소를 안하는건지 내가 첫 손님이였는데도 좀 더러웠다....",
+          "author": "nuts kwon",
+          "time": "7년 전"
+        },
+        {
+          "rating": 1,
+          "text": "최애 토스트 집이였다 분명...근데 지금같은 우한 코로나인상황에서 직원들 다 마스크 끼고 장갑 한쪽씩 착용하고잇는데 사장님은 마스크도 안하시고, 장갑도 안낀채로 빵과 치즈를 꾹꾹 손으로 누르며 포장도하고~ 치즈도 얹고~\n\" 아 이사람은 , 위생관념이 없구나 \" 라는 생...",
+          "author": "김수진",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 1
+    }
+  ]
+}

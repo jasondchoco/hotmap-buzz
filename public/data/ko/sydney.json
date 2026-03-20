@@ -1,0 +1,1242 @@
+{
+  "id": "sydney",
+  "name": "Sydney",
+  "nameKo": "시드니",
+  "lat": -33.8688,
+  "lng": 151.2093,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:27.211Z",
+  "brief": [
+    "<strong>Macchiato Wood Fire Pizza and Coffee Roasters</strong>이(가) 시드니에서 Buzz 90으로 가장 뜨겁습니다. <strong>오페라 바</strong> (Buzz 87)과 <strong>레스토랑 휴버트</strong> (Buzz 81)이 뒤를 잇고 있습니다.",
+    "시드니의 핫존: Shop 2/338 Pitt St, Sydney Opera House, 15 Bligh St 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "시드니 인기 카테고리: <strong>카페</strong> (5곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Macchiato Wood Fire Pizza and Coffee Roasters",
+      "cat": "이탈리안",
+      "lat": -33.876410199999995,
+      "lng": 151.20814959999998,
+      "buzz": 90,
+      "area": "Shop 2/338 Pitt St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.6",
+      "reviews": "12.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 12.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "벽돌이 노출된 벽과 세련된 전원풍 인테리어가 돋보이는 캐주얼한 이탈리안 그릴에서 화덕 피자와 커피가 제공됩니다.",
+      "summary": "벽돌이 노출된 벽과 세련된 전원풍 인테리어가 돋보이는 캐주얼한 이탈리안 그릴에서 화덕 피자와 커피가 제공됩니다.",
+      "websiteUri": "https://macchiato.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=7197904193292043948&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9262 9525",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:00 ~ PM 10:00",
+        "화요일: AM 5:00 ~ PM 10:00",
+        "수요일: AM 5:00 ~ PM 10:00",
+        "목요일: AM 5:00 ~ PM 10:00",
+        "금요일: AM 5:00 ~ PM 11:00",
+        "토요일: AM 5:30 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Table 17)\n예약 안하고 가면 한시간은 기다려야할거같은 분위기에요! 다행히 예약하고가서 바로 안내받았답니다\nnice하고 친절한 “Katie”덕에 덜 salty한 초리쪼 슈푸림 시켰어요 근데 진짜 너무 맛있어요 진짜로 보통 피자가 빵 끝까지 맛있기 쉽지않은데 이게 ...",
+          "author": "요헤리",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "항상 줄서는 집, 다 무난하게 맛있어요! 직원 분들도 전부 친절하시고 매장내 분위기도 좋아서 갈만해요!\n식사시간에는 꼭 예약하고 가세요 줄 엄청 길어요, 저는 9시쯤 갔더니 줄은 없더라고요 그래도 꽉 찼어요",
+          "author": "hong Seowon",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "피자 비주얼이 정말 훌륭하고 도우가 쫄깃해서 마지막 한 입까지 맛있게 먹었습니다.\n특히 직원 Angel 님이 세심하고 친절하게 응대해 주신 덕분에 식사 내내 기분이 좋았어요.\n맛있는 음식과 훌륭한 서비스 덕분에 조만간 친구들과 꼭 다시 방문하고 싶은 곳입니다.",
+          "author": "박하은",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "오페라 바",
+      "cat": "해산물",
+      "lat": -33.8584964,
+      "lng": 151.21362489999999,
+      "buzz": 87,
+      "area": "Sydney Opera House",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.5",
+      "reviews": "12.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 12.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 분위기의 대규모 공간의 지붕 덮인 야외 자리에서 피자와 비스트로 메뉴, 칵테일을 맛볼 수 있습니다.",
+      "summary": "편안한 분위기의 대규모 공간의 지붕 덮인 야외 자리에서 피자와 비스트로 메뉴, 칵테일을 맛볼 수 있습니다.",
+      "websiteUri": "https://operabar.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=12314774965374424122&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9051 1292",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:30",
+        "토요일: AM 10:00 ~ AM 12:30",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1월 26일 발코니쪽 호주의날 행사로 사람이 너무 많았는데도 끝까지 웃음을 잃지 않고 친절하게 음식을 주문받아 가져다준 여자 직원을 칭찬해!^^ 이름이 기억나지 않아 아쉽지만...\n우린 5시에 도착했는데도 불구하고 자리가 없어서 끝자리로 밀려났는데 오히려 불꽃놀이 보기...",
+          "author": "sunyoung oh",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "방문할 때마다 엄청난 인파로 복잡하고 자리잡기도 힘들다. 특히 휴일에 영업을하는지 미리 알아보고 가는 것도 좋다. 풍경을 보면서 맥주 한잔하고 싶다면 굳이 복잡한 오페라바보다는 입구쪽 노천에 위치한 여러 바와 음식점도 써쿨러 키,  하버브릿지, 대형크루즈를 배경으로 한...",
+          "author": "Moony Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 입장할때 여권, 신분증 확인하니까 휴대폰에 저장해두세요!!!! 못들어갈뻔..\n\n1년만에 또 갔는데 피자가 맛있음.🥹고구마튀김도 무조건 추천!!!!\n야끼소바랑 김밥 비추.. 샐러드였나 그건 맛있었어요",
+          "author": "최경희",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    },
+    {
+      "name": "레스토랑 휴버트",
+      "cat": "프렌치",
+      "lat": -33.865130400000005,
+      "lng": 151.2104197,
+      "buzz": 81,
+      "area": "15 Bligh St",
+      "price": "A$",
+      "rating": "4.6",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "빈티지한 인테리어의 고급 매장에서 정통 프랑스 요리를 맛볼 수 있으며 활기 넘치는 바도 있습니다.",
+      "summary": "빈티지한 인테리어의 고급 매장에서 정통 프랑스 요리를 맛볼 수 있으며 활기 넘치는 바도 있습니다.",
+      "websiteUri": "https://www.swillhouse.com/venues/restaurant-hubert",
+      "googleMapsUri": "https://maps.google.com/?cid=11838325964603896806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 8302 2322",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가족 세명이서 미리 예약을 하고 레스토랑 휴버트를 방문했는데, 정말 완벽한 저녁 시간이었어요! 소비뇽 블랑 와인 두 병을 곁들이며 바게트, 버섯 페퍼콘, 김치 그라탕, sirloin 스테이크, 아스파라거스 야채 볶음, murray cod, 그리고 디저트까지 다양하게 즐...",
+          "author": "Kyungeun Jang",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "5시반 테이블 자리 예약하고 갔습니다. 예약하면 보내주는 안내 메일에 2시간 이용 가능하고 한 사람 당 80달러 이상 주문해야한다는 안내가 포함되어 있었습니다. 둘이 스타터 2개, 메인 스테이크 1개, 와인 4잔, 맥주 1잔 마셨고 총 341달러 나왔습니다 ! 완전 비...",
+          "author": "dasom shim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "The whole experience was fabulous. From the entry till the exit, we felt more than welcomed by the friendly staff. We already had dinner before, so we...",
+          "author": "Kwanwoo Chris Chun",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    },
+    {
+      "name": "시드니현대미술관",
+      "cat": "카페",
+      "lat": -33.859935799999995,
+      "lng": 151.2090295,
+      "buzz": 81,
+      "area": "140 George St",
+      "price": "A$",
+      "rating": "4.3",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 9.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "웅장한 해변의 아르데코 양식 건물에서 호주와 전 세계의 첨단 미술 작품을 감상할 수 있습니다.",
+      "summary": "웅장한 해변의 아르데코 양식 건물에서 호주와 전 세계의 첨단 미술 작품을 감상할 수 있습니다.",
+      "websiteUri": "https://www.mca.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=2118444178504237085&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9245 2400",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: 휴무일",
+        "수요일: AM 10:00 ~ PM 5:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "좋은 미술관입니다. 전시 자체는 제 취향이 아니었지만\n(등따숩고 배부른 놈들이 잘난체하는 느낌? 고흐나 실레에게서 느껴지는 삶의 절박함이 좀 없습니다)\n만족하고 갑니다. 옥상 테라스 숟가락 전시가 매우 인상적이었습니다. 뮤지엄숍 기념품 예뻐요.",
+          "author": "김동주",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "미술에 조예가 깊지 않아 슬쩍 둘러 봤네요. 인상적인 작품들이 많았어요 옥상뷰에서 보는 하버브릿지과 옻페라하우스는 변함없이 아름답습니다. 카페는 이용을 못했는데 카페에서 여유부리며 식사하면 풍경 감상하는 비용으로는 좋을 것 같아요.\n\nVisited in May 2025",
+          "author": "Soyuni",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "건축물 좋아하시면 외관만 봐도 행복해집니다\n\n내부는 다양한 현대미술작가의 작품이 있어 1-2시간 정도 둘러볼 수 있고 소파가 많아서 자주 쉴 수 있어요",
+          "author": "정수아",
+          "time": "7달 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Haidilao Hotpot Darling Square",
+      "cat": "레스토랑",
+      "lat": -33.877949799999996,
+      "lng": 151.2022124,
+      "buzz": 78,
+      "area": "The Exchange Darling Square",
+      "price": "A$",
+      "priceRange": "A$40~A$140",
+      "rating": "4.8",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://inline.app/booking/-MpAXdgPw-qISWMfL-Ay:inline-live-2/-MpAXdtBOYd9Mx3XvO9k",
+      "googleMapsUri": "https://maps.google.com/?cid=16670401535283321840&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 7252 3500",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 1:00",
+        "화요일: AM 11:30 ~ AM 1:00",
+        "수요일: AM 11:30 ~ AM 1:00",
+        "목요일: AM 11:30 ~ AM 1:00",
+        "금요일: AM 11:30 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "서비스 미쳤다.. 대박 친절\n화장실도 겁나 깨끗하다\n다른 테이블은 생일이라고 노래도 불러준듯하다\n\n웨이팅은 한 20분 정도 한듯하다\n음식은 그렇게 맛있는진 모르겠당….",
+          "author": "홍성은",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스태프중에 Alicia가 정말 친절했어요. 하이디 라오에서 가장 좋은 인상을 받은 것은 스태프 Alicia 입니다. Alicia는 정말 친절했어요. Alicia 에게 고맙다는 말을 하고 싶어요! 음식들은 깔끔하고 맛있어요. 국물을 네 가지나 고를 수 있다는 장점이 있어...",
+          "author": "EJ",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아무 말 안했는데 머리 고무줄 챙겨줄 때부터 알아봤어야 하는데… 앞치마, 가글, 빗, 청결한 화장실, 위생 철저한 직원들… 이런 건 기본으로 하는 곳도 많지만, 심지어 대기인수 많을 때를 대비해서 네일 무료로 받을 수 있게끔 서비스 준비되어 있습니다.\n\n여기 와보고 중...",
+          "author": "Nanana",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mr. Wong",
+      "cat": "중식",
+      "lat": -33.8640567,
+      "lng": 151.20785210000003,
+      "buzz": 78,
+      "area": "3 Bridge Ln",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "딤섬부터 전통 머드크랩 요리까지 현대적인 광둥요리를 맛볼 수 있는 화려한 프랑스 식민지 시대 레스토랑입니다.",
+      "summary": "딤섬부터 전통 머드크랩 요리까지 현대적인 광둥요리를 맛볼 수 있는 화려한 프랑스 식민지 시대 레스토랑입니다.",
+      "websiteUri": "https://merivale.com/venues/mrwong?&utm_source=googlemybusiness_venue&utm_medium=organic&utm_campaign=googlemybusiness_venue_organic_mr.wong&utm_content=website",
+      "googleMapsUri": "https://maps.google.com/?cid=18356124911057876064&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9114 7317",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~3:00, PM 5:30~10:30",
+        "화요일: PM 12:00~3:00, PM 5:30~10:30",
+        "수요일: PM 12:00~3:00, PM 5:30~10:30",
+        "목요일: PM 12:00~3:00, PM 5:30~11:30",
+        "금요일: PM 12:00~3:00, PM 5:30~11:30",
+        "토요일: PM 12:00~3:00, PM 5:30~11:30",
+        "일요일: PM 12:00~3:00, PM 5:30~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이 곳을 방문한 것은 내 인생 최대의 행복인 것 같다. 맛있는 음식과 함께 최상의 서비스를 받아 나는 시드니가 더 좋아진 느낌이다. 나의 신혼여행을 축하해주셔서 감사합니다. 나는 이 곳에서 받은 축복을 잊지 못할 것 같습니다.",
+          "author": "그릭요거트",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "인테리어와 분위기가 굉장히 멋진 곳. 지하까지 2층 공간이 있고 천장도 높아서 분위기 쩔음.\n\n*딤섬 플래터 : 새우, 가리비 등이 들어있으며 촉촉함. 골라먹는 재미가 있음\n*베이징덕 : 오리 껍질이 좀 더 바삭했으면 좋았을 것 같다는 아쉬움이 있지만 그래도 훌륭함\n*...",
+          "author": "Park Selin",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "볶음밥, 딤섬, 오리 를 시켰는데\n서비스는 전반적으로 훌륭~\n딤섬은 정말 맛있어요. 볶음밥은 좋았어요.\n오리는 우리 입맛에 ....",
+          "author": "Hyunjun Cho",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Baxter Inn",
+      "cat": "바",
+      "lat": -33.8696238,
+      "lng": 151.2055976,
+      "buzz": 77,
+      "area": "152/156 Clarence St",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "4.7",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 고급 위스키 메뉴를 갖춘 세련된 바로 전통 칵테일도 맛볼 수 있습니다.",
+      "summary": "다양한 고급 위스키 메뉴를 갖춘 세련된 바로 전통 칵테일도 맛볼 수 있습니다.",
+      "websiteUri": "https://www.swillhouse.com/venues/the-baxter-inn",
+      "googleMapsUri": "https://maps.google.com/?cid=8822862312264165937&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 4:00 ~ AM 3:00",
+        "화요일: PM 4:00 ~ AM 3:00",
+        "수요일: PM 4:00 ~ AM 3:00",
+        "목요일: PM 3:00 ~ AM 3:00",
+        "금요일: PM 3:00 ~ AM 3:00",
+        "토요일: PM 3:00 ~ AM 3:00",
+        "일요일: PM 4:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "금요일 10시즘 가니 10-20분정도 대기했습니다.\n\n들어가면 빈자리 알아서 잡고 바에 가서 주문하시면 돼요. 메뉴판을 줄겁니다.\n\n분위기는 시끌시끌하니 분위기 좋아요.\n\n헌터맨 마셨는데 맛있었어요. 기본으로 주는 프레즐도 맛있으니 지나가는 서버에게 꼭 달라고 하세요....",
+          "author": "JONGLACK JUNG",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "평점높고 늦게까지 운영하는 곳이라 우연히 들린 곳인데 분위기 너무 좋고 칵테일도 너무 맛있어요! 여자혼자 가기에도 괜찮고 기본 안주 프레첼이 있어서 술이 잘 들어갑니다🤣 호주여행 일주일동안 저는 이곳에 3일이나 왔네요. 또 가고 싶은 곳입니다",
+          "author": "푸르내",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기, bgm 너무 좋았고 칵테일 맛있어요 바텐더분도 친절했습니다",
+          "author": "INtP DD_",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dymocks Sydney",
+      "cat": "카페",
+      "lat": -33.8697999,
+      "lng": 151.20708109999998,
+      "buzz": 77,
+      "area": "424-430 George St",
+      "price": "A$",
+      "rating": "4.6",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "1930년대 정교한 아르데코 양식의 고층 건물에 120개 이상의 매장과 서비스점이 있습니다.",
+      "summary": "1930년대 정교한 아르데코 양식의 고층 건물에 120개 이상의 매장과 서비스점이 있습니다.",
+      "websiteUri": "https://www.dymocks.com.au/stores/Dymocks+Sydney",
+      "googleMapsUri": "https://maps.google.com/?cid=13093094683849041404&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9230 9000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 7:00",
+        "화요일: AM 9:00 ~ PM 7:00",
+        "수요일: AM 9:00 ~ PM 7:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 7:00",
+        "토요일: AM 9:00 ~ PM 6:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "수상직후 한강 책 찾아달라니까 어디 구석 가르키면서 찾아보라고 하더니 1년만에 재방문하니 베스트셀러 칸에 한국책이 네 권이나.. 김구 선생님 편히 눈감으소서",
+          "author": "프로냠냐머",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "가격은 조금 높은편이지만, 흥미로운곳입니다.\n직원들도 친절하고  책들만 꽉찬 서점이라는 답답한 느낌없이 편안한공간입니다.",
+          "author": "Serbong J",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "파멜라 엘렌 작가의 동화책을 샀어요. 비록 한국은 절판이지만 이걸 사고 싶었어요. 웜뱃의 일주일 일기라던지 쉽고 귀여운 동화책들이 많아서 좋았어요.",
+          "author": "h j",
+          "time": "1달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Woolworths Town Hall",
+      "cat": "테이크아웃",
+      "lat": -33.873124700000005,
+      "lng": 151.2072211,
+      "buzz": 77,
+      "area": "shop 1248/Cnr Park street &",
+      "price": "A$",
+      "rating": "4.1",
+      "reviews": "9.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 9.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.woolworths.com.au/shop/storelocator/nsw-sydney-1248?utm_source=google&utm_medium=organic&utm_campaign=googleplaces&utm_content=woolworths_supermarkets_1248",
+      "googleMapsUri": "https://maps.google.com/?cid=1787461144199566946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 8565 9275",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 12:00",
+        "화요일: AM 6:00 ~ AM 12:00",
+        "수요일: AM 6:00 ~ AM 12:00",
+        "목요일: AM 6:00 ~ AM 12:00",
+        "금요일: AM 6:00 ~ AM 12:00",
+        "토요일: AM 7:00 ~ AM 12:00",
+        "일요일: AM 7:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cecilia 라는 멋진 직원이 잇는 우월스 입니다!!!!\n두 번이나 저는 이 멋진 직원의 도움을 받았습니다.\n두번 모두 정말 멋지고 다정한 직원이였습니다.\n제 카드가 작동이 원활하지 않아 싹다 취소하고 다시 계산해 줘야하는 상황에서 제가 사과를 하니 세실리아가 다정하...",
+          "author": "Hr Y",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "상대적으로 좁게 느껴진 울월스! 발렌타인데이 즈음이라 꽃이 많았다.",
+          "author": "Gael in Korea",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "할인하는 물품은 저렴하게 구매 가능해요 관광객들은 들르면 좋을듯",
+          "author": "그니",
+          "time": "5달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "AUD"
+    },
+    {
+      "name": "그라운드 오브 시티",
+      "cat": "카페",
+      "lat": -33.8721013,
+      "lng": 151.20732519999999,
+      "buzz": 76,
+      "area": "Shop RG 12/500 George St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.2",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 6.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thegrounds.com.au/dine-in/the-city",
+      "googleMapsUri": "https://maps.google.com/?cid=4293040807648621377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9699 2225",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:00",
+        "화요일: AM 7:00 ~ PM 9:00",
+        "수요일: AM 7:00 ~ PM 9:00",
+        "목요일: AM 7:00 ~ PM 9:00",
+        "금요일: AM 7:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:30",
+        "일요일: AM 8:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아포가토 커피가 독특하다고 해서 방문했습니다. 커피를 부으면 톡톡 터진다고 들었는데, 제 경우에는 그렇지 않았어요ㅎㅎ 그래도 아이스크림과 커피의 조합이 잘 어우러져 맛있었습니다. 분위기도 좋고, 잠시 쉬어가기에도 좋은 공간이었습니다. 다리가 아플 때 따뜻한 차 한잔하기...",
+          "author": "YounKyoung CHOI",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "외관도 그렇고 내부도 그렇고 분위기가 미쳤어요..안에서 먹는 곳 따로, 테이크아웃 주문하는 곳 따로 있어요. 저는 딸기케이크를 먹으려고 했는데 마지막 케이크가 바로 앞에서 팔려버려서ㅠㅠ저는 라즈베리&리치 쉬폰케이크를 선택해서 먹었어요. 아이스티 8달러, 라즈베리&리치 ...",
+          "author": "Sera CHOI",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "버거는 정말 맛나구요 감튀가 같이 나오네요 여자둘이 셰어하기 좋아요 디저트도 꼭시키세요 단 말차라떼는 너무 두유맛이 나서 아쉽습니다 다이아나 직원분 호주에서 본 직원 중 젤 친절하세여",
+          "author": "Dini",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "싱글오",
+      "cat": "카페",
+      "lat": -33.8810973,
+      "lng": 151.2096465,
+      "buzz": 67,
+      "area": "60/64 Reservoir St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "북적이는 노천카페로 멋진 분위기에서 갓 로스팅한 커피와 제철 먹거리를 즐길 수 있습니다.",
+      "summary": "북적이는 노천카페로 멋진 분위기에서 갓 로스팅한 커피와 제철 먹거리를 즐길 수 있습니다.",
+      "websiteUri": "https://singleo.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=16500117796868743567&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9211 0665",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 3:30",
+        "화요일: AM 7:00 ~ PM 3:30",
+        "수요일: AM 7:00 ~ PM 3:30",
+        "목요일: AM 7:00 ~ PM 3:30",
+        "금요일: AM 7:00 ~ PM 3:30",
+        "토요일: AM 8:00 ~ PM 3:00",
+        "일요일: AM 8:00 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was genuinely impressed by their latte. I’ve been staying in Melbourne for about 11 months, and this coffee alone made me feel like maybe I should’v...",
+          "author": "Hye",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "리뷰보고 저도 일요일아침 오픈런을 하였습니다. 8시에는 사람이 많지 않다가 오픈하자마다 부터 하나둘씩 모여들더니 9시에는 거의 테이블이 차긴하더라구요 몇좌석 안남았었어요. 유명하다고 하는데 바나나브레드는 안끌렸고 배고파서 샌드위치랑 유명한 아보쇼 먹었는데 따뜻하고 너무...",
+          "author": "륭가",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인들에게 아주 유명한 곳이라, 사진 잘 나오고 적당히 맛있겠지- 했는데\n일단 직원분들 굉장히 친절하시구요, 음식도 놀랍도록 빠르게 나와 회전률이 높은거 같아요!\n커피맛은 기억이 안나는데 산미라 적었던거 같아요 레몬에이드 음료는 캔으로 나오는데 탄산 원하시면 추천해요...",
+          "author": "김해람 Frida",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "King Street Wharf Darling Harbour",
+      "cat": "바",
+      "lat": -33.8669866,
+      "lng": 151.20172309999998,
+      "buzz": 66,
+      "area": "The Promenade",
+      "price": "A$",
+      "rating": "4.4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "달링 하버를 따라 자리한 활기찬 개발 지역으로, 다양한 세계 요리 전문점과 세련된 바가 있습니다.",
+      "summary": "달링 하버를 따라 자리한 활기찬 개발 지역으로, 다양한 세계 요리 전문점과 세련된 바가 있습니다.",
+      "websiteUri": "https://www.kingstreetwharf.com/?utm_source=Google&utm_medium=Organic&utm_campaign=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=11372256799527279603&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "첨봤을때 헉소리났음🥳",
+          "author": "YN",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "야경이 아름다운 오페라하우스",
+          "author": "드가있써 (드가있써)",
+          "time": "5년 전"
+        },
+        {
+          "rating": 5,
+          "text": "오랜만에 탑승하는 디너 크루즈 는\n정말이지 언제나 그렇듯 환상적",
+          "author": "4SH",
+          "time": "5년 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bar Totti's",
+      "cat": "이탈리안",
+      "lat": -33.866462,
+      "lng": 151.20735159999998,
+      "buzz": 66,
+      "area": "330A/330B George St",
+      "price": "A$",
+      "priceRange": "A$20~A$140",
+      "rating": "4.1",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "이탈리아식 작은 플레이트 요리, 와인, 칵테일을 제공하는 여유로운 분위기의 현지 음식점입니다.",
+      "summary": "이탈리아식 작은 플레이트 요리, 와인, 칵테일을 제공하는 여유로운 분위기의 현지 음식점입니다.",
+      "websiteUri": "https://merivale.com/venues/bar-tottis/?&utm_source=googlemybusiness_venue&utm_medium=organic&utm_campaign=googlemybusiness_venue_organic_bartottis&utm_content=website",
+      "googleMapsUri": "https://maps.google.com/?cid=4903691913613659150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9114 7379",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 2:00",
+        "금요일: PM 12:00 ~ AM 2:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "1. 방문 과정\n: 예약 없이 방문하여 5시 조금 전에 웨이팅 줄을 섰고, 5시에 매니저에게 30분 쯤 자리날 것 같다는 이야기를 듣고 연락처를 남기고 기다렸습니다. 그리고 진짜 30분 조금 지나서 연락을 줬어요! 내부 바 자리로 안내를 받았고, 분위기가 무척 좋았습니...",
+          "author": "hedy kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "여기는 그냥 브라타 빼면 아무 것도 없는 곳\n부라타는 뭐 약간 인정인데 봉골레 파스타, 스테이크, 구운 가지 샐러드는 진짜 아님…ㅜ\n직원들은 친절한 애들도 있고 불친절한 애들도 있어 그야말로 복불복\n주문하고 나서 40분이 지나서야 음식이 나옴. 몇번 주문 제대로 들어갔...",
+          "author": "Andrew",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "빵과 파스타 버섯 티라미슈 전부다 맛있습니다. 시드니 방문중 제일 맛있었던 식당이고 너무 맛있어서 마지막날에 한번더 방문했어요. 사람이 많아서 웨이팅 하면 문자로 알려줍니다. 줄서서 기다릴필요 없어서 편했고요. 한가지 단점은 음식값이 좀 비쌉니다. 그래도 한번쯤은 꼭 ...",
+          "author": "Hi 런서 Ryu",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Crown Sydney",
+      "cat": "바",
+      "lat": -33.8625104,
+      "lng": 151.201103,
+      "buzz": 65,
+      "area": "1 Barangaroo Ave",
+      "price": "A$",
+      "rating": "4.2",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "고급스러운 객실을 갖추고 바다를 바라보며 야외 인피니티 풀, 식당, 스파를 즐길 수 있는 프리미엄 호텔입니다.",
+      "summary": "고급스러운 객실을 갖추고 바다를 바라보며 야외 인피니티 풀, 식당, 스파를 즐길 수 있는 프리미엄 호텔입니다.",
+      "websiteUri": "https://www.crownsydney.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=16542132156098553447&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 8871 7188",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저녁뷔페 먹으러 갔다왔어요. 해산물이 특히 싱싱하고 전혀 비리지않고 너무 맛있네요. 해산물만 잔뜩 먹고올걸 후회중..",
+          "author": "김예선",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 고가이나 뷰 만큼은 최고임\n수영장도 꼭 가보셔요.",
+          "author": "Bryan kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음료는 유료이고 들어가는시간에 혼잡해서 텀을두고 식사하는걸 추천",
+          "author": "박수정",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "스위소텔 시드니",
+      "cat": "레스토랑",
+      "lat": -33.8702647,
+      "lng": 151.20745589999999,
+      "buzz": 64,
+      "area": "68 Market St",
+      "price": "A$",
+      "rating": "4.2",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 레스토랑, 바, 야외 수영장, 스파를 갖춘 고급 호텔입니다.",
+      "summary": "세련된 레스토랑, 바, 야외 수영장, 스파를 갖춘 고급 호텔입니다.",
+      "websiteUri": "https://www.swissotelsydney.com.au/?goto=fiche_hotel&code_hotel=A5D0&merchantid=seo-maps-AU-A5D0&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=15985218610929255227&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9238 8888",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "장점 : 시내 중심가여서 편의시설 및 교통 이용하기 좋음(그만큼 사람 많고 복잡함). 수영장 밤늦게 10시까지 함. 조식 괜찮음. 가장 기본 객실인데도 방과 욕실 널찍함.\n단점 : 조식 메뉴가 3일 내내 과일 하나 달라진 거 말고는 완전히 똑같음. 밤에 수영장 가면 바...",
+          "author": "milkyway2602",
+          "time": "2주 전"
+        },
+        {
+          "rating": 2,
+          "text": "장점\n위치가좋다\n얼리체크인이가능\n직원들친절\n단점\n사진과객실이너무다르다\n심지어 객실뷰가 옥상뷰인데 옥상에 수시로 사람들이 왔다갔다하여 프라이버시가없음\n조식\n체크인에 어린이조식은 무료라하였는데 다음날 실제 조식을 하러가니 어린이조식을 차지함\n위생\n묶는동안 큰 바퀴벌레를 세...",
+          "author": "Keum Ju Lee",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이번 20일간의 여행기간 동안 가장 만족스러운 호텔이었습니다. QVB 건물 근처에 위치하고 있어서 Light Rail을 타고 Circular Quay로 가기도 용이한 위치입니다. 객실은 Queen Bed 2개가 놓여있고 크기가 넓어서 4인 가족이 머물기에 불편함이 없었...",
+          "author": "전성현",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "아이비 시드니",
+      "cat": "카페",
+      "lat": -33.866572999999995,
+      "lng": 151.2075269,
+      "buzz": 64,
+      "area": "330 George St",
+      "price": "A$",
+      "rating": "3.9",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "유명 엔터테인먼트 단지에 세련된 레스토랑, 트렌디한 루프톱 수영장 바, 대형 나이트클럽이 있습니다.",
+      "summary": "유명 엔터테인먼트 단지에 세련된 레스토랑, 트렌디한 루프톱 수영장 바, 대형 나이트클럽이 있습니다.",
+      "websiteUri": "https://merivale.com/venues/ivy?&utm_source=googlemybusiness_venue&utm_medium=organic&utm_campaign=googlemybusiness_venue_organic_ivyprecinct&utm_content=website",
+      "googleMapsUri": "https://maps.google.com/?cid=10450535897077404470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9240 3000",
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "35달러의 입장료\n개구린 노래들의 연속\n사람들은 재밌어 보임\n돈 값 절대 못함",
+          "author": "이호영",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "노래 개쌉구림ㅇㅇ그리고 물 거의 사대강 녹조라떼급으로 안좋음 들어가니까 백바지남이 개다리춤추면서 유혹의 손길 보내는데 정신아득해짐",
+          "author": "Chaerim Jeon",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "재밌어요,\n대형 펍앤클럽앤 풀🤙🏽\n시드니에서 클러빙하기 딱 좋은곳♥️",
+          "author": "stella LEE",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Amora Hotel Jamison Sydney",
+      "cat": "바",
+      "lat": -33.864458,
+      "lng": 151.2062952,
+      "buzz": 60,
+      "area": "11 Jamison St",
+      "price": "A$",
+      "rating": "4.2",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 스위트룸을 갖춘 우아한 호텔로 레스토랑 2곳, 칵테일 바, 수영장이 있습니다.",
+      "summary": "세련된 객실과 스위트룸을 갖춘 우아한 호텔로 레스토랑 2곳, 칵테일 바, 수영장이 있습니다.",
+      "websiteUri": "https://www.amorahotels.com/sydney/?utm_source=google-local&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=8305136006628996129&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+61 2 9696 2500",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치 괜찮음. 방 아주 넓음. 화장실에 욕조 있음. 직원들 친절함. 하지만 좀 오래되었는지 가구들이 연식이 있고, 이래저래 서울 5성급 호텔들 같은 퀄리티를 기대하고 왔다가는 실망할 것.",
+          "author": "Christian",
+          "time": "5달 전"
+        },
+        {
+          "rating": 3,
+          "text": "위치는 괜찮은데 객실 뷰가 사무실 뷰다. 건너편에 직장인 사무실 빌딩이 있어서 커텐을 열고 지낼 수가 없다. 건너편 뿐만 아니라 옆 건물 부분도 사무실이라 눈까지 맞출수 있는 수준이다.\n조식은 종류는 먹을게 많지 않았고, 그맛은 나쁘지 않았다.\n객실 샤워실에 수압이 너...",
+          "author": "Jay J",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "3박동안 같은메뉴의 조식..객실은 코너킹룸이라 넓고 채광이 좋았다.단 엘리베이터는 소리나고 낡고 늦었다.최악의 시스템이다.\n가격대비 전반적 서비스는 하위권..교통과 전망이 좋다.",
+          "author": "Denis Park",
+          "time": "11달 전"
+        }
+      ],
+      "currency": "AUD",
+      "priceLevel": 3
+    },
+    {
+      "name": "A.P House (A.P Bakery)",
+      "cat": "베이커리",
+      "lat": -33.8793612,
+      "lng": 151.21105649999998,
+      "buzz": 53,
+      "area": "L2/80 Commonwealth St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4.1",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.apbakery.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=7885396969560263551&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 3:00",
+        "화요일: AM 7:30 ~ PM 3:00",
+        "수요일: AM 7:30 ~ PM 3:00",
+        "목요일: AM 7:30 ~ PM 3:00",
+        "금요일: AM 7:30 ~ PM 3:00",
+        "토요일: AM 7:30 ~ PM 3:00",
+        "일요일: AM 7:30 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "2층에 위치한 루프탑에 앉아 커피를 즐길 수 있지만 딱히 뷰는 없다. 1층은 완전히 다른 카페인데 그 카페 입구로 들어가서 그 카페 구석에 있는 엘리베이터를 이용해야만 갈 수 있는 특이한 입장 시스템. 빵맛과 커피맛은 무난하다",
+          "author": "IM K",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "Pear, Almond&Lemon Verbena Danish /\n페스츄리에 아몬드필링, 배조림, 레몬어쩌고가 들어가서 상큼하면서 개운하고 위에 크림이 부드러워서 입안에서 페스츄리와 아몬드필링, 과일들이 잘 어울어진다. 맛있음. 페스츄리가 눅지지 않아서 좋았다.\n꼭 사먹...",
+          "author": "Yijin Kim (Jane)",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "AP SUPPLY의 말도 안되는 줄을 보고 AP BAKERY에 왔는데 건물 루프탑의 여유로운 느낌도 좋았고 커피도 빵도 괜찮았다. 하나 아쉬운 건 가격이 좀 나간다는 거 ㅎㅎㅎ 그래도 만족했음!",
+          "author": "Gael in Korea",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "THEECA",
+      "cat": "브런치",
+      "lat": -33.8783974,
+      "lng": 151.2145394,
+      "buzz": 51,
+      "area": "1 Burton St",
+      "price": "A$",
+      "priceRange": "A$20~A$40",
+      "rating": "4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.theeca.com.au/",
+      "googleMapsUri": "https://maps.google.com/?cid=12328997455221505405&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 3:00",
+        "화요일: AM 7:30 ~ PM 3:00",
+        "수요일: AM 7:30 ~ PM 3:00",
+        "목요일: AM 7:30 ~ PM 3:00, PM 3:30~10:00",
+        "금요일: AM 7:30 ~ PM 3:00, PM 3:30~11:00",
+        "토요일: AM 7:30 ~ PM 3:00, PM 3:30~11:00",
+        "일요일: AM 7:30 ~ PM 3:00, PM 3:30~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "유명한 맛집에 대한 기대를 별로 안 하는 편인데 너무 맛있어서 점심 저녁 두 번 갔습니다 .. ",
+          "author": "김지원",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "한국인들에게 유명한 카페이기도 하고\n스투시 바로 옆이라 찾아가본 카페인데 주말 오후라 그런지 웨이팅이 제법 있었지만 회전율은 꽤 빠른 편\n\n커피는 맛있었는데 롱 블랙은 약간의 산미가 있는 편\n팬케잌과 오믈렛이 유명하다고 해서 시켜봤는데 맛있지만 특별하게 느껴지진 않음\n...",
+          "author": "정현호",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "금요일 점심에 4명이서 10분 정도 대기하고 들어갔습니다. 살몬플레이트, 쥬키니파스타, 팬케이크 먹었습미당 다 맛있어서 추천드려요~그리고 직원분들도 친절하시고 카페 분위기가 좋아서 사진이 짱 잘나옵니다👍",
+          "author": "̊조현승",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Caterpillar Club",
+      "cat": "바",
+      "lat": -33.8672489,
+      "lng": 151.2086816,
+      "buzz": 47,
+      "area": "92 Pitt St",
+      "price": "A$",
+      "priceRange": "A$20~A$120",
+      "rating": "4",
+      "reviews": "659",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 659건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://swillhouse.com/venues/the-caterpillar-club/",
+      "googleMapsUri": "https://maps.google.com/?cid=18160086359540553948&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 3:00",
+        "화요일: PM 5:00 ~ AM 3:00",
+        "수요일: PM 5:00 ~ AM 3:00",
+        "목요일: PM 5:00 ~ AM 4:00",
+        "금요일: PM 5:00 ~ AM 4:00",
+        "토요일: PM 5:00 ~ AM 4:00",
+        "일요일: PM 5:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "젊은 남자 바텐더는 우리가 주문한 칵테일을 만들 때 우리의 존재를 무시하고 옆에 있는 백인 여성들과 대화하며 칵테일을 제조했다. 우리는 돈을 내고 칵테일을 주문했지만 제조과정에서 한 번도 존중받았다고 생각이 들지 않는다. 직원 태도 개선이 필요하다고 생각함. 칵테일이 ...",
+          "author": "단네",
+          "time": "1년 전"
+        },
+        {
+          "rating": 1,
+          "text": "현지 사는 지인 추천 받아서 갔는데 18.78인거 확인하고 갔는데 1잔에 27 결제하라고함 같이간 사람은 같은 거 시키고 15불 냈다는데 사기를 쳐도 적당히 쳐야지👎🏻",
+          "author": "me ji",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "가드분과 직원분들이 매우 친절하고 마주쳤던 손님들도 매너도 좋고 분위기도 좋았습니다.",
+          "author": "박준현",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune Croissanterie Sydney CBD",
+      "cat": "베이커리",
+      "lat": -33.8664353,
+      "lng": 151.2100456,
+      "buzz": 46,
+      "area": "Shop N80.RT01 Metro Martin Place",
+      "price": "A$",
+      "priceRange": "A$1~A$20",
+      "rating": "3.8",
+      "reviews": "701",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 701건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lunecroissanterie.com/sydney-cbd",
+      "googleMapsUri": "https://maps.google.com/?cid=14395426097183137366&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 5:00",
+        "화요일: AM 7:30 ~ PM 5:00",
+        "수요일: AM 7:30 ~ PM 5:00",
+        "목요일: AM 7:30 ~ PM 5:00",
+        "금요일: AM 7:30 ~ PM 5:00",
+        "토요일: AM 8:00 ~ PM 5:00",
+        "일요일: AM 8:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최근 멜버른에서 먹어본 아몬드 크로와상을 못잊고 있었는데 시드니 시내에도 lune이 있다고하여 찾아갔습니다. 마틴플레이스역에 있어서 찾기 쉬웠고 맛은 역시나 최고!! 허겁지겁먹느라 사진도 못찍음 ㅎㅎ 다만 멜버른보다 빵의 크기가 좀 작은듯 느낌이 들었음\n(재방문해서 아...",
+          "author": "Sang gi Min",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "멜버른 현지 친구가 꼭 가보라고 추천한 빵집이라 기대하고 방문했어요.\n아침 11시쯤 갔는데 웨이팅이 꽤 있었고, 직원분들은 친절했습니다.\n아몬드 크루아상은 정말 최고였고, 시즌 메뉴로 나온 빵도 호두 식감이 살아 있어서 만족스러웠어요.\n기다릴 만한 가치가 있는 빵집입니...",
+          "author": "김빡빡",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "퀸아망은 마지막 남은거로 구매했고 레몬크로핀 먹었는데 다 너무 맛있었어요 한국 사람 칭찬 '오 많이 안달다' 딱 그맛입니다.",
+          "author": "그니",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AUD",
+      "priceLevel": 2
+    }
+  ]
+}

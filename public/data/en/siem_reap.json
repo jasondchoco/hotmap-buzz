@@ -1,0 +1,1201 @@
+{
+  "id": "siem_reap",
+  "name": "Siem Reap",
+  "nameKo": "시엠립",
+  "lat": 13.3671,
+  "lng": 103.8448,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:26.632Z",
+  "brief": [
+    "<strong>Mesa - Restaurant</strong> is the hottest in Siem Reap with Buzz 86. <strong>Phare, The Cambodian Circus</strong> (Buzz 85) and <strong>Wild</strong> (Buzz 82) follow closely.",
+    "Hot zones in Siem Reap: 17252 Road 2, Sok San Rd, Aleah Road. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Siem Reap: <strong>Restaurant</strong> (12 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Mesa - Restaurant",
+      "cat": "Restaurant",
+      "lat": 13.354753599999999,
+      "lng": 103.8544251,
+      "buzz": 86,
+      "area": "17252 Road 2",
+      "price": "$",
+      "priceRange": "$5~$30",
+      "rating": "4.9",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 3.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/mesarestaurantpubsteet",
+      "googleMapsUri": "https://maps.google.com/?cid=425721676614542587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 389 966",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Perfect location on Pub Street. A diverse food menu (incl. attractive veggie options) with well presented plates, nice classic & signature cocktails (...",
+          "author": "Lauriane M",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Impeccable service by the staff, who constantly checked up on us and how we were enjoying the meal. Wish I could have gotten his name to put on here (...",
+          "author": "Saya Chou",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "tried this restaurant after a long day of touring in Siem Reap. We noticed it had a lot of great reviews online, so my husband and I decided to give i...",
+          "author": "Junice Ortega",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Phare, The Cambodian Circus",
+      "cat": "Restaurant",
+      "lat": 13.353881099999999,
+      "lng": 103.8392442,
+      "buzz": 85,
+      "area": "Sok San Rd",
+      "price": "$",
+      "rating": "4.8",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Circus-style entertainment featuring high-flying acrobatics with live music, plu",
+      "summary": "Circus-style entertainment featuring high-flying acrobatics with live music, plus on-site dining.",
+      "websiteUri": "https://pharecircus.org/",
+      "googleMapsUri": "https://maps.google.com/?cid=7653447697038874034&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 92 225 320",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I went to see te Phare Circus show last night and loved everything about it! I arrived early and had a delicious dinner of local Cambodian foods with ...",
+          "author": "Neal Pressman",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was a great experience. We got dinner and some drinks and were able to bring it in to watch the show.\nThe performance was amazing, and felt good ...",
+          "author": "Dan Wood",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We absolutely loved the whole vibe here at Phare Circus, Cambodia! It’s a wonderful venue that is clean, extremely welcoming, has great food and price...",
+          "author": "Kaytlynn Graber",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wild",
+      "cat": "Bar",
+      "lat": 13.3515812,
+      "lng": 103.85462199999999,
+      "buzz": 82,
+      "area": "Aleah Road",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.9",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 2.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.wild-restaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9894472257397334539&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 99 360 579",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Creative and tasty twists on spring rolls along with good selections of drinks.  I am surprised with their fresh rolls creations.  Enjoyable and nice!...",
+          "author": "Tomson Chan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went to Wild together with my girlfriend for Valentine's evening. We had a great time! The atmosphere is really peaceful & cosy with nice décor. Co...",
+          "author": "Hugo Riondy",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Oh, this place was super delicious. We ordered several of the options. Including the cold spring rolls and the hot spring rolls. Two plates is more th...",
+          "author": "Pierce D",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Bean Embassy Roastery & Specialty Coffee",
+      "cat": "Cafe",
+      "lat": 13.349896600000001,
+      "lng": 103.86102249999999,
+      "buzz": 77,
+      "area": "52 Chocolate Rd",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.9",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/The-Bean-Embassy-112117457207961",
+      "googleMapsUri": "https://maps.google.com/?cid=17592424141721829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 99 899 048",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 9:00 PM",
+        "Tuesday: 6:00 AM – 9:00 PM",
+        "Wednesday: 6:00 AM – 9:00 PM",
+        "Thursday: 6:00 AM – 9:00 PM",
+        "Friday: 6:00 AM – 9:00 PM",
+        "Saturday: 6:00 AM – 9:00 PM",
+        "Sunday: 6:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Probably the best coffee I've tasted while in Cambodia(personally)?! And believe me, I went to different cafés almost every single day for the whole 3...",
+          "author": "Atikah Mahdzir",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were happy to see this place is open at 6am! We came after our sleeper bus arrived and had a great breakfast.\nService was very friendly and there a...",
+          "author": "izzzonholiday",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place warrants a trip to Siem Reap in itself!😭 So damn beautiful and serene. The prettiest cafe I’ve seen in life, and it is such a huge calming...",
+          "author": "Shyam Prasad R",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mealea Watbo",
+      "cat": "Restaurant",
+      "lat": 13.352948,
+      "lng": 103.86278,
+      "buzz": 75,
+      "area": "Street 26",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.9",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61558037062916",
+      "googleMapsUri": "https://maps.google.com/?cid=2871398149498491377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 69 892 999",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The staff were friendly, and you feel welcomed from the moment you enter. The food is nice, and the staff keep checking if the taste suits your prefer...",
+          "author": "Setha Yan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Everything about our dinner experience was fantastic! The service/staff were all so friendly with recommendations and took great care of us! Kakada Es...",
+          "author": "Jessica",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great dishes, lovely ambience, and truly value for money. The service was superb — especially Manager Mr Samreth and his team, who were incredibly att...",
+          "author": "J Y",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mad Monkey Siem Reap",
+      "cat": "Bar",
+      "lat": 13.356866,
+      "lng": 103.8484551,
+      "buzz": 73,
+      "area": "Rose Apple Rd",
+      "price": "$",
+      "rating": "4.7",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple dorms & private rooms in a lively hostel offering dining, an outdoor pool",
+      "summary": "Simple dorms & private rooms in a lively hostel offering dining, an outdoor pool & a pool bar.",
+      "websiteUri": "http://www.madmonkeyhostels.com/siem-reap/",
+      "googleMapsUri": "https://maps.google.com/?cid=7459915188547404802&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 93 888 203",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Loved this place! Mad Monkey Siem Reap is in a great location just a short walk to the night market and close to some temples as well. The pool is rea...",
+          "author": "Juju Miano",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great hostel, and lovely and attentive service by the host Bopha. Botha gave me a free room upgrade to a better room and location within the hostel gi...",
+          "author": "Viran Patel",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such an amazing stay! Spacious and super clean room, perfect central location, and the pools were an absolute dream. The food was delicious and the st...",
+          "author": "Rania Bouhmidi (Rania Bouhmidi)",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Old Maison Eatery",
+      "cat": "Restaurant",
+      "lat": 13.349778,
+      "lng": 103.85518959999999,
+      "buzz": 72,
+      "area": "Wat Damnak",
+      "price": "$",
+      "priceRange": "$10~$15",
+      "rating": "4.9",
+      "reviews": "898",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 898 reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.oldmaisoneatery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15105892514305066823&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 95 555 677",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 – 10:30 PM",
+        "Tuesday: 3:00 – 10:30 PM",
+        "Wednesday: 3:00 – 10:30 PM",
+        "Thursday: 3:00 – 10:30 PM",
+        "Friday: 3:00 – 10:30 PM",
+        "Saturday: 3:00 – 10:30 PM",
+        "Sunday: 3:00 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Old Maison Eatery has been recommended as one of the 13 best restaurants in Siem Reap.\nLoved the mix of plastered concrete walls decorated with old-fa...",
+          "author": "Peter Stech",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best eateries in Siem Reap.\nGreat local and Western food at very reasonable prices...but book in advance as its always busy.\n\nService is pr...",
+          "author": "AlexC",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had dinner at Old Maison and it was fantastic!! The food was fresh delicious and Yumm, service impeccable and very cozy comfortable. We ordered gre...",
+          "author": "Rajni Gill",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Khmer Taste Restaurant",
+      "cat": "Restaurant",
+      "lat": 13.3541347,
+      "lng": 103.8527003,
+      "buzz": 72,
+      "area": "Sok San Rd",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=3877282856609238862&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 70 222 264",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Best lok lak and fish amok we had during our travels in Cambodia.\n\nFinally, a place that respected my request for no spice. Both the lok lak and fish ...",
+          "author": "Madame Family Travel",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "I don’t think I’ve ever given a restaurant a one star, but the food we ordered was disgusting. This place is a mass production factory. You feel like ...",
+          "author": "R R",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Original review 20/01/26\n\nBeen in Siem Reap a few days and tried a few restaurants and not been impressed. Gave this place a try and been the best mea...",
+          "author": "Logan Chopra",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Chanrey Tree",
+      "cat": "Restaurant",
+      "lat": 13.3561176,
+      "lng": 103.85761029999999,
+      "buzz": 71,
+      "area": "Pokambor Ave",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.chanreytree.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17246259385998678475&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 17 799 587",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Tuesday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Wednesday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Thursday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Friday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 5:30 – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "After a long day at Angkor Wat, we were hungry for a good Cambodian meal.  Our hotel recommended this place, and they were spot on!  It's location was...",
+          "author": "Pyro Cinical",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Our tour guide recommended this place. So we were excited to try it. And when you get there, they’re very lovely and greet you with a smile and you fe...",
+          "author": "Kenzie Winther",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place came highly recommended by our guide. We were able to grab a last minute reservation. We went early and the place was full when we left. We...",
+          "author": "Lisa Brown",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "BROWN Roastery",
+      "cat": "Cafe",
+      "lat": 13.3634954,
+      "lng": 103.8548993,
+      "buzz": 68,
+      "area": "National Road No. 6 Ta Phul Village",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.4",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious, contemporary-chic coffeehouse offering java, baked goods, burgers & ot",
+      "summary": "Spacious, contemporary-chic coffeehouse offering java, baked goods, burgers & other cafe grub.",
+      "websiteUri": "https://www.browncoffee.com.kh/page/Location/420161422856602542i0c0s0t1/17",
+      "googleMapsUri": "https://maps.google.com/?cid=13614382490184541458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 98 999 818",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 9:00 PM",
+        "Tuesday: 6:30 AM – 9:00 PM",
+        "Wednesday: 6:30 AM – 9:00 PM",
+        "Thursday: 6:30 AM – 9:00 PM",
+        "Friday: 6:30 AM – 9:00 PM",
+        "Saturday: 6:30 AM – 9:00 PM",
+        "Sunday: 6:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Brown Coffee  ( at Taphul Road/National Road 6) is my favorite spot in Siem Reap for working online. The space is big and comfortable, so even when it...",
+          "author": "Sarah Garcia",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great spot for specialty coffee lovers! The hand drip origins are amazing, delicious Sumatra! Variety of brunches, we tried eggs with herbs in tomato ...",
+          "author": "Roksana Bartczak",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We visited the BROWN Roastery on National Road 6 with a group of six people and had a fantastic experience. The space is very large and open, making i...",
+          "author": "Sk Mujibar Rahaman",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "BROWN Roastery | Siem Reap",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Embassy by Chef Kimsan",
+      "cat": "Restaurant",
+      "lat": 13.3589805,
+      "lng": 103.8575475,
+      "buzz": 66,
+      "area": "Corner Street 05",
+      "price": "$",
+      "rating": "4.8",
+      "reviews": "830",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 830 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.embassy-restaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17626263730374725979&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 89 282 911",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 – 11:00 PM",
+        "Tuesday: 6:00 – 11:00 PM",
+        "Wednesday: 6:00 – 11:00 PM",
+        "Thursday: 6:00 – 11:00 PM",
+        "Friday: 6:00 – 11:00 PM",
+        "Saturday: 6:00 – 11:00 PM",
+        "Sunday: 6:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wow, wow, wow!  This restaurant hit all the right notes from ambiance (furnishing, light fixtures, place settings, dining room layout), to the team th...",
+          "author": "myra odonoghue",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Be prepared to be transported to a different realm with this culinary journey. As you walk in, you forget that you are in the middle of a bustling cit...",
+          "author": "Chris Kuzmicz",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Back for the second time — my first visit was in June 2024 — and I was genuinely looking forward to trying the new menu. Embassy did not disappoint. I...",
+          "author": "J Y",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chubby Gonzo's Siem Reap",
+      "cat": "Restaurant",
+      "lat": 13.3544485,
+      "lng": 103.8547825,
+      "buzz": 65,
+      "area": "Alley E",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.8",
+      "reviews": "749",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 749 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://facebook.com/chubbygonzos",
+      "googleMapsUri": "https://maps.google.com/?cid=17865227508023087000&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 93 898 220",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My only complaint is your mascot on the sign is half an avocado character 🥑 yet you have not guacamole/avocado for the tacos. With that being said, f...",
+          "author": "Erik Meltzer",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I will dream about the carnitas tacos for years to come. We also had the sweet potato and black bean (8/10), beef (8/10) and chicken (7/10). Cold beer...",
+          "author": "Alison Connolly",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely delicious & flavourful soft tacos located in a little hole in the wall by the old market.  My favourites were the chicken & carnita tacos. ...",
+          "author": "Sarah Bidanjiri",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Angkor Paradise Hotel",
+      "cat": "Restaurant",
+      "lat": 13.364704999999999,
+      "lng": 103.8526275,
+      "buzz": 61,
+      "area": "NR6",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "970",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 970 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh quarters with balconies in an upscale hotel offering dining, a spa area & a",
+      "summary": "Posh quarters with balconies in an upscale hotel offering dining, a spa area & an outdoor pool.",
+      "websiteUri": "http://www.angkorparadise.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=11901244237756192692&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 98 760 690",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Hotel conveniently located 0.8 miles(apx 20 minute walk) from pub street and the night market. The breakfast was great, featuring an omelette and nood...",
+          "author": "Stephanie Grant",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "One of good options for a stay in Siem Reap. The room is spacious and clean, with a small balcony. The hotel staff are friendly. It's about 2 km from ...",
+          "author": "Ariwan Perdana",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Despite being one of the earlier generation hotel, it is sparkingly clean - and has large lobby, spacious rooms and a huge pool with ample seating. Al...",
+          "author": "Abhijeet Nayak",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "SAMURAI: Sushi, Ramen, Dumpling, Yakitori BBQ",
+      "cat": "Korean",
+      "lat": 13.3536608,
+      "lng": 103.852137,
+      "buzz": 60,
+      "area": "Cambodia",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.6",
+      "reviews": "482",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 482 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100080588280236&mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=16310227520435890234&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 76 555 7770",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Tuesday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Wednesday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Thursday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Friday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Saturday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM",
+        "Sunday: 11:00 AM – 2:00 PM, 4:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our Japanese food experience here was a special day. The dandan noodles with egg were incredibly delicious! We will definitely order them again! The d...",
+          "author": "Green Laura",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "The place looks very Instagramable, maybe a tad kitschy. The menu gave us headache, absolute horrible design, as if a fresh graduate had a go at it. L...",
+          "author": "Axel VL",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I really like the food here, the veg ramen is one of the best I’ve had and my partner loves his fried chicken and we keep coming back for it.\nThat sai...",
+          "author": "Kanav",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Royal Crown Hotel and Spa",
+      "cat": "Restaurant",
+      "lat": 13.3528726,
+      "lng": 103.8577368,
+      "buzz": 58,
+      "area": "29 7 Makara St",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "890",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 890 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated hotel offering an outdoor pool, a spa & a restaurant, plus free br",
+      "summary": "Sophisticated hotel offering an outdoor pool, a spa & a restaurant, plus free breakfast & Wi-Fi.",
+      "websiteUri": "http://www.royalcrownhotelspa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13627568569007305050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 63 760 212",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I have no problem booking 4 rooms via Agoda. Check-in was smooth and did not need any deposit. The room is spacious for king sharing and it also has a...",
+          "author": "Kenneth Fan",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I enjoyed my stay at Royal Crown very much!\nThe value you get for the money is very good. The staff is very nice, kind and always happy to help. Rooms...",
+          "author": "Francesco Renzi",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re looking for a 5 star experience for a fraction of the price, this is your hotel. The staff are so incredible, the rooms are extremely clean,...",
+          "author": "Janice Edwards",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sbov café",
+      "cat": "Cafe",
+      "lat": 13.353635599999999,
+      "lng": 103.85758059999999,
+      "buzz": 56,
+      "area": "Street 27",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.6",
+      "reviews": "199",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 199 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=13864733110364404593&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 15 886 608",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 6:00 PM",
+        "Tuesday: 6:30 AM – 6:00 PM",
+        "Wednesday: 6:30 AM – 6:00 PM",
+        "Thursday: 6:30 AM – 6:00 PM",
+        "Friday: 6:30 AM – 6:00 PM",
+        "Saturday: 6:30 AM – 6:00 PM",
+        "Sunday: 6:30 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Signature latte 100% robusta and it was good! Neither snacks or foods were available, only coffee or matcha.\n\nAbsolutely love the cup holder and the b...",
+          "author": "Atikah Mahdzir",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I love everything there. Tasty coffee with reasonable price. The coffee cup, they cover by bamboo instead of plastic which is a great idea for environ...",
+          "author": "Olii",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The local cafe you guys MUST try in Siem Reap,\nThe taste is good, the barista so warmly welcome, especially the owner is so friendly.\nThe location is ...",
+          "author": "Vanda Yorn",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "កាំមឹ កាហ្វេ KANMU #",
+      "cat": "Cafe",
+      "lat": 13.347717399999999,
+      "lng": 103.8574213,
+      "buzz": 56,
+      "area": "8VX4+2VH",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.5",
+      "reviews": "474",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 474 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16042835362424518630&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 6:30 PM",
+        "Tuesday: 7:00 AM – 6:30 PM",
+        "Wednesday: 7:00 AM – 6:30 PM",
+        "Thursday: 7:00 AM – 6:30 PM",
+        "Friday: 7:00 AM – 6:30 PM",
+        "Saturday: 7:00 AM – 6:30 PM",
+        "Sunday: 7:00 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This coffee place is a real gem. There’s an impressive variety of coffee options, and I love that they offer several plant-based milk choices. The spa...",
+          "author": "Jem",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It is the best coffee ☕️ in Siem Reap and it is my favourite coffee. The Japanese design and decoration. Good location and near by the hotels and resi...",
+          "author": "Shintana Saya Residence Siem Reap",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of my favourite coffee shops in Siem Reap. A lovely vintage concept with an amazing variety of coffee beans. They don’t have a menu so you’ll have...",
+          "author": "Bea Banaag",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "កាំមឹ កាហ្វេ KANMU #かんむ",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "បាយមាន់ វត្តពោធិលង្កា",
+      "cat": "Restaurant",
+      "lat": 13.364592799999999,
+      "lng": 103.86289599999999,
+      "buzz": 55,
+      "area": "6 Heritage Rd",
+      "price": "$",
+      "priceRange": "$1~$5",
+      "rating": "4.5",
+      "reviews": "274",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 274 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=22665556859106886&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 – 11:00 AM",
+        "Tuesday: 7:00 – 11:00 AM",
+        "Wednesday: 7:00 – 11:00 AM",
+        "Thursday: 7:00 – 11:00 AM",
+        "Friday: 7:00 – 11:00 AM",
+        "Saturday: 7:00 – 11:00 AM",
+        "Sunday: 7:00 – 11:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Best chicken in all of Kampuchea. They’re open until they sell out, typically around 9/10. The locals are definitely gatekeeping this hidden gem. The ...",
+          "author": "Srey",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We just walked in and asked for chicken rice. They bring you a cup of ice, and there is a pot of hot tea on the table you can add to the ice. With our...",
+          "author": "Devon H",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent chicken rice restaurant. Their pickles are amazing. Very pleased with my breakfast. Don’t skip on chicken livers. Definitely coming back soo...",
+          "author": "Aк. Ак.",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Ptes Kbeung Siem Reap ផ្ទះក្បឿងសៀមរាប",
+      "cat": "Restaurant",
+      "lat": 13.365607299999999,
+      "lng": 103.854503,
+      "buzz": 46,
+      "area": "Krong Siem Reap",
+      "price": "$",
+      "priceRange": "$1~$25",
+      "rating": "4.3",
+      "reviews": "193",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 193 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17959419738459419476&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 12 660 367",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I can say this is the one of the best Siem Reap Local food to try. They have various creatives menu also the well known BBQ on tile. Most of their foo...",
+          "author": "Davann Vuth",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hidden gem in Siem Reap! This local BBQ spot really impressed me — the meat was fresh and flavorful, perfectly marinated, and grilled right at the tab...",
+          "author": "Ketya",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I went there few time, and there one time I went there 3 people, I ordered small BBQ which is 5$ and Beef soup the set is 10$, and we cannot finished ...",
+          "author": "BAOLANG TROEUNG",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Ptes Kbeung Siem Reap ( ផ្ទះក្បឿងសៀមរាប )",
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Matcha Atelier",
+      "cat": "Cafe",
+      "lat": 13.3622255,
+      "lng": 103.8440308,
+      "buzz": 44,
+      "area": "Bakheng Rd",
+      "price": "$",
+      "priceRange": "$5~$10",
+      "rating": "4.2",
+      "reviews": "112",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 112 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/MatchaAtelier",
+      "googleMapsUri": "https://maps.google.com/?cid=1990751732811758143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+855 96 533 3366",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:00 PM",
+        "Tuesday: 7:30 AM – 6:00 PM",
+        "Wednesday: 7:30 AM – 6:00 PM",
+        "Thursday: 7:30 AM – 6:00 PM",
+        "Friday: 7:00 AM – 6:00 PM",
+        "Saturday: 7:30 AM – 6:30 PM",
+        "Sunday: 7:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "They specialize in matcha. If you’re a matcha lover, don’t miss this place. You’ll enjoy choosing from different matcha flavors. Highly recommended fo...",
+          "author": "Hay Sokboromey",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hands down, one of the top-tier matcha experiences I’ve ever had! 🍵 Bold, creamy, full of that rich umami taste — I honestly thought they were using ...",
+          "author": "ranina radzi",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I dined in and ordered the Peanut Butter Matcha Heaven Drink ($5.50) and the Kyōto Bamboo Bowl ($4.50). Both were tasty, especially the Peanut Butter ...",
+          "author": "Xanthe",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

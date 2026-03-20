@@ -1,0 +1,2858 @@
+{
+  "id": "kyoto",
+  "name": "Kyoto",
+  "nameKo": "교토",
+  "lat": 35.0116,
+  "lng": 135.7681,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:13.527Z",
+  "brief": [
+    "<strong>규카츠 교토가츠규 교토역전점</strong>이(가) 교토에서 Buzz 93으로 가장 뜨겁습니다. <strong>스타벅스</strong> (Buzz 83)과 <strong>교토 엔진 라멘</strong> (Buzz 82)이 뒤를 잇고 있습니다.",
+    "교토의 핫존: Shimogyo Ward, Higashiyama Ward, Nakagyo Ward 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "교토 인기 카테고리: <strong>일식</strong> (24곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "규카츠 교토가츠규 교토역전점",
+      "cat": "일식",
+      "lat": 34.9893363,
+      "lng": 135.7606275,
+      "buzz": 93,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.7",
+      "reviews": "14.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 14.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 14.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://gyukatsu-kyotokatsugyu.com/store/kyotoekimae/?utm_source=google&utm_medium=map&utm_campaign=not",
+      "googleMapsUri": "https://maps.google.com/?cid=5230258676528245722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-365-4188",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 10:30",
+        "화요일: AM 10:30 ~ PM 10:30",
+        "수요일: AM 10:30 ~ PM 10:30",
+        "목요일: AM 10:30 ~ PM 10:30",
+        "금요일: AM 10:30 ~ PM 10:30",
+        "토요일: AM 10:30 ~ PM 10:30",
+        "일요일: AM 10:30 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여행 마지막 저녁 식사를 여기로 온게 너무 탁월한 선택이었습니다.\n너무나 친절하고, 맛있는 곳이라 교토에 왔을 때 한번 방문 하는걸 추천드려요!\n돈까츠는 말 할것도 없이 너무 부드럽고 다양한 소스들과 곁들여 먹을 수 있어 좋았어요!\n더불어 여행의 피로를 풀어줄 시원한 ...",
+          "author": "kiki 2h1",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분도 친절하시고 예상보다 더 맛있게 먹고 갑니다~!\n가격은 좀 비싸지만 한번쯤 먹어볼만 합니다\n채끝등심(생맥주랑 있는 사진) + 살치살(말차맥주랑 있는 사진) 먹었어요",
+          "author": "육지후",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본 여행 자주한 사람들이나 규카츠 좋아한다면 한 번은 들어봤을 그 이름. 규카츠 체인점으로 유명한 교토가츠규의 교토역전점이다. 교토가츠규는 이미 한국에도 지점이 있는 것으로 안다. 식사시간대를 피해서 일부러 조금 이른 시간에 도착했는데도 역시나 대기를 피할수는 없었다...",
+          "author": "EDDY KIM",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "스타벅스",
+      "cat": "카페",
+      "lat": 34.9983013,
+      "lng": 135.78080119999998,
+      "buzz": 83,
+      "area": "Higashiyama Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.4",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "https://store.starbucks.co.jp/detail-1476/?utm_source=GMB&utm_medium=organic&utm_campaign=store&utm_content=1476",
+      "googleMapsUri": "https://maps.google.com/?cid=16465828462555011705&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-532-0601",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 8:00",
+        "화요일: AM 8:00 ~ PM 8:00",
+        "수요일: AM 8:00 ~ PM 8:00",
+        "목요일: AM 8:00 ~ PM 8:00",
+        "금요일: AM 8:00 ~ PM 8:00",
+        "토요일: AM 8:00 ~ PM 8:00",
+        "일요일: AM 8:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "세계에서 유일하게 다다미 좌석이 있는 스타벅스! ☕️\n\n교토의 전통 가옥(마치야)을 개조한 매장이라 내부가 정말 고즈넉하고 아름다워요. 니넨자카 골목의 역사적인 분위기와 완벽하게 어우러져서, 커피 한 잔 마시면서 교토만의 정취를 제대로 느낄 수 있었어요. 직원분들도 친...",
+          "author": "Coco Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "천년고도 교토에 스타벅스가 어울릴 것 같지 않지만 어찌보면 문화적인 면에서 잘 어울릴 것 같기도 하다. 도구카와 이에야스가 청수사 금당을 지을 때 쯤이면 서구의 문화를 받아들였고 그 문화의 정점인 스타벅스카페까지 이곳까지 상륙했으니 나름 문화의 교류로 볼 수 있겠다. ...",
+          "author": "ILGI BAEK",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "운 좋게 바로 앉았어요! 럭키비키\n말차라떼 533엔, 설탕 듬뿍 넣은 맛입니당.\n다다미라 불편할 줄 알았는데 방석이 푹신해서 그나마 괜찮네요~!\n하지만 많이 어두워서 사진은 영 이상해요. 사진용은 놉.\n여행 왔다면 한번쯤은!",
+          "author": "동동",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 엔진 라멘",
+      "cat": "일식",
+      "lat": 35.0045147,
+      "lng": 135.767484,
+      "buzz": 82,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/kyotoengine?igsh=bnl4aTlheHcxY2g5",
+      "googleMapsUri": "https://maps.google.com/?cid=4771577354754246893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-606-4234",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~10:30",
+        "화요일: PM 12:00~10:30",
+        "수요일: PM 12:00~10:30",
+        "목요일: PM 12:00~10:30",
+        "금요일: PM 12:00~10:30",
+        "토요일: PM 12:00~10:30",
+        "일요일: PM 12:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "교토에 간다면 꼭 다시 가서 먹을곳\n\n우선 직원들이 친절했고 추천해준 음식들도 모두 만족스러웠음 난 스파이시 미소를 먹었고 남자친구는 비건라면를 시켜먹었는데 국물이 진하고 느끼하지 않고 맛있어요\n\n중간에 약간 물리고 느끼해질때쯤 식초를 넣어주면 감칠맛 폭발하니 강추👍...",
+          "author": "김진영",
+          "time": "1달 전"
+        },
+        {
+          "rating": 2,
+          "text": "저녁시간에 예약번호 받고 대기는 30분정도 한듯\n그래도 외부에 의자가 있어서 다행\n교토 비닝, 엔진라멘을 주문~\n음식은 주문하고 10분 이내에 나오고 직원이 손으로 얼음을 컵에 담아 주는 것을 보고 물을 마실수가 없었음.. 라멘은 먹을만했으나 위생적이지 않아 좀...",
+          "author": "hyeri yun",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "25.12.26 점심식사방문\n내가 가려던 식당들이 연말이라 쉬거나, 줄이 너~무 많아 급하게 찾아들어온 라멘집.\n외국인평이많아도 별점이 높길래 왔는데 알고보니 비건식 라멘을 파는곳.\n\n그것도 모르고 일단 입점해서 먹어봤다.\n생각보다 일반라멘과 이질감없이 맛있어서 신기했...",
+          "author": "뚯뚜루",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 교토 가와라마치점",
+      "cat": "일식",
+      "lat": 35.0057681,
+      "lng": 135.7678063,
+      "buzz": 80,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/kyoto-kawaramachi/",
+      "googleMapsUri": "https://maps.google.com/?cid=10964861935237654224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-9543",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: 24시간 영업",
+        "일요일: AM 12:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "도톤보리점은 대기가 넘 길거같아서 교토 넘어오는 김에 이치란은 교토에서 먹자! 하고 왔는데 넘 잘한 선택이었음. 평일 점심시간대에(12:30쯤) 갔는데 손님이 꽤 있었으나 웨이팅 없고 우리가 다 먹고 나갈때도 대기는 없었음!! 이치란 처음먹어서 다른 곳과 비교는 못해봤...",
+          "author": "Jenny Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "​일본어를 전혀 못 해도 걱정 없이 방문할 수 있는 곳이었어요. 키오스크에서 다양한 언어가 지원되고, 추가 주문 용지도 체계적이어서 내 입맛에 맞는 '커스텀 라멘'을 만드는 재미가 쏠쏠했습니다.\n​다만, 매장에 들어서자마자 느껴지는 진한 돼지 육수 특유의 향은 호불호가...",
+          "author": "Bri",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "토요일 저녁7시 방문. 대기시간30분 안내, 실제 대기시간 약20분 (밖에서 대기하는 시간보다 안에 들어와서 주문후 자리안내 받는 시간이 더 긺)  자리안내후 3분 안에 음식 나옴. 직원들 매우 친절. 맛은 일본 라멘과 살짝 다름(긍정적으로 다름). 육수가 짠 라멘이 ...",
+          "author": "스모",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토국제 만화 박물관",
+      "cat": "카페",
+      "lat": 35.0118576,
+      "lng": 135.7594192,
+      "buzz": 79,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 6.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "방대한 양의 일본 만화책과 만화 소설, 열람실이 박물관의 특징입니다.",
+      "summary": "방대한 양의 일본 만화책과 만화 소설, 열람실이 박물관의 특징입니다.",
+      "websiteUri": "https://kyotomm.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=17446613428721746764&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-254-7414",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: 휴무일",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "추억의 만화책을 볼 수 있어서 좋았어요\n무엇보다 학교를 개조해서 만든 곳이라고 하는데\n건물이 주는 느낌이 너무 좋았습니다\n만화책방이 이렇다면 매일 오고싶을 것 같아요",
+          "author": "황상우",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "한 번 정도는 올 만한 곳. 만화 진열 방식이나 공간 구성이 신선하고 건물도 고풍스러워서 한 시간 정도 기분 좋게 머물고 갈 수 있다",
+          "author": "먹챙",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본어를 좀 알면 관람하는데 여러모로 좋음. 우선 입장료가 성인 기준 900엔이어서 그냥 좀 둘러보기만 할까하고 들어가기엔 비쌈. 그리고 11시30분하고 2시에 인형극을 해서 시간 맞으면 보기 좋음, 난 못 봄. 얘기들 있을수 있는데가 있는데 한 2살정도 되는 얘기 데...",
+          "author": "時雨",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 호텔 오쿠라",
+      "cat": "바",
+      "lat": 35.011848199999996,
+      "lng": 135.76942649999998,
+      "buzz": 79,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "레스토랑 4곳, 바 2곳, 피트니스 센터 1곳, 실내 수영장 1곳을 이용할 수 있는 세련된 호텔입니다.",
+      "summary": "레스토랑 4곳, 바 2곳, 피트니스 센터 1곳, 실내 수영장 1곳을 이용할 수 있는 세련된 호텔입니다.",
+      "websiteUri": "https://www.hotel.kyoto/okura/?utm_source=google&utm_medium=gbp&utm_campaign=profile",
+      "googleMapsUri": "https://maps.google.com/?cid=12346200028941650857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-211-5111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "교토 시청 옆이라 저녁에는 조용합니다. 제스트라는 지하 상점가와 연결되어 이동하기 편합니다. 객실은 오래됐지만 매우 깔끔하게 유지되고 접객 서비스도 매우 훌륭합니다. 조식은 7시~10시로 예약없이 방문가능합니다. 6층 조식장은 창 밖에 일식정원을 꾸며놓아 일본 전통 분...",
+          "author": "j.e. ines",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "확실히 객실 연식이 다른 호텔에 비해 오래된 느낌이지만 엄청 깔끔하게 유지하고 있어서 오히려 편안한 느낌을 준다. 저 샤워커튼 다른 호텔들에서는 쉰내나기 일쑤인데 이 호텔 샤워커튼에서는 아예 아무 냄새가 안 나는거 보면 진짜 깔끔하게 관리하고 있는듯\n직원들도 클래식한 ...",
+          "author": "아사쨩",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실이 따뜻한분위기에 넓고 좋습니다",
+          "author": "오정필",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이온몰 교토",
+      "cat": "테이크아웃",
+      "lat": 34.9827278,
+      "lng": 135.75445539999998,
+      "buzz": 79,
+      "area": "Minami Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "15.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 15.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kyoto.aeonmall.jp/?utm_source=google_maps&utm_medium=organic&utm_campaign=website",
+      "googleMapsUri": "https://maps.google.com/?cid=8368963471129795092&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-691-1116",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 9:00",
+        "화요일: AM 10:00 ~ PM 9:00",
+        "수요일: AM 10:00 ~ PM 9:00",
+        "목요일: AM 10:00 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 9:00",
+        "토요일: AM 10:00 ~ PM 9:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "교토역 주변숙소에 머물때 방문했습니다. 식품관에서 파는 초밥이나 술안주거리가 저렴하고 가격대비 좋은 퀄리티이고 정말 먹을게 많아서 두세번 방문 했습니다. 한국에 사가져갈 카레도 돈키보다 저렴한 편이여서 여기서 구매했네요. 숙소가 주변이면 방문하셔서 쇼핑하시는거 추천드려...",
+          "author": "H Choi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사쿠라테라스에 묵으면서 첫날과 마지막날 방문했던 곳입니다. 다양한 일본 식료품과 주류,즉석음식들을 구매할 수 있어요. 5시와 1시에 방문했는데 즉석 음식들을 구매하신다면 이른 시간에 가길 추천해요. 일찍 가니 음식종류가 많더라고요.\n일본카레류를 좋아해서 귀국전 돈키호테...",
+          "author": "Kong E",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "교토역 인근에 위치해 있고 숙소랑 가까워서 자주 갔었어요.\n1층에 슈퍼에서 식료품을 싸게 살 수 있고 쇼핑몰도 같이 있어서 쇼핑하기 좋아요.\n다이소는 2층에서 옆건물로 가서 4층으로 이동해야 합니다.",
+          "author": "YJ kim",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "멘야 이노이치",
+      "cat": "일식",
+      "lat": 35.0013284,
+      "lng": 135.7669639,
+      "buzz": 78,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "전통적인 수타 라면을 파는 아늑하고 깔끔한 식당입니다.",
+      "summary": "전통적인 수타 라면을 파는 아늑하고 깔끔한 식당입니다.",
+      "websiteUri": "https://inoichi.stores.jp/?utm_source=mybusiness&utm_medium=website",
+      "googleMapsUri": "https://maps.google.com/?cid=7790049876187503413&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-746-3949",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "화요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "수요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "목요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "금요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "토요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00",
+        "일요일: AM 11:00 ~ PM 2:30, PM 5:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "화요일 17시30분에 가서 19시에 들어가는 티켓?을 받았습니다\n\n19시에 가게 도착하고도 한 5분? 정도 기다린 거 같습니다 직원분께서 추천해주신데로 시켰고 맛은 다른 리뷰와 마찬가지로 가스오부씨 맛이 나는 라멘이었습니다\n\n아침에 551호라이에서 슈마이를 먹었기 때문...",
+          "author": "진훼",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "5시 45분쯤 갔는데 표를 받고 8시 10분에 가게로 다시 오라 하셔서 갔고 실질적으로 8시 40분쯤 먹었습니다. 소유라멘으로 유명해서 그릴드 백소유라멘으로 먹었어요. 가스오부시 향이 진하게 나는 라멘이고 카드로만 결제 가능하세요!! 미세린 1스타를 받을만한 국물인거 ...",
+          "author": "위하",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "현금결제를 받지 않습니다\n11월 초 방문입니다\n\n웨이팅이 어마어마하다지요?\n1인이라 방문할 수 있었습니다\n내부로 들어가서도 자리가 날 때까지 10여분 웨이팅\n가게 밖에서도 약 30여분 이상 웨이팅 했습니다\n(일부러 아예 점심시간 이후에 들렀습니다)\n이곳도 엄청난 맛이냐...",
+          "author": "sr S",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 그란비아 교토",
+      "cat": "일식",
+      "lat": 34.9858585,
+      "lng": 135.7589822,
+      "buzz": 78,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 스위트룸을 갖춘 웅장한 도시 전망의 고급 호텔로, 화려한 레스토랑과 실내 수영장을 이용할 수 있습니다.",
+      "summary": "세련된 객실과 스위트룸을 갖춘 웅장한 도시 전망의 고급 호텔로, 화려한 레스토랑과 실내 수영장을 이용할 수 있습니다.",
+      "websiteUri": "https://www.granvia-kyoto.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=12942737089437498338&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-344-8888",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "이틀간 머물렀는데 편안하고 좋았습니다.객실도 편안하고 교토타워의 전망도 인상적이었습니다.조식도 맛있었어요.특히 간사이공항까지 이동이 편리해서 긴 여정을 잘 마무리했네요.",
+          "author": "Kim Ok",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "각종편의시설의 중심인 교토역 한가운데 있습니다. 버스도 지하철도 가깝고 이세탄백화점도 가까워서 관광을 가거나 선물을 사는 등 활동에 제약이 별로 없는 편입니다. 새로 만들어진 많은 호텔이 있지만 그랑비아 호텔은 우리가 생각하는 바로 그 전통있는 호텔이라고 생각합니다. ...",
+          "author": "Hyunsook Jeon",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "겉으로 봤을때보다 훨씬 크고 객실 수도 어마무시하다.\n방 찾을때나 엘베 찾는것이 일이었다. 저같은 방향치에겐 허들이 꽤나 높다..\n\n다리 다치고 얼마 안된 여행이라 호텔 찾아가는것도 일이라..큰맘 먹고 예약했다.\n\n두번째 예약이고, 방도 업글된거라 두근두근.\n시설 정말...",
+          "author": "윤소용",
+          "time": "9달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "아부리모찌 카자리야",
+      "cat": "일식",
+      "lat": 35.045185,
+      "lng": 135.742778,
+      "buzz": 77,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8528943179837976855&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-491-9402",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: 휴무일",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 최강록 셰프가 나온 유투브 영상을 보고 찾아갔습니다. 기본적으로 저는 디저트 류(단 맛)을 좋아하지 않고, 백된장도 맛 본적이 없었습니다. 그저 영상의 후기를 보고 찾아갔습니다. 어머님들 께서 떡을 구워주실 때 나는 고소한 탄내도 좋았고, 가게 인테리어도 아늑했습...",
+          "author": "JH Seo",
+          "time": "2주 전"
+        },
+        {
+          "rating": 4,
+          "text": "구운 떡과 녹차를 판매하는 가게입니다. 단일 메뉴고 인원수만 말하면 차와 구운 떡을 준비해줍니다. 사실 맛은 그냥 고소한 숯불에 구운 떡 맛인데, 소스가 다소 특이합니다. 약간 간장류의 짠맛이 돌면서도 단맛이 있는 소스인데 떡만 먹다보면 입이 너무 달거나 짜서 녹차와 ...",
+          "author": "Zabaroo",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구의 추천받아 방문한 곳이었는데, 방문하지 않았다면 너무 후회했을 장소일만큼 정말 하나같이 다 만족스러웠습니다 :)!  친절한 직원분들와 안내받은 자리, 달콤 고소한 소스와 함께 전통방식으로 구워진 쫀듯한 아부리모찌, 그리고 따뜻하누차까지 모든게 완벽했어요 !  주로...",
+          "author": "나무",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 브라이튼 호텔",
+      "cat": "일식",
+      "lat": 35.0243557,
+      "lng": 135.7557497,
+      "buzz": 77,
+      "area": "Kamigyo Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실과 스위트룸을 갖춘 고급 숙박시설로 레스토랑 4곳이 있으며 지하철역까지 무료 셔틀을 운행합니다.",
+      "summary": "세련된 객실과 스위트룸을 갖춘 고급 숙박시설로 레스토랑 4곳이 있으며 지하철역까지 무료 셔틀을 운행합니다.",
+      "websiteUri": "https://kyoto.brightonhotels.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=16704327736106997773&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-441-4411",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "진짜진짜 위치ㅡㅡ말고는 방넓고 욕실등등 컨디션은 완전 굿굿ㅡㅡ친절친절ㅡㅡ\n근디 주위에 너무너무 뭐가 없다는ㅜㅜ. 위치땜시 별하나 뺀다",
+          "author": "최규정",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "고토 고죠 니조성 근처에 있어 아주 좋음 주변에 식당이 별로 없어서 조식 신청하는게 좋습니다",
+          "author": "Lactea Galaxy",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "코너 테라스룸을 썼는데 테라스가 있어 밤에 밖에서 한 잔 하기 좋았는데 이게 다다. 방이 넓어서 좋긴 했지만 방 안에서 약간 좋지 못한 냄새가 나서 수시로 환기를 해줬다. 호텔위치가 약간 애매했지만 셔틀버스를 운영하고 있어서 나쁘지 않았다.\n그건 그렇고 직원분들은 너무...",
+          "author": "H B",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다카시마야 교토",
+      "cat": "레스토랑",
+      "lat": 35.0031004,
+      "lng": 135.7684962,
+      "buzz": 77,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 10.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.takashimaya.co.jp/kyoto/departmentstore/",
+      "googleMapsUri": "https://maps.google.com/?cid=10566598288161134014&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-221-8811",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "닷사이23 구매했어요\n지하 1층 주류매장에서 구매했구요\n5% 게스트카드 만들어 주셔서 6600엔에서 조금더 할인받았어요\n7층 올라가서 텍스프리로 482엔이었나 돌려 받았습니다\n할인에 면세까지 6000엔 안나왔습니다\n닷사이사시려면 고고하십쇼",
+          "author": "No.10",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "닌텐도 교토점을 방문할 겸 쇼핑할 겸 방문한 다카시마야 백화점. 생각보다 역사가 오래되었고 입점해있는 브랜드들이 다양하다.\n\n연식에 비해 내부가 깔끔하고 관리 잘 되어 있는 것이 장점.\n하지만 화장실이 생각보다 작아 아쉽다.",
+          "author": "Watchiie",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "지하 주류샵 강추. 일본 여러지역 다양한 종류의 니혼주, 쇼추, 양주들을 구입할 수 있다.",
+          "author": "찰기남 Chalginam",
+          "time": "1년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다이마루 교토점",
+      "cat": "레스토랑",
+      "lat": 35.0043095,
+      "lng": 135.7621114,
+      "buzz": 77,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 11.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.daimaru.co.jp/kyoto/?utm_source=google_map&utm_medium=social&utm_campaign=info&utm_content=03",
+      "googleMapsUri": "https://maps.google.com/?cid=14347198462434924127&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1790-3000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "밤 7시30분부터 도시락, 초밥등은 할인이 시작해서 거의 50%까지 내려갑니다. 해산물은 별로 추천하지않아요. 이곳은 빵집이 훌륭해요. 일본 떡 디저트집은 너무나도 달아서  한입밖에 못먹었어요. 얼얼하게 달아요.",
+          "author": "Eiki Jo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "B1식품관에서 장어조림덮밥 도시락과 볶음밥을 사먹었습니다. 직원분들이 매우 친절합니다.",
+          "author": "행복한거북",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "일본에서만 구할 수 있는 물품이 많이 있습니다. 오니즈카 타이거도 한국보다 물품이 많았습니다. 디저트 파는 매장에서 디저트도 드셔보세요!",
+          "author": "김성우 (Truesong)",
+          "time": "2년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "히키니쿠토 코메 교토",
+      "cat": "일식",
+      "lat": 35.0050975,
+      "lng": 135.7745747,
+      "buzz": 76,
+      "area": "Higashiyama Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.hikinikutocome.com/kyoto/",
+      "googleMapsUri": "https://maps.google.com/?cid=5604413755966420161&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-708-2529",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:15, PM 5:00~8:20",
+        "화요일: AM 11:00 ~ PM 2:15, PM 5:00~8:20",
+        "수요일: 휴무일",
+        "목요일: AM 11:00 ~ PM 2:15, PM 5:00~8:20",
+        "금요일: AM 11:00 ~ PM 2:15, PM 5:00~8:20",
+        "토요일: AM 8:00~10:00, AM 11:00 ~ PM 2:15, PM 5:00~8:20",
+        "일요일: AM 8:00~10:00, AM 11:00 ~ PM 2:15, PM 5:00~8:20"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "너무 맛있었어요!!! 교토 필수코스로 넣기를 추천합니다. 기온이 관광지라 상대적으로 비싼데,이 식당은 맛 뿐 아니라 가격도 합리적이에요. 분위기도 좋아요. 외국인이 주 손님이긴 하지만 맛 서비스 분위기 + 가격대비 퀄리티까지 모두 만족스러워요. 교토여행가면 재방문하고싶...",
+          "author": "Claire",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "인생 함바그집 가격은 비싸지만 그만큼 맛있네요. 포크 함바그 3000엔~4000엔 합니다! 근데 후회 없어요. 방문 하세요!",
+          "author": "jimin Ji",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "유튜브에서 우연히 보고 찾아갔습니다. 7월 한여름에 방문해서 그런지 별다른 예약이나 대기 없이도 12시쯤 워크인으로 식사가 가능했습니다. 분위기도 좋고, 다양한 시즈닝이 있어서 여러가지로 즐길 수 있는 점도 좋았네요. 강력히 추천드립니다.",
+          "author": "이상민",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "혼케 다이이치 아사히 본점",
+      "cat": "일식",
+      "lat": 34.986695999999995,
+      "lng": 135.762502,
+      "buzz": 76,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "8.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 8.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1947년 창업한 인기 라멘 전문점으로 간장 국물과 구운 돼지고기, 만두를 선보입니다.",
+      "summary": "1947년 창업한 인기 라멘 전문점으로 간장 국물과 구운 돼지고기, 만두를 선보입니다.",
+      "websiteUri": "http://honke-daiichiasahi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11956261545466959499&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-351-6321",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ AM 1:00",
+        "화요일: AM 6:00 ~ AM 1:00",
+        "수요일: AM 6:00 ~ AM 1:00",
+        "목요일: 휴무일",
+        "금요일: AM 6:00 ~ AM 1:00",
+        "토요일: AM 6:00 ~ AM 1:00",
+        "일요일: AM 6:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "- 기본 라멘 980엔 / 카드 가능(키오스크)\n- 무려 월요일 오픈하는 오전 6시에 딱 맞춰 방문했는데 이미 10명 가량의 사람이 있었습니다. 그 뒤로도 쉴새없이 뒤에 줄이 생겼으니 궁금하다면 오픈런을 하는게 맞는 곳 같기도 합니다. 매장 안이 협소하고 좌석은 어림잡...",
+          "author": "melon soda",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "교토 라멘 맛집으로 유명해서 30~40분 웨이팅 후 들어갔습니다. 안에 자판기에서 티켓을 뽑은 후 줄을 서는걸 모르고 그냥 서있다가 직원분이 면 익힘정도를 물어보셔서 당황해서 대답하지 못했었네요 ㅋㅋㅋ 알아서 보통면으로 해주신것 같아 맛있게 먹고 나왔어요 평소에 먹는양...",
+          "author": "Sihyeon",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "지나갈 때 마다 줄 서있는 거 보고 궁금해서 가봤는데 맛있었어요! 멘마 맛있으니 꼭 추가하세요!! 근데 여기 말고도 맛있는 집 많아서 굳이 웨이팅은 안해도 될 것 같은 .. 그런 맛이에요 ..",
+          "author": "Anne",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "멘바카 파이어라멘",
+      "cat": "레스토랑",
+      "lat": 35.0176817,
+      "lng": 135.7476183,
+      "buzz": 74,
+      "area": "Kamigyo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://fireramen.com/?utm_source=google&utm_medium=gbp&utm_campaign=gbptop",
+      "googleMapsUri": "https://maps.google.com/?cid=4170037851635729677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1722-4118",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "라면 깔끔하니 맛있음. 가격이 좀 쌘 편과 외진 곳에 있는게 단점. 불쇼 퍼포먼스 함보니 퉁",
+          "author": "Baek소린",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "사장님도 직원분들도 엄청 친절하시고\n관광객을 많이 상대하다보니 영어 이외에도 다양한 언어를 조금씩 알고 계신것 같았다.\n\n불꽃쇼는 압도적인 퍼포먼스였고\n라면의 맛은 무난했다.\n\n몇년전에 방문했을때 보다 가게는 리뉴얼해서 그런지 엄청 깔끔해보였다.\n\n사진은 몇년전에 방문...",
+          "author": "정현식",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "라멘 단품하나가 3300엔입니다.\n가라오케등이 추가된 세트주문 시 6000엔으로 히츠마부시 하나 먹을 수 있는 가격입니다. 라멘 자체가 무언가 있다기보단, 불쑈와 종업원들의 서비스값이 포함되어 그렇다고 생각하면 됩니다.\n불쏘 전 종업전이 휴대폰 세팅해주며 동영상촬영, ...",
+          "author": "Scourt One",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치몬지야 와스케",
+      "cat": "일식",
+      "lat": 35.0453272,
+      "lng": 135.7427836,
+      "buzz": 71,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/%E3%81%82%E3%81%B6%E3%82%8A%E9%A4%85-%E4%B8%80%E5%92%8C%E4%B8%80%E6%96%87%E5%AD%97%E5%B1%8B%E5%92%8C%E8%BC%94-128558460613033/",
+      "googleMapsUri": "https://maps.google.com/?cid=8057478357884529694&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-492-6852",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 5:00",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: 휴무일",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "역사가 오래된 당고집으로\n당고를 숯불에 구운뒤 달달한 된장양념이랑 같이 먹는다.\n무한대로 먹을수있는 녹차와 당고10개가\n600엔으로 무조건 인당 주문해야된다.\n맞은편 가게나 이곳이나 맛은 똑같아서\n어느집을 가든 맛있다.\n당고 된장양념이 너무 맛있다. 씁슬한 녹차와 같이...",
+          "author": "jmj",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아부리모찌라는 경험을 하기에 좋은 가게.\n\n오래되었다는 교토 가게로 신기해서 찾아가 보았다.\n처음 보는 아부리모찌는 소스를 하얀 미소로 만들었다고 하는데 차와 매우 잘 어울렸다. 사람이 많아도 회전이 빨라 많이 기다리지 않아서 좋았다.\n달짝지근한 아부리모찌의 맛은 처음...",
+          "author": "희비",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여긴 비올때 문앞자리(맞은편가게가 보이는)에 앉아서 감상하면서 먹으면 감성에 그냥 취해버림. 빗소리와 가끔 날아오는 숯불연기 떡과 시원한 녹차는 그냥 서비스라고 봐도됨. 교토에서 가장 교토스러운 곳. 유카타에 나막신 신고와서 먹으면 정말 평생 기억될듯",
+          "author": "Eiki Jo",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "카이다시멘 키타다",
+      "cat": "일식",
+      "lat": 34.987270099999996,
+      "lng": 135.7547545,
+      "buzz": 71,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/kaidashimen_k/",
+      "googleMapsUri": "https://maps.google.com/?cid=17089015779610438882&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-366-4051",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:30",
+        "화요일: AM 7:00 ~ PM 11:30",
+        "수요일: AM 7:00 ~ PM 11:30",
+        "목요일: AM 7:00 ~ PM 11:30",
+        "금요일: AM 7:00 ~ PM 11:30",
+        "토요일: AM 7:00 ~ PM 11:30",
+        "일요일: AM 7:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "삼성 회장님이 간 라멘집이라고 해서 가본곳인데 맛있었습니다만 짭니다.\n매운 바지락 미소 라멘? 먹었는데 면의 양이 매우 많았고 저는 짠 맛때문에 동행이 시킨 기본 바지락 시오 라멘이 더 맛있었습니다. (시오는 거의 바지락탕에 가까운 맛입니다)\n짠거 잘드시면 맛있게 드실...",
+          "author": "o o",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "처음 먹어본 조개를 베이스로 육수를 뽑은 라면\n다른 리뷰와 마찬가지로 우리 입맛에는 다소 짜지만, 비리지 않고, 깊은 맛이 우러남.\n\n중간중간 쌀밥을 먹으면, 간이 어느정도 맞춰짐. 조개가 올려진 밥을 시켜도 좋은데, 조개가 유자같은 감칠맛이 돌아 맛있음.\n\n토핑은 취...",
+          "author": "민구아재",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침 8시 30분에 가서 30분 좀 넘게 대기함.\n라멘 잘 안먹어봐서 잘 모르는데 맛있었음\n좀 먹다가 앞에 놓여진 유즈코쇼랑 흑시치미? 향신료 같은걸 뿌려먹으니 향이 기가막힘.\n성인남성이라면 라멘 하나로 부족할 것 같은데 저 밥도 시켜 말아드시길",
+          "author": "Heeyoung Sang",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "신푸쿠사이칸 본점",
+      "cat": "일식",
+      "lat": 34.986747099999995,
+      "lng": 135.7624974,
+      "buzz": 71,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://shinpukusaikan.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=569084589944505485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-371-7648",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 8:00",
+        "화요일: AM 9:00 ~ PM 8:00",
+        "수요일: 휴무일",
+        "목요일: AM 9:00 ~ PM 8:00",
+        "금요일: AM 9:00 ~ PM 8:00",
+        "토요일: AM 9:00 ~ PM 8:00",
+        "일요일: AM 9:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "한국인 1점 리뷰가 많아서 걱정했는데 그정도는 아니었고 한국인 기준엔 좀 짜지만 일본의 소금라멘 드셔보시면 이것보다 더 짜서 저는 나쁘지 않았던것 같아요.\n시키실 분들은 김치나 단무지도 같이 결제해야 먹으실 수 있어요. 사람에 따라 느끼하다고 여길 수 있어요.\n6_7시...",
+          "author": "이재서",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "소개\n교토에서 오래된 라멘집 하면 꼭 나오는 곳이 바로 신푸쿠사이칸이어서 방문해봤어요.\n1930년대부터 이어져온 가게라서 그런지, 식당에 들어서는 순간 교토의 오래된 분위기를 그대로 느낄 수 있었어요.\n\n맛\n제가 먹은 건 소유라멘과 볶음밥이었는데요. 라멘은 보통 일본 ...",
+          "author": "Ticket young (Traveller IM)",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "혼케 다이이치의 낙수를 받는 가게\n\n국물이 꽤 짭짤함 뒤에 아주 살짝 쓴 맛이 남을정도\n\n근데 고춧가루 팍팍 넣어먹으면 맛있음\n\n가격 좋고 고기양도 많음\n\n가게 분위기는 중화권스러운 느낌이 있음 깔끔하진 않음",
+          "author": "ᄋᄋ",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "이치란 교토 가라스마점",
+      "cat": "일식",
+      "lat": 35.003921,
+      "lng": 135.7636841,
+      "buzz": 70,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "summary": "돼지 사골 국물로 만든 돈코쓰 라멘을 전문으로 하는 편안한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://ichiran.com/shop/kinki/kyoto-karasuma/",
+      "googleMapsUri": "https://maps.google.com/?cid=13648647016379841113&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-1808-2637",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "약간 교토 이치란이 맛이 연한가 싶음. 그리고 매운소스는 4배이상 하면 짜지기만 하는거 같다. 하지만 그래도 일본오면 항상 이치란을 먹게된다..깔끔한 이맛.. 아주좋다",
+          "author": "박봉곤",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대.대.대.대.대.대.존맛탱.\n생애 첫 이치란 라멘이었는데, 너무 맛있었어요!\n\n저랑 남자친구는 일반 돈코츠 라멘 시켰고, 저는 짠 걸 잘 못먹어서 싱겁게 해달라고 하고 나머지는 다 기본으로 적었는데 진짜 짜지도 않고 딱 맞았습니다! 남자친구는 그냥 다 기본으로 요청했...",
+          "author": "문채영",
+          "time": "3주 전"
+        },
+        {
+          "rating": 2,
+          "text": "-돈코츠 국물 그냥 평범\n-위가 작은 나조차 먹고나서 먹은것같지않은 적은 양.\n-면발: 딱딱하게 선택했는데 밀가루 풋내가 나고 면을 씹으면 치아에 쩍쩍 달라붙는다.\n일본 라멘 먹으면서 면이 이에 달라붙는 느낌 처음 경험해봄..\n-차슈: 작디 작은 차슈는 또 왜이리 질긴...",
+          "author": "jmj",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mercure Kyoto Station",
+      "cat": "바",
+      "lat": 34.9884343,
+      "lng": 135.75359029999998,
+      "buzz": 70,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4.4",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 객실을 갖춘 고급 호텔로 일부 객실에서는 시내가 보이며 바와 이탈리안 레스토랑을 이용할 수 있습니다.",
+      "summary": "세련된 객실을 갖춘 고급 호텔로 일부 객실에서는 시내가 보이며 바와 이탈리안 레스토랑을 이용할 수 있습니다.",
+      "websiteUri": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=B4F4&merchantid=seo-maps-JP-B4F4&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=4287354066790349493&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-343-5533",
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "교토역이랑 거리가 좀 있습니다 캐리어를 끌고 가기에는 좀 힘들어서 택시를 탔는데 15,000원 정도 나왔습니다 짐 없이 걸어다닌다면 괜찮은데 짐이 많다면 걸어가는건 무리일거같습니다\n근처에 여러 개의 편의점, 돈키호테가 있어서 밥먹고 산책할겸 갔다오는 것도 괜찮습니다\n아...",
+          "author": "sohee lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "프리빌리지룸에 묶었습니다. 다이아몬드 등급이고, 체크인과 체크아웃 모두 혜택을 받았습니다. 음료쿠폰 외에도 따로 쿠폰을 주셨는데 사용 못했습니다. 조식도 나쁘지 않았고 2박에 60만원이었으니 가성비도 좋고 베드도 3개 여서 아이와 함께하는 여행에 최적화되있었습니다. 내...",
+          "author": "윤병윤",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "위치는 아주 좋다고도 할수 없습니다. 조용한곳에 위치해있으며 대부분 친절했습니다.\n성인 3명 이용시 절대 추천하지 않습니다. 엑스트라배드가 지금까지 다녀본 침대중에 가장 최악이였습니다.",
+          "author": "정은아",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 비스키오 교토 바이 그란비아",
+      "cat": "레스토랑",
+      "lat": 34.983247999999996,
+      "lng": 135.75962189999998,
+      "buzz": 69,
+      "area": "Minami Ward",
+      "price": "¥",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔하고 쾌적한 객실을 갖춘 세련된 호텔로 Wi-Fi, 레스토랑, 목욕탕, 사우나를 이용할 수 있습니다.",
+      "summary": "깔끔하고 쾌적한 객실을 갖춘 세련된 호텔로 Wi-Fi, 레스토랑, 목욕탕, 사우나를 이용할 수 있습니다.",
+      "websiteUri": "https://www.hotelvischio-kyoto.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=18230812667331888447&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-280-1111",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "위치가 아주 만족스러운 호텔입니다. 객실이 조금 좁긴하지만 대부분의 일본 호텔 보다는 넓었습니다. 직원들도 친절하고 어메니티들의 퀄리티도 좋았습니다. 기회가 되면 다시 방문하고 싶습니다.",
+          "author": "DT5600",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 좋은 호텔입니다. 교토역 5분 거리에 있어서 접근성도 좋고, 내부도 3인 숙박인걸 감안하면 넓었다거 생각합니다. 대욕탕은 아직 이용해보진 않았지만 언젠가 꼭 이용해보겠습니다",
+          "author": "최현진",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "교토역 바로 앞에 있어 교통이 매우 좋습니다. 직원들이 친절하고 수화물 보관도 잘 해줘서 좋습니다. 근처에 마트도 많고 좋습니다.",
+          "author": "고병수",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "미야코 시티 긴테쓰교토역",
+      "cat": "레스토랑",
+      "lat": 34.9848169,
+      "lng": 135.7575091,
+      "buzz": 69,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 현대적인 호텔로 일부 객실에서는 시내가 보이며 기차역으로 바로 연결됩니다.",
+      "summary": "깔끔한 객실을 갖춘 현대적인 호텔로 일부 객실에서는 시내가 보이며 기차역으로 바로 연결됩니다.",
+      "websiteUri": "https://www.miyakohotels.ne.jp/kyoto-station/",
+      "googleMapsUri": "https://maps.google.com/?cid=5925124148440622606&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-692-2111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "기대 이상으로 좋았어요! 조식도 훌륭하고, 직원분들도 친절하고, 편안하게 잘 묵었어요. JR선과 가까워서 이동하기에도 편리했어요. 주위에 식당과 상점들도 가까이 있어서 아주 편했습니다 :) 다만 처음에 호텔 찾는 데 좀 힘들었어요.",
+          "author": "Skaha",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대부분 하루카타고 교토역으로 오실 거 같아요\n교토역 내리셔서 서쪽출구 킨테츠선 찾아서 걸으시면 호텔 쉽게 찾으실 수 있습니다\n숙소도 쾌적하고 기차소리 크게 거슬리지 않은 가성비 최강 숙소입니다👍👍",
+          "author": "쉬고싶다",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "역이 지하로 이어져있고, 룸 무료 업그레이드도 해주심. 친절하고 서비스 좋음. 역 옆이라 내부 승강장 구경도 가능했음",
+          "author": "이현동",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "TOHO Cinemas Nijō",
+      "cat": "아메리칸",
+      "lat": 35.01027,
+      "lng": 135.7412226,
+      "buzz": 69,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://hlo.tohotheater.jp/net/schedule/023/TNPI2000J01.do",
+      "googleMapsUri": "https://maps.google.com/?cid=10570984697823292596&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 50-6868-5035",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이맥스있는 영화관입니다. 건물이 리모델링중이여서 영화관만 운영중입니다.",
+          "author": "박천호",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "리뉴얼 이전부터 이용하고 있었습니다만, 리뉴얼을 거쳐 보다 밝고, 오픈한 분위기가 되었다고 느끼고 있습니다. 점포수도 늘어, 리뉴얼 전보다 활기찬 시설이 되었습니다. 공사 기간도 길었기 때문에, 드디어 돌아왔다는 느낌으로 매우 기쁩니다. 영화관은 개장 공사중에도 영업하...",
+          "author": "こたつねこ",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "요전날입니다만 IMAX 상영에서의 「기동전사 건담 섬광의 해서웨이 킬케의 마녀」를 보고 싶지만 때문에 이쪽으로 방문했습니다.\n미리 주차장이 유료이며 할인은 없는 것을 인지해 각오 위에서 이용했습니다만, 시설 자체는 청결감도 있어, IMAX는 박력 있고 볼 만한 충분한 ...",
+          "author": "けんちゃそ",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "THE BLOSSOM KYOTO",
+      "cat": "바",
+      "lat": 34.996437799999995,
+      "lng": 135.76204189999999,
+      "buzz": 68,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.jrk-hotels.co.jp/Kyoto/",
+      "googleMapsUri": "https://maps.google.com/?cid=14416140010948788850&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-754-8735",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "일본 내 방문했던 호텔중에 1등! 가격이 아주 비싼 편이 아님에도 불구하고 대욕탕, 부대시설, 객실 아주아주아주 좋았다. 부모님 모시고 가면 더 좋을 것 같았다 교토보다 호텔이 더 좋았던 기억이다 호텔은 되도록 새로운 곳으로 찾는 편임에도 다음에 교토를 또 오게 된다면...",
+          "author": "soi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "장점\n1. 대욕장 및 욕장 후 간식 공간이 좋았다\n2. 헬스장이 5성급도 아닌데 일본호텔치고 기구도 괜찮고 새삥\n3. 여러가지 식음 서비스\n\n단점\n1. 호텔 내 주차장이 없어 당황스러웠다",
+          "author": "S Yi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "부모님과 같이 일본 여행 중 4일 동안 있었습니다\n객실이 넓어서 정말 만족스러웠고 직원들도 질문이나 요청사항에 대한 답변도 친절했고 해결도 빠르게 해주셨습니다\n앞에 소방서가 있어 출동 소리가 종종 들립니다만 5층의 방을 사용했었는데 자다가 출동 사이렌 때문에 깬 적은 ...",
+          "author": "귤러",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Noodle shop Rennosuke",
+      "cat": "일식",
+      "lat": 35.033727899999995,
+      "lng": 135.7392085,
+      "buzz": 66,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.7",
+      "reviews": "589",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 589건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/_r.kyoto_/",
+      "googleMapsUri": "https://maps.google.com/?cid=12666714900599917793&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 90-5789-9499",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30",
+        "화요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30",
+        "수요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30",
+        "목요일: 휴무일",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30",
+        "토요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30",
+        "일요일: AM 11:30 ~ PM 3:00, PM 5:30~8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "인생 라멘집이 되었습니다...\n\n찾아가는 재미가 있습니다. 금각사 쪽에서 찾아가는 재미가 특히나 좋은데요\n요리조리 골목을 들어가다 보면 막다른 길이 나왔나? 싶을 때쯤 잘 찾아왔다는 것을 깨닫게 됩니다.\n\n가게의 숨겨진듯한 위치, 그 후에 들어가면 느껴지는 아늑하고 깔...",
+          "author": "David Lee",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "미슐랭 받은 라멘은 어느정도일까 궁금해서 교토 일정 떠나기 직전에 방문했습니다. 저는 예약 없이 11시 38분(오픈 시간)에 방문했는데도 이미 선객이 많이 있었습니다. 평일 이른 시각이라 30분정도의 웨이팅 이후 들어갈 수 있었습니다. 원활한 입장을 위해서는 예약을 하...",
+          "author": "매너유저수민이",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "키타노텐만구 근처 5분거리 즈음 위치한 라멘 맛집.\n위치 및 주변을 둘러봤을 시 일반 주택가에 있으며 평범한 주택처럼 생겨 구글맵을 의심하였으나 정확히 찾아왔음에 놀람.\n예약 안하고 현장방문 시 먹지 못할 가능성이 높으니 왠만하면 예약 하세요.\n\n주문한 메뉴는 오리고기...",
+          "author": "Chris Harris",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "돈카츠 가츠쿠라 교토포르타점",
+      "cat": "일식",
+      "lat": 34.9856948,
+      "lng": 135.7575095,
+      "buzz": 66,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.katsukura.jp/shops/thecube/",
+      "googleMapsUri": "https://maps.google.com/?cid=2658070174394966790&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-365-8666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "나는 교토에 살고있는 외국인으로 가츠쿠라의 빅팬이였고 여러 지점을 수차례 방문했었다.\n이 지점에서 오늘 식사를 하고 매우 실망\n을 했고 앞으로 가츠쿠라를 방문할지 모르겠단 생각이 들었다.\n25.8.16일 11am 방문해서\n-(기본 고기)로스 160g,\n-(비싼 고기) ...",
+          "author": "jmj",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "서비스는 뭔가 어수선한 분식집 기분\n돈까스는 양적고 모양 작아도 맛있고 오리지널 소스도 발군이네요 돈지루역시 재료좋고 부티나는 맛입니다 제공되는 오차도 종류를 알고 싶은 만큼 고급스러운 맛입니다만\n근데 밥이 원래 이렇게 질고 떡밥인가요?\n일본에서 먹어본적 없는 밥상태라...",
+          "author": "EUNG KIM (kavatina)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "흑돼지안심 먹었는데 서울 맛집에서 먹는 거랑 비슷했어요. 다른점은 된장국이 엄청맛있다는거?",
+          "author": "나하나",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "스시노무사시",
+      "cat": "일식",
+      "lat": 34.9846691,
+      "lng": 135.7594188,
+      "buzz": 65,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥5,000",
+      "rating": "4.1",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "카운터 좌석이 있는 밝은 분위기의 오래된 식당으로 다양한 초밥과 마키를 맛볼 수 있습니다.",
+      "summary": "카운터 좌석이 있는 밝은 분위기의 오래된 식당으로 다양한 초밥과 마키를 맛볼 수 있습니다.",
+      "websiteUri": "https://sushinomusashi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14691386958873112013&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-662-0634",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 9:45",
+        "화요일: AM 10:30 ~ PM 9:45",
+        "수요일: AM 10:30 ~ PM 9:45",
+        "목요일: AM 10:30 ~ PM 9:45",
+        "금요일: AM 10:30 ~ PM 9:45",
+        "토요일: AM 10:30 ~ PM 9:45",
+        "일요일: AM 10:30 ~ PM 9:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "3인 12만 원 정도로 즐길 수 있는 최고의 프리미엄 스시 경험이었습니다!\n특히 인상 깊었던 건 웨이팅 하는 동안 볼 수 있는 회전 레일이었어요. 교토 시내 지도를 기반으로 설계된 레일 위로 초밥들이 지나가는데, 마치 교토 시내를 구경하는 것 같아 기다리는 재미가 쏠쏠...",
+          "author": "하영선",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "마감 직전의 늦은 시간에도 웨이팅이 있는 인기많은 회전초밥집입니다.\n직원들이 매우 친절합니다.\n손님은 거의 외국인이었습니다.\n저렴한 접시에 있는 초밥보다는 가격이 있는 접시의 초밥을 추천합니다.☺️\n\n2025.09.🇯🇵",
+          "author": "감별사",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "크게 기대하지 않고 갔는데 의외로 괜찮았음.\n목요일 1시쯤 갔는데 다행히 웨이팅없이 4명 바로 입장했고 다양한 스시를 즐겁게 즐겼음.\n엄청난 맛집이라고 하긴 아주 약간 약하지만 고등어회 등도 비리지않고 나름 훌륭했음.\n다시 교토에 온다면 재방문 예정임.",
+          "author": "YJ YANG",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "사라사 니시진",
+      "cat": "일식",
+      "lat": 35.0376526,
+      "lng": 135.74686599999998,
+      "buzz": 65,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.3",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.cafe-sarasa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=581192662307869164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-432-5075",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 9:00",
+        "화요일: AM 11:30 ~ PM 9:00",
+        "수요일: 휴무일",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 11:30 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이전 X에서 보고 방문하게 됐다. 타일성애자라 일본로컬목욕탕이나 일본서양건축물 방문을 너무 좋아하는데 나한테는 이런것들이 너무 충족되어 만족스러웠다. QR주문도 간편. 카레 마있다. 가라아게는 아지가 강하고 꽤 고급스러운맛이다. 음료메뉴가 꽤 다양하다. 만족",
+          "author": "Child Wed.",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "케이온에 나온 카페 성지순례 겸 안에서 커피와 빵을 먹었다 당근 무슨 케잌이였는데 푸석푸석.. 커피는 맛있었다. 매장 내 인테리어는 정말 오래된 느낌 그 점이 포인트 같다. 사람들도 은근 있어서 위에 층에서 먹었는데 밑에 층은 커플들과 아줌마들의 회담 장소였다.",
+          "author": "별무리",
+          "time": "2년 전"
+        },
+        {
+          "rating": 2,
+          "text": "음. 여긴 진짜 사진용으로 가는 곳인가봐요.\n일단, 커피 비쥬얼부터 수상했는데, 진짜 ‘이게 커피냐!’ 말이 나오는 아이스라떼였어요.\n\n직원분들은 친절했답니다.\n목욕탕을 개조해서 만들었기 때문에, 그 부분은 꽤나 신기하고 인상적이었어요.",
+          "author": "Ruby Jihyun Yim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "어번 호텔 교토 니조 프리미엄",
+      "cat": "레스토랑",
+      "lat": 35.015166199999996,
+      "lng": 135.7421578,
+      "buzz": 63,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 여유로운 분위기의 호텔로 사우나가 딸린 스파와 레스토랑을 이용할 수 있습니다.",
+      "summary": "깔끔한 객실을 갖춘 여유로운 분위기의 호텔로 사우나가 딸린 스파와 레스토랑을 이용할 수 있습니다.",
+      "websiteUri": "http://www.uh-urban.com/nijo/index.html",
+      "googleMapsUri": "https://maps.google.com/?cid=17213480167767196386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-813-1177",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "와 교토서 첨 숙박묵는데 아주 접근성도 좋구 편안하네요\n다음 숙박도 어반호텔로 확정입니다요\n온천 대욕장 있는것도 넘좋구요",
+          "author": "불타는호떡",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "전체적으로 깔끔하고 현관이 넓어서 캐리어 펼 공간이 넉넉해서 좋았어요 몇 가지 이상한 점은 욕실 문이 유리인데 심지어 맞은 편 벽에 거울이 있어요 그 앞에 또 다른 거울이 있어서 침대에 누워도 변기랑 샤워실이 다보여요 친구나 가족이랑 오시면 불편할 것 같습니다 로비에 ...",
+          "author": "Mila",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "* 장점: 니조역, 니조성에서 가까움. 바로 옆에 세븐일레븐. 서비스 친절함. 더블베드 객실 있음. 동행들이 조식 맛있다 함. 욕탕 있음. 합리적인 가격.\n* 단점: 잘 때 기차 소리 들림.",
+          "author": "박현주",
+          "time": "9달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "가와라마치 오파",
+      "cat": "카페",
+      "lat": 35.004541599999996,
+      "lng": 135.7689273,
+      "buzz": 63,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "3.7",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 2.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.opa-club.com/kawaramachi/",
+      "googleMapsUri": "https://maps.google.com/?cid=3588815226083648837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-255-8111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 9:00",
+        "토요일: AM 11:00 ~ PM 9:00",
+        "일요일: AM 11:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다양한 품목을 팔고 만화 굿즈도 많이 있어서 쇼핑하기 좋았음",
+          "author": "Freedom",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저렴한 물건을 파는 곳도 있어서 좋다.\n젊은사람이 많다.",
+          "author": "우주인",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "천엔샵도 있고\n다양한 상품들을 파는곳인듯\n서울 성수라는 옷 파는 상점도있고\n옷 구경하기 좋음\n가방 싸게 파는 매장도 있는데\n똑같은 가방 도톤보리 글리코상 옆에 가방집에서 보니까\n더 싸게팜\n악세사리도 싸게팜 가격대비 한국에서 파는것들보다 퀄리티 좋음",
+          "author": "안머겅",
+          "time": "1년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 라멘 코지",
+      "cat": "일식",
+      "lat": 34.9857204,
+      "lng": 135.7579999,
+      "buzz": 63,
+      "area": "Higashishiokōjichō",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "3.8",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "돼지고기 등뼈 육수로 만든 전통 라면 한 그릇을 맛볼 수 있는 노포 역전 식당입니다.",
+      "summary": "돼지고기 등뼈 육수로 만든 전통 라면 한 그릇을 맛볼 수 있는 노포 역전 식당입니다.",
+      "websiteUri": "https://www.kyoto-station-building.co.jp/ramen_koji/",
+      "googleMapsUri": "https://maps.google.com/?cid=9989551136825524604&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "교토역 이세탄 백화점 상부에 있는 라면거리 입니다.\n여러가게중에서 골라서 먹을 수 있다는게 좋았습니다.",
+          "author": "배태천",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "This is Ramen restaurant in Ramen street of Kyoto station. Ramen-Koji(Ramen street in Kyoto station) is famous that you can enjoy 10 kinds best Ramen ...",
+          "author": "woongs",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "직장인들이 많은 백화점 9층에있는 라면맛집이 모여있는 곳입니다. 오후 1시쯤에 갔는대도 사람이 많아서 조금 기다렸다 먹었습니다.\n그치만 그만큼 맛은 아주 굳.\n약간 혼자 가서 먹는 분위기가 조금 있었습니다.",
+          "author": "Sanwo",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wife & Husband",
+      "cat": "카페",
+      "lat": 35.0433972,
+      "lng": 135.76172649999998,
+      "buzz": 62,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.5",
+      "reviews": "496",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 496건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Mom-&-pop coffee place with a snug, rustic interior, plus chairs & tables for ri",
+      "summary": "Mom-&-pop coffee place with a snug, rustic interior, plus chairs & tables for riverside picnics.",
+      "websiteUri": "http://wifeandhusband.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=15549647870587008146&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-201-7324",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: AM 10:00 ~ PM 5:00",
+        "목요일: 휴무일",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "예약제로 운영되는 카페예요.\n커피 맛 자체보다는 분위기와 공간의 감성을 즐기러 오는 곳에 가깝습니다.\n조용한 조명, 빈티지한 인테리어, 그리고 시간의 결이 느껴지는 공간.\n교토의 느린 오후를 천천히 음미할 수 있는 곳이에요. ☕🕯️\n\nThis café operates...",
+          "author": "Dreamer SH",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고👍 저희는 5년 전에 잡지에서 알게되어 교토에 갔을때 방문했어요. 하지만 영업시간을 모르고 가서 아쉽게 커피를 마시진 못했어요.\n이번에 5년만에 교토를 다시 가서 엄마랑 둘이 친절한 응대를 받으며 커피를 마셨습니다.\n점원분이 너무 친절하셨고 커피 맛도 좋았어요!\n...",
+          "author": "박초림",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "Staffs are super kind\nEven though I'm not used to a culture of japan\nJapanese ppl usually wait infront of the store till staff guide you but I just we...",
+          "author": "midori",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 레졸 트리니티 교토 오이케후야초",
+      "cat": "레스토랑",
+      "lat": 35.011652399999996,
+      "lng": 135.7659746,
+      "buzz": 62,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "4.3",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다다미가 깔린 세련된 객실을 갖춘 고급 호텔로 카페 겸 바와 대중탕을 이용할 수 있습니다.",
+      "summary": "다다미가 깔린 세련된 객실을 갖춘 고급 호텔로 카페 겸 바와 대중탕을 이용할 수 있습니다.",
+      "websiteUri": "https://www.resol-hotel.jp/trinity-kyoto/",
+      "googleMapsUri": "https://maps.google.com/?cid=260168577198408093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-211-9269",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "2박 머물렀는데 조용하고 깔끔한 숙소로 추천합니다!\n청소는 2박에 한번만 해주시지만 수건은 매일 제공해주시는 듯 해요 문고리에 걸어두고 가셨더라구요~\n방은 아담한 사이즈 였지만 잠만 자고 쉬기에는 적당하고 화장실도 씻기에 충분해요! 대욕탕을 못가본게 아쉽네요\n가성비 숙...",
+          "author": "오하영",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "가성비 갑 호텔, 지어진지 오래되지 않은 듯 하며 가라스마오이케 역 등 역세권에 위치해 있음. 위치가 교토 1티어에 위치해 있지 않은게 단점이지만 가와라마치 아케이드 데라마치 쪽 둘러보며 쭉 올라오면 되니 걷는게 나쁘지 않다면 괜찮은 선택. 또 하나 방음문제인데 내가 ...",
+          "author": "양진석",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "그리 비싸지 않은 가격에 친절한 서비스와 새벽 2시까지하는 욕탕까지 만족합니다",
+          "author": "Dongjae Liu",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "gion ichiho",
+      "cat": "일식",
+      "lat": 35.0013727,
+      "lng": 135.7720022,
+      "buzz": 61,
+      "area": "Higashiyama Ward",
+      "price": "¥",
+      "priceRange": "¥2,000~¥3,000",
+      "rating": "4.5",
+      "reviews": "455",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 455건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/p/CgqxG_7u2jQ/",
+      "googleMapsUri": "https://maps.google.com/?cid=3250665997013101692&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-525-3210",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "화요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "수요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "목요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "금요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "토요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00",
+        "일요일: AM 11:00 ~ PM 3:00, PM 5:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "재미로 가는 건 괜찮지만 맛이나 가격은 그렇지 않다는 후기가 있었는데 동감.\n\n가격에 걸맞는 원물의 퀄리티는 아니었고. 기존 초밥에 사이즈도 1/2 정도라서 양, 질, 가격 여러 차원에서 흡족하지 못했음. 한국에서 같은 가격에 더 맛있는 초밥 먹기 가능\n\n다만 정말 “...",
+          "author": "파끄",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "지금 먹고 있습니다. 일반적으로 우리가 알던 초밥이 아니라 여러가지 재료를 페어링해서 나오는 가이세키 느낌의 초밥입니다. 근데 맛도 있어요? 가격도 나쁘지 않습니다. 조용하고 아늑하고. 번잡한 가와라마치에서 벗어나서 조금은 여유를 즐기고 싶다면 아주아주 추천합니다. 저...",
+          "author": "부레옥잠",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "다양한 재료의 조화가 좋은 초밥집 이에요!\n\n향긋한 유자향, 일본의 깻잎이라 하는 시소?의 향, 핑크페퍼? 등등 정확히는 모르겠지만 각각 맛을 적절히 더해주는게 있어서 새로워요\n재료도 신선합니다\n\n사장님도 친절하시고 양이 적어보여도 천천히 음미하면서 먹다보면 속이 편안...",
+          "author": "김나연",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "다이와 로이넷 호텔 교토 하치조구치",
+      "cat": "레스토랑",
+      "lat": 34.981626,
+      "lng": 135.760024,
+      "buzz": 61,
+      "area": "Minami Ward",
+      "price": "¥",
+      "rating": "4.2",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "소박한 객실을 갖춘 깔끔하고 현대적인 호텔로 무료 Wi-Fi를 이용할 수 있습니다.",
+      "summary": "소박한 객실을 갖춘 깔끔하고 현대적인 호텔로 무료 Wi-Fi를 이용할 수 있습니다.",
+      "websiteUri": "https://www.daiwaroynet.jp/kyoto-hachi/",
+      "googleMapsUri": "https://maps.google.com/?cid=13988817864176186000&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-693-0055",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "객실은 무난하나 꽤나 넓은 편이며, 위치는 교토 역 근처로 접근성이 좋습니다. 바로 앞의 라멘집이 괜찮습니다.\n\n여자 직원 분이 영어도 잘하시는데 정말정말정말정말 친절하셔서 정말 편하게 이용했습니다. 감사했습니다.",
+          "author": "재현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "*작성일 : 250313 (목)\n[총 방문 회차 : 2회차]\n\n▶️ 숙소명\n- ダイワロイネットホテル 京都八条口\n- Daiwa Roynet Hotel Kyoto-Hachijoguchi\n- 주소 : 〒601-8017 京都府京都南区東九条北烏丸町9-2\n\n[2회차]\n▶️ 인원 ...",
+          "author": "Jongkyeom Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본의 다른 호텔처럼 직원분들이 몹시 친절함 위치도 꽤 좋은편\n공항버스랑 접근성이 상당히 좋음👍\n\n다만 오래된 건물이라 방음이 미흡하고 편의점까지의 거리가 살짝 있는편\n2층의 밴딩머신에는 마실거리만 있으니 식사는 밖에서 하고 오거나 챙겨올것\n\n닉값처럼 게으른 편이라 ...",
+          "author": "게으른놈",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "니시진 토리와로",
+      "cat": "일식",
+      "lat": 35.030994799999995,
+      "lng": 135.7466789,
+      "buzz": 60,
+      "area": "Kamigyo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "4.3",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6977823613938839834&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-441-4004",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00",
+        "화요일: AM 11:30 ~ PM 3:00",
+        "수요일: AM 11:30 ~ PM 3:00",
+        "목요일: 휴무일",
+        "금요일: AM 11:30 ~ PM 3:00",
+        "토요일: AM 11:30 ~ PM 3:00",
+        "일요일: AM 11:30 ~ PM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "한국에서 오야꼬동 잘못 먹었다가 체해서 오야꼬동의 ‘오’만 들어도 속이 안 좋아졌었는데 이 집으로 극복했음ㅋㅋ! 막 우와~ 할 정도는 아닌데 정석으로 딱 맛있는 오야꼬동 집임 나중에도 몇 번 먹으러 갈 듯!! 근데 딱 하나 단점은.. 밥 먹는 식탁이 너무 낮음 이건 유...",
+          "author": "윤예원",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "생각보다 음식이 짭쪼름한편. 맛있었음. 가격대비 거리? 위치가 애매하고 웨이팅(40-50분)하면서 또 먹을만한가?란 느낌은 잘 모르겠음. 하지만 한번쯤은 추천하고싶음. 메뉴는 오야코동(닭고기계란덮밥) 1개로 통일. 그외에 메뉴는 없음. 분위기는 너무 좋음. 진짜 분위기...",
+          "author": "SUU go",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "일본 15번 넘게 왔는데 드디어 처음 먹어본 오야코동!\n전혀 식당같지 않고 일본 드라마에 나오는 정원 잘 가꾼 할머니댁 같은 고즈넉한 곳에서 느긋하게 먹을 수 있음! 메뉴는 오야코동 단 한가지ㅋㅋ\n이런데가 찐맛집인거 아시죠? 간도 적당하고 닭고기도 엄청 부드러워요~ 왠...",
+          "author": "오은숙",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "라운드원 교토 가와라마치점",
+      "cat": "바",
+      "lat": 35.00698320000001,
+      "lng": 135.7685803,
+      "buzz": 59,
+      "area": "Nakagyo Ward",
+      "price": "¥",
+      "rating": "3.7",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.round1.co.jp/shop/tenpo/kyoto-kawaramachi.html",
+      "googleMapsUri": "https://maps.google.com/?cid=4286403150042792381&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-213-8400",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 6:00",
+        "화요일: AM 9:00 ~ AM 6:00",
+        "수요일: AM 9:00 ~ AM 6:00",
+        "목요일: AM 9:00 ~ AM 6:00",
+        "금요일: AM 9:00 ~ AM 12:00",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "게임센터만 방문함.\n\n1층 크레인가챠 종류가 많다\n내용물은 그냥 평범하게 과자, 인형, 장난감 등등..\n남코나 타이토처럼 완전 최신 물건은 바로 안채워주는데 그래도 괜찮은거 많음\n\n윗층은 파칭코장이고\n한층더 올라가면 리듬게임 기계들로 꽉참.\n종류 다양함",
+          "author": "ᄋᄋ",
+          "time": "7년 전"
+        },
+        {
+          "rating": 2,
+          "text": "뽑기는 내가 못하는것도 있지만..\n집게에 힘이 별로 없음\n직원들에게 도움을 요청해도 시큰둥 함",
+          "author": "hun jong",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "교토 시내 리겜 하기 좋은곳\n츄니즘 혼자 4층에 있음\n마이마이는 생각보다 대기가 자주 걸림",
+          "author": "청명 Minjune Kim",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "kew",
+      "cat": "카페",
+      "lat": 35.0290957,
+      "lng": 135.7206631,
+      "buzz": 58,
+      "area": "Ukyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.4",
+      "reviews": "271",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 271건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.kewkyoto.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15385196418752900978&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-406-0763",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 6:00",
+        "목요일: AM 11:00 ~ PM 6:00",
+        "금요일: 휴무일",
+        "토요일: AM 11:00 ~ PM 6:00",
+        "일요일: AM 11:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "1시간안에 전부 먹어야 하는데, 천천히 먹는 사람이라면  チーズケーキとハーフサイズドーナツのセット(2,400엔)는 추천하지 않음. 음식 전부 나오는데 시간 걸림. 그것도 포함해서 1시간.\n\n치즈케이크는 연한 치즈맛.\n중간의 반숙부분에서 테두리 부분으로 갈수록 식감과 맛의...",
+          "author": "박지아",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "외곽에 있어서 고민했는데 예약하고 방문했어요. 버스로 오래 걸렸지만 가는길이 너무 예쁘고 교토 분위기를 느낄 수 있어서 좋았어요.\n그리고 여기서 먹은 치즈케이크가 제 인생케이크... 비싼데는 이유가 있나봐요 🤣 도넛은 그냥 그런데 케이크가 정말 맛있었어요. 분위기도 ...",
+          "author": "Bibi K",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "중심지에서 많이 멀어서 예약전에 고민이 많았는데요 한입 먹으면 고민이 다 날아가는 맛입니다.. 료안지와 금각사를 묶어가면 좋아요 :) 커피도 도넛도 맛있었지만 인생치케를 만났습니다 :) 서비스부분에서는 중간중간에 그릇을 치워가시는데 조급한 마음이 들게하는것 같아서 조금...",
+          "author": "hyeji cho",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 타워 호텔",
+      "cat": "레스토랑",
+      "lat": 34.9874375,
+      "lng": 135.7592554,
+      "buzz": 58,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "3.8",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "교토 타워 아래에 자리한 고급 호텔로 호화로운 레스토랑, 루프톱 바, 목욕탕을 이용할 수 있습니다.",
+      "summary": "교토 타워 아래에 자리한 고급 호텔로 호화로운 레스토랑, 루프톱 바, 목욕탕을 이용할 수 있습니다.",
+      "websiteUri": "https://www.kyoto-towerhotel.jp/?utm_source=googlemb&utm_medium=KT",
+      "googleMapsUri": "https://maps.google.com/?cid=9536784072186300084&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-361-7261",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "방은 오사카보다 더 넓고 화장실도 깔끔해서 좋았어요 무었보다 위치가 너무 사기네요... 👍\n\n솔직히 예민하신분들은 신호등 소리나 북적거리는 소리가 조금은 들릴수 있으나 밤귀 최고로 예민한 저도 꿀잠 잘 정도로 일본여행의 밤은 피로할꺼라 전혀 상관없고 방음이 정말 잘 ...",
+          "author": "강희찬",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치는 교토역바로앞에있어서 좋아요 방에물따로없고요 입구에 제빙기하고 정수기있어요 싱글룸은 끝쪽에있는건지 8층왼쪽끝방을 배정받아서 룸까지가는데 열심히걸어서1분30초걸렸구요 방조명이 많이어두워요 화장하려면 커튼다열고해야하고요 욕실이 너무너무작아서 씻을때벽에부딪히고 변기에앉...",
+          "author": "얌얌",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "교토 여행할때 편합니다.\n\nJR교토역 길건너 바로 앞이라 좋습니다.\n\n투숙 시 타워 입장료 할인혜택 있습니다.\n\n샤워기 수압 좋습니다(중요)",
+          "author": "클린저렙유저",
+          "time": "5달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chuka no Sakai",
+      "cat": "일식",
+      "lat": 35.0446853,
+      "lng": 135.7487351,
+      "buzz": 57,
+      "area": "Kita Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Simple Chinese restaurant serving specialty cold noodle dishes, dim sum dumpling",
+      "summary": "Simple Chinese restaurant serving specialty cold noodle dishes, dim sum dumplings & barbecued pork.",
+      "websiteUri": "http://www.reimen.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=3188348452117176206&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-492-5004",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 2:45, PM 5:00~8:30",
+        "목요일: AM 11:00 ~ PM 2:45, PM 5:00~8:30",
+        "금요일: AM 11:00 ~ PM 2:45, PM 5:00~8:30",
+        "토요일: AM 11:00 ~ PM 2:45, PM 5:00~8:30",
+        "일요일: AM 11:00 ~ PM 2:45, PM 5:00~8:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "중국식 냉면을 별로 안좋아한다고 생각했는데, 여기서 먹어보고 마음이 바뀌었습니다. 차슈가 든 것과 햄이 든 것 어느 쪽이든 다 맛있습니다. 날씨가 더워지면 또 생각날 것 같네요.",
+          "author": "deedee K",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "겁나 맛있음 ….. 지금 저녁 시간인데 아직도 생각난다!!!! 아 곱빼기로 먹을껄 후회 하고 있음!!  약간 양장피 소스 비슷한 맛인데… 색다른걸 경험 할 수 있음 ㅋ 꼭 먹어 보시길….",
+          "author": "SEUNG YEOP NOH",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "친절합니다 영어메뉴판은 있지만 식사류만 해놓으신듯함 그림과 대충 손짓으로 의사소통 문제없이 가능함\n중화냉면 은 꼭 드셔보시길 추천함\n두명이서 4개메뉴 배불리 먹었습니다 재방문 의사 200%",
+          "author": "JW KIM",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "맥도날드 교토역 하치죠구치점",
+      "cat": "아메리칸",
+      "lat": 34.9845547,
+      "lng": 135.7600837,
+      "buzz": 57,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "priceRange": "¥1~¥1,000",
+      "rating": "3.9",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://map.mcdonalds.co.jp/map/26589",
+      "googleMapsUri": "https://maps.google.com/?cid=11516681023137990068&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-694-2326",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:30 ~ PM 11:00",
+        "화요일: AM 5:30 ~ PM 11:00",
+        "수요일: AM 5:30 ~ PM 11:00",
+        "목요일: AM 5:30 ~ PM 11:00",
+        "금요일: AM 5:30 ~ PM 11:00",
+        "토요일: AM 5:30 ~ PM 11:00",
+        "일요일: AM 5:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "사람에 비해서 매장 크기가 작고 앉아서 먹을 자리가 부족해요. 그래도 직원분들 엄청 친절하셨어요.",
+          "author": "kang",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "트리플 스키야끼 츠키미(3 sukiyaki tsukimi)버거를 시켰는데 패티가 한장 뿐이네요.\n영수증과 포장지에도 트리플이라고 되어있고 가격도 880엔이었는데 숙소 가져와서 먹어서 그냥 먹음. 이런일이?",
+          "author": "곤곤",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "JR 교토역 개찰구 바로 앞에 있습니다. 사람이 많아서 번잡하고, 정신 사나운 곳입니다. 그런데도 직원분들은 다둘 정말 친절하셨습니다. 그리고 역이니 만큼 주문 후에 나오는 음식 속도가 정말 빠릅니다. 샐러드의 야채의 선도가 꽤 좋았습니다.",
+          "author": "ᄋᄋ",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY"
+    },
+    {
+      "name": "Karasemitei",
+      "cat": "일식",
+      "lat": 35.020078,
+      "lng": 135.74812799999998,
+      "buzz": 56,
+      "area": "Kamigyo Ward",
+      "price": "¥",
+      "priceRange": "¥3,000~¥8,000",
+      "rating": "4.3",
+      "reviews": "443",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 443건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/karasemitei?igsh=MTdubDlmd2Z6dnBrOA%3D%3D&utm_source=qr",
+      "googleMapsUri": "https://maps.google.com/?cid=5614739330656938348&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-802-1313",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "화요일: 휴무일",
+        "수요일: 휴무일",
+        "목요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "금요일: AM 11:30 ~ PM 3:00, PM 5:00~8:00",
+        "토요일: AM 11:30 ~ PM 3:00, PM 5:00~9:00",
+        "일요일: AM 11:30 ~ PM 3:00, PM 5:00~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "예약 필수인 맛집입니다. 평이 호불호가 갈리기도 하는거 같은데 전 돈까스 전문가가 아닌 입장에서 너무 맛있었어요. 그래도 한국에서 돈까스 맛집이라는데는 꽤 가봤는데 여기만큼 맛의 밸런스가 잘 잡혀있는데는 없었던것 같아요. 다만 예약하기 쉽지 않은점과 돈까스가 교토 물가...",
+          "author": "Eat Eat",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "최근 급격하게 성장한 한국의 일식 돈까스 시장을 보고 일본과의 차이가 많이날까 했지만 다녀오니까 차이가 많이 나네요. (한국에서는 오제제, 콘반 등을 즐겨다닙니다.) 원물의 차이는 어쩔 수 없는 듯 합니다. 그러나 그만큼 가격이 비쌉니다. 도쿄의 나리쿠라, 돈타, 마루...",
+          "author": "동구리",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "방문 시기 : 23. 05. 15 월요일\n주문 내용 : 리브로스 250g, 등심 200g, 히레 추가 160g (모두 하야시 SPF로 선택)\n한줄 요약 : 리브로스랑 등심은 개꿀맛인데,\n히레는 한국에서도 비슷한 수준 찾기 쉬울듯.\n\n튀김옷은 얇고 부드러웠는데,\n뭔가 규...",
+          "author": "오동준",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Toyouke Chaya",
+      "cat": "한식",
+      "lat": 35.027810599999995,
+      "lng": 135.73560039999998,
+      "buzz": 56,
+      "area": "Kamigyo Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "784",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 784건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Varied preparations of bean curd & tofu skin star on the menu at this popular lu",
+      "summary": "Varied preparations of bean curd & tofu skin star on the menu at this popular lunch outpost & store.",
+      "websiteUri": "http://www.toyoukeya.co.jp/shiten.htm",
+      "googleMapsUri": "https://maps.google.com/?cid=15305296941872698520&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-462-3662",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 2:00",
+        "화요일: AM 11:00 ~ PM 2:00",
+        "수요일: AM 11:00 ~ PM 2:00",
+        "목요일: 휴무일",
+        "금요일: 휴무일",
+        "토요일: AM 11:00 ~ PM 2:00",
+        "일요일: AM 11:00 ~ PM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "두부요리 전문점\n관광지 근처 식당이라 큰 기대 없이 방문했으나 음식에 맛과 점원분의 친절함에 감동했습니다.\n\n음식은 메인 요리인 두부부터 무절임까지 모든 음식이 맛있었습니다",
+          "author": "티엔",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "유바동? 유부동? 과 두부요거트 선택. 동행은 유바정식 산택. 개존맛탱. 이 가격에 이런 교토 오반자이를 먹을 수 있다는건 행운이다.\n다만 가성비가 너무너무 뛰어난 나머지 줄이 길다. 3층짜리 건물임에도 워낙 작아서 테이블은 열개 남짓. 회전률이 빠른 메뉴도 아닌 탓에...",
+          "author": "Hojin Bang",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "유부 정식 맛이!!!!!!!\n두번째 방문인데 역시나!\n추운데 한시간이나 줄울 서있었지만\n그래도 맛있게 먹었습니다~^^",
+          "author": "김홍연",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "후시미 치카라노유",
+      "cat": "레스토랑",
+      "lat": 34.957235,
+      "lng": 135.7513186,
+      "buzz": 56,
+      "area": "Fushimi Ward",
+      "price": "¥",
+      "rating": "3.6",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.6 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://chikara-u.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3720645067560006216&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-645-4126",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "일단 사람들이 너무 많아 탕을 제데로 이용할 수 없구요 수건 대여하는데 300엔은 납득하기 힘드네요 노천탕이 있으니 경험 삼아 가보는 것도 나쁘지 않아요",
+          "author": "변종호",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "ㅠㅠㅠㅠ 타투가 있으면 입장이 안 된다고 합니다...",
+          "author": "마그",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "필리핀 아카스리분 너무잘해요 !!",
+          "author": "L",
+          "time": "9달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "츠라라",
+      "cat": "카페",
+      "lat": 35.015007499999996,
+      "lng": 135.7392171,
+      "buzz": 54,
+      "area": "일본 〒604-8417 京都府京都市中京区西ノ京内畑町２２",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4.2",
+      "reviews": "462",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 462건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/kyoto.tsurara/?hl=ja",
+      "googleMapsUri": "https://maps.google.com/?cid=1163935128388046893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-811-3330",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 7:00",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 7:00",
+        "목요일: AM 11:00 ~ PM 7:00",
+        "금요일: AM 11:00 ~ PM 7:00",
+        "토요일: AM 11:00 ~ PM 7:00",
+        "일요일: AM 11:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛있네요 웨이팅은 30분정도 한듯\n다른곳은 죄다 물빙수여가지고 우유빙수인곳 찾다가 왔습니다. 설빙보다 맛있어요\n현지인 맛집인가봐요 줄이 계속생겨요",
+          "author": "deuk (deuk)",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️신선하고 맛있습니다. 1인 1빙수 주문해야하지만 눈꽃얼음이어서 부담스럽지 않았어요. 가격대는 있는 편인데 비주얼이 인상적이고, 맛도 있으니 여행와서 한 번쯤 먹어볼만 하다고 느꼈습니다.\n\n빙수 토핑으로는 망고퓨레 위에 애플망고과육이 올려져있었고 내부에는 망고 잼과 ...",
+          "author": "떠나요",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "바로 옆 1분거리 카레집에서 카레먹다가 구글맵에서 우연히 발견하고 밤빙수 한정으로 팔길래 후식으로 먹으려고 왔어요 일요일 1시쯤 왔는데 웨이팅없이 들어왔구 날이 좀 추웠는데 매장은 히터가 틀어져 있어서 좋았어요 밤과 어울리는 고소한 크림이 덮힌 우유빙수에 페스츄리 같은...",
+          "author": "연뮤즈",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "교토 타워 호텔 애넥스",
+      "cat": "카페",
+      "lat": 34.9880935,
+      "lng": 135.7565816,
+      "buzz": 54,
+      "area": "Shimogyo Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "깔끔한 객실을 갖춘 여유로운 숙박시설로 라운지와 편안한 레스토랑을 이용할 수 있습니다.",
+      "summary": "깔끔한 객실을 갖춘 여유로운 숙박시설로 라운지와 편안한 레스토랑을 이용할 수 있습니다.",
+      "websiteUri": "https://www.kyoto-towerhotel-annex.jp/?utm_source=googlemb&utm_medium=anx",
+      "googleMapsUri": "https://maps.google.com/?cid=876341056588421869&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-343-3111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "다음날 교토를 떠나야 해서 교토역 근처에 1박만 잡은 숙소. 일단 어메니티가 다양하게 구비된 게 마음에 들었고 둘째는 전망. 교토타워가 걸리는 것 없이 한눈에 보이는 풍경이 너무나 아름다웠다!! 방은 트윈에 그래도 좀 움직일 공간이 있었지만...많이 넓진 않음. 그래도...",
+          "author": "Dabin Lyu",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "교토역이랑 가까운곳으로 찾아서 갔는데\n가격도 만족스럽고 직원분들도 친절하셨습니다!\n교토타워뷰 배정 받고싶었는데 이메일을 못찾아서 그냥 갔는데 꼭대기층에 교토타워가 보이는 곳으로 배정해주셨습니다!\n\n방도 좁을줄 알았는데 제 기준엔 좁지 않았고 화장실 앞쪽에 공간이 있어서...",
+          "author": "윤정",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일본 대도시 호텔이라 객실은 좀 작습니다만, 좋습니다. 비누가 없이 물비누와 바디와시 써야해서 조금 불편한 부분이 있기는 합니다만, 요청하면 제공되는지는 모르겠고(요청안했음), 교토역과 가깝고 인근에 편의점도 몇개 있어서 좋습니다.  1층 흡연실은 조금 좁은데, 청소를...",
+          "author": "Louis Seo",
+          "time": "11달 전"
+        }
+      ],
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "쇼잔 리조트 교토",
+      "cat": "일식",
+      "lat": 35.0502263,
+      "lng": 135.7331055,
+      "buzz": 54,
+      "area": "Kita Ward",
+      "price": "¥",
+      "rating": "4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 식당, 수공예 센터, 대나무 숲이 있으며 계절에 따라 매화나무가 피는 강변 리조트입니다.",
+      "summary": "다양한 식당, 수공예 센터, 대나무 숲이 있으며 계절에 따라 매화나무가 피는 강변 리조트입니다.",
+      "websiteUri": "http://www.shozan.co.jp/",
+      "googleMapsUri": "https://maps.google.com/?cid=18221706354620704473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-491-5101",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "숙박을 한 것은 아니고 마이코 공연과 카이세키 그리고 일본정원을 둘러 봤어요~\n좋은 시간이었습니다!",
+          "author": "나홀로999",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "교토시버스 야감 마이코 무용투어로 오게됨\n가이세키는 생선 싫어하는 사람 입장에선 먹을게 적으며 술은 조금 비싸게 팜(700엔)\n밥먹고 가든 산책은 괜찮음\n교토시티투어로 오면 마이코랑 투샷 찍을수 있고 이것저것 물어볼수 있는 시간도 많으나 일본어가 가능해야함",
+          "author": "김성욱",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "꼬들살\n1kg\n\n순대 드셔보세요.",
+          "author": "권혁",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "JPY",
+      "priceLevel": 2
+    },
+    {
+      "name": "라멘장 지구 규모로 생각해라 후시미 본점",
+      "cat": "일식",
+      "lat": 34.945452599999996,
+      "lng": 135.7653003,
+      "buzz": 54,
+      "area": "Fushimi Ward",
+      "price": "¥",
+      "priceRange": "¥1,000~¥2,000",
+      "rating": "4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "진한 육수에 돼지고기를 얹은 푸짐한 라멘을 맛볼 수 있는 깔끔한 라멘 바입니다.",
+      "summary": "진한 육수에 돼지고기를 얹은 푸짐한 라멘을 맛볼 수 있는 깔끔한 라멘 바입니다.",
+      "websiteUri": "https://twitter.com/chikyu_kibo",
+      "googleMapsUri": "https://maps.google.com/?cid=17036863967653855880&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-606-6787",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 2:45, PM 6:00~11:45",
+        "목요일: AM 11:00 ~ PM 2:45, PM 6:00~11:45",
+        "금요일: AM 11:00 ~ PM 2:45, PM 6:00~11:45",
+        "토요일: AM 11:00 ~ PM 2:45, PM 6:00~11:45",
+        "일요일: AM 11:00 ~ PM 9:45"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "라멘 좋아한다면 한번쯤은 들러보는 걸 추천.\n작은걸로 주문해도 우리나라(한국) 기준 보통 이상의 양\n처음 와본다고하면 줄 서있을 때 안내해주는 점원분이 다 알려주십니다! 일본어로!\n꽤 짠편이라 소스는 적게 넣어달라고 하시는 게 좋을 것 같아요!",
+          "author": "카우",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "지로계 안좋아하지만 회사사람이 추천해줘서 갔다옴 스프는 확실히 높은수준의 맛. 면이 카타이해서 호불호가 잇을듯. 보통도 양이 많은편이라 주의\n추가주문을 전부 보통으로 해도 간신히 먹었음ㅋ",
+          "author": "どんどん",
+          "time": "1년 전"
+        },
+        {
+          "rating": 2,
+          "text": "大 시키고 줄 서있는데 알바생이 다 먹을 수 있냐고 하면서 만약에 남기면 사장이 엄청 화낸다고 해서 並로 바꿈. 근데 並인데도 양 엄청 많음. 웬만하면 小 드시길.\n국물은 그냥 기름 그 자체임. 짜기도 엄청 짜고 너무 느끼함. 처음 딱 두 입만 맛있었음. 그리고 사장이...",
+          "author": "학재유",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "JPY"
+    },
+    {
+      "name": "Atelier Kyo Baum",
+      "cat": "카페",
+      "lat": 34.9739712,
+      "lng": 135.7456446,
+      "buzz": 53,
+      "area": "Minami Ward",
+      "price": "¥",
+      "rating": "4.1",
+      "reviews": "534",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 534건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kyobaum.com/atelier/",
+      "googleMapsUri": "https://maps.google.com/?cid=2603343971962770915&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+81 75-585-3795",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: AM 10:00 ~ PM 6:00",
+        "일요일: AM 10:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "기념품 가게에서 자주 보는 교토 아무노 박물관에.\n1층은 기념품이나 씨, 2층은 교토바무의 역사를 아는 전시물, 3층은 레스토랑으로 되어 있습니다.\n2층의 전시물은 매우 알기 쉽고, 실제로 공장 견학도 할 수 있었습니다. 어린이도 즐길 수 있을까.\n\n아침 이른 시간이었...",
+          "author": "なつ",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "녹차밭 & ice 녹차 ￥1,000.-\n이자카야 키노가와 씨에서 점심을 먹은 후 근처의 atelier 교바 아무 3F의 교토 아무 카페에서 차했습니다.\n밤 쿠헨을 사용한 케이크가 여러 종류 있고, 그 중에서 「말차밭」과 차가운 녹차를 부탁했습니다.\n확실히 말차로, 품위...",
+          "author": "mickey (mickey2020)",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "매우 멋진 건물로 1층에 가게\n많은 종류의 과자가 있습니다.\n기념품은 얼마나 사는지 망설일 정도입니다.\n마스킹 테이프도 판매하고 있습니다. 또 귀여운 😍\n2층은 밤쿠헨 공장\n매우 세련된! !\n3층은 카페☕️ 매우 맛있었습니다.\n1개 구이 체험도 하고 있었습니다.\n꼭 ...",
+          "author": "ゆきYUKI",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "JPY",
+      "priceLevel": 2
+    }
+  ]
+}

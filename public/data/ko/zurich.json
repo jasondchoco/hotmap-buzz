@@ -1,0 +1,1192 @@
+{
+  "id": "zurich",
+  "name": "Zurich",
+  "nameKo": "취리히",
+  "lat": 47.3769,
+  "lng": 8.5417,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:14.002Z",
+  "brief": [
+    "<strong>Haus Hiltl</strong>이(가) 취리히에서 Buzz 87으로 가장 뜨겁습니다. <strong>Zeughauskeller</strong> (Buzz 86)과 <strong>Frau Gerolds Garten</strong> (Buzz 80)이 뒤를 잇고 있습니다.",
+    "취리히의 핫존: Sihlstrasse 28, Bahnhofstrasse 28A, Geroldstrasse 23 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "취리히 인기 카테고리: <strong>레스토랑</strong> (7곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Haus Hiltl",
+      "cat": "비건",
+      "lat": 47.373302599999995,
+      "lng": 8.5366792,
+      "buzz": 87,
+      "area": "Sihlstrasse 28",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF70",
+      "rating": "4.6",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 9.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "채소 샐러드, 수프, 지중해식 뷔페 요리, 일품요리를 선보이는 편안하고 쾌적한 식당으로 포장도 가능합니다.",
+      "summary": "채소 샐러드, 수프, 지중해식 뷔페 요리, 일품요리를 선보이는 편안하고 쾌적한 식당으로 포장도 가능합니다.",
+      "websiteUri": "http://hiltl.ch/?utm_source=gmb%20HH%20W&utm_medium=organic&utm_campaign=Website%20Haus%20Hiltl",
+      "googleMapsUri": "https://maps.google.com/?cid=8831837250769917060&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 227 70 00",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "세계에서 가장 오래된 채식레스토랑으로 기네스북에 오른 식당에 갔습니다. 1층에는 접시당 무게를 재고 계산하고 먹거나 가져와서 종업원이 재고 계산서를 쌓아두고 한번에 계산해서 먹는 레스토랑형식 두가지가 있습니다. 분위기가 두곳으로 나누어져 있으니 확인하고 앉아야합니다. ...",
+          "author": "Changhwan Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "셀프로 떠서 무게재서\n계산합니다. 한접시\n적당히 하면 20프랑정도\n맛있습니다.\n채식식당.\n야외에서 유럽의 분위기 느껴보셍.\n홀이랑 야외나 가격은 동일.\n유로도 받아줘요.",
+          "author": "구론산 (L SM)",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식 종류도 많고 맛있습니다. 커피맛도 훌륭해요. 또 가고싶은 곳입니다. 물론 스위스니까 비쌉니다만,,, 좀 적게 담으면 됩니다..ㅠㅡㅠ.. 배고프면 전 coop에서 과일사다놓고 수시로 먹었어요.ㅎㅎ",
+          "author": "KIM떼이",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 3
+    },
+    {
+      "name": "Zeughauskeller",
+      "cat": "레스토랑",
+      "lat": 47.3704208,
+      "lng": 8.5399742,
+      "buzz": 86,
+      "area": "Bahnhofstrasse 28A",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF70",
+      "rating": "4.5",
+      "reviews": "13.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 13.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "참나무 대들보와 오래된 유물로 장식된 15세기 건물에서 스위스 시골 요리와 수제 맥주를 맛볼 수 있습니다.",
+      "summary": "참나무 대들보와 오래된 유물로 장식된 15세기 건물에서 스위스 시골 요리와 수제 맥주를 맛볼 수 있습니다.",
+      "websiteUri": "http://www.zeughauskeller.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=15622472877203166342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 220 15 15",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "큰 기대하고 갈 집은 아니나 52번 소시지는 매콤한 맛이 좋았음. 스위스 물가 감안하면 가격대비 해서 푸짐하게 먹었나 싶지만 그래도 스위스이기에 비쌈. 너무 기대할만한 건 아닌것 같고 스위스라는 점 고려해야함. 한글 메뉴판도 있음",
+          "author": "화수분유",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "중세 유럽식당건물 분위기\n검에 걸린 송아지 스테이크가 메인인데 비싸서 못 먹어본 대신\n송아지 커틀렛 먹어봄 부드럽고 얇은데 튀김옷 바삭함\n스위스라 금액이 비싼거 감안하면 하면 양도 많이주고 괜찮아유",
+          "author": "관리자채널",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있는 슈니첼, 버섯 스푸를 맛 볼 수 있았음. 하우스맥주와 다양한 종류의 맥주까지!! 워낙 사람이 많아 서버가 오는데 좀 기다림이 필요함",
+          "author": "임디지",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Frau Gerolds Garten",
+      "cat": "바",
+      "lat": 47.38566480000001,
+      "lng": 8.5193622,
+      "buzz": 80,
+      "area": "Geroldstrasse 23",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF60",
+      "rating": "4.5",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Eatery serving home-style cuisine in an urban garden setting, with heated tents ",
+      "summary": "Eatery serving home-style cuisine in an urban garden setting, with heated tents in winter, plus bar.",
+      "websiteUri": "http://www.fraugerold.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=4192727051825145946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 78 971 67 64",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:45",
+        "금요일: AM 11:00 ~ PM 11:45",
+        "토요일: AM 11:00 ~ PM 11:45",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "프라이탁 바로 옆 골목으로 들어오면 있는 핫플이에요 :)\n저희는 점심 때 방문했지만 2024년 6월 기준으로 유로컵 중인지 중계 시간에 맞춰오면 함께 대형 TV 보면서 맥주 한잔 할 수 있게 해두었어요.\n요리하시는 분과 서버 분들 모두 친절해요.\n한 쪽에서 주문하고 옆...",
+          "author": "허효은",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "8명이 예약하고 갔는데, 미리 세팅이되어 있어 편하게 맛있는 고기 잘 먹고 왔어요.\n숙성된고기로 직원이 직접 구워주니까 정말 맛있게 먹었어요.^~^",
+          "author": "정기섭",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "프라이탁 옆에 있음. 실내분위기 좋음.....나는 스위스음식은 입에 안맞는듯....하지만 서버들은 너무 친절함👍",
+          "author": "Jaeun",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "더 돌더 그랜드",
+      "cat": "바",
+      "lat": 47.3727455,
+      "lng": 8.5731945,
+      "buzz": 80,
+      "area": "Kurhausstrasse 65",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 레스토랑 2곳, 실내 수영장과 헬스장을 갖춘 스파가 있는 고급스러운 19세기 호텔입니다.",
+      "summary": "세련된 레스토랑 2곳, 실내 수영장과 헬스장을 갖춘 스파가 있는 고급스러운 19세기 호텔입니다.",
+      "websiteUri": "https://www.thedoldergrand.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11112475022291452161&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 456 60 00",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "취리히의 전통있는 고급호텔로 멋진 외관과 전망을 자랑합니다. 골프윙의 주니어 스위트였는데 객실도 270도 뷰를 볼 수 있어서 탁트힌 전망이 아주 좋았습니다. 취리히 다운타운하고 접근성은 떨어지지만 차로 10-20분이면 웬만한 곳은 다 갈수 있었고 BMW complema...",
+          "author": "ANDREW",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "분위기는 전반적으로 좋았음\n아로마 마사지 스파는 기대했던것만큼은 아니였지만\n괜찮았음. 스포츠마사지는 친구가받았는데 기대이상이었다구함. 평일 런치스파 혹은 데이스파로 다음번에 다시 가고싶음",
+          "author": "J J",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히의 전경을 볼 수 있는 최고급 호텔\n새소리가 정말 특별히 아름다웠어요",
+          "author": "김연수",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "mit&ohne kebab",
+      "cat": "테이크아웃",
+      "lat": 47.375850299999996,
+      "lng": 8.516258,
+      "buzz": 77,
+      "area": "Badenerstrasse 248",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF20",
+      "rating": "4.6",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.mitundohne.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4261260713819968479&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:30",
+        "토요일: AM 11:00 ~ PM 11:30",
+        "일요일: AM 11:00 ~ PM 10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "다른 고기류는 없고 닭고기 케밥만 있음\n피타빵을 직접 계속 만드시면서 구워서 그런지 쫄깃하고 속재료 야채들도 신선. 주말에는 내부가 꽉차서 자리날때까지 대기시간이 필요함!",
+          "author": "Ea",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "말해 무엇하리!",
+          "author": "서동현",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "정말 환상적인 케밥집이에요. 가게 안팎으로 항상 줄이 길게 늘어서 있어요. 갓 구운 빵은 정말 맛있었고, 풍미가 가득했어요. 고기도 육즙이 풍부했는데, 닭고기와 소고기가 섞인 콤보를 먹어봤어요. 소스들도 맛을 한층 더 살려줬고, 토핑들도 정말 맛있었어요. 케밥의 모든 ...",
+          "author": "Richa Thaper",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Swiss Chuchi Restaurant",
+      "cat": "레스토랑",
+      "lat": 47.373163899999994,
+      "lng": 8.543659200000002,
+      "buzz": 77,
+      "area": "Rosengasse 10",
+      "price": "CHF",
+      "rating": "4.3",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hotel-adler.ch/swiss-chuchi-restaurant/",
+      "googleMapsUri": "https://maps.google.com/?cid=1831317199510827319&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 266 96 66",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:15",
+        "화요일: AM 11:30 ~ PM 11:15",
+        "수요일: AM 11:30 ~ PM 11:15",
+        "목요일: AM 11:30 ~ PM 11:15",
+        "금요일: AM 11:30 ~ PM 11:15",
+        "토요일: PM 12:00~11:15",
+        "일요일: PM 12:00~11:15"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4시쯤 갔는데 웨이팅 두 팀 있었고, 그렇게 오래 기다리진 않았어요.\n퐁듀는 알콜 빼고 주문했는데 맛있었고, 뢰스티에 송아지요리 곁들인 메뉴가 정~~말 맛있었어요!\n불조절 해준다는 리뷰 봤는데 저희는 안 해줬구,,, 그래도 타기 전에 다 먹어서 문제는 없었음!!\n인종차...",
+          "author": "진혜민",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "스위스 퐁듀 첫 시도였는데 너무 만족했어요! 서버분께 추천받은 전통식 치즈 퐁듀 주문했어요 (4가지 치즈가 들어간) 빵은 기본으로 제공됩니다. 찐 야채와 닭가슴살을 사이드로 주문했는데 두명이서 먹기 적당하고 너무 좋았습니다 추천할게요!",
+          "author": "Jay",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "25년 11월 16일(일), 12시 방문\n- 논알콜 퐁듀(+ 감자, 소고기 추가)\n- 마카로니\n\n우리가 알던 스위스 퐁듀가 아닙니다.\n스위스 여행 중이신 한국분들이 제 리뷰를 보신다면\n가보라고 말씀드리고 싶네요.\n\n정말 맛있게 먹었어요.\n후회 안하실거예요.",
+          "author": "채히입니다",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Samigo Amusement",
+      "cat": "브런치",
+      "lat": 47.3588617,
+      "lng": 8.537022,
+      "buzz": 74,
+      "area": "Mythenquai 59",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip lakeside eatery serving global fare including small plates, burgers & pizza,",
+      "summary": "Hip lakeside eatery serving global fare including small plates, burgers & pizza, plus Sunday brunch.",
+      "websiteUri": "https://samigo.ch/de/garden-restaurant/",
+      "googleMapsUri": "https://maps.google.com/?cid=7584982947263159334&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 405 61 61",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:30 ~ PM 9:00",
+        "목요일: AM 11:30 ~ PM 9:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 11:30 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "레스토랑이 멋진 위치에 있습니다. 음식도 맛있습니다.  취리히 핫플입니다.  저녁에 클럽을 경험하시는 것을 추천합니다.  취리히에서 재미있게 놀아보세요.",
+          "author": "Firstman",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진 저녁이었어요! 음식도 훌륭했고 분위기도 좋았지만, 무엇보다 서비스가 최고였어요. 담당 서버였던 이반은 정말 세심하고 꼼꼼하게 모든 걸 챙겨줬어요. 덕분에 편안하고 즐거운 시간을 보낼 수 있었어요. 정말 만족스러웠고 꼭 다시 방문할 거예요.",
+          "author": "From Ann With Love",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호숫가 바로 앞에 위치한 멋진 레스토랑으로, 넓은 야외 테라스와 특별한 바가 있는 넓은 실내 공간을 자랑합니다.\n멋진 이벤트도 정기적으로 개최됩니다.\n많은 인플루언서들에게도 잘 알려져 있죠... :-)",
+          "author": "Emanuelle",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ruby Mimi Hotel & Bar",
+      "cat": "레스토랑",
+      "lat": 47.376198599999995,
+      "lng": 8.5410802,
+      "buzz": 73,
+      "area": "Beatenpl. 4",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "편안한 객실을 갖춘 고풍스러운 호텔로 일부 객실에는 발코니가 있으며 영화 라운지와 24시간 바를 이용할 수 있습니다.",
+      "summary": "편안한 객실을 갖춘 고풍스러운 호텔로 일부 객실에는 발코니가 있으며 영화 라운지와 24시간 바를 이용할 수 있습니다.",
+      "websiteUri": "https://www.ruby-hotels.com/hotels-destinations/zurich/ruby-mimi",
+      "googleMapsUri": "https://maps.google.com/?cid=10005259597738783714&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 244 10 60",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "침구가 편하고 위치가 좋음.\n전체적으로 어둡고 칠한 분위기의 호텔로\n정말 \"휴식\"하는 기분을 느낄 수 있음.\n\n층마다 무료로 티백, 탄산수, 뜨거운물 등을 무제한 사용할 수 있는 탭바가 있어서 너무 잘 이용했고\n침구가 특히 매우매우 포근했음 (호텔도 자랑하는 부분)\n\n...",
+          "author": "Bonnie Choi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히 중앙역과 매우 가깝고 현대적인 시설이 좋음. 객실 엄청 깨끗",
+          "author": "Sukhoon Oh",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "많은 리뷰에서 언급 된 것과 같이 호텔 룸은 많이 작은 편입니다만 호텔 위치가 너무 좋았어요. 아래 레스토랑도 맛있었고 분위기도 좋고 직원들 모두 친절했어요. 첫날 얼리 체크인 하기에도 많이 이른 시작이였음에도 불구하고 편의봐주었고 레잇 체크아웃도 해주셨네요. 덕분에 ...",
+          "author": "Sucong Hwang",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restaurant Volkshaus",
+      "cat": "레스토랑",
+      "lat": 47.3755922,
+      "lng": 8.527135,
+      "buzz": 71,
+      "area": "Stauffacherstrasse 60",
+      "price": "CHF",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 4.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1910년에 설립된 다목적 공연장으로 음악 및 드라마 이벤트가 열리는 극장과 레스토랑, 바가 있습니다.",
+      "summary": "1910년에 설립된 다목적 공연장으로 음악 및 드라마 이벤트가 열리는 극장과 레스토랑, 바가 있습니다.",
+      "websiteUri": "https://www.restaurantvolkshaus.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=8808000689993093873&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 242 11 55",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: AM 9:00 ~ AM 12:00",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 1:00",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "아쉽게도 폴크하우스는 다소 실망스러웠습니다. 발레 '백조의 호수'는 아름다웠지만, 티켓 확인도 제대로 하지 않았고, 공연장은 거의 텅 비어 있었으며, 음료 가격은 너무 비쌌습니다.",
+          "author": "K",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식은 훌륭했고 분위기는 세련되게 꾸며져 아늑했습니다.",
+          "author": "Katharina T",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "폴크하우스 방문은 정말 즐거웠습니다! 꼭 추천하고 싶어요. 음식도 맛있었고, 서비스도 친절했고, 분위기도 아름다웠습니다. 조용하고 아늑해서 대화하기에 딱 좋았어요. 천장이 높았지만, 오래된 전차 벽을 활용해서 각자만의 공간을 만들어 프라이버시를 확보해 놓은 점이 인상적...",
+          "author": "Philipp",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "25아워스 호텔 암 하우프트반호프",
+      "cat": "바",
+      "lat": 47.380297,
+      "lng": 8.5285875,
+      "buzz": 69,
+      "area": "Langstrasse 150",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "역 전망의 트렌디한 부티크 호텔로 레반트식 레스토랑, 아늑한 바, 미니와 자전거 대여 서비스를 이용할 수 있습니다.",
+      "summary": "역 전망의 트렌디한 부티크 호텔로 레반트식 레스토랑, 아늑한 바, 미니와 자전거 대여 서비스를 이용할 수 있습니다.",
+      "websiteUri": "http://www.25hours-hotels.com/zurich-langstrasse",
+      "googleMapsUri": "https://maps.google.com/?cid=11851674631488653027&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 576 50 00",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "취리히 숙소 여기 정하기 잘한 거 같아요.\n역 가깝고 방 이쁘고 깔끔하고 침대 푹신, 이불도 푹신해서 일어나기 힘들 정도. 센스& 위트 넘쳐요 ㅋ\n직원들도 적당히 친절하고 조식도 맛있어요.\n조식은 뷔페 외에도 테이블에 있는 메뉴에서\n카푸치노, 요일별 요리 등 시킬 수 ...",
+          "author": "Bomi Jo",
+          "time": "7달 전"
+        },
+        {
+          "rating": 2,
+          "text": "객실 분위기 및 직원은 친절하나, 객실이 조금 낡고 배수가 시원하게 되지 않음. 기차소음 들림. 주변 클럽 등 유흥지역이라 새벽까지 시끄럽고, 안전한 느낌 없음. 하우스키핑도 해달라고 걸어놨는데, 하우스키핑 푯말 뒤집어 놓고 청소 안해주는 경우도 있었음. 조식 종류 다...",
+          "author": "HSH",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "힙스터들이 많이 있는 곳에 위치한 호텔이다.\n중앙역에서 걸어서 갈 수 있고 호텔에 비치된 지도로 동네를 산책하며 둘러보기 좋다.\n호텔 룸 내에 프라이탁 가방이 있어서 자유롭게 사용할 수 았고, 폴라로이드 커메라도 필름한통과 함께 사용할수 있게 놓여있다.\n\n룸 컨디션이 ...",
+          "author": "Geunha Park",
+          "time": "7년 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "리트베르크 박물관",
+      "cat": "카페",
+      "lat": 47.3589294,
+      "lng": 8.530225,
+      "buzz": 68,
+      "area": "Gablerstrasse 15",
+      "price": "CHF",
+      "rating": "4.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "19세기 별장과 현대적인 유명 증축 건물에 유럽 이외 지역의 예술작품이 전시되어 있습니다.",
+      "summary": "19세기 별장과 현대적인 유명 증축 건물에 유럽 이외 지역의 예술작품이 전시되어 있습니다.",
+      "websiteUri": "https://rietberg.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=11440481731248290717&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 415 31 31",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: AM 10:00 ~ PM 5:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 5:00",
+        "금요일: AM 10:00 ~ PM 5:00",
+        "토요일: AM 10:00 ~ PM 5:00",
+        "일요일: AM 10:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "내부가 매력적으로 깔끔하게 잘 정돈되어있으며 아트샵에서 판매하는 물건,책들이 다양해서 구경하는 재미가 쏠쏠! 아시안관련 유물들이 많아 흥미로웠고 주변에 산책하기 좋은 공원이 있어서 더 좋았어요",
+          "author": "Ea",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "좋았음 다만 한국관에 없다는게 아쉽다\n그리고 동해 표시할때 재팬해라고 표시쫌,안했으면...",
+          "author": "Yomi Kimi",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아프리카 및 동양의 유물이 전시되어 있습니다. 주로 독일어로 설명이 되어있지만 영어로 된 안내서가 잘 비치되어 있습니다. 특히 불교관련 유물이 많았고 특별전으로 악마를 주재로 한 그림 및 가면이 흥미롭더군요. 인도그림도 쉽게 보지 못하는 전시였습니다. 사람마다 관심사가...",
+          "author": "김수영",
+          "time": "7년 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Babu's",
+      "cat": "브런치",
+      "lat": 47.3731034,
+      "lng": 8.5343354,
+      "buzz": 68,
+      "area": "Löwenstrasse 1",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF30",
+      "rating": "4.4",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern flavors combine on the light menu of this sophisticated cafe serving espr",
+      "summary": "Modern flavors combine on the light menu of this sophisticated cafe serving espresso drinks.",
+      "websiteUri": "http://babus.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=9462823063812511376&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 307 10 10",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 6:00",
+        "화요일: AM 7:00 ~ PM 6:00",
+        "수요일: AM 7:00 ~ PM 6:00",
+        "목요일: AM 7:00 ~ PM 6:00",
+        "금요일: AM 7:00 ~ PM 6:00",
+        "토요일: AM 8:00 ~ PM 6:00",
+        "일요일: AM 9:00 ~ PM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "우선 음료는 말차라떼와 티 그리고 에스프레소를 주문함. 다른 음료는 무난하지만 말차라떼는 물에다가 말차가루 탄 느낌으로 맛이 밍밍했음.\n\n또한 치즈케익과 빵을 시켰는데 맛있었음.\n\n직원분들은 매우 친철하심. 웃는얼굴로 대답을 잘 해주심.",
+          "author": "김현석",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히 놀러와서 맛집찾다가 와봤어요~QR코드로 메뉴보기와 주문도 편리합니다.\n음식과 음료도 상당히 맛있네요:)",
+          "author": "_지젤",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "야외좌석 좋고 카푸치노 맛있어효",
+          "author": "김또또",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Baur au Lac",
+      "cat": "레스토랑",
+      "lat": 47.367301,
+      "lng": 8.539371000000001,
+      "buzz": 65,
+      "area": "Talstrasse 1",
+      "price": "CHF",
+      "rating": "4.6",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "1844년에 지어진 운하 전망의 웅장한 고급 호텔로 호화로운 객실, 스위트룸, 우아한 레스토랑 4곳이 있습니다.",
+      "summary": "1844년에 지어진 운하 전망의 웅장한 고급 호텔로 호화로운 객실, 스위트룸, 우아한 레스토랑 4곳이 있습니다.",
+      "websiteUri": "https://www.bauraulac.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=11054400127337865529&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 220 50 20",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아름다운 분위기 속에서 맛있는 애프터눈 티를 즐겼습니다. 리셉션에서 따뜻하게 맞아주셔서 정말 감사했습니다. 사무엘 빌란더 씨께서 친절하게 서비스를 제공해주셨고, 그의 전문적인 모습과 따뜻한 환대에 깊은 감명을 받았습니다. 다시 한번 진심으로 감사드립니다.\n\n피터와 바바...",
+          "author": "Peter Meyer",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "바우어 오 라크에서의 숙박은 정말 특별했습니다. 도착하는 순간부터 진심 어린 환영과 세심한 배려, 그리고 놀라운 따뜻함과 전문성을 느낄 수 있었습니다.\n\n객실은 아름답고 깨끗했으며, 믿을 수 없을 만큼 편안했습니다. 모든 디테일 하나하나가 세심하게 준비되어 있었습니다....",
+          "author": "Guy Estoppey",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "فندق Baur au Lac جميل جدًا، نظيف ومرتب ويعكس مستوى راقٍ من العناية بالتفاصيل.\nأعجبتني كثيرًا خدمة حمل الشنط، حيث كان الموظفون في غاية الاحترافية واللط...",
+          "author": "Mohammed",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald’s",
+      "cat": "레스토랑",
+      "lat": 47.3767013,
+      "lng": 8.5403486,
+      "buzz": 65,
+      "area": "Bahnhofplatz 5",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF20",
+      "rating": "3.7",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.7 · 리뷰 4.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com/ch/fr-ch/location/z-rich-bahnhofplatz/780077.html?gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTYtH6rTm0Ddqgh4oFcui3wEvmff2RMGfpEc0j3XvWmMOn-tLJxr0EcaAoE_EALw_wcB?utm_source=google&utm_medium=Yext&utm_campaign=780077",
+      "googleMapsUri": "https://maps.google.com/?cid=11739285656891700590&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 211 80 70",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 1:00",
+        "화요일: AM 8:00 ~ AM 1:00",
+        "수요일: AM 8:00 ~ AM 1:00",
+        "목요일: AM 8:00 ~ AM 3:00",
+        "금요일: AM 8:00 ~ AM 6:00",
+        "토요일: AM 8:00 ~ AM 7:00",
+        "일요일: AM 9:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "역 근처 맥날 나쁘지 않았음. 스위스 물가에 적응하다보니 버거세트 2만원 넘는 맥날이 선녀같음. 치킨 윙 5~6 조각에 10 프랑 좀 안 했던것 같은데 스위스 치고 가성비 좋다고 생각",
+          "author": "sue",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히 중앙역 바로 앞에 있어서 기차기다리며 이용하기 좋음. 깨끗. 직원들도 친절.",
+          "author": "YT Kim",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "맥날이 그렇져 뭐. 근데 스위스에서만 먹을 수 있는 라클렛 버거라길래 먹어봤는데....현지인들 다 빅맥 등등 다른거 먹는 이유가 있네요. 그리 맛 있지않음ㅋㅋㅋㅋ",
+          "author": "Chan Hyeon Park",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Europaallee",
+      "cat": "레스토랑",
+      "lat": 47.3776637,
+      "lng": 8.534512399999999,
+      "buzz": 63,
+      "area": "Europaallee",
+      "price": "CHF",
+      "rating": "4.4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "부티크, 카페, 트렌디한 레스토랑이 있고 다양한 행사가 열리는 현대적인 복합 쇼핑 시설입니다.",
+      "summary": "부티크, 카페, 트렌디한 레스토랑이 있고 다양한 행사가 열리는 현대적인 복합 쇼핑 시설입니다.",
+      "websiteUri": "http://www.europaallee.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=14237476507968471391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 9:30",
+        "화요일: AM 6:00 ~ PM 9:30",
+        "수요일: AM 6:00 ~ PM 9:30",
+        "목요일: AM 6:00 ~ PM 9:30",
+        "금요일: AM 6:00 ~ PM 9:30",
+        "토요일: AM 7:30 ~ PM 9:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "취리히역 앞에 있는 쇼핑몰 다양한 매장이 있네요.",
+          "author": "Samuel OH",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히의 유로팔레는 도시적인 스타일과 스위스의 매력이 완벽하게 어우러진 활기차고 현대적인 지역입니다. 세련된 건축물과 깨끗한 거리에 카페, 상점, 레스토랑이 어우러져 있어 탐험할 거리가 풍성합니다. 커피를 마시거나, 친구를 만나거나, 그냥 지나가는 사람들을 구경하기에도...",
+          "author": "Onlysterbsli",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "유로팔레(Europaallee)는 취리히의 현대적인 면모를 보여주는 곳으로, 중앙역(취리히 중앙역)에서 몇 걸음 떨어진 곳에 위치한 세련되고 현대적인 쇼핑센터입니다. 안에는 스포츠 및 아웃도어 매장, 복싱 체육관, 스타벅스 등 다양한 매장이 있습니다.\n\n몰을 거닐며 다...",
+          "author": "Tasha (AutismFamilyTravelGuide)",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Luigia Zurich",
+      "cat": "이탈리안",
+      "lat": 47.3704873,
+      "lng": 8.5354656,
+      "buzz": 61,
+      "area": "Talstrasse 61",
+      "price": "CHF",
+      "priceRange": "CHF20~CHF80",
+      "rating": "4.1",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 3.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.luigia.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=1331206940435164944&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 700 22 22",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 2:00, PM 6:00~10:30",
+        "화요일: AM 11:30 ~ PM 2:00, PM 6:00~10:30",
+        "수요일: AM 11:30 ~ PM 2:00, PM 6:00~10:30",
+        "목요일: AM 11:30 ~ PM 2:00, PM 6:00~10:30",
+        "금요일: AM 11:30 ~ PM 2:00, PM 6:00~11:00",
+        "토요일: PM 12:00~11:00",
+        "일요일: PM 12:00~10:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저희는 취리히에서 살며 일하는 딸을 만나러 왔습니다.\n도시의 전략적인 위치에 자리 잡은 이 아름다운 곳을 발견하게 되어 정말 기뻤습니다.\n모든 직원의 따뜻한 환대와 친절함, 세심한 배려, 청결함, 손님이 가득 찼음에도 불구하고 신속한 서비스, 그리고 맛있는 음식까지 모...",
+          "author": "dr.Army_Italy",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "취리히에서 제가 가장 좋아하는 이탈리아 음식점 중 하나예요! 피자는 정말 맛있고 폭신폭신하고, 파스타와 샐러드도 훌륭해요!\n\n이번에는 가벼운 점심을 먹으러 갔어요. 직원분들도 항상 친절하시고요. 워낙 인기가 많아서 예약 없이 가시면 조금 기다리셔야 할 수도 있어요!\n\n...",
+          "author": "Sabrina Scherer",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 게 순조롭게 진행되었고 품질도 훌륭했습니다. 정말 정통적인 경험을 할 수 있었고, 특히 제대로 된 오리지널 마리나라 소스를 발견해서 정말 감명받았습니다. 제가 진짜 이탈리아 피자집을 평가할 때 항상 기준이 되는 게 바로 마리나라 소스인데, 제대로 하는 곳은 거의 ...",
+          "author": "Dhruv Gupta",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seebad Enge",
+      "cat": "바",
+      "lat": 47.361633999999995,
+      "lng": 8.5367532,
+      "buzz": 58,
+      "area": "Mythenquai 9",
+      "price": "CHF",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "호수변 리조트에 있는 야외 바로 나무 데크가 있고 여름에 개장하며 바비큐와 간식거리를 제공합니다.",
+      "summary": "호수변 리조트에 있는 야외 바로 나무 데크가 있고 여름에 개장하며 바비큐와 간식거리를 제공합니다.",
+      "websiteUri": "http://www.seebadenge.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=1457114483756530746&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 201 38 89",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "훌륭한 서비스와 잘 관리된 보트!\n직원들은 매우 친절하고 승객들에게 깊은 이해를 보여줍니다. 보트는 항상 완벽하고 깨끗한 상태를 유지하며, 블루투스 시스템이 장착되어 있어 언제든 원하는 음악을 즐길 수 있습니다. 바람이 부는 날에도 안전하고 쾌적한 항해를 위한 충분한 ...",
+          "author": "Arugan",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호수의 기슭에 있어, 현지의 사람들이 푹 편안하게 오는 느낌의 물가 명소였어요~😌 아침부터 수영하는 사람도 있으면, 덱 의자에서 한가로이 독서하고 있는 사람도 있고, 공기가 어쨌든 기분 좋다! 관광지라고 하는 것보다 「생활」에 가까운 분위기가 있어, 여행의 도중에 이...",
+          "author": "Yusuke",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Seebad Enge는 남녀 혼성 및 여성 전용 시설을 제공하며, 두 시설 모두 호수와 바로 연결되어 있습니다. 44m 길이의 호수변 산책로는 나무 판자로 깔려 있습니다. 취리히 호수와 호숫가, 그리고 수평선 위로 솟아오른 알프스의 전망을 감상하실 수 있습니다. 시아츠...",
+          "author": "Andrea Carrara",
+          "time": "11달 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "호텔 올드 타운",
+      "cat": "스테이크",
+      "lat": 47.37368310000001,
+      "lng": 8.543581399999999,
+      "buzz": 54,
+      "area": "Niederdorfstrasse 19",
+      "price": "CHF",
+      "rating": "4.3",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "고기와 해산물 요리를 푸짐하게 먹을 수 있는 소박한 레스토랑으로 한정된 시즌에만 운영되는 테라스가 있습니다.",
+      "summary": "고기와 해산물 요리를 푸짐하게 먹을 수 있는 소박한 레스토랑으로 한정된 시즌에만 운영되는 테라스가 있습니다.",
+      "websiteUri": "https://www.steakhouse-oldtown.ch/",
+      "googleMapsUri": "https://maps.google.com/?cid=4118669160424482622&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 43 321 84 84",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:30",
+        "토요일: AM 10:00 ~ PM 11:30",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "중앙역에서 가까워서 지도 보면서 바로 찾아 올 수 있고 방의 채광도 너무 좋고 깔끔하며 방에 4인 테이블과 냉장고,그리고 세면대가 있습니다. 화장실과 샤워시설은 방밖에 있지만 이용하기에 전혀 불편함이 없었고 작지만 엘레베이터도 있어서 저는 5층이라 타고 다녔어요.\n2층...",
+          "author": "n 981004 (맑음)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "스테이크는 맛있어요 근데 종업원 개 불친절\n서빙 개같이받아놓고 팁달라고 난리 절대안줌 주고싶은 마음이 없음 다시오면 절대안옴",
+          "author": "소리튜브",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "3가지 메인디쉬 모두 다 맛있었습니다!! 중앙역에서도 멀지않고 또 가고싶어요",
+          "author": "SB L",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CHF",
+      "priceLevel": 3
+    },
+    {
+      "name": "Swiss Casino Zürich",
+      "cat": "바",
+      "lat": 47.373253899999995,
+      "lng": 8.532750499999999,
+      "buzz": 54,
+      "area": "Gessnerallee 3/5",
+      "price": "CHF",
+      "rating": "3.9",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 2.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "블랙잭, 포커, 룰렛을 즐길 수 있는 테이블과 슬롯머신, 칵테일 바가 있는 카지노입니다.",
+      "summary": "블랙잭, 포커, 룰렛을 즐길 수 있는 테이블과 슬롯머신, 칵테일 바가 있는 카지노입니다.",
+      "websiteUri": "https://www.swisscasinos.ch/zuerich",
+      "googleMapsUri": "https://maps.google.com/?cid=11999385423683890357&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 43 330 30 30",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 4:00",
+        "화요일: AM 11:00 ~ AM 4:00",
+        "수요일: AM 11:00 ~ AM 4:00",
+        "목요일: AM 11:00 ~ AM 4:00",
+        "금요일: AM 11:00 ~ AM 6:00",
+        "토요일: AM 11:00 ~ AM 6:00",
+        "일요일: AM 11:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "깔끔한 시설과 여유로운 공간, 적절히 친절한 직원들. 가볍게 플레이하기에 무난한 카지노. 빅게임에서는 딜러들의 플레이가 돋보이며 다수가 잃는 느낌. 소액 플레이 추천함. 참고로 저는 소액으로 룰렛에서 이기고 감.",
+          "author": "이창재",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "입장료 5스위스프랑\n음료는 돈내고 사먹어야함.\n2층 슬롯머신 3층은 포카 등 테이블게임\n사람이 많지 않고\n시내중심가 있어 트램타고 접근성 좋음\n슬롯기계는 신기계가 별로 없고\n2.64프랑으로 450프랑 따는걸 봤고\n나는 400프랑 다잃음.",
+          "author": "ERICATTURE遊仙",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "블랙잭이랑 머신하기에 좋다. 친절하고. 주말엔 사람이 많지만 이곳은 취리히에 오아시스 같은곳 !",
+          "author": "pangu jo",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "CHF",
+      "priceLevel": 2
+    },
+    {
+      "name": "Grand Café Lochergut",
+      "cat": "카페",
+      "lat": 47.375808,
+      "lng": 8.516991599999999,
+      "buzz": 48,
+      "area": "Badenerstrasse 230",
+      "price": "CHF",
+      "priceRange": "CHF10~CHF60",
+      "rating": "4",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 1.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Smart eatery serving Mediterranean & Middle Eastern specialties. plus cocktails,",
+      "summary": "Smart eatery serving Mediterranean & Middle Eastern specialties. plus cocktails, wine & beer.",
+      "websiteUri": "https://www.lochergut.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=17510662514057334056&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+41 44 212 13 14",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 11:00",
+        "화요일: AM 7:30 ~ PM 11:00",
+        "수요일: AM 7:30 ~ PM 11:00",
+        "목요일: AM 7:30 ~ PM 11:00",
+        "금요일: AM 7:30 ~ AM 12:00",
+        "토요일: AM 9:00 ~ AM 12:00",
+        "일요일: AM 9:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아침에 에어비앤비에서 나가기 전에 카푸치노 두 잔과 오트밀크를 마셨어요. 직원들이 미소 짓고 있는 아늑한 카페였어요. 화장실도 깨끗하고 서비스도 좋았어요.",
+          "author": "Vishal Kumarr Chadha",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기가 좋아요. 메뉴에 알레르기 유발 물질 표시가 되어 있어서 알레르기나 식품 불내증이 있는 분들에게 좋습니다.",
+          "author": "Cristina Cayo Ascencio",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "직원들의 불친절한 응대에 불쾌감을 느꼈습니다. 식당에 들어서자마자 아무도 우리를 신경 쓰지 않아서, 예약석 표시가 없는 테이블에 직접 앉았습니다. 그러자 직원이 예약석이라며 앉을 수 없다고 강압적으로 말했습니다. 식당 안에는 몇몇 손님 외에는 거의 비어 있었고, 이미 ...",
+          "author": "Lhamo",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CHF",
+      "priceLevel": 2
+    }
+  ]
+}

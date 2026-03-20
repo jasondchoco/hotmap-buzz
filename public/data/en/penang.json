@@ -1,0 +1,1318 @@
+{
+  "id": "penang",
+  "name": "Penang",
+  "nameKo": "페낭",
+  "lat": 5.4164,
+  "lng": 100.3327,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:18.580Z",
+  "brief": [
+    "<strong>Nasi Kandar Deen Mutiara</strong> is the hottest in Penang with Buzz 90. <strong>Deens Maju Nasi Kandar</strong> (Buzz 87) and <strong>Fu Er Dai</strong> (Buzz 78) follow closely.",
+    "Hot zones in Penang: 10050 George Town, 10300 George Town. <strong>2</strong> places with Buzz 80+.",
+    "Top category in Penang: <strong>Restaurant</strong> (9 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Nasi Kandar Deen Mutiara",
+      "cat": "Indian",
+      "lat": 5.4200365,
+      "lng": 100.3304125,
+      "buzz": 90,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.9",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 7.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=100078127990611",
+      "googleMapsUri": "https://maps.google.com/?cid=14589075881689130050&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 11-1683 9597",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Tuesday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Wednesday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Thursday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Friday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Saturday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM",
+        "Sunday: 4:00 – 8:00 PM, 11:00 PM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Deen Mutiara at Jalan Hutton is definitely worth the wait. Queuing for around 15–30 minutes seems normal here, especially during peak hours, but the f...",
+          "author": "R. Rahman",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Always full, busy, spilling out on to the pavement. I soon realised why. The array of food for the Nasi Kandar is stunning and the flavours are amazin...",
+          "author": "dominic dear",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Deen Mutiara in Penang\n\n✅ What’s good\n1.\tGood food, tasty flavours\nMany reviews praise the nasi kandar here. The curries are described as “pekad dan s...",
+          "author": "Share Share",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Deens Maju Nasi Kandar",
+      "cat": "Indian",
+      "lat": 5.409731799999999,
+      "lng": 100.32812489999999,
+      "buzz": 87,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.4",
+      "reviews": "11.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 11.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 11.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular street stand known for nasi kandar, a traditional local favorite of rice",
+      "summary": "Popular street stand known for nasi kandar, a traditional local favorite of rice & curries.",
+      "websiteUri": "https://deensmajunasikandar.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=10695873230660177324&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-425 2421",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 9:30 PM",
+        "Tuesday: 12:00 – 9:30 PM",
+        "Wednesday: 12:00 – 9:30 PM",
+        "Thursday: 12:00 – 9:30 PM",
+        "Friday: Closed",
+        "Saturday: 12:00 – 9:30 PM",
+        "Sunday: 12:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We tried their nasi kandar with ayam goreng, udang kari, ayam bawang, and kubis goreng, and everything tasted good. The highlight was definitely the k...",
+          "author": "Norain Ishak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Be prepared to queue if you want to savour nasi kandar from this viral spot. Touted as one of the best, had to endure standing in the heat for 35 minu...",
+          "author": "Brian Wood",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Quite disappointed with the flavors. The curry itself and chicken didnt satisfy our appetite. The place is so popular always got long queu but once is...",
+          "author": "Bea G.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Fu Er Dai",
+      "cat": "Chinese",
+      "lat": 5.4231416999999995,
+      "lng": 100.3327422,
+      "buzz": 78,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.fuerdai.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8547714501937019095&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-251 9289",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:30 AM – 2:00 PM",
+        "Tuesday: 6:30 AM – 2:00 PM",
+        "Wednesday: 6:30 AM – 2:00 PM",
+        "Thursday: 6:30 AM – 2:00 PM",
+        "Friday: 6:30 AM – 2:00 PM",
+        "Saturday: 6:30 AM – 2:00 PM",
+        "Sunday: 6:30 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited Fu Er Dai Dim Sum in Georgetown for a weekend lunch and had a really enjoyable experience.\n\nUpon arrival, you’ll need to get a queue number fr...",
+          "author": "Joyce C",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fu Er Dai 富二代 is a popular daytime dim sum spot that blends classic and creative Cantonese delights. Known for its handmade siu mai, molten lava buns,...",
+          "author": "Albert Khor",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you ever get the chance to visit Penang, I highly recommend trying dim sum at this place—honestly, it’s amazing. Everything is so delicious, and ea...",
+          "author": "meevents phuket",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Fu Er Dai 富二代",
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "JEN Penang Georgetown by Shangri-La",
+      "cat": "Restaurant",
+      "lat": 5.4135330999999995,
+      "lng": 100.3303217,
+      "buzz": 78,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Warmly furnished quarters in a relaxed hotel offering a stylish restaurant & a c",
+      "summary": "Warmly furnished quarters in a relaxed hotel offering a stylish restaurant & a casual bar.",
+      "websiteUri": "https://www.shangri-la.com/en/hotels/jen/penang/georgetown/",
+      "googleMapsUri": "https://maps.google.com/?cid=17619498295263026695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 2622",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I truly enjoyed my stay at JEN Penang Georgetown by Shangri-La during my March'26 visit to Penang, Malaysia. The hotel offers excellent hospitality, a...",
+          "author": "Ravish Kumar",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had a lovely stay at JEN Penang Georgetown by Shangri-La over the weekend for Ramadhan with my girlfriends and it was truly a memorable experience.\n...",
+          "author": "Lynda Sweg",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing experience during my stay at JEN Penang. The hospitality and professionalism of the staff truly stood out.\nSpecial thanks to Subbiah ...",
+          "author": "Thulasidas Vasudevan",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Penang Road Famous Teochew Chendul",
+      "cat": "Restaurant",
+      "lat": 5.4169206,
+      "lng": 100.3308922,
+      "buzz": 77,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.1",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 8.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.chendul.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=1919079046689931450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 6002",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 6:00 PM",
+        "Tuesday: 9:00 AM – 6:00 PM",
+        "Wednesday: 9:00 AM – 6:00 PM",
+        "Thursday: 9:00 AM – 6:00 PM",
+        "Friday: 9:00 AM – 6:00 PM",
+        "Saturday: 9:00 AM – 6:00 PM",
+        "Sunday: 9:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Highly recommend eating in the restaurant beside, if you can find a seat despite it’s chaotic nature.\n\nThe char Kuey teow is above average in taste, n...",
+          "author": "John Lim",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I enjoyed Penang Road Famous Teochew Chendul for its refreshing, nostalgic flavours. The pandan jelly is smooth, the gula melaka is nicely balanced, a...",
+          "author": "Live and let live",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I knew this place from social media because it went really viral. People said you have to try this Penang Road Famous Cendol before you can say you’ve...",
+          "author": "unixcornz",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tai Tong Restaurant",
+      "cat": "Chinese",
+      "lat": 5.417711800000001,
+      "lng": 100.33352839999999,
+      "buzz": 77,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.3",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/taitongrestaurantpenang",
+      "googleMapsUri": "https://maps.google.com/?cid=11216152122792238941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-774 6625",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM",
+        "Wednesday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM",
+        "Thursday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM",
+        "Friday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM",
+        "Saturday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM",
+        "Sunday: 6:30 AM – 2:00 PM, 6:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An amazing experience. I had heard the food was great, so I decided to try it, even though it was my first time in this type of place. At first I wasn...",
+          "author": "Michal Wisniewski",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Was staying around the area and saw that this place is always packed. So, decided to give it a try (both for breakfast & dinner). There is usually que...",
+          "author": "Maharani",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Selling variety of Dim Sum, taste average.\n\nThe most outstanding one definitely goes to their Egg Tart, least sweet and least milky custard.\n\nPricing ...",
+          "author": "小葡萄",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The TOP Penang, Theme Park Penang",
+      "cat": "Bar",
+      "lat": 5.4144543999999994,
+      "lng": 100.32954959999999,
+      "buzz": 76,
+      "area": "10000 George Town",
+      "price": "RM",
+      "rating": "4.3",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Theme park & glass skywalk in a high tower, featuring rope trails, an aquarium &",
+      "summary": "Theme park & glass skywalk in a high tower, featuring rope trails, an aquarium & model dinosaurs.",
+      "websiteUri": "https://thetop.com.my/",
+      "googleMapsUri": "https://maps.google.com/?cid=8676810005730272390&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 17-289 0366",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited The TOP in Penang, and it is a fun and family friendly attraction with plenty to do for all ages. The complex has multiple levels of activitie...",
+          "author": "Zhang Qingye",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We’re a group of four friends and visited The TOP Penang. A must-visit attraction is the Sky Bridge Glass Walk.\n\nThe most amazing part is walking high...",
+          "author": "shar mini",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited The TOP Penang in George Town and it was one of the most entertaining and activity packed places I went to during my trip. What I like most ...",
+          "author": "Ayo Cordova",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cheong Fatt Tze - The Blue Mansion",
+      "cat": "Restaurant",
+      "lat": 5.4214508,
+      "lng": 100.33489340000001,
+      "buzz": 76,
+      "area": "10200 George Town",
+      "price": "RM",
+      "rating": "4.4",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic rooms & suites, some with plunge pools, in a quaint property offering a ",
+      "summary": "Classic rooms & suites, some with plunge pools, in a quaint property offering a fusion restaurant.",
+      "websiteUri": "http://www.cheongfatttzemansion.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=959092630069991632&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-262 0006",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the moment we arrived, the staff were very kind and helpful. Staying for two nights, we wished we could have stayed longer. The room was great, e...",
+          "author": "Frankie Thatcher",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a review regarding the guided tour, not the hotel.\n\nI made a reservation for the guided tour online, fuss free experience. Gather at the entra...",
+          "author": "J Huey C",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful room and excellent service.\nWe stayed in the Old Kitchen room, which had a jacuzzi, and we were also able to relax in the space jus...",
+          "author": "in sr",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hameediyah Restaurant",
+      "cat": "Indian",
+      "lat": 5.41864,
+      "lng": 100.33250869999999,
+      "buzz": 74,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.1",
+      "reviews": "7.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 7.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/HAMEEDIYAHRESTAURANTSDNBHD1025046U",
+      "googleMapsUri": "https://maps.google.com/?cid=13872780882176204912&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-261 1095",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A great place for the Nasi Kandar. A wonderful array of curries and sides. We went in the late evening and it wasn't too crowded.\nI would definitely g...",
+          "author": "dominic dear",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great dinner at Hameediyah Restaurant! The nasi kandar was super fragrant and packed with flavour. Loved the curries and all the sides. Everything tas...",
+          "author": "Kedar Prabhu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you want to try out Real Authentic Penang Nasi Kandar, this is the place you shouldn't missed out. As it claimed to be among the oldest nasi kandar...",
+          "author": "Carbon Lim",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tek Sen Restaurant",
+      "cat": "Chinese",
+      "lat": 5.417437,
+      "lng": 100.335962,
+      "buzz": 74,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM120",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/TekSenRestaurant",
+      "googleMapsUri": "https://maps.google.com/?cid=16954422368265246442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-981 5117",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM",
+        "Thursday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM",
+        "Friday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM",
+        "Saturday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM",
+        "Sunday: 11:30 AM – 2:00 PM, 5:30 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best Chinese food I've had. We ordered the double roasted pork in chilli which was unlike any pork dish we have had before from a Chinese restaurant. ...",
+          "author": "Holly",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "What is a double roast pork? Today I just had it.  It is actually shaorou (roast pork) slided to bite size and they fried with char siew sauce. Almost...",
+          "author": "Sean Sean",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is excellent, it's definitely worth the wait if you haven't tried it yet.\nThe staff is courteous and efficient.\nWe had The roast pork with ch...",
+          "author": "Jung Gouw",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Restoran Mohamed Raffee Nasi Kandar",
+      "cat": "Indian",
+      "lat": 5.4302639,
+      "lng": 100.3127466,
+      "buzz": 71,
+      "area": "10350 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.2",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious hangout with outdoor seating, presenting rice dishes & curries wit",
+      "summary": "Unpretentious hangout with outdoor seating, presenting rice dishes & curries with halal meat & fish.",
+      "websiteUri": "https://www.facebook.com/raffe.penang/",
+      "googleMapsUri": "https://maps.google.com/?cid=13337248241402992958&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-228 8466",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:30 AM",
+        "Tuesday: 7:00 AM – 12:30 AM",
+        "Wednesday: 7:00 AM – 12:30 AM",
+        "Thursday: 7:00 AM – 12:30 AM",
+        "Friday: 7:00 AM – 12:30 AM",
+        "Saturday: 7:00 AM – 12:30 AM",
+        "Sunday: 7:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Rafee’s Nasi Kandar really hit the spot. The kuah campur banjir is on point rich, spicy, and super satisfying the moment it hits the rice. Good variet...",
+          "author": "Faiz Soudagar",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "S-Rank Nasi Kandar easily can sit within the same tier with Deen Maju, Nasi Kandar Sulaiman and Nasi Kandar Beratur.\n\nNothing to complaint about the f...",
+          "author": "Shazwan Halim",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food is very good. I love the curry gravy especially. You must Banjir the rice with all sorts of curry. Service is also fast and easy . Only the resta...",
+          "author": "doreen yeap",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nasi Kandar Sulaiman",
+      "cat": "Indian",
+      "lat": 5.4134994,
+      "lng": 100.31260479999999,
+      "buzz": 69,
+      "area": "10460 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8878767039974996138&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 2:30 PM",
+        "Tuesday: 6:30 AM – 2:30 PM",
+        "Wednesday: 6:30 AM – 2:30 PM",
+        "Thursday: 6:30 AM – 2:30 PM",
+        "Friday: 6:30 AM – 2:30 PM",
+        "Saturday: 6:30 AM – 2:30 PM",
+        "Sunday: 6:30 AM – 2:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Sorry to say, but this was the worst nasi kandar we tried in Penang.\n\nWe came here on September 27, 2025 at around 8:00 AM. This was supposed to be ou...",
+          "author": "unixcornz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best nasi kandar spots in Penang! The food is consistently delicious with rich, flavorful curries and generous portions. The ayam goreng is...",
+          "author": "M. Ashraf",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nasi Kandar Sulaiman is one of the best nasi kandar spots in Penang, especially if you’re looking for something affordable and worth the money. The di...",
+          "author": "Mohamad Faizal",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hin Bus Depot",
+      "cat": "Cafe",
+      "lat": 5.4122027,
+      "lng": 100.32813519999999,
+      "buzz": 67,
+      "area": "10300 George Town",
+      "price": "RM",
+      "rating": "4.6",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "An old bus depot is now the setting for indoor & outdoor art exhibits, plus a ca",
+      "summary": "An old bus depot is now the setting for indoor & outdoor art exhibits, plus a cafe & weekend market.",
+      "websiteUri": "https://hinbusdepot.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14648979271081413172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We visited on a Tuesday and had the place almost to ourselves. It’s a very cool, creative space with great murals. Since most shops were closed during...",
+          "author": "Shurrlian Yog Sototh",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely loved this place – a true hidden gem!\n\nThis spot completely exceeded my expectations and instantly became one of my favorite places to visi...",
+          "author": "Christina Millonigg",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must visit place while you’re in Penang. Lively place to immerse with a bit of everything. You can find cultures, vintages, foods,events, live music...",
+          "author": "Sofiya Kml",
+          "time": "a week ago"
+        }
+      ],
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The FOUNDERS Hutton",
+      "cat": "Cafe",
+      "lat": 5.419474699999999,
+      "lng": 100.33084079999999,
+      "buzz": 63,
+      "area": "10050 George Town",
+      "price": "RM",
+      "priceRange": "RM20~RM40",
+      "rating": "4.5",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thefounderscafemy.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3392189058186064955&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 18-773 5303",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Heard about this place from you tubers promoting it. Decided to give it a try since I was in Georgetown. Bagel with the juicy beef patty is one the be...",
+          "author": "wee yong sim",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "A beautifully curated café with a warm, modern atmosphere and a surprisingly generous menu.\nI loved that you can sit both indoors and outdoors – and t...",
+          "author": "Queen Sha Liya - Silvia Heuer",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love the ambience here！A cozy, stylish, and perfect for a relaxed meal. The food didn’t disappoint either!\n\nThe Quesadilla-style dish topped with herb...",
+          "author": "Nixkki Ewe",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR",
+      "priceLevel": 4
+    },
+    {
+      "name": "888 Hokkien Mee",
+      "cat": "Chinese",
+      "lat": 5.411117,
+      "lng": 100.3306767,
+      "buzz": 63,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.2",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16953154920432182119&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 – 9:30 PM",
+        "Tuesday: 3:00 – 9:30 PM",
+        "Wednesday: 3:00 – 9:30 PM",
+        "Thursday: Closed",
+        "Friday: 3:00 – 9:30 PM",
+        "Saturday: 3:00 – 9:30 PM",
+        "Sunday: 3:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Aaaaabsolutely the best Hokkien mee ever! The shrimp broth is rich and flavorful without any fishy smell, and the roasted pork is so tender, it pairs ...",
+          "author": "mei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best and most flavorful prawn hokkien mee I've tried so far.❤️ very thick layers of flavor and super enjoyable to eat. The roast pork even soaked ...",
+          "author": "Bea G.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Reached 888 Hokkien Mee around 3.30pm and it was already pretty full. Definitely recommend coming closer to their opening time — can’t imagine how pac...",
+          "author": "RACHEL NG",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MYR"
+    },
+    {
+      "name": "Chulia Street Hawker Food",
+      "cat": "Restaurant",
+      "lat": 5.4181458,
+      "lng": 100.3362829,
+      "buzz": 63,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.1",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=968094036517808722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:00 AM",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 4:00 PM – 12:00 AM",
+        "Sunday: 4:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "All of these Hawkers come out j. The evening only . Along Lebuh Carnavon. I really did read all the reviews and picked those we wanted to eat. The Wan...",
+          "author": "Siew Chin Lim",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came late around 10pm, the famous wan tan mee shop was closed. I had the char kuey teow (1st runner up in some competition). Was AMAZING! Just absolut...",
+          "author": "Prathiba Vijayagomaran",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lots of hawker stalls selling all kinds of deliciousness. Prices are reasonable and the food is so good. I ate here two nights in a row and got a full...",
+          "author": "SICILIAN-AMERICAN",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Penang Road Famous Laksa",
+      "cat": "Restaurant",
+      "lat": 5.4166609999999995,
+      "lng": 100.33115579999999,
+      "buzz": 61,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/PenangRoadFamousLaksa",
+      "googleMapsUri": "https://maps.google.com/?cid=4401979984245100386&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-446 0543",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:30 PM",
+        "Tuesday: 9:00 AM – 5:30 PM",
+        "Wednesday: Closed",
+        "Thursday: 9:00 AM – 5:30 PM",
+        "Friday: 9:00 AM – 5:30 PM",
+        "Saturday: 9:00 AM – 5:30 PM",
+        "Sunday: 9:00 AM – 5:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best laksa that I have ever eaten so far! 😩👌 Highly recommended & deserve the Michelin badge!\n5/5 service despite the packed place. We got the share...",
+          "author": "Felita Gutana",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was one of the places I really looked forward to when visiting Penang. I came here on September 25, 2025 at around 12 PM. The place was very crow...",
+          "author": "unixcornz",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious, can see why it’s famous. Super cheap too. Be prepared to wait though - the line forms quickly and moves slowly. Was about 30min at 1pm on a...",
+          "author": "Tim Hall",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "New Lane Street Foodstalls",
+      "cat": "Restaurant",
+      "lat": 5.4148035,
+      "lng": 100.3265211,
+      "buzz": 61,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.8",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hawker center for local street-food dishes including rice noodle rolls & BBQ chi",
+      "summary": "Hawker center for local street-food dishes including rice noodle rolls & BBQ chicken wings.",
+      "googleMapsUri": "https://maps.google.com/?cid=15438744223944432663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 16-443 7463",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 – 11:00 PM",
+        "Tuesday: 4:00 – 11:00 PM",
+        "Wednesday: Closed",
+        "Thursday: 4:00 – 11:00 PM",
+        "Friday: 4:00 – 11:00 PM",
+        "Saturday: 4:00 – 11:00 PM",
+        "Sunday: 4:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really good food here, satisfied and filled belly! Highlights were the lor bak, chicken wing and the jagung. We were there about 6pm, still plenty of ...",
+          "author": "Amber Goh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "kwetiau 15RM with big duck egg, good not so oily, bid portion also and you can choose spicy or not (2nd kwetiau winner, the first is siam kwetiau with...",
+          "author": "ayokjalan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tried the wantan mee, lobak, and chee cheong fun.\n\nWantan mee – Would definitely be back for this 👍\nLobak – The wu xiang is the standout here.\nCCF – ...",
+          "author": "Ke Peiru",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Makan Pagi by Fizzy Cafe",
+      "cat": "Restaurant",
+      "lat": 5.416686299999999,
+      "lng": 100.33063899999999,
+      "buzz": 57,
+      "area": "10100 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4.3",
+      "reviews": "1.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 1.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/makanpagi.georgetown",
+      "googleMapsUri": "https://maps.google.com/?cid=5710829478943746736&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 13-984 2274",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 5:00 AM",
+        "Tuesday: 4:00 PM – 5:00 AM",
+        "Wednesday: 4:00 PM – 5:00 AM",
+        "Thursday: 4:00 PM – 5:00 AM",
+        "Friday: 4:00 PM – 5:00 AM",
+        "Saturday: 4:00 PM – 5:00 AM",
+        "Sunday: 4:00 PM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A great local spot with a wide variety of food choices, especially if you’re looking for a satisfying Malaysian breakfast or brunch. I’ve been coming ...",
+          "author": "Ghotham",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Makan Pagi is my new go-to spot when im in Peneng for affordable and mouthwatering Malaysian breakfasts. The nasi lemak is perfectly fluffy with fragr...",
+          "author": "Cleb Anthony Feliciano",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had an epic breakfast spread for 8 pax at Fizzy Cafe! We covered all the bases:-\n1.Nasi Lemak Ayam Goreng was a hit\n2.Lontong Telur Ikan Bilis had suc...",
+          "author": "Abdul Rahim Morshidi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "MYR"
+    },
+    {
+      "name": "Toh Soon Cafe",
+      "cat": "Chinese",
+      "lat": 5.4188535,
+      "lng": 100.332139,
+      "buzz": 56,
+      "area": "10450 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.8",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5371579678755693083&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 4-261 3754",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 5:00 PM",
+        "Tuesday: 8:00 AM – 5:00 PM",
+        "Wednesday: 8:00 AM – 5:00 PM",
+        "Thursday: 8:00 AM – 5:00 PM",
+        "Friday: 8:00 AM – 5:00 PM",
+        "Saturday: 8:00 AM – 5:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you’re looking for a good breakfast spot, I highly recommend this place. The queue can be a bit long, but it moves quite fast. When we went, it was...",
+          "author": "meevents phuket",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I think Toh Soon Cafe delivers the genuine and traditional kopitiam experience Penang is famous for. While their Char Kuew Teow (with its noticeable s...",
+          "author": "Salim Chandra",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Had to queue but only for a while. This is the second time we are here. Honestly, I only came back for the packet nasi lemak. The eggs are the same ev...",
+          "author": "Anson Wee",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "MYR"
+    },
+    {
+      "name": "Moh Teng Pheow Nyonya Koay",
+      "cat": "Restaurant",
+      "lat": 5.4194523,
+      "lng": 100.33557119999999,
+      "buzz": 55,
+      "area": "10200 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/penangnyonyakuih/",
+      "googleMapsUri": "https://maps.google.com/?cid=2862686118635518260&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+60 12-415 2677",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 5:00 PM",
+        "Tuesday: 10:00 AM – 5:00 PM",
+        "Wednesday: 10:00 AM – 5:00 PM",
+        "Thursday: 10:00 AM – 5:00 PM",
+        "Friday: 10:00 AM – 5:00 PM",
+        "Saturday: 10:00 AM – 5:00 PM",
+        "Sunday: 10:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited Moh Then Pheow looking for authentic Nyonya food, and it turned out to be such a beautiful experience. We arrived shortly before closing ti...",
+          "author": "Martha Medina",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall, the food was good but with some misses for us.\n\nThe assam laksa and pai tee were great! The nasi ulam maybe wasn’t what I expected and it arr...",
+          "author": "Mabel Wong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nice nyonya kueh shop tucked in the lane. Nyonya themed decorations. Open concept kitchen was nice to observe. Also like that they sell kueh in small ...",
+          "author": "Amber Goh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "MYR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pasar Lebuh Cecil",
+      "cat": "Restaurant",
+      "lat": 5.4073154,
+      "lng": 100.32916010000001,
+      "buzz": 46,
+      "area": "10300 George Town",
+      "price": "RM",
+      "priceRange": "RM1~RM20",
+      "rating": "3.9",
+      "reviews": "163",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 163 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11916340934717635870&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:30 PM",
+        "Tuesday: 7:30 AM – 6:30 PM",
+        "Wednesday: 7:30 AM – 6:30 PM",
+        "Thursday: 7:30 AM – 6:30 PM",
+        "Friday: 7:30 AM – 6:30 PM",
+        "Saturday: 7:30 AM – 6:30 PM",
+        "Sunday: 7:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "七条路巴刹 Pasar Lebuh Cecil is always a lively spot with plenty of local favourites to try.\n\nWe had the duck meat koay teow — tasty, simple, and comfortin...",
+          "author": "PD",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Famous for roast pork, duck meat koay teow soup and curry mee. Food is yummy, but difficult to find parking",
+          "author": "Siew Ean LIM",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Can discover most of penang authentic foods in 1 place...food quality average above, price consider cheap......the only issues is difficult to find pa...",
+          "author": "Matt Chuah",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "七条路巴刹 Pasar Lebuh Cecil",
+      "currency": "MYR",
+      "priceLevel": 2
+    }
+  ]
+}

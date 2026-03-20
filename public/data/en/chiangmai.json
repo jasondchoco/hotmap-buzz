@@ -1,0 +1,1631 @@
+{
+  "id": "chiangmai",
+  "name": "Chiang Mai",
+  "nameKo": "치앙마이",
+  "lat": 18.7883,
+  "lng": 98.9853,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:08.728Z",
+  "brief": [
+    "<strong>Khoei Chiang Mai - Northern Food Chiang Mai Restaurant</strong> is the hottest in Chiang Mai with Buzz 85. <strong>The North Gate Jazz Co-Op</strong> (Buzz 85) and <strong>Han Teung Chiangmai</strong> (Buzz 85) follow closely.",
+    "Hot zones in Chiang Mai: Amphoe Mueang Chiang Mai. <strong>5</strong> places with Buzz 80+.",
+    "Top category in Chiang Mai: <strong>Thai</strong> (9 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Khoei Chiang Mai - Northern Food Chiang Mai Restaurant",
+      "cat": "Thai",
+      "lat": 18.8004791,
+      "lng": 98.9782729,
+      "buzz": 85,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.8",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 5.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/khoeichiangmai",
+      "googleMapsUri": "https://maps.google.com/?cid=6867279730715784075&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 93 138 5553",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "**Rating: ⭐⭐⭐⭐⭐**\n\nSeeking an authentic taste of Northern Thailand led me to **Khoei Chiang Mai** just as they were opening their doors.\nThe decision ...",
+          "author": "Cho Shinnakerdchoke",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I love curry. It has been amazing since being in Thailand at a few different places. But wow, this place is a tier above. Seemed like a mix of western...",
+          "author": "Patrick Magrath",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love the food. Very authentic northern Thailand food. Yes, you may not like every dishes but most dishes are very well prepared that reflect the very ...",
+          "author": "Danny Wong",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Khoei Chiang Mai - Northern Food (Chiang Mai Restaurant)",
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "The North Gate Jazz Co-Op",
+      "cat": "Bar",
+      "lat": 18.795229799999998,
+      "lng": 98.98707189999999,
+      "buzz": 85,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.7",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "This laid-back venue presents a regular lineup of live jazz artists in a casual ",
+      "summary": "This laid-back venue presents a regular lineup of live jazz artists in a casual space.",
+      "websiteUri": "https://www.facebook.com/northgate.jazzcoop",
+      "googleMapsUri": "https://maps.google.com/?cid=9348133670994822705&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 765 5246",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 PM – 12:00 AM",
+        "Tuesday: 7:00 PM – 12:00 AM",
+        "Wednesday: 7:00 PM – 12:00 AM",
+        "Thursday: 7:00 PM – 12:00 AM",
+        "Friday: 7:00 PM – 12:00 AM",
+        "Saturday: 7:00 PM – 12:00 AM",
+        "Sunday: 7:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Excellent music at a very cool space, however it is so popular with tourists that if you don’t arrive close to opening you likely won’t find space ins...",
+          "author": "Wyatt Moore",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such a great experience. If you get there early enough/before 1900 you can go to the 4th floor and listen to music and get cocktails before the co-op ...",
+          "author": "Josh Lejeune",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great music, fantastic atmosphere, amazing vibe! It is definetely worth to spend some time for while you are in Chiang Mai. The trick is the music sta...",
+          "author": "Salim Ece",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB"
+    },
+    {
+      "name": "Han Teung Chiangmai",
+      "cat": "Thai",
+      "lat": 18.788961999999998,
+      "lng": 98.95475119999999,
+      "buzz": 85,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/pages/%E0%B8%AE%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88/109236020698228/",
+      "googleMapsUri": "https://maps.google.com/?cid=4537952833204113893&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 93 970 6885",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Tuesday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Wednesday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Thursday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Friday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Saturday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM",
+        "Sunday: 10:00 AM – 3:50 PM, 5:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A wonderful introduction to Northern Thai cuisine. We ordered the khantoke, and it was excellent—beautifully presented and full of deep, comforting La...",
+          "author": "Thailand Hidden Places",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had an amazing experience here!! The food was top notch and we arrived 45 minutes before they closed and they still took care of us. The food was d...",
+          "author": "Christine Aaron",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I was there with my family for the first time and we loved it a lot! The taste of Northern cuisine was on point. I also tried buffalo beef tarta and i...",
+          "author": "Aimjai H.",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Central Chiangmai Airport",
+      "cat": "Restaurant",
+      "lat": 18.768246899999998,
+      "lng": 98.97602920000001,
+      "buzz": 83,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "rating": "4.4",
+      "reviews": "14.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 14.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 14.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.centralpattana.co.th/",
+      "googleMapsUri": "https://maps.google.com/?cid=10314348491721489760&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 53 999 199",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:00 PM",
+        "Tuesday: 11:00 AM – 9:00 PM",
+        "Wednesday: 11:00 AM – 9:00 PM",
+        "Thursday: 11:00 AM – 9:00 PM",
+        "Friday: 11:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Central Chiangmai Airport. The layout reminds me of central one in Bkk.\nIts a very big supermall. The floors are kinda themed: ground floor: tops and ...",
+          "author": "RealReviews",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great mall next to the airport. If you are checking out hotels early and need to waste time until you depart, it's worth a visit. There is a shuttle n...",
+          "author": "ALI AL-ABDULHADI",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Central Chiangmai Airport is the largest shopping and entertainment complex in the north of Thailand, accommodating approximately six million visitors...",
+          "author": "Lebua Tower",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Khao Soi Maesai",
+      "cat": "Restaurant",
+      "lat": 18.7995989,
+      "lng": 98.9752135,
+      "buzz": 82,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.5",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/khaosoimaesai",
+      "googleMapsUri": "https://maps.google.com/?cid=5039605543517047272&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 53 213 284",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 4:00 PM",
+        "Tuesday: 8:00 AM – 4:00 PM",
+        "Wednesday: 8:00 AM – 4:00 PM",
+        "Thursday: 8:00 AM – 4:00 PM",
+        "Friday: 8:00 AM – 4:00 PM",
+        "Saturday: 8:00 AM – 4:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Khao Soi Maesai is one of the institutions in Chiangmai. Well before Michelin found this place, it’s already well known among the locals and in-the-kn...",
+          "author": "The Dude",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "*FRIENDLY ADVICE* - As soon as you arrive, inform a worker of how many people are in your party, and they'll give you a queue buzzer that alert you wh...",
+          "author": "Jake Neurer",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Khao Soi Mae Sai, Chiang Mai\nKhao Soi Neua (Khao soi with beef) is outstanding—rich, aromatic curry broth with incredibly tender beef. The flavors are...",
+          "author": "Norraphol B.D.",
+          "time": "a month ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Neng’s Clay Oven Roasted Pork – Muang Mai Market",
+      "cat": "Thai",
+      "lat": 18.799822799999998,
+      "lng": 99.0048013,
+      "buzz": 76,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.6",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%87-%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%AD%E0%B8%9A%E0%B9%82%E0%B8%AD%E0%B9%88%E0%B8%87-%E0%B8%95%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-109617363790899/",
+      "googleMapsUri": "https://maps.google.com/?cid=16163705700356556329&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 82 766 4330",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 10:00 PM",
+        "Tuesday: 10:30 AM – 10:00 PM",
+        "Wednesday: 10:30 AM – 10:00 PM",
+        "Thursday: 10:30 AM – 10:00 PM",
+        "Friday: 10:30 AM – 10:00 PM",
+        "Saturday: 10:30 AM – 10:00 PM",
+        "Sunday: 10:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Very good food, great service but perhaps not the best when it comes to outdoor dining due to the numerous insects descending on you attracted by the ...",
+          "author": "Christopher Chin",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The clay-oven roasted pork here is absolutely worth trying. The outside is perfectly crispy, with that deep charcoal aroma, while the inside stays jui...",
+          "author": "y yama",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "Because of good reviews, I came around 1 pm. Lunch crowd had formed but waiting time is just about 10 minutes, great job. Roast chicken thigh was very...",
+          "author": "John Tay",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Tong Tem Toh",
+      "cat": "Thai",
+      "lat": 18.7966507,
+      "lng": 98.96773730000001,
+      "buzz": 75,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.2",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 6.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Curries, spicy vegetable soups & other classic offerings in a spacious venue wit",
+      "summary": "Curries, spicy vegetable soups & other classic offerings in a spacious venue with a leafy terrace.",
+      "websiteUri": "https://www.facebook.com/TongTemToh/",
+      "googleMapsUri": "https://maps.google.com/?cid=17702298077137349945&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 11:00 PM",
+        "Tuesday: 8:00 AM – 11:00 PM",
+        "Wednesday: 8:00 AM – 11:00 PM",
+        "Thursday: 8:00 AM – 11:00 PM",
+        "Friday: 8:00 AM – 11:00 PM",
+        "Saturday: 8:00 AM – 11:00 PM",
+        "Sunday: 8:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Firstly, the ambience of the restaurant gives off a high-quality yet humble vibe. There’s a great selection of dishes - we were truly spoilt for choic...",
+          "author": "Shermin",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant is located just outside the main Nimman area in Chiang Mai, but still very close and easy to reach. It offers delicious local cuisine ...",
+          "author": "Gustavo Orellana",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ordered the fried fish, local veg with eggs and pork curry soup. The dishes felt local as it was spicy enough and tasty.\nPrices are reasonable and s...",
+          "author": "Do Nothing Traveler Kelvin Lim",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB"
+    },
+    {
+      "name": "The Baristro Asian Style",
+      "cat": "Cafe",
+      "lat": 18.789947899999998,
+      "lng": 98.9516702,
+      "buzz": 74,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.7",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/The-Baristro-Asian-103469521667054/",
+      "googleMapsUri": "https://maps.google.com/?cid=5346754812069285064&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 455 3947",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 6:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This place is huge and features a beautiful Japanese-style garden. It was super crowded when I visited, likely because it coincided with the Chiang Ma...",
+          "author": "Sariya S.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Baristro Chiang Mai is a beautiful café with a Zen garden concept and several seating zones to choose from. It’s quite popular, so it can be crowded, ...",
+          "author": "Donlacha P",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We visited during the New Year holiday, so it was extremely crowded and the queues were quite long everywhere. There is an entrance fee of 80 THB, whi...",
+          "author": "Siting Chen",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB",
+      "priceLevel": 3
+    },
+    {
+      "name": "Kao Soy Nimman",
+      "cat": "Thai",
+      "lat": 18.7979239,
+      "lng": 98.9692791,
+      "buzz": 72,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.2",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth restaurant specializing in noodles & soup with chicken, beef & sea",
+      "summary": "Down-to-earth restaurant specializing in noodles & soup with chicken, beef & seafood.",
+      "websiteUri": "https://www.facebook.com/KAOSOYNIMMANCNX/",
+      "googleMapsUri": "https://maps.google.com/?cid=12171504702832713441&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 53 894 881",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tried Kao Soi Nimman for the first time and absolutely loved it. It’s easy to see why this place has earned Michelin recognition. The dish has great f...",
+          "author": "Gustavo Orellana",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The staff here are incredibly friendly and welcoming, which makes for a pleasant atmosphere. However, I found the khao soi to be a bit overrated. It’s...",
+          "author": "S D.",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The menu here offers profoundly good Northern Thai fare. The standout is undoubtedly the Khao Soi, featuring a creamy, rich curry broth that beautiful...",
+          "author": "Chermin Nithithanaruengsin",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thaan Aoan",
+      "cat": "Thai",
+      "lat": 18.7855709,
+      "lng": 98.9884105,
+      "buzz": 71,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.6",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.cafedethaanaoan.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3464179399057516270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 92 613 0320",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 7:00 AM – 9:00 PM",
+        "Sunday: 7:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "I had a pleasant meal at Thaan Aoan Restaurant in Chiang Mai. The food is good and generally well prepared, with flavors that reflect traditional Thai...",
+          "author": "Lorenzo Mennucci",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A absolutely perfect breakfast! It gave me all the energy for the day.\n\nThe staff were incredibly friendly, always smiling, and happy to answer any qu...",
+          "author": "KL",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Was pleasantly surprised with the meal I got here. It was next to a main road and even though I sat outside with all the planting and lights it was ac...",
+          "author": "Steven Bayes",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Khao Soi Lung Prakit Kad Kom",
+      "cat": "Restaurant",
+      "lat": 18.7744964,
+      "lng": 98.9896954,
+      "buzz": 70,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/Pongjjo/",
+      "googleMapsUri": "https://maps.google.com/?cid=10880399687154584811&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 83 209 9441",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 4:30 PM",
+        "Tuesday: 9:30 AM – 4:30 PM",
+        "Wednesday: 9:30 AM – 4:30 PM",
+        "Thursday: 9:30 AM – 4:30 PM",
+        "Friday: 9:30 AM – 4:30 PM",
+        "Saturday: 9:30 AM – 4:30 PM",
+        "Sunday: 9:30 AM – 4:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Extremely rich and flavorful khao soi right next to the market. The queue and ordering is quite confusing because there’s no big explanation.\n\n1) get ...",
+          "author": "Prawee “Mim” Nonthapun",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently tried the khao soi and it was absolutely delicious. The broth was rich and flavourful, perfectly complementing the tender noodles. The blen...",
+          "author": "Sijan Shrestha",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely the best Khao Soi I’ve had in all of Chiang Mai! This hidden gem is a true local authentic spot – simple, no-frills, and packed with flavor...",
+          "author": "Big_C_8787",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Huen Muan Jai",
+      "cat": "Thai",
+      "lat": 18.7998592,
+      "lng": 98.9756064,
+      "buzz": 70,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.3",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Well-known cafe serving traditional local fare in a restored wooden villa that h",
+      "summary": "Well-known cafe serving traditional local fare in a restored wooden villa that has a garden.",
+      "websiteUri": "http://www.huenmuanjai2554.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7758940791308277553&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 98 261 8029",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Wednesday: Closed",
+        "Thursday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Friday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Saturday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
+        "Sunday: 11:00 AM – 3:00 PM, 5:00 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Service was organised from the start. They called out our name and number from the waitlist and got us seated outside while waiting, which made the pr...",
+          "author": "MarkL",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is hands down, a must-try restaurant for authentic, very traditional Northern Thai cuisine in Chiang Mai!\n​We ordered several dishes, and truly, ...",
+          "author": "Chermin Nithithanaruengsin",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Here for the kao soi and other authentic northerm food. Busy street, yet parking is not an issue when there’s parking for guests opposite of the resta...",
+          "author": "A",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zoe in Yellow",
+      "cat": "Bar",
+      "lat": 18.790890299999997,
+      "lng": 98.9904873,
+      "buzz": 69,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.2",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling nightclub complex with DJs playing electronic & hip hop music & serving",
+      "summary": "Bustling nightclub complex with DJs playing electronic & hip hop music & serving alcohol in buckets.",
+      "websiteUri": "https://www.facebook.com/share/bNR6cqwpoiPMQX7R/",
+      "googleMapsUri": "https://maps.google.com/?cid=11403028329274330517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 95 695 6050",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 1:30 AM",
+        "Tuesday: 5:00 PM – 1:30 AM",
+        "Wednesday: 5:00 PM – 1:30 AM",
+        "Thursday: 5:00 PM – 1:30 AM",
+        "Friday: 5:00 PM – 1:30 AM",
+        "Saturday: 5:00 PM – 1:30 AM",
+        "Sunday: 5:00 PM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Zoe in Yellow: The Pulse of Chiang Mai's Old City\nIf you’re looking for the epicenter of Chiang Mai’s youth social scene, Zoe in Yellow is less of a b...",
+          "author": "Ye Linn Aung MMR",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very busy after 10pm, Very loud but cool. Great place to dance, hang out, meet people.  There is not many toilet options and you have to pay to use th...",
+          "author": "Been there",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice outdoor bar with great decorations. There are different zones to enjoy—chill-out seating areas as well as dancing zones (both outdoor and in...",
+          "author": "Ella Benchan",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fern Forest Cafe",
+      "cat": "Cafe",
+      "lat": 18.793363499999998,
+      "lng": 98.982022,
+      "buzz": 69,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Genteel hangout with garden seating serving classic & global meals, plus dessert",
+      "summary": "Genteel hangout with garden seating serving classic & global meals, plus desserts & creative drinks.",
+      "websiteUri": "https://web.facebook.com/FernForestCafe/",
+      "googleMapsUri": "https://maps.google.com/?cid=15820818624008512700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 84 616 1144",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A Hidden Green Oasis in the Heart of Chiang Mai 🌿\n\nFern Forest Cafe is a true gem tucked away in the city. The moment you walk in, you’re surrounded ...",
+          "author": "Sumalee J.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "For me, the best place in Chiang Mai. They have amazing desserts, drinks, and food. I loved this place so much that I come here every day. What you al...",
+          "author": "Petra Bayernheimerová",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It's a popular place with people waiting in line for a table. We ordered a fruit smoothie and the black forest chocolate shake. Both were amazing. The...",
+          "author": "Joshua Tan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cake Baan Piemsuk",
+      "cat": "Bakery",
+      "lat": 18.7927395,
+      "lng": 99.0018582,
+      "buzz": 67,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.5",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/baanpiemsuk",
+      "googleMapsUri": "https://maps.google.com/?cid=4977303941895549638&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 85 525 0752",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 6:30 PM",
+        "Tuesday: 9:30 AM – 6:30 PM",
+        "Wednesday: 9:30 AM – 6:30 PM",
+        "Thursday: 9:30 AM – 6:30 PM",
+        "Friday: 9:30 AM – 6:30 PM",
+        "Saturday: 9:30 AM – 6:30 PM",
+        "Sunday: 9:30 AM – 6:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cake Baan Piemsuk is a Chiang Mai gem famous for its legendary Young Coconut Pie, which features a light, flaky crust and a generous topping of fresh ...",
+          "author": "Sorawisit Totharong",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "Been here a few times. It's gotten very popular to the point that an attendee will stand on the door and assign a seat for you even if it's not busy.\n...",
+          "author": "Anc",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place is somewhat small and tables are quite tightly placed. But that does not matter. The cake here is just wonderful. They have so many differen...",
+          "author": "Soe",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Blue Noodle Shop",
+      "cat": "Restaurant",
+      "lat": 18.7875068,
+      "lng": 98.99024109999999,
+      "buzz": 67,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/pages/Blue%20Noodle/298192864029976/",
+      "googleMapsUri": "https://maps.google.com/?cid=14134923495484939752&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 93 589 6477",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 9:00 AM – 8:00 PM",
+        "Sunday: 9:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Blue Noodle is a great spot in Chiang Mai if you’re looking for flavorful noodles with a modern, clean vibe.\n\nThe food is well-prepared, fresh, and ba...",
+          "author": "조젤리",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very popular tourist spot selling soup and dry noodles for a reasonable price given the location. You can choose your own noodles and toppings.\nThe no...",
+          "author": "Jeremy W",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Pretty \"viral\" shop among tourists so we decided to give it a try, it's not bad but not exactly a game changer too.\n\nWe got 4 bowls of soup noodles an...",
+          "author": "Yuhng Yeap",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "THB"
+    },
+    {
+      "name": "Magokoro Teahouse by มีใจให้มัทฉะ",
+      "cat": "Japanese",
+      "lat": 18.7811873,
+      "lng": 99.0012149,
+      "buzz": 65,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "rating": "4.6",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.magokoro-tea.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12796758020200088400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 64 117 0781",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We discovered Magokoro Teahouse by coincidence while walking through Chiang Mai and decided to stop in for some tea - what a great decision. The place...",
+          "author": "Benjamin Wenisch",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Very disappointing experience for a place with so much potential. On a positive note, the Kokoro matcha was really good. Unfortunately, that was the h...",
+          "author": "Camilla",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came in for a late dessert and was blown away by the quality of food and beverage, gorgeous tatami room, also the friendly service from the wait staff...",
+          "author": "Dhara H",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "THE HOUSE by Ginger",
+      "cat": "Thai",
+      "lat": 18.7927884,
+      "lng": 98.9932209,
+      "buzz": 65,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "rating": "4.3",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.thehousebygingercm.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9900522049030851356&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 53 287 681",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "We were looking for a lunch place and stumbled across this restaurant housed in a large compound. Didn’t realize that it’s Michelin guide for many yea...",
+          "author": "Mei Yong",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Make a reservation so you don’t have to wait for seating, made same day no problem.\n\nFor a starter we ordered chicken satay skewers and the peanut sau...",
+          "author": "Dakota Stratford",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came here without knowing that it was a Michelin star restaurant. But it was a great surprise.\n\nIt had a very good atmosphere with excellent decor....",
+          "author": "Alex G",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Suki Changphuak",
+      "cat": "Restaurant",
+      "lat": 18.795817,
+      "lng": 98.9853308,
+      "buzz": 64,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Unpretentious food stand doling out soups, stir-fries & other street food specia",
+      "summary": "Unpretentious food stand doling out soups, stir-fries & other street food specialties.",
+      "websiteUri": "https://www.facebook.com/Changphuaksuki",
+      "googleMapsUri": "https://maps.google.com/?cid=5309668056955332396&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 62 942 8874",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "complex smoky umami flavors. order with extra veg it's worth it. sauce is perfect. nothing is spicy\n\nuse QueQ app if you want to join the queue ahead ...",
+          "author": "Annika World",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\nI tried the suki here and it was totally worth it. There was an exact 40-minute line, but honestly the wait wasn’t a problem because you can wal...",
+          "author": "Maichel Depcke",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "My girlfriend wanted to come here very badly since it has a Michelin-Star.\nWe booked a queue ticket online more than one hour ahead of arriving here.\n...",
+          "author": "Phil Dunphy (Phil Dunphy)",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "LONDON.cnx",
+      "cat": "Bakery",
+      "lat": 18.7918859,
+      "lng": 98.9785868,
+      "buzz": 63,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.7",
+      "reviews": "806",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 806 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/profile.php?id=61558849301307&mibextid=LQQJ4d",
+      "googleMapsUri": "https://maps.google.com/?cid=17259945363477771429&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 84 993 1656",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 6:00 PM",
+        "Friday: 10:00 AM – 6:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: 10:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I really like the bakery and patisserie at London Cnx. This was my first time visiting during this trip, and the experience was great. You can smell t...",
+          "author": "Thanawat Limpawutthipong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the BEST bakery I have ever tried in my life and I have tried many. This is one of the first reviews I have ever given five stars on Google Ma...",
+          "author": "Praimakorn Michuen",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Was attracted by the cute logo. Nicest shio pan I have tried. Bought the classic, the black one, and the berry version. The scones are good too. I lik...",
+          "author": "A L",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Suki Changphuak Behind CMU",
+      "cat": "Japanese",
+      "lat": 18.792410999999998,
+      "lng": 98.9561356,
+      "buzz": 62,
+      "area": "Mueang Chiang Mai District",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Japanese stir-fry specialties & vegetarian options are served in this understate",
+      "summary": "Japanese stir-fry specialties & vegetarian options are served in this understated restaurant.",
+      "websiteUri": "https://www.facebook.com/sukichangphuakcmu",
+      "googleMapsUri": "https://maps.google.com/?cid=9362597521394954943&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 62 003 5251",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:00 AM",
+        "Saturday: 9:00 AM – 12:00 AM",
+        "Sunday: 9:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Finally tried this place after so many days in CM. Arrived around 6pm on Monday 23/2/26, there’s a systematic queue. Took abt 20mins to get a table. O...",
+          "author": "ASEANtraveller",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food here is delicious and the flavors are perfectly balanced. It's a bit on the oily side, but overall, it’s very tasty. I especially liked how f...",
+          "author": "Whounzent",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food is delicious. The price is not expensive and is affordable. There are a number of street food shops nearby. We went at 6 pm on Saturday and w...",
+          "author": "Bobbie",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Suki Changphuak (Behind CMU)",
+      "currency": "THB"
+    },
+    {
+      "name": "Ekachan The Wisdom of Ethnic Thai Cuisine",
+      "cat": "Thai",
+      "lat": 18.7831999,
+      "lng": 99.0035324,
+      "buzz": 58,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿1,400",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/ekachan.cnx",
+      "googleMapsUri": "https://maps.google.com/?cid=8081601015903111924&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 97 962 6445",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 5:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The below reflects my own experience and opinion which may very well be an outlier to other guests experiences.\n\nThings did not start off very well wh...",
+          "author": "Dan K",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Authentic Thai Flavors & Great Vibes\n\nWe had lunch here on New Year’s Day 2026, and it was the perfect start to the year! Ekachan definitely did not d...",
+          "author": "Jacob Yap",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My wife and I found this jewel of a place in our trip to Chiang Mai.  The service was great.  They were packed and had a number of tables that have bi...",
+          "author": "Michael Nguyen",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "FÜR CAFE CNX",
+      "cat": "Bar",
+      "lat": 18.808195299999998,
+      "lng": 98.97555249999999,
+      "buzz": 56,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿200~฿400",
+      "rating": "4.5",
+      "reviews": "502",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 502 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/furcafecnx2023",
+      "googleMapsUri": "https://maps.google.com/?cid=16414092715574232886&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 946 4160",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 2:00 AM",
+        "Tuesday: 6:00 PM – 2:00 AM",
+        "Wednesday: 6:00 PM – 2:00 AM",
+        "Thursday: 6:00 PM – 2:00 AM",
+        "Friday: 6:00 PM – 3:00 AM",
+        "Saturday: 6:00 PM – 3:00 AM",
+        "Sunday: 6:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "First of all, it was the first time in my life that I had a headache and didn't wake up for three days after drinking.\nThanks to the joyful atmosphere...",
+          "author": "jaehyun kim (sm rent& fitting)",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This cafe is such a cozy and relaxing spot! The vibe is minimalist and modern, perfect for snapping some Instagram-worthy shots. The coffee here is ab...",
+          "author": "Nammon",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Not a club. It is a music live house featuring different groups and the venue can accommodate many guests. Mainly Thai songs. The vibe is excellent an...",
+          "author": "Tommy Au",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "THB",
+      "priceLevel": 2
+    },
+    {
+      "name": "Roti Pa Dae",
+      "cat": "Restaurant",
+      "lat": 18.7880529,
+      "lng": 98.9958939,
+      "buzz": 55,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/pages/%E0%B9%82%E0%B8%A3%E0%B8%95%E0%B8%B5%E0%B8%A1%E0%B8%B0%E0%B8%95%E0%B8%B0%E0%B8%9A%E0%B8%B0%E0%B8%9B%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C/542729175794353?hc_ref=ARTGiemxCEY-X30S9R3mJy8eMJC4PTVX3tGXfANFgeeSojj9VuxTxFVtsNht_qMaMK8",
+      "googleMapsUri": "https://maps.google.com/?cid=3524350858170777230&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 81 021 9496",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:30 PM – 12:00 AM",
+        "Tuesday: 6:30 PM – 12:00 AM",
+        "Wednesday: 6:30 PM – 12:00 AM",
+        "Thursday: 6:30 PM – 12:00 AM",
+        "Friday: 6:30 PM – 12:00 AM",
+        "Saturday: 6:30 PM – 12:00 AM",
+        "Sunday: 6:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This roti place is always delicious and of high quality. They use good-quality oil and products. The prices are reasonable, but the portion size is a ...",
+          "author": "Jean Petrov",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Roti Pa Dae was honestly one of the most lively and unforgettable food experiences of my Thailand trip. This famous Michelin Guide Bib Gourmand street...",
+          "author": "Abhisek Roy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stumbled upon this right as they were about to show up and open. A line was forming so we stood in it and asked what it was for. Zero regrets.\n\nFir...",
+          "author": "Dakota Stratford",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "THB"
+    },
+    {
+      "name": "Tai Thun Baan",
+      "cat": "Restaurant",
+      "lat": 18.791791399999997,
+      "lng": 98.9953462,
+      "buzz": 55,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.4",
+      "reviews": "902",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 902 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/taitoonbaanchiangmai",
+      "googleMapsUri": "https://maps.google.com/?cid=15388815097595195401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 86 407 5460",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 2:00 PM",
+        "Tuesday: 6:30 AM – 2:00 PM",
+        "Wednesday: 6:30 AM – 2:00 PM",
+        "Thursday: 6:30 AM – 2:00 PM",
+        "Friday: 6:30 AM – 2:00 PM",
+        "Saturday: 6:30 AM – 2:00 PM",
+        "Sunday: 6:30 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited on 7 March 2026\n\nCame here for brunch and ordered a few dishes. The food suited my taste and was generally delicious. The only downside was th...",
+          "author": "核桃Walnut",
+          "time": "a week ago"
+        },
+        {
+          "rating": 2,
+          "text": "The restaurant is undeniably charming, resembling a small family home that has been thoughtfully renovated into a dining space. The colour palette and...",
+          "author": "Rico Stanlay",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It feels like being in a family kitchen in a countryside home—that sense of safety, familiarity, and comfort. It’s the certainty that by coming here, ...",
+          "author": "Jeancile Trécy Joao Antonio",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "THB"
+    },
+    {
+      "name": "Gopuek Godum Chiangmai",
+      "cat": "Restaurant",
+      "lat": 18.806302,
+      "lng": 98.9639773,
+      "buzz": 53,
+      "area": "Mueang Chiang Mai District",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.1",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/GopuekGodum/",
+      "googleMapsUri": "https://maps.google.com/?cid=6174407177841976205&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 90 891 9622",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 2:00 PM",
+        "Tuesday: Closed",
+        "Wednesday: 7:30 AM – 2:00 PM",
+        "Thursday: 7:30 AM – 2:00 PM",
+        "Friday: 7:30 AM – 2:00 PM",
+        "Saturday: 7:30 AM – 2:00 PM",
+        "Sunday: 7:30 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Worth the hype? That’s for you to decide, but it’s definitely a Chiang Mai rite of passage. The signature 4-color custard is as iconic as it looks. Th...",
+          "author": "Jacob Yap",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "Nothing to write home or cry home about. Good light breakfast but not worth this much hype.\n\n- The IG famous colorful dip with bread is good. Not too ...",
+          "author": "Thanthar Shwe",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Stopped here because we happened to walk by.  We were really disappointed by what we ordered, beef noodle soup and toast custards. Perhaps it is my ig...",
+          "author": "Richard Ando",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "THB"
+    },
+    {
+      "name": "Mama Fah Thani since 1983",
+      "cat": "Restaurant",
+      "lat": 18.8032806,
+      "lng": 98.97624449999999,
+      "buzz": 51,
+      "area": "Amphoe Mueang Chiang Mai",
+      "price": "฿",
+      "priceRange": "฿1~฿200",
+      "rating": "4.2",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/mamafahtani?mibextid=ZbWKwL",
+      "googleMapsUri": "https://maps.google.com/?cid=5182072936297272935&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+66 91 850 1369",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 3:00 PM – 1:00 AM",
+        "Tuesday: 3:00 PM – 1:00 AM",
+        "Wednesday: 3:00 PM – 1:00 AM",
+        "Thursday: 3:00 PM – 1:00 AM",
+        "Friday: 3:00 PM – 1:00 AM",
+        "Saturday: 3:00 PM – 1:00 AM",
+        "Sunday: 3:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Overall Rating: 2.8 / 5 – Below Expectations\n\nMama Fah Thani positions itself as a long-standing local eatery operating since 1983. Longevity creates ...",
+          "author": "Yohann Ong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Late-night craving SOLVED!\nThis place is the real MVP for comfort food in Chiang Mai.\nThe มาม่าต้มยำหมูสับ (Mama Tom Yum with minced pork) was spicy, ...",
+          "author": "Jane",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited Mama Fah Thani in August 2025.\n\nTucked inside the bustling alleys of Santitham, this humble eatery has been serving comfort in a bowl for mo...",
+          "author": "V. L. (VonMeetsWorld)",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Mama Fah Thani (since 1983)",
+      "currency": "THB"
+    }
+  ]
+}

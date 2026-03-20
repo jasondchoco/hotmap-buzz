@@ -1,0 +1,1676 @@
+{
+  "id": "buenosaires",
+  "name": "Buenos Aires",
+  "nameKo": "부에노스아이레스",
+  "lat": -34.6037,
+  "lng": -58.3816,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:22:06.930Z",
+  "brief": [
+    "<strong>Güerrín</strong> is the hottest in Buenos Aires with Buzz 94. <strong>Paseo La Plaza</strong> (Buzz 90) and <strong>El Cuartito</strong> (Buzz 85) follow closely.",
+    "Hot zones in Buenos Aires: Av. Corrientes 1368, C1042 AAP, Talcahuano 937. <strong>8</strong> places with Buzz 80+.",
+    "Top category in Buenos Aires: <strong>Restaurant</strong> (8 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Güerrín",
+      "cat": "Pizza",
+      "lat": -34.6041209,
+      "lng": -58.385982,
+      "buzz": 94,
+      "area": "Av. Corrientes 1368",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.7",
+      "reviews": "201.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 201.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 201.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hopping institution for traditional Argentinian-style pizza & empanadas, open si",
+      "summary": "Hopping institution for traditional Argentinian-style pizza & empanadas, open since 1932.",
+      "websiteUri": "https://guerrin.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=13448541608268272525&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:00 AM",
+        "Tuesday: 11:00 AM – 1:00 AM",
+        "Wednesday: 11:00 AM – 1:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A legendary slice of history!\n\nGüerrín is a must-visit in Buenos Aires. They’ve been serving incredible pizza since 1932, and you can really taste the...",
+          "author": "Chanaporn Yamjinda",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went for the famous well-known pizzeria, top 17-19 of the world. Requested Fugazzeta because nowhere else I was going to eat that. Went around 8pm on ...",
+          "author": "Vinicius Bueso",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "5 Stars for the atmosphere in the standing area, for hanging out and chatting with all those cool argentinian people. 4 stars for the service, they ar...",
+          "author": "Isabell F",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paseo La Plaza",
+      "cat": "Bar",
+      "lat": -34.6044559,
+      "lng": -58.3902082,
+      "buzz": 90,
+      "area": "C1042 AAP",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "61.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 61.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 61.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Plays, concerts & comedy performances, plus a canopied patio with restaurants & ",
+      "summary": "Plays, concerts & comedy performances, plus a canopied patio with restaurants & a Beatles museum.",
+      "websiteUri": "http://www.paseolaplaza.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=11026158680304479369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 6320-5300",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 3:00 AM",
+        "Friday: 10:00 AM – 3:00 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "It is ordinary ice cream with no extra \"something incredible\". Almost all ice cream in B.A. is good. But only few are extra class. And this one in not...",
+          "author": "a a",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good show!! The Beatles 4 at The Cavern..",
+          "author": "claudia menghi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A cozy place where you can spend your evening whether you enjoy some food or drinks. Very atmospheric place with different restaurants and music. Pric...",
+          "author": "Catherine",
+          "time": "3 years ago"
+        }
+      ],
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Cuartito",
+      "cat": "Pizza",
+      "lat": -34.5978004,
+      "lng": -58.385417600000004,
+      "buzz": 85,
+      "area": "Talcahuano 937",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.5",
+      "reviews": "39.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 39.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 39.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling, no-frills pizza parlour, offering hearty portions with lots of cheese.",
+      "summary": "Bustling, no-frills pizza parlour, offering hearty portions with lots of cheese.",
+      "websiteUri": "https://www.instagram.com/cuartito_paginaoficial/?hl=es",
+      "googleMapsUri": "https://maps.google.com/?cid=2901540200274937279&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4816-4331",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:30 PM – 12:00 AM",
+        "Wednesday: 12:30 PM – 12:00 AM",
+        "Thursday: 12:30 PM – 12:00 AM",
+        "Friday: 12:30 PM – 12:00 AM",
+        "Saturday: 12:30 PM – 12:00 AM",
+        "Sunday: 12:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the best! No doubt\nThis place is old school, do not expect the over the top service, because this place was meant to be a quick stop service fo...",
+          "author": "Lens Traveler",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I’m gonna start from the place, the atmosphere is really warm and full of historic clubs emblem and old pictures that create good vibes. Now the bad p...",
+          "author": "andrea cantoni",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Local spot; our cabby told us to go.  Got the onion pizza.  Authentic chill vibes.  Fun experience.  They put the cheese on top,  didn’t know that was...",
+          "author": "Marah",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Café Tortoni",
+      "cat": "Cafe",
+      "lat": -34.6086531,
+      "lng": -58.3782121,
+      "buzz": 85,
+      "area": "Av. de Mayo 825",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.5",
+      "reviews": "39.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 39.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 39.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Iconic French-style cafe opened in 1858, favorite haunt of the cultural elite wi",
+      "summary": "Iconic French-style cafe opened in 1858, favorite haunt of the cultural elite with live tango.",
+      "websiteUri": "http://www.cafetortoni.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=5911962012960146477&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4342-4328",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Gran Cafe Tortoni in central Buenos Aires is one of the oldest cafes in the city, founded in 1858 and in its current location since 1880. We visited o...",
+          "author": "Timothy Cargal",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Café Tortoni is an iconic spot, but unfortunately, I found it overrated. The long lines seem to exist mainly because it’s a tourist attraction and kno...",
+          "author": "D Bui (SaavyShopper)",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I usually don’t visit cafe’s and restaurant’s recommended by travel guides, but this time, the recommendation was spot on!\n\nI didn’t know what to expe...",
+          "author": "Gaffer",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Desarmadero Bar/Session",
+      "cat": "Bar",
+      "lat": -34.5942369,
+      "lng": -58.42443099999999,
+      "buzz": 83,
+      "area": "Gorriti 4295",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.6",
+      "reviews": "19.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 19.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.desarmadero.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=10853807526781890693&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 6737-6903",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 3:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 2:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Don’t try the food but I appreciate that they were open on New Year’s Day when literally nobody else was open to get a decent beer. Bonus points for t...",
+          "author": "Craig Wisniewski",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fabulous bar and great atmosphere. Service is exceptional and our meal was the most amazing burgers.",
+          "author": "Scott Campbell",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Have not eaten. Its a beer Brewery , lots and lots of beers, not expensive, lovely people working. Small place.",
+          "author": "Anders Helander",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Conga",
+      "cat": "Restaurant",
+      "lat": -34.6108812,
+      "lng": -58.4090904,
+      "buzz": 82,
+      "area": "La Rioja 39",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.5",
+      "reviews": "29.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 29.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 29.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Peruvian comfort food, seafood & organic salads served in an easygoi",
+      "summary": "Traditional Peruvian comfort food, seafood & organic salads served in an easygoing restaurant.",
+      "websiteUri": "https://www.instagram.com/lacongaresto",
+      "googleMapsUri": "https://maps.google.com/?cid=9245157041483551038&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6150-9045",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:45 AM – 11:45 PM",
+        "Tuesday: 11:45 AM – 11:45 PM",
+        "Wednesday: Closed",
+        "Thursday: 11:45 AM – 11:45 PM",
+        "Friday: 11:45 AM – 11:45 PM",
+        "Saturday: 11:45 AM – 11:45 PM",
+        "Sunday: 11:45 AM – 11:45 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We absolutely loved this casual Peruvian restaurant in Buenos Aires. It’s the best deal around!! Not only are the servings super generous and affordab...",
+          "author": "Lilian Whyne",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Be aware that portions here are extremely large. one portions easily feeds 3 people. I hardly believed it when I saw other reviews, but fortunately I ...",
+          "author": "Rushan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Crazy good food! Insanely large portions! Super fair prices… very quick and lovely service.. I’m so happy I randomly found this place!",
+          "author": "Jessi",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS"
+    },
+    {
+      "name": "Rapanui",
+      "cat": "Cafe",
+      "lat": -34.587996499999996,
+      "lng": -58.4231082,
+      "buzz": 80,
+      "area": "Malabia 2014",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "17.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 17.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rapanui.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=14920513700941290369&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 810-888-7272",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 1:00 AM",
+        "Tuesday: 11:00 AM – 1:00 AM",
+        "Wednesday: 11:00 AM – 1:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lovely ice cream shop in Buenos Aires. The portions are huge, my favourite was Triple Dulce de Leche (although it gets kind of sweet by the time). The...",
+          "author": "Sandra",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing ice cream and such a cool place to hang out! The wide selection of chocolates, ice cream flavors, and other assorted sweets is so fun, and the...",
+          "author": "Odin Bowen",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This has got to be the coolest ice cream shop I have ever been to in my life! Hang outside under the trees or go upstairs in their treehouse! All of t...",
+          "author": "Will Powers",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Rapanui",
+      "cat": "Cafe",
+      "lat": -34.594241,
+      "lng": -58.3997239,
+      "buzz": 80,
+      "area": "Arenales 2302",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "17.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 17.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://rapanui.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=230040117900635800&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 810-888-7272",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 1:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "People say it’s the best ice cream in Buenos Aries I think I it’s an understatement. This is definitely on a world class best ice cream level 😂 I’m a...",
+          "author": "Jenna C",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "A classic BA gelato spot. Genuinely quite good, though the ice cream flavors tend to be on the richer side. Either way the texture is damn near perfec...",
+          "author": "Diego Salinas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A must must try. They have some family recipes, I’ve tried 4 flavors and all of those were amazing. For me the best were 80 percent cacao and the dulc...",
+          "author": "Ivonne Cotorruelo P.",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Ateneo",
+      "cat": "Cafe",
+      "lat": -34.604081799999996,
+      "lng": -58.3754171,
+      "buzz": 76,
+      "area": "C1005 AAH",
+      "price": "AR$",
+      "rating": "4.6",
+      "reviews": "12.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 12.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.yenny-elateneo.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5605936385099168384&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5420-2938",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 8:00 PM",
+        "Tuesday: 9:00 AM – 8:00 PM",
+        "Wednesday: 9:00 AM – 8:00 PM",
+        "Thursday: 9:00 AM – 8:00 PM",
+        "Friday: 9:00 AM – 8:00 PM",
+        "Saturday: 10:00 AM – 6:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Beautiful bookshop.  Very busy and very popular. Great place to have lunch or coffee",
+          "author": "Lidia Cerednic",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A gem in BsAS. Definitely worth a lengthy visit!",
+          "author": "Mark Bauer",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Pretty sure this place is haunted. Went there while I was on vacation to look for a book to buy. While my fiance and I are in line to check out two bo...",
+          "author": "AJ 2018",
+          "time": "4 months ago"
+        }
+      ],
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Las cuartetas",
+      "cat": "Pizza",
+      "lat": -34.603636,
+      "lng": -58.3785832,
+      "buzz": 76,
+      "area": "Av. Corrientes 838",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.2",
+      "reviews": "32.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 32.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Substantial pizzas & a take-out option offered in a down-to-earth space with a t",
+      "summary": "Substantial pizzas & a take-out option offered in a down-to-earth space with a terrace.",
+      "websiteUri": "http://www.facebook.com/lascuartetas",
+      "googleMapsUri": "https://maps.google.com/?cid=9458007075236811819&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4326-0171",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 12:00 PM – 2:00 AM",
+        "Sunday: 7:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great experience here eating authentic Argentine pizza. The place was packed and the food was fresh. Fugazetta con queso really slaps. Come prepared f...",
+          "author": "Amanda Russell",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We did a 3 location BsAs classic pizza tour and taste test. Las Cuartetas certainly did not disappoint! The classic interior, the oven, the patrons. Y...",
+          "author": "Dustin Konruff",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good pizza! Very old school inside, which I like.",
+          "author": "Steve L",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Don Julio Parrilla",
+      "cat": "Restaurant",
+      "lat": -34.5863164,
+      "lng": -58.424268899999994,
+      "buzz": 75,
+      "area": "Guatemala 4699",
+      "price": "AR$",
+      "rating": "4.4",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 18.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular destination for classic steaks, local dishes & a long wine list in an in",
+      "summary": "Popular destination for classic steaks, local dishes & a long wine list in an intimate ambiance.",
+      "websiteUri": "https://www.parrilladonjulio.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6868543431240214617&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4831-9564",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Tuesday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Wednesday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Thursday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Friday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Saturday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Sunday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We went to Don Julio twice during our honeymoon, and overall it was a great experience — with a few mixed notes.\n\nOur first night (and first meal of t...",
+          "author": "Megan East",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Upon our arrival, we received a glass of prosecco and an empanadita.  AGUSTÍN provided exceptional service, answered questions, and provided excellent...",
+          "author": "Toni Thompson",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Need to book a table almost 1 month before to get access. Even after booking, we had to wait around 10 mins before seated, but we received a welcome d...",
+          "author": "Albertas Gruodis",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Siga La Vaca",
+      "cat": "Restaurant",
+      "lat": -34.6186791,
+      "lng": -58.3651279,
+      "buzz": 75,
+      "area": "Av. Alicia Moreau de Justo 1714",
+      "price": "AR$",
+      "priceRange": "AR$40,000~AR$50,000",
+      "rating": "4.2",
+      "reviews": "29.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 29.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://sigalavaca.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3219113111309737762&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4315-6801",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very good experience at this place. Amazing quality of meat, well prepared with lots of attention from the parilleros. Very polite staff with great qu...",
+          "author": "Corey v",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Incredible experience! Authentic, quality parrillada with the best cuts at the tip of your finger. All you have to do is ask the Gaucho for your choic...",
+          "author": "Mona T.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Staff was friendly and patient. Food could’ve been warmer but was still so good! Didn’t bother with the salad bar but it did appear to have fresh opti...",
+          "author": "DadPool 007",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Teatro Picadero",
+      "cat": "Bar",
+      "lat": -34.6037757,
+      "lng": -58.3933812,
+      "buzz": 73,
+      "area": "Enrique Santos Discépolo 1857",
+      "price": "AR$",
+      "rating": "4.7",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 10.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.teatropicadero.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=15080159767500849523&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5199-5793",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 – 8:00 PM",
+        "Tuesday: 4:30 – 8:00 PM",
+        "Wednesday: 4:30 – 8:00 PM",
+        "Thursday: 4:30 – 10:00 PM",
+        "Friday: 4:30 – 10:00 PM",
+        "Saturday: 4:30 – 10:00 PM",
+        "Sunday: 4:30 – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A really cute theater in a passage way street. Excellent seating arrangement eith an affordable bar/restaurant.",
+          "author": "Marina M",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great shows dor low price",
+          "author": "Peter Dongelmans",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Very nice theater, classic style seats but the distribution makes it easier for everyone to enjoy confortably no matter  if you are not in the front r...",
+          "author": "Joe Astudillo",
+          "time": "a year ago"
+        }
+      ],
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Quotidiano Bar de Pasta Alto Palermo",
+      "cat": "Restaurant",
+      "lat": -34.5881465,
+      "lng": -58.409887000000005,
+      "buzz": 72,
+      "area": "Arenales 3360",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$60,000",
+      "rating": "4.4",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 15.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/il_quotidiano",
+      "googleMapsUri": "https://maps.google.com/?cid=1846236678118238490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 2157-7858",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I come here all the time, at different hours, because I just love the atmosphere. Sometimes I sit in the booths, other times at the tables. It’s my  s...",
+          "author": "Gustavo Mad",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I stopped by this restaurant while on a walk and we ordered two dishes. The food was very good and the service was excellent from start to finish. How...",
+          "author": "Cristian S",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely pizza and ice cold coke. Service was prompt and friendly. Nice atmosphere. Only complaint: to have just ONE toilet for a huge restaurant is com...",
+          "author": "Howard Roark",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": -34.611218099999995,
+      "lng": -58.3659105,
+      "buzz": 71,
+      "area": "Av. Alicia Moreau de Justo 1190",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.1",
+      "reviews": "20.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 20.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=10015770497630869656&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: 12:00 – 1:00 AM, 6:00 AM – 1:00 AM",
+        "Wednesday: 6:00 AM – 1:00 AM",
+        "Thursday: 6:00 AM – 1:00 AM",
+        "Friday: 6:00 AM – 12:00 AM",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "Location is beautiful, but toilets on first floor is dirty and water flow is low.\n\nI order two cocktails, one was good, another one is warm",
+          "author": "Sergei Vipser",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "The location is amazing and it’s nice that you can grab some food, while you’re walking. But…\nSome things in our order were confused, like we got a dr...",
+          "author": "Ann Ansher",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is the best McDonald's I've been to in my life. The fries are fresh every time and the burgers are always delicious. The service is fast in spite...",
+          "author": "garlicOS",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Bistecca",
+      "cat": "Japanese",
+      "lat": -34.6206635,
+      "lng": -58.3649744,
+      "buzz": 71,
+      "area": "Av. Alicia Moreau de Justo 1890",
+      "price": "AR$",
+      "priceRange": "AR$50,000~AR$60,000",
+      "rating": "4.2",
+      "reviews": "18.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 18.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://reservas.wokiapp.com/UocR",
+      "googleMapsUri": "https://maps.google.com/?cid=18209938418839698728&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5302-7617",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 4:00 PM, 8:00 PM – 12:00 AM",
+        "Tuesday: 12:00 – 4:00 PM, 8:00 PM – 12:00 AM",
+        "Wednesday: 12:00 – 4:00 PM, 8:00 PM – 12:00 AM",
+        "Thursday: 12:00 – 4:00 PM, 8:00 PM – 12:00 AM",
+        "Friday: 12:00 – 4:00 PM, 8:00 PM – 1:00 AM",
+        "Saturday: 12:00 – 4:00 PM, 8:00 PM – 1:00 AM",
+        "Sunday: 12:00 – 4:00 PM, 8:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best restaurant on my trip to Argentina. The variety and quality of food is superb. We ended the night with a courtesy glass of lemoncello! Don't take...",
+          "author": "Lorena Mejia",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great food all around! Be ready to enjoy lots of great options, from meet to pasta, pizza, and much more.\n\nReasonable prices also",
+          "author": "Lens Traveler",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Really good all you can eat buffet around $40 usd on September 2025. Drinks are priced separately. The buffet includes a dessert from “la carta”.\nThe ...",
+          "author": "whimpala bumbum",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Confitería La Ideal",
+      "cat": "Cafe",
+      "lat": -34.603919,
+      "lng": -58.3795207,
+      "buzz": 69,
+      "area": "Suipacha 384",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$60,000",
+      "rating": "4.5",
+      "reviews": "12.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://laideal.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=4224442118722690692&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6801-1519",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:00 AM",
+        "Tuesday: 7:00 AM – 12:00 AM",
+        "Wednesday: 7:00 AM – 12:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 12:00 AM",
+        "Saturday: 7:00 AM – 12:00 AM",
+        "Sunday: 7:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Me and my mum went here for afternoon tea, ended up having the best Belgian hot chocolate with fresh sweet medialunas (since we are not into churros),...",
+          "author": "Diana T. Patane",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "La Ideal in Buenos Aires feels like stepping into a different period of time — the place is absolutely gorgeous. Unfortunately, we were in a bit of a ...",
+          "author": "Ezequiel Cabral",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Confitería La Ideal was an absolute highlight. The espresso martini was delicious, the pisco sour was perfectly balanced, and the tasting sandwich men...",
+          "author": "D Bui (SaavyShopper)",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Santos Manjares",
+      "cat": "Steak",
+      "lat": -34.5979072,
+      "lng": -58.38032459999999,
+      "buzz": 67,
+      "area": "C1057 AAN",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$30,000",
+      "rating": "4.6",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4879165462438535817&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 9 11 6050-2225",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cannot recommend this place enough. Staff are friendly and efficient, the atmosphere is lovely and the food is excellent. We tried the bife de chorizo...",
+          "author": "Kara H",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re in Buenos Aires and craving an authentic Argentine steak experience, Santos Manjares is a must-visit. From the moment we walked in, the cozy...",
+          "author": "Arman Barbuco",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent Argentine steakhouse frequented, it seemed to us, mainly by locals. It’s so good, we went twice.\n\nWe hear it gets busy; so we arrived at 5.3...",
+          "author": "Stephen Asbury",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Mala Pub",
+      "cat": "Bar",
+      "lat": -34.5709011,
+      "lng": -58.422129,
+      "buzz": 67,
+      "area": "C1425 ABL",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$70,000",
+      "rating": "4.2",
+      "reviews": "15.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 15.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.lamala.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=17498767496437616373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4033-3546",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 7:00 PM – 3:00 AM",
+        "Thursday: 7:00 PM – 3:00 AM",
+        "Friday: 8:00 PM – 4:00 AM",
+        "Saturday: 8:00 PM – 4:00 AM",
+        "Sunday: 7:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nice place to go get a drink and dance later in the night. Waiters are very nice and Always checking in on you. My server, Esteban, was super friendly...",
+          "author": "Keren Amaya S",
+          "time": "4 years ago"
+        },
+        {
+          "rating": 4,
+          "text": "really good service, elias was very kind!!!!!  enjoy your night !!!!!!! 2x1’til 12:00 oh and i also ask for french fríes!!! very good seasoning!  ask ...",
+          "author": "Jassiel Colmenares",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super fun Pub/Club, and you can get a whole bottle of wine for only $350 pesos! Great music and vibe all night long! The staff was awesome!",
+          "author": "Timothy Reese",
+          "time": "6 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Madero Tango",
+      "cat": "Restaurant",
+      "lat": -34.623844999999996,
+      "lng": -58.3638165,
+      "buzz": 66,
+      "area": "C1107 C1107AFP",
+      "price": "AR$",
+      "rating": "4.3",
+      "reviews": "12.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 12.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Spacious venue offering a dinner with Argentinian cuisine alongside tango & musi",
+      "summary": "Spacious venue offering a dinner with Argentinian cuisine alongside tango & musical performances.",
+      "websiteUri": "https://www.maderotango.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=11931821010733096468&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 5239-3009",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:30 PM – 12:00 AM",
+        "Tuesday: 7:30 PM – 12:00 AM",
+        "Wednesday: 7:30 PM – 12:00 AM",
+        "Thursday: 7:30 PM – 12:00 AM",
+        "Friday: 7:30 PM – 12:00 AM",
+        "Saturday: 7:30 PM – 12:00 AM",
+        "Sunday: 7:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I need to write a little more to describe this event, as there is catering on one side and a show on the other. Then there is the organization.\nThe lo...",
+          "author": "Gingerfilm Latin",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "We got the VIP tickets expecting a good view and a nice experience. However, the tables are crowded, even waiters do not have enough space to move aro...",
+          "author": "Bárbara Jaramillo",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "the performers are great and the eva tribute was amazing.  the show itself is great.   i got last minute package which had me sitting in the front row...",
+          "author": "Harsh",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Parrilla Peña",
+      "cat": "Restaurant",
+      "lat": -34.601032499999995,
+      "lng": -58.39158,
+      "buzz": 65,
+      "area": "Rodríguez Peña 682",
+      "price": "AR$",
+      "priceRange": "AR$20,000~AR$80,000",
+      "rating": "4.5",
+      "reviews": "8.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/parrillitapena?igsh=bXF1dHVvbGFuOXo4",
+      "googleMapsUri": "https://maps.google.com/?cid=9292897202349173970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4371-5643",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Tuesday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Wednesday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Thursday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Friday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Saturday: 12:00 – 4:00 PM, 7:00 PM – 12:00 AM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were recommended this restaurant as being excellent food, with great value drinks.  They were right.\nBut it is very popular.  We arrived at 7 (when...",
+          "author": "Michael Harvey",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My partner came for the steak and really enjoyed it. They give a very generous portion of bread and an empanada each for a very small cover charge ($1...",
+          "author": "World_Wanderer",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good option if you don’t want to bleed money, fair prices in this place. Had the Milanese and kind as they were they didn’t try to sell you two mains,...",
+          "author": "Hans Hamann",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "El Preferido de Palermo",
+      "cat": "Restaurant",
+      "lat": -34.5854137,
+      "lng": -58.4253412,
+      "buzz": 63,
+      "area": "Jorge Luis Borges 2108",
+      "price": "AR$",
+      "rating": "4.4",
+      "reviews": "9.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 9.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://elpreferido.meitre.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9615951134450332531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4774-6585",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Tuesday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Wednesday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Thursday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Friday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Saturday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM",
+        "Sunday: 11:30 AM – 4:00 PM, 7:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Excellent service from the moment we walked up to the restaurant. We were greeted warmly and given the option of 3 different seating areas, each of wh...",
+          "author": "Clifton Meek",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "El Preferido in Palermo is a modern, high-end take on a classic Argentine restaurant, offering traditional dishes executed at a very high level. Every...",
+          "author": "Ezequiel Cabral",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This Palermo spot in Buenos Aires is an absolute must-visit—if you can snag a reservation! We got lucky and were seated outside, which made the experi...",
+          "author": "Li Nh",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Club del Progreso Restaurante",
+      "cat": "Restaurant",
+      "lat": -34.6053152,
+      "lng": -58.385479999999994,
+      "buzz": 61,
+      "area": "Sarmiento 1334",
+      "price": "AR$",
+      "rating": "3.9",
+      "reviews": "12.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 12.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.clubdelprogresorestaurante.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=18099471889947197287&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4372-3350",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Nice -hidden- restaurant downtown Buenos Aires. Food is typical Argentinean, a mix of pastas pizzas meat and milanesas. Our Milanesas where lukewarm, ...",
+          "author": "Trail Blazer",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really nice food, excellent service. Sheila was in training but she was really nice. Highly recommend this place, they open until midnight and you can...",
+          "author": "Alejandro Karvouniaris",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Five because there are no 6 stars. Excellent service, delicious food! I will come back!",
+          "author": "Alex Rolandi",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 3
+    },
+    {
+      "name": "Pippo Paraná",
+      "cat": "Italian",
+      "lat": -34.6046968,
+      "lng": -58.388113000000004,
+      "buzz": 59,
+      "area": "Paraná 356",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.1",
+      "reviews": "11.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 11.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pippo.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=753617388106102906&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 4374-6365",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ojo de bife is a great recommendation.\nThe place is very simple and nice, more of a canteen with a great history, do not expect a restaurant, and then...",
+          "author": "Lou Abrahams",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stumbled upon this place as I was walking about.  It was lunch time and the place was quite busy.  I didn't know anything about it but it looked lik...",
+          "author": "Frank Cacciatore",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "It is difficult to describe how tasty and hearty the food is. Absolutely delicious. The polenta and veal stew is delectable and the meat melts in your...",
+          "author": "Anas Karkoukli",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Paulin",
+      "cat": "Bar",
+      "lat": -34.6044846,
+      "lng": -58.375713299999994,
+      "buzz": 58,
+      "area": "Sarmiento 635",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "4.4",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://paulin.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=13852106766400102342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+54 11 2691-6864",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 8:00 AM – 8:00 PM",
+        "Tuesday: 8:00 AM – 8:00 PM",
+        "Wednesday: 8:00 AM – 8:00 PM",
+        "Thursday: 8:00 AM – 8:00 PM",
+        "Friday: 8:00 AM – 8:00 PM",
+        "Saturday: 8:00 AM – 8:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Delicious! The sandwiches come in big sizes. The waiter was wonderful and the have a different way to get the food to you. It's definitely original.",
+          "author": "Mónica",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Depending the sandwich you get, it could be average or legendary. I recommend skipping the Milanesa and going for the Tortilla Especial. Besides that,...",
+          "author": "Emiliano Martínez",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Paulin Overhyped and Overrated\n\nI came here with an open mind and left wondering how this place keeps a 4 star rating. Let’s cut through the hype: Pau...",
+          "author": "Steve Martini",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "American",
+      "lat": -34.5881841,
+      "lng": -58.4210906,
+      "buzz": 58,
+      "area": "Av. Raúl Scalabrini Ortiz 2034",
+      "price": "AR$",
+      "priceRange": "AR$10,000~AR$20,000",
+      "rating": "3.8",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 12.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.ar/",
+      "googleMapsUri": "https://maps.google.com/?cid=17902833918174242991&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Got a simple order to go: 3 McChickens without mayo, one small McNuggets (4 pieces) and large fries.\n\nIt took 40 minutes to get my order, even coming ...",
+          "author": "Pedro Zaterka",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Standard fare for this Iconic Institution with internet good enough for me! But the employees are so attentive and sweet. Coffee is well made and a bi...",
+          "author": "Patrick Connolly",
+          "time": "a year ago"
+        },
+        {
+          "rating": 3,
+          "text": "A little overpriced considering the local currency value. Paid $12 USD for a Quarter Pounder meal, which included a small fries and drink. The burger ...",
+          "author": "Adrian",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "ARS",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trade Sky Bar",
+      "cat": "Bar",
+      "lat": -34.603189199999996,
+      "lng": -58.370649500000006,
+      "buzz": 57,
+      "area": "Av. Corrientes 222 piso 19",
+      "price": "AR$",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Contemporary inside-outside rooftop bar & lounge offering tapas plates alongside",
+      "summary": "Contemporary inside-outside rooftop bar & lounge offering tapas plates alongside wine & cocktails.",
+      "websiteUri": "http://www.tradeskybar.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15860443163526338522&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 6:00 PM – 1:00 AM",
+        "Tuesday: 6:00 PM – 1:00 AM",
+        "Wednesday: 6:00 PM – 1:00 AM",
+        "Thursday: 6:00 PM – 1:00 AM",
+        "Friday: 6:00 PM – 2:00 AM",
+        "Saturday: 6:00 PM – 2:00 AM",
+        "Sunday: 6:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We felt very good here, and the sunset is truly beautiful. The staff were very friendly, and I appreciate how well they managed everything considering...",
+          "author": "TACK EVENTS",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great views at night, you can come without reservation and wait around 20 mins. Good drinks. For dinner, would strongly recommend to make a reservatio...",
+          "author": "Matias Infeld Caballier",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great views! Try to make reservation, or else it’s hard to get a table or even enter. We arrived 10min before they opened (6pm) without reservation. T...",
+          "author": "Daniela Cbr",
+          "time": "2 years ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "ARS",
+      "priceLevel": 3
+    }
+  ]
+}

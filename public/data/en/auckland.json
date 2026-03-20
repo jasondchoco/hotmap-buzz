@@ -1,0 +1,1215 @@
+{
+  "id": "auckland",
+  "name": "Auckland",
+  "nameKo": "오클랜드",
+  "lat": -36.8485,
+  "lng": 174.7633,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:22:10.530Z",
+  "brief": [
+    "<strong>Amano</strong> is the hottest in Auckland with Buzz 87. <strong>Commercial Bay</strong> (Buzz 84) and <strong>Giapo</strong> (Buzz 81) follow closely.",
+    "Hot zones in Auckland: Auckland CBD. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Auckland: <strong>Restaurant</strong> (5 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Amano",
+      "cat": "Bakery",
+      "lat": -36.8444119,
+      "lng": 174.770464,
+      "buzz": 87,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.6",
+      "reviews": "4.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 4.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip, bohemian, wood-&-brick restaurant & bakery serving locally sourced Italian ",
+      "summary": "Hip, bohemian, wood-&-brick restaurant & bakery serving locally sourced Italian cuisine.",
+      "websiteUri": "https://savor.co.nz/amano",
+      "googleMapsUri": "https://maps.google.com/?cid=18226443275347208048&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 394 1416",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:00 PM",
+        "Tuesday: 7:00 AM – 10:00 PM",
+        "Wednesday: 7:00 AM – 10:00 PM",
+        "Thursday: 7:00 AM – 10:00 PM",
+        "Friday: 7:00 AM – 10:00 PM",
+        "Saturday: 7:00 AM – 10:00 PM",
+        "Sunday: 7:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited this restaurant on a recommendation, and it truly exceeded expectations. The venue has a warm and inviting atmosphere that makes you feel we...",
+          "author": "Thainara Neves",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Been hearing about this place for sometime. So we booked lunch today for a very special occasion.  The food indeed was delicious. I got to taste a bit...",
+          "author": "ENKI'S FUN TECHNO STUFF (EnkiTrillionaire)",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Easy walk from CBD and our favourite place before going to a concert 5-7mins walk to the arena. Highly popular, seasonal produce with attentive servic...",
+          "author": "Shay Shay",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Commercial Bay",
+      "cat": "Bar",
+      "lat": -36.8438848,
+      "lng": 174.7661305,
+      "buzz": 84,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.4",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.commercialbay.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=1365895912511072116&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 27 368 8659",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 6:00 PM",
+        "Tuesday: 10:00 AM – 6:00 PM",
+        "Wednesday: 10:00 AM – 6:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Commercial Bay is such a convenient and enjoyable spot to chill. There’s plenty of shops, food options, and beautiful harbour views, everything you ne...",
+          "author": "Lj",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great mall to visit, nice foodcourt and City square outside. Quite convenient to park at Downtown carpark on Customs Street and cross over into mall t...",
+          "author": "James Cocker",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Commercial Bay is such a vibrant and modern spot in the heart of Auckland. I love the variety of shops here – from international brands to unique loca...",
+          "author": "Vicky Lee",
+          "time": "5 months ago"
+        }
+      ],
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Giapo",
+      "cat": "Vegan",
+      "lat": -36.8457959,
+      "lng": 174.7688485,
+      "buzz": 81,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.5",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern parlour featuring handmade ice cream, gelato & sorbet in traditional & ad",
+      "summary": "Modern parlour featuring handmade ice cream, gelato & sorbet in traditional & adventurous flavours.",
+      "websiteUri": "https://www.giapo.com/hours/",
+      "googleMapsUri": "https://maps.google.com/?cid=1278122376084082814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Saw reviews of this all over the internet when looking for location to visit in Auckland. So I had to try it myself and visit this place.\n\nHands down ...",
+          "author": "Roy Wee (Panda)",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Giapo is hands down one of the cutest ice cream experiences I have had in Auckland. The flavours are nice, the textures are rich and creamy, and every...",
+          "author": "J J",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The facility is dedicated GF and has been in business for ten years. The owner is celiac and very knowledgeable. It is by far the absolute best bakery...",
+          "author": "Heikki Acord",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD",
+      "priceLevel": 3
+    },
+    {
+      "name": "The Occidental",
+      "cat": "Bar",
+      "lat": -36.846975199999996,
+      "lng": 174.76631849999998,
+      "buzz": 78,
+      "area": "Auckland City",
+      "price": "NZ$",
+      "priceRange": "NZ$20~NZ$70",
+      "rating": "4.3",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cozy haunt featuring Belgian dishes & beer, plus traditional pub grub, in a heri",
+      "summary": "Cozy haunt featuring Belgian dishes & beer, plus traditional pub grub, in a heritage building.",
+      "websiteUri": "http://www.occidentalbar.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=17651073881287289270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 300 6226",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:30 PM",
+        "Tuesday: 9:00 AM – 11:30 PM",
+        "Wednesday: 9:00 AM – 11:30 PM",
+        "Thursday: 9:00 AM – 11:30 PM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Walked in on a weekday morning and the place was very empty, followed by a few small groups of Koreans and Chinese customers.\n\nFood arrived accordingl...",
+          "author": "Kero Chan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The reviews were generally good, but I was a little worried because there were some bad reviews. I went without making a reservation and there were fo...",
+          "author": "jongchan kim",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super awesome meal!\n\nWe ate on Tuesday and had their 500G (17.5 oz) Prime Angus Rump Special which was $25 NZD ($14.44 USD)!\n\nWell prepared and quite ...",
+          "author": "tadaoentertainment",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dr Rudi's Rooftop Brewing Co.",
+      "cat": "Pizza",
+      "lat": -36.842747599999996,
+      "lng": 174.76353,
+      "buzz": 76,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.3",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.drrudis.co.nz/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_term=plcid_14817247859523512074",
+      "googleMapsUri": "https://maps.google.com/?cid=15592437253609369070&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 942 4666",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 3:00 AM",
+        "Saturday: 11:00 AM – 3:00 AM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Dr Rudi’s Rooftop Brewing quickly became one of my favorite places in Auckland, and I say that as a tourist who loves discovering spots with a great v...",
+          "author": "Can Akcali",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Went to Dr Rudi’s on January 1st for some midday drinks. Enjoyed the beer and the chicken burger (or whatever it was 😄) both were actually really goo...",
+          "author": "Suddha Shan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "You can smoke on the patio (minus one star).  Food took a while to arrive, it was all kind of bland! Got the smash burger (small, perhaps a 6oz patty)...",
+          "author": "Olivia Lau",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tony's Original Steak & Seafood Restaurant",
+      "cat": "Seafood",
+      "lat": -36.8503322,
+      "lng": 174.7632109,
+      "buzz": 74,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Veteran locale offering a traditional menu of steak & seafood in a warm, old-fas",
+      "summary": "Veteran locale offering a traditional menu of steak & seafood in a warm, old-fashioned atmosphere.",
+      "websiteUri": "http://tonys.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=5268676297314011970&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 373 4196",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:45 AM – 2:00 PM, 5:00 – 9:30 PM",
+        "Tuesday: 11:45 AM – 2:00 PM, 5:00 – 9:30 PM",
+        "Wednesday: 11:45 AM – 2:00 PM, 5:00 – 9:30 PM",
+        "Thursday: 11:45 AM – 2:00 PM, 5:00 – 9:30 PM",
+        "Friday: 11:45 AM – 2:00 PM, 5:00 – 10:00 PM",
+        "Saturday: 5:00 – 10:00 PM",
+        "Sunday: 5:00 – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An automatic 5stars for us. Food is *chef’s kiss*, vibe is intimate and sexy and the staff service is excellent.\n\nOrdered the seafood platter and the ...",
+          "author": "SalmonSashimiMermaid",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A fantastic spot with unbelievably good steak. Booking is definitely recommended, and the service is outstanding. We were made to feel very welcome by...",
+          "author": "David Johnson",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "We made a reservation for 6:00 PM through our hotel concierge, but when we arrived on time we were told the reservation had somehow been made for 5:00...",
+          "author": "Gigi",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Depot",
+      "cat": "Restaurant",
+      "lat": -36.8490404,
+      "lng": 174.762373,
+      "buzz": 71,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.6",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Energetic, industrial-chic spot offering creative dishes, an oyster bar & a soph",
+      "summary": "Energetic, industrial-chic spot offering creative dishes, an oyster bar & a sophisticated wine list.",
+      "websiteUri": "https://depoteatery.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=16216883451124097270&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 363 7048",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Here’s your 5⭐ Google review (200+ words, strong but natural tone):\n\n⸻\n\n⭐⭐⭐⭐⭐\n\nDepot in Auckland absolutely delivered. From the moment we walked in, t...",
+          "author": "Khaled Sarhan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Not our first time here and we’re never disappointed!! Their seafood is always the freshest and not so many places sell fresh tua tua!!! There were 2 ...",
+          "author": "Nhi Ly",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food taste good. Oysters are recommended and fresh. The potato skins and mussels are nice as well. I didn't like the (kewpi) mayonnaise on the car...",
+          "author": "Miles & Meals",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 3
+    },
+    {
+      "name": "First Mates, Last Laugh",
+      "cat": "Bar",
+      "lat": -36.8362044,
+      "lng": 174.7428586,
+      "buzz": 70,
+      "area": "Westhaven",
+      "price": "NZ$",
+      "rating": "4.8",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.firstmateslastlaugh.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=16261350181534453866&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 414 4410",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great anniversary dinner with romantic, cozy feel to it. Started off with oysters and variety of sashimi starters. For mains, the lamb cutlets and spi...",
+          "author": "Marco Grobbelaar",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Without a shadow of a doubt the best service I have had at a restaurant anywhere in the world. Attentive but not hovering, timing meals and orders per...",
+          "author": "Lisa Wyborn",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We dined for dinner on a Friday night and had the Ahi Tuna Taquitos, Smoked Fish Dip, Spicy Salmon, Roasted Cauliflour and Sichuan Squid. As well as d...",
+          "author": "Lucy Bosher",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Auckland Fish Market",
+      "cat": "Seafood",
+      "lat": -36.840985499999995,
+      "lng": 174.75627599999999,
+      "buzz": 70,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$20~NZ$30",
+      "rating": "4.2",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Indoor-outdoor hub featuring stalls for fresh fish & counters serving informal s",
+      "summary": "Indoor-outdoor hub featuring stalls for fresh fish & counters serving informal seafood dishes.",
+      "websiteUri": "https://www.afm.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=8313450912559449696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 7:00 PM",
+        "Friday: 7:00 AM – 7:00 PM",
+        "Saturday: 7:00 AM – 7:00 PM",
+        "Sunday: 7:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I found the food to be flavorful and well-prepared, particularly the rice with pork belly 🍚 and the noodle dish 🍜. The service staff exhibited profe...",
+          "author": "Le Anh Tung",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A foodie haven!!! Loved everything we ate here! From the fresh salmon sashimi to the fish and chips and oysters, we enjoyed them all! This is a spot p...",
+          "author": "SalmonSashimiMermaid",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Very mid. Was disappointed in the quality of the seafood. It was ok and we ate it but I have seen much more fresher and better tasting seafood in othe...",
+          "author": "Gleb Shenov",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Saravanaa Bhavan",
+      "cat": "Indian",
+      "lat": -36.8473829,
+      "lng": 174.7616908,
+      "buzz": 70,
+      "area": "CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$20~NZ$30",
+      "rating": "4",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running international chain serving up South Indian vegetarian dishes, incl",
+      "summary": "Long-running international chain serving up South Indian vegetarian dishes, including dosas.",
+      "websiteUri": "http://www.saravanabhavan.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=18103897819290550236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 218 8012",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:30 PM",
+        "Saturday: 9:00 AM – 10:30 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stopped by Saravana Bhavan in the CBD for a proper South Indian breakfast, and it honestly hit the spot. We ordered a bit of everything—the Masala Dos...",
+          "author": "Dr Pavan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Authentic South Indian food! The madras filter coffee and The place is known for its Dosas which are amazing! Especially the Panner dosa and Chettinad...",
+          "author": "Ariez Tata",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "They deserve more than 5 stars! Authentic, delicious and fresh food. Quick and friendly service. Quite spacious with lot of tables, clean restrooms an...",
+          "author": "Sandhya Prashant",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ponsonby Central",
+      "cat": "Restaurant",
+      "lat": -36.8561426,
+      "lng": 174.7464187,
+      "buzz": 69,
+      "area": "Ponsonby",
+      "price": "NZ$",
+      "priceRange": "NZ$20~NZ$30",
+      "rating": "4.6",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Outdoor strip lined with chic, global cafes & bars, gourmet food vendors & eclec",
+      "summary": "Outdoor strip lined with chic, global cafes & bars, gourmet food vendors & eclectic boutiques.",
+      "websiteUri": "http://www.ponsonbycentral.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=1023080664683194571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 376 8300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 11:00 PM",
+        "Tuesday: 7:30 AM – 11:00 PM",
+        "Wednesday: 7:30 AM – 11:00 PM",
+        "Thursday: 7:30 AM – 11:00 PM",
+        "Friday: 7:30 AM – 11:00 PM",
+        "Saturday: 7:30 AM – 11:00 PM",
+        "Sunday: 7:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nicely done inside and with plenty of food options anyone will enjoy their time there. Whether it’s a small group and lunch or dinner meeting, th...",
+          "author": "Hibiscus Jetski Hire",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A good selection of different cuisines and a friendly vibrant atmosphere. It’s a food court which I very much enjoyed 🥰❤️",
+          "author": "Helena Ying Cecilie Wang",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A good place for a great steak. Went when is was very busy but didnt have to wait long at all.",
+          "author": "Goddess Toni",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Queen Street",
+      "cat": "American",
+      "lat": -36.850094299999995,
+      "lng": 174.7650668,
+      "buzz": 66,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$10~NZ$20",
+      "rating": "3.5",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds.co.nz/find-us/restaurants?utm_source=google-my-business&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=9326116423624963051&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 309 4883",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It was easy to place my order here, and the food was ready quickly. There aren’t a ton of places to sit, but I was able to find a table after not too ...",
+          "author": "Jared Bayley",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 1,
+          "text": "How they can not  were normal T-shirt at work this is not phillipsine this is nz This is so bad my Oder was not even taken and food was also spoiled w...",
+          "author": "Aryan Gupta",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "This place is outrageous. You should avoid at all costs. I needed wheelchair accessable bathrooms. You have to purchase food or drinks to be able to u...",
+          "author": "Anita Jones",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD"
+    },
+    {
+      "name": "Starbucks",
+      "cat": "Cafe",
+      "lat": -36.8492366,
+      "lng": 174.76545059999998,
+      "buzz": 62,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$10~NZ$20",
+      "rating": "3.9",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "http://www.starbucks.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=896418336801348708&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 302 9753",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 8:30 PM",
+        "Tuesday: 6:30 AM – 8:30 PM",
+        "Wednesday: 6:30 AM – 8:30 PM",
+        "Thursday: 6:30 AM – 8:30 PM",
+        "Friday: 6:30 AM – 8:30 PM",
+        "Saturday: 7:00 AM – 8:30 PM",
+        "Sunday: 8:30 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very nice Starbucks with friendly staff here at the corner of Queen St & Victoria St E in the Auckland CBD. Decaf Americano was hot and delicious, and...",
+          "author": "Greg Mattson",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "You need a code to use their bathroom. Quite busy all the time even so got drink quite quick. Staff are very polite as always as Starbucks. Two storie...",
+          "author": "Yuka Waldorf",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Good friendly service. Loved the Tea.\nNot a person for big brands at home but on holiday I thought I'd try....and glad I did.",
+          "author": "Stuart Mullen",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Hotel Britomart",
+      "cat": "Restaurant",
+      "lat": -36.8448067,
+      "lng": 174.7686408,
+      "buzz": 62,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.6",
+      "reviews": "391",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 391 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished rooms & suites, some with harbour views, in a contemporary hotel with a",
+      "summary": "Polished rooms & suites, some with harbour views, in a contemporary hotel with a seafood restaurant.",
+      "websiteUri": "https://thehotelbritomart.com/?utm_source=googleplaces&utm_medium=organic&utm_campaign=googleplaces&utm_content=the-hotel-britomart&utm_term=plcid_13302658497525127640",
+      "googleMapsUri": "https://maps.google.com/?cid=11715481657371451941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 300 9595",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This hotel is well located next to the harbour and has a modern design. My room itself was also stylish and spacious enough for one person. I particul...",
+          "author": "Thomas Dafinger",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "My bro and I stayed in separate rooms for two nights. Loved the comfy bed and the subtle yet beautiful lighting in the rooms. Lovely understated no fu...",
+          "author": "A Marino",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time at this lovely hotel ! Love the location and the bar/restaurant on the ground floor os pretty good as well . Our room was a bit small but v...",
+          "author": "Paolo Kastelec",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lucky 8",
+      "cat": "Restaurant",
+      "lat": -36.8544637,
+      "lng": 174.74604829999998,
+      "buzz": 61,
+      "area": "Ponsonby",
+      "price": "NZ$",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lucky8.co.nz/",
+      "googleMapsUri": "https://maps.google.com/?cid=16552818194418465607&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 884 0361",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 5:00 – 10:00 PM",
+        "Wednesday: 5:00 – 10:00 PM",
+        "Thursday: 5:00 – 10:00 PM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We went to Lucky 8 for lunch last yeae and decided to try their Peking duck special lunch. The food was quite nice and enjoyable. BUT peking duck is d...",
+          "author": "Lini N",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a wonderful family lunch at Lucky 8 in Ponsonby. Friendly staff made everyone feel welcome, and the shared plates were tasty and filling with yumm...",
+          "author": "Trish Liuaga",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "First time here since they changed the menu which was already good. Amazing food, staff, and ambience. Staff were really great. Spicy chicken and teri...",
+          "author": "Jaime",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "KFC Fort Street",
+      "cat": "Takeout",
+      "lat": -36.8458531,
+      "lng": 174.7668852,
+      "buzz": 59,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$10~NZ$20",
+      "rating": "3.9",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant chain known for its buckets of fried chicken, plus combo meals & side",
+      "summary": "Restaurant chain known for its buckets of fried chicken, plus combo meals & sides.",
+      "websiteUri": "https://kfc.co.nz/?utm_source=organic&utm_medium=google-my-business&utm_campaign=5618",
+      "googleMapsUri": "https://maps.google.com/?cid=12049753463510435057&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 366 3011",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited the store around 4:10 PM today. The lady staff at the counter was very, very kind. (I'm sorry I don't know her name). I'm grateful to the st...",
+          "author": "Soo",
+          "time": "8 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "On the night of 20/08/2025, I ordered a 3-piece Quarter Pack with Coke Zero for dinner. Unfortunately, my experience was disappointing. After waiting ...",
+          "author": "Annima Romeo",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came in on 15/10/25 Wednesday night and we receive a great customer service from Monica.\nShe gave a unique customer service that we rarely experien...",
+          "author": "Ric Manahan",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's Quay Street",
+      "cat": "American",
+      "lat": -36.8475593,
+      "lng": 174.7796636,
+      "buzz": 59,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "priceRange": "NZ$10~NZ$20",
+      "rating": "3.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds.co.nz/find-us/restaurants?utm_source=google-my-business&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=12632559561445057315&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 954 8996",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "I went at 12:30PM 11 of December, in-call manger was “Mark” as i’ve been told, i ordered online through the app and clearly asked for “no lettuce” as ...",
+          "author": "shoto flame",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Waited over 20 minutes for two coffees and felt the drive through and deliveries took priority.\nOrdered extra hot coffees but got warm.\nStaff were fri...",
+          "author": "Janice Aldridge",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "06-07-2025 @9.00 pm\nI went into the restaurant and placed an order for one Hot chocolate, kiosk didn’t issue the receipt due to internal error. Waited...",
+          "author": "ilango krishnamoorthy",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD"
+    },
+    {
+      "name": "McDonald's Grey Lynn",
+      "cat": "American",
+      "lat": -36.862025599999996,
+      "lng": 174.7504064,
+      "buzz": 57,
+      "area": "Grey Lynn",
+      "price": "NZ$",
+      "priceRange": "NZ$10~NZ$20",
+      "rating": "3.2",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.2 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds.co.nz/find-us/restaurants?utm_source=google-my-business&utm_medium=organic",
+      "googleMapsUri": "https://maps.google.com/?cid=15348585244936560673&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 361 0020",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "pov: u asked for “an outrageous amount of ketchup” and maccas DELIVERED!!\nLove yall at grey lynn maccas, made my day",
+          "author": "Samantha Elliott",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Complaint about Poor Service at McDonald’s Grey Lynn\n\nDear Manager,\n\nI am writing to file a complaint about my experience at McDonald’s Grey Lynn. I p...",
+          "author": "Maher Yasin",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Very disappointing experience.\n\nI ordered a dirty chai latte and was told they only do chai latte. I asked if they could add an espresso shot (happy t...",
+          "author": "Janki Patel",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NZD"
+    },
+    {
+      "name": "Bivacco",
+      "cat": "Restaurant",
+      "lat": -36.8429437,
+      "lng": 174.7617072,
+      "buzz": 56,
+      "area": "Auckland CBD",
+      "price": "NZ$",
+      "rating": "4.3",
+      "reviews": "636",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 636 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.savor.co.nz/bivacco",
+      "googleMapsUri": "https://maps.google.com/?cid=13080269776614186516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 801 6505",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 12:00 – 1:00 AM, 11:00 AM – 1:00 AM",
+        "Friday: 11:00 AM – 1:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Went to Bivacco for dinner with a group of eight. We were seated inside with waterfront views, which were lovely. The service was excellent — genuinel...",
+          "author": "Isabella Clague",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great waterfront spot with a good vibe, stylish interior and views; popular for a reason, with a solid menu overall\n\nThe truffle pizza was definitely ...",
+          "author": "J M",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had such a delicious lunch for my birthday. Staff were super attentive and friendly and food was quick to come out. My friend and I enjoyed everything...",
+          "author": "Jamiee Vital",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "NZD",
+      "priceLevel": 2
+    },
+    {
+      "name": "bp",
+      "cat": "Cafe",
+      "lat": -36.867157,
+      "lng": 174.774944,
+      "buzz": 42,
+      "area": "Newmarket",
+      "price": "NZ$",
+      "rating": "3",
+      "reviews": "201",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3 · 201 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://map.bp.com/en-NZ/NZ/gas-station/auckland/bp-connect-newmarket/0DJ13",
+      "googleMapsUri": "https://maps.google.com/?cid=12713642072034282749&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+64 9 523 0830",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "I don’t feel safe to eat food here. I was waiting in the queue to pay for my petrol, saw this pigeon wondering around initially then it flew up to whe...",
+          "author": "얍",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "I’ve been getting coffee here for almost a year, and honestly it’s a coin toss. Some days it’s decent, other days it’s straight-up undrinkable. The st...",
+          "author": "Krisna Kahui",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "Terrible customer service not welcoming at all, believe these reviews and how anxious people are saying this place makes them because it’s not okay an...",
+          "author": "Sharnae Douglas",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "NZD",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,1239 @@
+{
+  "id": "athens",
+  "name": "Athens",
+  "nameKo": "아테네",
+  "lat": 37.9838,
+  "lng": 23.7275,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:13.410Z",
+  "brief": [
+    "<strong>Karamanlidika</strong>이(가) 아테네에서 Buzz 90으로 가장 뜨겁습니다. <strong>Little Kook</strong> (Buzz 82)과 <strong>Divani Caravel Hotel</strong> (Buzz 81)이 뒤를 잇고 있습니다.",
+    "아테네의 핫존: Evripidou 52, Karaiskaki 17, Leof. Vasileos Alexandrou 2 일대. Buzz 80 이상 <strong>3곳</strong>.",
+    "아테네 인기 카테고리: <strong>레스토랑</strong> (6곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Karamanlidika",
+      "cat": "레스토랑",
+      "lat": 37.9802444,
+      "lng": 23.7256423,
+      "buzz": 90,
+      "area": "Evripidou 52",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.7",
+      "reviews": "13.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 13.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://karamanlidika.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=5999494582262053925&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0325 4184",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "혼자 가서 먹었는데 이 포도잎 안주거리같이 생긴건 약간 순대맛이 나서 한국인들은 나름 즐겨먹겠다, 싶었습니다. 차갑게 주는 곳들도 있다던데 여기는 따뜻하게 줘서 첫입이 생각보다 한끼다운 점심식사같다는 인상을 줬습니다. 바클라바는 정말 많이 엄청 달더라구요..ㅋㅋㅋㅋ 하...",
+          "author": "Soo Bin Lee",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아침 오픈 시간 맞춰서 갔는데 친절히 맞아주셨어요\n뭐시킬지 고민하고있으니 골라주셔서 감사했습니다\n너무 맛있어요!!\n아침 든든히 먹었네요\n그릭요거트랑 얇게 썬 햄은 서비스였어요!",
+          "author": "룰루랄라",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁 시간에 갔고 유명한집답게 15분 정도 기다려서 들어가야 했음.\n\n페타브레드+소시지로 된 메뉴와\n그릭샐러드를 시켰는데,\n특히 그릭샐러드가 특별한 재료가 들어가는것도 아닌데 맛있었음.\n\n그리고 사람들 말대로 후식인 요거트도 맛있었음.\n\n주인 아줌마가 붙임성이 좋으심....",
+          "author": "완사마 어드벤쳐",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Little Kook",
+      "cat": "카페",
+      "lat": 37.97772,
+      "lng": 23.7242868,
+      "buzz": 82,
+      "area": "Karaiskaki 17",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "29.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 29.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 29.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "동화에서 영감을 받아 독특한 장식으로 꾸며진 인기 카페로 달고 짭짤한 크레페 등의 디저트를 맛볼 수 있습니다.",
+      "summary": "동화에서 영감을 받아 독특한 장식으로 꾸며진 인기 카페로 달고 짭짤한 크레페 등의 디저트를 맛볼 수 있습니다.",
+      "websiteUri": "https://littlekook.gr/?utm_source=Google%20my%20Bussines&utm_medium=GMBLittleKook",
+      "googleMapsUri": "https://maps.google.com/?cid=4001708149000788409&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 4144",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 12:00",
+        "화요일: AM 9:00 ~ AM 12:00",
+        "수요일: AM 9:00 ~ AM 12:00",
+        "목요일: AM 9:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 12:30",
+        "토요일: AM 9:00 ~ AM 12:30",
+        "일요일: AM 9:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "디저트는 11유로로 비싸지만 ㅎㅎ\n한 번쯤은 가볼만 합니다\n11월 초에 방문했는데\n여긴 벌써 크리스마스가 찾아왔어욤\n컨셉이 확실해서 사진 찍고 구경할 맛 났어요!\n주말 저녁에 2명이서 갔는데\n아이들과 같이오는 단체손님이 많아서 그런지 먼저 입장시켜주더라고요\n그래서 대기...",
+          "author": "박지율",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "해질때 골목사이를 지나가다가,눈이 휘둥그레진곳.\n동화속 세상으로 갑자기 들어온듯한 느낌에,넋을 잃고 보았구요.\n디즈니랜드보다 멋진곳일거야라는 생각도 들었어요.\n시기마다 다른컨셉으로 카페는 꾸며지는데,오늘은 백설공주와 난쟁이 옷을 갖춰입은 직원들과 만났습니다.\n인사도 해...",
+          "author": "김윤정",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "그냥 크리스마스 분위기를 보려고 애들 데리고 가는 곳입니다. 들어가려면 입장료도 내야하고 줄도 써야합니다. 다들 밖에서 사진만 찍고 가요. 구지 찾아서 갈 필요는 없어요.",
+          "author": "에릭 아빠",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Divani Caravel Hotel",
+      "cat": "레스토랑",
+      "lat": 37.9730737,
+      "lng": 23.7513981,
+      "buzz": 81,
+      "area": "Leof. Vasileos Alexandrou 2",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lavish property with high-end rooms & suites, plus multiple dining options, a sp",
+      "summary": "Lavish property with high-end rooms & suites, plus multiple dining options, a spa & a rooftop pool.",
+      "websiteUri": "https://divanicaravelhotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=15909753589030861517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0720 7000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "수영장 사용하려고 했는데, 레스토랑을 닫았다고 나가라고 좋게 말하지도 않고(영어 실력의 차이인지는 모르겠음) 그리고 유리병(물)을 깨뜨려서 10에 전화해서 치워줄 수 있냐고 했더니 하우스 키핑을 보내주겠다고 해서 기다리다가 계속 안와서 그 뒤로 3번 전화했는데, 하우스...",
+          "author": "곽주희 Julie Eden kwak",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "무난합니다~물은 서비스가 아니니 조심하시고 헬스장도 돈 내야 합니다~조식도 막 좋지도 나쁘지도 않습니다~수박 맛있어요",
+          "author": "준제로",
+          "time": "8년 전"
+        },
+        {
+          "rating": 5,
+          "text": "출장땜에 묵었고 좋았음. 컨파런스홀이라고 해야하나.. 회의실도 잘쓰고감",
+          "author": "Chloe Kim",
+          "time": "7년 전"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ama Lachei",
+      "cat": "레스토랑",
+      "lat": 37.9879594,
+      "lng": 23.736964699999998,
+      "buzz": 79,
+      "area": "Kallidromiou 69",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.6",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바람이 잘 통하는 정원에 자리가 마련되어 있는 넓은 레스토랑으로 현대적인 그리스식 요리와 메제 플래터를 선보입니다.",
+      "summary": "바람이 잘 통하는 정원에 자리가 마련되어 있는 넓은 레스토랑으로 현대적인 그리스식 요리와 메제 플래터를 선보입니다.",
+      "websiteUri": "https://www.facebook.com/amalaxeiresto",
+      "googleMapsUri": "https://maps.google.com/?cid=14793132763730180315&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0384 5978",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:30",
+        "화요일: PM 12:00~11:30",
+        "수요일: PM 12:00~11:30",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "음식은 평범했어요... 아테네중심에서 23분이나 걸어야했기에 맛집이니까 가보자했는데 언덕길이고 우범지역같이 그래피티가 가는길내내 계속 있어 분위기가 달랐던 구역입니다. 밤에는 조심해야할듯?\n\n유명세에 비해 가격은 비싸지않았구요 현지인 맛집이라고 알고갔으나 미국인들로 가...",
+          "author": "Haneul Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "호스트분이 추천해 주신곳인데  맛두 분위기두 좋고 가격두 좋았습니다\n현지인분들의 명소인듯^^~~~",
+          "author": "김정순",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "12시 전에가면 브런치 메뉴.\n크림이 올라간 커피가 맛있음, 비싸지 않은가격에 맛있는 브런치를 먹을 수 있음",
+          "author": "Woojin Kim",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Clumsies",
+      "cat": "바",
+      "lat": 37.9789356,
+      "lng": 23.7297603,
+      "buzz": 79,
+      "area": "Praxitelous 30",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.5",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 8.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "룸을 여럿 갖춘 따스한 분위기의 독특한 바로 칵테일과 정통 안주 요리를 선보입니다.",
+      "summary": "룸을 여럿 갖춘 따스한 분위기의 독특한 바로 칵테일과 정통 안주 요리를 선보입니다.",
+      "websiteUri": "http://www.theclumsies.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=16490520363588958502&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0323 2682",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 2:00",
+        "화요일: AM 10:00 ~ AM 2:00",
+        "수요일: AM 10:00 ~ AM 2:00",
+        "목요일: AM 10:00 ~ AM 2:00",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "더 클럼지스(The Clumsies)는 정말 최고였어요! 전 세계에서 가장 평점이 높은 바라는 걸 알고 한번 들러봤는데, 서비스도 좋고 음료 종류도 다양해서 아주 만족스러웠습니다. 분위기도 좋고 손님들도 활기 넘쳤어요. 아테네에 가면 꼭 한번 방문해 볼 만한 곳입니다!",
+          "author": "Captain Travel",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "2024년 세계 47위 바에 선정된 아테네의 클럼시스(The Clumsies) 방문은 제 여행에서 잊지 못할 하이라이트였습니다. 이곳은 들어서는 순간 초현실적인 매력을 발산합니다. 조명, 질감, 따뜻한 대화의 열기, 그리고 공간을 가득 채우는 창의적인 에너지가 어우러져...",
+          "author": "Miguel Reina",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "이 펍은 바와 좌석 공간이 있는데, 혼자 갔을 때는 그다지 환영받는 느낌이 아니었어요. 바에 앉고 싶었는데 말이죠. 도움을 요청했더니 빈 라운지 자리를 안내해 주더군요. 나중에 음식을 주문했을 때는 직원들이 훨씬 더 친절했어요. 음악도 좋았고, 음식도 괜찮았고, 분위기...",
+          "author": "Ziad Dakroub",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tavern Klimataria",
+      "cat": "레스토랑",
+      "lat": 37.9806001,
+      "lng": 23.724632300000003,
+      "buzz": 78,
+      "area": "Pl. Theatrou 2",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 9.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Home-style cooking in an intimate old-school rustic restaurant with stone walls ",
+      "summary": "Home-style cooking in an intimate old-school rustic restaurant with stone walls & live Greek music.",
+      "websiteUri": "https://www.klimataria.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=10877394892407678292&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 6629",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: PM 12:00 ~ AM 12:30",
+        "수요일: PM 12:00 ~ AM 12:30",
+        "목요일: PM 12:00 ~ AM 12:30",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "양고기와 감자 요리 리뷰가 좋아서 시켜봤는데 진짜 맛있고 양도 상당히 많음\n\n빵, 물, 디저트로 1유로가 추가되었고 계산 시 팁을 요구했지만 필수는 아니라고 함\n\n다른 음식들도 궁금했지만 시간이 없는 것이 아쉬웠음",
+          "author": "정지훈",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "Very Good.\nRecommend the traditional oven lamb and potato. Cute vibe with the trees all over.\nGood price.\n\n투어리스트 집중 구역 조금만 벗어나도 가격이 꽤 떨어집니다.\n투어리스트 추천 ...",
+          "author": "Fox K",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "기본빵 너무맛없고 식당이 너무 더움\n메인메뉴는 맛있었고 가성비 좋음",
+          "author": "J Lee",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ristorante Atlantikos",
+      "cat": "해산물",
+      "lat": 37.9774124,
+      "lng": 23.722941499999997,
+      "buzz": 78,
+      "area": "Avliton 7",
+      "price": "€",
+      "priceRange": "€15~€20",
+      "rating": "4.5",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15945608946746429379&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 3033 0850",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 1:00",
+        "화요일: PM 1:00 ~ AM 1:00",
+        "수요일: PM 1:00 ~ AM 1:00",
+        "목요일: PM 1:00 ~ AM 1:00",
+        "금요일: PM 1:00 ~ AM 1:00",
+        "토요일: PM 1:00 ~ AM 1:00",
+        "일요일: PM 1:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국인이라면 싫어할수 없는 맛과 분위기\n식당사장님이 정말 친절하게 한국인을 대해주시고 음식도 정말 맛있게 먹었습니다. 포르투갈, 스페인, 이탈리아를 여행하고 그리스로 넘어왔는데 이렇게 가성비있게 정말 맛있는 음식, 좋은 분위기에서 먹은적이 없었는데 너무 기분좋은 저녁을...",
+          "author": "박세진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "많은 한국 분들이 추천해주셔서 갔는데 정말 만족스러웠습니다. 가격도 저렴하고 음식도 맛있었어요!\n\n자리는 실내와 실외 모두 있는데, 밖에서 먹어도 난로 같은게 있어서 겨울에도 춥지 않았습니다. 다만 살짝 기울어진 식탁도 있으니 잘 골라 앉으세요!\n\n음식은 seafood...",
+          "author": "김준성",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여행하며 2번 가는 레스토랑은 없는데 맛도 양도 가격도 무엇보다 안경 쓴 남자 사장님이 친절하셔서 재방문했습니다. 더욱 번창하시길 바라요.(˶ ᵔ ̫ ᵔ ˶)",
+          "author": "traveller Jeon",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Thanasis",
+      "cat": "바베큐",
+      "lat": 37.9762894,
+      "lng": 23.726486299999998,
+      "buzz": 78,
+      "area": "Mitropoleos 69",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.2",
+      "reviews": "17.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 17.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "실내 및 실외 좌석을 갖추고 실용적인 전통 수블라키 그릴과 피타 요리를 선보이는 활기찬 식당입니다.",
+      "summary": "실내 및 실외 좌석을 갖추고 실용적인 전통 수블라키 그릴과 피타 요리를 선보이는 활기찬 식당입니다.",
+      "websiteUri": "http://souvlaki-othanasis.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=17086774354170479504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0324 4705",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 2:00",
+        "화요일: AM 10:00 ~ AM 2:00",
+        "수요일: AM 10:00 ~ AM 2:00",
+        "목요일: AM 10:00 ~ AM 2:00",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "스페인과 이탈리아에서 소금에 절여지다가 아테네 오자마자 먹은 첫 끼\n기로스랑 케밥 먹었는데 케밥 고기 촉촉하니 맛있었구 일단 안짜서(이태리 보단)좋았습니다\n차지키소스도 아테네 여행 내내 먹었던 집 중 최고였어요(오이 많아서 좋았음)\n그리고 저 고추,,꽤나 맵싹합니다\n매...",
+          "author": "조지연",
+          "time": "4달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식 비주얼 보고 기대하지 마세요...! 요거트 케밥이래서 고기를 기대했는데 되게 라이트한 미트볼이 있어 짜기만 하고 고기의 풍미를 전혀 느끼지 못했습니다ㅠ 인종차별 얘기가 있던데 그냥 그 종업원 분이 싸가지 없으신거 같아요!ㅋㅋ 다른 서버 분들은 굉장히 친절하셨고 문...",
+          "author": "조가은",
+          "time": "10달 전"
+        },
+        {
+          "rating": 4,
+          "text": "모나스트라키 광장 옆에 있는 엄청나게 큰 식당. 거의 좌석 수가 100~200좌석은 될 듯. 돼지고기 수블라키 + 짜즈키 + 그릭샐러드 시켰는데 혼자 먹기엔 너무 많아서 반쯤 남겼어요. 수블라키는 큰 덩어리로 굽는 요리라서 맛있긴한데 특별하진 않았습니다. Gyros p...",
+          "author": "Hyeonseung Lee",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Picky Brunch & Specialty Coffee",
+      "cat": "브런치",
+      "lat": 37.978053599999996,
+      "lng": 23.7233354,
+      "buzz": 75,
+      "area": "Χριστοκοπίδου 14 &",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.7",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thepicky.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=13233741695120930764&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1411 6339",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 6:00",
+        "화요일: AM 7:30 ~ PM 6:00",
+        "수요일: AM 7:30 ~ PM 6:00",
+        "목요일: AM 7:30 ~ PM 6:00",
+        "금요일: AM 7:30 ~ PM 6:00",
+        "토요일: AM 7:30 ~ PM 7:00",
+        "일요일: AM 7:30 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "커피가 맛있어요. 프렌치토스트를 시켰는데 생크림이 듬뿍 뿌려져있어서 아침부터 먹기엔 부담스러웠습니다. 다만 소스나 빵은 맛있었습니다.",
+          "author": "릉지",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인) 분위기는 좋지만, 다른 외국인에게는 야외자리 또는 뷰가 좋은 2층 자리를 기다려서 앉을 것인지 물어봤어요. 그런데 저에게는 선택권을 주지 않고 1층 안쪽만 안내했고, 다른 곳에 앉을 수 없다고 했습니다. 원하는 자리가 있다면 꼭 물어보세요 :) 나머지 티라미수...",
+          "author": "김만조",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이제 왠만하면 서울에 맛있는 식당이 다 있다보니 어딜 가도 현지식 말고는 특별함을 못느끼는데 이곳은 서울의 유명한 브런치 식당과 비교해도 훌륭한 곳이란 생각을 했습니다. 분위기도 좋고 음식들도 다 맛있었습니다. 다만 일본식팬케이크는 진짜 달아서 다 먹는게 너무 힘들었다...",
+          "author": "Yoojung Kim",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tylixto",
+      "cat": "바",
+      "lat": 37.97685800000001,
+      "lng": 23.727597,
+      "buzz": 71,
+      "area": "Aiolou 19 TYLIXTO",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.6",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tylixto.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1795828285580258721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0325 4638",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "맛은 최고예요! 낮에 가면 줄이 길어요. 근데 케밥같은 거다보니 줄 빨리 빠져요. GYRO맛집 두개가 서로 1분거리에 같이 있다니 우열을 가리기 불가능...\n\n이 집은 요거트베이스 소스를 사용하고 감자튀김이 바삭한편인데 다른 맛집 KOSTA의 경우 토마토베이스소스에 바...",
+          "author": "Haneul Kim",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "테이블에 몇 개 없어 앉아서 먹기는 힘들고 주변에 담배피는 사람들이 많아 포장해 먹는게 낫습니다. 그래도 기로스맛은 훌륭합니다.",
+          "author": "오늘도멋진날!",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "그릭샐레드가 제입맛에 맛있어서 4번은 포장해서 숙소에서 먹었습니다.채식위주로 식사를 하다보니 이곳의 샐러드가 좋있습니다.\n금액은 9.5유로 가격은 있지만 양이 적은편이 아니라 만족합니다",
+          "author": "클릭원",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Tylixto | Monastiraki",
+      "currency": "EUR"
+    },
+    {
+      "name": "McDonald's Σύνταγμα",
+      "cat": "레스토랑",
+      "lat": 37.975888499999996,
+      "lng": 23.733746099999998,
+      "buzz": 71,
+      "area": "Ermou 2",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "3.9",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.9 · 리뷰 12.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://mcdonalds.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=8553607785273527788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0322 5984",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "사람들이 많이 다녀서 대체로 혼란스럽습니다.\n웨이터 분들은 친절하지만 정신 없어 보입니다.\n버거는 특색이 없었고 감자튀김과 어니언링 튀김은 맛있습니다(갓 튀겨서 나온 느낌, 그리스는 튀김을 잘하는것 같음)",
+          "author": "서네기분사이꼬",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국,영국,이탈리아,프랑스 맥날 다 포함해서 그리스가 젤 맛있음ㅠㅠ 이 지점만 맛있는 건지 그리스 전체가 다 맛있는 건진 모르겠지만 일단 산토리니도 영국보단 맛있어서 감동이였는데 이 지점 햄버거는 레스토랑 수제버거 먹는 느낌...🤤 패스트푸드가 아닌 '요리'를 먹는 ...",
+          "author": "jooyoung",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "키오스크 사용법이 다른나라에 비해 어려움.\n다른 외국인관광객도 사용을 어려워해서 크루가 도와줌.\n그리스의 더운날씨에 비해 냉방이 약함ㅜ",
+          "author": "박기정 (까로맘)",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Avli",
+      "cat": "레스토랑",
+      "lat": 37.9796622,
+      "lng": 23.7257909,
+      "buzz": 70,
+      "area": "Ag. Dimitriou 12",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.4",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth nook offering traditional regional dishes & an unpretentious atmos",
+      "summary": "Down-to-earth nook offering traditional regional dishes & an unpretentious atmosphere.",
+      "googleMapsUri": "https://maps.google.com/?cid=15914080967744920794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 7642",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 2:00",
+        "화요일: 휴무일",
+        "수요일: PM 1:00 ~ AM 2:00",
+        "목요일: PM 1:00 ~ AM 2:00",
+        "금요일: PM 1:00 ~ AM 2:00",
+        "토요일: PM 1:00 ~ AM 2:00",
+        "일요일: PM 1:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "제가 그릭 음식을 잘 몰라서 그런지 제 입에는 별로였어요. 바빠서 그런지 음식도 너무 늦게 나오고 시킨 음식 중 일부는 나오지 않아서 취소 했어요.",
+          "author": "*김양",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "혼자 식사도 yes,  무심한 듯 친철합니다ㆍ",
+          "author": "Geumsuk Yoo",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "아테네에서 아주 인기 있는 안뜰 레스토랑입니다. 점심시간이 거의 끝나갈 무렵에 도착했는데도 여전히 손님들로 가득 차 있었어요. 친절한 직원분들이 저희를 위해 자리를 마련해 주셨습니다. 주문한 모든 음식이 정말 맛있었어요. 정통 아테네 음식답게 아주 훌륭했습니다. 주변 ...",
+          "author": "Johnny Au",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "ERGON House Athens",
+      "cat": "카페",
+      "lat": 37.9752809,
+      "lng": 23.7315222,
+      "buzz": 68,
+      "area": "23",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated hotel above a trendy marketplace & food court, plus free breakfast",
+      "summary": "Sophisticated hotel above a trendy marketplace & food court, plus free breakfast & Wi-Fi.",
+      "websiteUri": "https://houses.ergonfoods.com/ergon-house-athens",
+      "googleMapsUri": "https://maps.google.com/?cid=12287526354356683992&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0010 9090",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ AM 12:00",
+        "화요일: AM 7:30 ~ AM 12:00",
+        "수요일: AM 7:30 ~ AM 12:00",
+        "목요일: AM 7:30 ~ AM 12:00",
+        "금요일: AM 7:30 ~ AM 12:00",
+        "토요일: AM 7:30 ~ AM 12:00",
+        "일요일: AM 7:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "현지 가이드분의 추천으로 갔었는데, 너무 실망스러웠어요ㅠㅠ 여행하면서 가장 실망스러웠던 음식점이었습니다.\n1점대 리뷰보니 서비스 불만사항이 많은 것 같은데 저도 동일하게 겪었네요\n처음 안내해줬던 검은 옷 입으신 여성 서버분이 오랫동안 주문을 받으러 오지도 않고, 20분...",
+          "author": "Seongbeen Kim",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아테네 3박했습니다. 방도 너무 고급스럽고 직원들도 친절해요. 가시는분들은 무조건 조식 포함으로 하세요!! 7시부터 식사 가능하고 밥이 정말 맛있습니다. 위치도 아테네 도심 한복판에 위치해서 아크로폴리스, 박물관 등 도보로 이동하기 편합니다. 가족, 커플 숙박지로 너무...",
+          "author": "조영균",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분들 굉장히 친절하시고\n음식도 모두 맛있었어요! 저는 기로스랑 그릭샐러드, 우조 한잔 시켰습니다. 가격도 적당하고 식당 인테리어 예뻐서 분위기도 좋았어요:)\n\nI had a nice dinner at ERGON Athens.\nStaff was very friendl...",
+          "author": "정서율",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "EKIBEN KITCHEN Syntagma",
+      "cat": "일식",
+      "lat": 37.9737374,
+      "lng": 23.7326816,
+      "buzz": 66,
+      "area": "Skoufou 15",
+      "price": "€",
+      "priceRange": "€10~€40",
+      "rating": "4.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ekibenkitchen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9213933684932314826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1333 2170",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 1:00 ~ AM 12:00",
+        "화요일: PM 1:00 ~ AM 12:00",
+        "수요일: PM 1:00 ~ AM 12:00",
+        "목요일: PM 1:00 ~ AM 12:00",
+        "금요일: PM 1:00 ~ AM 12:00",
+        "토요일: PM 1:00 ~ AM 12:00",
+        "일요일: PM 1:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "일식당이라곤 하기엔 너무 부족하고 라멘의 경우도 넘 짰다. 산도는 먹을만했다.",
+          "author": "Jun Kweon",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "주말에 부모님, 남동생과 함께 방문했는데 정말 좋은 경험이었어요! 아테네 중심부에 위치한 아늑한 곳이라 분위기도 활기차고, 항상 사람이 많으니 예약은 필수입니다. 직원분들도 너무 친절하고 따뜻하게 맞아주셨어요. 🥰\n\n저희는 치킨 가라아게, 돈까스, 에키벤 스매시, 소...",
+          "author": "Katerina Ourosevits",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "미리 예약하는 게 좋아요. 안 그러면 자리 잡기가 정말 어려워요. 도착하면 항상 사람들이 야외 테이블에 앉아서 햄버거를 먹고 있더라고요.\n\n생고기 덮밥, 연어 덮밥, 교자는 모두 맛있고 강력 추천합니다.\n\n하지만 리뷰에서 추천하는 햄버거들은 대부분 그냥 평범한 수준이라...",
+          "author": "Zhang",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LOT 51",
+      "cat": "카페",
+      "lat": 37.9788879,
+      "lng": 23.7560798,
+      "buzz": 65,
+      "area": "Papadiamantopoulou 24Β",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.3",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 5.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip coffeehouse featuring brunch fare & cocktails in a lively space that has a t",
+      "summary": "Hip coffeehouse featuring brunch fare & cocktails in a lively space that has a terrace.",
+      "websiteUri": "http://www.lot51.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12925350511531815021&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1115 5024",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 2:00",
+        "화요일: AM 7:00 ~ AM 2:00",
+        "수요일: AM 7:00 ~ AM 2:00",
+        "목요일: AM 7:00 ~ AM 2:00",
+        "금요일: AM 7:00 ~ AM 3:00",
+        "토요일: AM 8:00 ~ AM 3:00",
+        "일요일: AM 9:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "그다지 깨끗하지도 않고, 메뉴도 특별히 인상적인 건 없었어요. 커피는 평범했고, 클럽 샌드위치도 그저 그랬습니다.",
+          "author": "Στέφανος Κιουράνης",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "저녁에 가볍게 한잔하러 갔어요. 칵테일 세 잔을 시켰는데 전부 훌륭했어요! 야외 테이블에 앉았는데 분위기도 좋고 난로도 있어서 좋았어요!",
+          "author": "Dimitra S",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "테이크아웃을 위해 방문했는데, 커피도 맛있고 서비스도 친절했어요. 가격도 적당했습니다.",
+          "author": "Katerina Arn",
+          "time": "4주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Line Athens",
+      "cat": "바",
+      "lat": 37.968616499999996,
+      "lng": 23.7033509,
+      "buzz": 61,
+      "area": "Agathodemonos 37",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lineathens.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=7282327964770203740&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1750 7185",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 2:00",
+        "화요일: AM 10:00 ~ AM 2:00",
+        "수요일: AM 10:00 ~ AM 2:00",
+        "목요일: AM 10:00 ~ AM 2:00",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "라인 아테네는 단순한 바가 아닙니다. 이곳은 \"무정부주의 방식(Method of Anarchy)\"이라는 철학, 즉 세심한 과학적 정확성과 자연의 날것 그대로의 예측 불가능한 아름다움 사이의 균형을 이루는 철학을 깊이 있게 보여주는 곳입니다. 카토 페트랄로나의 개조된 미...",
+          "author": "Dr .Ovilia Fernandes",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "라인 아테네는 진정 도시에서 가장 특별한 프로젝트 중 하나로, 현대 아테네의 창의적인 맥박을 완벽하게 담아낸 공간입니다. 건축적 정체성부터 분위기에 이르기까지 모든 디테일이 의도적으로 설계되었으며, 미니멀한 우아함과 강렬한 예술적 개성이 조화롭게 어우러져 있습니다. 단...",
+          "author": "markos paterakis",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Line은 제가 아테네에서, 그리고 전반적으로 방문했던 가장 아름다운 가게 중 하나입니다. 입구에 들어서기 전, 특유의 녹색 문이 눈에 들어오고, 문을 여는 순간 마치 다른 공간으로 순간 이동한 듯한 황홀한 분위기에 휩싸입니다.\n\n인더스트리얼과 모던함이 조화를 이루는 ...",
+          "author": "Sotiria Filip",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jackaroo",
+      "cat": "아메리칸",
+      "lat": 37.9620834,
+      "lng": 23.7252859,
+      "buzz": 60,
+      "area": "Kallirrois 73",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jackaroo.gr/?utm_source_platform=nearby&utm_creative_format=gbp+link+website&utm_source=google+business+profile&utm_medium=organic&utm_campaign=google+business+profile+4950472763182469130&utm_content=gbp+link+website",
+      "googleMapsUri": "https://maps.google.com/?cid=940890752116049788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 695 197 1218",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: PM 12:30 ~ AM 1:00",
+        "수요일: PM 12:30 ~ AM 1:00",
+        "목요일: PM 12:30 ~ AM 1:00",
+        "금요일: PM 12:30 ~ AM 1:00",
+        "토요일: PM 12:30 ~ AM 1:00",
+        "일요일: PM 12:30 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "한국 동포들이여, 여기가 그리스 최고 치킨임을 선언합니다. 숙소가 이쪽이라서 우연히 하나 사먹었는데 치킨이 살살 녹아요. 꼭 더블프라이드치킨으로 드세요.(닭가슴살이라 퍽퍽 할 수도 있는데 너무 촉촉) 케이준스타일인데 뜨거울 때 먹는 치킨이 대박!!",
+          "author": "이정의",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "치킨 샌드위치 포장 가게. 진짜 맛있다. 2번 먹었다. 그냥 심플한 건데 튀김옷이랑 염지 양념이 너무 맛있다.",
+          "author": "한창영",
+          "time": "4주 전"
+        },
+        {
+          "rating": 1,
+          "text": "오늘 저녁 8시 20분에 노스 코스모스에 있는 잭카루(Jackaroo)에서 주문했습니다. 배달은 8시 45분, 그러니까 1시간 25분 후에 이루어졌습니다. 치킨버거는 사진에서 보시는 것처럼 완전히 얼어 있었습니다. 다른 주문들과 함께 노스 코스모스 곳곳을 돌면서 이런 ...",
+          "author": "Antonis",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Roosters Ilisia",
+      "cat": "카페",
+      "lat": 37.9741259,
+      "lng": 23.751091499999998,
+      "buzz": 50,
+      "area": "Ionos Dragoumi 58",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.2",
+      "reviews": "837",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 837건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.theroosters.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12534503452583561492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0722 0900",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:00",
+        "화요일: AM 7:00 ~ PM 9:00",
+        "수요일: AM 7:00 ~ PM 9:00",
+        "목요일: AM 7:00 ~ PM 9:00",
+        "금요일: AM 7:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "틱톡에서 인기 있는 스칸디나비아 스타일의 식당이라 동네에 있는 저희도 가보기로 했습니다. 음식에 대해서는 딱히 할 말이 없네요. 바삭한 치킨이 들어간 산토 샌드위치는 아주 맛있었고, 훈제 소스가 곁들여진 카야나스도 훌륭했습니다. 커피도 괜찮았고, 탄 맛도 없었어요. 시...",
+          "author": "hln dal",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진 곳이에요. 깨끗하고, 산뜻하고, 젊은 감각에 난방도 잘 돼서 아주 따뜻했어요 (날씨가 굉장히 추웠거든요). 직원분들도 친절하고 상냥했어요.\n추천합니다… 아침에 커피 마시러 갔었어요.\n자리만 잘 찾으면 돼요…",
+          "author": "Β Κ",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 즐거운 경험이었어요! 젊고, #신선하고, #세심한 디테일까지 신경 썼어요. 아침 식사도 정말 맛있었어요.\n직원들이 친절하고, 친절하고, 빨라서 정말 좋았어요. 제공하는 품질에 비해 가격도 합리적이었어요.\n이 지역 최고의 매장 중 하나라고 확신해요. 꼭 다시 방문할...",
+          "author": "Ρουλα Γιοντη",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bless Me Father",
+      "cat": "바",
+      "lat": 37.9778566,
+      "lng": 23.7311817,
+      "buzz": 49,
+      "area": "Plateia Karytsi 2",
+      "price": "€",
+      "priceRange": "€5~€30",
+      "rating": "4",
+      "reviews": "983",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 983건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17627226624530616450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0324 9781",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ AM 2:00",
+        "화요일: AM 9:00 ~ AM 2:00",
+        "수요일: AM 9:00 ~ AM 2:00",
+        "목요일: AM 9:00 ~ AM 2:00",
+        "금요일: AM 9:00 ~ AM 3:00",
+        "토요일: AM 9:00 ~ AM 3:00",
+        "일요일: AM 9:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "나쁘진 않았지만 제 취향은 아니었어요. 가볍게 한잔하기엔 괜찮지만 특별히 감탄할 만한 곳은 아니었어요. 칵테일은 12유로였고요. 가게에서 좀 떨어진 야외 테이블에 앉아서 이야기를 나눌 수 있었어요. 내부는 아주 좁고 음악 소리가 너무 커서, 저는 가게에서 시끄러운 음악...",
+          "author": "elisavet zrv",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "여름에 야외 테이블에 앉았어요. 시킨 음식, 바삭한 콜리플라워와 핀자는 맛있었어요. 하지만 서비스는 정말 형편없었어요. 여름에 나오는 물이 차갑지 않아서 다섯 번이나 다른 직원에게 얼음을 달라고 했어요. 게다가 핀자가 나올 때쯤엔 이미 나가고 싶을 정도였어요. 직원들이...",
+          "author": "Ο Κάτ Κιν",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "카리치 광장에 있는 꽤 괜찮은 카페 겸 바인데, 친구들과 편안하게 앉아서 시간을 보낼 수 있어요. 커피도 맛있고, 달콤한 초콜릿도 일품이에요!",
+          "author": "Άρης Νικάκης",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Profitis",
+      "cat": "바",
+      "lat": 37.9656922,
+      "lng": 23.7460482,
+      "buzz": 46,
+      "area": "Pl. Profitou Ilia 5",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.1",
+      "reviews": "322",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 322건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/profitisspritzeria",
+      "googleMapsUri": "https://maps.google.com/?cid=5265606839774346033&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 698 450 8530",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:30 ~ AM 12:30",
+        "화요일: PM 4:30 ~ AM 12:30",
+        "수요일: PM 4:30 ~ AM 12:30",
+        "목요일: PM 4:30 ~ AM 12:30",
+        "금요일: PM 4:30 ~ AM 12:30",
+        "토요일: PM 4:30 ~ AM 12:30",
+        "일요일: PM 3:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여자친구와 함께 정말 멋진 토요일 밤을 보냈어요!\n서비스가 정말 훌륭했습니다!\n곳곳에 난로가 있어서 모두가 따뜻하게 지낼 수 있었고, 뒤쪽 테이블 난로의 불이 떨어지자마자 바로 와서 바꿔주셨어요. 옆 테이블에서 유리잔이 깨졌는데, 순식간에 어린아이가 빗자루를 들고 와서...",
+          "author": "Evanthia D",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "\"술 한잔 하러\" 갔다가 결국 떠나고 싶지 않을 만큼 매력적인 곳이에요! 분위기도 좋고, 음악도 훌륭하고, 스프리츠도 균형 잡히고, 무대 세팅도 정말 훌륭해요. 전반적으로 음료, 음식, 분위기의 조합이 이렇게 좋은 곳은 찾기 힘들죠.",
+          "author": "Athina Papageorgiou",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있는 스프리츠, 훌륭한 사이드 메뉴, 좋은 음악, 그리고 훌륭한 서비스까지 (이렇게 많은 손님 속에서도 어떻게 전혀 당황하지 않는지 가끔 놀라워요). 제가 정말 자주 찾는 곳이에요!! 저녁을 시작하기 전에 맛있는 캄파리 스프리츠를 마시러 가거나, 하루를 마무리하...",
+          "author": "Marina P.",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

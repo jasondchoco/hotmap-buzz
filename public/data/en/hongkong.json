@@ -1,0 +1,2706 @@
+{
+  "id": "hongkong",
+  "name": "Hong Kong",
+  "nameKo": "홍콩",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:32.546Z",
+  "brief": [
+    "<strong>Tim Ho Wan Central</strong> is the hottest in Hong Kong with Buzz 91. <strong>Lan Kwai Fong</strong> (Buzz 86) and <strong>One Dim Sum</strong> (Buzz 85) follow closely.",
+    "Hot zones in Hong Kong: MTR Hong Kong Station, 1 Lan Kwai Fong, 209A Tung Choi St. <strong>5</strong> places with Buzz 80+.",
+    "Top category in Hong Kong: <strong>Chinese</strong> (25 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Tim Ho Wan Central",
+      "cat": "Chinese",
+      "lat": 22.284509399999997,
+      "lng": 114.15814259999999,
+      "buzz": 91,
+      "area": "MTR Hong Kong Station",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "4.5",
+      "reviews": "9.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timhowan.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=10886404586109723191&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2332 3078",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Good place for Dimsum served whole day. Usually very crowded place. I went there around 3 pm, plenty of seats available. Suimai ( steamed shrimp & por...",
+          "author": "Vyn_Walking_all_the_time",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good, we got peach ginseng tea and the flavor/aroma was very pleasant. I strongly recommend the pork buns. They were delicious. I also got the ri...",
+          "author": "Preston Krieger",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We always come to this branch whenever we are in Hong Kong. It has almost become a tradition. Even if we have Tim Ho Wan in the Philippines, eating  h...",
+          "author": "Garth Castaneda",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Tim Ho Wan (Central)",
+      "currency": "HKD"
+    },
+    {
+      "name": "Lan Kwai Fong",
+      "cat": "Bar",
+      "lat": 22.2810792,
+      "lng": 114.1554797,
+      "buzz": 86,
+      "area": "1 Lan Kwai Fong",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "10.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 10.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 10.1K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "Historic district of narrow streets & alleys lined with restaurants, nightclubs ",
+      "summary": "Historic district of narrow streets & alleys lined with restaurants, nightclubs & bars.",
+      "websiteUri": "https://www.lankwaifong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9209463084225344777&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Lan Kwai Fong is less a street and more an experience—a compact, steep grid of bars, clubs, and international restaurants that erupts with energy afte...",
+          "author": "WS",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Haven't been back for quite a while. Some new bars and restaurants, unfortunately pretty shabby on the side streets and on the upper street. . Saw rat...",
+          "author": "Val",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very lively street in central. Would love to visit here again during our next trip.",
+          "author": "Anvith P",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "One Dim Sum",
+      "cat": "Chinese",
+      "lat": 22.3254818,
+      "lng": 114.1691477,
+      "buzz": 85,
+      "area": "209A Tung Choi St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.3",
+      "reviews": "7.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 7.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://onedimsum.hk/?lang=en",
+      "googleMapsUri": "https://maps.google.com/?cid=4795447438211965162&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:30 AM – 11:00 PM",
+        "Tuesday: 9:30 AM – 11:00 PM",
+        "Wednesday: 9:30 AM – 11:00 PM",
+        "Thursday: 9:30 AM – 11:00 PM",
+        "Friday: 9:30 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A must-visit dim sum spot in Hong Kong — consistently delicious and great value.\n\nTaste\nHar gow with bouncy shrimp, juicy siu mai, fragrant lotus leaf...",
+          "author": "Apiwat Aksornsart",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The BEST dim sum we have tried in Hong Kong. Worth a visit if you are in for some good dim sum. Great for small groups! Everything tasted delicious, e...",
+          "author": "Clarice C",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a comforting and absolutely delicious breakfast here. Deep Fried Glutinous Rice Pork Dumplings and Baked BBQ Pork Buns are my favorites. We ord...",
+          "author": "chndy lienora",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Kai Kai Dessert",
+      "cat": "Restaurant",
+      "lat": 22.3066261,
+      "lng": 114.1708508,
+      "buzz": 81,
+      "area": "Hong Kong",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.6K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://app.eats365pos.com/hk/en/kaikai_jordan",
+      "googleMapsUri": "https://maps.google.com/?cid=17210595777300436244&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2384 3862",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 1:00 AM",
+        "Tuesday: 12:00 PM – 1:00 AM",
+        "Wednesday: 12:00 PM – 1:00 AM",
+        "Thursday: 12:00 PM – 1:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I make it a point to visit Kai Kai Dessert every time I’m in Hong Kong, and it never disappoints.\n\nTheir traditional Cantonese desserts are simply out...",
+          "author": "Khantipol Kasemsant",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "We liked the dishes so much that we came by daily.\n\nEasy to get in even though there is usually a queue.  Get a number from the machine outside and a ...",
+          "author": "steven lim",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I ordered the black sesame paste × mung bean soup, and I was completely satisfied! The soup was light and sweet with a wonderful sesame flavor, and th...",
+          "author": "Amy Nguyen",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD"
+    },
+    {
+      "name": "Kam's Roast Goose",
+      "cat": "Chinese",
+      "lat": 22.277642,
+      "lng": 114.175305,
+      "buzz": 81,
+      "area": "226號 Hennessy Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.0K reviews",
+          "time": "12h"
+        }
+      ],
+      "menu": "Popular Cantonese restaurant drawing crowds for its signature roast goose & char",
+      "summary": "Popular Cantonese restaurant drawing crowds for its signature roast goose & char siu (BBQ pork).",
+      "websiteUri": "http://www.krg.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=10755535674325808389&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2520 1110",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:30 PM",
+        "Tuesday: 11:30 AM – 9:30 PM",
+        "Wednesday: 11:30 AM – 9:30 PM",
+        "Thursday: 11:30 AM – 9:30 PM",
+        "Friday: 11:30 AM – 9:30 PM",
+        "Saturday: 11:30 AM – 9:30 PM",
+        "Sunday: 11:30 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Kam’s Roast Goose is definitely worth the visit, even though it can get quite crowded. Before getting in line, make sure to take a ticket number, as t...",
+          "author": "Can Akcali",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely amazing Cantonese roast at Jewel Changi Airport! The crispy roast duck has juicy meat with a hint of aged tangerine peel, and the wonton no...",
+          "author": "Yanan Gao",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "Waited almost an hour in line because this place is so famous, but honestly the experience was disappointing.\n\nAfter they finished cutting my portion ...",
+          "author": "Bonnie Chow",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Royal Garden",
+      "cat": "Restaurant",
+      "lat": 22.298484800000004,
+      "lng": 114.1776012,
+      "buzz": 78,
+      "area": "69號 Mody Rd",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Understated rooms & suites in a ritzy lodging offering a rooftop pool, a 24-hour",
+      "summary": "Understated rooms & suites in a ritzy lodging offering a rooftop pool, a 24-hour gym & a sauna.",
+      "websiteUri": "https://www.rghk.com.hk/en/index.php",
+      "googleMapsUri": "https://maps.google.com/?cid=8037495819109616829&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2721 5215",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our stay at The Royal Garden Hotel Hong Kong was excellent, especially for business travelers like us.\n\nThe breakfast buffet is outstanding: very dive...",
+          "author": "Mauricio Sierra Dupont",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Five-Star Review for The Royal Garden Hotel – Great Stay\n\nMy stay at The Royal Garden Hotel was absolutely wonderful. The staff were exceptionally fri...",
+          "author": "Javier Chang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The service at this hotel is impeccable.  Friendly, helpful and polite staff define this hotel.  There is a filtered water faucet for drinking- loved ...",
+          "author": "J P",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Regent Hong Kong",
+      "cat": "Japanese",
+      "lat": 22.2934362,
+      "lng": 114.1739346,
+      "buzz": 78,
+      "area": "18 Salisbury Rd",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek rooms & suites, most with harbour views, plus glamorous high-end restauran",
+      "summary": "Sleek rooms & suites, most with harbour views, plus glamorous high-end restaurants & a spa.",
+      "websiteUri": "https://hongkong.regenthotels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=748021677318992703&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2721 1211",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the pleasant and welcoming check in by Sandy, who displayed such detailed knowledge and insights about the IHG system and sharing her lovely mome...",
+          "author": "Ben Koh",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Regent Hong Kong offers an exceptional stay with a truly outstanding location. Situated right next to the Avenue of Stars and K11 MUSEA Mall, gues...",
+          "author": "Tim Zhou",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My partner and I had a truly wonderful stay at the Regent Hong Kong. From the moment we arrived, the hotel impressed us with its elegance, comfort, an...",
+          "author": "M",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Australia Dairy Company",
+      "cat": "Chinese",
+      "lat": 22.304627999999997,
+      "lng": 114.1705439,
+      "buzz": 78,
+      "area": "47號 Parkes St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 5.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://australia-dairy-company.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=18038164721409490895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2730 1356",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 10:00 PM",
+        "Tuesday: 7:30 AM – 10:00 PM",
+        "Wednesday: 7:30 AM – 10:00 PM",
+        "Thursday: Closed",
+        "Friday: 7:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "In the morning, we had breakfast in Australia Dairy Co. We were intriqued, what's the fuss about this restaurant.\nTurned out it lives up to its name a...",
+          "author": "Karina Adianto",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This place is easy to spot - there’s almost always a long line out the door. The good news is it moves quickly, so the wait isn’t nearly as bad as it ...",
+          "author": "Mohan Sun",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Went around 9pm and there was no lineup.  We were seated right away. They offer an English menu for anyone who doesn’t speak or read Chinese, which wa...",
+          "author": "Sophie Cheung",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD"
+    },
+    {
+      "name": "The Mira Hong Kong",
+      "cat": "Bar",
+      "lat": 22.3003264,
+      "lng": 114.1722504,
+      "buzz": 76,
+      "area": "118-130 Nathan Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale lodging with 3 restaurants, a cocktail lounge & a dessert bar, plus a po",
+      "summary": "Upscale lodging with 3 restaurants, a cocktail lounge & a dessert bar, plus a pool, a spa & a gym.",
+      "websiteUri": "https://www.themirahotel.com/hong-kong/en/?utm_source=google&utm_medium=organic&utm_campaign=local-listing",
+      "googleMapsUri": "https://maps.google.com/?cid=9518898726672974216&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2368 1111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We stayed here for a week and a half in Jan 2026 and it was a wonderful experience.  It was my son's 11th birthday while we were there and they left u...",
+          "author": "Ivan Wong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "the staff at reception can improve in customer service. No greetings, flat tone, no explanation etc. not the Marriott hotel quality we usually receive...",
+          "author": "JK PSK",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stayed at The Mira Hong Kong during the Christmas season and overall had a pleasant experience.\nFor context, we’re Marriott Titanium Elite members,...",
+          "author": "Mali Meibod",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Regal Kowloon Hotel",
+      "cat": "Restaurant",
+      "lat": 22.298849,
+      "lng": 114.178027,
+      "buzz": 75,
+      "area": "71 Mody Rd",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale contemporary hotel offering Asian and Western-style dining options, plus",
+      "summary": "Upscale contemporary hotel offering Asian and Western-style dining options, plus a bar & a terrace.",
+      "websiteUri": "https://www.regalhotel.com/regal-kowloon-hotel/en/home/home.html",
+      "googleMapsUri": "https://maps.google.com/?cid=15665243232762746415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2722 1818",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a truly wonderful stay at Regal Kowloon Hotel. The location is perfect for a vacation, as it is easily accessible to many of Hong Kong’s iconic ...",
+          "author": "julma cargullo",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Overall experience with this hotel was one of the best experiences I had so far. From the doorman, concierge, reception staff, housekeeping and especi...",
+          "author": "kopistick",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Heard lots of great reviews about the hotel online, priding themselves with excellent customer service and hotel staffs going above and beyond to prov...",
+          "author": "Edward Velasquez",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakehouse Wan Chai",
+      "cat": "Bakery",
+      "lat": 22.2758732,
+      "lng": 114.17138759999999,
+      "buzz": 74,
+      "area": "14 Tai Wong St E",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$200",
+      "rating": "4.4",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular local bakery selling sourdough breads, pastries & tarts, with a weekend ",
+      "summary": "Popular local bakery selling sourdough breads, pastries & tarts, with a weekend brunch menu.",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=341506780522250214&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:30 PM",
+        "Saturday: 8:00 AM – 9:30 PM",
+        "Sunday: 8:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Bakehouse now has a dinner menu! We were impressed by how good everything was.  Highly recommend getting the roasted spring chicken, very tender and t...",
+          "author": "Queenie Fung",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you love croissants, you'll probably love this shop. The croissants are crispy and delicious. Also, be sure to try their signature sourdough egg ta...",
+          "author": "Wing Yin Tse",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Finally get a chance to try the dinner at bakehouse and so lucky that I don’t need to wait on a Friday nite. All dishes taste great and definitely val...",
+          "author": "C W",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Bakehouse (Wan Chai)",
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jenny Bakery Tsim Sha Tsui",
+      "cat": "Bakery",
+      "lat": 22.2972567,
+      "lng": 114.1726391,
+      "buzz": 74,
+      "area": "62號 Nathan Rd",
+      "price": "HK$",
+      "rating": "3.9",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jennybakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3415375282988305722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2311 8070",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A famous Jenny bakery, we have been there twice. The first time is such a long queue so we decided to skip and come back the next day before the openi...",
+          "author": "Haru B",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came to Jenny Bakery and at first we were shocked to see the long queue outside. It looked super intimidating and we thought we would be standing ther...",
+          "author": "Raihah Roslan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "instagram: splashwww\nyoutube: @splashwww\n\nI get why you're confused Jenny Bakery is one of those places that polarises people completely. On one hand,...",
+          "author": "Minkee Chong",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kam Wah Cafe & Cake Shop",
+      "cat": "Chinese",
+      "lat": 22.322273799999998,
+      "lng": 114.16971889999999,
+      "buzz": 73,
+      "area": "45-47 Bute St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.7",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 6.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kamwahcafecakeshop.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=10081384275683139023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2392 6830",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:30 AM – 10:00 PM",
+        "Tuesday: 6:30 AM – 10:00 PM",
+        "Wednesday: 6:30 AM – 10:00 PM",
+        "Thursday: 6:30 AM – 10:00 PM",
+        "Friday: 6:30 AM – 10:00 PM",
+        "Saturday: 6:30 AM – 10:00 PM",
+        "Sunday: 6:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Highly rated classic HK diner.  Has your favourite HK style milk tea and egg tarts along with the noodle breakfast dishes.  Celebrity pictures on the ...",
+          "author": "Colin Leung",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Kam Wah Cafe & Cake shop in Mong Kok, Hong Kong, is famous for its traditional, strong-brewed Black &White milk tea. Kam Wah Cafe& Cake shop famous fo...",
+          "author": "artitect1",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Kam Wah Café is a Hong Kong classic that absolutely earns every bit of its reputation. The moment you walk in, you’re greeted by that old-school cha c...",
+          "author": "Kathy",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Dim Sum Here",
+      "cat": "Chinese",
+      "lat": 22.3037815,
+      "lng": 114.1698291,
+      "buzz": 72,
+      "area": "Jordan",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/DimSumHere/",
+      "googleMapsUri": "https://maps.google.com/?cid=530332832169861403&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 5423 7079",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 10:00 PM",
+        "Tuesday: 7:30 AM – 10:00 PM",
+        "Wednesday: 7:30 AM – 10:00 PM",
+        "Thursday: 7:30 AM – 10:00 PM",
+        "Friday: 7:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Really good dim sum experience! Order from a menu, and items are steamed fresh for you. Compared to the takeout dim sum that we got from a nearby eate...",
+          "author": "P W",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Enjoyed the delicious taste of AFFORDABLE dim sum, in contrast to Australian yum cha.\nService is typical HK style, don't expect anything at all and it...",
+          "author": "Justin Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came on a Friday morning and queued for about 15 min. Get a number from the staff first before you queue. Small cosy place with chinese music to add o...",
+          "author": "Felicia Eng",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mak Man Kee Noodle ShopJordan",
+      "cat": "Chinese",
+      "lat": 22.3046664,
+      "lng": 114.17056389999999,
+      "buzz": 72,
+      "area": "51號 Parkes St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.1",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.mmk.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=223003035127073132&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2736 5561",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:30 AM",
+        "Tuesday: 12:00 PM – 12:30 AM",
+        "Wednesday: 12:00 PM – 12:30 AM",
+        "Thursday: 12:00 PM – 12:30 AM",
+        "Friday: 12:00 PM – 12:30 AM",
+        "Saturday: 12:00 PM – 12:30 AM",
+        "Sunday: 12:00 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We didn’t make it very far after breakfast at Australian Dairy Company 😂 (Mak Man Kee is literally next door). Unlike a typical HK-style breakfast ca...",
+          "author": "Mohan Sun",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Our friend brought us here straight from the airport, since the Jordan location stays open until around midnight. We arrived at about 9:30 pm and alth...",
+          "author": "S Young",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "They say Michelin Star restaurant are worth the try is because rated as Good Food. Well, for Singaporean we always find it either unbelievable or skep...",
+          "author": "Leslie Tan K.C",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Mak Man Kee Noodle Shop(Jordan)",
+      "currency": "HKD"
+    },
+    {
+      "name": "Hashtag B Tsim Sha Tsui",
+      "cat": "Bakery",
+      "lat": 22.2994901,
+      "lng": 114.17359719999999,
+      "buzz": 71,
+      "area": "Tsim Sha Tsui",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$50",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hashtag-b.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17292767995524334225&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6654 0016",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hashtag B (Tsim Sha Tsui) is a stylish and modern café located in the heart of one of Hong Kong’s busiest districts. Despite being surrounded by const...",
+          "author": "Orathai Boonrossak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Okay, I finally made it to Hashtag B in Kowloon! apparently this is the spot right now, shops are springing up everywhere in HK, but this one seems to...",
+          "author": "regis kwong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "the Irish Coffee Mille-Feuille Tart, is incredibly fragrant with coffee, cocoa and Irish liqueur. The crisp layered crust, silky coffee cream and cara...",
+          "author": "foodie luckie",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Hashtag B (Tsim Sha Tsui)",
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakehouse",
+      "cat": "Bakery",
+      "lat": 22.2817302,
+      "lng": 114.153144,
+      "buzz": 71,
+      "area": "5 Staunton St",
+      "price": "HK$",
+      "priceRange": "HK$1~HK$50",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Buzzing take-out option specializing in handcrafted bread & pastries, plus coffe",
+      "summary": "Buzzing take-out option specializing in handcrafted bread & pastries, plus coffee & tea.",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=9622753647468040163&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The sourdough egg tart is definitely the best egg tart I've ever had. The pastry is crispy and flaky and the filling is not too sweet. Definitely wort...",
+          "author": "Anna J",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We went in looking for two coffees, and left spending $300HKD and getting breakfast for the next few days. The boss (my wife) ordered a Potato Rosemar...",
+          "author": "Dan Pieloch",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Been there at lot of times, egg tarts are amazing, and taste the best fresh. To bolo bun with salted egg and caramel was really good. Focaccia was sur...",
+          "author": "Chloe",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lin Heung Lau",
+      "cat": "Chinese",
+      "lat": 22.2842663,
+      "lng": 114.1534466,
+      "buzz": 71,
+      "area": "160號 Wellington St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$350",
+      "rating": "3.8",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 4.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/linheunglau",
+      "googleMapsUri": "https://maps.google.com/?cid=4173032956146084422&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2116 0670",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:30 PM",
+        "Tuesday: 6:00 AM – 10:30 PM",
+        "Wednesday: 6:00 AM – 10:30 PM",
+        "Thursday: 6:00 AM – 10:30 PM",
+        "Friday: 6:00 AM – 10:30 PM",
+        "Saturday: 6:00 AM – 10:30 PM",
+        "Sunday: 6:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "It is sad that Lin Heung Lau has become a caricature of itself in 2026. It's been decades since I've been here. What used to be one of the most iconic...",
+          "author": "Anita L M",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I always take the first breakfast of the trip here. In morning time, almost all customers are local neighbours. Some are by themselves, quietly readin...",
+          "author": "Rider Far",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m a Vietnamese visitor who came to Hong Kong, and this is a dim sum place that truly impressed me.\nThe food selection is huge – so many dishes, lots...",
+          "author": "Mocha",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bakehouse",
+      "cat": "Bakery",
+      "lat": 22.2978445,
+      "lng": 114.1711359,
+      "buzz": 70,
+      "area": "44 Hankow Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bakehouse.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=17323484142116167352&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My friends and I recently visited HK Bakehouse and ordered three dinner sets to share among six of us—basically trying almost everything on the menu! ...",
+          "author": "Kaylie Ng",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "There’s a reason this place is famous. The egg tarts are consistently amazing. The crust is incredibly crispy, and the filling is rich and chewy. It’s...",
+          "author": "Mel Badilla",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is personally my favorite egg tart out of the three trending bakeries I’ve tried. I love the size because it’s just right, not too much or overwh...",
+          "author": "Septiana Wulandari",
+          "time": "3 weeks ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ichiran Tsim Sha Tsui Branch",
+      "cat": "Japanese",
+      "lat": 22.2966806,
+      "lng": 114.1737206,
+      "buzz": 70,
+      "area": "Minden Ave",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "4.1",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone bro",
+      "summary": "Informal ramen restaurant with a specialty for tonkotsu ramen in a pork bone broth.",
+      "websiteUri": "https://zh-cht.ichiran.com/shop/oversea/hongkong/tsimshatsui/",
+      "googleMapsUri": "https://maps.google.com/?cid=1685378457251715791&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2369 4218",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 3:00 AM",
+        "Tuesday: 9:00 AM – 3:00 AM",
+        "Wednesday: 9:00 AM – 3:00 AM",
+        "Thursday: 9:00 AM – 3:00 AM",
+        "Friday: 9:00 AM – 3:00 AM",
+        "Saturday: 9:00 AM – 3:00 AM",
+        "Sunday: 9:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Satisfying Ramen with Great Broth\n\nThe classic tonkotsu ramen was very good. I chose the rich broth option, and I was pleased that it was flavorful bu...",
+          "author": "J F",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing ramen experience and absolutely worth the hype. The tonkotsu broth is rich, creamy, and perfectly balanced without being overpowering. Noodles...",
+          "author": "chirag gahlaut",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Idk, I feel like the experience at Ichiran in Tsim Sha Tsui feels a bit like a fraud. There’s really nothing special about their ramen despite all the...",
+          "author": "K Garcia",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tsim Chai Kee Noodle",
+      "cat": "Chinese",
+      "lat": 22.282975800000003,
+      "lng": 114.1544256,
+      "buzz": 70,
+      "area": "98 Wellington St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 4.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8380974872586493257&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2850 6471",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 9:30 PM",
+        "Tuesday: 11:00 AM – 9:30 PM",
+        "Wednesday: 11:00 AM – 9:30 PM",
+        "Thursday: 11:00 AM – 9:30 PM",
+        "Friday: 11:00 AM – 9:30 PM",
+        "Saturday: 11:00 AM – 9:30 PM",
+        "Sunday: 11:00 AM – 9:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Didn't know this place is so crowded when I visited for lunch. The queue was pretty long I was in a rush for time wondering if I should queue. I queue...",
+          "author": "Matthew Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "You know that meme about the recommended Chinese restaurant is where the lady shouts orders and has zero patience? That’s exactly the vibe here, and i...",
+          "author": "Gustavo Orellana",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If TCKN was busy, had a long Q and with people crowding around it as compared to (the once famous and extremely popular) Mak’s Noodle right opposite w...",
+          "author": "Chesper-Joghne Pang",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "The Murray, Hong Kong, a Niccolo Hotel",
+      "cat": "Bar",
+      "lat": 22.2780867,
+      "lng": 114.16010229999999,
+      "buzz": 68,
+      "area": "22 Cotton Tree Dr",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated hotel with elegant quarters & a spa, plus fine dining, a sleek bar",
+      "summary": "Sophisticated hotel with elegant quarters & a spa, plus fine dining, a sleek bar & an indoor pool.",
+      "websiteUri": "https://www.niccolohotels.com/en/the-murray-hong-kong",
+      "googleMapsUri": "https://maps.google.com/?cid=12067706916931180564&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 3141 8888",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a wonderful hotel with outstanding staff.  We chose this hotel due to the unique nature of the building and history… so happy we did.  The locati...",
+          "author": "Betsy Mendoza",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We have just completed our first stay in The Murray during Christmas 2025 for three nights.. It is a stunning luxury-tier hotel (above the five stars ...",
+          "author": "Dion Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "The Murray is a masterpiece of luxury, set in a prime downtown location with seamless access to the city’s most iconic tourist attractions. Every deta...",
+          "author": "Soni Pratik",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jenny Bakery Sheung Wan",
+      "cat": "Bakery",
+      "lat": 22.285103,
+      "lng": 114.1537285,
+      "buzz": 68,
+      "area": "15 Wing Wo St",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jennybakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8290710954966402078&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2524 1988",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 7:00 PM",
+        "Tuesday: 10:00 AM – 7:00 PM",
+        "Wednesday: 10:00 AM – 7:00 PM",
+        "Thursday: 10:00 AM – 7:00 PM",
+        "Friday: 10:00 AM – 7:00 PM",
+        "Saturday: 10:00 AM – 7:00 PM",
+        "Sunday: 10:00 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A much better location to buy Jenny cookies. There's even a clean public toilet right opposite the bakery. Perfect for those waiting in long lines. Pr...",
+          "author": "Happy Bird",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Be honest, it’s not our cup of tea but it’s very popular, no queue when we arrived.  The staff is elegant.\n\nCash only.",
+          "author": "貝瑞克（Markpigpapa）",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Though the line gets incredibly long even before opening, the staff's efficiency makes it go by quickly.\n\nEven with the volume of people, the staff wo...",
+          "author": "M. James Vy",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yat Lok Restaurant",
+      "cat": "Chinese",
+      "lat": 22.2824956,
+      "lng": 114.1552995,
+      "buzz": 68,
+      "area": "Central",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$300",
+      "rating": "3.4",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.4 · 5.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chinese barbecue & other familiar fare doled out in straightforward, compact qua",
+      "summary": "Chinese barbecue & other familiar fare doled out in straightforward, compact quarters.",
+      "websiteUri": "https://app.eats365pos.com/hk/tc/yatloklimited_central",
+      "googleMapsUri": "https://maps.google.com/?cid=11204967095085820885&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2524 3882",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 8:30 PM",
+        "Tuesday: 10:00 AM – 8:30 PM",
+        "Wednesday: 10:00 AM – 8:30 PM",
+        "Thursday: 10:00 AM – 8:30 PM",
+        "Friday: 10:00 AM – 8:30 PM",
+        "Saturday: 10:00 AM – 8:30 PM",
+        "Sunday: 10:00 AM – 8:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Every time we visit Hong Kong, Yat Lok Restaurant is one of the places we make sure to come back to. There are many excellent BBQ restaurants in the c...",
+          "author": "Khantipol Kasemsant",
+          "time": "a week ago"
+        },
+        {
+          "rating": 3,
+          "text": "Heard about this as it supposedly has a Michelin star.\n\nWe came fairly early before the dinner crowd so we got a table quite easily. I would say that ...",
+          "author": "Charmaine Ooi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Yat Lok was high on our Hong Kong must try list. It’s got that one Michelin star and everyone raves about it being one of the best (and most affordabl...",
+          "author": "regis kwong",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kau Kee",
+      "cat": "Chinese",
+      "lat": 22.284241299999998,
+      "lng": 114.1525076,
+      "buzz": 68,
+      "area": "21 Gough St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.7",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Small, no-frills Chinese eatery offering a variety of noodle bowls & other famil",
+      "summary": "Small, no-frills Chinese eatery offering a variety of noodle bowls & other familiar fare.",
+      "websiteUri": "https://www.hongkongfuns.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7711849131437456999&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2850 5967",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If there’s one comfort dish I crave in Hong Kong, it’s the beef brisket noodle soup at Kau Kee Restaurant.\n\nThe broth is deeply flavorful and comforti...",
+          "author": "Zoe Chen",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Been coming here on and off for years, and yeah, the price these days is kind of wild. That said, it’s still easily one of the best beef brisket in to...",
+          "author": "Edwin",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I went there in the evening, so I didn't have to wait long before I found a seat. The restaurant isn't large, so I had to share a table with others. A...",
+          "author": "Tokyo Oji",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Happy Valley Racecourse",
+      "cat": "Restaurant",
+      "lat": 22.2718214,
+      "lng": 114.18061689999999,
+      "buzz": 67,
+      "area": "Wong Nai Chung Rd",
+      "price": "HK$",
+      "rating": "4.5",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://entertainment.hkjc.com/en-us/hospitality-venues/happy-valley-racecourse",
+      "googleMapsUri": "https://maps.google.com/?cid=17958700862111961242&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2966 5895",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: 5:00 – 11:00 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed",
+        "Sunday: 11:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "To our surprise entry for tourists is free, so in we went smiling as tourists usually get ripped off. Although we were there early the razzamatazz of ...",
+          "author": "Anthony W Belcher FCA",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’m a big sports fan but honestly never thought horse racing could be this thrilling and fun. Happy Wednesday at Happy Valley? Live music pumping, Foo...",
+          "author": "James",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "At Happy Valley Racecourse, the city gathers under floodlights. Opened in 1846, this historic track sits improbably in the middle of Hong Kong Island,...",
+          "author": "Duc C. Nguyên",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dim Dim Sum Mong Kok",
+      "cat": "Chinese",
+      "lat": 22.3200607,
+      "lng": 114.17053779999999,
+      "buzz": 67,
+      "area": "106號 Tung Choi St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.dimdimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=11339287955734934584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2309 2300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 12:00 AM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "We came on Monday afternoon around 1 pm and luckily there was no line, so we got a table immediately. The three of us were starving and originally pla...",
+          "author": "Septiana Wulandari",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We’re back after 2 years! Overall, we were satisfied with our orders. The crispy rice flour with shrimp is still my favorite. It would have been even ...",
+          "author": "Cheska Nebreja",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The dim sum and milk tea here are really good — definitely worth trying! The food came out fresh and flavorful, and we really enjoyed the overall tast...",
+          "author": "Lei Aguinaldo",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oi Man Sang",
+      "cat": "Chinese",
+      "lat": 22.3266872,
+      "lng": 114.16230709999999,
+      "buzz": 67,
+      "area": "1A-1C Shek Kip Mei St",
+      "price": "HK$",
+      "rating": "4",
+      "reviews": "3.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/OiManSang?mibextid=2JQ9oc",
+      "googleMapsUri": "https://maps.google.com/?cid=9931320855480126151&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2393 9315",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 – 11:00 PM",
+        "Tuesday: 4:30 – 11:00 PM",
+        "Wednesday: 4:30 – 11:00 PM",
+        "Thursday: 4:30 – 11:00 PM",
+        "Friday: 4:30 – 11:00 PM",
+        "Saturday: 4:30 – 11:00 PM",
+        "Sunday: 4:30 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "1/2026\nTrue street food that is priced right with huge portions and tastes as good as it looks.  I never had razor clams before and they were plentifu...",
+          "author": "JMAC",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was one of my favourite meals from my recent trip to Hong Kong. This restaurant is quintessentially Hong Kong - from the food and setting to the ...",
+          "author": "Joey Tong",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We enjoy to be here very much.\nNice steam eel is the dishes you must order , so yummy !\nCanton style veg with a can fish, black pepper beef ribs - tas...",
+          "author": "Cafen Cheung",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Halfway Coffee",
+      "cat": "Cafe",
+      "lat": 22.2846615,
+      "lng": 114.14977239999999,
+      "buzz": 66,
+      "area": "26號 Upper Lascar Row",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.5",
+      "reviews": "1.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/halfwaycoffee",
+      "googleMapsUri": "https://maps.google.com/?cid=9426302053991960615&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2606 1160",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM",
+        "Wednesday: 8:00 AM – 6:00 PM",
+        "Thursday: 8:00 AM – 6:00 PM",
+        "Friday: 8:00 AM – 6:00 PM",
+        "Saturday: 8:00 AM – 6:00 PM",
+        "Sunday: 8:00 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cute cafe and great vibes all around. This place seems popular among tourists. We visited on a Sunday and had to wait a bit for a table.\n\nWe ordered h...",
+          "author": "Mohan Sun",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super busy but really sweet cafe on Lascar, came for coffee a few times, first time for food and it didn’t disappoint, yummy eggs on sourdough topped ...",
+          "author": "K K",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Cute place but one of those over hyped ones. Most people around you are there to take 99 photos, chug their coffee and bounce.\n\nThe owner has a great ...",
+          "author": "Anchit Kher",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cheung Hing Kee Shanghai Pan Fried Buns",
+      "cat": "Chinese",
+      "lat": 22.2976589,
+      "lng": 114.1716428,
+      "buzz": 66,
+      "area": "48 Lock Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.2",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cheung-hing-kee.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=8159380231779556721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 9844 2149",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It’s one of my fav spots to stop by for pan-fried buns. This time I tried a different one that's spicy and Numbing, it’s a great combination. I love h...",
+          "author": "Miki T.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very good soup filled pan fried buns. I had the classic and truffle. Honestly liked the classic more. The truffle is a very strong flavor. I also orde...",
+          "author": "david we",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Famous Michelin-listed pan-fried buns, freshly made and best enjoyed hot at the shop.\n\nTaste: Signature pan-fried buns are the highlight—thin skin, cr...",
+          "author": "Apiwat Aksornsart",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD"
+    },
+    {
+      "name": "Lan Fong Yuen",
+      "cat": "Chinese",
+      "lat": 22.2827177,
+      "lng": 114.1537154,
+      "buzz": 66,
+      "area": "Central",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.6",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 4.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4563698427115015587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2544 3895",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:00 PM",
+        "Tuesday: 7:30 AM – 6:00 PM",
+        "Wednesday: 7:30 AM – 6:00 PM",
+        "Thursday: 7:30 AM – 6:00 PM",
+        "Friday: 7:30 AM – 6:00 PM",
+        "Saturday: 7:30 AM – 6:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "On my first trip to Hong Kong, I decided to give this place a try since it’s quite famous for its long history and iconic breakfast. Plus, it was only...",
+          "author": "HÀNG VINH ĐẠT",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "A must visit place while in HK.\n\nVery local restaurants with HK staples items.\nI ordered the Hong Kong milk tea, the French toast, the Scallion chicke...",
+          "author": "Myriam Ward",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "don’t fall prey to the tiktok reviews, the milk tea is mid- not thick enough and could not taste the tea. pineapple bun was q tough however the french...",
+          "author": "steph w",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dim Sum Square",
+      "cat": "Chinese",
+      "lat": 22.284886,
+      "lng": 114.1513815,
+      "buzz": 65,
+      "area": "Sheung Wan",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dimsumsquare.shop/",
+      "googleMapsUri": "https://maps.google.com/?cid=15963119331062188584&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2851 8088",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "What a busy place on a Saturday night yet we got seated right away.  We choose the Spring Rolls, Crispy BBQ pork buns as well as Fried Noodles with so...",
+          "author": "Mind Set On Travel",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We were walking around trying lots of the Dimsum places and stumbled upon this one too. It was pretty good, with only 4-5 teams in front of us waiting...",
+          "author": "Queen Bee",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "This place used to be one of the best dim sum restaurants in HK. The food quality is now very poor, tasteless and small. Definitely not what it used t...",
+          "author": "Brent Jules Kotze",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "London Chinese Restaurant",
+      "cat": "Chinese",
+      "lat": 22.3171611,
+      "lng": 114.1699917,
+      "buzz": 65,
+      "area": "612號 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.6",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Dim sum meals & traditional Cantonese dishes are the draw at this longtime, info",
+      "summary": "Dim sum meals & traditional Cantonese dishes are the draw at this longtime, informal restaurant.",
+      "googleMapsUri": "https://maps.google.com/?cid=10375725650094988156&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2771 8018",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 10:00 PM",
+        "Tuesday: 7:30 AM – 10:00 PM",
+        "Wednesday: 7:30 AM – 10:00 PM",
+        "Thursday: 7:30 AM – 10:00 PM",
+        "Friday: 7:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Nostalgic Hong Kong style dim sum restaurant. Have trolleys going around or you can go pick up your own food by the side counter. Cheaper price before...",
+          "author": "Fredathetoothfairy",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve lived in Hong Kong for a long time. Places like this are fewer and further between and should be treasured. Even though the place was packed on a...",
+          "author": "Steve Schechter",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I’ve been looking forward to this place; it really is called the London Restaurant, in the middle of Mong Kok on Nathan Road. Probably the last of the...",
+          "author": "simon chung",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hing Kee Restaurant",
+      "cat": "Korean",
+      "lat": 22.31136,
+      "lng": 114.170107,
+      "buzz": 64,
+      "area": "15號 Temple St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "3.7",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 3.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/hingkeehk/",
+      "googleMapsUri": "https://maps.google.com/?cid=7770825836947612734&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2384 3647",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Tuesday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Wednesday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Thursday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Friday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Saturday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM",
+        "Sunday: 1:30 – 3:30 PM, 5:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Late night there is a sort mean streets old Kowloon feel about this place and the food is great. Apart from us it was all locals eating there. An exte...",
+          "author": "dominic dear",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We went to Hing Kee knowing exactly what they’re known for, their claypot rice and crispy oyster omelette. And to be fair, both delivered.\n\nThe crispy...",
+          "author": "Eric Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "I think the food here is all right, maybe I was too full before this meal.  The rice bowl is very authentic, totally Hong Kong style. It’s very famous...",
+          "author": "貝瑞克（Markpigpapa）",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dim Dim Sum Jordan",
+      "cat": "Chinese",
+      "lat": 22.3070126,
+      "lng": 114.1660613,
+      "buzz": 64,
+      "area": "Hong Kong",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$250",
+      "rating": "4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "This easygoing dim sum restaurant also offers a variety of other traditional Chi",
+      "summary": "This easygoing dim sum restaurant also offers a variety of other traditional Chinese eats.",
+      "websiteUri": "http://www.dimdimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=15486492752425395555&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2771 7766",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Came here with my friends after seeing good reviews on Google… Dim sum here was pretty decent, but rather expensive in my opinion. Had better dim sum ...",
+          "author": "Justin Hoyo",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I went here 2x during my 3 day stay in Hong Kong, really appreciated being able to use my credit card here. Everything I had was delicious including c...",
+          "author": "Adah RB",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This famous dim sum restaurant in Austin is a must-visit. I went on a Friday evening at 8 PM, and there was no queue—I was able to get a table for thr...",
+          "author": "YOSHIMASA HASHIMOTO",
+          "time": "10 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "One Dim Sum",
+      "cat": "Chinese",
+      "lat": 22.2823969,
+      "lng": 114.1537886,
+      "buzz": 63,
+      "area": "44 Lyndhurst Terrace",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.5",
+      "reviews": "875",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 875 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://onedimsum.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=16521029323640915966&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6502 6099",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The one place I need to go back to whenever I’m in HK!\n\nCan’t go wrong with dim sum, but recommend the steamed ones. Radish cakes are solid as far as ...",
+          "author": "Kafe Dy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The dimsum choices are limited but are excellent. A quick bite (the place is like a fast food) for sure but the quality and flavor are there. It’s als...",
+          "author": "Bill Yu",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Quick takeout from One Dim Sum after work: fast-moving queue, friendly staff. Highlights: amazing crab roe siu mai, fresh shrimp dumplings, nostalgic ...",
+          "author": "Kelvin Yeung",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vission Bakery",
+      "cat": "Bakery",
+      "lat": 22.281884299999998,
+      "lng": 114.15313479999999,
+      "buzz": 62,
+      "area": "7 Staunton St",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "4.4",
+      "reviews": "895",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 895 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.vissionbakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=658918629772689432&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 5545 6787",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 9:00 PM",
+        "Tuesday: 7:30 AM – 9:00 PM",
+        "Wednesday: 7:30 AM – 9:00 PM",
+        "Thursday: 7:30 AM – 9:00 PM",
+        "Friday: 7:30 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I don’t mind falling in line again just to get a hand on the Matcha Mochi Danish when we come back to HK in the future! It was totally worth the wait!...",
+          "author": "Gracy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "The reason for coming is bakery is because I just wanted to try one thing: the Matcha Mochi Danish.\nI came here twice and it was already sold out. The...",
+          "author": "Matthew Lee",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Vision Bakery is a stylish café and bakery in Hong Kong that combines good coffee with beautifully crafted pastries. The space has a modern, minimalis...",
+          "author": "Orathai Boonrossak",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lan Fong Yuen Tsim Sha Tsui",
+      "cat": "Chinese",
+      "lat": 22.296395999999998,
+      "lng": 114.1728114,
+      "buzz": 61,
+      "area": "44 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.8",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.hklanfongyuen.com/en/",
+      "googleMapsUri": "https://maps.google.com/?cid=4442802535806592916&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:30 AM – 6:00 PM",
+        "Tuesday: 10:30 AM – 6:00 PM",
+        "Wednesday: 10:30 AM – 6:00 PM",
+        "Thursday: 10:30 AM – 6:00 PM",
+        "Friday: 10:30 AM – 6:00 PM",
+        "Saturday: 10:30 AM – 6:00 PM",
+        "Sunday: 10:30 AM – 6:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "A famous Hong Kong spot that’s good for checking off the list, but the food didn’t quite suit my taste. More about the name than the wow factor.\n\nTast...",
+          "author": "Apiwat Aksornsart",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A famous Hong Kong spot that’s quite popular, especially among tourists.\n\nTaste\nTried a few dishes (pineapple bun, instant noodles with pork, macaroni...",
+          "author": "Tien Lam",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I’m underwhelmed by the food.\n\nScallion noodles with fried chicken: 5/10. The chicken is good but noodles were plain. The only seasoning I tasted was ...",
+          "author": "erica",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Royal Pacific Hotel",
+      "cat": "Bar",
+      "lat": 22.3001702,
+      "lng": 114.1680287,
+      "buzz": 60,
+      "area": "33 Canton Rd",
+      "price": "HK$",
+      "rating": "4.1",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Elegant quarters in a premium hotel offering 3 restaurants & a coffee shop, plus",
+      "summary": "Elegant quarters in a premium hotel offering 3 restaurants & a coffee shop, plus a 24-hour gym.",
+      "websiteUri": "http://www.royalpacific.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=8430950397384740377&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2736 1188",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Stayed here for 3 nights, the location is excellent, in the middle of Tsim Sha Tsui area where the high brand shopping mall located. There's a bus sto...",
+          "author": "Dila",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Found this great hotel in HK. Super rooms. We got an upgrade to a harbour view room. It was perfect. We could see the entire light show from our windo...",
+          "author": "Siddharth Maskara",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 2,
+          "text": "Warning: Harbor view room not as advertised.\n\nWe had booked two harbor view rooms, seeing on the website that they seemed to have an unobstructed view...",
+          "author": "Martin O",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bar Leone",
+      "cat": "Bar",
+      "lat": 22.283523799999998,
+      "lng": 114.1509492,
+      "buzz": 60,
+      "area": "11-15 Bridges St",
+      "price": "HK$",
+      "rating": "4.4",
+      "reviews": "639",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 639 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.barleonehk.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5705631399565892371&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: 5:00 PM – 12:00 AM",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bar Leone: Worthy of the World’s No.1 Title 🍸✨\n\nComing to Hong Kong, we didn’t want to miss the World’s No.1 Bar, Bar Leone, and it absolutely lived ...",
+          "author": "That’s How We Feast",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "A world No.1 bar that’s well worth visiting.\nThe smoked olives were even more impressive than the cocktails—I’ve never had that flavor before. Definit...",
+          "author": "YC N (NYC)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve wanted to try this bar forever, but I never had the courage to queue. This time, I said okay fine, we’re doing it. I rearranged my whole evening ...",
+          "author": "Bow K. Techataveekijkul",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Prince Hotel, Hong Kong",
+      "cat": "Bar",
+      "lat": 22.299222099999998,
+      "lng": 114.16836749999999,
+      "buzz": 59,
+      "area": "23 Canton Rd",
+      "price": "HK$",
+      "rating": "4.2",
+      "reviews": "916",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 916 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Refined rooms & suites, some with harbour views, in a polished property offering",
+      "summary": "Refined rooms & suites, some with harbour views, in a polished property offering high-end dining.",
+      "websiteUri": "https://www.marcopolohotels.com/en/prince-hotel-hong-kong",
+      "googleMapsUri": "https://maps.google.com/?cid=3933165431047797485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2113 1888",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great location and newer rooms. I think the photos don’t do it justice. The bathroom is large and all marble - so quite nice. They need to remove th c...",
+          "author": "Hanna Erci",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "We had a wonderful stay at the Prince Hotel Hong Kong. The hotel was fairly clean although carpets and chair need a good wash, generally comfortable, ...",
+          "author": "mr&mrs modha",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Thoroughly impressed by Prince Hotel. We stayed here for 3 nights.\n\n3 highlights from my stay…\n\nSleep: bed was very comfortable! I had a good sleep th...",
+          "author": "Paul Garay",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Harbourview",
+      "cat": "Restaurant",
+      "lat": 22.280174,
+      "lng": 114.171111,
+      "buzz": 59,
+      "area": "4 Harbour Rd",
+      "price": "HK$",
+      "rating": "3.8",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 2.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic rooms, most with harbour views, in a contemporary, high-rise hotel with a b",
+      "summary": "Chic rooms, most with harbour views, in a contemporary, high-rise hotel with a bar & a gym.",
+      "websiteUri": "https://www.theharbourview.com.hk/",
+      "googleMapsUri": "https://maps.google.com/?cid=6203134028971037055&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2802 0111",
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "My view was bad facing a wall the room had somewhat a smoking smell. But room size is big and hot water pressure was good . Very basic hotel so prepar...",
+          "author": "wang Jessica",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I needed a hotel that I can get to/from the airport quickly, within my budget, and harbourview. This hotel checked all thr boxes for me. It's walking ...",
+          "author": "Sam PC",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great stay on the 9th floor with view on the harbour. Did not use much of the facilities but the room was spacious, clean and comfortable and th...",
+          "author": "Momchil Y. Nasvadi",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Red Tea",
+      "cat": "Chinese",
+      "lat": 22.2990115,
+      "lng": 114.1732766,
+      "buzz": 56,
+      "area": "7B Cameron Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.9",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=120566385382510824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6229 1838",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 11:00 PM",
+        "Tuesday: 7:00 AM – 11:00 PM",
+        "Wednesday: 7:00 AM – 11:00 PM",
+        "Thursday: 7:00 AM – 11:00 PM",
+        "Friday: 7:00 AM – 11:00 PM",
+        "Saturday: 7:00 AM – 11:00 PM",
+        "Sunday: 7:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We stopped by Red Tea 紅茶 (尖沙咀店) for a quick breakfast and it turned out to be a very satisfying start to the day. The place has that classic Hong Kong...",
+          "author": "Khantipol Kasemsant",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Super large. This restaurant surprised me as I have not seen such a big store in Hongkong during my journey. They serve mostly Hongkong traditional di...",
+          "author": "Quỳnh Vy Lê Hoàng",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Super popular cha chaan teng spot in TST, especially for breakfast – there’s always a long line out the door, but it moves pretty quick and is totally...",
+          "author": "regis kwong",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kwan Kee Claypot Rice",
+      "cat": "Chinese",
+      "lat": 22.287041199999997,
+      "lng": 114.14303470000002,
+      "buzz": 54,
+      "area": "263號 Queen's Rd W",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.7",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.7 · 1.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=9198654695205104473&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2803 7209",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:30 – 10:00 PM",
+        "Tuesday: 5:30 – 10:00 PM",
+        "Wednesday: 5:30 – 10:00 PM",
+        "Thursday: 5:30 – 10:00 PM",
+        "Friday: 5:30 – 10:00 PM",
+        "Saturday: 5:30 – 10:00 PM",
+        "Sunday: 5:30 – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It has been an adventure 😎 to dine here at Michelin Kwan Kee Claypot Rice 🍚 and I’m here to tell 🗣️ you all about it.\n\nTiming - If you look 👀, the...",
+          "author": "Ivan Michael Pung",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "We waited about 45 minutes for a table, which shows how popular this place is. All the dishes we tried were delicious and full of flavor. The dining r...",
+          "author": "Feliz",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent claypot rice dishes. Smokey and balanced flavour. Beautiful! The Uncle handling the claypots is next level mastery. Try their specialty pork...",
+          "author": "Darryl D'Souza",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Waso Cafe Tsim Sha Tsui",
+      "cat": "Chinese",
+      "lat": 22.299445,
+      "lng": 114.172919,
+      "buzz": 52,
+      "area": "Hong Kong",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.8",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://zh-hk.facebook.com/mrstangcafe/",
+      "googleMapsUri": "https://maps.google.com/?cid=10627349957617150181&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2259 9318",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 8:00 AM – 10:00 PM",
+        "Sunday: 8:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "You can miss this restaurant, it has the longest queue in that street!\n\nPacked during meal times but the queue and service is fast - staff are just so...",
+          "author": "AANETD AANETD",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Just recently dined in this restaurant here in Hong Kong 🇭🇰 and I had a great time. The food was great, both tasty and affordable. Their service was...",
+          "author": "George MCJR",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Heard a lot of good reviews about this Waso restaurant and the food didn’t disappoint. The space is a bit tight and not super kid-friendly, so it’s be...",
+          "author": "Annte Tham",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Waso Cafe (Tsim Sha Tsui)",
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "RED TEA",
+      "cat": "Chinese",
+      "lat": 22.3117986,
+      "lng": 114.1710588,
+      "buzz": 51,
+      "area": "500號 Nathan Rd",
+      "price": "HK$",
+      "priceRange": "HK$50~HK$100",
+      "rating": "3.5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4487397559263560308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 6517 2828",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 10:30 PM",
+        "Tuesday: 7:00 AM – 10:30 PM",
+        "Wednesday: 7:00 AM – 10:30 PM",
+        "Thursday: 7:00 AM – 10:30 PM",
+        "Friday: 7:00 AM – 10:30 PM",
+        "Saturday: 7:00 AM – 10:30 PM",
+        "Sunday: 7:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My new favorite Cha Chaan Teng in Hong Kong. Went there 3 times during my visit in Hong Kong. Ordered beef noodle breakfast set, it was good, the beef...",
+          "author": "Kelvin Chan",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We really enjoyed the Pineapple bun and egg tarts there! The service was better than expected. As long as you decide ahead what you want cuz it’s a fa...",
+          "author": "Wei Wei",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Found my new favorite local spot in Yau Ma Tei! For only HKD $133, I enjoyed two iconic dishes: a deeply satisfying beef noodle set and a standout tom...",
+          "author": "Leonardo",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Luk On Kui",
+      "cat": "Chinese",
+      "lat": 22.2875238,
+      "lng": 114.1468927,
+      "buzz": 49,
+      "area": "40-50 Des Voeux Rd W",
+      "price": "HK$",
+      "priceRange": "HK$100~HK$150",
+      "rating": "3.8",
+      "reviews": "719",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 719 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12596142661738943467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+852 2156 9328",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 6:00 AM – 10:00 PM",
+        "Tuesday: 6:00 AM – 10:00 PM",
+        "Wednesday: 6:00 AM – 10:00 PM",
+        "Thursday: 6:00 AM – 10:00 PM",
+        "Friday: 6:00 AM – 10:00 PM",
+        "Saturday: 6:00 AM – 10:00 PM",
+        "Sunday: 6:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came here with my parents. We love the atmosphere here. the authenticity flavours off the old school dim sum place. All the push carts, the table shar...",
+          "author": "Samantha Chen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "• Steamed Spare Ribs: A must-order.\n• Tofu Skin with Chicken: The chicken is incredibly tender and flavorful, and it pairs perfectly with the tofu ski...",
+          "author": "Judy Huang",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Luk On Kui in Hong Kong offers traditional dim sum in its most authentic form, where the joy lies not just in the food, but in the experience of shari...",
+          "author": "S LeBlanc",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "HKD",
+      "priceLevel": 2
+    }
+  ]
+}

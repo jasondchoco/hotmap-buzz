@@ -1,0 +1,2516 @@
+{
+  "id": "bali",
+  "name": "Bali",
+  "nameKo": "발리",
+  "lat": -8.3405,
+  "lng": 115.092,
+  "zoom": 11,
+  "updatedAt": "2026-03-20T06:19:34.946Z",
+  "brief": [
+    "<strong>핀스 비치 클럽</strong>이(가) 발리에서 Buzz 91으로 가장 뜨겁습니다. <strong>This Is Bali - Balinese Food & Desserts</strong> (Buzz 90)과 <strong>Potato Head Beach Club</strong> (Buzz 87)이 뒤를 잇고 있습니다.",
+    "발리의 핫존: Kec. Kuta Utara, Kecamatan Ubud 일대. Buzz 80 이상 <strong>8곳</strong>.",
+    "발리 인기 카테고리: <strong>레스토랑</strong> (11곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "핀스 비치 클럽",
+      "cat": "레스토랑",
+      "lat": -8.6667652,
+      "lng": 115.13939839999999,
+      "buzz": 91,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "41.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 41.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 41.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 해안 명소로 레스토랑 2곳, 스시 전문점 1곳, 바 5곳, 야외 수영장 2곳이 있습니다.",
+      "summary": "활기찬 해안 명소로 레스토랑 2곳, 스시 전문점 1곳, 바 5곳, 야외 수영장 2곳이 있습니다.",
+      "websiteUri": "https://bookings.finnsbeachclub.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5301785636077416799&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 8446327",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "핀스클럽에서 정말 즐거운 시간을 보냈어요!\n특히 우리 테이블을 담당해준 매니저 Asih 덕분에 하루가 더 완벽했어요.\n늘 밝은 미소로 세심하게 챙겨주고, 음료나 음식 주문도 빠르게 처리해줬어요.\n사진 찍기 좋은 자리도 추천해줘서 일몰 보며 최고였어요.\n서비스, 분위기,...",
+          "author": "김쌍큼발랄",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 좋아요! 특히 BAYU 덕분에 엄청나게 좋은 시간을 보냈어요. 우기에 와서 잘 놀 수 있을까 걱정했는데 BAYU가 말도 잘 걸어주고 이것저것 잘 챙겨주고 해서 샤이걸 한국인 두명은 아주 잘 적응할 수 있었답니다! ❤️❤️👅 발리에 오시면 한번쯤 꼭 여기 오시는걸...",
+          "author": "청한한",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "넓게 펼쳐진 바닷가에 위치하고 있어서 많은 사람이 방문할 것 같아요. 오늘은 불금이라 사람들이 더 많네요. 파도가 높은데도 써핑을 즐기는 사람들도 보이고…하늘엔 구름이 많아서 일몰을 시원하게 보지못해 아쉽네요.",
+          "author": "LEVITA",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "This Is Bali - Balinese Food & Desserts",
+      "cat": "레스토랑",
+      "lat": -8.5081513,
+      "lng": 115.2642473,
+      "buzz": 90,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.9",
+      "reviews": "15.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 15.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 15.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.9점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thisbali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9850476580074208143&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3810-4002",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "최근 우붓에서 매우 핫한 곳입니다. 발리 음식을 다양하게 맛볼 수 있으며 매장 분위기도 최근 인테리어를 잘 반영하여 다양한 재미를 줍니다. 직원들도 모두 친절합니다. 그리고 음식의 양도 매우 많은 편입니다. 발리 음식과 핫한 곳을 즐기고 싶다면 적극 추천 합니다.",
+          "author": "Sijoon Park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "발리 현지식 드시고 싶으면 추천합니다.\n뷰도 좋고 음식도 맛있어요.\n향신료 잘 드시면 발리식 드시고 한국분들은 테리야키 치킨이나 프라이드 누들 드시면 입맛에 맞을 것 같아요.",
+          "author": "1 3",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우붓에서 핫한 식당 웨이팅 해서 들어갔어요. 스탬프로 원하는 사이드를 고를 수 있는게 특이해요. 공간도 잘 만들어놔서 예쁘고 분위기 있었어요.\n스탬프 8개 다 안찍어도됩니다. 3-4 개만해도 충분히 많아요. 음식맛은 솔직히 생각보다 별로 입에 안맞았어요. 그냥 만만한걸...",
+          "author": "Hye seon JUNG",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Potato Head Beach Club",
+      "cat": "바",
+      "lat": -8.6794353,
+      "lng": 115.1499342,
+      "buzz": 87,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "23.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 23.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 23.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "인피니티 풀을 갖춘 활기 넘치는 비치 클럽으로 세계 각국의 요리와 맥주, 칵테일을 즐길 수 있습니다.",
+      "summary": "인피니티 풀을 갖춘 활기 넘치는 비치 클럽으로 세계 각국의 요리와 맥주, 칵테일을 즐길 수 있습니다.",
+      "websiteUri": "https://seminyak.potatohead.co/feast/beach-club?utm_source=google&utm_medium=gmb&utm_campaign=potato-head-beach-club&utm_term=restaurant&utm_content=landing-page",
+      "googleMapsUri": "https://maps.google.com/?cid=1989935839513447758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 6207979",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 10:00 ~ AM 2:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "4시30분전에 무료입장해서 적당한 자리 찾아앉아서 마르게리따피자와 치킨윙 그리고 칵테일 kookaburra 와 딸기향나는 칵테일을 시켰다. Kookaburra는 탁월한 선택! 너무 맛있었음. 그리고 친절하고 유머러스한 직원 Hendra가 있어서 즐거움 두배👍음식 맛있...",
+          "author": "Lydia Jun",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "썬베드를 예약하지 않아도 불편하지 않고 오랫동안 즐겁게 즐길 수 있었어요. 바다와 수영장을 왔다 갔다 하며 놀아도 짐이 분실될 염려는 없었습니다.\n보안팀도 많고 직원도 많아서 항상 테이블을 정리정돈 해주고 짐도 테이블밑에 잘 보관해줍니다. 테이블에서 음식을 시켜먹으면 ...",
+          "author": "Petri Blossom",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "물놀이하다 쉬며 먹고 마시고 천국입니다😎 자리마다 가격이 다르긴하지만 그늘도 좋고 물놀이 후에는 햇빛을 받아도 좋아요. 직원 추천 음식 드세요. triple cooked organic fried👍👍 포테이토헤드에서는 포테이토🥔🥔",
+          "author": "Hyejung Park",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Naughty Nuri's Warung Seminyak",
+      "cat": "바베큐",
+      "lat": -8.677552600000002,
+      "lng": 115.1676799,
+      "buzz": 86,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "13.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 13.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 13.8K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 인기 체인 음식점으로 깔끔한 인테리어와 테라스가 돋보이고 립 요리와 칵테일을 판매합니다.",
+      "summary": "활기찬 인기 체인 음식점으로 깔끔한 인테리어와 테라스가 돋보이고 립 요리와 칵테일을 판매합니다.",
+      "websiteUri": "http://naughtynurisseminyak.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=312932031516420111&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 8476783",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 2:00",
+        "목요일: 휴무일",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "오후 2시 넘어 갔어도 사람이 많아 10분 대기하다 들어갔네요. 후기에서 추천한대로 폭립 플래터 나시고랭 포테이토 주문했는데 다 맛있어서 순식간에 흡입! 깨끗하고 분위기 좋고 서빙도 친절하고 빠릅니다. 추천해요.",
+          "author": "Park Yu Young",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "후기가 너무 좋아서 기대치가 높았던 것 같아요\n주문 메뉴는 포크밸리사태, 폭립, 나시고랭, 음료\n포크밸리사태는 삼겹살 부분이라 안그래도 기름기가 많은데 비계부분이 많아서 너무 느끼했음\n폭립은 그냥 무난.. 뛰어난 점은 없었음\n오히려 나시고랭이 제일 맛있었음. 나시고랭 ...",
+          "author": "jacob james",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛과 서비스 모두 완벽합니다~~~! 직원이 필요한건 없는지 메뉴는 다 나왓는지 확인하며 서비스 최선을 다합니다~!! trisna 직원분이 매우 친절합니다~~~!! 쉬림프구이랑 사태구이 나시고랭 크리스피 포크밸리를 시켰는데 다 맛있었아요~~~!! 1순위는 돼지사태구이💛",
+          "author": "김선영",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "라 브리사",
+      "cat": "해산물",
+      "lat": -8.654172899999999,
+      "lng": 115.1258092,
+      "buzz": 86,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "21.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 21.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 21.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "수영장과 해변을 이용할 수 있는 활기찬 명소로 전 세계 음식, 시샤, 커피, 시원한 칵테일을 즐길 수 있습니다.",
+      "summary": "수영장과 해변을 이용할 수 있는 활기찬 명소로 전 세계 음식, 시샤, 커피, 시원한 칵테일을 즐길 수 있습니다.",
+      "websiteUri": "https://labrisa-bali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9696986360290393129&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3946-666",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "2/27 추가로 등록해요\n현재 발리애서 3주간 머물면서 딱 두군데에서 디파짓으로 카드를 보관하고 있겠다고 가져갔구요\n라브리사와 미세스시피 였습니다 그리고 25일과 27일 해외에서 제 카드가 무단으로 사용되었어요 오늘 승인거절이 되어 제 카드가 25일에도 결제됐었다는걸 ...",
+          "author": "moon",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "La Brisa Bali에 방문했는데 정말 좋은 시간이었습니다.\n해변 바로 앞에 있어서 분위기가 너무 좋았고, 노을 보면서 식사하기에 딱 좋은 곳이었어요.\n\n칵테일도 맛있고 피자도 기대 이상이었습니다. yudi 직원 포함 다른직원들도 친절해서 편하게 시간을 보낼 수 있...",
+          "author": "이호동",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "발리 여행 마지막 날에 방문했어요.\n친구가 먼저 귀국해서 혼자 가게 됐는데, 오히려 그 덕분에 정말 자유로운 시간을 보냈네요.\n\n눈앞에 펼쳐진 바다뷰가 너무 좋고, 파도 소리 들으면서 여유롭게 앉아 있기만 해도 힐링이었어요.\n칵테일도 맛있어서 해 질 때까지 천천히 즐기...",
+          "author": "하채하",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Gigi Susu",
+      "cat": "카페",
+      "lat": -8.653819499999999,
+      "lng": 115.13222760000001,
+      "buzz": 85,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.8",
+      "reviews": "8.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 8.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 8.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/gigisusubakery",
+      "googleMapsUri": "https://maps.google.com/?cid=6394351029969368306&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-1121-2099",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "굉장히 인기 많고 관광객이 많은 곳. 안에 앉아서 지나가는 사람, 오토바이 구경 하고 있으면 내가 휴양지에 있구나 느껴져요. 커피도 맛있고 브랙퍼스트도 훌륭합니다!",
+          "author": "권재윤",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 스텝이 친절합니다. 손님을 기분 좋게 해 줍니다. 손님들이 많으며 심지어 웨이팅도 있습니다. 아몬드 크로와상을 호텔에서 추천 받고 주문하였는데 좋았습니다. 커피는 산도가 있은 편이며 인도네시아 아라비카의 고소한 맛이 풍부합니다.",
+          "author": "Hwa-Jeong NAM",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아몬드 크로아상 강추👍👍\n아이스아메리카노 추천👍👍\n산미가 강하지 않고 시원하구 빵이랑 너무 잘어울림!\n오시면 꼭 크로아상 드세요!!!\n\nI highly recommend the croissant.\nThe iced Americano was delicious and...",
+          "author": "보리",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Donna",
+      "cat": "바",
+      "lat": -8.5130447,
+      "lng": 115.26071840000002,
+      "buzz": 84,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.8",
+      "reviews": "7.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 7.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://donnaubud.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2645255445660932947&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-3750-9840",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "모든 사람들이 친절하고 유쾌해요~ 추워하니 바로 덮을 걸 가져다 주셨고 사진도 예쁘게 남겨주셔서 발리 여행 끝무렵에 정말 행복한 경험이었습니다. 칵테일도 최고였어요🫶🏻Thanks to Agus (best singer in bali)",
+          "author": "영이",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "agus의 친절함 덕분에 즐거운 시간 보냈어요!\n스페셜 마술쇼도 보여주시고 Romeo n Juliet cocktail도 추천 해주셨습니다 😆😆",
+          "author": "juna",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "우붓에서 제일 좋아하는 레스토랑입니다.\n작년에 이어 두번째 방문했어요.\n유명한 콜리플라워프라이즈는 닭강정 맛이라 기대보단 별루였고 연어타르타르,시그니처문어,와규스테이크는 꼭 드세요^^\n후무스 좋아하시는 분들은 후무스도 드시구요\n사진은 못찍었지만 츄로스도 유명한만큼 아주...",
+          "author": "이은진",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "ShiShi Nightclub & Izakaya Lounge",
+      "cat": "바",
+      "lat": -8.6772574,
+      "lng": 115.1537929,
+      "buzz": 84,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "9.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 9.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 9.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련되고 현대적인 장식이 돋보이는 3층 건물에서 밤에 퓨전 아시아 요리, 칵테일, 댄스 플로어를 이용할 수 있습니다.",
+      "summary": "세련되고 현대적인 장식이 돋보이는 3층 건물에서 밤에 퓨전 아시아 요리, 칵테일, 댄스 플로어를 이용할 수 있습니다.",
+      "websiteUri": "http://www.shishibali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3902006906445873914&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 819-1888-8059",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00 ~ AM 4:00",
+        "화요일: PM 5:00 ~ AM 4:00",
+        "수요일: PM 5:00 ~ AM 4:00",
+        "목요일: PM 5:00 ~ AM 4:00",
+        "금요일: PM 5:00 ~ AM 4:00",
+        "토요일: PM 5:00 ~ AM 4:00",
+        "일요일: PM 5:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친구의 추천으로 예약하고 다녀온 시시이자카야.\n분위기도 음식도(특히나 음식의 양) 너무 맘에 들었어요. 남편이나 저나 많이먹는 편이 못되서 항상 매뉴선정에 힘들었는데 이곳은 한입크기로 여러가지 음식을 무제한으로 즐길 수 있어서 너무 즐겁게 식사했습니다. 데이트코스로 많...",
+          "author": "Boosisi",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "무제한 주류와 골라먹을 수 있는 메뉴들 너무 재미있는 식사였습니다. 엄청 맛있다하는 음식들은 아니지만 충분히 즐겁고 맛있고 고급진 음식을 먹을 수 있었으며, 분위기도 너무 좋았습니다! 그리고 식사를 한 사람은 클럽이용이 가능한데 정말 너무 재미있었습니다 ㅎㅎㅎㅎ 층별로...",
+          "author": "NAKYUNG YOO",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "안녛하쉐요 줘는 일단 평쇼에 쟐 리부를 남끼지 안는 솨람입무니다.\n워크인으러 둘어가숴 다른 솨람들과 재뮜게 놀고 있쉇는데\n그 장소 얖에 톄이블 잡은 왜국인이 갸드를 뷸러 여기 잇쥐 먈라고 져를 네쫒은게 아니라 힘으로 뮐어서 념어트렸습니댜.\n져는 그 톄이블의 야뮤련 슐도...",
+          "author": "juhan lee",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nook",
+      "cat": "레스토랑",
+      "lat": -8.6697775,
+      "lng": 115.1611717,
+      "buzz": 79,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "13.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 13.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "서양식, 발리 요리, 칵테일을 선보이는 편안한 레스토랑으로 논이 내려다보입니다.",
+      "summary": "서양식, 발리 요리, 칵테일을 선보이는 편안한 레스토랑으로 논이 내려다보입니다.",
+      "websiteUri": "https://www.facebook.com/Nookbali/",
+      "googleMapsUri": "https://maps.google.com/?cid=2438523552110824843&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 8475625",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "스미냑에서 유명한곳이라서 큰 기대를 하고 갔다.\n음식맛은 좋았고, 분위기는 더 좋았다.\n아쉬운 점은 가격이 조금 비싸다?",
+          "author": "무계획여행가",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "N번째 방문중 분위기 좋고 음식 맛있어요\n가격은 조금 있지만 가치를 합니다",
+          "author": "어새하핫",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식 맛은 괜찮은 편입니다.  하지만 끝내주는 풍경이 그 무엇보다 이곳을 가치있게 합니다",
+          "author": "sherman ben",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "La Favela",
+      "cat": "바",
+      "lat": -8.6838942,
+      "lng": 115.162865,
+      "buzz": 79,
+      "area": "Kec. Kuta",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "20.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 20.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Latin-influenced dishes, like tacos & tostadas, served in a whimsical eatery wit",
+      "summary": "Latin-influenced dishes, like tacos & tostadas, served in a whimsical eatery with a bar & a patio.",
+      "websiteUri": "https://lafavelabali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3605559494070961036&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 818-0210-0010",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00 ~ AM 3:00",
+        "화요일: PM 7:00 ~ AM 3:00",
+        "수요일: PM 7:00 ~ AM 3:00",
+        "목요일: PM 7:00 ~ AM 3:00",
+        "금요일: PM 7:00 ~ AM 4:00",
+        "토요일: PM 7:00 ~ AM 4:00",
+        "일요일: PM 7:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사람들이 엄청 많은데도 직원들이 친절한 편이에요. 그리고 분위기가 좋은데 커플들에겐는 추천 안해요. 혼자 온 한국 여자 분도 재밌게 놀 수 있을 거 같아요. 근데 평일에는 거의 나이 많은 외국인들들만 있고 주말에는 또 이상한 로컬들이 많아요\n하지만 친구들끼리 온 인도네...",
+          "author": "Hyeyeon Ju",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "발리의 핫플 중 하나입니다.\n현지인 + 외국인들 많이 오고, 대략 1시 ~2시가 피크타임인 것 같아요. 25년 06월초에 방문했는데, 2시까지도 입장대기줄이 있었어요!\n\n2층은 좌석과 스툴바가 있고, 자리에 앉으려면 돈을 내거나 술을 시켜야 합니다!\n흡연은 어디에서나 ...",
+          "author": "강슝이",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "솔직히 술 가격은 인도네시아가 비싸다고 하네요. 한국이랑 술 가격 차이는 없지만 월요일 저녁에(11시쯤) 방문 했는데 사람도 진짜 많고 일단 노래가 취저...😄 숙소가 걸어서 3분도 안되는 곳이여서 가봤구요 1층에 스테이지 있으니 가보시고 대신 여기저기사 담배를 많이...",
+          "author": "쭈나리",
+          "time": "6달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "KU DE TA",
+      "cat": "바",
+      "lat": -8.6871361,
+      "lng": 115.15475019999998,
+      "buzz": 78,
+      "area": "Kabupaten Badung",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "9.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 9.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "바다가 보이는 세련된 레스토랑으로 제철 재료로 만든 초밥, 버거, 피자가 유명합니다.",
+      "summary": "바다가 보이는 세련된 레스토랑으로 제철 재료로 만든 초밥, 버거, 피자가 유명합니다.",
+      "websiteUri": "http://www.kudeta.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10462192764958974826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 736969",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "방문한 날이 생일이었습니다. 친구들이 케이크를 주문해줬는데, 서버분들이 노래도 불러주고 많이 축하해주셔서 기억에 남는 생일이 되었습니다. 분위기가 너무 좋고 바닷가 바로 앞이라 시원해서 여럿이 함께가면 추억을 나눌수 있어 더욱 좋을것 같습니다.",
+          "author": "Shine (음하하하하)",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진곳. 바닷가 바로앞에 있는 펍입니다. 외국인 손님도 많고, 저녁노을은 완전 끝장납니다. 내부에 수영장도 있네요. 발리에 오면 꼭 들려봐야할 핫! 핫! 핫! 플레이스입니다. 적극 추천~~",
+          "author": "Kioh Choi",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기 좋은 해변근처 레스토랑. 음식 맛있고 디제잉도해서 음악도 좋음",
+          "author": "MINJIN CHOI",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "모텔 멕시콜라",
+      "cat": "멕시칸",
+      "lat": -8.6821342,
+      "lng": 115.15379469999999,
+      "buzz": 78,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 15.8K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다채롭게 꾸민 트렌디하고 독특한 식당으로 멕시코 특선 요리와 주류를 선보입니다.",
+      "summary": "다채롭게 꾸민 트렌디하고 독특한 식당으로 멕시코 특선 요리와 주류를 선보입니다.",
+      "websiteUri": "https://motelmexicola.info/seminyak/",
+      "googleMapsUri": "https://maps.google.com/?cid=8918179604645274251&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 736688",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:30",
+        "토요일: AM 11:00 ~ AM 1:30",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "타코 하나당 60k로 전체적으로 조금 비싸지만 맛은 있습니다. 타코, 퀘사디아 등 고를수 있는 음식이 다양한것도 좋네요. 저녁에 많이 붐비는듯 하니 식사만 하실분은 점심에 방문하는 것도 좋아보입니다.",
+          "author": "Eddy Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 1,
+          "text": "An employee broke a cup and glass pieces scattered onto my hands and feet.\nThere was no apology at all, no concern, nothing.\nI left right away with gl...",
+          "author": "은코",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "모든 연령층이 함께 놀수있는 분위기.\n다들 친절하고 칵테일도 맛났음~ 한국 클럽과 다른 느낌으로 옛날 노래도 나오고 같이 춤추고 놀기에 재밋습니다. 춤추고 놀고싶으면 가볍게 또 갈거 같아요.",
+          "author": "Agyong Jessica Sim",
+          "time": "10달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wedja Restaurant",
+      "cat": "카페",
+      "lat": -8.541720399999999,
+      "lng": 115.2691361,
+      "buzz": 77,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.8",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://wedjabali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4326738287002334552&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 853-3701-9910",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "넒은 공간과 아름다운 공간, 서비스 품질이 좋지 않고 음식이  맛은 좋았지만\n가격대비 비싸요.  중요한건\n음식 먹는 내내 파리들이 너무 많았어요.\n다른데비해 이렇게 많은 파리는 처음 봄니다 .",
+          "author": "Daesung Kim",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "완전 맛있음.오리 요리로 유명한 곳인데 아보카도,망고쥬스도 직접 짠 쥬스이고 나시고랭,알리오 올리오도 맛있음.조경을 너무너무 이쁘게 해놓아서 마실것 먹으러.오기에도 좋음.우붓 외곽이지만 그랩이나 고젝타고 올만함.",
+          "author": "mikka zzz",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "발리 오리고기요리는 살이 없나요?\n오리고기 맛집이라고해서 왔는데,\n가격에 비해 먹을게 없어요\n식당 분위기는 좋아요",
+          "author": "제이초롱",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sun Sun Warung",
+      "cat": "레스토랑",
+      "lat": -8.5090768,
+      "lng": 115.26676959999999,
+      "buzz": 76,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 5.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/sunsunwarung",
+      "googleMapsUri": "https://maps.google.com/?cid=16238912500350220317&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-5318-7457",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 11:00 ~ PM 10:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 너무 좋아요! 음식도 너무 깔끔하게 잘 나오고 맛있어요. 서비스로 주신 카사바칩이 맛도리네요. 직원들도 친절하고 웃는 얼굴로 대해줘서 기분좋게 식사할수 있는 곳이에요. 담당 서버인 Mira가 특히 더 친절했어요!",
+          "author": "sunny kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "골목안으로 들어오니 조용한 분위기에서 식사 가능합니다. 선풍기 돌아가서 시원하고 음식도 맛있어요. 직원분들도 친절하고 음식 먹는 법도 설명해주십니다. 깔끔하고 친절한데 가격대도 좋아요. 추천드립니자",
+          "author": "yn Kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이전에도 방문했었지만\n항상 만족도가 높은 식당!\n모든 음식이 맛있는편이고\n오리구이 .오리탕 ,나시짬뿌르가 아주 맛있습니다\n정원 테이블은 발리니스 스타일이라 분위기 굳 ㅎ",
+          "author": "robin로빈",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR"
+    },
+    {
+      "name": "Taman Dedari",
+      "cat": "레스토랑",
+      "lat": -8.4751788,
+      "lng": 115.2450829,
+      "buzz": 76,
+      "area": "Ubud",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "6.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.tamandedari.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2796191112437923489&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 977801",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "리뷰에서 음식이 늦게 나오거나 동양인 차별 등 여러 글을 봐서 좀 우려 됬었는데, 전혀 그렇지 않았고 직원들도 친절했어요.\n음식도 깔끔하니 맛있었고, 조형물 앞 사진 맛집입니다.\n분위기 오져서 저도 좋았지만. 부모님이 넘 좋아하셨어요.\n참고로..첫날 점심이라 인도네시아...",
+          "author": "hye ok lee",
+          "time": "1주 전"
+        },
+        {
+          "rating": 2,
+          "text": "이곳은 직원 교육이 필요하다\n불친절하다\n인종차별이 심하다\n기분이 몹시 불쾌하다\n분위기가 좋아서 2번째 방문 첫방문 6월엔\n사람에치여 30분만에 나왔고 그게 아쉬워 8월 다시방문했는데 직원교육 완전히 엉망 불러도 오지도 않고 마음에 드는 자리있어서 가족4명이 거기 앉고 ...",
+          "author": "즐거운 여행",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "여신 조각상이 아름답고 웅장해요. 넓고 고급스러운 실내 인테리어와 멋진 야외 정원, 친절한 서빙, 음식도 맛있어요. 사진찍기 좋아요~",
+          "author": "Miran Jang (랑짱)",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bebek Tepi Sawah",
+      "cat": "레스토랑",
+      "lat": -8.523743999999999,
+      "lng": 115.27284949999999,
+      "buzz": 74,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5454344574349961249&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 815-5807-0210",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제가 넉은 메뉴가 대표 메뉴인 것 같은데 1인 145k였어요. 음식은 나쁘지 않았고 분위기가 아주 좋았어요. 정원 안에 있는 음식점입니다. 한가지 단점은 밤임에도 더웠다는 점입니다. 선풍기가 있지만 바람이 거의 오지 않아요.",
+          "author": "Great Jeong",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "야외 논밭뷰 보면서 먹는 오리요리 너무맛있어요. 삼발소스 시켜서 함께나온 밥에 비벼먹으면 진짜 맛있습니다. 베벡 크리스피와 베벡 바투투 시켜먹었는데 바투투는 커리향 나고 살이 아주 부드러워요. 밀크쉐이크는 차갑지 않아서 좀 아쉬웠습니다. 시원한 맥주 추천드려요.",
+          "author": "줄리아는 여행중",
+          "time": "2년 전"
+        },
+        {
+          "rating": 1,
+          "text": "Everything including food, ambience and price was nice until i found out they charged me 10 bottles of water when i ordered only 1... although it only...",
+          "author": "MJ",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Penny Lane",
+      "cat": "아메리칸",
+      "lat": -8.653356300000002,
+      "lng": 115.1305667,
+      "buzz": 73,
+      "area": "Kabupaten Badung",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "개방된 공간에서 발리 요리, 바 안주, 특선 칵테일을 선보이는 보헤미안 스타일의 레스토랑입니다.",
+      "summary": "개방된 공간에서 발리 요리, 바 안주, 특선 칵테일을 선보이는 보헤미안 스타일의 레스토랑입니다.",
+      "websiteUri": "http://pennylanebali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4059465861318954344&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 851-7442-7085",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 12:00",
+        "토요일: AM 8:00 ~ AM 12:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "초록초록하면서도 멋진, 폐허 성당을 연상시키는 독특한 인테리어가 인상적인 곳입니다. 유리 천장 덕분에 비오는 날에도 채광이 좋고, 실내임에도 마치 야외에 있는 듯한 특별한 분위기를 즐길 수 있습니다.\n\n음식들은 전반적으로 맛있었지만, 서비스 속도가 꽤 느린 편이었습니다...",
+          "author": "Winnie Lee",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이 굉장히 빨리 나오고 분위기도 너무 좋아요. 그런데 우기에 와서 갑작스럽게 비가 오면은 테이블 이동 해야 할 수도 있는데, 직원들 대처가 빨라서 좋네요. 여러모로 만족스러운 곳이고 음식 맛도 좋습니다.",
+          "author": "권재윤",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "발리 여행 잡기 전부터 가고 싶던 카페라 스미냑에서 그랩타고 50분 걸려왔는데도 대만족! 인테리어, 음식, 음악, 친절 뭐 하나 빠지지 않습니다. 살몬스매쉬드아보랑 상큼 오렌지이뮤니티부스터 강추해요",
+          "author": "Helen Oh",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tukies Coconut Shop",
+      "cat": "카페",
+      "lat": -8.507534399999999,
+      "lng": 115.26414140000001,
+      "buzz": 72,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp50,000",
+      "rating": "4.7",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "아이스크림, 케이크, 비건 간식 등 다양한 코코넛 디저트를 맛볼 수 있는 아늑한 카페입니다.",
+      "summary": "아이스크림, 케이크, 비건 간식 등 다양한 코코넛 디저트를 맛볼 수 있는 아늑한 카페입니다.",
+      "websiteUri": "https://www.instagram.com/tukiescoconutshop",
+      "googleMapsUri": "https://maps.google.com/?cid=14625472378524145154&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-3757-1195",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 11:00",
+        "화요일: AM 9:00 ~ PM 11:00",
+        "수요일: AM 9:00 ~ PM 11:00",
+        "목요일: AM 9:00 ~ PM 11:00",
+        "금요일: AM 9:00 ~ PM 11:00",
+        "토요일: AM 9:00 ~ PM 11:00",
+        "일요일: AM 9:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "기본적으로 터키스 코코넛 아이스크림은 정말 맛있습니다!\n우붓 내 몇개 지점이 있는데... 여긴 너무 좁아요... 자리는 그래도 조금 빨리 나오긴하는데... 두번 방문했는데 한번은 그래도 재수 좋게 자리에서 먹을수 있었지만... 한번은 그냥 포기하고 테이크 아웃 했습니다...",
+          "author": "MINHEE LEE",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "블로그나 포스팅 된 건 걸러야한다는걸 또다시 깨달은..... 투키스 가면 한국인이나 중국인이 대부분 인거 같아요. 코코넛 덕후인데 맛이 엄청 특별한 코코넛 아이스크림도 아니고, 그냥 그랬어요. 저는 대체 이 가게가 왜이리 인기가 많은지 정말 잘 모르겠어요🙄",
+          "author": "HyunKyung Kim",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "첫번째 감동 포인트:\n아이스크림 가게인데 테이블에 앉아서 주문을 받아줍니다. 덥고 많이 걸어서 지칠대로 지쳐서 들렀는데 홀로 여행객이라 눈치 보며 테이블에 앉았는데 매니저인 듯한 남자분이 너무 친절하게 \"밖이 많이 더우니까 천천히 아이스크림을 즐기세요\" 라는 말을 건넸...",
+          "author": "Monica Kim",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR"
+    },
+    {
+      "name": "The Iron Fairies Bali",
+      "cat": "바",
+      "lat": -8.6771175,
+      "lng": 115.15511939999999,
+      "buzz": 72,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.7",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.theironfairies.co.id/",
+      "googleMapsUri": "https://maps.google.com/?cid=17008534826294190454&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 899-9999-123",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00 ~ AM 3:00",
+        "화요일: PM 7:00 ~ AM 3:00",
+        "수요일: PM 7:00 ~ AM 3:00",
+        "목요일: PM 7:00 ~ AM 3:00",
+        "금요일: PM 7:00 ~ AM 4:00",
+        "토요일: PM 7:00 ~ AM 4:00",
+        "일요일: PM 7:00 ~ AM 3:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "스미냑에서 가기 좋은 바입니다. 스테이지가 있고 공연을 하는 형식의 바이고 10/11시\n이후엔 디제잉 공연을 해서 입장료가 붙는다고 합니다. 칵테일 한잔 시켜서 분위기 즐기기에 좋았어요. 호그와트 같은 인테리어가 인상적이었어요. (칵테일은 쏘쏘였습니다)",
+          "author": "spypenguin",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여태 발리에서 가본 클럽 중에 가장 쾌적합니다. (담배 냄새는 어쩔 수 없음) 재즈 공연 있는 날 왔는데 여기 진짜 장난 아니네요. 소울 미쳤어요.. 건물 인테리어도 너무 멋지고 이국적이라서 여행 온 느낌 제대로 납니다. 주문한 음식도 간이 좀 세긴 하지만 다 맛있고 ...",
+          "author": "꾸라꾸라",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "개인적으로 클럽을 즐겨 하지 않는데 여기는 저 거대한 톱니 바퀴 돌아가는 걸 소셜미디어에서 보고 꼭 가봐야겠다고 찍어둔 곳이다.\n\n그냥 클럽을 안 즐겨도 구경삼아 들어가볼만한 곳이라고 확신한다. 뭔가 상상속의 공간에 들어온 느낌을 준다. 특히 시계 덕후라면 더욱더(사실...",
+          "author": "leo kim",
+          "time": "9달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "세니만커피",
+      "cat": "브런치",
+      "lat": -8.5067234,
+      "lng": 115.26515479999999,
+      "buzz": 72,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "priceRange": "Rp25,000~Rp175,000",
+      "rating": "4.6",
+      "reviews": "4.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 4.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "인도네시아 여러 지역에서 엄선된 다양한 커피와 음식 메뉴를 선보이는 인기 카페입니다.",
+      "summary": "인도네시아 여러 지역에서 엄선된 다양한 커피와 음식 메뉴를 선보이는 인기 카페입니다.",
+      "websiteUri": "http://www.senimancoffee.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8044070692477180642&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 812-8338-6641",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:30 ~ PM 10:00",
+        "화요일: AM 7:30 ~ PM 10:00",
+        "수요일: AM 7:30 ~ PM 10:00",
+        "목요일: AM 7:30 ~ PM 10:00",
+        "금요일: AM 7:30 ~ PM 10:00",
+        "토요일: AM 7:30 ~ PM 10:00",
+        "일요일: AM 7:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "아이스 라떼를 오트로 변경해서 주문했는데 우붓에서 먹은 커피 중에선 맛있는 편에 속합니다. 적당히 산미 있어서 좋아요. 고소한 맛을 선호하시는 분은 디카페인으로 시키시면 될 것 같아요. 분위기도 자유롭고 추천합니다.",
+          "author": "김노루",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "의자가 특이하게 다 흔들의자에요 좋아요\n직원분들 친절하세요\n바에 앉으니 커피 드립하시는것도 보여주시고 좋아요\n커피맛은 말할것도 없이 좋습니다 !\n텀블러를 깜빡했는데 오토바이 타고 오셔서 주시고 너무 감사해요 🫢",
+          "author": "김효빈",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "첫날 아이스 아메리카노 맛있어서 다음날 또 가서 아이스 드립커피 마셨어요. 인기가 많아서   좀 자리가 불편하지만 저는 너무 좋았어요. 메인룸은 에어컨이 없지만 많이 덥지 않아요",
+          "author": "Ara Jo",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Milk & Madu Ubud",
+      "cat": "브런치",
+      "lat": -8.5063024,
+      "lng": 115.2623691,
+      "buzz": 71,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "5.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.milkandmadu.com/location/ubud?utm_source=google&utm_medium=organic&utm_campaign=gbp_milkandmadu_ubud",
+      "googleMapsUri": "https://maps.google.com/?cid=7954402266983628896&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-2975-6708",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "관광객들의 모임장소 같아요. 맛은 있어요! 아사이볼 맛있다고 해서 먹어봤는데. 다른집 아사이볼을 아직 안먹어봐서.. 맛없다 맛있다 말할수가 없네요 ㅠ 근데 완뚝 했습니다 ㅎ.. 한화로 약 만원이더라구요. 피자는 뭔지도 모르고 특이해보이는거 시켰더니 퀘사디아 같은게 나왔...",
+          "author": "구새얀",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "더워서 커피 마시러 들어갔어요 에어컨 여러대 있는데 우리가 기대한 정도로 시원하진 않아요. 콜드브루랑 애플 크럼블 먹었는데 애플 크럼블이 맛있어요. 서버 Darmi가 친절해요",
+          "author": "Jihye Choi",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "우붓왕궁 바로 옆, 더위에 지쳐 찾아간 에어컨 있는 카페 식당. 아메리카노 먹으며 더위 식히기에 충분합니다. 좌석공간이 넓직하고 깔끔한 실내. 다른 식사는 못해봤지만 차 한잔하기에 충분합니다. 다만 화장실 옆에 피자굽는 화덕이 있어 밖보다 더운 단점. 직원들이 많고 친...",
+          "author": "Eun-Suk Kang",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "피손 우붓",
+      "cat": "카페",
+      "lat": -8.518258099999999,
+      "lng": 115.26366429999999,
+      "buzz": 71,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/pison.bali/",
+      "googleMapsUri": "https://maps.google.com/?cid=9642077412915361450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-3774-9328",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "알라야 리조트 숙박객은 200k이상 식음료시 할인을 해주는데 저흰 음료와 디저트만 간단하게 먹어서 금액부족으로 할인은 받지 못했어요. 웨이팅 20분정도 있었고 N2로 안내받아 안쪽 건물로 안내받았어요. 에어컨 나오는 공간이라 시원했고, 주문한 음료는 망고주스, 딸기쉐이...",
+          "author": "김인애",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국인의 원픽인덴 이유가있네요\n아침저녁으로 두번이나 방문함\n일단 트러플 스테이크너무맛있고 기본적으로 조금 덜익혀줘서 미디움레어해도 약간 레어에 더가까운.\n웰던으로 시켜먹었는데도 부드러움+살짝 덜익었는대 원래 덜익은거 좋아해서 딱좋았어요\n이집은 기본적으로 트러플 메뉴 다...",
+          "author": "trip na",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "여기 트러플 스테이크가 발리에서 먹은 최고 스테이크예요 !  호텔에서 운영하는 레스토링이라 깨끗 하고 서비스 좋고 음식도 퀄리티가 있는거 같아요. 몽키포레스트 바로 옆이라 들르기 좋고 , 저는 애매한 시간대 (11시반) 에 와서 대기없이 들어왔는데 먹다보니 대기가 꽤 ...",
+          "author": "judy lee",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Old Man's",
+      "cat": "바",
+      "lat": -8.6589741,
+      "lng": 115.13080289999999,
+      "buzz": 70,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 6.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "맥줏집, 해피 아워, 라이브 음악이 있는 해안가의 인기 모임 장소입니다.",
+      "summary": "맥줏집, 해피 아워, 라이브 음악이 있는 해안가의 인기 모임 장소입니다.",
+      "websiteUri": "https://oldmans.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=9197243647295684237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 8469158",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 1:00",
+        "화요일: PM 12:00 ~ AM 1:00",
+        "수요일: PM 12:00 ~ AM 2:00",
+        "목요일: PM 12:00 ~ AM 2:00",
+        "금요일: PM 12:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 2:00",
+        "일요일: PM 12:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "바에 계신 분들 다 친절하고 재밌음 ㅎㅎ\n음악은 그나마 여기가 제일 다양하게 트는듯! 건너편 멕시콜라는 너무 팝송 빌보드100만 트는느낌? 평일에도 사람많음!",
+          "author": "Onlyrealreviews",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "음악도 좋고 모든 면에서 만족 스러웠으나 10시 이후에도  지역적 특성인지 클럽 분위기가 활성화 되지 않은 점이 조금 아쉬웠음 - 시간이 좀더 늦었으면 달았을지도? 건너편 멕시 콜라도 같은 분위기 - 스미냑쪽 보단 조금 얌전한 느낌",
+          "author": "jeon james",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "가격이 엄청 비싼것도 아니고 싼것도 아니지만, 홍대의 10년전 힙합음악이 흐르며 무척 신났어. 다른 멋진 비치크럽은 (포테이토 해드 같은) 한번가기엔 좋지만 두번은 땡기지 않는데( 그들만의 가격) 여긴 지척에서 자주가고 싶었음유. 동네 술집 더하기 급 바에서 클럽으로 ...",
+          "author": "eunyoung jung",
+          "time": "8년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Merlin's",
+      "cat": "레스토랑",
+      "lat": -8.522254799999999,
+      "lng": 115.26284119999998,
+      "buzz": 67,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://merlins-magic.com/home",
+      "googleMapsUri": "https://maps.google.com/?cid=11170486939534670012&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-7310-1037",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 2:00~11:00",
+        "화요일: PM 2:00~11:00",
+        "수요일: PM 2:00~11:00",
+        "목요일: PM 2:00~11:00",
+        "금요일: PM 2:00~11:00",
+        "토요일: PM 2:00~11:00",
+        "일요일: PM 2:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저는 본래 리뷰를 잘 쓰지 않는 사람입니다. 가끔 남기는 구글 리뷰는 부탁 받은 것이나 여기에 남기는 리뷰는 어떠한 부탁도 받지 않은 저의 자발적 리뷰임을 밝힙니다. 저는 Merlin’s에서 그야말로 마법 같은 시간을 보냈습니다. 특히 카드를 이용해 주문을 하면서 일종...",
+          "author": "홍경석",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Okta가 최고의 경험을 하게 해주었어요.\n새로운 맛과 새로운 공간에서 멋진 식사를 했습니다. 우붓에 머무는 동안 다시 한번 방문할것 같아요!",
+          "author": "sojeong joo",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "컨셉에 미친자가 만든 카페\n메뉴가 너무 어려웠으나 푸드맛은 괜찮았다.\n하지만 음료를 추천하긴 어렵다.\n엄청나게 화려해서 사진찍기 좋을것 같지만 너무 어두워서 잘 나오지는 않는다.\n한번쯤 가볼만은함",
+          "author": "TROO P",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Sayan House Restaurant Ubud",
+      "cat": "일식",
+      "lat": -8.4988078,
+      "lng": 115.2440165,
+      "buzz": 65,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "남미 및 일본 퓨전 요리를 선보이는 깔끔한 식당으로 테라스가 있으며 석양의 전망을 즐길 수 있습니다.",
+      "summary": "남미 및 일본 퓨전 요리를 선보이는 깔끔한 식당으로 테라스가 있으며 석양의 전망을 즐길 수 있습니다.",
+      "websiteUri": "http://www.thesayanhouse.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17842996982682089517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-4737-0344",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "일본 음식같지만 퓨전 음식에 가까운 곳 같아요. 점심때 갔었는데 뷰는 좋았고요. 음식 가격이 상당히 비쌉니다. 저녁에 가면 좋다고 하네요.ㅠ",
+          "author": "Jun",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "뷰도 미쳤고 직원분들도 너무 친절하시고\n음식도 맛있어요!!!!!!!\n칵테일 뭐먹을지 고민하다 추천해주셨는데 완전 맘에들고요\n음악도 너무 좋고 분위기도 좋아요!!",
+          "author": "YK Cho",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우붓 최고의 뷰를 가진 식당이었어요.\n2시간 동안 테이블 이용할 수있고, 왓스앱 통해 5시에 미리 예약하고 갔습니다. 교통체증으로 20분정도 늦었는데, 다행히 이해해줘서 좋았어요.\n우붓 간다면 한번쯤 가볼만 합니다.\n음식은 맛있으나 비싼건 어쩔수없네요. 아이2 어른2 ...",
+          "author": "인더권",
+          "time": "8달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "스미냑 스퀘어",
+      "cat": "바",
+      "lat": -8.6835334,
+      "lng": 115.15704860000001,
+      "buzz": 65,
+      "area": "Kec. Kuta",
+      "price": "Rp",
+      "rating": "4.1",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 6.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현지 선물 및 기념품점, 의류 매장, 캐주얼한 식당이 있는 2층 규모의 쇼핑몰입니다.",
+      "summary": "현지 선물 및 기념품점, 의류 매장, 캐주얼한 식당이 있는 2층 규모의 쇼핑몰입니다.",
+      "websiteUri": "http://www.seminyaksquare.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15663715449789061609&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-3721-2337",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "생각보다 엄청 작고 비싸요ㅠ\n그래도 실내에서 시원하게 쇼핑할 수 있어서 좋아요\n가격은 정찰제랑 흥정이 섞여있어요",
+          "author": "디니",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "위치 굳! (바닷가 가려면 조금 걸어야 합니다) 바로아래랑 뒷건물에 쇼핑센터가있고 자그마한 수영장도 있고 룸에 개미가 보이긴하나 위협적인 수는 아닙니다 룸크기도 크고 편하게 잘 지내다 왔어요 뷰는 옆건물 벽뷰(바로앞)여서 깜짝 놀랬습니다;; 1~2박 정도는 편하게 지낼...",
+          "author": "Ran Ran (Ran)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "상점이 한쪽에만 줄지어 있고 반대편에는 없음. 그걸로 상점이 끝임. 볼거리가 많지는 않지만 현대식 상점이기에 그나마 볼 만 함. 아이들 데리고 갈만한 장소는 아님. 먹을 곳도 놀 것도 없기 때문.",
+          "author": "Park Kirak",
+          "time": "8년 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Lawn Canggu Beach Club",
+      "cat": "바",
+      "lat": -8.6585236,
+      "lng": 115.12961670000001,
+      "buzz": 64,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "4.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "칵테일, 타코, 감자튀김 등의 익숙한 요리를 판매하는 여유로운 분위기의 해변 레스토랑입니다.",
+      "summary": "칵테일, 타코, 감자튀김 등의 익숙한 요리를 판매하는 여유로운 분위기의 해변 레스토랑입니다.",
+      "websiteUri": "https://www.projectblack.co/thelawncanggu",
+      "googleMapsUri": "https://maps.google.com/?cid=15982257162559947760&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3800-4951",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "발리 짱구에 있는 The Lawn Canggu Beach Club은 개인적으로 발리 여행 중 가장 좋았던 비치클럽이에요. 짱구에 유명한 비치클럽들 보다 분위기가 더 힙하고 아늑한 느낌마저드는 최고의 비치클럽이에요. 위치가 바닷가 바로 앞이라, 해질 무렵이면 탁 트인 수...",
+          "author": "Soyuni",
+          "time": "4달 전"
+        },
+        {
+          "rating": 1,
+          "text": "짱구에서의 마지막 밤을 위해 아이 둘을 데리고 기분 좋게 찾은 The Lawn. (차별당한 썰) 수영장은 작았지만 분위기는 너무 좋았고 우린 인사이드 자리로 원해서 자리를 안내받았는데, 바다가 잘 보이는 위치에 빈자리가 많았음에도 벽쪽 구석자리를 안내함.(예약석 1개 ...",
+          "author": "chloe",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "너무 크지않고 시끄럽지 않은 비치클럽을 원하시는 분에게 추천합니다 가족동반도 좋아요 가격도 합리적이고 음식도 맛있어요",
+          "author": "배선옥",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seeds Eatery",
+      "cat": "태국식",
+      "lat": -8.522658000000002,
+      "lng": 115.26313640000001,
+      "buzz": 63,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.6",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4163288678347798442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 813-3933-9928",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~9:00",
+        "화요일: PM 12:00~9:00",
+        "수요일: PM 12:00~9:00",
+        "목요일: PM 12:00~9:00",
+        "금요일: PM 12:00~9:00",
+        "토요일: PM 12:00~9:00",
+        "일요일: PM 12:00~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "태국 음식 좋아하시면 맛있음\n정통 태국 스타일은 아니고 약간 믹스된것 같긴 한데 맛있어용 좀 짜긴 해요\n근데 매운거 괜찮다고 하면 진짜 맵게 해주십니다... 불닭정도 맵기예요",
+          "author": "DIF",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "3년전에 웨이팅 후 똠양라면을 아주맛있게 먹은 기억이 있는데,지금 확장해서 근처로 자리를 옮겼네요.\n다시 먹어봤는데 확실히 기억속 그 맛은 과장인듯합니다.여전히 맛은 있습니다",
+          "author": "Jay Jeon",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "또또간집!! 와이프피셜 우붓 원탑 & 태국 음식 원탑\n🥇우붓 1달, 식사 퀄리티 & 맛 & 분위기 Best\n🥇우붓 1달, 삼겹살 Best\n🥇우붓 1달, 조리 속도 Best\n---\n두번째 갔는데 저 삼겹살이면서 족발 같은 요리는 정말 맛있어요!! 팟타이도 신기하고,...",
+          "author": "tak",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sayuri Healing Food Cafe & Academy",
+      "cat": "비건",
+      "lat": -8.5099193,
+      "lng": 115.2688474,
+      "buzz": 62,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "보헤미안 감성이 느껴지는 편안한 레스토랑으로 조리된 채소 및 조리하지 않은 채소 요리와 디저트를 제공합니다.",
+      "summary": "보헤미안 감성이 느껴지는 편안한 레스토랑으로 조리된 채소 및 조리하지 않은 채소 요리와 디저트를 제공합니다.",
+      "websiteUri": "http://www.sayurihealingfood.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16541340466203109776&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 822-4048-5154",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "발리에서 제대로 된 채식 전문 레스토랑으로 기대하고 갔는데 아직 제가 내공이 부족한 건지, 메뉴 선택을 잘못한 건지 맛은 아쉬웠어요. 저는 바나나꽃?이 들어간 타코를 먹었는데 바나나꽃/잎이 낫또처럼 실이 생거서 먹는데 불편하고 맛도 제 취향이 아니었고요. 남편이 주문한...",
+          "author": "HEEJU HA",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음 갔는데 직원분이 이름을 물어보셔서 내 이름을 기억할 수 있을까? 했는데 음식 나올 때마다 이름을 불러주셔서 깜짝 놀랐어요. 다들 넘 친절하고 음식도 넘 맛있었어요. 되게 자유로운 분위기…? 살짝 시끌시끌하긴 했지만 분위기 넘 좋았어요. 채식하시는\n분들은 꼭 한번 ...",
+          "author": "Mini Ha",
+          "time": "9달 전"
+        },
+        {
+          "rating": 5,
+          "text": "채식 전문 식당을 처음 가봤어요. 스무디볼은 정말 맛있어서 허겁지겁 먹었습니다. jamu 주스는 돈 아까웠어요. 저 사진의 잔은 소주잔정도 크기입니다. 마지막으로 가지볶음? 이랑 고기느낌 커리는 보기보다 정말 만족했어요. 순간 고기라고 착각하고 먹었어요ㅎㅎㅎ 아주 부드...",
+          "author": "송송",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Warung Kayana Pork Ribs",
+      "cat": "바베큐",
+      "lat": -8.4809357,
+      "lng": 115.2467951,
+      "buzz": 60,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp75,000",
+      "rating": "4.3",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=5000466360202033237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 8989607",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best pork ribs ever in Bali! Great price as well :) They have grab delivery if you stay in the city. 존맛탱이구요 가격도 진짜 싸요!!! 폭립으로 배채울수 있음. 시티 다른 폭립집보다 훨씬 ...",
+          "author": "Ribby Kim",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "발리 현지인 친구가 좋아하는 곳이라고 동행해줘서 먹으러 갔던 곳입니다. 주차장이 없어서 바로 앞에 있는 공터에 차를 세우고 갔습니다. 메뉴에 사진이 있어서 주문하는데. 그렇게 어려운 점은 없었고 주문 후에 그렇게 많이 기다리지 않고 음식이 나와서 빨리 먹을 수 있었습니...",
+          "author": "GALMAEGI BUSAN",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "택시 기사님이 추천해준 맛집인데, 현지인이 많아요. 그렇다는 건 맛집일 확률이 높다는 것. 비프 스테이크, 폭립, 나시고랭에 맥주 하나 시켜도 저렴합니다. 게다가 맛도 있어요. 폭립은 미디움, 라지 중 선택할 수 있는데 웬만하면 라지 시키세요. 미디움은 양이 조금 모자...",
+          "author": "김노루",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR"
+    },
+    {
+      "name": "32do Bali",
+      "cat": "카페",
+      "lat": -8.6760976,
+      "lng": 115.1583833,
+      "buzz": 59,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://32dobali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7155326492060087490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 877-8777-3232",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: 휴무일",
+        "목요일: 휴무일",
+        "금요일: AM 11:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "우연히 들어가게 되었는데 굉장히 유명한 카페더군요. 한국말도 여기저기 보이고 직원들이 매우 친절합니다. 커피도 맛있고 실내가 쉬원하구요. 우리는 신발벗고 앉을수 있는 좌식 시트에 있었는데 아주 편안하게 시간을 보낼수 있었습니다.커피도 맛있습니다. 또 가고 싶네요",
+          "author": "Jay Jeon",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "커피맛은 강배전에 옛 인도네시아 스타일을 추구하는것 같았어요. 그 멋스러움도 유지하면서 공간과 서비스까지.. 인도네시아속의 특별함이 한국카페로 보여진다니.. 너무 기분좋았습니다. 제가 아는 디자인팀이 만든 공간이라 꼭 와보고 싶었는데.. 정말 좋았어요. 추천합니다.",
+          "author": "박영신",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "32도 Bali는 공간에 들어서는 순간부터 감각적인 분위기가 인상적인 곳이었어요. 자연광과 인테리어가 조화롭게 어우러져 있어서, 발리 특유의 여유롭고 따뜻한 무드를 제대로 느낄 수 있었습니다.\n\n저는 카페 유자와 판도로 커스터드를 주문했는데,\n음료와 디저트 모두 깔끔하...",
+          "author": "Kai",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zest",
+      "cat": "비건",
+      "lat": -8.5049487,
+      "lng": 115.25373479999999,
+      "buzz": 59,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.3",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현지에서 조달한 재료로 글로벌한 채식 메뉴를 선보이는 동양적이고 자유분방한 분위기의 레스토랑입니다.",
+      "summary": "현지에서 조달한 재료로 글로벌한 채식 메뉴를 선보이는 동양적이고 자유분방한 분위기의 레스토랑입니다.",
+      "websiteUri": "https://www.zestubud.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17790128496168876341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 823-4006-5048",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "평화롭고 분위기도 좋고 글도 잘 써져요\n모든 메뉴가 비건이라 라떼도 아몬드유나 오트밀크 등만 가능합니다",
+          "author": "대충 다 잘 먹는 사람",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "이곳은 분위기가 최고인 식당입니다. 비건 식당으로 기대감을 안고 방문했는데, 생각보다 적은 선택지에 놀랐고, 음식이 대체적으로 소금 간이 강했습니다. 그럼에도 초록색 스프는 맛있게 먹었습니다. 더운 날씨에 마신 맥주는 미지근해서 갈증을 해소하기 불편했습니다. 안쪽 자리...",
+          "author": "미네",
+          "time": "8달 전"
+        },
+        {
+          "rating": 4,
+          "text": "그랩이나 고젝으로 가는길이 빙 돌아가서 입구에 내려서 언덕 걸어올라 가야됨.\n오토바이 주차장 정문에 넓게 있으며 우붇 숲분 보기에 괜찮음.\n\n신발을 벗거나 신거나 자유이며 창가자리 대부분 예약석이거나 합석자리이며 인원에 따라 운좋게 창가자리 바로 안내해줌.\n\n와이파이 ...",
+          "author": "H.C Shin",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Motel Mexicola",
+      "cat": "멕시칸",
+      "lat": -8.6589419,
+      "lng": 115.13039539999998,
+      "buzz": 58,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://motelmexicola.info/canggu/",
+      "googleMapsUri": "https://maps.google.com/?cid=13085684158194091282&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3889-8000",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 1:00",
+        "화요일: AM 11:00 ~ AM 1:00",
+        "수요일: AM 11:00 ~ AM 1:00",
+        "목요일: AM 11:00 ~ AM 1:00",
+        "금요일: AM 11:00 ~ AM 1:00",
+        "토요일: AM 11:00 ~ AM 1:00",
+        "일요일: AM 11:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "🇰🇷 한국어\n\n이국적인 분위기가 인상적인 곳\n직원분들도 전반적으로 친절해서 편하게 머물 수 있었어요!\n\n하이네켄 공식 스폰서 가게라고 하는데, 맥주 맛은 깔끔하고 좋았어요.\n다만 하이네켄 자체가 특별하게 느껴질 정도는 아니었고, 전체적으로는 분위기 좋은 곳이라는 인...",
+          "author": "DOOHO MAENG",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아웅 아주아주 핫해요 🔥🔥🔥🔥\n기냥 들어가서 춤추고 놀았습니다🤪\n인도네시아 싱가폴 언니들 생겼어요 !!!! 야호\n여기 2시간 있으면 살 2키로는 빠져요\n(입장료 없어요 구냥 들어가세요)\n\n여러분 쑥스러워하지 말고 빵댕이 흔드세요!!\n아무도 나를 몰라요 !!!!...",
+          "author": "김주영",
+          "time": "3주 전"
+        },
+        {
+          "rating": 1,
+          "text": "8시쯤 방문했고 테이블 앉자마자 물 줄까? 이래서 그거 free 냐고 물었더니 free 라고 했음. 노래 소리 때문에 잘 안들려서 주는 water가 free 냐고 다시 물어봤더니 it's free 라고 더블체크 함. free면 물 달라고 했더니 갑자기 계산서에 6500...",
+          "author": "민하영",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Motel Mexicola | Canggu",
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "RÜSTERS",
+      "cat": "레스토랑",
+      "lat": -8.536508099999999,
+      "lng": 115.24368759999999,
+      "buzz": 57,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "1.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.rusters.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13863107092928861081&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3804-341",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 7:00",
+        "화요일: AM 8:00 ~ PM 7:00",
+        "수요일: AM 8:00 ~ PM 7:00",
+        "목요일: AM 8:00 ~ PM 7:00",
+        "금요일: AM 8:00 ~ PM 7:00",
+        "토요일: AM 8:00 ~ PM 7:00",
+        "일요일: AM 8:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "식사는 안했고 커피만 마셨어요. 음료 전반적으로 괜찮았습니다. 디저트는 평범합니다. 너무 달아서 제 취향은 아니었어요.\n분위기가 굉장히 좋았습니다. 식사 메뉴는 주로 양식이었어요. 우붓에 머무는 동안여러 차례 방문 했습니다.\n\n쾌적하고 분위기 좋은 카페를 찾으신다면 추...",
+          "author": "chi kim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "오늘 손님들 모시고 단체로 방문.\n몇 개월 전에 커피만 먹었는데 맛이 너무 좋고 분위기도 좋아서 점심 식사하러 방문함. 아쉽게도 음식은 다들 만족스러워하지 못함.\n커피도 자랑을 많이 했었는데 무 반응. 음식도 좋다 싫다 반응이 없었음. 가격은 외국인 가격. 가격 대비 ...",
+          "author": "Mr. Park",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "우붓 사파리에서 호텔로 오토바이로 돌아가다가 우연히 들어갔었는데 웬걸.. 죽여주는 곳이더군요!! 빵이 아주 맛있습니다. 특히 그 도넛 그리고 초코빵 등등. 아주 좋았습니다. 식사도 괜찮았구요~ 직원들도 친절했고 분위기가 일단 후덜덜덜. 먹기 전에 찍었어야 했는데 거의 ...",
+          "author": "개만한쥐",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Desa Kitsuné",
+      "cat": "카페",
+      "lat": -8.6550545,
+      "lng": 115.12935259999999,
+      "buzz": 56,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "2.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://desakitsune.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8221745881024778325&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3099-0800",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:30",
+        "화요일: AM 7:00 ~ AM 1:00",
+        "수요일: AM 7:00 ~ PM 3:00",
+        "목요일: 휴무일",
+        "금요일: AM 10:00 ~ AM 2:00",
+        "토요일: AM 7:00 ~ PM 11:30",
+        "일요일: AM 7:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 팬시하고 좋아요!\n너무 음식도 다 맛있는데 특히 빠에야가 인생 빠에야였어요.\n데사키츠네는 화금토 파티가 있는데\n정말 유명한 디제이들이 많이와서 매주 데사를 가고 있어요 ㅎㅎ\n맛난 음식 즐기시고 디제이파티까지 함께 즐겨보세요!\n추천합니다 발리에서 제일 좋아하는 클럽...",
+          "author": "jihyeon choi",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "카페를 좋아하는 여자친구를 위해 방문했습니다. 사람이 득실댈 줄 알았는데, 평일이라 그런지 사람이 많지는 않더군요.\n젤라또가 있길래 커피 대신 젤라또랑 타르트 주문했습니다. 젤라또 맛있네요.. 타르트는 가격에 비해 평범한 맛이었습니다.\n인테리어는 이미 올라와있는 사진들...",
+          "author": "Alex Kim",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "전체적인 건축과 인테리어 분위기가 좋아서 사진 찍으러 많이 오는 곳. 커피나 음식이 서울 수준이지만 분위기 하나로 압도하는 곳.",
+          "author": "Jihun Kim",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Times Beach Warung",
+      "cat": "레스토랑",
+      "lat": -8.658302899999999,
+      "lng": 115.12942329999998,
+      "buzz": 55,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.timesbeachwarung.co/",
+      "googleMapsUri": "https://maps.google.com/?cid=11013355093001316758&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 811-3800-4953",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "라브리 사 가다가 우연히 발견한 장소인데 Google Map 보고 그냥 비치인 줄 알았네요!\n너무 예뻐서 찜꽁 해놓고 다음날 갔어요.\n비치바 인데 아름답고 음식도 맛있어요❤️\n\n음식값도 너무 합리적이고 분위기도 너무 아름답습니다. 라브리 사 보다 훨씬 좋은 경험이었어요...",
+          "author": "Eazy",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Omg 치킨 라이스 진짜 맛있어요 오이무침까지줘요 ㅋㅋ꙼̈ㅋ̆̎ㅋ̊̈ㅋ̌̈ㅋ̄̈ㅋ̐̈ㅋ̑̈ㅋ̆̈ 라구파스타는 짜지않고 적당한 간으로 너무 맛있습니다 ㅎㅎ 뷰도 좋고 강츄입니다",
+          "author": "Hyomiten",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "아사이볼 120k인데 양이 시망임.. 다른곳에 비해 현저히 적고 비쌈\n뷰맛집으로 가는곳인듯 그래도 양 진짜 적어서 빡침",
+          "author": "Hannah Song",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "WYAH UBUD Art & Creative Space",
+      "cat": "카페",
+      "lat": -8.4788199,
+      "lng": 115.2560042,
+      "buzz": 54,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "priceRange": "Rp50,000~Rp200,000",
+      "rating": "4.3",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/wyah.ubud?utm_medium=copy_link",
+      "googleMapsUri": "https://maps.google.com/?cid=999995929127558694&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 853-3702-6638",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 8:00",
+        "화요일: AM 6:30 ~ PM 8:00",
+        "수요일: AM 6:30 ~ PM 8:00",
+        "목요일: AM 6:30 ~ PM 8:00",
+        "금요일: AM 6:30 ~ PM 8:00",
+        "토요일: AM 6:30 ~ PM 8:00",
+        "일요일: AM 6:30 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "도로가에 있지만 나름 뷰가 괜찮습니다.\n중간에 전통 공연도 해서 볼 수 있었어요.\n외관이 특이하고 자연이랑 잘 어우러지는거 같아 언젠가 기회가 되면 또 오고싶어요!",
+          "author": "geobyul",
+          "time": "5달 전"
+        },
+        {
+          "rating": 4,
+          "text": "다들 흔히 아시는 커피나 음식 보다는 느낌으로 승부하는 장소입니다 한번은 와볼만함",
+          "author": "Jin",
+          "time": "3주 전"
+        },
+        {
+          "rating": 3,
+          "text": "커피맛 soso , 아보카도 샌드위치는 반만 먹었습니다 뷰는 좋지만 숲이라 그런지 테이블에 개미와 벌레들이 많고 편안하게 앉아 있기에는 힘들었어요. 생각보다 카페가 크지는 않구요 한번쯤 그냥 커피 한잔 마실겸 분위기 보고 금방 나올만한 장소라고 생각해요",
+          "author": "Ria",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "IDR",
+      "priceLevel": 3
+    },
+    {
+      "name": "Mudra Cafe",
+      "cat": "카페",
+      "lat": -8.5110096,
+      "lng": 115.2636735,
+      "buzz": 54,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "활기찬 분위기의 매력적인 식당으로 엄선한 재료로 만든 간단한 비건 요리를 제공합니다.",
+      "summary": "활기찬 분위기의 매력적인 식당으로 엄선한 재료로 만든 간단한 비건 요리를 제공합니다.",
+      "websiteUri": "https://mudracafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15543954287353673713&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 878-8868-8622",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:30 ~ PM 10:00",
+        "화요일: AM 8:30 ~ PM 10:00",
+        "수요일: AM 8:30 ~ PM 10:00",
+        "목요일: AM 8:30 ~ PM 10:00",
+        "금요일: AM 8:30 ~ PM 10:00",
+        "토요일: AM 8:30 ~ PM 10:00",
+        "일요일: AM 8:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "우붓의 분위기를 느끼고 싶으면 추천하는 곳입니다.\n가격대는 비싸고 커피가 맛있는 곳은 아닙니다.\n말차가 유명한 듯 한데, 마셔보진 않았어요.\n분위기는 좋습니다.\n잔잔하게 들리는 Handpan의 소리가 좋습니다.",
+          "author": "호미",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "내가 발리 갔을때 제일 좋았던 장소\n웬만하면 두번 안가는데 두번감\n스무디볼은 조기 품절되니 일찍가시길\n아침 일찍 가서 사람이 채워질때까지 머무는\n그 시간이 참 좋음",
+          "author": "soowan kim",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "아싸이볼을 먹어보기 위해 방문 했지만\n아싸이볼은 그럭저럭...\n나머지 메뉴가 맛있다.",
+          "author": "김재성",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Yoga Barn",
+      "cat": "레스토랑",
+      "lat": -8.5195835,
+      "lng": 115.26613900000001,
+      "buzz": 52,
+      "area": "Kecamatan Ubud",
+      "price": "Rp",
+      "rating": "4.3",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "요가 수업, 워크숍, 해독 프로그램, 스파, 카페, 여유로운 분위기의 숙박 공간이 있는 평화로운 휴양 시설입니다.",
+      "summary": "요가 수업, 워크숍, 해독 프로그램, 스파, 카페, 여유로운 분위기의 숙박 공간이 있는 평화로운 휴양 시설입니다.",
+      "websiteUri": "http://www.theyogabarn.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1544029868249951260&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 361 971236",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:00",
+        "화요일: AM 7:00 ~ PM 9:00",
+        "수요일: AM 7:00 ~ PM 9:00",
+        "목요일: AM 7:00 ~ PM 9:00",
+        "금요일: AM 7:00 ~ PM 9:00",
+        "토요일: AM 7:00 ~ PM 9:00",
+        "일요일: AM 7:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Loved Mana Movement Practice with Katya.\nClear guidance but lots of freedom to move how your body wants.\nGreat for all levels, super relaxing, and the...",
+          "author": "Hyunji Bang",
+          "time": "3달 전"
+        },
+        {
+          "rating": 4,
+          "text": "자연과 함께 요가하면서 나에 대해 더 알아갈 수 있는 곳.. 샨띠 샨띠 peaceful합니다. 강사진분들도 정말 나긋나긋 좋으세요! 나긋나긋하게 개힘든 동작으로 저를 줘팬다는게 좀 웃기긴하지만 그래도 자연 바람 솔솔 맞으면서 요가 동작하면 잡생각이 다 사라집니다! 🫶...",
+          "author": "카일리",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "요가반 한달 무제한 수강중이에요\nJuliya 선생님 플라잉하이요가 수업 정말 좋았어요 자세도 잘 잡아주시고 열정적이시고 자세들도 다 유익했고 수업중 계속 신경쓰시면서 트는 음악들도 들었던 음악중에 가장 좋았어요 ㅎㅎ\n요가반에서 줄리아샘이 가장 카리스마 있고 닮고싶은 사...",
+          "author": "안진경",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nirvana Life Fitness and Wellness Club",
+      "cat": "레스토랑",
+      "lat": -8.6426378,
+      "lng": 115.15436279999999,
+      "buzz": 51,
+      "area": "Kec. Kuta Utara",
+      "price": "Rp",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Independent 2-floor gym space with a sauna & hot & ice baths, offering classes &",
+      "summary": "Independent 2-floor gym space with a sauna & hot & ice baths, offering classes & personal training.",
+      "websiteUri": "https://bali.nirvanalife.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13178833676435753144&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 818-0398-0800",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 11:00",
+        "화요일: AM 6:00 ~ PM 11:00",
+        "수요일: AM 6:00 ~ PM 11:00",
+        "목요일: AM 6:00 ~ PM 11:00",
+        "금요일: AM 6:00 ~ PM 11:00",
+        "토요일: AM 6:00 ~ PM 11:00",
+        "일요일: AM 6:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "진짜 좋았다…..ㅠㅠㅠㅠㅠ\n특히 회복실 코워킹룸은 음악부터 너무 좋아서 낮잠 안 자고 사람 많은데서 절대 못 자는 내가 30분이나 깊은 숙면을 취했다. 이 공간을 담당하는 스탭들 너무 너무너무 친절해요 정말로. (왓츠앱 담당 직원도 친절했어요)\n수업은 3가지를 들었는데...",
+          "author": "Stella Lee",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "중국에서 한국에서 없는 특별한 운동센터,여기서 10일 동안 있을 예장 이고 ,즐겁고 좋았답니다,감사합니다~真的很有意思，谢谢。",
+          "author": "JIÉ GĀO",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋지고 체계적인 곳이에요. 고객 요청 처리 시스템이 잘 갖춰져 있다는 점이 특히 마음에 들었어요. 개선이 필요한 부분에 대한 피드백을 보냈는데 바로 답변을 받았고, 고객 경험 팀에서는 직접 만나서 이야기를 나눠보자고 제안까지 해줬어요. 하루 뒤에는 저희가 불만을 ...",
+          "author": "Dani W.",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pyramids Of Chi",
+      "cat": "카페",
+      "lat": -8.4786255,
+      "lng": 115.2642886,
+      "buzz": 48,
+      "area": "Kec. Tegallalang",
+      "price": "Rp",
+      "rating": "4.2",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pyramidsofchi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6989514262216970871&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+62 821-4782-3397",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 9:00",
+        "화요일: AM 8:00 ~ PM 9:00",
+        "수요일: AM 8:00 ~ PM 9:00",
+        "목요일: AM 8:00 ~ PM 9:00",
+        "금요일: AM 8:00 ~ PM 9:00",
+        "토요일: AM 8:00 ~ PM 9:00",
+        "일요일: AM 8:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "사리오가닉 경유 워킹을 위한 시작점 앞 센터",
+          "author": "존스노우",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "환상적인 웰니스 센터 💛",
+          "author": "김연정",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 지난 3년 동안 피라미드에서 진행되는 다양한 명상 수련을 거의 다 경험해 봤습니다. 이곳에 다시 오는 것은 언제나 즐거운 일입니다. 마음과 평화가 가득 차고, 세심한 보살핌을 받는 기분입니다. 다른 명상 센터보다 가격이 다소 높긴 하지만, 그만큼 훌륭한 서비스와 ...",
+          "author": "Kate Kryvko",
+          "time": "1주 전"
+        }
+      ],
+      "currency": "IDR",
+      "priceLevel": 2
+    }
+  ]
+}

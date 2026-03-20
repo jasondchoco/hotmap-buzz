@@ -1,0 +1,2406 @@
+{
+  "id": "losangeles",
+  "name": "Los Angeles",
+  "nameKo": "LA",
+  "lat": 34.0522,
+  "lng": -118.2437,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:19.586Z",
+  "brief": [
+    "<strong>Philippe The Original</strong>이(가) LA에서 Buzz 90으로 가장 뜨겁습니다. <strong>L.A. 라이브</strong> (Buzz 85)과 <strong>Bottega Louie</strong> (Buzz 85)이 뒤를 잇고 있습니다.",
+    "LA의 핫존: 1001 N Alameda St, 800 W Olympic Blvd, 700 S Grand Ave 일대. Buzz 80 이상 <strong>9곳</strong>.",
+    "LA 인기 카테고리: <strong>레스토랑</strong> (9곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Philippe The Original",
+      "cat": "레스토랑",
+      "lat": 34.059686299999996,
+      "lng": -118.23704889999999,
+      "buzz": 90,
+      "area": "1001 N Alameda St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.6",
+      "reviews": "12.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 12.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 12.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "역사가 오래된 식당으로, 명물인 프렌치 딥 샌드위치와 기타 가정식 음식을 제공하는 북적이는 공간입니다.",
+      "summary": "역사가 오래된 식당으로, 명물인 프렌치 딥 샌드위치와 기타 가정식 음식을 제공하는 북적이는 공간입니다.",
+      "websiteUri": "https://www.philippes.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=722222560848336805&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-628-3781",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 10:00",
+        "화요일: AM 6:00 ~ PM 10:00",
+        "수요일: AM 6:00 ~ PM 10:00",
+        "목요일: AM 6:00 ~ PM 10:00",
+        "금요일: AM 6:00 ~ PM 10:00",
+        "토요일: AM 6:00 ~ PM 10:00",
+        "일요일: AM 6:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "필라델피아엔 필리 치즈스테이크, 시카고엔 이탈리안 비프 샌드위치가 있다면 LA엔 프렌치 딥이 있다. 이곳 창업자인 프랑스계 이민자 Philippe Mathieu가 개발한 게 유력 설이다.\n\n흔히들 이탈리안 비프와 혼동하지만 둘 다 고기를 중심으로 하고 육수를 활용하는 ...",
+          "author": "Chanwook Lee",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "자극적이지 않은데 담백하고 깊은 맛입니다. 아주  만족했습니다.",
+          "author": "national_jiographic",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "진짜 로컬맛집\n한개만 먹으려다가 맛있어서 줄서서 한개 더 시켜먹음\n겨자 잘먹는사람은 비치된 소스 뿌려먹으면 좋아할듯",
+          "author": "SJ",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "L.A. 라이브",
+      "cat": "바",
+      "lat": 34.044750799999996,
+      "lng": -118.26536420000001,
+      "buzz": 85,
+      "area": "800 W Olympic Blvd",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 5.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.1K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Massive entertainment complex featuring a theater & The Grammy Museum, plus hote",
+      "summary": "Massive entertainment complex featuring a theater & The Grammy Museum, plus hotels & restaurants.",
+      "websiteUri": "http://www.lalive.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11369049668330358283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 866-548-3452",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 4:00~11:00",
+        "화요일: PM 4:00~11:00",
+        "수요일: PM 4:00~11:00",
+        "목요일: PM 4:00~11:00",
+        "금요일: PM 2:00 ~ AM 1:00",
+        "토요일: PM 12:00 ~ AM 1:00",
+        "일요일: PM 12:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "제가 갔을때는 주말 저녁이라 그런지 다 문 닫고 무슨 도요타 파티 같은거 하고 있어서 그냥 그대로 돌아 나왔습니다.",
+          "author": "조재훈",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "그래미 어워드에 수상자 유명곡들을 즐길수 있는 곳입니다",
+          "author": "Ash",
+          "time": "2년 전"
+        },
+        {
+          "rating": 3,
+          "text": "음 여기 파킹랏이 넘 비싸.. ㅠ\nThe parking lot is very Expensive. ㅠㅠ",
+          "author": "유현희",
+          "time": "8년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bottega Louie",
+      "cat": "이탈리안",
+      "lat": 34.0470524,
+      "lng": -118.2565439,
+      "buzz": 85,
+      "area": "700 S Grand Ave",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 7.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.6K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "밝고 북적이는 공간에서 피자, 파스타, 간단한 요리를 즐길 수 있으며, 주말 브런치와 포장용 마카롱도 제공합니다.",
+      "summary": "밝고 북적이는 공간에서 피자, 파스타, 간단한 요리를 즐길 수 있으며, 주말 브런치와 포장용 마카롱도 제공합니다.",
+      "websiteUri": "http://www.bottegalouie.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1773934679941021267&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-802-1470",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "식사 공간과 디저트만 먹는 공간이 따로 되어 있습니다. 식사는 예약하고 가면 좋습니다.만 워크인도 가능합니다. 크고 넓고 천정이 높아 상당히 정신 없고 시끄러운 분위기 입니다. 음식은 다 맛있었어요. 디저트만 먹으려면 푸드코트 시스템처럼 구매 후 테이블 있으면 알아서 ...",
+          "author": "Gennie. K",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "주문한 음식 모두 너무맛있었습니다.\n피자는 베이스 소스가 같으면 반반으로 주문할수있었는데 화덕에서 굽는 피자라 도우도 쫄깃하고 맛있었습니다.\n까르보나라도 적당히 짭짤하고 면의 식감도 좋았습니다. 그 외 마카롱과 에끌레어도 먹었는데 에끌레어가 정말 맛있었습니다!",
+          "author": "Zi Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "식사후 디저트 테이크아웃하러 갔어요  라즈베리쵸코케잌 과 도넛을 샀는데  다 맛있었어요  그런데  아이스커피는 정말 별루였어요  하지만 디저트가 맛있고  매장이 넘 예쁘고 좋았어요~^^",
+          "author": "stella C",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Howlin' Ray's Hot Chicken - Chinatown",
+      "cat": "아메리칸",
+      "lat": 34.0615425,
+      "lng": -118.23971410000001,
+      "buzz": 84,
+      "area": "727 N Broadway #128",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.7",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 4.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 4.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Foodtruck serving Nashville-style hot fried chicken plus sides.",
+      "summary": "Foodtruck serving Nashville-style hot fried chicken plus sides.",
+      "websiteUri": "http://www.howlinrays.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=482792306849415632&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-935-8399",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 11:00 ~ PM 7:00",
+        "목요일: AM 11:00 ~ PM 7:00",
+        "금요일: AM 11:00 ~ PM 7:00",
+        "토요일: AM 11:00 ~ PM 7:00",
+        "일요일: AM 11:00 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "산도, 감자튀김 다 맛있어요. 미디움 시켰는데 매운맛이 딱 적당했네요. 직원들이 굉장히 친절합니다. 금요일 오후 2시쯤 방문했고 줄은 없었습니다. 재방문하고 싶은 곳이에요.",
+          "author": "jeong H",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "워낙에 유명한 집이니 대기 시간이 긴 것은 어쩔 수 없었습니다.\n치킨 샌드위치를 먹었는데 mild 로 먹었는데 medium 으로 먹는것이 더 맛있었을 것 같고 크리스피하지만 dry 하지 않고 아주 맛있었지만 전 치킨보다 french fries 가 너무 맛있었습니다. 양...",
+          "author": "jjandzz",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "HOT means HOT!!🔥\n주문할때 직원분이 엄청 맵다고 하길래\n미국손님 기준이겠지 하지만 난 한국인임ㅋ 하고 그대로 hot 시켰다가 힘들었어요 ㅋㅋㅋ\n불닭볶음면 일반보다 매운거같아요 불닭은 그냥 먹지만 이건 개힘들었다… 감자샐러드 없었음 다 못먹었을듯. 뒤에 채...",
+          "author": "E O",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Girl & the Goat Los Angeles",
+      "cat": "아메리칸",
+      "lat": 34.0402258,
+      "lng": -118.2331693,
+      "buzz": 82,
+      "area": "555-3 Mateo St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.8",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 3.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Innovative New American dishes with global and local flavors served in a trendy ",
+      "summary": "Innovative New American dishes with global and local flavors served in a trendy restaurant with high ceilings.",
+      "websiteUri": "http://girlandthegoat.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8526069136656805243&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-799-4628",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~9:30",
+        "화요일: PM 5:00~9:30",
+        "수요일: PM 5:00~10:00",
+        "목요일: PM 5:00~10:00",
+        "금요일: PM 5:00~10:00",
+        "토요일: PM 5:00~10:00",
+        "일요일: AM 10:00 ~ PM 2:00, PM 5:00~9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "색다른 메뉴들이였고 맛있어서 또 올거 같아요!\n근데 모든 음식에 고수가 너무 많이 들어가있어서 고수를 못먹는 사람은 정말 힘들었어요 ㅠㅠ\n모든음식에 고수가 40-50% 들어있는 느낌 ..!!!",
+          "author": "권승아",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "브런치 메뉴로 this little piggy 와 everything crumpets & smoked salmon을 먹음\n리틀 피기는 스콘에 떡갈비를 같이 먹는 느낌, 간이 강함\n스모크 살몬은 튀긴듯한 빵에 연어스프레드 등을 같이 먹음, 무난함",
+          "author": "K. B.",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "음식이전체적으로다맛잇음 근데양이조금적은듯한느낌 글서 엄청많이시켜먹음ㅋㅋ",
+          "author": "Rira Cho",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Urth Caffe",
+      "cat": "카페",
+      "lat": 34.041989199999996,
+      "lng": -118.23546089999999,
+      "buzz": 82,
+      "area": "459 S Hewitt St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.5",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 5.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "다양한 미국식 메뉴를 선보이는 북적이는 카운터 주문형 커피하우스 체인점으로 테라스 좌석도 마련되어 있습니다.",
+      "summary": "다양한 미국식 메뉴를 선보이는 북적이는 카운터 주문형 커피하우스 체인점으로 테라스 좌석도 마련되어 있습니다.",
+      "websiteUri": "https://www.urthcaffe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6200198368856357791&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-797-4534",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "어스카페! LA 안에 여러 지점이 있지만 저는 아트디스트릭트 지점이 좋았어요. 라떼아트는 다소 실망했지만 말차라떼 맛있습니다. 야외테라스가 멋져요. 화장실도 개별룸으로 4곳이 있었어요.",
+          "author": "Min Hye",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "2시 넘어서 갔는데 웨이팅이 있었구요 줄서서 기다리니 바로 서서 주문받고 계산바로 하고 번호표 주며 그자리로 음식 갖다줘요 사진상으로 음식이 적게보여 여자둘이 메뉴 3가지 주문했는데 양이 엄청 많아요 특히 파라다이스 샐러드 강추 !깔끔하고 신선해요. 음료는 다른사람들도...",
+          "author": "류지영",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "건물은 오리엔틱. 음식은 모던.\n바게트는 노멀\n햄버거&야채가 제일 무난함.\n피자 맛있음.\n연녹색 음료는 이상한 맛\n연노랑 음료는 마실만함.",
+          "author": "차상훈",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Perch",
+      "cat": "프렌치",
+      "lat": 34.0489961,
+      "lng": -118.25141069999998,
+      "buzz": 81,
+      "area": "448 S Hill St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.4",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.4K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "로스앤젤레스를 조망할 수 있는 화려한 루프톱 레스토랑으로 프렌치 스몰 플레이트 요리와 수제 칵테일을 제공합니다.",
+      "summary": "로스앤젤레스를 조망할 수 있는 화려한 루프톱 레스토랑으로 프렌치 스몰 플레이트 요리와 수제 칵테일을 제공합니다.",
+      "websiteUri": "http://perchla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3866628448079004996&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-802-1770",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 12:30~1:00, PM 4:00 ~ AM 1:00",
+        "화요일: PM 4:00 ~ AM 1:00",
+        "수요일: PM 4:00 ~ AM 1:00",
+        "목요일: PM 4:00 ~ AM 1:30",
+        "금요일: AM 11:30 ~ AM 1:30",
+        "토요일: AM 10:00 ~ AM 1:30",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "분위기가 좋은 곳.  LA 다운타운에 꽤나 리뷰 좋은 곳으로 골라왔는데 솔직히 음식 자체는 그저 그런 퀄리티. 한국의 프랑스 레스토랑이 더 정통이고 맛있는 그런 느낌? 그럼에도 분위기와 사람이 좋아 이 곳이 빛날 수 있었던 것 같네요.\n\n스테이크는 flat iron 으...",
+          "author": "Janice",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "예약하고 가면 창가 자리로 우선 배정해줌\nLA다운타운의 시티뷰 감상하기 좋은 곳.\n1층에서부터 시큐리티의 안내를 받으며, 시큐리티fee가 있습니다.\n메뉴에는 커피가 없지만 주문 가능함",
+          "author": "Heemoon Han",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "내부 매장이 너무 어두운게 아쉽지만 테라스에서 본 노을이 예뻐서 좋았어요. 윗층에 루프탑 바에서 봤음 더 좋았을 것 같아요. 메뉴 다 무난하게 먹을만하고 아보카도랑 나온 참치회?요리가 기대이상으로 존맛!!!  올라갈때 엘리베이터를 바꿔타야해서 조금 복잡한데 밑에 경비원...",
+          "author": "ARAN Koo",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Fixins Soul Kitchen",
+      "cat": "아메리칸",
+      "lat": 34.044466899999996,
+      "lng": -118.26474250000001,
+      "buzz": 80,
+      "area": "800 W Olympic Blvd A150",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 3.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 3.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Convivial restaurant with outdoor tables serving gumbo, catfish and chicken, plu",
+      "summary": "Convivial restaurant with outdoor tables serving gumbo, catfish and chicken, plus brunch and cocktails.",
+      "websiteUri": "http://www.fixinssoulkitchen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8713284415236671170&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-799-7685",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 9:00",
+        "화요일: AM 11:00 ~ PM 9:00",
+        "수요일: AM 11:00 ~ PM 9:00",
+        "목요일: AM 11:00 ~ PM 9:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2025년 7월 저녁시간대에 방문해 약간의 웨이팅 후 입장했습니다.\noxtail&볶음밥, 치킨&와플, 치즈 소스 샐러드를 주문했습니다.\n\n전체적으로 간이 짠 편이었지만, 음식은 매우 맛있고 양도 넉넉했습니다.\noxtail 요리는 처음 먹어봤는데, 소고기의 진한 감칠맛이...",
+          "author": "椎名真昼",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "DTLA 있는 맛집! 미국와서 처음으로 미국스러운 음식점 같았어요. 좀 짜긴했는데 전반적으로 음식이 뜨겁게 나왔고 사이드로 시킨 맥앤치즈랑 grit 넘 만족스러웠어요ㅎㅎ입맛에 맞아서 다 먹었어요\n토요일 점심시간 맞춰서 갔는데 앞에 사람들이 많이 서 있던데.. 우리는 2...",
+          "author": "Nam Bible",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "남부 요리라 짠 맛이 강할거라고 생각하고 가긴 했는데 그래도 너무 짜네요. 🤔\n소꼬리밥 많이 먹길래 시켰는데 너무 자극적이었고 쉽지 않은 맛 .. ㅋㅋ",
+          "author": "Lena Lee",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yard House",
+      "cat": "아메리칸",
+      "lat": 34.04512,
+      "lng": -118.2657,
+      "buzz": 80,
+      "area": "800 W Olympic Blvd A-115",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 7.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 7.0K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "현대적인 미국 요리와 다양한 생맥주를 선보이는 고급 스포츠 바 체인점입니다.",
+      "summary": "현대적인 미국 요리와 다양한 생맥주를 선보이는 고급 스포츠 바 체인점입니다.",
+      "websiteUri": "https://www.yardhouse.com/locations/ca/los-angeles/los-angeles-la-live/8321?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:los-angeles-ca-8321_pl:locurl_rd:1019",
+      "googleMapsUri": "https://maps.google.com/?cid=2663269652518794639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-745-9273",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:30",
+        "화요일: AM 11:00 ~ AM 12:30",
+        "수요일: AM 11:00 ~ AM 12:30",
+        "목요일: AM 11:00 ~ AM 12:30",
+        "금요일: AM 11:00 ~ AM 1:20",
+        "토요일: AM 11:00 ~ AM 1:20",
+        "일요일: AM 11:00 ~ AM 12:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "엄청큰 맥주가 있음. 타코랑 어니언링 시켰는데 맛ㄱㅊ. 근데 음악도 크고 사람도 많아서 엄청 시끄러움... 그거빼고는 직원들도 친절하고 분위기는 좋음",
+          "author": "몬나니찌지리",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "코트야드 메리어트 LA LIVE 근처에 있는 식당으로 친구가 추천한 식당인데 이렇게 인기있는 줄 모르고 방문. 오징어튀김, 타코 등과 함께 맥주 마심. 분위기 좋은 스포츠 바",
+          "author": "하진용",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "엄청 다양한 맥주 그리고 사이즈\n경험 삼아 야드 사이즈도 한번 시켜봐도 좋을듯\n서버분도 엄청 친절하시고 매장이 굉장히 큰데 금요일 오후 4시가 되니 웨이팅이 시작됨... 야구 또는 농구 경기가 있는 날은 더욱 붐비는거 같음\n해피아워 시간에 가면 안주도 반값이고 맥주도 ...",
+          "author": "Zoey Kim",
+          "time": "4년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bestia",
+      "cat": "이탈리안",
+      "lat": 34.0338338,
+      "lng": -118.2293287,
+      "buzz": 78,
+      "area": "2121 E 7th Pl",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 4.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Trendy Italian restaurant from an acclaimed husband-and-wife team highlights cre",
+      "summary": "Trendy Italian restaurant from an acclaimed husband-and-wife team highlights creative seasonal fare.",
+      "websiteUri": "http://www.bestiala.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6791006917853428336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-514-5724",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~11:00",
+        "화요일: PM 5:00~11:00",
+        "수요일: PM 5:00~11:00",
+        "목요일: PM 5:00~11:00",
+        "금요일: PM 5:00~11:00",
+        "토요일: PM 5:00~11:00",
+        "일요일: PM 5:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "\"고정관념은 두고오세요, 이곳을 제대로 즐기려면\"\n\n#Bestia\n현재 LA에서 손님 수를 제한하는 오마카세 스시나 비슷한 부류의 레스토랑을 제외하고는 가장 예약이 어려운 곳 중에 하나입니다. 쉽게 Opnetable.com에서 온라인 예약은 가능하지만 보통 1달 정도 ...",
+          "author": "YennaPPa (Luscious.K)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "4개월전에 여러번오고 이번에 4개월만에 다시 왔는데 여전히 음식맛이 변하지않고 맛있어요 또또오고싶은 항상 생각나는 비스티야 ⭐️",
+          "author": "윤자인",
+          "time": "7달 전"
+        },
+        {
+          "rating": 3,
+          "text": "지인추천 많이 받은 곳이라 기대하고 갔는데\n그냥 그냥 맛있는 이탈리안\n스테이크는 가격대비 맛이 없었으며 안 먹길 추천\n스테이크를 제외한 다른 음식들은 맛있었어요.\n특히 두번째 사진 음식이 맛있었음!\n-발렛파킹 가능\n-예약 못해서 당일날 오픈 전에 가서 바에 앉음",
+          "author": "이은경 (edeline)",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 34.0461171,
+      "lng": -118.25748,
+      "buzz": 77,
+      "area": "788 S Grand Ave",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/downtownlosangeles?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=9928825441845572806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-873-4745",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기좋아요 DT에서 음식퀄리티 좋고, 장보기도좋고, 옆에 맥주펍에서 먹어도좋고 친절했어요",
+          "author": "kim stefano",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "11.10.24\n\n바로 눈앞에 보고도 3번을 크게돌아  도착한 홀푸드 마켙\n\n빌딩을 끼고 일방통행이라 큼직하게 돌고돌아 힘들게 진입\n\n물건 종류가 너무많아 산만한 느낌 없잖아 있다\n\n작은곳만 가서 그런가?\n\n암튼 행복공간임엔 분명하다\nㅡㅡㅡ\n\n행복한 스멜이 물씬 풍기는...",
+          "author": "ParkPark",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "훌푸드는 언제나 재밌어요. 훌푸드치고 큰 편은 아닌데, 신기한 과일들이 많고 음료랑 식자재가 정말 많아요. 비싸지 않은 식품목들이 많아서 좋네요.",
+          "author": "taeho Kim",
+          "time": "8년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Urth Caffe Santa Monica",
+      "cat": "카페",
+      "lat": 34.0043734,
+      "lng": -118.48578479999999,
+      "buzz": 76,
+      "area": "2327 Main St",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.4",
+      "reviews": "4.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 4.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling cafe offering a vast menu of American eats, plus a variety of organic c",
+      "summary": "Bustling cafe offering a vast menu of American eats, plus a variety of organic coffee drinks.",
+      "websiteUri": "https://www.urthcaffe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11481030901337874609&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-314-7040",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "빵이랑 커피랑 너무 맛있어요!\n1. 빵은 슈크림이 들어간 머핀\n2. 커피는 스페니쉬 라떼\n\n너무 맛있어요. 직원분들도 친절해요",
+          "author": "정도영",
+          "time": "4주 전"
+        },
+        {
+          "rating": 4,
+          "text": "Urth Caffe Santa Monica는 해변 근처에 위치한 카페로, 오늘의 커피를 시켜서 마셨습니다. ☕️\n아이스는 라지 사이즈만 된다고 했습니다.\n커피는 평범한 편이었지만, 피스타치오 케이크는 맛있었습니다. 🍰\n매장에 가보면 케이크를 너무 예쁘게 진열해놔서 보...",
+          "author": "Blue Wine",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "라스베가스 라이프! 오늘은 LA여행가서 방문한 urth caffe에요.1989년 세운 미국 최초의 오가닉 커피 컴퍼니. 카페가 문을 연 것은 1994년, 멜로즈 애비뉴점을 차리면서부터다. 헬스푸드를 맛보고 싶다면 urth caffe가 제격이다. 건강을 생각하는 젊은이들...",
+          "author": "JIYEOB RYU",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Alamo Drafthouse Cinema Downtown Los Angeles",
+      "cat": "바",
+      "lat": 34.047930799999996,
+      "lng": -118.2591497,
+      "buzz": 75,
+      "area": "700 W 7th St Ste. U240",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "최신 및 고전 영화를 상영하는 세련된 극장 체인점으로 좌석에서 칵테일과 독특한 음식을 즐길 수 있습니다.",
+      "summary": "최신 및 고전 영화를 상영하는 세련된 극장 체인점으로 좌석에서 칵테일과 독특한 음식을 즐길 수 있습니다.",
+      "websiteUri": "https://drafthouse.com/los-angeles/theater/downtown",
+      "googleMapsUri": "https://maps.google.com/?cid=7978565322004852883&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-217-9027",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "여기서 영화를 처음 봤는데 정말 좋았어요! 인테리어 디자인이 특히 마음에 들었고, 모든 게 아주 깨끗했어요. 좌석은 등받이 조절도 되고 편안했어요. 음식을 놓을 수 있는 넓은 트레이도 제공되는데, 트레이가 접히는지는 잘 모르겠지만 덩치가 큰 사람은 좌석에 좀 좁게 앉을...",
+          "author": "Lucy M",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 최고의 영화관이에요. 일반 영화관과는 차원이 다른 특별한 경험을 선사하기 위해 세심한 노력을 기울입니다. 편안한 리클라이너 의자에 앉아 발을 올리고 영화를 보면서 음식을 먹고 음료를 마실 수 있다는 점이 특히 마음에 들어요. 음식과 음료를 가져다주는 것도 너무 조...",
+          "author": "Joe Ovalle",
+          "time": "2달 전"
+        },
+        {
+          "rating": 2,
+          "text": "생일 기념으로 영화관에 갔는데 팝콘 기계가 고장 났어요. 영화 보러 가서 팝콘을 안 먹는 사람이 어디 있겠어요? 웨이터는 감자튀김이 있다고 하더군요. 오스틴에 있는 다른 지점들은 다 좋았는데 말이죠. 영화관이 꽤 많으니 팝콘 기계를 두 대 정도 설치하면 좋을 것 같아요...",
+          "author": "Melissa Herrera",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bay Cities Italian Deli & Bakery",
+      "cat": "베이커리",
+      "lat": 34.0179847,
+      "lng": -118.48920190000001,
+      "buzz": 74,
+      "area": "1517 Lincoln Blvd",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.5",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Local staple known for its signature overstuffed sandwiches, Italian deli fare &",
+      "summary": "Local staple known for its signature overstuffed sandwiches, Italian deli fare & gourmet groceries.",
+      "websiteUri": "http://www.baycitiesitaliandeli.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17255906066394176874&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-395-8279",
+      "openNow": false,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: AM 9:00 ~ PM 5:00",
+        "목요일: AM 9:00 ~ PM 6:00",
+        "금요일: AM 9:00 ~ PM 6:00",
+        "토요일: AM 9:00 ~ PM 6:00",
+        "일요일: AM 9:00 ~ PM 6:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "LA에서 최고라고 할 수 있는 샌드위치를 ​​맛볼 수 있어요. 저희는 몇 년째 이곳에 오고 있고 앞으로도 계속 올 거예요!\n\n가장 인기 있는 메뉴는 단연 모든 재료가 들어간 '갓마더' 샌드위치예요. 하몬 세라노도 실패할 확률이 없고, 오늘 새로 나온 치킨 파르메산 샌드...",
+          "author": "Alex Xander",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 매달 베이 시티즈에서 맛있는 식재료를 잔뜩 사 옵니다. 특히 얌, 병아리콩, 프레골라, 페스토 같은 조리된 식품들을 좋아해요. 이탈리아에서 수입한 병조림 콩도 맛있고, 생선 통조림도 훌륭합니다. 오일과 식초 종류도 다양하고, 젤리, 잼, 마멀레이드도 정말 많아요....",
+          "author": "Sergio C. Muñoz",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 근처에 올 때마다 꼭 들르는 곳이에요. 추천 메뉴는 모든 재료가 듬뿍 들어간 매콤한 갓마더 샌드위치예요. 이 샌드위치를 ​​사려고 줄 서는 사람들이 많을 정도예요. 인기가 너무 많아서 미리 만들어 놓기도 해요. 최근 몇 번은 참치 샌드위치를 ​​먹었는데 그것도 정말...",
+          "author": "Mark Goldsmith",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bavel",
+      "cat": "레스토랑",
+      "lat": 34.041487,
+      "lng": -118.23293129999998,
+      "buzz": 73,
+      "area": "500 Mateo St #102",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Ori Menashe’s Middle Eastern follow-up to his always-packed Bestia, with a simil",
+      "summary": "Ori Menashe’s Middle Eastern follow-up to his always-packed Bestia, with a similar downtown vibe serving small plates, meat and fish dishes, plus desserts.",
+      "websiteUri": "https://baveldtla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=290678600697202471&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-232-4966",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~11:00",
+        "화요일: PM 5:00~11:00",
+        "수요일: PM 5:00~11:00",
+        "목요일: PM 5:00~11:00",
+        "금요일: PM 5:00~11:00",
+        "토요일: PM 5:00~11:00",
+        "일요일: PM 5:00~11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "그릇에 담겨있는 음식이 참 이쁨니다. 물론 맛도 좋구요. 양은 조금 적은 편이니 배가고프시다면 미리미리 많이 주문하세요^^ 이쁜 장소이지만 어떤 중요한 이야기를 해야한다면 집중하기 어려울꺼에요. 무척 분주하고 활기찬 느낌이 있는 장소 입니다. 예약한 명수가 딱 맞게 와...",
+          "author": "Mandy Back",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "분위기도 좋고\n음식도 좋은곳..\n서비스하는 분들의 민첩함에 즐겁게 시간을 보낼수 있었다.",
+          "author": "서영고",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "핫플~~린정",
+          "author": "JK “iec cream” CHO",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD",
+      "priceLevel": 4
+    },
+    {
+      "name": "Huntley Hotel Santa Monica Beach",
+      "cat": "바",
+      "lat": 34.01884220000001,
+      "lng": -118.5011584,
+      "buzz": 72,
+      "area": "1111 2nd St",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 2.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated rooms, some with ocean views, in an upscale hotel with a penthouse",
+      "summary": "Sophisticated rooms, some with ocean views, in an upscale hotel with a penthouse restaurant/bar.",
+      "websiteUri": "https://www.thehuntleyhotel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13256147352958531958&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 855-998-5323",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "도착한 순간부터 모든 것이 최고였습니다! 그레이시는 환한 미소와 놀라운 전문성으로 우리를 맞이해 주었는데, 정말 최고의 체크인 경험 중 하나였습니다. 그녀 덕분에 이번 숙박의 분위기가 완전히 바뀌었어요.\n\n스위트는 아름다웠고, 따뜻하고 아늑한 조명 덕분에 마치 집에 있...",
+          "author": "John Dlouhy",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 호텔을 강력 추천합니다. 직원분들이 정말 친절하고 많은 도움을 주셨어요. 객실은 아름답고 넓고 깨끗했으며, 4시간 동안 자전거를 무료로 대여할 수 있고 3km 이내까지 차량 서비스도 제공됩니다! 랜디, 호르헤를 비롯한 모든 직원분들께 감사드립니다.\n펜트하우스 레스토...",
+          "author": "Tan F",
+          "time": "2주 전"
+        },
+        {
+          "rating": 3,
+          "text": "광고에는 호텔이 해변에 있다고 되어 있었지만 실제로는 그렇지 않았습니다. 광고와 달리 해변이 한눈에 들어오는 객실도 없었습니다. 예약 시에는 휴식 공간인 스파가 폐쇄되었다는 안내도 없었습니다. 루프탑 레스토랑, 룸서비스, 주차 요금은 터무니없이 비쌌습니다. (그저 그런...",
+          "author": "Kristen Hackenberg",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 34.0011613,
+      "lng": -118.4698813,
+      "buzz": 69,
+      "area": "225 Lincoln Blvd",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 2.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/venice?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=10580612574408040407&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-566-9480",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정말 좋아요!!!\n신선한 과일들이 잔뜩있고 생선이랑 고기 등등 질이 정말 좋아요\n간단히 먹을수 있는 다양한 음식들도 많고 과콰몰레도 신선하게 준비되어 있어요\n우유, 요거트, 차, 건강 식품들도 다양하게 준비되어있어요\n다만, 다른 미국 마켓들 보다는 살짝 가격이 있는 유...",
+          "author": "이은의",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "근처 해변가에 적당히 먹을 것이 없어서 가족끼리 여기 식료품 가게에 왔다. 과일 미리 깍은 것과 자몽에이드 시원한 것, 스파클워터를 샀는데 시원하지 않아 바로 옆 가게 가서 아이스와 스프라이트를 사서 시원하게 먹었다.\n길거리에 브라질 길거리 음식을 팔아서 간단히 사서 ...",
+          "author": "박학용",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "매장이 깨끗하고 좋은 식재료를 파는 매장이라는 느낌이 들어가는 입구부터 남다르다 가격대는 조금 나가지만 믿을수 있는 재품들이라는게 들어가 보면 안다",
+          "author": "jekyung shin",
+          "time": "6년 전"
+        }
+      ],
+      "dineIn": false,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Manuela",
+      "cat": "아메리칸",
+      "lat": 34.046459899999995,
+      "lng": -118.23483369999998,
+      "buzz": 68,
+      "area": "907 E 3rd St",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.5",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual eatery for seasonal menus, cocktails & housegrown ingredients in a rustic",
+      "summary": "Casual eatery for seasonal menus, cocktails & housegrown ingredients in a rustic-chic arts complex.",
+      "websiteUri": "https://manuela-la.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "googleMapsUri": "https://maps.google.com/?cid=8730212914713626401&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 323-849-0480",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:30~10:00",
+        "화요일: AM 11:30 ~ PM 2:30, PM 5:30~10:00",
+        "수요일: AM 11:30 ~ PM 2:30, PM 5:30~10:00",
+        "목요일: AM 11:30 ~ PM 2:30, PM 5:30~10:00",
+        "금요일: AM 11:30 ~ PM 2:30, PM 5:30~10:00",
+        "토요일: AM 10:00 ~ PM 2:30, PM 5:30~10:00",
+        "일요일: AM 10:00 ~ PM 2:30, PM 5:30~9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기 너무좋아요... 그린그린한 이쁜 브런치까페 안쪽에 있어서 처음엔 보물장소를 발견한 느낌이였답니다.",
+          "author": "Mandy Back",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "브런치 먹으러 간 곳 이였는데 여유로운 분위기를 느낄 수 있어 좋았고 음식들도 괜찮았어요~!",
+          "author": "Sangsoo Lee",
+          "time": "6년 전"
+        },
+        {
+          "rating": 3,
+          "text": "예전 공장터를 수리하여 분위기있게 꾸민곳, 다른 음식은 모르겠는데 우리가 주문한 음식은 엄청짜고 먹을수가 없었음.",
+          "author": "50:50 choi",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Élephante",
+      "cat": "이탈리안",
+      "lat": 34.0152447,
+      "lng": -118.4979996,
+      "buzz": 68,
+      "area": "1332 2nd St Rooftop",
+      "price": "$",
+      "priceRange": "$50~$100",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 3.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "세련된 고급 이탈리안 레스토랑으로 쾌적한 라운지처럼 꾸며져 있으며 바다가 보입니다.",
+      "summary": "세련된 고급 이탈리안 레스토랑으로 쾌적한 라운지처럼 꾸며져 있으며 바다가 보입니다.",
+      "websiteUri": "https://www.elephanterestaurants.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13975011543267662919&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-320-2384",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 9:00 ~ AM 1:00",
+        "토요일: AM 9:00 ~ AM 1:00",
+        "일요일: AM 9:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "파스타  맛있긴 했는데 조금 짠편이예요ㆍ버섯 피자는 맛있어요\n분위기는 시끄러워 대화가 잘 안되고 저녁시간에 예약없이 방문했는데 식시시간 1시간만 이용 가능해서 먹다가 포장해서 나왔어요 ㅠ",
+          "author": "김혜원 (Ella)",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "비치가 보이는 분위기에, 바도 여러 개 있고, 오픈 키친이라 어딜 보든 분위기가 너무 좋아요. 음식은 양이 좀 적지만 맛이 훌륭합니다",
+          "author": "Ska Go",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "산타모니카 해변 경치볼수있는 테라스 자리를 추천.\n매장 내부는 꽤 시끄러운 편인데 미국 해변 펍 분위기이다.\n\n파스타가 맛있다.\n\n직원분들 친절하긴 하나 모두 매우 바빠보임",
+          "author": "MAX",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pine and Crane DTLA",
+      "cat": "레스토랑",
+      "lat": 34.0408828,
+      "lng": -118.2623985,
+      "buzz": 66,
+      "area": "1120 S Grand Ave Unit 101",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.6",
+      "reviews": "808",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 808건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual Taiwanese eatery serving breakfast, noodles, soup and buns, along with be",
+      "summary": "Casual Taiwanese eatery serving breakfast, noodles, soup and buns, along with beer and wine.",
+      "websiteUri": "http://www.pineandcrane.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7209211586548480392&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-536-5292",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "탄탄면은 맛있음! 담백하고 약간은 슴슴한 맛이다. 자극적인 탄탄면에 길들어져 있어서 그런듯..ㅎ 완탕은 식감은 좋으나 소스가 약간 짜다! 식당 분위기는 매우 훌륭함",
+          "author": "js kim",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "Minced Pork on Rice,  Shrimp Wontons, Cucumber Salad\n주문하였습니다! 맛이 좋았어요. 새우완탕이 정말 맛있었습니다!\n오이샐러드는 생각지못한 비주얼이었네요. 처음 나왔을때 밑반찬인 줄 알았어요.\n비싼 가격에 많은 양이 아니라 적당...",
+          "author": "Hojeong Jo",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "실버레이크의 힙한느낌 그대로 유지하면서 탁트인 곳이라 좋음. 파킹도 은근 할만한 게 플러스 요소임.\n맛도 그대로인 탄탄면 굳\n근데 물이랑 수저랑 포크는 내가 가져다 먹어야함. 참고하세욤~",
+          "author": "Allesther",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "아메리칸",
+      "lat": 34.012091999999996,
+      "lng": -118.494355,
+      "buzz": 65,
+      "area": "1540 2nd St",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "3.8",
+      "reviews": "4.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 3.8 · 리뷰 4.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "summary": "오랜 역사의 대표적인 패스트푸드 체인점으로 버거와 감자튀김이 유명합니다.",
+      "websiteUri": "https://www.mcdonalds.com/us/en-us/location/CA/SANTA-MONICA/1540-2ND-AVE/4271.html?cid=RF:YXT:GMB::Clicks",
+      "googleMapsUri": "https://maps.google.com/?cid=4666376952414188466&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-458-7700",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:30 ~ AM 2:00",
+        "화요일: AM 5:30 ~ AM 2:00",
+        "수요일: AM 5:30 ~ AM 2:00",
+        "목요일: AM 5:30 ~ AM 2:00",
+        "금요일: AM 5:30 ~ AM 3:00",
+        "토요일: AM 5:30 ~ AM 3:00",
+        "일요일: AM 5:30 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "관광지라 사람도 너무 많고 지저분하며 먹을 곳도 없었음. 포장해와서 먹었는데 야채는 물기가 하나도 없고, 소고기 패티는 푸석푸석. 맥도날드는 어딜가든 기본적으로 먹을만 한데, 정작 미국 본토에서는 너무 맛이 없어서 실망스러웠다.",
+          "author": "황민희",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "점심 때 먹었는데 진짜 맛있게 먹었어요!",
+          "author": "동균",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "낮에 사람 진짜 많음\n그냥 음료 말고 얼음가득한거 마시고 싶을때\n저렴하고 빠르게 먹을수 있어서 좋았음\n\n사람많고 노숙자도 있어서 안에서 먹는건 좀 그랬음",
+          "author": "이자애",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Fairmont Miramar Hotel & Bungalows",
+      "cat": "레스토랑",
+      "lat": 34.0179602,
+      "lng": -118.5016982,
+      "buzz": 64,
+      "area": "101 Wilshire Blvd",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 2.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh quarters in a 1921 venue with a spa, an outdoor pool & a chic restaurant wi",
+      "summary": "Posh quarters in a 1921 venue with a spa, an outdoor pool & a chic restaurant with a communal table.",
+      "websiteUri": "https://www.fairmont.com/santa-monica/?goto=fiche_hotel&code_hotel=A578&merchantid=seo-maps-US-A578&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=7890260193146024149&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-576-7777",
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "직원들은 모두 친절했습니다. 발렛, 라운지, 레스토랑 등 모두 친절했습니다. 그러나 프런트 직원은 제외입니다. 그들은 중복결제를 유도했습니다. 나는 호텔사이트를 통해 예약했고 프런트에서 예약 서류를 보여주었지만 그들이 추가로 결제하게 만들었습니다. 영어가 원활하지 않았...",
+          "author": "박상철",
+          "time": "3년 전"
+        },
+        {
+          "rating": 1,
+          "text": "최악 of 최악.\n호텔스닷컴으로 예약하고 방문하였고, 체크인 할때 1500불을 결제하기에 물어보았더니 보증금이라고 함. 나중에 그 금액이 실제 매입되었고 환불받으려고 전화했더니 메일쓰라함. 메일썼더니 답변안함. 결국 호텔스닷컴에 문의했고 자기네가 결제한 비용이 아닌 호...",
+          "author": "MJ",
+          "time": "3년 전"
+        },
+        {
+          "rating": 3,
+          "text": "환풍기 소리인지, 새벽내내 웅웅 소리 나서\n밤새 잠 설침..환풍기도 끄고, 실내에어컨도 껐는데ㅜㅜ",
+          "author": "하설화",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Highland Park Brewery",
+      "cat": "레스토랑",
+      "lat": 34.0656858,
+      "lng": -118.23334409999998,
+      "buzz": 63,
+      "area": "1220 N Spring St",
+      "price": "$",
+      "rating": "4.6",
+      "reviews": "668",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 668건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Second, spacious location of craft beer bar with plenty on tap & Mexican snacks.",
+      "summary": "Second, spacious location of craft beer bar with plenty on tap & Mexican snacks.",
+      "websiteUri": "http://hpb.la/",
+      "googleMapsUri": "https://maps.google.com/?cid=11156487013702361715&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-878-9017",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~11:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "처음엔 못 알아봤는데, 들어가 보니 분위기도 좋고 냄새도 좋고 정말 마음에 들었어요! 바로 줄 서서 주문했어요. 음식도 맛있고, 양조장 같은 인테리어도 좋았고, 마치 시트콤 '치어스'처럼 \"모두가 내 이름을 아는\" 편안한 분위기라서 좋았어요. 아이들도 데리고 갈 수 있...",
+          "author": "Kushica Flowers",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "오늘 아침 이곳에서 여유롭게 바람을 즐기니 정말 좋았어요. 근처에 있는 하이랜드 파크 브루어리가 정오에 문을 열어서 시그니처 수제 맥주를 맛보러 갔습니다. 이번에는 베스트 데이 브루잉 무알코올 헤이지 IPA(6달러, 355ml)와 TDH 필로우(6달러, 177ml)를 ...",
+          "author": "2bearbear Tom Lim",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "홉 향이 풍부한 환상적인 맥주들이었어요. 깔끔하고 상쾌하고 정말 맛있었습니다. (아마 다른 훌륭한 맥주들도 많겠지만 제가 마셔본 건 이것뿐이네요 😀). 음식도 훌륭했고, 분위기도 편안했어요.",
+          "author": "Dave Kinkade",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ralphs Fresh Fare",
+      "cat": "베이커리",
+      "lat": 34.045818,
+      "lng": -118.26058499999999,
+      "buzz": 63,
+      "area": "645 W 9th St",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 2.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "농산물, 육류, 주류, 기타 식료품을 판매하는 식료품점 체인으로 제과점과 약국도 있습니다.",
+      "summary": "농산물, 육류, 주류, 기타 식료품을 판매하는 식료품점 체인으로 제과점과 약국도 있습니다.",
+      "websiteUri": "https://www.ralphs.com/stores/grocery/ca/los-angeles/9th-flower/703/00022?cid=loc_70300022_gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=4907637347856723650&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-452-0840",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:00 ~ AM 12:00",
+        "화요일: AM 5:00 ~ AM 12:00",
+        "수요일: AM 5:00 ~ AM 12:00",
+        "목요일: AM 5:00 ~ AM 12:00",
+        "금요일: AM 5:00 ~ AM 12:00",
+        "토요일: AM 5:00 ~ AM 12:00",
+        "일요일: AM 5:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "DTLA에서 최고의 마트입니다. 각 식품군의 종류가 다양해서 쇼핑하는 재미가 쏠쏠해요. 멤버십 카드가 있으면 훨~씬 저렴해지니 가입은 필수입니다. 마트 카운터에서도 인터넷에서도 가능하니 꼭 하셔서 과일도 고기도 많이 드세요!",
+          "author": "Kim Chloe",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "다운타운에 있어 놀러갔다 들어오는 길에 사서 오기 좋아요~ 매장 자체도 커서 볼거리가 있고 멤버쉽카드만 있다면 싸게 구입할 수 있어요!",
+          "author": "lee kyung mi",
+          "time": "7년 전"
+        },
+        {
+          "rating": 4,
+          "text": "무료 주차 1시간이 가능한 마켓으로 다운타운에 위치해 있으며 깔끔하고 정리가 잘 되어있습니다.",
+          "author": "Lee Jeff Young",
+          "time": "9년 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cobi's",
+      "cat": "태국식",
+      "lat": 34.0061478,
+      "lng": -118.48815719999999,
+      "buzz": 61,
+      "area": "2104 Main St",
+      "price": "$",
+      "priceRange": "$20~$70",
+      "rating": "4.5",
+      "reviews": "703",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 703건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Vibrant eatery serving a menu of South Asian classics such as coconut curries, b",
+      "summary": "Vibrant eatery serving a menu of South Asian classics such as coconut curries, butter chicken and Thai noodles, along with wine.",
+      "websiteUri": "https://www.cobis.la/",
+      "googleMapsUri": "https://maps.google.com/?cid=13767561540007313262&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-238-5195",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 5:00~10:00",
+        "화요일: PM 5:00~10:00",
+        "수요일: PM 5:00~10:00",
+        "목요일: PM 5:00~11:00",
+        "금요일: PM 5:00~11:00",
+        "토요일: AM 10:30 ~ PM 2:30, PM 5:00~11:00",
+        "일요일: AM 10:30 ~ PM 2:30, PM 5:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "분위기랑 서비스는 진짜 좋았어요.\n원스타 미슐랭에서도 그릇 교체 같은건 없었는데\n여기는 중간에 묻지 않아도 교체 해주고 괜찮은지 여러번 물어봤어요.\n\n다만 아쉬운점은 고수 싫어한다고 했는데\n만두 속안이나 소스에 고수범벅이라서\n알러지 있는지, 싫어하는거 왜 물어본지 이해...",
+          "author": "김민경",
+          "time": "10달 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 근처에 있다면 꼭 한번 가봐야 할 곳 중 하나입니다. 테이블과 의자가 섞여 있는 독특한 분위기에 야외 파티오와 지붕이 있는 야외 공간까지 갖춰져 있어 데이트 장소로도 아주 좋습니다. 저는 로티 랩을 고기와 채소 두 가지 모두 먹어봤는데, 채소 랩이 더 맛있었지만 둘...",
+          "author": "Mike Tiffee",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "많은 이야기를 듣고 코비스에 처음 가봤는데 정말 최고였어요! 정말 훌륭한 식사와 식사 경험이었어요.\n우선, 웨이터 미첼이 정말 친절했고 메뉴를 고르는 데 도움을 줬어요.\n\n클래식 세트를 시켰는데 양이 정말 많았어요. 가격 대비 양이 정말 푸짐해서 가성비 최고였어요. 강...",
+          "author": "Brian Palmer",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Santa Monica Proper Hotel",
+      "cat": "레스토랑",
+      "lat": 34.020865199999996,
+      "lng": -118.4945242,
+      "buzz": 61,
+      "area": "700 Wilshire Blvd",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "981",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 981건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현대적인 객실과 스위트룸을 갖춘 고급 호텔로 루프톱 수영장과 식당, 바를 이용할 수 있습니다.",
+      "summary": "현대적인 객실과 스위트룸을 갖춘 고급 호텔로 루프톱 수영장과 식당, 바를 이용할 수 있습니다.",
+      "websiteUri": "https://www.properhotel.com/santa-monica/?utm_source=local-listings&utm_medium=organic&utm_campaign=local-listings",
+      "googleMapsUri": "https://maps.google.com/?cid=17484575418282535870&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-620-9990",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "가구 하나하나 다 작품인 매우 아름다운 호텔 이예요. 루프탑 과 1층의 식당 음식도 매우 좋아요.  루프탑바는  일몰과 시내 전경이 보여서 저녁식사하기 좋았어요.",
+          "author": "그냥그냥",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원이 매우 친절하며 음식도 고급스럽고 맛있습니다",
+          "author": "올리브",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful stay at the Santa Monica Proper Hotel. Everything about the experience felt thoughtful and elevated, from the design to the service...",
+          "author": "Javier Ernesto Rodriguez Horta",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Bungalow Santa Monica",
+      "cat": "바",
+      "lat": 34.01745700000001,
+      "lng": -118.501492,
+      "buzz": 61,
+      "area": "101 Wilshire Blvd",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling, retro-style space with a handsome bar, a surf-themed billiards room, ",
+      "summary": "Sprawling, retro-style space with a handsome bar, a surf-themed billiards room, a patio & more.",
+      "websiteUri": "http://www.thebungalow.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14737202210588639578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-899-8530",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 휴무일",
+        "화요일: 휴무일",
+        "수요일: 휴무일",
+        "목요일: PM 5:00 ~ AM 12:00",
+        "금요일: PM 5:00 ~ AM 1:00",
+        "토요일: PM 5:00 ~ AM 1:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "저희는 발렌타인데이에 방갈로 산타모니카에서 정말 최고의 시간을 보냈어요! 친구들과 함께 바틀 서비스를 이용했는데, 정말 특별한 경험이었어요. 싱글로 보내는 첫 발렌타인데이였는데, 덕분에 너무나 특별하고 소중한 기분을 느낄 수 있었답니다.\n\n분위기도 정말 좋았어요. 즐겁...",
+          "author": "eileen flores",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "우리가 갔을 때 바텐더들은 그다지 친절해 보이지 않았지만, 아늑한 실내 공간과 당구, 탁구 같은 게임도 있어서 분위기가 좋았어요. 음료도 아주 맛있었습니다. 밤에 놀러 가기 좋은 곳이에요!",
+          "author": "Bill French",
+          "time": "7달 전"
+        },
+        {
+          "rating": 4,
+          "text": "친구들과 술 한잔하기 좋은 곳이에요. 저희는 8명이었는데, 인원 제한 때문에 최소 주문 금액을 맞춰야 했고, 저녁 메뉴도 한정적이라 걱정했지만 다행히 조건을 충족할 수 있었어요. 이곳은 저녁 식사를 하기에는 좀 부담스럽고, 바나 클럽 같은 분위기예요. 메뉴에 있는 거의...",
+          "author": "Katie D.",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 34.033300499999996,
+      "lng": -118.4813858,
+      "buzz": 59,
+      "area": "2201 Wilshire Blvd",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/santamonica?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=12869526330712788172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-315-0662",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "다양한 품목",
+          "author": "정진향",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "이 매장의 규모와 신선하고 건강한 제품들이 가득한 점이 정말 마음에 들어요. 거의 매일 들러서 신선한 과일과 수프 바, 핫 바, 콜드 바에서 갓 조리된 음식들을 사 오고, 가끔 피자도 한 조각 사 먹어요 (정말 맛있었어요! 뉴요커인 제가 이렇게 칭찬하는 건 대단한 거죠...",
+          "author": "Michelle Mulready",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 멋진 곳이에요. 물건도 잘 갖춰져 있고 아름다워요. 필요한 건 다 있어요. 이 정도 퀄리티의 음식에 가격은 그렇게 비싸지 않아요. 빵과 치즈도 맛있어요. 아마존 반품 담당 직원들도 친절해요.",
+          "author": "alex",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": false,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Whole Foods Market",
+      "cat": "베이커리",
+      "lat": 34.022128699999996,
+      "lng": -118.46557259999999,
+      "buzz": 59,
+      "area": "2121 Cloverfield Blvd",
+      "price": "$",
+      "rating": "4.4",
+      "reviews": "904",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 904건",
+          "time": "1d"
+        }
+      ],
+      "menu": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "summary": "주로 와인을 판매하며 천연 및 유기농 식료품, 가정용품, 기타 제품을 취급하는 친환경 체인점입니다.",
+      "websiteUri": "https://www.wholefoodsmarket.com/stores/santamonicapico?utm_source=google&utm_medium=organic&utm_campaign=listings",
+      "googleMapsUri": "https://maps.google.com/?cid=15619042619386529695&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-752-1155",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "정육 및 생선 코너에서 상했거나 유통기한이 지난 고기를 계속해서 내놓고 있습니다. 지난 2년 동안 매니저와 여러 번 이야기를 나눴지만 아무런 변화도 없었습니다. 이 사진들은 제가 두 번 방문했을 때 당일 포장된 고기들을 찍은 것입니다. 생선도 마찬가지로 냄새가 나고 썩...",
+          "author": "Ben Trumm",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "내가 가본 작은 매장 중 하나지만 여전히 Whole Foods의 분위기와 제품이 있어서 내가 가장 좋아하는 슈퍼마켓 체인입니다. 다른 Whole Foods를 리뷰할 때 언급했던 내 불만 중 하나는 매장 전체에서 음료를 점점 더 많은 섹션으로 나누는 추세입니다. 적어도 ...",
+          "author": "Gary Ma",
+          "time": "7달 전"
+        },
+        {
+          "rating": 2,
+          "text": "저는 보통 샐러드 바에서 간단하게 샐러드를 사러 이곳에 옵니다. 예전에는 정말 좋았어요. 참치나 닭고기처럼 단백질 종류도 다양하고, 채소도 신선하고 종류도 풍성했고, 치즈, 후무스, 반숙 계란 같은 것도 있어서 좋았습니다. 항상 신선하고 먹음직스러웠죠.\n\n그런데 최근 ...",
+          "author": "Keith",
+          "time": "1달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 3
+    },
+    {
+      "name": "Tartine Santa Monica",
+      "cat": "카페",
+      "lat": 34.0300126,
+      "lng": -118.48225180000001,
+      "buzz": 58,
+      "area": "1925 Arizona Ave Suite 202",
+      "price": "$",
+      "priceRange": "$20~$30",
+      "rating": "4.3",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular cafe in Mid-City turning out breakfast, brunch, and lunch offerings, plu",
+      "summary": "Popular cafe in Mid-City turning out breakfast, brunch, and lunch offerings, plus coffee and desserts.",
+      "websiteUri": "http://www.tartinebakery.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16845509246906496785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-330-2767",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 4:00",
+        "화요일: AM 8:00 ~ PM 4:00",
+        "수요일: AM 8:00 ~ PM 4:00",
+        "목요일: AM 8:00 ~ PM 4:00",
+        "금요일: AM 8:00 ~ PM 4:00",
+        "토요일: AM 8:00 ~ PM 4:00",
+        "일요일: AM 8:00 ~ PM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "옛날 교회 건물을 브런치 카페로 바꿔서 교회 느낌이 그대로 남아있어요! 바로 옆에 유료주차장 이용하거나 스트릿파킹 하면 됩니다. 오믈렛이랑 Tartine Avocado 시켰는데 둘다 맛있었어요! 아이스 아메리카노도 맛있었어요!",
+          "author": "Kyungmo Jae",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "빵이 완전 맛있고 분위기도 좋아요 :)\n한국에도 생기긴 했지만, 가게 분위기가 좋고 브런치.메뉴도 있어서 방문했는데 너무 만족스러움!\n날씨 좋은 LA라서 정원과 야외석 놓칠 수 없어요\n데니쉬랑 하드빵 계열 추천해요,\n상가 주차장 있는데, 무료 주차는 아니고 기본 주차료...",
+          "author": "한아름",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "올데이모닝메뉴 맛있어요!다양한 빵과 진한 카푸치노!\n자주오고 싶은 카페에요!☕️",
+          "author": "Niel Niel",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Soho Warehouse",
+      "cat": "레스토랑",
+      "lat": 34.031422,
+      "lng": -118.22962880000001,
+      "buzz": 58,
+      "area": "1000 S Santa Fe Ave",
+      "price": "$",
+      "rating": "4.5",
+      "reviews": "458",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 458건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.sohohouse.com/houses/soho-warehouse?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=9425073515495118264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-205-1000",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ AM 12:00",
+        "화요일: AM 8:00 ~ AM 12:00",
+        "수요일: AM 8:00 ~ AM 12:00",
+        "목요일: AM 8:00 ~ AM 12:00",
+        "금요일: AM 8:00 ~ AM 2:00",
+        "토요일: AM 8:00 ~ AM 2:00",
+        "일요일: AM 8:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "베렌작 소호 하우스에서의 경험은 정말 최고였습니다.\n세심한 디테일, 풍미의 조화, 그리고 최고급 재료까지 모든 것이 훌륭했어요. 모든 요리에서 정성을 느낄 수 있었습니다.\n\n특히 상각 빵은 제가 로스앤젤레스에서 먹어본 것 중 단연 최고였어요. 매일 난 헛에서 갓 구워 ...",
+          "author": "Mohammadsaber Sadeghizadeh",
+          "time": "5달 전"
+        },
+        {
+          "rating": 2,
+          "text": "세상에서 가장 마음에 안 드는 소호 하우스입니다. 글로벌 멤버십을 유지할 이유가 점점 줄어들고 있는데, 안타깝게도 소호 웨어하우스가 DTLA에 있는 제 새 아파트에서 가장 가깝습니다. 낮에는 사람들이 너무 많고 노트북을 사용할 수 있는 공간도 매우 제한적입니다. 경영진...",
+          "author": "Charlie Iturriaga",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 환상적이었어요! 프런트 데스크 직원분들(헨리와 팀원들)은 정말 친절했고, 객실도 넓고, 서비스도 훌륭했어요. 제가 묵어본 소호 호텔 중 최고였어요. 바로 옆에 있는 베렌작스 레스토랑(바텐더 조쉬와 팀원들)까지 더해지니 완벽한 조합이었어요.",
+          "author": "Vivid City",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "La La Land",
+      "cat": "카페",
+      "lat": 34.0327992,
+      "lng": -118.49426819999998,
+      "buzz": 57,
+      "area": "1426 Montana Ave #1",
+      "price": "$",
+      "priceRange": "$1~$10",
+      "rating": "4.4",
+      "reviews": "701",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 701건",
+          "time": "1d"
+        }
+      ],
+      "menu": "간단한 먹거리, 야외 좌석, 트렌디한 테마의 밝고 세련된 소규모 체인 커피숍입니다.",
+      "summary": "간단한 먹거리, 야외 좌석, 트렌디한 테마의 밝고 세련된 소규모 체인 커피숍입니다.",
+      "websiteUri": "https://lalalandcafe.com/pages/montana-ave",
+      "googleMapsUri": "https://maps.google.com/?cid=3799732051743452222&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-393-2656",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 7:00",
+        "화요일: AM 6:30 ~ PM 7:00",
+        "수요일: AM 6:30 ~ PM 7:00",
+        "목요일: AM 6:30 ~ PM 7:00",
+        "금요일: AM 6:30 ~ PM 7:00",
+        "토요일: AM 6:30 ~ PM 7:00",
+        "일요일: AM 6:30 ~ PM 7:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "아메리카노 한잔 마셨는데, 한국의 컴포즈 커피와\n싱크로율 90프로 이상임.\n조금 있으면 퍼센트 커피 오픈 예정이니\n그 곳을 이용해보는것도 좋을 듯",
+          "author": "고재영",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "강아지들도 다 들어갈 수 있는, 산책때 가기 편한 카페.",
+          "author": "Lee Dewy",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "따뜻한 겨울날 산타모니카에서 시원한 음료를 찾고 있었는데, 이 카페가 딱이었어요. 줄이 길다고 해서 실망하지 마세요. 서비스는 정말 빠릅니다. 웹사이트나 앱으로 미리 주문할 수도 있어요. 카페 앞쪽과 뒤쪽 모두 아늑한 좌석이 마련되어 있고, 야외 테라스에도 편안한 자리...",
+          "author": "Marian Grant",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Chick-fil-A",
+      "cat": "레스토랑",
+      "lat": 34.0102209,
+      "lng": -118.48007919999999,
+      "buzz": 57,
+      "area": "2207 Lincoln Blvd",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.1",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "치킨 샌드위치, 너겟, 샐러드, 사이드 메뉴를 판매하는 패스트푸드 체인점입니다.",
+      "summary": "치킨 샌드위치, 너겟, 샐러드, 사이드 메뉴를 판매하는 패스트푸드 체인점입니다.",
+      "websiteUri": "https://www.chick-fil-a.com/locations/ca/lincoln-pacific-drive-thru-only?utm_source=google&utm_medium=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=12676517868062189531&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-392-2499",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:30",
+        "화요일: AM 7:00 ~ PM 11:30",
+        "수요일: AM 7:00 ~ PM 11:30",
+        "목요일: AM 7:00 ~ PM 11:30",
+        "금요일: AM 7:00 ~ PM 11:30",
+        "토요일: AM 7:00 ~ PM 11:30",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "최근 칙필에이가 핫하다고 듣고 찾아갔으나 대실망!! 일단 인앳아웃처럼 매장이 LA내에 많지 않고 핫 플레이스에서 조금 떨어진 위치라 위치도 실망!\n이곳 매장은 매장 내에 먹을 곳은 없고 오로지 투고만 가능한 매장이여서 당황!\n스파이시 디럭스 밀 2개를 시켜서 근처 공원...",
+          "author": "Hennah",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "칙필레 드라이브 스루에 들러 쿠키앤크림 밀크셰이크를 주문했습니다. 꽤 붐볐는데도 서비스는 빨랐고, 직원들도 친절했습니다. 밀크셰이크는 정말 맛있었어요. 진하고 크리미한 데다 휘핑크림과 체리 토핑까지 얹어 먹으니 정말 맛있었어요. 드라이브 스루 주변에 크리스마스 조명이 ...",
+          "author": "Chris Sung",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "양상추쌈을 주문했는데 시들고 눅눅한 양상추를 줬어요. 정말 역겨웠어요. 왜 이런 걸 음식에 넣는 거죠? 예전에는 서비스가 정말 좋았는데 요즘은 직원들이 신경도 안 쓰는 것 같아요.",
+          "author": "MR ANONYMOUS",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD"
+    },
+    {
+      "name": "Layla Bagels",
+      "cat": "베이커리",
+      "lat": 34.0115635,
+      "lng": -118.46803349999998,
+      "buzz": 55,
+      "area": "1614 Ocean Park Blvd",
+      "price": "$",
+      "priceRange": "$10~$20",
+      "rating": "4.4",
+      "reviews": "506",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 506건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://order.laylabagels.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17624069637848263760&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 2:30",
+        "화요일: AM 7:00 ~ PM 2:30",
+        "수요일: AM 7:00 ~ PM 2:30",
+        "목요일: AM 7:00 ~ PM 2:30",
+        "금요일: AM 7:00 ~ PM 2:30",
+        "토요일: AM 7:00 ~ PM 2:30",
+        "일요일: AM 7:00 ~ PM 2:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "베이글은 정말 훌륭했어요. 신선하고 풍미 가득하며 완벽하게 만들어졌더라고요. 패션프루트 말차도 마셔봤는데, 제가 마셔본 말차 중 단연 최고였어요. 맛의 조화가 환상적이었고 정말 상큼했어요!\n직원분들도 너무 친절하고 따뜻하게 맞아주셔서 더욱 즐거운 경험이었어요. 따뜻한 ...",
+          "author": "Léa M",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "LA에서 제가 제일 좋아하는 브런치 맛집이에요. 라이카 베이글, 스칼렛 베이글, 그리고 과일 베이글은 정말 최고예요. 커피도 빼놓을 수 없죠! 제 남자친구는 항상 아보카도가 들어간 스파이시 베카 커피를 마셔요. 직원분들(루크와 크리스)도 정말 친절하시고, 저처럼 단골손...",
+          "author": "Anna Berghoff",
+          "time": "1주 전"
+        },
+        {
+          "rating": 5,
+          "text": "레이라스는 정말 여러 번 먹어봤는데, 이름만 들어도 알 수 있잖아요! 이 지역에서는 유명해서 벌써 줄이 서 있는데, 그럴 만한 이유가 있어요! 저는 스칼렛 베이글을 매번 먹고, 남편은 다른 베이글도 먹지만 보통은 제철 과일 베이글을 먹는데, 정말 맛있어요! 제가 가본 ...",
+          "author": "Rachel Russell-Clark",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "USD"
+    },
+    {
+      "name": "ROW DTLA",
+      "cat": "레스토랑",
+      "lat": 34.0341528,
+      "lng": -118.24073949999999,
+      "buzz": 55,
+      "area": "777 S Alameda St",
+      "price": "$",
+      "rating": "4.3",
+      "reviews": "801",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 801건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Retail outlets, pop-up shops, offices & restaurants in a 30-acre historic distri",
+      "summary": "Retail outlets, pop-up shops, offices & restaurants in a 30-acre historic district.",
+      "websiteUri": "https://rowdtla.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3357060674785192941&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-988-8890",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 8:00 ~ PM 10:00",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "row의 Bodega shop을 추천!!!\n입구가 무슨 과일가게처럼 되어있는데 들어가면 되게 잘 꾸며놓았다.\n니들즈,스투시,캐피탈,나이키 등등 다양한 브랜드 입점해있고 샵 내부가 매우 감각적으로 꾸며져있어서 구경하는 내내 즐거웠음.\n물건이 엄청많은편은 아니지만 편집샵 ...",
+          "author": "챱챱챱",
+          "time": "4년 전"
+        },
+        {
+          "rating": 5,
+          "text": "조금 외진 곳에 위치해 있지만\n멋진 상점들, 레스토랑도 많고\n분위기 좋음 굿",
+          "author": "hyelin yang",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "일요일마다 열리는 Smorgasburg에 맞춰 방문하기를 추천. 공장을 개조한 의류샵부터 편집샵, 카페 등 이곳 저곳 둘러보기 좋음!",
+          "author": "MA",
+          "time": "4년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Erewhon",
+      "cat": "카페",
+      "lat": 34.0375066,
+      "lng": -118.47522819999999,
+      "buzz": 55,
+      "area": "2800 Wilshire Blvd",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 1.0K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "현지의 유기농 친환경 식료품과 조리된 음식을 판매하는 고급 건강식품 매장입니다.",
+      "summary": "현지의 유기농 친환경 식료품과 조리된 음식을 판매하는 고급 건강식품 매장입니다.",
+      "websiteUri": "http://erewhonmarket.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10635130132544752828&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-433-8111",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "에레혼 방문은 기대 이상으로 만족스러웠습니다. 소셜 미디어에서 많은 후기를 보고 직접 가보기로 했는데, 정말 좋았어요. 물론 고가의 제품도 있었지만, 제가 자주 가는 동네 건강식품점과 비슷한 가격대의 제품들도 많았습니다. 저는 음식 알레르기가 있어서 속이 불편한 재료들...",
+          "author": "AJ Snyder",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "에레혼 산타모니카는 확실히 비싼 편이지만, 고급스럽고 트렌디한 쇼핑 경험을 선사해 차별화를 해줍니다. 무료 발레파킹 서비스까지 있어서 도착 시 차를 맡기고, 쇼핑을 마치면 다시 가져와서 장을 보는 것도 도와드립니다. 이런 세심한 배려가 쇼핑 경험에 특별한 감동을 더합니...",
+          "author": "Mariana Moraes",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "This was so cute and clean! First time here trying Hailey Bieber’s smoothie and it was amazing! We also got the combo plate, the buffalo cauliflower t...",
+          "author": "Calista Gabriel",
+          "time": "2달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ralphs Fresh Fare",
+      "cat": "베이커리",
+      "lat": 34.0270416,
+      "lng": -118.47386689999999,
+      "buzz": 53,
+      "area": "1644 Cloverfield Blvd",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "974",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 974건",
+          "time": "1d"
+        }
+      ],
+      "menu": "농산물, 육류, 주류, 기타 식료품을 판매하는 식료품점 체인으로 제과점과 약국도 있습니다.",
+      "summary": "농산물, 육류, 주류, 기타 식료품을 판매하는 식료품점 체인으로 제과점과 약국도 있습니다.",
+      "websiteUri": "https://www.ralphs.com/stores/grocery/ca/santa-monica/olympic-cloverfield/703/00292?cid=loc_70300292_gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=2683478924359575431&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-582-3900",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 5:00 ~ AM 1:00",
+        "화요일: AM 5:00 ~ AM 1:00",
+        "수요일: AM 5:00 ~ AM 1:00",
+        "목요일: AM 5:00 ~ AM 1:00",
+        "금요일: AM 5:00 ~ AM 1:00",
+        "토요일: AM 5:00 ~ AM 1:00",
+        "일요일: AM 5:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "한인타운 근처와는 좀 다른 잘사는사람들에 마켓같이 보임",
+          "author": "Minseong Kang",
+          "time": "7년 전"
+        },
+        {
+          "rating": 3,
+          "text": "생선 코너의 피터는 정말 최고였어요. 프로답고, 친절하고, 상냥했고, 무엇보다 최고의 생선튀김을 만들어줬어요!\n\n하지만 따뜻한 음식 코너의 (안경을 쓰고 핑크색 셔츠를 입은, 체격이 좀 있는) 여직원은 정반대였어요. 차갑고, 무례하고, 거의 프로답지 못한 태도였어요. ...",
+          "author": "Mish the Fairy FOODMother",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "이 가게는 예전부터 좋아했어요. 예전 집 근처에 있어서 새 집으로 가는 길에 자주 들르곤 했죠. 꽃도 자주 샀는데, 요즘은 꽃집 직원이 없고, 다른 직원들이 창고에 있는 꽃을 제대로 가져오지 못하는 것 같아요. 꽃집 직원은 점심시간에 종종 나가서 꽃을 가져오는데… 오늘...",
+          "author": "Андрей Смирнов",
+          "time": "4달 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Din Tai Fung 鼎泰豐",
+      "cat": "중식",
+      "lat": 34.0132505,
+      "lng": -118.49438210000001,
+      "buzz": 53,
+      "area": "395 Santa Monica Pl",
+      "price": "$",
+      "priceRange": "$20~$80",
+      "rating": "4.4",
+      "reviews": "319",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 319건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dtf.com/en/locations/santa-monica",
+      "googleMapsUri": "https://maps.google.com/?cid=8522034137997084263&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 310-737-2088",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~9:00",
+        "화요일: PM 12:00~9:00",
+        "수요일: PM 12:00~9:00",
+        "목요일: PM 12:00~9:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: AM 11:30 ~ PM 10:00",
+        "일요일: AM 11:30 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "DTF에서 정말 환상적인 경험을 했어요! 서비스는 최고였고, 이제 제가 가장 좋아하는 레스토랑 중 하나가 되었답니다. 에릭이라는 서버 덕분에 잊지 못할 시간을 보냈어요. 리치 모히토(제가 마셔본 모히토 중 단연 최고였어요!), 치킨 샤오롱바오, 매콤한 치킨 완탕, 참깨...",
+          "author": "Brenda Pena",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구들이 설날을 맞아 저희를 이곳에 데려갔는데 정말 맛있는 식사를 했어요! 모든 음식이 훌륭했고, 웨이터분들도 모두 친절하고 세심하게 신경 써주셨습니다. 특히 맛있었던 메뉴는 풋콩, 케일, 샤오롱바오, 망고 빙수, 매콤한 채식 완탕, 돼지갈비, 새우 볶음밥이었어요. 다...",
+          "author": "Sophie Gullett",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "저는 딘타이펑의 열렬한 팬이라 거의 모든 지점을 방문해 봤는데, 이번에는 가족 모두와 함께 생일을 축하하기 위해 갔어요. 그리고 역시나 모든 게 정말 최고였어요! 🤩\n\n애피타이저부터 메인 요리까지 음식 맛이 얼마나 훌륭했는지 말로 다 표현할 수가 없네요. 저희 가족 ...",
+          "author": "karen jimenez",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Delphi Downtown LA",
+      "cat": "바",
+      "lat": 34.050205,
+      "lng": -118.25697930000001,
+      "buzz": 51,
+      "area": "550 Flower St",
+      "price": "$",
+      "rating": "4.2",
+      "reviews": "684",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.2 · 리뷰 684건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip hotel offering understated rooms & suites, plus a retro diner, a chic cafe/b",
+      "summary": "Hip hotel offering understated rooms & suites, plus a retro diner, a chic cafe/bar & a 24-hour gym.",
+      "websiteUri": "https://www.thedelphihotel.com/?utm_medium=organic&utm_source=google&utm_campaign=business-listing",
+      "googleMapsUri": "https://maps.google.com/?cid=6468333468579375469&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 213-892-8080",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원들 매우 친절\n새벽에 앙카충들 방방거리는 소리는 시끄럽",
+          "author": "Almighty noru",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "공용주차장이 있어 주차가 편하고 룸이 깨끗합니다.\n청소는 해달라고 얘기해야 합니다.\n직원들이 친절합니다.",
+          "author": "이재현",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "다음에 엘에이 가면 또 묵을께요~!\n쾌적한 룸컨디션과 좋은 위치👍🏽",
+          "author": "정세화",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    },
+    {
+      "name": "Holey Moley Golf Club Santa Monica",
+      "cat": "바",
+      "lat": 34.0166292,
+      "lng": -118.49704690000002,
+      "buzz": 46,
+      "area": "1315 3rd Street Promenade",
+      "price": "$",
+      "rating": "4.1",
+      "reviews": "248",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 248건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bar featuring pizza, snacks and cocktails alongside a mini-golf course with crea",
+      "summary": "Bar featuring pizza, snacks and cocktails alongside a mini-golf course with creatively themed holes.",
+      "websiteUri": "http://holeymoley.com/locations/santa-monica",
+      "googleMapsUri": "https://maps.google.com/?cid=11070098565300315837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+1 424-443-7622",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00~11:00",
+        "화요일: PM 12:00~11:00",
+        "수요일: PM 12:00~11:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "분위기가 정말 좋습니다. 입구에 보안 시스템이 있어서 원치 않는 손님이 들어오지 않도록 철저히 관리하고 있습니다. 직원들은 정말 친절합니다. 바는 실내에 앉아 있거나 발코니에 앉아 신선한 공기를 마시며 편안하게 이야기를 나누기에 가장 좋은 곳입니다. 세 가지 코스를 플...",
+          "author": "Victor Sampayo",
+          "time": "5달 전"
+        },
+        {
+          "rating": 2,
+          "text": "우리가 들어선 순간부터 서비스는 끔찍했습니다. 직원들은 무례했고 고객 서비스 감각이 없었습니다. 사람들을 나쁘게 대하지 않으면서 규칙이나 정책을 제시하는 방법이 있습니다. 바 직원은 \"곧 연락드리겠습니다\"라고 말하는 데 3분 이상 걸렸고, 너무 바빠서 적어도 고객을 올...",
+          "author": "Christina Caulfield",
+          "time": "5달 전"
+        },
+        {
+          "rating": 5,
+          "text": "입장 후 정말 즐거운 시간을 보냈습니다. 신분증을 잊어버리는 바람에 문제가 생겼지만 매니저의 도움으로 모든 게 잘 해결됐습니다. 코스는 아담하면서도 정교하게 설계되었고, 각 홀마다 스타일이 잘 살아 있었습니다. 여러 층에 걸쳐 펼쳐진 코스에 멋진 바와 친절한 직원들까지...",
+          "author": "Andrew Erskine",
+          "time": "6달 전"
+        }
+      ],
+      "currency": "USD",
+      "priceLevel": 2
+    }
+  ]
+}

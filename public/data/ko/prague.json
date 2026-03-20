@@ -1,0 +1,1298 @@
+{
+  "id": "prague",
+  "name": "Prague",
+  "nameKo": "프라하",
+  "lat": 50.0755,
+  "lng": 14.4378,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:20:11.577Z",
+  "brief": [
+    "<strong>Duplex</strong>이(가) 프라하에서 Buzz 94으로 가장 뜨겁습니다. <strong>카페 루브르</strong> (Buzz 84)과 <strong>Karlovy Lazne - Nightclub</strong> (Buzz 82)이 뒤를 잇고 있습니다.",
+    "프라하의 핫존: Václavské nám. 21, Národní 22, Staré Město 일대. Buzz 80 이상 <strong>4곳</strong>.",
+    "프라하 인기 카테고리: <strong>레스토랑</strong> (10곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Duplex",
+      "cat": "바",
+      "lat": 50.082584,
+      "lng": 14.426568999999999,
+      "buzz": 94,
+      "area": "Václavské nám. 21",
+      "price": "Kč",
+      "rating": "4.8",
+      "reviews": "54.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 54.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "인기 급상승 — 최근 검색량 상위",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 54.2K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "세계 각국의 요리를 선보이는 세련된 클럽 겸 레스토랑으로, 여름에만 개방하는 테라스와 넓은 댄스 플로어가 있습니다.",
+      "summary": "세계 각국의 요리를 선보이는 세련된 클럽 겸 레스토랑으로, 여름에만 개방하는 테라스와 넓은 댄스 플로어가 있습니다.",
+      "websiteUri": "https://www.duplex.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=4601695526174652847&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 732 221 111",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 10:00 ~ AM 5:00",
+        "화요일: PM 10:00 ~ AM 5:00",
+        "수요일: PM 10:00 ~ AM 5:00",
+        "목요일: PM 10:00 ~ AM 5:00",
+        "금요일: PM 10:00 ~ AM 5:00",
+        "토요일: PM 10:00 ~ AM 5:00",
+        "일요일: PM 10:00 ~ AM 5:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "i think it's kinda overrated.  pretty expensive but the music wasnt that good-\n비싼편. 카드/현금 모두 가능! 기대많이 했는데  노래가 생각보다 별로였음. 층이 나뉘어져 있으면 음악도 다르게 틀어야하는데 똑...",
+          "author": "선",
+          "time": "6달 전"
+        },
+        {
+          "rating": 5,
+          "text": "월요일에 왔는데 사람 적당히 있어서 놀기 좋았어용\n학생이면 무료입장 가능할 때도 있어요!(사전예매시)",
+          "author": "JIP",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "완자니 추천 입장료는 인당 25000원인데\n담날도 입장가능 12500뤈잉꼴 ㅋ",
+          "author": "전은희",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "카페 루브르",
+      "cat": "카페",
+      "lat": 50.0820693,
+      "lng": 14.4186192,
+      "buzz": 84,
+      "area": "Národní 22",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč600",
+      "rating": "4.6",
+      "reviews": "22.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 22.3K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.3K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "커다란 창문이 있는 100년 역사의 우아한 카페로 체코식 아침, 점심, 저녁 메뉴가 구분되어 있습니다.",
+      "summary": "커다란 창문이 있는 100년 역사의 우아한 카페로 체코식 아침, 점심, 저녁 메뉴가 구분되어 있습니다.",
+      "websiteUri": "http://www.cafelouvre.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=8752616699535741001&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 224 930 949",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:30",
+        "화요일: AM 8:00 ~ PM 11:30",
+        "수요일: AM 8:00 ~ PM 11:30",
+        "목요일: AM 8:00 ~ PM 11:30",
+        "금요일: AM 8:00 ~ PM 11:30",
+        "토요일: AM 9:00 ~ PM 11:30",
+        "일요일: AM 9:00 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "프라하 3대카페이고 아이슈타인 방문 카페라고해서 유명하다고 해서 방문한 카페.\n입수에서 30분정도 웨이팅을 해서 좌석 안내를 받았다.\n추운날씨여서 핫쵸코를 시켰는데, 처음 먹어보는 방식의 맛. 신기하고 재밌었다.\n함께 시킨 음식 맛도 괜찮았고, 직원들 응대도 친절하고 ...",
+          "author": "윤수미",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아침 오픈시간에 갔다가 대기가 너무 길어서 다음날 10시쯤 반쯤 다시 갔습니다 줄이 있었지만 생각보다 빨리 줄어서 10분정도 기다려서 들어갔습니다\n분위기는 앤틱한 스타일이였고 직원들도 대부분 친절했지만 다들 사람이 많아서 정신이 없는거 같았네요 음식이나 음료를 다 먹으...",
+          "author": "Mumumu무무무",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "웨이팅없이 입장하였고, 아이와 함께 방문했는데 친절하셨어요. 처음 안내받은 자리가 너무 중앙이라 어수선해서 안쪽에 있는 자리로 앉을 수 있는지 문의하니 넓은 자리로 안내해주셨어요. 색칠하기 키트 주시면서 아이가 편하게 색칠할 수있도록 색연필을 빼주신점도 좋았어요. 유명...",
+          "author": "ssal ha",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Karlovy Lazne - Nightclub",
+      "cat": "바",
+      "lat": 50.08538970000001,
+      "lng": 14.413903999999999,
+      "buzz": 82,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.5",
+      "reviews": "22.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 22.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 22.7K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "A sizable building converted into a sprawling nightclub spread over 5 floors.",
+      "summary": "A sizable building converted into a sprawling nightclub spread over 5 floors.",
+      "websiteUri": "http://www.karlovylazne.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=4524823619507243616&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 222 220 502",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 10:00 ~ AM 4:00",
+        "화요일: PM 10:00 ~ AM 4:00",
+        "수요일: PM 10:00 ~ AM 4:00",
+        "목요일: PM 10:00 ~ AM 4:00",
+        "금요일: PM 10:00 ~ AM 5:00",
+        "토요일: PM 10:00 ~ AM 5:00",
+        "일요일: PM 10:00 ~ AM 4:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "음악 ★★★★☆\n\n(스테이지는 총 3개, 1.Disco, 2.7080 메들리, 3.R&B and HipHop\n\n그중 1층에 있는 Disco 스테이지가 가장 한국식 EDM 하고 비슷하게 나옵니다! )\n\n​\n\n시설 & 분위기 ★★★★☆\n\n(1층은 Oxygen Bar라고 술...",
+          "author": "우람몬",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "개꿀띠>",
+          "author": "Jessica",
+          "time": "7년 전"
+        },
+        {
+          "rating": 5,
+          "text": "금요일 밤 12시에 갔었는데 완전 신나고 재밌었어요. 힙합층이 볼거리도 많고 사람이 제일 많지만 전 OLDIES가 좋았어요.",
+          "author": "jungseok kang",
+          "time": "7년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "U Glaubiců",
+      "cat": "레스토랑",
+      "lat": 50.087656599999995,
+      "lng": 14.4035272,
+      "buzz": 80,
+      "area": "Malostranské nám. 266/5",
+      "price": "Kč",
+      "priceRange": "Kč200~Kč800",
+      "rating": "4.6",
+      "reviews": "19.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 19.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 19.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "푸짐한 체코 음식, 맥주를 제공하고 궁륭 천장과 지하 저장고가 있는 고풍스러운 펍으로, 야외석도 있습니다.",
+      "summary": "푸짐한 체코 음식, 맥주를 제공하고 궁륭 천장과 지하 저장고가 있는 고풍스러운 펍으로, 야외석도 있습니다.",
+      "websiteUri": "https://uglaubicu.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3724221959919835487&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 257 532 027",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:30 ~ PM 11:00",
+        "화요일: AM 10:30 ~ PM 11:00",
+        "수요일: AM 10:30 ~ PM 11:00",
+        "목요일: AM 10:30 ~ PM 11:00",
+        "금요일: AM 10:30 ~ PM 11:00",
+        "토요일: AM 10:30 ~ PM 11:00",
+        "일요일: AM 10:30 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "정확히는 현지인들이 가는곳인데 현지인들이 가니 관광객들이 줄서는 느낌입니다. 하지만 맥주와 식사가 저렴하고 서비스가 좋아요 !! 특히 지하층 안내 받으면 분위기가 물씬나지만 휴대폰이 잘 안터지니 와이파이 QR코드 물어보거나 테이블에 비치되어있는 팻말을 참고하세요",
+          "author": "BoutKorea",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "맥주 부드럽고 맛있고 ( 필스너, 다크 ) 가격 합리적\n오리요리도 기대 이상 ! 소스가 맛있다고 남편이 칭찬 일색~~\n프라이드 치즈도 쭈욱 늘어나고 샐러드도 상큼하니 맛있었어요\n서버도 친절하고 신경 많이 써주심!\n팁 10% 드려도 아깝지 않았네요",
+          "author": "yuna park",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "10분정도 대기하다가 들어갔어요\n내부가 거의 지하 3-4충까지 있어서 줄 빨리 빠지는 편인거같아요\n립 맛있는 편이고 감자와 양배추 샐러드가 같이 나오니 따로 시키실 필요 없어요.\n감자가 같이 먹기에 맛있어서 저희는 하나 더 시켜서 먹긴 했습니다.\n여자 셋이서 립하나랑 ...",
+          "author": "Jihae Park",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hard Rock Cafe",
+      "cat": "아메리칸",
+      "lat": 50.0866743,
+      "lng": 14.419214400000001,
+      "buzz": 79,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.5",
+      "reviews": "22.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 22.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "summary": "로큰롤을 테마로 한 활기찬 분위기의 체인점에서 햄버거와 전통적인 미국식 요리를 맛볼 수 있습니다.",
+      "websiteUri": "https://cafe.hardrock.com/prague/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+      "googleMapsUri": "https://maps.google.com/?cid=8519605458968604086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 228 880 818",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ AM 12:00",
+        "화요일: AM 11:30 ~ AM 12:00",
+        "수요일: AM 11:30 ~ AM 12:00",
+        "목요일: AM 11:30 ~ AM 12:00",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 9:30 ~ AM 12:00",
+        "일요일: AM 9:30 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원분들과 매니저분 정말 친절합니다\n음식과 분위기 모두 최고입니다.\n👍🏻",
+          "author": "김용연",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "대도시에 하나씩 있는 Hard Rock cafe. 프라하에서도 실망스럽지 않았다. 우리 테이블 서빙 해준 베트남 아가씨 율리아 (Yulia? Julia?)도 매우 친절했다.",
+          "author": "YT Kim",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "락을 좋아하시면 이곳에 꼭 오셔야 합니다!!!! 옷도 너무 이쁘고 뱃지도 넘 이뻐용 ASAD 직원분도 정말 친절하세요 추천합니다!!!!",
+          "author": "Sohyun Lee",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Nový Smíchov Shopping Centre",
+      "cat": "레스토랑",
+      "lat": 50.0731616,
+      "lng": 14.4022526,
+      "buzz": 77,
+      "area": "Smíchov",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "32.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 32.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "브랜드 매장, 식당, 영화관, 식료품점으로 인기가 많은 대형 몰입니다.",
+      "summary": "브랜드 매장, 식당, 영화관, 식료품점으로 인기가 많은 대형 몰입니다.",
+      "websiteUri": "https://novy-smichov.klepierre.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=12632297976851064495&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 251 511 151",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "안델역 근처 숙소 있으면 여기는 꼭가야함. 필요한건 다 있음 약국부터 마트 쇼핑할 것\n2층 뒷문으로 가면 평화로운 공원도 갈 수 있음.",
+          "author": "Hansang Kim",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "체코에서 제대로 된 쇼핑몰센터. 명품은 없지만 나름 있을 거 다 있음. 화장실은 돈내야 함 ㅋ 어린이 동반시 현금은 필수. 카드는 기차만 됨.",
+          "author": "장화홍련",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "복합 쇼핑센터\n관광지에서는 느낄 수 없는 프라하를 배울 수 있어요\n가보면 좋은 곳입니다",
+          "author": "ᄋᄂ",
+          "time": "7달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lokál Dlouhááá",
+      "cat": "레스토랑",
+      "lat": 50.090693099999996,
+      "lng": 14.4257574,
+      "buzz": 76,
+      "area": "Staré Město",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč700",
+      "rating": "4.4",
+      "reviews": "22.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 22.2K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "인더스트리얼 스타일 장식이 돋보이는 트렌디한 레스토랑으로 주문이 들어오면 현지 식재료를 사용하여 요리합니다.",
+      "summary": "인더스트리얼 스타일 장식이 돋보이는 트렌디한 레스토랑으로 주문이 들어오면 현지 식재료를 사용하여 요리합니다.",
+      "websiteUri": "http://lokal-dlouha.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=206514556876385506&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 734 283 874",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "현지인들이 줄 서서 먹는 맛집. 매장도 넓고 쾌적하며 메뉴들이 하나같이 맛있습니다. 식초에 절인 햄과 발칸식 돼지고기 완자 + 구운감자를 먹었는데 맥주와 아주 잘 어울립니다.",
+          "author": "꿈꾸는나무",
+          "time": "3달 전"
+        },
+        {
+          "rating": 1,
+          "text": "Selective service based on race\" (인종에 따른 선택적 서비스)와 \"Overcharged for brandy\" (브랜디 과다 청구)\n\n솔직히 음식과 분위기는 좋은 편.\n하지만 종업원의 인종차별적인 태도가 너무 열받음.\n첫번째,숟가락 요청했으나 ...",
+          "author": "팩트",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "체코음식을 맛볼수있는 체코 유명 체인점. 음식은 정말 모두 맛있었고 약간의 웨이팅이 필요했습니다. 소고기스프가 정말 한국갈비탕 같은 느낌이나서 맛있게먹었습니다.",
+          "author": "밥묵자",
+          "time": "3달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "카페 임페리얼",
+      "cat": "레스토랑",
+      "lat": 50.089798599999995,
+      "lng": 14.432664200000001,
+      "buzz": 75,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "15.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 15.1K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고급스러운 분위기와 섬세한 조각으로 장식된 벽과 아르누보풍으로 마감 처리된 인테리어가 돋보이는 세련된 카페입니다.",
+      "summary": "고급스러운 분위기와 섬세한 조각으로 장식된 벽과 아르누보풍으로 마감 처리된 인테리어가 돋보이는 세련된 카페입니다.",
+      "websiteUri": "http://www.cafeimperial.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=11523031547676652521&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 246 011 440",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 11:00",
+        "화요일: AM 7:00 ~ PM 11:00",
+        "수요일: AM 7:00 ~ PM 11:00",
+        "목요일: AM 7:00 ~ PM 11:00",
+        "금요일: AM 7:00 ~ PM 11:00",
+        "토요일: AM 7:00 ~ PM 11:00",
+        "일요일: AM 7:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "매우 고풍스러운 인테리어입니다.\n예약 하지 않고 방문했는데, 자리여유가 거의 없었고 원하는 시간에 방문을 원하면 예약방문하시길 바랍니다.\n직원들의 응대도 친절했고, 음식 또한 좋았습니다.\n가격은 생각보다는 많이 비싸지는 않았습니다.",
+          "author": "윤수미",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "프렌치 식당으로 유명하다고 해서 예약하고 방문했습니다. 전반적으로 간이 싱겁고, 맛이 교과서적이라는 생각이 들었어요. 어니언스프는 분명 진하고 깔끔하고 위에 치즈가 있는 비주얼도 완벽한거 같은데, 뭔가 감칠맛이 살짝 부족했어요. 연어 튀김은 그냥 잘 튀긴 저염식 생선가...",
+          "author": "TripBe",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "직원분들 다 친절했고,\n특히 에그 베네딕트 설명하면서 like a music~ 하시는데 너무 귀여우셨어요.\n\n조식 시간에 갔는데 예약, 웨이팅 없이 바로 들어갈 수 있었습니다.\n\n크로와상은 꼭 드셔보세요! 오이, 크림치즈, 연어 조합이 진짜 미쳤습니다 🤤\n\n조식시간에...",
+          "author": "마이구매",
+          "time": "5달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "우 플레쿠",
+      "cat": "바",
+      "lat": 50.078945999999995,
+      "lng": 14.416622300000002,
+      "buzz": 75,
+      "area": "Křemencova 11",
+      "price": "Kč",
+      "rating": "4.1",
+      "reviews": "34.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 34.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "8개의 분리된 식사 공간으로 구성되어 있으며 전통 지역 메뉴와 맥주를 즐길 수 있는 유서 깊은 유명 레스토랑입니다.",
+      "summary": "8개의 분리된 식사 공간으로 구성되어 있으며 전통 지역 메뉴와 맥주를 즐길 수 있는 유서 깊은 유명 레스토랑입니다.",
+      "websiteUri": "http://www.ufleku.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=381660454985105650&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 602 660 290",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 11:00",
+        "화요일: AM 10:00 ~ PM 11:00",
+        "수요일: AM 10:00 ~ PM 11:00",
+        "목요일: AM 10:00 ~ PM 11:00",
+        "금요일: AM 10:00 ~ PM 11:00",
+        "토요일: AM 10:00 ~ PM 11:00",
+        "일요일: AM 10:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "*한국인 리뷰*\n우선, 다른 한국분들의 리뷰를 보면서 느꼈던것부터 말씀드리고 싶네요.\n\n맥주를 강요하고 팁을 강요한다는 느낌을 받으신 분들의 글을 보고 살짝 긴장을 하고 갔습니다.\n\n도착해보니 맥주를 따라 쟁반에 올리고 돌아다니면서 맥주잔이 비어있는 테이블에 맥주를 내...",
+          "author": "SANGJUN RYU",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "한국인은 꼭 보고 가세요 리뷰 처음 써봅니다\n팁 강제 , 서비스 안좋아요\n영수증 없이 계산기로 계산하고 팁은 기본 10프로가 룰이라고 하네요\n그릇 던지듯 주고 대응도 별로\n맥주 유명해서 갔는데... 그닥..\n다른 맥주 드세요\n꼭",
+          "author": "달랑",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "강요라는 후기가 많아서 불안했는데…엥? 저는\n공감할수 없어요!\n1.지나가다가 엔틱한 큰 시계가 벽에 걸려있는 곳인데, 7시 이후가면 대기있습니당(저는 다른곳 가다가 외국인 추천으로 입성)\n2.안내해주면 생각보다 더 커서 놀라운데 술을 들고 돌아다니다 필요해보이면 물어보...",
+          "author": "이영진",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "루돌피넘",
+      "cat": "카페",
+      "lat": 50.089956199999996,
+      "lng": 14.4154393,
+      "buzz": 74,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 10.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "오래된 19세기 문화 명소로, 콘서트홀, 미술관, 전시관이 있습니다.",
+      "summary": "오래된 19세기 문화 명소로, 콘서트홀, 미술관, 전시관이 있습니다.",
+      "websiteUri": "http://www.rudolfinum.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=16880600726135475298&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 227 059 227",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 6:00",
+        "화요일: AM 10:00 ~ PM 6:00",
+        "수요일: AM 10:00 ~ PM 6:00",
+        "목요일: AM 10:00 ~ PM 6:00",
+        "금요일: AM 10:00 ~ PM 6:00",
+        "토요일: 휴무일",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "2024년 크리스마스에 루돌피눔 드보르작 홀에서 공연을 관람했습니다. 고풍스러운 외관과 화려한 내부 인테리어가 크리스마스 분위기와 어우러져 특별한 경험을 선사했습니다. 입장부터 좌석 안내까지 모든 운영이 체계적이었고, 관객들도 조용하고 예의를 갖춘 분위기라 공연에 더욱...",
+          "author": "UngBae Ben Kim",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "인생 최고의 연주를\n지리산골 함양의 다볕유스오케스트라 팀이 드보르작홀에서 열심히 준비한 공연을 하고 한국으로 돌아갑니다.\n멋진 연주홀 과 최고의 음향이 어우러져 또 하나의 연주기록을 남기고...\n전세계 대사140분이 함께한  1000여 객석과 함께하셔서 더욱 좋은 자리...",
+          "author": "양권재다볕빅밴드",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "체코 필하모닉 연주회가 주기적으로 있는 곳 같구요 공간에서 오케스트레이션의 소리는 정말 심금을 울리고 감동이었습니다^^",
+          "author": "Yong Jae Son",
+          "time": "2달 전"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pork's Mostecka",
+      "cat": "레스토랑",
+      "lat": 50.087506999999995,
+      "lng": 14.406056999999997,
+      "buzz": 74,
+      "area": "Malá Strana",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "10.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 10.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "고풍스러운 분위기의 깔끔하고 부담없는 식당에서 맥주, 와인, 칵테일을 마시며 돼지고기 요리를 즐길 수 있습니다.",
+      "summary": "고풍스러운 분위기의 깔끔하고 부담없는 식당에서 맥주, 와인, 칵테일을 마시며 돼지고기 요리를 즐길 수 있습니다.",
+      "websiteUri": "http://www.porks.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=10674845057986166516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 725 181 828",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~11:30",
+        "화요일: PM 12:00~11:30",
+        "수요일: PM 12:00~11:30",
+        "목요일: PM 12:00~11:30",
+        "금요일: PM 12:00~11:30",
+        "토요일: PM 12:00~11:30",
+        "일요일: PM 12:00~11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "직원이 매우 인종차별적이에요.\n처음에 들어가면 국적을 물어보는데 쓰는 언어에 맞는 메뉴판을 제공하기 위함이라고 포장하지만 실상은 그저 더욱 효율적인 인종차별을 위한 단계입니다.\n꼴레뇨하나와 맥주를 시켰습니다.\n맛은 평타이긴 하지만 특별하게 아주 맛있는 맛은 아니었고 이...",
+          "author": "YOONJEE SEO",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "친구 추천 받아서 온 곳인데 저희가 시킨 모든 음식이 맛있었어요. 꼴레뇨는 정말 꼭.ᐟ.ᐟ 드세요 겉바속촉의 정석.. 저 스프도 정말 맛있었고 감자샐러드도 기대 안 했는데 기대 이상으로 너무 맛있어서 순삭해버렸네요. 감자전도 바삭한게 다 맛있었어요~\n흑맥주 안 좋아해도...",
+          "author": "이수현",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "The food was really gooood! Def exceeded my expectations. Our server, Honza, also demonstrated an exceptional level of customer service.\n\n음식 너무 맛있고 서비...",
+          "author": "Cat",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "칸티나",
+      "cat": "레스토랑",
+      "lat": 50.0835041,
+      "lng": 14.4289189,
+      "buzz": 74,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "13.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 13.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.6점",
+          "time": "1d"
+        }
+      ],
+      "menu": "현지에서 조달한 육류와 디저트, 와인, 생맥주를 곁들인 음식을 선보이는 캐주얼하고 탁 트인 분위기의 식당입니다.",
+      "summary": "현지에서 조달한 육류와 디저트, 와인, 생맥주를 곁들인 음식을 선보이는 캐주얼하고 탁 트인 분위기의 식당입니다.",
+      "websiteUri": "https://www.kantyna.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=9349203207034510355&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 605 593 328",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:00",
+        "화요일: AM 11:30 ~ PM 11:00",
+        "수요일: AM 11:30 ~ PM 11:00",
+        "목요일: AM 11:30 ~ PM 11:00",
+        "금요일: AM 11:30 ~ PM 11:00",
+        "토요일: AM 11:30 ~ PM 11:00",
+        "일요일: AM 11:30 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "가격대비 왜 여길 와야하는지 이해 못하고 왔어요... 뼈다귀 번호표 주는거는 특이하게인증샷 .. 이정도 가격이면 어딜가도 이정도 퀄러티 음식에 더 좋은 식당을 갈수 있다고 생각합니다. 자리도 눈치 싸움으로 빈자리 나오면 앉아야 하고 음식도 일일이 가서 시켜야 하고요.....",
+          "author": "정성용sung chung",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "아무래도 특이한 주문방식이다 보니까 헷갈리기 쉬워거 긴장하고 방문했어요ㅜ 티본 스테이크는 오버쿸 되기는 했는데 맛있게 먹었습니다!\n분위기가 좋아서 나쁘지않았어요!저희는 2시쯤 방문한 것 같은데 웨이팅 없이 운 좋게 자리 바로 찾았어요!\n\n음료쪽 직원분이 매우 친절했고 ...",
+          "author": "다용",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "마지막날 아점으로 칸티나에 다녀왔어요.\n리뷰도 많아서 궁금했는데 육식맨 유투브에도 나왔던 곳이었다네요. 기대하며 방문함^^\n11시30분 오픈인데 근처 숙박에서 11시 체크아웃하고 오픈런했어요. 앞에 좌석이 조금 있어 앉아서 기다렸고 정각에 맞춰 입장했어요.\n돼지 슬라이...",
+          "author": "ez K",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Ribs of Prague - #1 Ribs & Pork Knuckle Restaurant",
+      "cat": "아메리칸",
+      "lat": 50.085282199999995,
+      "lng": 14.421147800000002,
+      "buzz": 70,
+      "area": "Melantrichova 5",
+      "price": "Kč",
+      "rating": "4.7",
+      "reviews": "7.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 7.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://ribsofprague.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=2123680721127799314&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 777 878 788",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:30 ~ PM 11:30",
+        "화요일: AM 11:30 ~ PM 11:30",
+        "수요일: AM 11:30 ~ PM 11:30",
+        "목요일: AM 11:30 ~ PM 11:30",
+        "금요일: AM 11:30 ~ AM 12:00",
+        "토요일: AM 11:30 ~ AM 12:00",
+        "일요일: AM 11:30 ~ PM 11:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "립을 주문했는데 손수 칼질하여 먹기 좋게 잘라주셨고 맛은 그동안 먹은 립 중 가장 맛있었습니다. 흑맥주는 당연히 최고였고, 추가로 시킨 양파 튀김 같은 것은 정말 바삭하고 양파의 단 향이 올라와 매우 맛있게 잘 먹었습니다. 프라하에 또 간다면 꼭 다시 들려서 먹어보고 ...",
+          "author": "김성미",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "맛있어요. 여자 두 명이서 배고픈 상태로 방문해서 꼴레뇨 500g + 립 1kg + 트러플 감튀 시켰는데 양이 너무 많아서 반 이상 남김... ㅜㅠ 너무 아까워서 지금도 남기고 온 음식이 아른거려요. 두 명이면 립 1kg만 시키거나 꼴레뇨 500g + 립 500g 하면...",
+          "author": "*",
+          "time": "4주 전"
+        },
+        {
+          "rating": 5,
+          "text": "정말 맛있습니다. 양파 튀김은 매콤 까르보나라 맛이 느껴지고 립은 1kg 주문 안 한 게 후회될 정도 맛있었으며 맥주는 말해 뭐해 아니겠습니까.\n\n립 맵기를 선택할 수 있는데 립 자체의 맛을 건드는 게 아닌 매운 소스를 따로 주는 형식인 것 같으니 너무 걱정하지 마시고...",
+          "author": "최동현",
+          "time": "3주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Havelská Koruna",
+      "cat": "레스토랑",
+      "lat": 50.085509599999995,
+      "lng": 14.4216261,
+      "buzz": 68,
+      "area": "Havelská 501",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč200",
+      "rating": "4.3",
+      "reviews": "17.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 17.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "굴라쉬, 고기 요리, 튀긴 치즈, 과일 만두 등의 지역 요리를 선보이는 깔끔한 식당입니다.",
+      "summary": "굴라쉬, 고기 요리, 튀긴 치즈, 과일 만두 등의 지역 요리를 선보이는 깔끔한 식당입니다.",
+      "websiteUri": "http://www.havelska-koruna.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=17512045758968464434&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 224 239 331",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 8:00",
+        "화요일: AM 10:00 ~ PM 8:00",
+        "수요일: AM 10:00 ~ PM 8:00",
+        "목요일: AM 10:00 ~ PM 8:00",
+        "금요일: AM 10:00 ~ PM 8:00",
+        "토요일: AM 10:00 ~ PM 8:00",
+        "일요일: AM 10:00 ~ PM 8:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "프라하 김밥 천국 같은 식당\n\n처음에 입장하면 종이를 줍니다. 그리고 들어 가서 자리를 잡은 다음 메뉴를 보고 정한 뒤 식판을 챙겨서 배식하는 쪽으로 갑니다. 직원에게 메뉴를 말하면 아까 받은 종이에 메뉴 번호를 적어 주고 옆으로 살짝 옮겨서 음식을 받는 방식입니다.\n...",
+          "author": "최동현",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "유명하다는 굴라쉬 등등 먹기위해 방문한곳.\n12시 전 방문추천.\n그 후에는 패키지 여행팀이랑 곁치면 끝장ㅋ\n\n1.들어가면 종이 한 장씩 줍니다.\n2.그 종이들고 안쪽으로 들어가면 메뉴 전광판이 있고 무얼 먹을지 정합니다.\n3.식판을 챙기고 점원한테 음식 사진이나 숫자알...",
+          "author": "김YJ",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "수요일 오전 11시 안돼서 갔는데 사람은 별로 없었습니당\n들어갈 때 종이 두장 받고 메뉴 고르면 점원이 머라머라 써줍니다 뭐라고 쓴지는 모르겟슴 그리고 먹고 나갈 때 그 종이주면 적혀있는대로 계산해줍니다.\n굴라시 매운맛 하나랑, 치즈튀김, 물 먹었는데 420 코루나 나...",
+          "author": "이진영",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK"
+    },
+    {
+      "name": "Výtopna Railway Restaurant",
+      "cat": "아메리칸",
+      "lat": 50.0802002,
+      "lng": 14.428560200000002,
+      "buzz": 67,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.1",
+      "reviews": "18.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.1 · 리뷰 18.2K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://vytopna.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=10806627385172482236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 775 444 554",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ AM 12:00",
+        "화요일: AM 11:00 ~ AM 12:00",
+        "수요일: AM 11:00 ~ AM 12:00",
+        "목요일: AM 11:00 ~ AM 12:00",
+        "금요일: AM 11:00 ~ AM 12:00",
+        "토요일: AM 11:00 ~ AM 12:00",
+        "일요일: AM 11:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "색 다른 경험의 맥주집\n맥주종류는 다양하지 않아요.\n기차가 서브하는 재미가 있지만 가격은 좀 사악합니다.\n프렌치후레이(감자튀김) 시켜도 케쳡은 별도 비용 내야합니다.",
+          "author": "KWANGSIK CHANG",
+          "time": "6달 전"
+        },
+        {
+          "rating": 4,
+          "text": "ㅎㅎㅎㅎ 기차가 음식을 싣고~  동심으로 데려다주는 잼나는 식당~~  그럼에도 음식이 맛있어요",
+          "author": "羨彬",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "버거는 고기패트가 들어간 종류로 추천드려요\n음료는 레모네이드 시키실때 드셔보시고 너무 단맛이 부족하면 종업원에게 말씀하시면 더 달게해주십니다.\n주차는 힘든곳입니다",
+          "author": "Tony Cho",
+          "time": "7달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Exhibition center Prague",
+      "cat": "레스토랑",
+      "lat": 50.1063741,
+      "lng": 14.4300188,
+      "buzz": 67,
+      "area": "Výstaviště 67",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "15.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 15.8K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sprawling exhibition hall and grounds including an aquarium, sports facilities &",
+      "summary": "Sprawling exhibition hall and grounds including an aquarium, sports facilities & a museum.",
+      "websiteUri": "https://www.navystavisti.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=3414820451959279490&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 702 128 232",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 11:00",
+        "화요일: AM 6:00 ~ PM 11:00",
+        "수요일: AM 6:00 ~ PM 11:00",
+        "목요일: AM 6:00 ~ PM 11:00",
+        "금요일: AM 6:00 ~ PM 11:00",
+        "토요일: AM 6:00 ~ PM 11:00",
+        "일요일: AM 6:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "비스타비스쩨. 여기는 한국의 엑스포나 벡스코처럼 박람회용 장소다. 전시회, 콘서트 문화 행사 등에 쓰이는 장소고 1891년에 설립되었단다. 그런데 방문 당시 거의 쓰이지 않는 곳처럼 보이더라. 정말 뭔 행사를 하긴하는 건지.. 이곳을 사용하지 않은지 꽤 오래되어 보이더...",
+          "author": "Dong Lee",
+          "time": "8년 전"
+        },
+        {
+          "rating": 4,
+          "text": "공사중인데 광장에서 행사도 하고 공연도 하나봐 이 날은 우크라이나 응원 행사가 있나봐. 안쪽으로는 작은 놀이동산인거 같아 지금은 공사중.",
+          "author": "Apple Allin",
+          "time": "3년 전"
+        },
+        {
+          "rating": 4,
+          "text": "건물이 예뻐요. 분수쇼는 돈 내고 구경해야하는 것 같아요.",
+          "author": "쑤",
+          "time": "10년 전"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "Arkády Pankrác",
+      "cat": "테이크아웃",
+      "lat": 50.0509485,
+      "lng": 14.4379605,
+      "buzz": 66,
+      "area": "Na Pankráci 86",
+      "price": "Kč",
+      "rating": "4.4",
+      "reviews": "10.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 10.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.arkady-pankrac.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=7961014136214506167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 225 111 119",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 9:00",
+        "화요일: AM 9:00 ~ PM 9:00",
+        "수요일: AM 9:00 ~ PM 9:00",
+        "목요일: AM 9:00 ~ PM 9:00",
+        "금요일: AM 9:00 ~ PM 9:00",
+        "토요일: AM 9:00 ~ PM 9:00",
+        "일요일: AM 9:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "보관함을 무료로 이용할 수 있으며, 비트코인 시스템도 엿볼 수 있어 흥미로운 장소였습니다. 체코 전문 레스토랑도정말 맛있었어요! 맨날 가서 먹을 것 같아요 :)",
+          "author": "한YJ",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "주차장이  어두움 그거말고는 괜찮음",
+          "author": "Younjeong Kim",
+          "time": "4년 전"
+        },
+        {
+          "rating": 4,
+          "text": "쇼핑센터가 아주 잘 정돈되어 있어요. 크리스마스 시즌 전인데도 평일에는 조용하네요. 올해 장식도 예뻐요. 아이들을 위한 멋진 볼거리(해파리 수족관)도 있어요. 지하철역이 공사 중이라 접근이 좀 어려워요.",
+          "author": "Katarina K.",
+          "time": "3달 전"
+        }
+      ],
+      "delivery": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "나세마소",
+      "cat": "레스토랑",
+      "lat": 50.0908655,
+      "lng": 14.426878900000002,
+      "buzz": 65,
+      "area": "Staré Město",
+      "price": "Kč",
+      "rating": "4.6",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 6.3K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.nasemaso.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=6156858937695005815&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 10:00",
+        "화요일: AM 11:00 ~ PM 10:00",
+        "수요일: AM 11:00 ~ PM 10:00",
+        "목요일: AM 11:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "완전맛있어요♡♡♡\n두시간 길거리,간식 투어(taste of Prague)신청해서 왔는데 맛있게먹었습니다^^ 햄버거집이라기보단 정육점에서 신선한고기를 파는곳입니다. 체코가이드분이 고기도 같은목장에서 잡는거고, 겨자도 같은곳에서 만드는 홈메이드라고했어요. 머스터즈사러 오후...",
+          "author": "JIYEON LEE",
+          "time": "1주 전"
+        },
+        {
+          "rating": 4,
+          "text": "저는 치즈버거를 주문했는데, 고기가 매우 신선하고 부드러워서 매우 담백한 맛으로 버거를 즐길 수 있었어요. 하지만 소고기 타르타르를 레어로 익힌 패티라서, 한국인들이 기대하는 육즙 터지는 맛은 아니었어요. 그냥 신선한 고기 자체에 집중된 맛이예요. 특별한 소스나 버터의...",
+          "author": "sarah park",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "🥩 Naše maso, Prague\n📍 [2025년 10월 방문 / Visited in October 2025]\n\n⸻\n\n★ 주문 & 분위기 / Order & Atmosphere\n\n4.0 / 5.0\n주문은 키오스크 또는 카운터에서 가능하다.\n오픈 시간인 오전 11시에...",
+          "author": "한유진",
+          "time": "4달 전"
+        }
+      ],
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "카페 사보이",
+      "cat": "카페",
+      "lat": 50.080971999999996,
+      "lng": 14.407299300000002,
+      "buzz": 59,
+      "area": "Vítězná 124/5",
+      "price": "Kč",
+      "rating": "4.3",
+      "reviews": "7.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 7.7K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "고급 카페 겸 레스토랑으로 화려한 목재 인테리어로 꾸며 체코슬로바키아 제1공화국이 떠오르게 합니다.",
+      "summary": "고급 카페 겸 레스토랑으로 화려한 목재 인테리어로 꾸며 체코슬로바키아 제1공화국이 떠오르게 합니다.",
+      "websiteUri": "http://cafesavoy.ambi.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=12077709969801474447&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 731 136 144",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "예약 꼭 하고가길바람\n이날 웨이트리스가 음료 2번 떨구는거 목격함 다들 바빠보이긴 했음. 케이크가 너무 늦게나와서 베이커리쪽 응시하고있었더니 우릴 보고있던 웨이터가 가서 주문서 보고 우리케이크 가져다 줌 ㄱㅅ하다\n\n그리고 컵 입 닿는 부분이 깨져있어서 원래 이러냐고 했...",
+          "author": "Hannah Smith",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "일요일 12시 방문 하였는데 대기 줄로 1시간을 기다려 음식을 먹을 수 있었습니다. 가급적 예약 하시길.\n조식 세트 메뉴를 먹었는데 맛은 아주 좋았으며 식당 내부 분위기, 직원들 친절도 모두 좋았습니다. 프라하 방문시 꼭 가보시길 추천 합니다~~^^",
+          "author": "이규원",
+          "time": "2달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식도 고급스럽고 맛도 좋습니다\n서비스도 좋고 편안합니다\n전체적으로 아주 격조높은 브런치카페입니다\n\n다만, 비싼 메뉴가격에\n10% VAT를 추가해야하고, 팁까지 고려한다면,\n결코 만만한 가격은 아닙니다",
+          "author": "Yunho Shin",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "CZK",
+      "priceLevel": 3
+    },
+    {
+      "name": "Manifesto Market Anděl",
+      "cat": "일식",
+      "lat": 50.0693051,
+      "lng": 14.4042358,
+      "buzz": 58,
+      "area": "Ostrovského 34",
+      "price": "Kč",
+      "priceRange": "Kč100~Kč700",
+      "rating": "4.4",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.manifestomarket.com/prague/andel/cs/",
+      "googleMapsUri": "https://maps.google.com/?cid=16997943365703292822&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 702 011 638",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 12:00~10:00",
+        "화요일: PM 12:00~10:00",
+        "수요일: PM 12:00~10:00",
+        "목요일: PM 12:00~10:00",
+        "금요일: PM 12:00~10:00",
+        "토요일: PM 12:00~10:00",
+        "일요일: PM 12:00~10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "7월 초에 방문했습니다. 힙한 분위기와 날씨를 즐길 수 있는 장소입니다.\n음악 소리가 흥겹고 분위기가 일단 너무 좋습니다.\n가운데 수영장이 있는데 성인 무릎도 안되는 깊이입니다. 수영하라고 있는 것이 아니라 주위로 앉아서 느낌 내는 곳이에요. 유럽 서양 형 누나들이 제...",
+          "author": "SHINCHUL KIM",
+          "time": "8달 전"
+        },
+        {
+          "rating": 3,
+          "text": "여기 핫한곳으로 유명해서 갔는데 사람이 없음 겨울이라 비수기라고 음식은 안먹고 나옴..",
+          "author": "김효복 (복태)",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "한국음식, 아시아 음식이 많은 푸드코트 같은 곳.\n한국 사장님들도 계신데 다른 곳의 한국 식당 사장님들이 너무 친절하셔서 친절도 면에는 아쉬웠지만 음식은 제대로 하시는 것 같아요. 유독 체코에 계신 한인 사장님들이 한식 진짜 제대로 하시는 듯해요!",
+          "author": "Asamaru",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "CZK",
+      "priceLevel": 2
+    },
+    {
+      "name": "그란디움 프라하",
+      "cat": "레스토랑",
+      "lat": 50.0822462,
+      "lng": 14.4298726,
+      "buzz": 56,
+      "area": "Nové Město",
+      "price": "Kč",
+      "rating": "4.4",
+      "reviews": "5.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 5.5K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "무료 조식 뷔페가 제공되며 스타일리시한 면 요리 레스토랑과 세련된 바를 갖춘 품격 있는 호텔입니다.",
+      "summary": "무료 조식 뷔페가 제공되며 스타일리시한 면 요리 레스토랑과 세련된 바를 갖춘 품격 있는 호텔입니다.",
+      "websiteUri": "http://www.hotel-grandium.cz/",
+      "googleMapsUri": "https://maps.google.com/?cid=7344892344000049311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+420 234 100 111",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "■ 로비(1층)가 아주 크고 좋다. 객실이 양쪽으로 펼쳐지는데 층마다 엘리베이터가 틀리므로 미리 꼭 확인하고 들어간다.\n\n■ 호텔에서 올드타운까지 15 분이면 충분히 들어갈 수 있고 올드타운 가는 길에 큰 슈퍼빌라가 있다.\n\n■ 객실에 무료물은 없고 냉장고 있고 커피포...",
+          "author": "cindy jung",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "기차역에서 도보10분내.\n열차타고 넘어오기 따좋은 위치!!\n호텔이커서 미로처럼 엘레베이터를 찾아서 타야되지만 그것만 빼면 좋은듯합니다!\n방문앞 문고리에 청소 하지말것! 해도 청소 해줍니다!\n귀중품은 꼭 가지고 다니세요!\n온수물 펑펑 잘나옵니다!!! 구광장하고도 가까워서...",
+          "author": "배선영",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "프라하 여행 동안 그란디움 프라하에서 친구 3명이 랑 함께 숙박했는데 정말 만족스러웠어요👍\n직원분들이 항상 친절하게 응대해 주시고, 체크인부터 체크아웃까지 모든 과정이 친절하고 깔끔했습니다✨\n객실도 깨끗하고 조용해서 편하게 쉴 수 있었어요.\n특히 조식이 정말 알찼어요...",
+          "author": "밍스님",
+          "time": "4달 전"
+        }
+      ],
+      "currency": "CZK",
+      "priceLevel": 2
+    }
+  ]
+}

@@ -1,0 +1,3042 @@
+{
+  "id": "seoul",
+  "name": "Seoul",
+  "nameKo": "서울",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:20:47.168Z",
+  "brief": [
+    "<strong>Bagel Land</strong> is the hottest in Seoul with Buzz 89. <strong>ungteori saenggogi - Hongdae Korean bbq restaurant</strong> (Buzz 86) and <strong>강남 돼지상회 무한리필 홍대점</strong> (Buzz 85) follow closely.",
+    "Hot zones in Seoul: Mapo-gu, 서교동 Mapo-gu, Jung District. <strong>8</strong> places with Buzz 80+.",
+    "Top category in Seoul: <strong>Korean</strong> (25 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Bagel Land",
+      "cat": "Bakery",
+      "lat": 37.555487299999996,
+      "lng": 126.92597669999999,
+      "buzz": 89,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "8.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 8.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://nybagel.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=8538013798553572912&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 9:00 PM",
+        "Tuesday: 8:30 AM – 9:00 PM",
+        "Wednesday: 8:30 AM – 9:00 PM",
+        "Thursday: 8:30 AM – 9:00 PM",
+        "Friday: 8:30 AM – 9:00 PM",
+        "Saturday: 8:30 AM – 9:00 PM",
+        "Sunday: 8:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A beautiful spot with lovely staff and a unique selection of bagels. I’ve never seen some of these flavours in bagels before - something for breakfast...",
+          "author": "Elliott",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The place is very cozy and offers a great variety of bagels, both sweet and savory. The prices vary depending on how elaborate the bagel is. The staff...",
+          "author": "Leone HP",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great bagels and bagel sandwiches! Been there twice so far on our trip. Nice chewy, soft bagel dough, and very tasty cream cheese. We've had the avoca...",
+          "author": "Abbey VanValkenburg",
+          "time": "a week ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "ungteori saenggogi - Hongdae Korean bbq restaurant",
+      "cat": "Korean",
+      "lat": 37.5550467,
+      "lng": 126.9235304,
+      "buzz": 86,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ungteori.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12693857427888256826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-324-9588",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Was looking for an affordable Korean barbecue experience in Seoul as a tourist and saw this place was quite popular. It is located upstairs and we wai...",
+          "author": "Leo Wang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "It's reasonably priced for an AYCE but the meat is a little tough. Wait staff are fairly helpful but not overly friendly. The seats by the window are ...",
+          "author": "Gavin Tay",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you're craving a satisfying Korean BBQ experience without breaking the bank, this hidden gem is a must-visit. The highlight of the meal was the por...",
+          "author": "Jakrin Chatchaipruk",
+          "time": "7 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "ungteori saenggogi - Hongdae (Korean bbq restaurant)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "강남 돼지상회 무한리필 홍대점",
+      "cat": "Korean",
+      "lat": 37.553538499999995,
+      "lng": 126.921178,
+      "buzz": 85,
+      "area": "서교동 Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 4.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.bestkoreanbbqrestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=17412798470258102235&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-322-8891",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 12:00 AM",
+        "Saturday: 11:30 AM – 12:00 AM",
+        "Sunday: 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Value price, but the lady staff could be more friendly and helpful to explain things to tourists. What I dont like is its pan gets burn quickly and no...",
+          "author": "Orange Juice",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This was my first meal in Korea! Yummy, and reasonably priced. The soy fried chicken was DELICIOUS!! Could have used a little more help from staff on ...",
+          "author": "Jaydee",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hands down the best fried chicken I’ve ever had! Even better, it’s at an all-you-can-eat BBQ, and the price is super affordable. Highly recommended!",
+          "author": "Keiko",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Myeongdong Korean BBQ Mongvely",
+      "cat": "Korean",
+      "lat": 37.561357,
+      "lng": 126.98441619999998,
+      "buzz": 84,
+      "area": "Jung District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.9",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 4.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 4.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.myeongdongkoreanbbqmongvely.com/korean-bbq-in-myeongdong-seoul",
+      "googleMapsUri": "https://maps.google.com/?cid=13913231649844752229&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-318-2688",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 AM",
+        "Tuesday: 11:30 AM – 2:00 AM",
+        "Wednesday: 11:30 AM – 2:00 AM",
+        "Thursday: 11:30 AM – 2:00 AM",
+        "Friday: 11:30 AM – 2:00 AM",
+        "Saturday: 11:30 AM – 2:00 AM",
+        "Sunday: 11:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great Korean BBQ experience in Myeongdong. Unlimited meats and unlimited side dishes with surprisingly good quality meat. The restaurant is spacious a...",
+          "author": "Mo Mrz",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "If you can see past the fact that it's a place filled with tourists and Westerners, Myeongdong Korean BBQ Mongvely is actually very decent for the pri...",
+          "author": "Flo Yeow",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Self service kind and it’s good because you get to choose what you want and how many do you want. Side dishes are also delicious, a lot of sauces and ...",
+          "author": "Andrei Taroma",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Taecho Korean BBQ",
+      "cat": "Korean",
+      "lat": 37.555346799999995,
+      "lng": 126.92384960000001,
+      "buzz": 82,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "rating": "5",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=16276303560204114824&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-2733-4590",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 – 11:30 PM",
+        "Saturday: 12:00 – 11:30 PM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Legit the best Hanwoo I've had in Hongdae. The 1++ meat is so tender it melts. The flame show & giant pepper mill make it such a fun experience! Highl...",
+          "author": "Elif Ryu",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The meat was grilled to perfection! Taste so good! Thanks to the young handsome server who served us. They are professional and has all the patience i...",
+          "author": "Kim KOH",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This Korean rib dish is an absolute standout, highly recommended for its premium quality and attentive service. The staff handles the entire grilling ...",
+          "author": "Kongb",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Korean BBQ Ilpyeon Deungsim Hongdae Main Branch",
+      "cat": "Korean",
+      "lat": 37.5562719,
+      "lng": 126.92437169999998,
+      "buzz": 80,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/ilpyeonhongdae",
+      "googleMapsUri": "https://maps.google.com/?cid=497448591080319403&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-6212-1092",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Tuesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Wednesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Thursday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Friday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Saturday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The beef here is incredibly fresh — from the beef tartare to every grilled cut. The quality of the meat and the precision of the cuts are superb, and ...",
+          "author": "Angelina Fong",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you want a chill but extremely good beefy place, this is the place to go. It’s a cosy little place, which you wouldn’t really know if you look at i...",
+          "author": "Gary Sim",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The perfect splurge meal while you’re in South Korea! We knew we wanted to go all out on a hanwoo beef meal and Ilpyeon Deungsim was right near where ...",
+          "author": "Allison Teng",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 4
+    },
+    {
+      "name": "Odarijip Ganjang Gejang",
+      "cat": "Korean",
+      "lat": 37.561379599999995,
+      "lng": 126.9834141,
+      "buzz": 80,
+      "area": "2F",
+      "price": "₩",
+      "priceRange": "₩30,000~₩50,000",
+      "rating": "4.7",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 5.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.odarijip.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8989477628759646476&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-8487-3663",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: 9:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Soy raw marinated crab!!!! This was something I had to try if I ever came to Korea. Back home, I loved eating this dish, and my Korean friend’s mom us...",
+          "author": "Kitty Phung",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Good!z\nGreat place for Korean marinated crab! The crab was fresh, flavorful, and perfectly seasoned. Every bite was rich and delicious. The staff were...",
+          "author": "thicha pt",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is definitely a must try when coming to Seoul. I can see why this place is so popular as they are very good in preparation of the fresh crabs and...",
+          "author": "Gabriel Aloysius",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Myeongdong Korean BBQ Ilpyeon Sirloin",
+      "cat": "Korean",
+      "lat": 37.5628485,
+      "lng": 126.9852722,
+      "buzz": 80,
+      "area": "Jung District",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 3.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/xMEpCyYT",
+      "googleMapsUri": "https://maps.google.com/?cid=2190281076076062816&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-6092-1092",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Tuesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Wednesday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Thursday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Friday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Saturday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ilpyeon is a must-visit for beef BBQ enthusiasts! The quality of their meat is top-notch; each cut is tender and packed with flavor. I especially love...",
+          "author": "Alexander Chau",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Premium Charcoal Grilling with Exquisite Service & Atmosphere\n\nI had an exceptional dining experience here, sampling four different cuts. If I had to ...",
+          "author": "Nom Journey",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "There was a waiting list as it does get full. We had Recommended Set which is good for two people. We were too full to finish the Beef with Bean paste...",
+          "author": "Daryl Calderon",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "JD BBQ",
+      "cat": "Korean",
+      "lat": 37.5349888,
+      "lng": 126.99176969999999,
+      "buzz": 79,
+      "area": "Yongsan District",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=10820981526891786177&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-790-1555",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 – 11:50 PM",
+        "Tuesday: 5:00 – 11:50 PM",
+        "Wednesday: 5:00 – 11:50 PM",
+        "Thursday: 5:00 – 11:50 PM",
+        "Friday: 5:00 – 11:50 PM",
+        "Saturday: 5:00 – 11:50 PM",
+        "Sunday: 5:00 – 11:50 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My friends and I came here after hearing about it on Tiktok and we had a great experience! Phyo helped us with handling the grill and cooked all of ou...",
+          "author": "Abby T",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was good and the customer service was great. Phyo is very helpful and approachable in serving and helping us with our order. He was also very...",
+          "author": "Raymart Lu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best BBQ i’ve been in Seoul! Meat is so juicy and tender. Staff is so nice, especially Ms. SU ☺️ She served us so well. Will recommend this...",
+          "author": "Anna Igot",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Golden Farm",
+      "cat": "Korean",
+      "lat": 37.5615565,
+      "lng": 126.98459039999999,
+      "buzz": 79,
+      "area": "Jung District",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "4.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 4.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://mgoldfarm.modoo.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=3510561002266614853&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-753-3536",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 4:00 AM",
+        "Tuesday: 11:00 AM – 4:00 AM",
+        "Wednesday: 11:00 AM – 4:00 AM",
+        "Thursday: 11:00 AM – 4:00 AM",
+        "Friday: 11:00 AM – 4:00 AM",
+        "Saturday: 11:00 AM – 4:00 AM",
+        "Sunday: 11:00 AM – 4:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We were looking for a place to try many traditional Korean dishes all at the same time. Yukhoe, raw octopus, marinated crab, cold noodles, and Korean ...",
+          "author": "Elroy Huynh",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This restaurant serves aged samgyeopsal. Ajitsuki Kalbi is also recommended. The staff speaks Japanese and provides attentive service. The restaurant ...",
+          "author": "Bom",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "came for a lunch on Sun. ordered 1++ beef & pork belly. beef was so tender & delicious…best dipped in salt (personal preference). food was grilles for...",
+          "author": "Wendy T",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "MUTAN Yeouido Storerestaurants",
+      "cat": "Chinese",
+      "lat": 37.5213125,
+      "lng": 126.92310119999999,
+      "buzz": 79,
+      "area": "Yeongdeungpo District",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 3.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/mutandining",
+      "googleMapsUri": "https://maps.google.com/?cid=15836726102432247420&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-6264-7775",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Mutan Yeouido for a Chinese food date. The restaurant is spacious and clean, which creates a comfortable and relaxed dining atmosphere.\n\nThe...",
+          "author": "mimi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We dined for the first time after seeing all the great reviews and can confirm that they are accurate. Food portions are huge and generous. The steak ...",
+          "author": "Kenneth H.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ah, this kind of Chinese cuisine is so rare…\nWe had the Toowoomba stir-fried jjambbong, steak truffle jajangmyeon, har gow, and menbosha, and every si...",
+          "author": "Hyewon Yoon",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "MUTAN Yeouido Store(restaurants)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Myeongdong Korean BBQ All You Can Eat Pig Company",
+      "cat": "Korean",
+      "lat": 37.565684999999995,
+      "lng": 126.9836699,
+      "buzz": 78,
+      "area": "Jung District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "2.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 2.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://kbbqpigcompany.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13609980154088069787&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-318-2990",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 2:00 AM",
+        "Tuesday: 11:30 AM – 2:00 AM",
+        "Wednesday: 11:30 AM – 2:00 AM",
+        "Thursday: 11:30 AM – 2:00 AM",
+        "Friday: 11:30 AM – 2:00 AM",
+        "Saturday: 11:30 AM – 2:00 AM",
+        "Sunday: 11:30 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Came twice during our 4 day trip. First dinner and lunch for a final meal before leaving for the airport and it was so amazing! Wish we could find the...",
+          "author": "Aaron Kam",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "When I first arrived to Korea, I went to a Korean BBQ in Busan and it was incredibly disappointing. This place was not. It was everything I hoped it w...",
+          "author": "Val",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came for a late night feast and wasn’t disappointed! More than enough of a selection of pork cuts for an AYCE grill experience.  Came with free unlimi...",
+          "author": "John P",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "BBQ Chicken Myeongdong Star",
+      "cat": "Restaurant",
+      "lat": 37.5634096,
+      "lng": 126.9834234,
+      "buzz": 78,
+      "area": "Jung District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 3.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bbq.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=17832103418243401104&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-318-8809",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:30 AM",
+        "Tuesday: 10:00 AM – 1:30 AM",
+        "Wednesday: 10:00 AM – 1:30 AM",
+        "Thursday: 10:00 AM – 1:30 AM",
+        "Friday: 10:00 AM – 1:30 AM",
+        "Saturday: 10:00 AM – 3:00 AM",
+        "Sunday: 10:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great Korean fried chicken in the heart of Myeongdong. The chicken was super crispy on the outside and juicy inside, and the flavour was excellent. Th...",
+          "author": "Mo Mrz",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stopped in on a Friday evening around 5 PM, and it was pretty empty... about an hour later, it was completely packed!\n\nOrder via tabletop kiosk. Self-...",
+          "author": "Jamie Oakland",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great BBQ spot experience in Myeong-dong on Sunday afternoon. The service was fast, the food was really good, and the meat was fresh and flavorf...",
+          "author": "AMIEL BAQUIAL",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "bogwangjung",
+      "cat": "Korean",
+      "lat": 37.533318099999995,
+      "lng": 126.99455150000001,
+      "buzz": 77,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "4.9",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 2.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/bogwangjung_official",
+      "googleMapsUri": "https://maps.google.com/?cid=16073354953576492639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-3648-3118",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 12:00 AM",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Bogwangjung (Bogwangjeong), located in the vibrant Itaewon district of Seoul, is a specialized samgyeopsal (pork belly) barbecue restaurant operated b...",
+          "author": "Drama Queen",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you want some fantastic Korean-BBQ look no further! The food is delicious, the chef gave perfect pointers (and offered other recommendations around...",
+          "author": "Michael Luisi",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had such a great time with my family here.\nIt was me and my brothers week of from navy, and before we returned, we had our last dinner together here...",
+          "author": "Haeook",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mibbedong",
+      "cat": "Japanese",
+      "lat": 37.562104399999996,
+      "lng": 126.92618399999999,
+      "buzz": 76,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.8",
+      "reviews": "3.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 3.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://mibbedong.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=1718281645744469179&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-4242-1881",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Saw this place on TikTok and I had to come here to try it!\n\n​The salmon tomato noodles were so refreshing. I really like how the dashi broth is elevat...",
+          "author": "Yi Ling",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "The atmosphere was very elevated yet cozy. The service was great we had very attentive servers. The tomato salmon noodles did not disappoint. I also r...",
+          "author": "April Jereza",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ordered the Salmon Noodles with Tomato Soup since it was so unique, and tasted absolutely amazing. The portion of salmon and tempura prawn served was ...",
+          "author": "Ian Shih",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hongs Zzuggumi",
+      "cat": "Seafood",
+      "lat": 37.556165,
+      "lng": 126.9260901,
+      "buzz": 75,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 3.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.hongsjjuggumi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13658268797453633347&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-325-7943",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Tuesday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Wednesday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Thursday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Friday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Saturday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM",
+        "Sunday: 12:30 – 2:00 AM, 11:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I absolutely loved this spicy stir-fried octopus restaurant! The octopus was fresh, chewy, and full of flavor. The spicy sauce was perfectly balanced—...",
+          "author": "Bill",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited this place twice while I was in Seoul, and that says everything! I absolutely loved the sauce — it was packed with flavor — and the fried ri...",
+          "author": "Grace Yong",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The octopus was just the best. Sweet, savory, and a little bit spicy, rich with gochujang paste. The fried rice that came after we finished the main d...",
+          "author": "Retna Christa",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dosan Butcher",
+      "cat": "Restaurant",
+      "lat": 37.5254495,
+      "lng": 127.0388214,
+      "buzz": 73,
+      "area": "Gangnam District",
+      "price": "₩",
+      "rating": "4.9",
+      "reviews": "2.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 2.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=18206185899349956992&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-546-9206",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Saturday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM",
+        "Sunday: 12:00 – 3:00 PM, 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely phenomenal Korean BBQ experience in Gangnam! The poke was incredibly tender and flavorful—the meets just melted in our mouths. Service was ...",
+          "author": "Leslie Cheung",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was a very good Korean BBQ experience, with their staff sharing with us the go-to sauce recommendation, which us, foreigners are unsure of. The foo...",
+          "author": "Damien Liu",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "By far, this is the best Korean BBQ that I had during my trip to Seoul, the meat is really good quality. Juicy, tender and the taste is good.\n\nI love ...",
+          "author": "Rafael AF",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Wangbijip Myeongdong Main store",
+      "cat": "Korean",
+      "lat": 37.5617081,
+      "lng": 126.98644589999998,
+      "buzz": 73,
+      "area": "Jung District",
+      "price": "₩",
+      "rating": "4.5",
+      "reviews": "4.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 4.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/wangbijib_official?igsh=MTBhZHVzcTRtNG83MA==",
+      "googleMapsUri": "https://maps.google.com/?cid=2655977031680275008&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-3789-1945",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 10:00 PM",
+        "Tuesday: 11:30 AM – 10:00 PM",
+        "Wednesday: 11:30 AM – 10:00 PM",
+        "Thursday: 11:30 AM – 10:00 PM",
+        "Friday: 11:30 AM – 10:00 PM",
+        "Saturday: 11:30 AM – 10:00 PM",
+        "Sunday: 11:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Saw this place online and had pretty high expectations. Overall, it was a decent experience, but the beef didn’t taste as amazing as I expected. I’m n...",
+          "author": "G A",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ever since I found this place in Sep 2023, it has become a must visit place for me. Coming here in the afternoon allows me to have time to myself and ...",
+          "author": "Huimin Kwok",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice restaurant to get my fix of grilled meats. The Korean beef was ready tender with just enough fat and the pork was really flavourful. The sid...",
+          "author": "ATZX",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pig Restaurant 2",
+      "cat": "Korean",
+      "lat": 37.53402,
+      "lng": 126.99326560000002,
+      "buzz": 72,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩70,000",
+      "rating": "4.9",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 1.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=2880683838828934574&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8118-7370",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 PM – 12:00 AM",
+        "Tuesday: 4:30 PM – 12:00 AM",
+        "Wednesday: 4:30 PM – 12:00 AM",
+        "Thursday: 4:30 PM – 12:00 AM",
+        "Friday: 4:30 PM – 12:00 AM",
+        "Saturday: 4:30 PM – 12:00 AM",
+        "Sunday: 4:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The pork here is incredibly good—so tender, juicy, and full of flavor. Every cut was perfectly prepared and grilled to perfection. What really made th...",
+          "author": "Robert Cajucom",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stumbled upon this restaurant when walking around and it was the best side quest find. The service is amazing and the staff are very friendly. They...",
+          "author": "Lisa Gu",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This has easily become our favorite restaurant in Seoul! Came by it purely by chance and was so worth it. The pork belly and pork steak were melt-in-y...",
+          "author": "Joey Geotina",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "BBQ Chicken & Beer Hongdae",
+      "cat": "Takeout",
+      "lat": 37.5562167,
+      "lng": 126.924507,
+      "buzz": 72,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.bbq.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1714359506610037136&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-336-7676",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 6:00 AM",
+        "Tuesday: 11:00 AM – 6:00 AM",
+        "Wednesday: 11:00 AM – 6:00 AM",
+        "Thursday: 11:00 AM – 6:00 AM",
+        "Friday: 11:00 AM – 6:00 AM",
+        "Saturday: 11:00 AM – 6:00 AM",
+        "Sunday: 11:00 AM – 6:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Best chicken I’ve ever had.\n\nWe shared the boneless 3-piece set and golden olive chicken and it was more than enough food. Good beer and good table sn...",
+          "author": "Emma",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Another great find of a restaurant with a really great vibe, excellent food and beer on tap. We tried the tteokbooki and spicy seasoned fried chicken....",
+          "author": "C Cummins",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tasty chicken with many flavours to choose, good side snacks and kind staff that also speaks English and helping you to choose if it’s your first time...",
+          "author": "사랑 시작했다따뜻한 아침처럼",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Korean bbq Yookmong Hongdae Main Store",
+      "cat": "Korean",
+      "lat": 37.5532162,
+      "lng": 126.92069420000001,
+      "buzz": 71,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "rating": "4.8",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/FY3yAWtF",
+      "googleMapsUri": "https://maps.google.com/?cid=1117157782665209597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-338-1142",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 12:00 AM",
+        "Tuesday: 11:30 AM – 12:00 AM",
+        "Wednesday: 11:30 AM – 12:00 AM",
+        "Thursday: 11:30 AM – 12:00 AM",
+        "Friday: 11:30 AM – 1:00 AM",
+        "Saturday: 11:30 AM – 1:00 AM",
+        "Sunday: 11:30 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "It’s a bit difficult to comment on the quality of the meat because the staff finished the BBq but didn’t inform us so that we left the meet on the ove...",
+          "author": "CCC",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "🔥 *Korean BBQ Restaurant Review – A Sizzling Experience Worth Repeating*\n\nDining at this Korean BBQ spot was an absolute delight from start to finish...",
+          "author": "Danny Chan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had such a great dinner here tonight. The meat was really fresh and well-marinated, and everything grilled perfectly. The staff were friendly and h...",
+          "author": "张艺镤",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hangong-Gan",
+      "cat": "Restaurant",
+      "lat": 37.56103280000001,
+      "lng": 126.9204141,
+      "buzz": 70,
+      "area": "Seoul",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 5 · 1.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/hangonggan",
+      "googleMapsUri": "https://maps.google.com/?cid=1656884683583274322&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-7223-4247",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:00 PM – 12:00 AM",
+        "Tuesday: Closed",
+        "Wednesday: 5:00 PM – 12:00 AM",
+        "Thursday: 5:00 PM – 12:00 AM",
+        "Friday: 5:00 PM – 12:00 AM",
+        "Saturday: 5:00 PM – 12:00 AM",
+        "Sunday: 5:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I came here on my first trip to Seoul a year ago, and I made sure to go back on my second trip! I LOVE the food here. Everything on the menu is perfec...",
+          "author": "Tyler Witt",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Hangong-Gan is an absolute hidden gem in Seoul. The flavors here are unlike anything I’ve tried before — bold, creative, and genuinely unique. We orde...",
+          "author": "AC Wic",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recently visited Hangong-Gan near Hongdae and had a fantastic dining experience. We ordered several dishes: the Schuan pepper chicken, the signature...",
+          "author": "Chris Doyle",
+          "time": "6 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seongsu Darak",
+      "cat": "Japanese",
+      "lat": 37.5398972,
+      "lng": 127.05621919999999,
+      "buzz": 70,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 2.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/xZVbsaFT",
+      "googleMapsUri": "https://maps.google.com/?cid=6861061915008956218&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-467-9197",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:15 PM",
+        "Tuesday: 11:30 AM – 9:15 PM",
+        "Wednesday: 11:30 AM – 9:15 PM",
+        "Thursday: 11:30 AM – 9:15 PM",
+        "Friday: 11:30 AM – 9:15 PM",
+        "Saturday: 11:00 AM – 9:15 PM",
+        "Sunday: 11:00 AM – 9:15 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Food was really good! We came here during peak lunch time on Sunday and there was a line but the wait time wasn’t that long! They give you menu and ta...",
+          "author": "wenny chao",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Came here after a long day of walking and exploring. Honestly I was not in the mood for anything heavy, but I’m so glad I came here! The entrance look...",
+          "author": "Vivian Zhou",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food here is great. I've been here twice and havent been disappointed either time. The line can sometimes be long, but it moves quickly. The servi...",
+          "author": "Alicia",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Saemaul Restaurant Hongdae Seogyo Branch",
+      "cat": "Korean",
+      "lat": 37.5561608,
+      "lng": 126.9258254,
+      "buzz": 69,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩50,000",
+      "rating": "4.7",
+      "reviews": "2.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 2.6K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4414453114557686660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-332-0120",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Tuesday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Wednesday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Thursday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Friday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Saturday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM",
+        "Sunday: 11:00 AM – 3:00 PM, 4:00 PM – 10:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Solid very nice K-BBQ spot in Seoul. The meat quality was good and everything was nicely prepared. The staff were helpful and kept things moving witho...",
+          "author": "Jasmin",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This K-BBQ restaurant is very lively and crowded but we managed to get our tables without much difficulty.  The service was fast Service iand the staf...",
+          "author": "CJ",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great overall experience and definitely worth the high rating. The restaurant is conveniently located in the Hongdae area and easy to find. The exteri...",
+          "author": "谢之韵",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Standard Bread",
+      "cat": "Cafe",
+      "lat": 37.5416751,
+      "lng": 127.0611416,
+      "buzz": 68,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.8",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.9K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/standardbread_official/",
+      "googleMapsUri": "https://maps.google.com/?cid=6902135054453307213&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8835-5508",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "#toast 552\n— popular Korean toast/ bread brand that is known for their highly customizable and flavourful French toast + toppings. this is a lot of br...",
+          "author": "nomkakaii",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow! Thats the best way to describe Standard Bread. The outside is super cute but it was November when we visited so we sat inside and it was warm and...",
+          "author": "Megan Yavoich",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The toast is incredibly fluffy and the burnt sugar on top is very crisp. The toppings all go well with the dish and it was super filling and warm. We ...",
+          "author": "niii",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Onion Seongsu",
+      "cat": "Cafe",
+      "lat": 37.5447328,
+      "lng": 127.0582091,
+      "buzz": 66,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.2",
+      "reviews": "3.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.instagram.com/cafe.onion/",
+      "googleMapsUri": "https://maps.google.com/?cid=16399518467326764911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 10:00 PM",
+        "Tuesday: 8:00 AM – 10:00 PM",
+        "Wednesday: 8:00 AM – 10:00 PM",
+        "Thursday: 8:00 AM – 10:00 PM",
+        "Friday: 8:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Cafe Onion offers a great variety of freshly baked bread, and most of the pastries taste really good. The space has a stylish, aesthetic vibe that att...",
+          "author": "FF2030",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Visited here early at about 8:30am on a Monday morning and it wasn’t too crowded.\n\nTried a range of breads for a group of 3 and unfortunately couldn’t...",
+          "author": "HJ",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We were there within two hours of its opening and the pastries we chose tasted fresh and complimented well with our coffee. I did not appreciate the a...",
+          "author": "J L",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Halal Korean Restaurant Home Cooked Meal Gim Soensaeng",
+      "cat": "Restaurant",
+      "lat": 37.5336795,
+      "lng": 126.98902179999999,
+      "buzz": 65,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "928",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 928 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/halalfoodkorea_official/",
+      "googleMapsUri": "https://maps.google.com/?cid=14997737598951929797&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-792-3731",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:00 PM",
+        "Tuesday: 11:30 AM – 9:00 PM",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 11:30 AM – 9:00 PM",
+        "Saturday: 11:30 AM – 9:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Honestly this is the best halal food I’ve had so far in Korea. We ordered Buldak Hansang and Jjukkumi Hansang, both were sooo good, super flavorful an...",
+          "author": "Henita Saulia Utari",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ate spicy Korean food and it was snowing at the back. So beautiful. Very nice food. Portion was huge. Price is affordable. Would come bk definitely. T...",
+          "author": "Syam",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "SUPPER FOOD AND SERVICE! We've been in Seoul for 2 days and not eaten much halal food, but compared to our options in Myeongdong, the food and price h...",
+          "author": "Faris Hadi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "nameOriginal": "Halal Korean Restaurant (Home Cooked Meal Gim Soensaeng",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Standard Bread",
+      "cat": "Bakery",
+      "lat": 37.5240398,
+      "lng": 127.03828069999999,
+      "buzz": 65,
+      "area": "Gangnam District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.9",
+      "reviews": "864",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 864 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/standard_bread_?igsh=YW9hZXkxYWdhNXI2",
+      "googleMapsUri": "https://maps.google.com/?cid=15891645070957262027&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71433-2096",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was really craving good bread, and this bakery was close to my location, so I decided to give it a try. I was honestly surprised by the menu. It’s n...",
+          "author": "Anika Helbling",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Standard Bread Dosan in Gangnam offers a spacious, multi-level cafe experience, perfect for tourists seeking a warm and cozy atmosphere that feels lik...",
+          "author": "Sumol",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wow!!! This place is magical and must visit. Every square inch of this brunch cafe is well thought out. The bakery and kitchen are beautiful and well ...",
+          "author": "Bo Leung",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Pungcheon Jangeoeel",
+      "cat": "Japanese",
+      "lat": 37.5595384,
+      "lng": 126.9215438,
+      "buzz": 64,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩30,000~₩40,000",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=8320266019169448813&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-332-8361",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Tuesday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Wednesday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Thursday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Friday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Saturday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM",
+        "Sunday: 11:30 AM – 3:30 PM, 4:30 – 10:20 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best meal I had in Seoul. I loved the freshly grilled eels straight up, with sauces and with vegetables. All the methods were nice. The grilling w...",
+          "author": "Rex Tan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Legit one of my favorite meals in Seoul!!! The food is fanastic. There’s only one thing on the menu—grilled eel, and it’s set to one per person. You d...",
+          "author": "Allison Teng",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Have reserved the table via Google in advance, we got a fast confirmation 👍from  the shop.\n\nThe shop's location was easy to access. We were here arou...",
+          "author": "connie chan",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "nameOriginal": "Pungcheon Jangeo(eel)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Odarijip Ganjang Gejang Gangnam Yeoksam",
+      "cat": "Korean",
+      "lat": 37.5024338,
+      "lng": 127.0369137,
+      "buzz": 62,
+      "area": "Gangnam District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩80,000",
+      "rating": "4.8",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=11994643318773259352&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-556-6769",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 AM",
+        "Tuesday: 9:00 AM – 2:00 AM",
+        "Wednesday: 9:00 AM – 2:00 AM",
+        "Thursday: 9:00 AM – 2:00 AM",
+        "Friday: 9:00 AM – 2:00 AM",
+        "Saturday: 9:00 AM – 2:00 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Hands down one of the best marinated crab experiences I've ever had! The Ganjang Gejang here is incredibly fresh, and the crab is so juicy. The signat...",
+          "author": "Ordinary Tor",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "“Ganjang Gejang at Odarijip” is what I heard.\n\nI first visited this restaurant in March and it was so delicious that I returned in December. It's a fa...",
+          "author": "Lan Dinh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The venue is a cute, intimate setting on the second floor of a building. Upon walking in, it already smells faintly of crab, but in a good way since I...",
+          "author": "Mary Luong",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Odarijip Ganjang Gejang Gangnam (Yeoksam)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ungteori Myeongdong Korean BBQ Restaurant All-you-can-eat BUFFET",
+      "cat": "Korean",
+      "lat": 37.562653399999995,
+      "lng": 126.98389089999998,
+      "buzz": 62,
+      "area": "Seoul",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ungteori.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6691846117134793139&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-9511-0020",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 11:00 AM – 11:00 PM",
+        "Wednesday: 11:00 AM – 11:00 PM",
+        "Thursday: 11:00 AM – 11:00 PM",
+        "Friday: 11:00 AM – 11:00 PM",
+        "Saturday: 11:00 AM – 11:00 PM",
+        "Sunday: 11:00 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is perfect if you’re craving all-you-can-eat Korean BBQ in the heart of Myeongdong. The meat quality was really good — juicy and fresh — an...",
+          "author": "Ronnel Arbutante",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Stopped by this samgyeopsal place in Myeongdong while exploring the area. The meat was good and really satisfied our cravings after a long day. Servic...",
+          "author": "Catherine Besana",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "just found this bbq place while walking at myeongdong. very good quality of meat. staff are also so friendly / accommodating. price is also affordable...",
+          "author": "Dana",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "nameOriginal": "Ungteori Myeongdong Korean BBQ Restaurant [All-you-can-eat] BUFFET | kbbq | 明洞 サムギョプサル 明洞美食 明洞五花肉 l AYCE 엉터리생고기 무한리필 명동점",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seowonjuk",
+      "cat": "Korean",
+      "lat": 37.5612462,
+      "lng": 126.98748330000001,
+      "buzz": 62,
+      "area": "Jung District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/seowonjuk",
+      "googleMapsUri": "https://maps.google.com/?cid=435237471328218988&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-776-0214",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 PM",
+        "Tuesday: 7:00 AM – 5:00 PM",
+        "Wednesday: 7:00 AM – 5:00 PM",
+        "Thursday: 7:00 AM – 5:00 PM",
+        "Friday: 7:00 AM – 5:00 PM",
+        "Saturday: 7:00 AM – 5:00 PM",
+        "Sunday: 7:00 AM – 2:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Good Congee, Good Value.\n\nIf you’re in myeongdong and you’re looking for a comforting breakfast/brunch, you’ve found the spot. Congee here, while a cl...",
+          "author": "Leon",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "You can pay using your Credit Card.\nクレジットカード支払い出来ます。\n\nTheir dish is sooooo Tasty. I really enjoy them. Because I tried an Abalone Portridge and a Mush...",
+          "author": "NoBrainNoGain おバカのB",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had the premium abalone porridge which was flavourful but light at the same time. Came in at 11.30am on a Monday and there's not much crowd. Don't thi...",
+          "author": "Nur Dianah",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Buchon Yukhoe Main Store",
+      "cat": "Korean",
+      "lat": 37.5703409,
+      "lng": 126.999913,
+      "buzz": 60,
+      "area": "Jongno District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.4",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://bcyukhoe.modoo.at/",
+      "googleMapsUri": "https://maps.google.com/?cid=3621053671024990226&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-2267-1831",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 9:00 PM",
+        "Tuesday: 10:00 AM – 9:00 PM",
+        "Wednesday: 10:00 AM – 9:00 PM",
+        "Thursday: 10:00 AM – 9:00 PM",
+        "Friday: 10:00 AM – 9:00 PM",
+        "Saturday: 10:00 AM – 9:00 PM",
+        "Sunday: 10:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I had a good lunch here, the place is clean and comfy. The service is good and fast.\n\nThe beef tartar is delicious, the bibimbab with beef tartar also...",
+          "author": "Rafael AF",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "When you walk to the front, you can add your Korean phone number or email (for foreigners) to save your spot in line, the last few times I went the wa...",
+          "author": "Sara Lam",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Didnt expect myself to like it but I did! Ordered the beef tartare bibimbap for 10000won which is very value for money in my opinion! The beef is not ...",
+          "author": "Huiyee",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yang Good",
+      "cat": "Korean",
+      "lat": 37.502069899999995,
+      "lng": 127.0347033,
+      "buzz": 60,
+      "area": "Seoul",
+      "price": "₩",
+      "rating": "4.6",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/yanggood/",
+      "googleMapsUri": "https://maps.google.com/?cid=2954651043773798610&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-567-7060",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 – 10:30 PM",
+        "Tuesday: 4:00 – 10:30 PM",
+        "Wednesday: 4:00 – 10:30 PM",
+        "Thursday: 4:00 – 10:30 PM",
+        "Friday: 4:00 – 10:30 PM",
+        "Saturday: 4:00 – 9:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food here is very amazing! I would 100% recommend it to my muslim friends because is halal. dare i say the best steak ever? The customer service i...",
+          "author": "ALISHA ZAIN",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yang Good, Gangnam, Seoul\n\nIf you're in Gangnam and looking for an exceptional Halal dining experience, Yang Good is a must-visit restaurant that trul...",
+          "author": "A. Ahmed",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yang Good – Halal BBQ 🍖\nIf you’re craving delicious halal Korean BBQ, Yang Good is the place to go! The food is absolutely mouthwatering, with perfec...",
+          "author": "Fayozbek Rustamov",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Isaac Toast & Coffee Myeongdong Cathedral",
+      "cat": "Restaurant",
+      "lat": 37.5629753,
+      "lng": 126.98548780000002,
+      "buzz": 59,
+      "area": "Jung District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.5",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/isaac.toast.mdong.cathedral",
+      "googleMapsUri": "https://maps.google.com/?cid=4318075545945437052&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-3789-2043",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 8:00 PM",
+        "Tuesday: 7:00 AM – 8:00 PM",
+        "Wednesday: 7:00 AM – 7:30 PM",
+        "Thursday: 7:00 AM – 8:00 PM",
+        "Friday: 7:00 AM – 8:00 PM",
+        "Saturday: 7:00 AM – 8:00 PM",
+        "Sunday: 7:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The items are big so you should come starving or share it with someone.  This is apparently super popular and I had to try it while visiting. It was g...",
+          "author": "Nicole B Garcia",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Excellent warm toast, especially in a cold winter morning! Nice crisp on the toast when eaten immediately yet warm and fluffy inside. Very simple food...",
+          "author": "chuanz",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "We got 16 and 24. The sandwiches were very sweet up to the point where you can barely taste the egg, cheese, or bacon. If you do not mind a sweet sand...",
+          "author": "K",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Saravanaa Bhavan - South Korea",
+      "cat": "Indian",
+      "lat": 37.535115,
+      "lng": 126.9942889,
+      "buzz": 58,
+      "area": "Itaewon-dong",
+      "price": "₩",
+      "priceRange": "₩10,000~₩70,000",
+      "rating": "4.8",
+      "reviews": "568",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 568 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running international chain serving up South Indian vegetarian dishes, incl",
+      "summary": "Long-running international chain serving up South Indian vegetarian dishes, including dosas.",
+      "googleMapsUri": "https://maps.google.com/?cid=11505604938449761093&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-792-7277",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:30 PM, 5:00 – 10:30 PM",
+        "Tuesday: 11:30 AM – 3:30 PM, 5:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 3:30 PM, 5:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 3:30 PM, 5:00 – 10:30 PM",
+        "Friday: 11:30 AM – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Saravanaa Bhavan in South Korea offers delicious, authentic South Indian flavors that truly stand out. The dosas are crisp and tasty, the sambar is ri...",
+          "author": "DGP",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Saravanaa Bhavan has been our savior for the past 5 days in Seoul. The team here has been spectacular. Specifically Ramanathan, Elumalai, Hakim, Aaroh...",
+          "author": "Madhuri Tripathi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "My Indian friend recommended this place, and although it was a bit hard to find because it’s on the clubbing street, on the 3rd floor, when my friend ...",
+          "author": "W",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shin Mi Kyung Hongdae Dakgalbi",
+      "cat": "Korean",
+      "lat": 37.5521114,
+      "lng": 126.9218974,
+      "buzz": 58,
+      "area": "Mapo-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://hongdaedak.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=4425035991011461468&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-2245-5222",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:30 PM",
+        "Tuesday: 11:00 AM – 10:30 PM",
+        "Wednesday: 11:00 AM – 10:30 PM",
+        "Thursday: 11:00 AM – 10:30 PM",
+        "Friday: 11:00 AM – 10:30 PM",
+        "Saturday: 11:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The dakgalbi was absolutely delicious and definitely lives up to the Reddit hype! I did notice there were more foreigners than locals dining here, but...",
+          "author": "Mung Fei “Boona”",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We experience wonderful hospitality at the restaurant. It's our first time trying this korean dish and honestly we didn't know what to do.\n\nThe owner,...",
+          "author": "Chris Dilong",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The best Dakgalbi I've ever had, absolutely bar none. Fast and friendly service, incredible food, if you're in Seoul it's a must visit! Can't wait to ...",
+          "author": "James Hamilton",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Plant Cafe Seoul Itaewon",
+      "cat": "Vegan",
+      "lat": 37.5331581,
+      "lng": 126.99421459999999,
+      "buzz": 58,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.6",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.plantcafeseoul.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13250703489899381877&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-749-1981",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing plant-based food with lovely at atmosphere. Definitely full of good vibes. We ordered the chickn and beans rice bowl and the chilli cheese bur...",
+          "author": "Kathy Xu",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I know it’s not a traditional Korean experience, but I needed some vegetables in my life after a week of travel. I got the hummus and tempeh salad bow...",
+          "author": "Endy",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is a neat little cafe with an eclectic atmosphere and good tunes/ taste in music. The staff is very inviting and friendly, and the food is delici...",
+          "author": "Thomas Cox",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "nameOriginal": "Plant Cafe Seoul (Itaewon)",
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yudak Story Dakhanmari Sinchon Branch",
+      "cat": "Restaurant",
+      "lat": 37.5570364,
+      "lng": 126.9374396,
+      "buzz": 57,
+      "area": "Seodaemun-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.7",
+      "reviews": "854",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 854 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.place.naver.com/restaurant/13440707?entry=plt",
+      "googleMapsUri": "https://maps.google.com/?cid=4849752447641546025&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-6012-9563",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 10:00 PM",
+        "Tuesday: 11:00 AM – 10:00 PM",
+        "Wednesday: 11:00 AM – 10:00 PM",
+        "Thursday: 11:00 AM – 10:00 PM",
+        "Friday: 11:00 AM – 10:00 PM",
+        "Saturday: 11:00 AM – 10:00 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "it was very delicous. i have never eaten like this. chicken was soo chewy and soup made my tongue cry. really recommend foriegners to vist and have a ...",
+          "author": "­이승완 / 학생 / 에너지자원공학과",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The steamed chicken is really delicious and very good to digest. The interior is super amazing, there are so many figures, signatures and pictures of ...",
+          "author": "강희우",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re looking for a good 닭한마리\nThis is the place.\nThere are Chinese and Japanese menu and they kindly explain how to eat properly.\nPlease add noodl...",
+          "author": "chloeee -",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gebang Sikdang Seongsu",
+      "cat": "Korean",
+      "lat": 37.5434558,
+      "lng": 127.05793279999999,
+      "buzz": 57,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩40,000~₩50,000",
+      "rating": "4.8",
+      "reviews": "401",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 401 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4983647170770325467&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-9834-1103",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM",
+        "Saturday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM",
+        "Sunday: 11:30 AM – 3:00 PM, 5:30 – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best staff. We arrived right before last order and they were so very accommodating! We got to have the best soy raw crab I’ve ever had. And the si...",
+          "author": "Dev N",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very high quality soy marinated dishes!  If you do love marinated seafood, this place has a lot of offers for you. Two types of marinated crab (Soy an...",
+          "author": "Savet Savetsomphob",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Delicious marinated crab in a modern minimalist setting. We tried the classic crab set and a crab bibimbap. Both were delicious but i actually prefer ...",
+          "author": "Van Bach",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Kyochon Pilbang",
+      "cat": "Restaurant",
+      "lat": 37.534071399999995,
+      "lng": 126.9938508,
+      "buzz": 56,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.7",
+      "reviews": "817",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 817 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://sites.google.com/view/kcpbofficial/",
+      "googleMapsUri": "https://maps.google.com/?cid=1287755977691684631&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-6263-1992",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 4:00 – 11:30 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 4:00 – 11:30 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 4:00 – 11:30 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 4:00 – 11:30 PM",
+        "Friday: 11:30 AM – 3:00 PM, 4:00 – 11:30 PM",
+        "Saturday: 11:30 AM – 11:30 PM",
+        "Sunday: 11:30 AM – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This is a great chicken spot. Hidden behind a large sliding door makes for a fun entrance. There is another hidden door once inside.\n\nChicken is super...",
+          "author": "Cason R",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Deserving of being known as having the best fried chicken in Seoul. Love how it's a speakeasy and the general vibe. Everything was delicious, and the ...",
+          "author": "Nancy",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Kyochon Pilbang is such a cute Speakeasy that everyone should make the time to visit!\n\nI came here in the middle of the week and thoroughly enjoyed my...",
+          "author": "Sher Nell",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "EID Halal Korean Food",
+      "cat": "Restaurant",
+      "lat": 37.533220400000005,
+      "lng": 126.99638899999998,
+      "buzz": 56,
+      "area": "Yongsan District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://m.facebook.com/eid.halal.korean.food/",
+      "googleMapsUri": "https://maps.google.com/?cid=17002588308757880747&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 70-8899-8210",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:30 AM – 9:00 PM",
+        "Tuesday: 11:30 AM – 9:00 PM",
+        "Wednesday: 11:30 AM – 9:00 PM",
+        "Thursday: 11:30 AM – 9:00 PM",
+        "Friday: 11:30 AM – 9:00 PM",
+        "Saturday: 11:30 AM – 9:00 PM",
+        "Sunday: 11:30 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The kimchi is so good and refillable. The waitress gave us a big second serving when we request for more. The ginseng chicken is served on a claypot s...",
+          "author": "Izzah Ibrahim",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "Walking distance from Itaewon Metro Station. If you are looking for authentic Korean food, this is the place to go. Korean chef with Malay staff.",
+          "author": "murtabakmurderers",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The juciest and halal bulgogi I've eaten. You'll enjoy every meal in there.\n\nAlthough it is generally open for walk-in customers, however, it would be...",
+          "author": "Aynex Andig",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Starbucks Seoul Wave Art Center",
+      "cat": "Cafe",
+      "lat": 37.5187312,
+      "lng": 127.00679589999999,
+      "buzz": 55,
+      "area": "Seocho District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.4",
+      "reviews": "1.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 1.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, l",
+      "summary": "Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+      "websiteUri": "http://www.starbucks.co.kr/",
+      "googleMapsUri": "https://maps.google.com/?cid=10295866168499012959&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 1522-3232",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 10:00 PM",
+        "Tuesday: 8:30 AM – 10:00 PM",
+        "Wednesday: 8:30 AM – 10:00 PM",
+        "Thursday: 8:30 AM – 10:00 PM",
+        "Friday: 8:30 AM – 10:00 PM",
+        "Saturday: 7:30 AM – 10:00 PM",
+        "Sunday: 7:30 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "So relax to watch the water flow while drinking coffee or tea. Enough parking spaces. Is not bad to come by the metro line 3 Gamwoo exit 4. 13 min wal...",
+          "author": "Oanie",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Beautiful Starbucks right at Han river with view of  Seoul tower.  Not too crowded on a Friday morning.  Relaxing vibes with spacious seating.  Food a...",
+          "author": "Ken Tan",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the most unforgettable Starbucks visits of my life!\n\nMe and my husband visited this floating Starbucks on the Han River during Lunar New Year 2...",
+          "author": "Elise_ Halliwell",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Gosame",
+      "cat": "Korean",
+      "lat": 37.5583636,
+      "lng": 126.93472810000002,
+      "buzz": 54,
+      "area": "Seodaemun-gu",
+      "price": "₩",
+      "priceRange": "₩10,000~₩20,000",
+      "rating": "4.5",
+      "reviews": "1.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://search.naver.com/search.naver?sm=tab_hty.top&where=nexearch&ssc=tab.nx.all&query=%EC%8B%A0%EC%B4%8C%EB%A7%9B%EC%A7%91+%EA%B3%A0%EC%82%BC%EC%9D%B4&oquery=%EC%8B%A0%EC%B4%8C+%EA%B3%A0%EC%82%BC%EC%9D%B4&tqi=iNBwdlqps8wssiUzPbGssssssdo-177208",
+      "googleMapsUri": "https://maps.google.com/?cid=17084871694208377700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-324-1403",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Tuesday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Wednesday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Thursday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Friday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Saturday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM",
+        "Sunday: 11:00 AM – 2:30 PM, 4:30 – 8:40 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Tried Gosame and really enjoyed it. The food was tasty and felt authentically Korean to my taste. Portions were generous and the set was a great deal ...",
+          "author": "nn nhna",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the famous restaurant for it’s mackerel. The fish was nice, probably not for everyone as the grilled fish (Korean style) is very simple, plain,...",
+          "author": "Tere - (heytheresia)",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Just like most restaurants in korea, one meal per person is required in here. If you’re not sure what to get, please order the mackerel. It was really...",
+          "author": "Henita Saulia Utari",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 1
+    },
+    {
+      "name": "Taeyang Gopchang Seongsu-dong",
+      "cat": "Korean",
+      "lat": 37.543399699999995,
+      "lng": 127.0546643,
+      "buzz": 54,
+      "area": "Seongsu-dong 2(i)-ga",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.8",
+      "reviews": "118",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 118 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://naver.me/GsjsLo7b",
+      "googleMapsUri": "https://maps.google.com/?cid=2499655330117919786&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71384-1648",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Rich and hearty gopchang stew in Seongsu\n\n🍲 Flavorful Gopchang Jeongol\nThe gopchang stew was rich, spicy, and comforting—perfect for a chilly evening...",
+          "author": "Kittipan Jongnamchaisakul (Kit)",
+          "time": "9 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A really lovely quiet restaurant, the staff were so kind and helpful, doing their best for us even though we didn’t speak any English! It’s a speciali...",
+          "author": "celine tee",
+          "time": "a year ago"
+        },
+        {
+          "rating": 5,
+          "text": "we bumped into this place, superb nice superb tasty. it gets busy starting at 5pm and this is a must try at seongsu",
+          "author": "Niles Ho",
+          "time": "a year ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Korean Bistro Mr.Ahn's Makgeolli",
+      "cat": "Restaurant",
+      "lat": 37.538580599999996,
+      "lng": 126.98740860000001,
+      "buzz": 53,
+      "area": "Yongsan District",
+      "price": "₩",
+      "rating": "4.6",
+      "reviews": "632",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 632 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/ahn.mak/",
+      "googleMapsUri": "https://maps.google.com/?cid=8175176985865071436&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-4592-3609",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 5:20 – 11:30 PM",
+        "Tuesday: 5:30 – 11:30 PM",
+        "Wednesday: 5:30 – 11:30 PM",
+        "Thursday: 5:30 – 11:30 PM",
+        "Friday: 5:30 – 11:30 PM",
+        "Saturday: 5:30 – 11:30 PM",
+        "Sunday: 5:30 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The experience is definitely worth a try. We went for their signature cutterfish fish and the 3 glass Makgeolli. Instead, I really enjoyed the small b...",
+          "author": "Jo Jasiele Ho",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Tried the Ahnmak Experience menu. The space is cramped & noisy, with long community-style tables, but the menu offers a well-curated tasting of craft ...",
+          "author": "L Chan",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I come up with this place on CatchTable. It is a modern Korean pub. You can order soju set, chongju set or makgeoli set with your food. We simply orde...",
+          "author": "Alfred Chan",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "뉴믹스커피 (New Mix coffee)",
+      "cat": "Cafe",
+      "lat": 37.5439611,
+      "lng": 127.0513053,
+      "buzz": 52,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩1~₩40,000",
+      "rating": "4.7",
+      "reviews": "204",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 204 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/newmixcoffee.kr",
+      "googleMapsUri": "https://maps.google.com/?cid=10685972495728647283&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 50-71486-2012",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 11:00 AM – 8:00 PM",
+        "Tuesday: 11:00 AM – 8:00 PM",
+        "Wednesday: 11:00 AM – 8:00 PM",
+        "Thursday: 11:00 AM – 8:00 PM",
+        "Friday: 11:00 AM – 8:00 PM",
+        "Saturday: 11:00 AM – 8:00 PM",
+        "Sunday: 11:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "New trending item in Korea! Worth the hype. Bought at Bukchon outlet, but decided to buy more at Seongsu outlet after since it was tasty & great as gi...",
+          "author": "T L",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "WOW! Soooooo good!!!!! If you’re looking for a cute quirky souvenir to bring back home, please consider buying this instant coffee! The store has free...",
+          "author": "Marta Mendes Cruz",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great coffee, can try the different coffee before making purchase, each box has 10 sachets",
+          "author": "Jerald Kng",
+          "time": "6 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cafe Comma & Yann Couvreur",
+      "cat": "Cafe",
+      "lat": 37.5211908,
+      "lng": 126.9288431,
+      "buzz": 51,
+      "area": "Yeongdeungpo District",
+      "price": "₩",
+      "priceRange": "₩1~₩10,000",
+      "rating": "4.6",
+      "reviews": "297",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 297 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://cafecomma.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11200611640073154929&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-780-1672",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 9:30 PM",
+        "Tuesday: 7:30 AM – 9:30 PM",
+        "Wednesday: 7:30 AM – 9:30 PM",
+        "Thursday: 7:30 AM – 9:30 PM",
+        "Friday: 7:30 AM – 9:30 PM",
+        "Saturday: 10:00 AM – 8:00 PM",
+        "Sunday: 10:00 AM – 8:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This coffee shop is an absolute gem. It is incredibly large and the interior decor is excellent (I would even say beautiful and stylish).\nCrucially, i...",
+          "author": "Patarachet S. (Earth)",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A massive cafe + bookstore. The ground floor is well lit up and bright and feels like a big book hall. There is a huge ㄷ shaped desk where people can ...",
+          "author": "Justin Everywhere",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "This is a café I used to visit a lot on weekdays!\nThe vibe and food are both great — no complaints there.\nJust a heads-up: it gets really crowded duri...",
+          "author": "Charles S (Boy of Fresh Fragrance.)",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yukjeon Sikdang",
+      "cat": "Korean",
+      "lat": 37.499055999999996,
+      "lng": 127.03494210000001,
+      "buzz": 50,
+      "area": "Gangnam District",
+      "price": "₩",
+      "priceRange": "₩10,000~₩60,000",
+      "rating": "4.4",
+      "reviews": "852",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 852 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15975422417533062614&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 2-3452-6373",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Tuesday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Thursday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Friday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Saturday: 11:30 AM – 3:00 PM, 5:00 – 10:30 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My first time visiting a Korean BBQ. This time I was with my \"school mates från KNU\". A lovely experience food wise :).\nThe restaurant is big and take...",
+          "author": "Sari Hänninen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Want a Korean bbq experience and food until your belly bursts.... go here! The stainless steel chopsticks were a bit tough to use , as compared to the...",
+          "author": "Valentino Seesahai",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is an excellent place for Korean BBQ. The meat was super fresh and cooked perfectly by the staff. The side dishes were tasty and the portions, ge...",
+          "author": "MD Nguyen",
+          "time": "9 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jogaedo",
+      "cat": "Seafood",
+      "lat": 37.5380415,
+      "lng": 127.05533770000001,
+      "buzz": 50,
+      "area": "Seongdong-gu",
+      "price": "₩",
+      "priceRange": "₩20,000~₩30,000",
+      "rating": "4.6",
+      "reviews": "265",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 265 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=12955860390190960278&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+82 10-4212-6471",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 4:00 PM – 12:00 AM",
+        "Wednesday: 4:00 PM – 12:00 AM",
+        "Thursday: 4:00 PM – 12:00 AM",
+        "Friday: 4:00 PM – 12:00 AM",
+        "Saturday: 3:40 PM – 12:00 AM",
+        "Sunday: 3:40 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This is a very famous seafood restaurants. All those clam, oysters, albalone a very fresh. All those people like order a beer and korean white  wine. ...",
+          "author": "irene wong",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Came at 3pm and managed to get in during the first seating, ingredients were very fresh. We ordered the 2pax set and the portion is generous. They wil...",
+          "author": "Elizabeth Soh",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "We arrived before 5pm with a full restaurant but no wait required. This restaurant is more of an interesting experience than a nice eatery. All fresh ...",
+          "author": "Z Z",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "KRW",
+      "priceLevel": 2
+    }
+  ]
+}

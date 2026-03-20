@@ -1,0 +1,1204 @@
+{
+  "id": "kathmandu",
+  "name": "Kathmandu",
+  "nameKo": "카트만두",
+  "lat": 27.7172,
+  "lng": 85.324,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:19:57.219Z",
+  "brief": [
+    "<strong>Local Thakali</strong>이(가) 카트만두에서 Buzz 87으로 가장 뜨겁습니다. <strong>Trisara</strong> (Buzz 82)과 <strong>재스퍼 레스토랑 & 바</strong> (Buzz 78)이 뒤를 잇고 있습니다.",
+    "카트만두의 핫존: Gairidhara, Lazimpat Rd 일대. Buzz 80 이상 <strong>2곳</strong>.",
+    "카트만두 인기 카테고리: <strong>레스토랑</strong> (5곳)."
+  ],
+  "restaurants": [
+    {
+      "name": "Local Thakali",
+      "cat": "레스토랑",
+      "lat": 27.717499300000004,
+      "lng": 85.3289087,
+      "buzz": 87,
+      "area": "Gairidhara",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.8",
+      "reviews": "5.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 5.9K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 5.9K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4208881029998684867&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 976-7320001",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 12:00",
+        "화요일: AM 10:00 ~ AM 12:00",
+        "수요일: AM 10:00 ~ AM 12:00",
+        "목요일: AM 10:00 ~ AM 12:00",
+        "금요일: AM 10:00 ~ AM 12:00",
+        "토요일: AM 10:00 ~ AM 12:00",
+        "일요일: AM 10:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "친절한 서비스 ! 한국인 입맛에도 잘맞아요! 한국어하는 남자직원분 고맙습니다! 다음에 또 올게요!",
+          "author": "하십니까안뇽",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "Staffs were friendly.\n맛있어",
+          "author": "nirmal lama",
+          "time": "6달 전"
+        },
+        {
+          "rating": 2,
+          "text": "구글 지도에서 4.8점이라는 높은 평점을 보고 기대를 안고 방문했는데, 정말 실망스러웠습니다. 솔직히 평점이 조작된 게 아닌가 싶을 정도로 음식과 서비스가 기대에 한참 못 미쳤습니다.\n치킨 툭파 (평점: 2/10): 진짜 툭파가 아니었습니다. 그냥 일반 카레에 면을 섞...",
+          "author": "Nirmal",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Trisara",
+      "cat": "레스토랑",
+      "lat": 27.7197113,
+      "lng": 85.3191604,
+      "buzz": 82,
+      "area": "Lazimpat Rd",
+      "price": "Rs",
+      "rating": "4.5",
+      "reviews": "6.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 6.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "꾸준한 인기 — 리뷰 6.5K건 돌파",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.trisaranepal.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12543376837683170023&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4510200",
+      "openNow": true,
+      "openingHours": [
+        "월요일: PM 12:00 ~ AM 12:00",
+        "화요일: PM 12:00 ~ AM 12:00",
+        "수요일: PM 12:00 ~ AM 12:00",
+        "목요일: PM 12:00 ~ AM 12:00",
+        "금요일: PM 12:00 ~ AM 12:30",
+        "토요일: PM 12:00 ~ AM 12:00",
+        "일요일: PM 12:00 ~ AM 12:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "너무 신나고 음식도 최고에요👍",
+          "author": "shin young Kim",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "극만두 맛있어요",
+          "author": "Sunita moktan",
+          "time": "7달 전"
+        },
+        {
+          "rating": 5,
+          "text": "최고급 레스토랑. 맛있는 음식. 좋은 분위기. 훌륭한 서비스. 좋은 음악. 넓은 주차 공간. 정말 좋아하는 곳입니다. 강력 추천합니다.",
+          "author": "Silver Lining",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 3
+    },
+    {
+      "name": "재스퍼 레스토랑 & 바",
+      "cat": "일식",
+      "lat": 27.7141684,
+      "lng": 85.31195319999999,
+      "buzz": 78,
+      "area": "P876",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.7",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.5K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jasperrestaurantthamel.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13034386467821876057&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 980-3050739",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ AM 1:00",
+        "화요일: AM 10:00 ~ AM 1:00",
+        "수요일: AM 10:00 ~ AM 1:00",
+        "목요일: AM 10:00 ~ AM 1:00",
+        "금요일: AM 10:00 ~ AM 1:00",
+        "토요일: AM 10:00 ~ AM 1:00",
+        "일요일: AM 10:00 ~ AM 1:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sometimes when I want to eat Nepalese set menu, I go to a restaurant with my daily routine. I reviewed it a year ago, saying, \"If kind employees come ...",
+          "author": "SANGKYU LEE",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "조금 골목안으로 들어가긴하지만 들어가서 자리에 앉으면 맛난 밥을 먹을수 있어요.\nGOAT SHANK 요거 부드럽고 같이 나오는 감자도 쫀쫀하게 맛나요!\n\nMOMO는 네팔식 만두인데 한국만두랑 전혀 다른점을 못느껴요 맛나요.\n매콤한 치킨도 한국생각나는 아는맛!",
+          "author": "Andrea Lee (Andanteconmoto)",
+          "time": "2년 전"
+        },
+        {
+          "rating": 5,
+          "text": "웨이터가 아주 친절하네요. 타멜에서 복잡한데 이 정도 조용한 곳은없는듯해요. 가격도 한국 물가 비하면 착해요.",
+          "author": "윤빛스튜디오",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jimbu Thakali by Capital Grill, Tangal",
+      "cat": "피자",
+      "lat": 27.7171654,
+      "lng": 85.330556,
+      "buzz": 78,
+      "area": "Chaata Ganesh",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.3",
+      "reviews": "6.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 6.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jimbuthakali.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5784408030257298118&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4537674",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 10:00 ~ PM 10:00",
+        "화요일: AM 10:00 ~ PM 10:00",
+        "수요일: AM 10:00 ~ PM 10:00",
+        "목요일: AM 10:00 ~ PM 10:00",
+        "금요일: AM 10:00 ~ PM 10:00",
+        "토요일: AM 10:00 ~ PM 10:00",
+        "일요일: AM 10:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "공식적인 오/만찬으로 적합한 장소입니다.\n정갈한 네팔음식을 맛볼 수 있고 타칼리가 시그니처입니다. 잔잔한 음악도 좋고 직원들 서비스도 좋습니다.",
+          "author": "SEJIN BANG",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "나는 달밧과 튀김등을 잘먹었는데..어르신들은 안좋아하심..ㅋㅋㅋ",
+          "author": "맨맛집",
+          "time": "6년 전"
+        },
+        {
+          "rating": 4,
+          "text": "달밧이 맛있어요\n세르파맥주가 호가든맥주와 향이 비슷하네요\n서비스 친철합니다",
+          "author": "으노리",
+          "time": "2년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Walnut Bistro - Restaurant in Kathmandu",
+      "cat": "피자",
+      "lat": 27.7306402,
+      "lng": 85.3272636,
+      "buzz": 75,
+      "area": "Do-Cha Marga",
+      "price": "Rs",
+      "rating": "4.7",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 3.0K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.7점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://walnutbistronepal.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7389056048689400311&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4510484",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 9:00 ~ PM 10:00",
+        "화요일: AM 9:00 ~ PM 10:00",
+        "수요일: AM 9:00 ~ PM 10:00",
+        "목요일: AM 9:00 ~ PM 10:00",
+        "금요일: AM 9:00 ~ PM 10:00",
+        "토요일: AM 9:00 ~ PM 10:00",
+        "일요일: AM 9:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Walnut Bistro in Panipokhari, Kathmandu is a pleasant place known for its good food and relaxing ambience. One of the best parts of this restaurant is...",
+          "author": "Raunak Maskay",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "나가르콧에서 체크아웃 후 점심으로 맛있는 음식을 기대하며 이곳에 왔습니다.\n월넛 비스트로는 훌륭한 음식으로 저희를 만족시켰습니다. 정말 맛있었고 즐거운 시간을 보냈습니다.\n자연스러운 인테리어와 차분한 분위기도 좋았습니다. 주차 공간도 넉넉했습니다.\n직원들은 친절하고 세...",
+          "author": "Rifat Mahmud",
+          "time": "1달 전"
+        },
+        {
+          "rating": 4,
+          "text": "음식은 맛있었어요. 가격 대비 만족스럽진 않았지만, 그래도 맛있었답니다.\n서비스는 훌륭했어요. 직원분들이 친절하고 도움이 많이 됐어요.\n날씨가 추워서 갔는데, 앉은 자리에서 조금 떨어진 곳에 난로가 있는 것 외에는 추위를 달랠 만한 게 별로 없었어요.\n이 부분은 개선하...",
+          "author": "Ranju Shrestha",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yala Cafe & Coffee Shop",
+      "cat": "채식",
+      "lat": 27.7123197,
+      "lng": 85.31144479999999,
+      "buzz": 74,
+      "area": "Kwabahal",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.8",
+      "reviews": "1.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.8 · 리뷰 1.7K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.8점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://yalacafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7238208510763618946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5367554",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:45 ~ PM 10:00",
+        "화요일: AM 7:45 ~ PM 10:00",
+        "수요일: AM 7:45 ~ PM 10:00",
+        "목요일: AM 7:45 ~ PM 10:00",
+        "금요일: AM 7:45 ~ PM 10:00",
+        "토요일: AM 7:45 ~ PM 10:00",
+        "일요일: AM 7:45 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "이곳 카페는 주로 식사를 메인으로 취급합니다. 실내공간뿐만 아니라 실외공간도 있습니다. 야외는 게스트하우스의 중정을 사용하기 때문에  분위기가 좋습니다. 아메리카노 맛은 쓴맛이 조금  강합니다.",
+          "author": "mo jeong",
+          "time": "4달 전"
+        },
+        {
+          "rating": 5,
+          "text": "친절도 서비스 분위기  모두 굿굿 음식도 아주괜찮았다  브런치에 나온 빵은  북유럽에서 먹던 아주퍽퍽한식빵이었다  한국식빵처럼 부드럽진않다 ㅋ 하지만  모두 만족했다",
+          "author": "이캐롯",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "종업원이 매우 친절.\n\n아메리카노도 매우 굿\n\n분위기도 잘 꾸며놓아서 좋음.\n\n벌레가 없어서 좋음.",
+          "author": "이상하",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Roadhouse Cafe",
+      "cat": "피자",
+      "lat": 27.7143996,
+      "lng": 85.31033289999999,
+      "buzz": 73,
+      "area": "Chaksibari Road",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs3,500",
+      "rating": "4.5",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.5 · 리뷰 3.4K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.5점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/roadhousecafenepal/?hl=en",
+      "googleMapsUri": "https://maps.google.com/?cid=5677810770351821659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5367885",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "식당이 유럽풍이고 멋지더군요.\n음식도 괜찮았어요.\n특히 피자가 맛이있어요.\n치킨랩도 맛있어요.",
+          "author": "Butterfly",
+          "time": "11달 전"
+        },
+        {
+          "rating": 5,
+          "text": "처음엔 피자가 좀 짠 거 같았는데 올리브유 뿌리라는 말 듣고 뿌렸더니 맛이 수직상승!!!! 개비싸지만 꼭 가보셈",
+          "author": "Jin Mudra",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "가격대는 있지만 피자맛있음. 체인점이라서 포카라에서 샹그리아 먹고 넘맛잇어서 여기서도 시켜봄. 포카라께 조금 더 맛있었던것 같은데. 그래도 맛있음. 다음에 가도 샹그리아 또 시킬거 같아요.",
+          "author": "이하영",
+          "time": "1년 전"
+        }
+      ],
+      "dineIn": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Purple Haze Rock Bar",
+      "cat": "바",
+      "lat": 27.7147936,
+      "lng": 85.310526,
+      "buzz": 73,
+      "area": "Paryatan Marg",
+      "price": "Rs",
+      "rating": "4.4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 3.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.4점",
+          "time": "1d"
+        }
+      ],
+      "menu": "대형 무대 미국 스타일 라이브 락 공연이 열리는 분주한 나이트클럽으로 음료와 춤을 즐길 수 있습니다.",
+      "summary": "대형 무대 미국 스타일 라이브 락 공연이 열리는 분주한 나이트클럽으로 음료와 춤을 즐길 수 있습니다.",
+      "websiteUri": "https://www.facebook.com/PurpleHazekathmandu/",
+      "googleMapsUri": "https://maps.google.com/?cid=8124082135790583011&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5910126",
+      "openNow": false,
+      "openingHours": [
+        "월요일: PM 7:00 ~ AM 1:30",
+        "화요일: PM 7:00 ~ AM 1:30",
+        "수요일: PM 7:00 ~ AM 1:30",
+        "목요일: PM 7:00 ~ AM 1:30",
+        "금요일: PM 7:00 ~ AM 1:30",
+        "토요일: PM 7:00 ~ AM 1:30",
+        "일요일: PM 7:00 ~ AM 1:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "#나마스떼 #네팔\n\n@goretotreks\n#감성트레킹 렛츠고!\n\n🔮🔮🔮🔮\n타멜거리에서 네팔 현지 밴드의 공연을 볼 수 있는\n아주 괜찮은 Rock bar\nBar라고 하기엔 규모가 상당히 크다!\n\n커버곡도 좋지만, 밴드의 자작곡이나 네팔 Rock을\n라이브로 듣는 ...",
+          "author": "Gundong Lee",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "호기심에 락바를 갔는데, 알바트로스라는 밴드가 있었다. 갔을땐 공연 준비중이긴했는데 사람들이 굉장히 많았다. 공연이 시작되고 뜨거운 열기에 땀이났다 ㅎ 다음날 찾아보니 네팔에 굉장히 유명한 밴드였다 가히 전설적이라 평되는 미국에서 투어도 했다고 나온다.\n그냥갔었는데 운...",
+          "author": "S.J. Kim",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "망설이지말고 가세요 주대 저렴. 노래 음향 최고입니다 한국에서도 찾기힘든 카트만두 명소",
+          "author": "신홍철",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fire And Ice Pizzeria",
+      "cat": "이탈리안",
+      "lat": 27.713779799999998,
+      "lng": 85.31350739999999,
+      "buzz": 73,
+      "area": "네팔 44600 카트만두 타멜",
+      "price": "Rs",
+      "priceRange": "Rs1,000~Rs1,500",
+      "rating": "4.3",
+      "reviews": "4.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 4.6K건",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "높은 평점 유지 — 4.3점",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.fireandicepizzeria.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=2265337188124440969&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5350210",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 11:00 ~ PM 11:00",
+        "화요일: AM 11:00 ~ PM 11:00",
+        "수요일: AM 11:00 ~ PM 11:00",
+        "목요일: AM 11:00 ~ PM 11:00",
+        "금요일: AM 11:00 ~ PM 11:00",
+        "토요일: AM 11:00 ~ PM 11:00",
+        "일요일: AM 11:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "카트만두에서 들려 볼만한 맛집으로\n꼭 추천되는 레스토랑.\n왜 이탈리아식 식당이 명소인지 모르겠으나,\n직접 들려보면 현지 사람들, 가족 단위의\n사람들이 많이 방문하는 걸 볼 수 있다.\n여행자들에게도 유명해서\n많은 사람들이 찾아가는 맛집이라고 한다.",
+          "author": "SHIN PD 신피디 (신피디)",
+          "time": "6달 전"
+        },
+        {
+          "rating": 3,
+          "text": "덥고 씨끄러워.\n테이블도 끈적끈적하고...\n\n직원들은 친절해.\n피자는 먹을만 하더라.\n비오는 날에 피자에 맥주 한잔 하세요.",
+          "author": "Butterfly",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "제법 괜찮습니다. 점심먹기 딱 좋았습니다.\n카프레제에 나오는 치즈는 제법 신선한 모짜렐라이고\n자른 방울토마토가 나오는데 괜찮았습니다\n\n피자는 맛있는 편입니다. 바로 조리해 나옵니다.\n트레킹중 롯지에서 먹었던 피자와는 비교하지 마십시오.\n제대로 해서 나옵니다.\n\n현지기준...",
+          "author": "jeong yeong jin",
+          "time": "3년 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 3
+    },
+    {
+      "name": "ALWAYS HAPPY FOOD VEG-VEGAN RESTAURANT",
+      "cat": "인도식",
+      "lat": 27.7151966,
+      "lng": 85.3085258,
+      "buzz": 69,
+      "area": "Near",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.9",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.9 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://alwayshappy.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=16616710829927063581&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5917643",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 9:30",
+        "화요일: AM 7:00 ~ PM 9:30",
+        "수요일: AM 7:00 ~ PM 9:30",
+        "목요일: AM 7:00 ~ PM 9:30",
+        "금요일: AM 7:00 ~ PM 9:30",
+        "토요일: AM 7:00 ~ PM 9:30",
+        "일요일: AM 7:00 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "카트만두 여행 중 이 놀라운 비건 식당에 방문했는데 정말 만족스러웠어요! 메뉴에 선택지가 너무 많아서 뭘 골라야 할지 고민했는데, 너무 맛있어서 떠나기 바로 다음 날 다시 한번 갔답니다.\n피자, 브루스케타, 부리토 랩, 샌드위치부터 음료, 에너지 볼, 아이스크림까지 다...",
+          "author": "Sukanya Talukdar",
+          "time": "2주 전"
+        },
+        {
+          "rating": 5,
+          "text": "⭐⭐⭐⭐⭐\n\n최근 **ALWAYS HAPPY FOOD – 채식 레스토랑**에 다녀왔는데, 처음부터 끝까지 정말 훌륭한 경험이었어요. 야채 모모, 졸 모모, 야채 툭파, 팜하우스 야채 피자, 멕시칸 블랙빈 라이스 랩, 야채 카다이, 파니르 카다이, 달 타드카, 밥, 야채...",
+          "author": "Akshay Patel",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "타멜에 있는 멋진 비건 맛집이에요.\n안뜰 좌석이 정말 마음에 들었어요. 바깥의 번잡함에서 벗어나 평화롭게 시간을 보낼 수 있었거든요. 직원분들도 너무 친절하고 세심하게 신경 써주셨고, 메뉴에는 먹음직스러운 음식들이 가득해서 뭘 골라야 할지 정말 고민됐어요! 결국 두 가...",
+          "author": "Wayne Horo",
+          "time": "2주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Apricus Garden Restaurant",
+      "cat": "카페",
+      "lat": 27.716211599999998,
+      "lng": 85.33259509999999,
+      "buzz": 69,
+      "area": "네팔 44600 카트만두 P88M+F2Q",
+      "price": "Rs",
+      "rating": "4.7",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.7 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.apricuscafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=3189545073768610336&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 976-1888741",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 10:00",
+        "화요일: AM 8:00 ~ PM 10:00",
+        "수요일: AM 8:00 ~ PM 10:00",
+        "목요일: AM 8:00 ~ PM 10:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 10:30",
+        "일요일: AM 8:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "온라인에서 본 아름다운 음식 사진들처럼 크리스마스 점심 식사 장소로 이곳을 선택했습니다. 도착했을 때 분위기는 처음에는 좋아 보였지만, 아쉽게도 좋은 점은 거기까지였습니다.\n자리에 앉고 보니 메뉴가 매우 한정적이었고, 온라인에 나와 있던 음식 중 상당수는 더 이상 제공...",
+          "author": "Stubbypasty1",
+          "time": "2달 전"
+        },
+        {
+          "rating": 5,
+          "text": "카페에서 정말 맛있는 아침 식사를 했어요. 음식도 너무 맛있었고, 직원분들도 친절하고 상냥했어요. 전반적으로 아주 좋은 경험이었어요. 자연을 사랑하는 분들께 꼭 추천드려요🌸",
+          "author": "Liza Maharjan",
+          "time": "1달 전"
+        },
+        {
+          "rating": 1,
+          "text": "2026년 새해 전날에 이곳에 갔었는데, 음식도 서비스도 최악이었어요. 다른 곳은 그나마 괜찮았는데 여기는 모든 게 다 형편없었어요. 야채 나초를 시켰는데 치킨 나초가 나왔어요. 뭐, 그럴 수도 있지 뭐. 그런데 팟타이도 시켰는데 정말 어이가 없었어요. 🤣 물 주는 ...",
+          "author": "Nimisha Khadka",
+          "time": "2달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ramada Encore by Wyndham Kathmandu Thamel",
+      "cat": "레스토랑",
+      "lat": 27.7167496,
+      "lng": 85.3091896,
+      "buzz": 66,
+      "area": "16 Z Street",
+      "price": "Rs",
+      "rating": "4.6",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upmarket hotel featuring eateries, a spa & a gym, plus a rooftop pool with mount",
+      "summary": "Upmarket hotel featuring eateries, a spa & a gym, plus a rooftop pool with mountain views.",
+      "websiteUri": "https://www.wyndhamhotels.com/en-uk/ramada/kathmandu-nepal/ramada-encore-kathmandu-thamel/overview?CID=LC:wmcic5n98gs1g0r:50652&iata=00093796",
+      "googleMapsUri": "https://maps.google.com/?cid=13126176809976823602&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4700601",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "네팔 카트만두 터멜 속에 은둔하듯 숨은.멋진 호텔\n네팔 현지 기준 아상으로 청결허고 음식도 최상. 특히 직원들의 밝고 친절한 표정이\n너무 감사한 시간이었음\n타멜 접근성 특히 뛰어남. 강추\nA wonderful hotel, quietly tucked away like a...",
+          "author": "형규김",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "타멜에서 하이엔드 서비스가 가능한 식사를 원한다면 이곳을 추천합니다\n\n하이엔드답게 가격은 한국 혹은 그 이상입니다만 종업원의 친절한 서비스와 수준있는 음식을 먹을수있습니다 경치도 매우좋아서 카트만두의 야경도 볼수있고 옥상의 수영장도 운치있습니다 무엇보다 타멜 한복판에 ...",
+          "author": "신홍철",
+          "time": "2년 전"
+        },
+        {
+          "rating": 4,
+          "text": "카투만두시내에있는 깨끗하고 이용 이 편리한 호텔,진입로 좁음 수영장등 편의시설도 좋고 조식도 무난함",
+          "author": "강영종",
+          "time": "3년 전"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Yangtaru Sekuwa Corner",
+      "cat": "바베큐",
+      "lat": 27.725476399999998,
+      "lng": 85.3501002,
+      "buzz": 66,
+      "area": "네팔 44600 카트만두 P9G2+52X",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "3.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 3.6K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://yangtaru.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=13865593980719308516&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4812110",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 8:00 ~ PM 11:00",
+        "화요일: AM 8:00 ~ PM 11:00",
+        "수요일: AM 8:00 ~ PM 11:00",
+        "목요일: AM 8:00 ~ PM 11:00",
+        "금요일: AM 8:00 ~ PM 11:00",
+        "토요일: AM 8:00 ~ PM 11:00",
+        "일요일: AM 8:00 ~ PM 11:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "최근 가족들과 함께 이 식당에 저녁 식사를 했는데, 전반적으로 아주 만족스러운 경험이었습니다. 세쿠와(일본식 꼬치구이) 종류는 대부분 맛있었지만, 특히 닭고기와 돼지고기 세쿠와는 완벽하게 조리되어 풍미가 가득해서 최고였습니다. 찹쌀떡도 정말 맛있어서 저녁 식사의 하이라...",
+          "author": "Sulochana Panta",
+          "time": "1달 전"
+        },
+        {
+          "rating": 3,
+          "text": "음식은 맛있고 선택의 폭도 넓으며, 가격도 다른 세쿠와 식당들과 비슷합니다. 다만 주차장부터 좌석까지 항상 사람이 많아서 주문하는 데만 한참을 기다려야 했습니다.",
+          "author": "Saksham Shrestha",
+          "time": "3달 전"
+        },
+        {
+          "rating": 5,
+          "text": "양고기 세쿠와는 제가 원했던 것보다 껍질이 약간 많았지만, 이렇게 훌륭한 식당을 운영하는 셰프와 사장님께 감사를 표하지 않을 수 없습니다. 감사합니다.",
+          "author": "Subigya Khatiwada",
+          "time": "4달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "European Bakery",
+      "cat": "베이커리",
+      "lat": 27.727823299999997,
+      "lng": 85.33425670000001,
+      "buzz": 63,
+      "area": "484 Lamatangin Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.3",
+      "reviews": "1.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 1.9K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/eurobakery7",
+      "googleMapsUri": "https://maps.google.com/?cid=15951739549488929946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4522047",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:15 ~ PM 7:45",
+        "화요일: AM 6:15 ~ PM 7:45",
+        "수요일: AM 6:15 ~ PM 7:45",
+        "목요일: AM 6:15 ~ PM 7:45",
+        "금요일: AM 6:15 ~ PM 7:45",
+        "토요일: AM 6:15 ~ PM 7:45",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "워낙 유명한 로컬 빵집이라 많은 설명은 필요없을것 같다.\n내가 먹어본 것들중에 마늘치즈빵과 쿠키류들이 아주 훌륭하다.\n특히 코코넛쿠키랑 땅콩비스킷을 강추한다.",
+          "author": "hea kyong song",
+          "time": "3년 전"
+        },
+        {
+          "rating": 5,
+          "text": "쿠키가 맛있는 곳\n터멜에서 좀 멀리 떨어져 있어 찾아가기 어렵지만 터멜에서 사먹는 것보다 이곳에서 사먹는것을 추천합니다",
+          "author": "디아미르",
+          "time": "10년 전"
+        },
+        {
+          "rating": 4,
+          "text": "빵은 맛있을런지 모르나 주인의 매너는...",
+          "author": "강호진",
+          "time": "8년 전"
+        }
+      ],
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "PUMPERNICKEL BAKERY",
+      "cat": "카페",
+      "lat": 27.714662099999998,
+      "lng": 85.31089109999999,
+      "buzz": 62,
+      "area": "Paryatan Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.4",
+      "reviews": "1.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.4K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://pumpernickel.com.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=18064107344014777442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 982-6045931",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:30 ~ PM 9:30",
+        "화요일: AM 6:30 ~ PM 9:30",
+        "수요일: AM 6:30 ~ PM 9:30",
+        "목요일: AM 6:30 ~ PM 9:30",
+        "금요일: AM 6:30 ~ PM 9:30",
+        "토요일: AM 6:30 ~ PM 9:30",
+        "일요일: AM 6:30 ~ PM 9:30"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "메뉴 가져다주시면서 물도 함께주시는거 완전호감\n포크나이프 보이는곳에서 한번 더 닦아주심 완전호감\n애플 머시기 맛있음. 생과일쥬스도 맛있음.",
+          "author": "김하진",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "PUMPERNICKEL BAKERY – 카트만두에서 만난 따뜻한 유럽식 베이커리\n\n네팔 카트만두의 중심가 **타멜(Thamel)**에 위치한 Pumpernickel Bakery는 아침 식사나 브런치를 즐기기에 완벽한 유럽식 베이커리입니다. 네팔에서 신선한 빵과 커피를 ...",
+          "author": "Gundong Lee",
+          "time": "1년 전"
+        },
+        {
+          "rating": 5,
+          "text": "타멜 거리 돌아다니다가 들어와서 쉬기 좋아요. 커피맛이 산뜻하고 바게뜨빵 맛집이에요(다른 빵은 아직 안먹어봤어요). 창문으로 막혀있어서 먼지 안들어오고 와이파이 잘됩니다. 화장실도 몹시 깨끗해요. 층마다 직원들이 상주하면서 물을 따라줍니다. 1층에서 주문하면 테이블까지...",
+          "author": "Eun-ji Park",
+          "time": "1달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "WanderThirst Hostel",
+      "cat": "바",
+      "lat": 27.717106599999997,
+      "lng": 85.30695899999999,
+      "buzz": 59,
+      "area": "Kaldhara Marg",
+      "price": "Rs",
+      "rating": "4.6",
+      "reviews": "588",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.6 · 리뷰 588건",
+          "time": "1d"
+        }
+      ],
+      "menu": "Casual dorms & rooms in a low-key hostel offering a restaurant & a game room, pl",
+      "summary": "Casual dorms & rooms in a low-key hostel offering a restaurant & a game room, plus a tattoo studio.",
+      "googleMapsUri": "https://maps.google.com/?cid=3754734459954526785&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4984434",
+      "openNow": true,
+      "openingHours": [
+        "월요일: 24시간 영업",
+        "화요일: 24시간 영업",
+        "수요일: 24시간 영업",
+        "목요일: 24시간 영업",
+        "금요일: 24시간 영업",
+        "토요일: 24시간 영업",
+        "일요일: 24시간 영업"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "직원들이 정말 친절하게 대해줬어요. 하룻밤씩 예약했는데도 같은 방에 묵을 수 있도록 예약을 변경해 주셨어요. 객실 가격과 조식은 정말 만족스러웠어요! 전반적으로 직원들의 세심한 배려와 배려에 정말 감사했어요. 다음에 카트만두에 가면 꼭 다시 올 거예요!",
+          "author": "Ben Wenger",
+          "time": "4달 전"
+        },
+        {
+          "rating": 4,
+          "text": "방은 깨끗하고 좋았으며 와이파이도 잘 됐습니다. 11월에 방문했는데, 비교적 인기 있는 시기임에도 불구하고 투숙객은 있었지만 분위기는 그다지 활기차지 않았습니다. 주로 현지인들이 바와 정원 주변에 모여 있어서 다른 여행객들과 만나 어울리기가 어려웠습니다.",
+          "author": "Daxter Roanoke",
+          "time": "1달 전"
+        },
+        {
+          "rating": 5,
+          "text": "객실은 깨끗했지만, 조금 좁다는 점이 아쉬웠습니다. 아침 식사는 정말 훌륭했어요! 계란, 토스트, 커피 등이 제공되는 뷔페식 아침 식사였습니다. 직원들도 친절했고요. 이 가격에 이 정도면 확실히 별 5개짜리 호텔입니다.",
+          "author": "Ruben Overduin",
+          "time": "1달 전"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "4Stories",
+      "cat": "레스토랑",
+      "lat": 27.715412399999998,
+      "lng": 85.30901759999999,
+      "buzz": 59,
+      "area": "Saat Ghumti Marg",
+      "price": "Rs",
+      "priceRange": "Rs500~Rs1,000",
+      "rating": "4.4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.4 · 리뷰 1.1K건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.instagram.com/4stories.np/",
+      "googleMapsUri": "https://maps.google.com/?cid=6970374769270151595&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 980-8790813",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ AM 2:00",
+        "화요일: AM 7:00 ~ AM 2:00",
+        "수요일: AM 7:00 ~ AM 2:00",
+        "목요일: AM 7:00 ~ AM 2:00",
+        "금요일: AM 7:00 ~ AM 2:00",
+        "토요일: AM 7:00 ~ AM 2:00",
+        "일요일: AM 7:00 ~ AM 2:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "지인에게 추천받아서 총 2번 다녀옴, 2층은 분위기 좋더라고요. (전 두번 자 1층에서 먹음) 음료가 저렴한 편도 아닌데 맛도 그저 그렇습니다. 직원들도 친절한건지 잘 모르겠어요...",
+          "author": "김마첸",
+          "time": "3주 전"
+        },
+        {
+          "rating": 4,
+          "text": "일단 분위기가 겁나 좋아요. 햇살이 따스한 테라스 자리에 앉으면 더 좋을 것 같아요. 카페라떼 마셨는데 조금 밍밍해서 그저그랬어요. 섹시 치킨 모모는 포장해서 먹었는데 웬만한 모모 맛집 보다 맛있었어요!",
+          "author": "Somday쏨데이",
+          "time": "1년 전"
+        },
+        {
+          "rating": 4,
+          "text": "커피마심.\n분위기는 네팔같지않고 나름 동남아스러움.\n라떼 한잔 마셨고 맛도 괜찮았음.",
+          "author": "Butterfly",
+          "time": "11달 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dhuku Sports Hub",
+      "cat": "카페",
+      "lat": 27.731403999999998,
+      "lng": 85.3350155,
+      "buzz": 53,
+      "area": "4 Lamingtan Marg",
+      "price": "Rs",
+      "rating": "4.3",
+      "reviews": "876",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4.3 · 리뷰 876건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.facebook.com/dhukufutsal",
+      "googleMapsUri": "https://maps.google.com/?cid=10073276028899730384&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-4535832",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 6:00 ~ PM 9:00",
+        "화요일: AM 6:00 ~ PM 9:00",
+        "수요일: AM 6:00 ~ PM 9:00",
+        "목요일: AM 6:00 ~ PM 9:00",
+        "금요일: AM 6:00 ~ PM 9:00",
+        "토요일: AM 6:00 ~ PM 9:00",
+        "일요일: AM 6:00 ~ PM 9:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "카트만두에서 가장 오래된 풋살 경기장 중 하나로, 현재는 수영장, 피트니스 센터, 작은 레스토랑까지 모두 같은 시설 안에 있습니다. 주차 공간도 넉넉합니다. 음식은 아직 먹어보지 못했지만, 수영장은 깨끗하고 보통 사람들이 적당히 붐비는 편입니다. 풋살 경기나 상쾌한 수...",
+          "author": "Deepak Pokhrel",
+          "time": "9달 전"
+        },
+        {
+          "rating": 3,
+          "text": "딸아이와 함께 집 근처에 있는 이 수영장에 수영하러 갔어요. 아이들용 수영장과 어른들용 수영장이 따로 있어서 좋았습니다. 수영장 구역도 넓고 저희가 갔을 때는 사람이 많지 않아서 편안하게 즐길 수 있었어요.\n\n단점은 화장실에서 냄새가 좀 났다는 거예요. 꼭 개선해야 할...",
+          "author": "Sajeeb Chand",
+          "time": "8달 전"
+        },
+        {
+          "rating": 5,
+          "text": "어렸을 때부터 다녔던 곳이에요. 학교/집에서 많은 추억을 쌓았던 곳이죠. 정말 넓어서 5인제 축구를 하기에 좋고, 지금은 수영장까지 있어요. 솔직히 더 좋은 건, 음식도 맛있고, 풋살도 정말 잘해요.",
+          "author": "Vision “Gng” Moehdel",
+          "time": "3달 전"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Gardens Panipokhari",
+      "cat": "레스토랑",
+      "lat": 27.7304191,
+      "lng": 85.3277308,
+      "buzz": 46,
+      "area": "네팔 44600 카트만두 P8JH+44W",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "323",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 323건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14333646479557466161&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+977 1-5400080",
+      "openNow": true,
+      "openingHours": [
+        "월요일: AM 7:00 ~ PM 10:00",
+        "화요일: AM 7:00 ~ PM 10:00",
+        "수요일: AM 7:00 ~ PM 10:00",
+        "목요일: AM 7:00 ~ PM 10:00",
+        "금요일: AM 7:00 ~ PM 10:00",
+        "토요일: AM 7:00 ~ PM 10:00",
+        "일요일: AM 7:00 ~ PM 10:00"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "제 생일을 여기서 축하했는데, 정말 아름답고 기억에 남는 밤이었어요. 반짝이는 조명과 따뜻한 히터가 어우러진 아늑한 야외 공간은 마치 마법 같은 분위기를 자아냈어요. 친밀하고 우아하면서도 특별한 날을 기념하기에 완벽한 장소였죠. ✨\n\n음식은 정말 최고였어요. 신선하고 ...",
+          "author": "Jenisha Khadka",
+          "time": "3주 전"
+        },
+        {
+          "rating": 5,
+          "text": "파니포카리에 위치한 더 가든스는 카트만두에서 가장 다채로운 식사 경험을 제공하는 곳 중 하나로, 한 건물 안에 다양한 음식점이 모여 있습니다. 이러한 특징 덕분에 가족, 친구, 그리고 각기 다른 음식 취향을 가진 다양한 그룹에게 안성맞춤입니다. 한 가지 음식에만 만족할...",
+          "author": "Siddhartha Maharjan",
+          "time": "2달 전"
+        },
+        {
+          "rating": 3,
+          "text": "이곳은 기준을 세우려고 노력하는 것처럼 보입니다. 하지만 개선해야 할 점이 많습니다. 생맥주는 기대에 미치지 못하고, 음식은 너무 기름지고 샐러드에는 불필요한 드레싱이 많습니다. 서비스도 교육이 필요해 보입니다. 재밌는 건 식기에 화려한 장식이 달려 있다는 점입니다! ...",
+          "author": "Michelle Brown",
+          "time": "1주 전"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "NPR",
+      "priceLevel": 2
+    },
+    {
+      "name": "CHABAHIL PLAZA",
+      "cat": "카페",
+      "lat": 27.716973399999997,
+      "lng": 85.34727509999999,
+      "buzz": 44,
+      "area": "Chowk Ring Rd",
+      "price": "Rs",
+      "rating": "4",
+      "reviews": "55",
+      "signals": [
+        {
+          "src": "google",
+          "text": "평점 4 · 리뷰 55건",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.facebook.com/bhindyainvestment/",
+      "googleMapsUri": "https://maps.google.com/?cid=6411458731463549667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": false,
+      "openingHours": [
+        "월요일: AM 6:00~10:00",
+        "화요일: AM 6:00~10:00",
+        "수요일: AM 6:00~10:00",
+        "목요일: AM 6:00~10:00",
+        "금요일: AM 6:00~8:30",
+        "토요일: AM 7:30~10:00",
+        "일요일: 휴무일"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "우리 임무는 이 거울 미로의 문을 찾는 것이었는데, 결국 서로를 찾게 되었네요 😂 가끔 거울에 부딪히기도 했고요. 😂\n\n장난꾸러기라면, 가까운 사람들과 함께 가는 것도 정말 재밌을 거예요.\n\n안전을 위해 미로에 들어가기 전에 장갑과 ​​신발 커버를 제공해 줘요.\n\n...",
+          "author": "prashreeti wasti",
+          "time": "4년 전"
+        },
+        {
+          "rating": 3,
+          "text": "아직 완성되지 않았어요. 두 층을 확인했는데 실망해서 그냥 나갔어요.",
+          "author": "ferus habitus",
+          "time": "6년 전"
+        },
+        {
+          "rating": 5,
+          "text": "주차장, 푸드코트, 여러 은행, 의류 매장, 심지어 헬스장까지 갖춘 좋은 곳입니다. 너무 좋아서 제 스튜디오도 여기로 옮겼어요. 재미 삼아 거울 미로도 있답니다. 조용하고 평화로운 분위기 덕분에 사무실을 차리기에도 딱 좋은 곳이에요.",
+          "author": "Santu Lama",
+          "time": "2년 전"
+        }
+      ],
+      "currency": "NPR",
+      "priceLevel": 2
+    }
+  ]
+}

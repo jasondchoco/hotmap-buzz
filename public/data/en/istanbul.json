@@ -1,0 +1,1822 @@
+{
+  "id": "istanbul",
+  "name": "Istanbul",
+  "nameKo": "이스탄불",
+  "lat": 41.0082,
+  "lng": 28.9784,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:44.336Z",
+  "brief": [
+    "<strong>Hafiz Mustafa 1864</strong> is the hottest in Istanbul with Buzz 93. <strong>Hidden Garden Restaurant Sultanahmet</strong> (Buzz 92) and <strong>Swissôtel The Bosphorus Istanbul</strong> (Buzz 92) follow closely.",
+    "Hot zones in Istanbul: Muradiye Cd. No:51, Peykhane Cd. No: 14/A, Acısu Sk. NO 19. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Istanbul: <strong>Restaurant</strong> (17 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Hafiz Mustafa 1864",
+      "cat": "Cafe",
+      "lat": 41.0146292,
+      "lng": 28.9756182,
+      "buzz": 93,
+      "area": "Muradiye Cd. No:51",
+      "price": "₺",
+      "rating": "4.7",
+      "reviews": "44.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 44.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 44.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Long-running confectioner offering traditional Turkish sweets & pastries, plus c",
+      "summary": "Long-running confectioner offering traditional Turkish sweets & pastries, plus coffee & tea.",
+      "websiteUri": "http://www.hafizmustafa.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14439014763428210842&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 527 66 54",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A favorite place in Istanbul to enjoy truly authentic baklava and traditional desserts. Established in 1864, this place is known for producing some of...",
+          "author": "T O",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We are regular customers of Hafiz Mustafa.\nWe always purchase the best quality Turkish delight from here for our loved ones and close friends.\n\nYes th...",
+          "author": "Ergun Sahillioglu",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We loved our first visit so much, we came back the very next day! This place is absolutely fantastic.\n\nThe food is incredible—authentic, rich in flavo...",
+          "author": "Ismail Tahir",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hidden Garden Restaurant Sultanahmet",
+      "cat": "Italian",
+      "lat": 41.006749,
+      "lng": 28.972428200000003,
+      "buzz": 92,
+      "area": "Peykhane Cd. No: 14/A",
+      "price": "₺",
+      "rating": "4.9",
+      "reviews": "19.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 19.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://mshiddengarden.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7888635187240714086&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 534 927 53 47",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 12:00 AM",
+        "Tuesday: 11:00 AM – 12:00 AM",
+        "Wednesday: 11:00 AM – 12:00 AM",
+        "Thursday: 11:00 AM – 12:00 AM",
+        "Friday: 11:00 AM – 12:00 AM",
+        "Saturday: 11:00 AM – 12:00 AM",
+        "Sunday: 11:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "A really good food experience at the hidden garden. The food tasted good. The price is high but the service is very quick. We tried different vegetari...",
+          "author": "Pramod Srikanth",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Appetizers - Calamari 20/10 They served it freshly fried with a soft interior. Among the best calamari that I’ve had in Istanbul so far. Hummus 8/10 D...",
+          "author": "Yolander N. Graham (London Budget Decor)",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "My wife and I dined here based on the recommendation of our hotel.  We ordered hummus but they didn’t give us any bread.  Good lentil soup.  The arugu...",
+          "author": "Jon W",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Swissôtel The Bosphorus Istanbul",
+      "cat": "Restaurant",
+      "lat": 41.041164099999996,
+      "lng": 28.997678699999998,
+      "buzz": 92,
+      "area": "Acısu Sk. NO 19",
+      "price": "₺",
+      "rating": "4.8",
+      "reviews": "20.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 20.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 20.3K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sleek property with a rooftop pool & restaurant, plus a spa with steam rooms & s",
+      "summary": "Sleek property with a rooftop pool & restaurant, plus a spa with steam rooms & saunas.",
+      "websiteUri": "https://www.swissotel.com/hotels/istanbul/?goto=fiche_hotel&code_hotel=A5D2&merchantid=seo-maps-TR-A5D2&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=10569281872888422686&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 326 11 00",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "From the moment I stepped into the hotel, I was deeply moved by the warm hospitality. I especially remember the gentleman at the entrance who expresse...",
+          "author": "javien",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "It’s our first time in Istanbul and also first time staying at the Swissotel. The hotel is beautiful and service has been incredible. We loved the Exe...",
+          "author": "Angie Kape",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My wife and I stayed at the Swissotel in early February, and it was, without question, the finest hotel experience we have ever had. Every detail, fro...",
+          "author": "Harold Hayes",
+          "time": "4 weeks ago"
+        }
+      ],
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Garden 1897 Restaurant",
+      "cat": "Restaurant",
+      "lat": 41.0040252,
+      "lng": 28.9725597,
+      "buzz": 91,
+      "area": "Şht. Mehmetpaşa Sok. No5",
+      "price": "₺",
+      "rating": "4.9",
+      "reviews": "18.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.9 · 18.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.9",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional small plates & mains served in a relaxed venue with a garden & a ter",
+      "summary": "Traditional small plates & mains served in a relaxed venue with a garden & a terrace.",
+      "websiteUri": "https://www.garden1897.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=188482892400899963&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 530 186 23 59",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:30 PM – 12:00 AM",
+        "Tuesday: 12:30 PM – 12:00 AM",
+        "Wednesday: 12:30 PM – 12:00 AM",
+        "Thursday: 12:30 PM – 12:00 AM",
+        "Friday: 12:30 PM – 12:00 AM",
+        "Saturday: 12:30 PM – 12:00 AM",
+        "Sunday: 12:30 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Amazing experience. Beautiful environment. Friendly and lovely staff and waiters. Took care of us from the beginning. We were served complimentary oli...",
+          "author": "Aeimen Khalid",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Emre and the rest of the staff were really welcoming and attentive. The shrimp casserole was delicious but the pide was just ok. Their lemonade was go...",
+          "author": "Mio Voisin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Perfect first impression of Istanbul restaurants. The main is the food and its great. Big portions and very tasty. And the service is wonderful also. ...",
+          "author": "nick vidman",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Vefa Bozacisi",
+      "cat": "Cafe",
+      "lat": 41.0153183,
+      "lng": 28.9584202,
+      "buzz": 89,
+      "area": "Vefa Cd. No:66",
+      "price": "₺",
+      "priceRange": "₺1~₺200",
+      "rating": "4.6",
+      "reviews": "19.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 19.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 19.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Local specialties are highlighted in a quaint, architectural setting of wood & d",
+      "summary": "Local specialties are highlighted in a quaint, architectural setting of wood & distressed marble.",
+      "websiteUri": "http://www.vefa.com.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=4218153185282937204&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 519 49 22",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I was walking on this street and saw many people standing in the row in spite of the rain. I thought this must be so special. So I deciden to follow t...",
+          "author": "Ibrahim Hussein",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "There are places in Istanbul where food isn’t just food — it’s memory, ritual, and quiet continuity. Vefa Bozacısı is one of those places.\n\nTucked int...",
+          "author": "Papi Valmond",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "A very authentic spot in Fatih. One of those places where you can actually feel the history in the walls. Even the boza they serve has its own charact...",
+          "author": "Jan",
+          "time": "3 months ago"
+        }
+      ],
+      "takeout": true,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Seven Hills Restaurant",
+      "cat": "Restaurant",
+      "lat": 41.0063995,
+      "lng": 28.979704299999998,
+      "buzz": 84,
+      "area": "Tevkifhane Sk. No:8 Kat:3",
+      "price": "₺",
+      "rating": "4.5",
+      "reviews": "16.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 16.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 16.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Relaxed rooftop venue featuring classic meat & seafood dishes, plus views of the",
+      "summary": "Relaxed rooftop venue featuring classic meat & seafood dishes, plus views of the Hagia Sophia.",
+      "websiteUri": "https://www.sevenhillsrestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15231512255602351114&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 534 522 37 93",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 8:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "My Stay at SEVEN HILL HOTEL, Istanbul\n\nI had the pleasure of staying at SEVEN HILL HOTEL for 7 days, and it was truly an unforgettable experience. Fro...",
+          "author": "Gheith Najjar",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely a YES for the experience.\nFirst of all the price. It is kinda worth noticing that the view and the service are both good enough for what I ...",
+          "author": "長良崚輔",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "The staff were friendly and supportive, and the place itself was okay — nothing special. The food was acceptable but not outstanding.\n\nTo be fair, I d...",
+          "author": "Aya Rezk",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "TRY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Baran Et Mangal",
+      "cat": "Restaurant",
+      "lat": 41.0174737,
+      "lng": 28.954802399999995,
+      "buzz": 82,
+      "area": "İmam Niyazi Sk. 4/A",
+      "price": "₺",
+      "rating": "4.4",
+      "reviews": "17.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 17.5K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 17.5K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Heaping plates of traditional Turkish comfort food are served at this unpretenti",
+      "summary": "Heaping plates of traditional Turkish comfort food are served at this unpretentious BBQ restaurant.",
+      "websiteUri": "https://baranetmangal.com.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=2957930066576691041&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 532 164 55 72",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This restaurant is one of the most well-known spots in Istanbul, famous for its expertly cooked meat dishes. The menu offers distinctive options with ...",
+          "author": "Rasha Abdulkarim",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Authentic food, the most delicious chicken Shish Tawook I have ever tasted in Istanbul.\nIndoor seating area and outdoor street seating. Service is fas...",
+          "author": "Rania K",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic lamb kebabs and dishes, the kaburga sis was the highlight, zirh kebab was the perfect blend of lamb tail fat and meat. Warning: they dont se...",
+          "author": "Erbil Yaman",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Olden 1772",
+      "cat": "Restaurant",
+      "lat": 41.014831099999995,
+      "lng": 28.974293499999998,
+      "buzz": 76,
+      "area": "Mimar Vedat Sk. No:3",
+      "price": "₺",
+      "rating": "4.5",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://olden1772.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16037890440581073840&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 544 401 17 72",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Olden 1772 and had a very enjoyable experience overall. The setting is one of the restaurant’s strongest features — a beautiful high-ceiling...",
+          "author": "Ahmed Al Ashram",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had to visit this restaurant during our stay in Istanbul!! I made reservations about 6 weeks before our trip to make sure we could eat there without...",
+          "author": "Alex Fayas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We booked the private Magic Room at Olden 1772 for our wedding dinner, and it was amazing! Imge helped us with everything since we booked and was very...",
+          "author": "Reem Assi",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "İBB Haliç Sosyal Tesisleri",
+      "cat": "Restaurant",
+      "lat": 41.0281959,
+      "lng": 28.9570947,
+      "buzz": 75,
+      "area": "Yavuz Sultan Selim",
+      "price": "₺",
+      "priceRange": "₺200~₺400",
+      "rating": "4.2",
+      "reviews": "12.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 12.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://tesislerimiz.ibb.gov.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12818465578364646068&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 4441034",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 8:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "İBB Haliç Social – I’ve tried this restaurant twice. It’s very calm despite being quite busy. The dishes are very good, and the prices are very reason...",
+          "author": "Adib Kem",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing for everything 🤩\nA wonderful restaurant in every way, from the location to the very kind and professional staff, the good food and the very g...",
+          "author": "Amany Mahmoud (Dr.Amany)",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "İBB Haliç Sosyal Tesisleri is a gorgeous spot and was the perfect choice for a lovely dinner.\nThe concept of “sosyal tesisleri” in Istanbul is amazing...",
+          "author": "Evgeny K",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nusr-Et Steakhouse Kapalıçarşı",
+      "cat": "American",
+      "lat": 41.0103267,
+      "lng": 28.9699294,
+      "buzz": 74,
+      "area": "Molla Fenari",
+      "price": "₺",
+      "rating": "4.3",
+      "reviews": "10.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 10.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Swanky spot for meat-centric Turkish fare from a chef with a flamboyant serving ",
+      "summary": "Swanky spot for meat-centric Turkish fare from a chef with a flamboyant serving style.",
+      "websiteUri": "https://www.nusr-et.com.tr/distinctive-venues/istanbul-kapalicarsi.12.aspx?&utm_source=google+business+profile&utm_medium=organic&utm_content=gbp+link+website&utm_creative_format=gbp+link+website&business_id=3948759482052314539",
+      "googleMapsUri": "https://maps.google.com/?cid=2524439955070571433&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 512 01 36",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 – 11:30 PM",
+        "Saturday: 12:00 – 11:30 PM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Visited Nusr-Et next to the Grand Bazaar and overall it was a very good experience. The location is excellent — perfect stop after walking around the ...",
+          "author": "Michał Pszczoła",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited Nusr-Et Steakhouse Kapalıçarşı (Sandal Bedesteni) today with my family, and the experience was outstanding from start to finish.\n\nFrom the m...",
+          "author": "Razaul Hoque",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "​I had a solid experience here, even if the location felt a bit out of the way. The restaurant is tucked into a slightly odd spot, but once you step i...",
+          "author": "Alina Rana",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 4
+    },
+    {
+      "name": "CVK Park Bosphorus Hotel Istanbul",
+      "cat": "Bar",
+      "lat": 41.0349711,
+      "lng": 28.988404499999998,
+      "buzz": 73,
+      "area": "İnönü Cd. No: 8",
+      "price": "₺",
+      "rating": "4.5",
+      "reviews": "6.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Posh rooms & suites in a scenic getaway offering a rooftop pool, a spa & 3 resta",
+      "summary": "Posh rooms & suites in a scenic getaway offering a rooftop pool, a spa & 3 restaurants.",
+      "websiteUri": "http://www.cvkhotelsandresorts.com/tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=6072957387832910397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 377 88 88",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had an absolutely wonderful 5 day stay at the CVK earlier this month. This was our second time there, the hotel is in a wonderful location, only a ...",
+          "author": "Stephanie",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "CVK was my last stop, and it was the perfect way to end the journey.\nA truly beautiful hotel—spacious, luxurious, and thoughtfully designed. Just sitt...",
+          "author": "Arwa Al Saber",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Next to Taksim located in a quiet side street. Perfect location for exploring.\nMy room locked out to the beautiful Bosporus river. The breakfast buffe...",
+          "author": "Mala R.",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Çeşme Bazlama Kahvaltı Nişantaşı 1",
+      "cat": "Restaurant",
+      "lat": 41.0490609,
+      "lng": 28.995236199999997,
+      "buzz": 73,
+      "area": "Osman F. Seden Sk. No:8",
+      "price": "₺",
+      "rating": "4.3",
+      "reviews": "9.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 9.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.bazlamakahvalti.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=14744920430237891361&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 951 06 91",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 5:00 PM",
+        "Tuesday: 9:00 AM – 5:00 PM",
+        "Wednesday: 9:00 AM – 5:00 PM",
+        "Thursday: 9:00 AM – 5:00 PM",
+        "Friday: 9:00 AM – 5:00 PM",
+        "Saturday: 9:00 AM – 5:00 PM",
+        "Sunday: 9:00 AM – 5:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We visited this place for breakfast during our trip to Turkey, and it truly exceeded our expectations. The food was outstanding — fresh, high quality,...",
+          "author": "maria pentag",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "had an absolutely amazing experience at Bazlama Kahvaltı Nişantaşı!\nTheir breakfast was incredibly delicious every single item was fresh, full of flav...",
+          "author": "Salmeh Moravvej",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "\"Amazing breakfast experience!\nThe 'unlimited' concept is fantastic—you pay a set price (around 1000 - 1200 TL)and they keep bringing fresh bazlama, g...",
+          "author": "Nisreen Balubaid",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Yapı Kredi bomontiada",
+      "cat": "Restaurant",
+      "lat": 41.0581179,
+      "lng": 28.980848400000003,
+      "buzz": 72,
+      "area": "Birahane Sk. No:1",
+      "price": "₺",
+      "rating": "4.5",
+      "reviews": "6.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Landmark beer factory turned culture hub with art exhibits & outdoor concerts, p",
+      "summary": "Landmark beer factory turned culture hub with art exhibits & outdoor concerts, plus bars & dining.",
+      "websiteUri": "https://yapikredibomontiada.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=8315699075267357773&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 230 21 62",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A creative and vibrant cultural hub in the heart of Istanbul.\nYapı Kredi bomontiada is one of those places where art, music, and social life meet perf...",
+          "author": "Mehmet Seyit",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A good Istanbul night life and great dining experience. Located in the heart of Şişli / Bomonti area, the square offers many restaurants, brasseries a...",
+          "author": "Zoom Music & Management",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Entertainment spot. Drinks restaurants and chill. Security checks on entrance. Lots of outdoor as well as indoor options.",
+          "author": "Philip LUTTON",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "TRY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Şehzade Cağ Kebap",
+      "cat": "Restaurant",
+      "lat": 41.013978099999996,
+      "lng": 28.9752568,
+      "buzz": 72,
+      "area": "Hocapaşa Camii Sok. No:6 D:4",
+      "price": "₺",
+      "priceRange": "₺400~₺1,400",
+      "rating": "4.2",
+      "reviews": "10.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 10.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=4193175250874352887&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 520 33 61",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:30 PM",
+        "Tuesday: 10:00 AM – 10:30 PM",
+        "Wednesday: 10:00 AM – 10:30 PM",
+        "Thursday: 10:00 AM – 10:30 PM",
+        "Friday: 10:00 AM – 10:30 PM",
+        "Saturday: 10:00 AM – 10:30 PM",
+        "Sunday: 11:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "As someone who regularly goes out to eat at restaurants for food, it takes something special to truly stand out—and Şehzade Cağ Kebap did exactly that...",
+          "author": "Razaul Hoque",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "If it were possible to give this establishment 20/10....I would do it without hesitation.   Everything is just perfect.  The meat...was WOW.  The whol...",
+          "author": "Danita Steyn",
+          "time": "a month ago"
+        },
+        {
+          "rating": 1,
+          "text": "The döner was extremely expensive and very small. The meat was cut far too thick and was very greasy.\n\nThe appetizers were extremely bad as well. We r...",
+          "author": "Cybertroone",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Shabby Cafe",
+      "cat": "Cafe",
+      "lat": 41.044027,
+      "lng": 29.0018815,
+      "buzz": 71,
+      "area": "Köşeli Sk. No:13",
+      "price": "₺",
+      "priceRange": "₺1~₺200",
+      "rating": "4.6",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.shabbybesiktas.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=6444114715559886219&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 533 148 83 20",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 AM",
+        "Tuesday: 9:00 AM – 2:00 AM",
+        "Wednesday: 9:00 AM – 2:00 AM",
+        "Thursday: 9:00 AM – 2:00 AM",
+        "Friday: 9:00 AM – 2:00 AM",
+        "Saturday: 9:00 AM – 2:00 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Really delicious waffles. The portion was really big and impressive for its price. It's so sweet and yet the taste is balanced enough. The interior is...",
+          "author": "Андрій Череватий",
+          "time": "11 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "We went there for breakfast and were seated in an enclosed outdoor area. The heaters were on since it was freezing cold. However, two girls sat next t...",
+          "author": "Shaf Bdn",
+          "time": "a year ago"
+        },
+        {
+          "rating": 4,
+          "text": "We came on Monday so the place wasn't much crowded. Waffles are so good and so big that you will probably need 2 person per waffle.",
+          "author": "҉",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "İBB Cihangir Sosyal Tesisi",
+      "cat": "Cafe",
+      "lat": 41.028514099999995,
+      "lng": 28.982420699999995,
+      "buzz": 69,
+      "area": "Kamacı Ustası Sk. No: 1",
+      "price": "₺",
+      "priceRange": "₺200~₺400",
+      "rating": "4.3",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 7.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tesislerimiz.ibb.istanbul/cihangir-sosyal-tesisi",
+      "googleMapsUri": "https://maps.google.com/?cid=14993604957663689012&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 8:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A very luxurious restaurant with a dreamy view of the river and the city of Istanbul. Reservations are only required in person and the waiting time is...",
+          "author": "Amin Nakhaei",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing view and a really nice atmosphere. The service was good and the food was tasty as well. The only downside is that they don’t have WiFi, which ...",
+          "author": "Amir",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The staff members are kind and smiley, they take care of cats nearby and treating them well. I loved how kind hearted they are. They also helped me in...",
+          "author": "Vefa Salehova",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Çiğköfteci Ali Usta",
+      "cat": "Restaurant",
+      "lat": 41.0145233,
+      "lng": 28.9749819,
+      "buzz": 69,
+      "area": "Muhzirbaşı Sk. No:6",
+      "price": "₺",
+      "priceRange": "₺1~₺200",
+      "rating": "3.9",
+      "reviews": "11.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 11.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=14295770099789573937&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 9:00 PM",
+        "Tuesday: 8:00 AM – 9:00 PM",
+        "Wednesday: 8:00 AM – 9:00 PM",
+        "Thursday: 8:00 AM – 9:00 PM",
+        "Friday: 8:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Small mom & pop shop conveniently located in an alleyway near many popular locations.  Owner is super friendly and the food is incredible.  Excellent ...",
+          "author": "Richard D",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "One of the worst çiğköfte experiences I’ve ever had. The taste of the çiğköfte was terrible — no real flavor and the seasoning was completely off. But...",
+          "author": "Müslüm Han ÖZTÜRK",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "This was one of the best sandwiches I’ve ever had! Bonus to it being vegetarian. You can choose spicy or not spicy, and sit down to enjoy your sandwic...",
+          "author": "Kaela Chelmowski",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "TRY"
+    },
+    {
+      "name": "Reyhun Iranian Restaurant",
+      "cat": "Restaurant",
+      "lat": 41.0325401,
+      "lng": 28.9777578,
+      "buzz": 68,
+      "area": "Yeni Çarşı Cd. No:26",
+      "price": "₺",
+      "rating": "4.4",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Compact restaurant offering traditional Iranian dishes in a streamlined dining a",
+      "summary": "Compact restaurant offering traditional Iranian dishes in a streamlined dining area.",
+      "websiteUri": "http://www.reyhun.net/",
+      "googleMapsUri": "https://maps.google.com/?cid=18223655523968117134&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 245 15 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:00 PM",
+        "Tuesday: 12:00 – 11:00 PM",
+        "Wednesday: 12:00 – 11:00 PM",
+        "Thursday: 12:00 – 11:00 PM",
+        "Friday: 12:00 – 11:00 PM",
+        "Saturday: 12:00 – 11:00 PM",
+        "Sunday: 12:00 – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 2,
+          "text": "We tried the lamb neck and found it quite disappointing — it tasted like it was seasoned with only salt and pepper and lacked real flavor.\n\nThe joojeh...",
+          "author": "Fk Latif",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "⸻\n\nA wonderful Persian restaurant located on Ittehad Street, just a few meters from the main area. The décor is elegant and welcoming, creating a warm...",
+          "author": "Mohammed Almaani",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Reihana Restaurant in Istanbul is a good choice if you’re looking for Iranian food.\nThe food is generally good, and the chicken is tasty. We ordered c...",
+          "author": "yazi",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sarayburnu Aile Çay bahçesi",
+      "cat": "Cafe",
+      "lat": 41.017497899999995,
+      "lng": 28.985725000000002,
+      "buzz": 67,
+      "area": "Kennedy Cad. No:8",
+      "price": "₺",
+      "rating": "3.6",
+      "reviews": "10.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.6 · 10.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://sarayburnuailecaybahcesi.com/menu/menu-1",
+      "googleMapsUri": "https://maps.google.com/?cid=7845176221749185985&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 522 13 97",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:00 AM",
+        "Tuesday: 8:00 AM – 3:00 AM",
+        "Wednesday: 8:00 AM – 3:00 AM",
+        "Thursday: 8:00 AM – 3:00 AM",
+        "Friday: 8:00 AM – 3:00 AM",
+        "Saturday: 8:00 AM – 3:00 AM",
+        "Sunday: 8:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Gorgeous view and relaxing! We had a great lunch of local specials. Our server listened to what we wanted and suggested some local favorites. They wer...",
+          "author": "Joselyn Pfeil",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Have been here many times but this time has been special.\nBoth the outdoor seating area and the inside are atmospheric and very beautiful.\nGreat servi...",
+          "author": "Yasser Alrawi",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "I've only been here once, the view from this cafe is simply incredible, that's why it has customers. The service is supposedly normal and the waiter w...",
+          "author": "Yana _Tsykoza",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Fatih Belediyesi Çatladıkapı Sosyal Tesisleri",
+      "cat": "Restaurant",
+      "lat": 41.001799000000005,
+      "lng": 28.973293599999998,
+      "buzz": 66,
+      "area": "Kennedy Cad. No:8",
+      "price": "₺",
+      "priceRange": "₺400~₺600",
+      "rating": "4.1",
+      "reviews": "7.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 7.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=6408798820526507707&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 517 34 82",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:30 AM – 11:00 PM",
+        "Tuesday: 8:30 AM – 11:00 PM",
+        "Wednesday: 8:30 AM – 11:00 PM",
+        "Thursday: 8:30 AM – 11:00 PM",
+        "Friday: 8:30 AM – 11:00 PM",
+        "Saturday: 8:30 AM – 11:00 PM",
+        "Sunday: 8:30 AM – 11:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I was recently in Istanbul for 6 days and stayed in Sultanahmet Fatih area, which is city centre and on European side. I had breakfast daily at this p...",
+          "author": "Abdul Basit",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice sea view with shelter, quiet and cozy.\nOrdered Firin Sutalac and it is a really nice dessert. Food is at reasonable price and good portion.\nStaff...",
+          "author": "Anny Lau",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Very nice place to eat, the portions are sufficient for one person, it is clean and tidy, service staff are friendly and most of them understand Engli...",
+          "author": "Kate Magalashvili",
+          "time": "8 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Viyana Kahvesi Galata",
+      "cat": "Cafe",
+      "lat": 41.0261563,
+      "lng": 28.973419999999997,
+      "buzz": 66,
+      "area": "Büyük Hendek Cd. No:19/A",
+      "price": "₺",
+      "rating": "4",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 7.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://viyanakahvesi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15518627011073722203&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 530 506 23 31",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Loved the San Sebastian Cheese cake with Belgian chocolate syrup. They gave me complimentary Turkish Tea too. Sitting area is outdoors, cozy with deli...",
+          "author": "Abdul Basit",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "This coffee shop has a great location, so it can get a bit crowded at times, but the atmosphere is still lively and pleasant.\n\nThe San Sebastián chees...",
+          "author": "V",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We tried the San Sebastian cake — it was amazing and very fresh.\nThe flavored tea was really good as well.\nLitte bit expensive tea110, San Sebastian c...",
+          "author": "SKY *",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 3
+    },
+    {
+      "name": "Sokak Lezzeti Tarihi Balık Dürümcü Mehmet Usta",
+      "cat": "Restaurant",
+      "lat": 41.024994199999995,
+      "lng": 28.9781423,
+      "buzz": 63,
+      "area": "Necatibey Cd. 71B",
+      "price": "₺",
+      "priceRange": "₺200~₺400",
+      "rating": "4.4",
+      "reviews": "3.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17536795165016936557&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 505 154 55 77",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:30 AM",
+        "Tuesday: 9:00 AM – 12:30 AM",
+        "Wednesday: 9:00 AM – 12:30 AM",
+        "Thursday: 9:00 AM – 12:30 AM",
+        "Friday: 9:00 AM – 12:30 AM",
+        "Saturday: 9:00 AM – 12:30 AM",
+        "Sunday: 9:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of our favorite food stops in Istanbul! The balık dürüm was so good we each ordered a second one. Fresh fish, perfectly grilled, soft bread, and t...",
+          "author": "Devina Limanto",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "THIS IS AMAZING! Fresh fish (mackerel) wrap (price 280TL), with good price! It was one of the best things I ate in Istanbul. Simple but surely remarka...",
+          "author": "J J",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Sokak Lezzeti Tarihi Balık Dürümcü Mehmet Usta is a fantastic place for anyone who loves fresh and flavorful fish wraps. The fish is cooked perfectly ...",
+          "author": "Mohamed Korym",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "TRY"
+    },
+    {
+      "name": "Barnathan İstanbul",
+      "cat": "Cafe",
+      "lat": 41.026821999999996,
+      "lng": 28.974289,
+      "buzz": 63,
+      "area": "Tımarcı Sk. No:1",
+      "price": "₺",
+      "rating": "4.3",
+      "reviews": "5.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "International staples served in relaxed, historic quarters with views of the Gal",
+      "summary": "International staples served in relaxed, historic quarters with views of the Galata Tower.",
+      "websiteUri": "http://www.meroddi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12889366376858803738&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 850 360 0627",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:30 AM",
+        "Tuesday: 8:00 AM – 12:30 AM",
+        "Wednesday: 8:00 AM – 12:30 AM",
+        "Thursday: 8:00 AM – 12:30 AM",
+        "Friday: 8:00 AM – 1:00 AM",
+        "Saturday: 8:00 AM – 1:00 AM",
+        "Sunday: 8:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Reviews for this place seem mixed, and after visiting I understand why. At the entrance we had a stroller with a baby sleeping and asked to go to the ...",
+          "author": "Nah",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Enjoyed a wonderful night dinner at Barnathan Apartments Rooftop with a stunning Galata view and a breathtaking 180-degree panorama of Istanbul. The r...",
+          "author": "TravelingSecular",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "I can't believe how many people smoke in Istanbul! Rather than paying to climb the Galata Tower we had lunch on the Rooftop of the Barnathan hotel whi...",
+          "author": "Mark Bennett",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Mahir Lokantası",
+      "cat": "Restaurant",
+      "lat": 41.0529279,
+      "lng": 28.9871923,
+      "buzz": 62,
+      "area": "Tavukçu Fethi Sok. 28/B",
+      "price": "₺",
+      "priceRange": "₺400~₺1,600",
+      "rating": "4.4",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.yeninesilmenu.net/mahirlokantasi/?fbclid=PAZXh0bgNhZW0CMTEAAaYpXK4_A-XwVzSEIse0fgm9ihgTVqWUAwDdst5wa3n7allvfDqKkzGFPfo_aem_wMrlFgqii9XycXSeoL-wNQ",
+      "googleMapsUri": "https://maps.google.com/?cid=15609325489437873707&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 234 93 94",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 10:00 PM",
+        "Tuesday: 12:00 – 10:00 PM",
+        "Wednesday: 12:00 – 10:00 PM",
+        "Thursday: 12:00 – 10:00 PM",
+        "Friday: 12:00 – 10:00 PM",
+        "Saturday: 12:00 – 10:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I visited Istanbul from Mexico, and one of the places on my list was Mahir, a true classic of Turkish cuisine that I definitely recommend.\nPrices are ...",
+          "author": "Bethzalie Marin",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I was intrigued by the endless queues. Every branch always seems busy, with eager customers waiting patiently in the cold, rain, or sunshine. Curious,...",
+          "author": "N Jale Erentok",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Now if you want ridiculously delicious Turkish cuisine, this is the place. It felt like someone grandma whos had a passion for cooking for over 50 yea...",
+          "author": "San",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nevmekan Sahil",
+      "cat": "Cafe",
+      "lat": 41.0253385,
+      "lng": 29.0103653,
+      "buzz": 59,
+      "area": "Şemsi Paşa Cd. No:2",
+      "price": "₺",
+      "priceRange": "₺200~₺400",
+      "rating": "4.1",
+      "reviews": "5.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 5.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://tesislerimiz.uskudar.bel.tr/tr/main/pages/nevmekan-sahil/157",
+      "googleMapsUri": "https://maps.google.com/?cid=12519552249060440156&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 216 531 30 00",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A must visit in Istanbul!!\nThe place is amazing, the interior is fascinating and it’s just a nice experience to have breakfast/lunch in a library surr...",
+          "author": "Rafik",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited the library and really enjoyed the calm atmosphere. They have a wide selection of books covering literature, history, and many other topics....",
+          "author": "HALA ALMOKAIED",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This is one of the most beautiful libraries I have seen, the design of the whole place, the atmosphere, the idea of eating while being surrounded by b...",
+          "author": "Majdou Line",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Leticia Üsküdar",
+      "cat": "Cafe",
+      "lat": 41.0242457,
+      "lng": 29.014678099999998,
+      "buzz": 58,
+      "area": "34672",
+      "price": "₺",
+      "priceRange": "₺400~₺600",
+      "rating": "4.3",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://leticiapatisserie.com.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=15953211852998627523&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 532 730 01 51",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Everything there looked amazing, I chose the lime cake and it tasted even better than it looks. Very fresh, sour and amazing! Loved it, if I had the c...",
+          "author": "Tala Qouzah",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "It was extremely a beautiful experience to try these desserts, you can tell each one of them is made out of high quality ingridients and with it good ...",
+          "author": "Maria Mashauri",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Turgay Batuhan was so accommodating and helpful for our group of 11! We love it here, everything is delicious!!",
+          "author": "A B C",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "McDonald's",
+      "cat": "Restaurant",
+      "lat": 41.0080574,
+      "lng": 28.9740568,
+      "buzz": 56,
+      "area": "Divan Yolu Cd. No:15",
+      "price": "₺",
+      "priceRange": "₺1~₺1,200",
+      "rating": "3.5",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 6.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://www.mcdonalds.com.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=9915688347713461627&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 4446262",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 12:00 AM",
+        "Tuesday: 8:00 AM – 12:00 AM",
+        "Wednesday: 8:00 AM – 12:00 AM",
+        "Thursday: 8:00 AM – 12:00 AM",
+        "Friday: 8:00 AM – 12:00 AM",
+        "Saturday: 8:00 AM – 12:00 AM",
+        "Sunday: 8:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "One of the most (perhaps even the most) central McDonald's in Istanbul. I am not even sure if there is another one so close to Hagia Sophia and the Bl...",
+          "author": "Alexander Vladimirov",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "I visited this McDonald’s twice during my trip to Istanbul. I really appreciated that I could communicate easily in English. However, there were no se...",
+          "author": "Jiwon Kokomong Kim",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great prices for coffee, however the simit was not toasted enough, was still cold the cheese did not melt. Would be a great idea to add an egg option....",
+          "author": "Victor Corbin",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Cup Of Joy Nişantaşı",
+      "cat": "Cafe",
+      "lat": 41.0525175,
+      "lng": 28.9911226,
+      "buzz": 51,
+      "area": "Şair Nigar Sk. no 11",
+      "price": "₺",
+      "rating": "4",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://cupofjoy.com.tr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12647953955730240561&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 231 48 31",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 10:00 PM",
+        "Tuesday: 9:00 AM – 10:00 PM",
+        "Wednesday: 9:00 AM – 10:00 PM",
+        "Thursday: 9:00 AM – 10:00 PM",
+        "Friday: 9:00 AM – 10:00 PM",
+        "Saturday: 9:00 AM – 10:00 PM",
+        "Sunday: 9:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I visited Cup of Joy in Istanbul for breakfast and had a pleasant, relaxed experience that worked well for an easy morning start.\n\nWe ordered a small ...",
+          "author": "Ahmed Al Ashram",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "A very laptop friendly place and coffee was great! (I had a cup of americano). The ambiance and interior design were also nice. The service and staff ...",
+          "author": "Berna Bakir",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice filter coffee and fruit foster cheesecake.\nThey have nice outdoor sitting and the service was good.\nPrice is above average.",
+          "author": "Majed Alashari",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Oses Gourmet",
+      "cat": "Restaurant",
+      "lat": 41.0246889,
+      "lng": 28.9777743,
+      "buzz": 51,
+      "area": "Necatibey Cd. No:61",
+      "price": "₺",
+      "priceRange": "₺400~₺1,600",
+      "rating": "3.9",
+      "reviews": "3.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 3.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.osesgurme.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15465029578336221795&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 850 441 1119",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 – 11:30 PM",
+        "Tuesday: 1:00 – 11:30 PM",
+        "Wednesday: 1:00 – 11:30 PM",
+        "Thursday: 1:00 – 11:30 PM",
+        "Friday: 1:00 – 11:30 PM",
+        "Saturday: 1:00 – 11:30 PM",
+        "Sunday: 1:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "I think it’s a successful application of a concept trial. They’ve managed to take a standard product, elevate it to a niche category, and execute the ...",
+          "author": "Burak Kayabaşı",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "​If you are looking for a refined take on a Turkish classic, Oses Gourmet is a must-visit. While çiğ köfte is often seen as a quick street food, this ...",
+          "author": "Neha",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "The food is delicious and clean, and this was my first time trying Çiğ Köfte ,,, it was an excellent experience. The taste is unique and the service i...",
+          "author": "Raed Al-Ashgar",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "TRY",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tersane İstanbul",
+      "cat": "Restaurant",
+      "lat": 41.033580799999996,
+      "lng": 28.9618911,
+      "buzz": 49,
+      "area": "Taşkızak Tersanesi Cd. No: 5",
+      "price": "₺",
+      "rating": "4",
+      "reviews": "1.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 1.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tersaneistanbul.com.tr/tr",
+      "googleMapsUri": "https://maps.google.com/?cid=11238237175080697908&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+90 212 377 58 00",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 10:00 PM",
+        "Saturday: 10:00 AM – 10:00 PM",
+        "Sunday: 10:00 AM – 10:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Love the view and the vibes!\n\nPlace offers several med-high class restaurants and Rixos hotel and a museum in the same garden.\n\nWe came for the “This ...",
+          "author": "G",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Mesmerising scenery of Istanbul. Club Mondaine was an absolutely amazing experience from the beginning to the end of night. We were there for a privat...",
+          "author": "MCCann",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "luxurious hotel and shopping center, very family and kid-friendly. the parking lot is very crowded and small, restaurants are overpriced.",
+          "author": "Esraa Sh",
+          "time": "a month ago"
+        }
+      ],
+      "currency": "TRY",
+      "priceLevel": 2
+    }
+  ]
+}

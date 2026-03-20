@@ -1,0 +1,1239 @@
+{
+  "id": "athens",
+  "name": "Athens",
+  "nameKo": "아테네",
+  "lat": 37.9838,
+  "lng": 23.7275,
+  "zoom": 13,
+  "updatedAt": "2026-03-20T06:21:56.471Z",
+  "brief": [
+    "<strong>Karamanlidika</strong> is the hottest in Athens with Buzz 90. <strong>Little Kook</strong> (Buzz 82) and <strong>Divani Caravel Hotel</strong> (Buzz 81) follow closely.",
+    "Hot zones in Athens: Evripidou 52, Karaiskaki 17, Leof. Vasileos Alexandrou 2. <strong>3</strong> places with Buzz 80+.",
+    "Top category in Athens: <strong>Restaurant</strong> (6 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Karamanlidika",
+      "cat": "Restaurant",
+      "lat": 37.9802444,
+      "lng": 23.7256423,
+      "buzz": 90,
+      "area": "Evripidou 52",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.7",
+      "reviews": "13.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 13.2K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.2K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://karamanlidika.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=5999494582262053925&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0325 4184",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 11:00 PM",
+        "Tuesday: 9:00 AM – 11:00 PM",
+        "Wednesday: 9:00 AM – 11:00 PM",
+        "Thursday: 9:00 AM – 11:00 PM",
+        "Friday: 9:00 AM – 11:00 PM",
+        "Saturday: 9:00 AM – 11:00 PM",
+        "Sunday: Closed"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "An absolutely fantastic meal! The food quality here is exceptional, focusing on flavorful and high-quality ingredients.\n\nWe particularly loved the tra...",
+          "author": "M G",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful experience dining at Karamanlidika! The flavours were fantastic, and the staff recommended excellent wine pairings with our food. T...",
+          "author": "Abhirupa Biswas",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited twice - once for lunch, another time for dinner - and enjoyed both experiences. The food was well seasoned and had great flavours, and the s...",
+          "author": "Katherine Gall",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Little Kook",
+      "cat": "Cafe",
+      "lat": 37.97772,
+      "lng": 23.7242868,
+      "buzz": 82,
+      "area": "Karaiskaki 17",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "29.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 29.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 29.8K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.3",
+          "time": "1d"
+        }
+      ],
+      "menu": "Popular, fairytale-inspired cafe offering sweet & savory crêpes & other treats a",
+      "summary": "Popular, fairytale-inspired cafe offering sweet & savory crêpes & other treats amid whimsical decor.",
+      "websiteUri": "https://littlekook.gr/?utm_source=Google%20my%20Bussines&utm_medium=GMBLittleKook",
+      "googleMapsUri": "https://maps.google.com/?cid=4001708149000788409&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 4144",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 12:30 AM",
+        "Saturday: 9:00 AM – 12:30 AM",
+        "Sunday: 9:00 AM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "This is a compound of fairy tale shops. It is decorated with items that are carefully chosen to create a dream that is filled with magic beans, candie...",
+          "author": "Yuan Feng",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We can early afternoon, were sitted immediately by a very polite (and costumed) Waiting staff. The drinks were great (espressomartini and a wonderfull...",
+          "author": "Mat Born",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "The little kook is a big fiasco. Decoration is fun and interesting, worth seeing. But this is where everything ends. The rest is a culinary circus. Sw...",
+          "author": "Alexandar Mitsev",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Divani Caravel Hotel",
+      "cat": "Restaurant",
+      "lat": 37.9730737,
+      "lng": 23.7513981,
+      "buzz": 81,
+      "area": "Leof. Vasileos Alexandrou 2",
+      "price": "€",
+      "rating": "4.5",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 9.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 9.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Lavish property with high-end rooms & suites, plus multiple dining options, a sp",
+      "summary": "Lavish property with high-end rooms & suites, plus multiple dining options, a spa & a rooftop pool.",
+      "websiteUri": "https://divanicaravelhotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "googleMapsUri": "https://maps.google.com/?cid=15909753589030861517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0720 7000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This is our second time at the Divani Palace and it’s one of the favourite hotels we have stayed at anywhere. Very friendly staff, lovely atmosphere, ...",
+          "author": "Lolita Tsanaclis",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Wonderful hotel. Quiet and comfortable!  Very upscale and they really take care of their guests. Don’t miss the breakfast buffet!\n\nStefania was a wond...",
+          "author": "Rasha Al-Zoubi",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We spent a wonderful week at Divani Caravel in October to celebrate my wife’s birthday, and the experience was fantastic. Before our arrival, Xenia fr...",
+          "author": "Terry Huang",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Clumsies",
+      "cat": "Bar",
+      "lat": 37.9789356,
+      "lng": 23.7297603,
+      "buzz": 79,
+      "area": "Praxitelous 30",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.5",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Cocktails & classic pub fare are served in this quirky, multi-room bar that has ",
+      "summary": "Cocktails & classic pub fare are served in this quirky, multi-room bar that has a warm atmosphere.",
+      "websiteUri": "http://www.theclumsies.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=16490520363588958502&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0323 2682",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The Clumsies was a blast!  We noticed this is a top rated bar on the entire planet and decided to drop in for some drinks.  We were very pleased with ...",
+          "author": "Captain Travel",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visiting The Clumsies in Athens—ranked the #47 bar in the world in 2024—was another unforgettable highlight of my trip. This place has a surreal charm...",
+          "author": "Miguel Reina",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "This pub has a bar and seating area, but it wasn’t very welcoming when I arrived alone. I would have preferred to sit in the bar area. When I asked fo...",
+          "author": "Ziad Dakroub",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ama Lachei",
+      "cat": "Restaurant",
+      "lat": 37.9879594,
+      "lng": 23.736964699999998,
+      "buzz": 79,
+      "area": "Kallidromiou 69",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.6",
+      "reviews": "7.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 7.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Modern Greek dishes & meze platters turned out in spacious environs with seating",
+      "summary": "Modern Greek dishes & meze platters turned out in spacious environs with seating in a breezy garden.",
+      "websiteUri": "https://www.facebook.com/amalaxeiresto",
+      "googleMapsUri": "https://maps.google.com/?cid=14793132763730180315&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0384 5978",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 12:00 AM",
+        "Saturday: 12:00 PM – 12:00 AM",
+        "Sunday: 12:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Ama Lachei is a wonderful spot in Athens with a lovely atmosphere. The green garden creates such a cozy setting and is just perfect for soaking up som...",
+          "author": "Phoebe Dhi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "the service was excellent — we joked around with the waiters, and they even recommended dishes to us. The food arrived very quickly, with large, filli...",
+          "author": "Lalos SAW",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Its a interesting restaurant with tasty food but very busy and noisy. Atmosphere is more for people coming with a big company of 10 or more people so ...",
+          "author": "Dobar Dan",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Ristorante Atlantikos",
+      "cat": "Seafood",
+      "lat": 37.9774124,
+      "lng": 23.722941499999997,
+      "buzz": 78,
+      "area": "Avliton 7",
+      "price": "€",
+      "priceRange": "€15~€20",
+      "rating": "4.5",
+      "reviews": "7.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=15945608946746429379&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 3033 0850",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 1:00 AM",
+        "Tuesday: 1:00 PM – 1:00 AM",
+        "Wednesday: 1:00 PM – 1:00 AM",
+        "Thursday: 1:00 PM – 1:00 AM",
+        "Friday: 1:00 PM – 1:00 AM",
+        "Saturday: 1:00 PM – 1:00 AM",
+        "Sunday: 1:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We came back twice to this wonderful fish taverne. The food is fabulous, super tasty, very fresh, and delicious. We chose the lentil salad with ansjov...",
+          "author": "Roey Fisher",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great location, super authentic! Sea bass in the oven is a must!! Fries were freshly made and super crunchy. Salmon was not as good as we expected, bu...",
+          "author": "The FoodE",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice place to have seafood. Arrived @1330 & grap a table outside . But  around 14:00 there was already a queue in front of the restaurant.\nWe had gril...",
+          "author": "Marla",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "Tavern Klimataria",
+      "cat": "Restaurant",
+      "lat": 37.9806001,
+      "lng": 23.724632300000003,
+      "buzz": 78,
+      "area": "Pl. Theatrou 2",
+      "price": "€",
+      "priceRange": "€10~€30",
+      "rating": "4.4",
+      "reviews": "9.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 9.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Home-style cooking in an intimate old-school rustic restaurant with stone walls ",
+      "summary": "Home-style cooking in an intimate old-school rustic restaurant with stone walls & live Greek music.",
+      "websiteUri": "https://www.klimataria.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=10877394892407678292&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 6629",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 11:00 PM",
+        "Tuesday: 12:00 PM – 12:30 AM",
+        "Wednesday: 12:00 PM – 12:30 AM",
+        "Thursday: 12:00 PM – 12:30 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The best experience!!!!! Please make sure you come here at 9pm when they will have live music. The food was tasty but the atmosphere excellent. I went...",
+          "author": "Lucia",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "We stumbled upon this local spot in Athens and had a wonderful meal accompanied by equally wonderful live music. The whole place felt very authentical...",
+          "author": "Lizzy Maharas",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Tavern Klimataria delivers when it comes to serving very big portions for a very fair price. There are a couple of things on the menu that are missing...",
+          "author": "Raffael Nagel",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Thanasis",
+      "cat": "BBQ",
+      "lat": 37.9762894,
+      "lng": 23.726486299999998,
+      "buzz": 78,
+      "area": "Mitropoleos 69",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.2",
+      "reviews": "17.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 17.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Bustling restaurant serving classic no-nonsense souvlaki grills & pitas at indoo",
+      "summary": "Bustling restaurant serving classic no-nonsense souvlaki grills & pitas at indoor & outdoor tables.",
+      "websiteUri": "http://souvlaki-othanasis.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=17086774354170479504&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0324 4705",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "First place we tried in athens! Super busy but super good first impression into greek food and ambiance. Servers are super nice and helpful. The lamb ...",
+          "author": "Henri Hebrard",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Food was incredible. The lamb meat was so flavorful, juicy and tender. Food also came very fast and the service was very well. They spoke English very...",
+          "author": "Megatron",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Its a good restaurant on a great location. Most of the guests who come here to eat are tourists. But overall great food, big portions ans good price! ...",
+          "author": "Wei",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Picky Brunch & Specialty Coffee",
+      "cat": "Brunch",
+      "lat": 37.978053599999996,
+      "lng": 23.7233354,
+      "buzz": 75,
+      "area": "Ναυάρχου Αποστόλη",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.7",
+      "reviews": "4.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 4.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thepicky.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=13233741695120930764&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1411 6339",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 6:00 PM",
+        "Tuesday: 7:30 AM – 6:00 PM",
+        "Wednesday: 7:30 AM – 6:00 PM",
+        "Thursday: 7:30 AM – 6:00 PM",
+        "Friday: 7:30 AM – 6:00 PM",
+        "Saturday: 7:30 AM – 7:00 PM",
+        "Sunday: 7:30 AM – 7:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "A very lovely spot for breakfast — I recommend it without hesitation.\nThey offer a few vegan options, both savory breakfast dishes and coffees. The fo...",
+          "author": "Lalos SAW",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We came on a Sunday and it was very busy, but the line moved quickly. We only waited about 10 minutes to get a table. The place is quite large, so it ...",
+          "author": "Zeynep Erçağ",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food came out very quickly and the presentation was excellent. Incredibly healthy menu. The flavors were exquisite and the portions were perfect. ...",
+          "author": "Diana T (D)",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Tylixto",
+      "cat": "Bar",
+      "lat": 37.97685800000001,
+      "lng": 23.727597,
+      "buzz": 71,
+      "area": "Aiolou 19",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.6",
+      "reviews": "3.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 3.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.tylixto.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=1795828285580258721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0325 4638",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 12:00 PM – 1:00 AM",
+        "Sunday: 12:00 PM – 12:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Went because of all the amazing reviews. I’d say it’s a good gyro, but wasn’t outstanding. The pita is very good. Glad we went overall, but I think al...",
+          "author": "Heather McCray",
+          "time": "a week ago"
+        },
+        {
+          "rating": 4,
+          "text": "Overall this place is pretty good - pork and chicken gyros are good quality and tasty, but won’t blow your socks off. They are pretty quick so you won...",
+          "author": "David",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Visited this shop because of the hype. When we arrived, there was already a long queue, and seating is quite limited both inside and outside. Luckily,...",
+          "author": "Virgiele Michelle Correos",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Tylixto | Monastiraki",
+      "currency": "EUR"
+    },
+    {
+      "name": "McDonald's Σύνταγμα",
+      "cat": "Restaurant",
+      "lat": 37.975888499999996,
+      "lng": 23.733746099999998,
+      "buzz": 71,
+      "area": "Ermou 2",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "3.9",
+      "reviews": "12.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.9 · 12.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "summary": "Classic, long-running fast-food chain known for its burgers & fries.",
+      "websiteUri": "https://mcdonalds.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=8553607785273527788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0322 5984",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This place is ALWAYS super busy.\n\nThey have a Biscoff and Oreo McFlurry. They also have the Grimace shake but it’s sold out.\n\nBiscoff McFlurry = THE B...",
+          "author": "Justice Kali Di Quartuccio",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Greece McDonald's are a bit different than orher restaurants and I am saying it offcourse with full positivity and gain. Its sometimes crowded, but it...",
+          "author": "VERY GRATEFUL",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I recommend it for every traveler\nYou can spend the night there because it’s open 24 hour\nFood is very good\nAnd restaurant is very clear",
+          "author": "Zygmunt Hesöyam",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR"
+    },
+    {
+      "name": "Avli",
+      "cat": "Restaurant",
+      "lat": 37.9796622,
+      "lng": 23.7257909,
+      "buzz": 70,
+      "area": "Ag. Dimitriou 12",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.4",
+      "reviews": "5.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Down-to-earth nook offering traditional regional dishes & an unpretentious atmos",
+      "summary": "Down-to-earth nook offering traditional regional dishes & an unpretentious atmosphere.",
+      "googleMapsUri": "https://maps.google.com/?cid=15914080967744920794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0321 7642",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 2:00 AM",
+        "Tuesday: Closed",
+        "Wednesday: 1:00 PM – 2:00 AM",
+        "Thursday: 1:00 PM – 2:00 AM",
+        "Friday: 1:00 PM – 2:00 AM",
+        "Saturday: 1:00 PM – 2:00 AM",
+        "Sunday: 1:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Very popular courtyard restaurant in Athens. We arrived towards the end of the lunch rush and it was still packed. The very nice staff made a table ju...",
+          "author": "Johnny Au",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I'm worried it'll become too popular very soon. Had to wait for about 20 minutes for a table for two during dinner time and just behind us in the line...",
+          "author": "Kachna Divoká",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food is amazing, the staff are friendly and attentive, and the music creates a great atmosphere. Everything feels warm and welcoming. To fully app...",
+          "author": "Goerkem Gueler",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "EUR"
+    },
+    {
+      "name": "ERGON House Athens",
+      "cat": "Cafe",
+      "lat": 37.9752809,
+      "lng": 23.7315222,
+      "buzz": 68,
+      "area": "Mitropoleos Street",
+      "price": "€",
+      "rating": "4.3",
+      "reviews": "6.2K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.2K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Sophisticated hotel above a trendy marketplace & food court, plus free breakfast",
+      "summary": "Sophisticated hotel above a trendy marketplace & food court, plus free breakfast & Wi-Fi.",
+      "websiteUri": "https://houses.ergonfoods.com/ergon-house-athens",
+      "googleMapsUri": "https://maps.google.com/?cid=12287526354356683992&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0010 9090",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:30 AM – 12:00 AM",
+        "Tuesday: 7:30 AM – 12:00 AM",
+        "Wednesday: 7:30 AM – 12:00 AM",
+        "Thursday: 7:30 AM – 12:00 AM",
+        "Friday: 7:30 AM – 12:00 AM",
+        "Saturday: 7:30 AM – 12:00 AM",
+        "Sunday: 7:30 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I passed by this restaurant and immediately decided to have lunch here. I learned that it is a very interesting business compound that joins restauran...",
+          "author": "Yuan Feng",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We chose ERGON House Athens for the Athens leg of our Honeymoon last August. We were referred to ERGON House by a local chef/restaurant owner here in ...",
+          "author": "Leah S",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "An exceptional stay in the heart of Athens - it’s a must if you’re a foodie!\n\nErgon House Athens is a truly special place. The design is thoughtful an...",
+          "author": "Ale Vit",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "EKIBEN KITCHEN Syntagma",
+      "cat": "Japanese",
+      "lat": 37.9737374,
+      "lng": 23.7326816,
+      "buzz": 66,
+      "area": "Skoufou 15",
+      "price": "€",
+      "priceRange": "€10~€40",
+      "rating": "4.5",
+      "reviews": "2.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.7K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.ekibenkitchen.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9213933684932314826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1333 2170",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 1:00 PM – 12:00 AM",
+        "Tuesday: 1:00 PM – 12:00 AM",
+        "Wednesday: 1:00 PM – 12:00 AM",
+        "Thursday: 1:00 PM – 12:00 AM",
+        "Friday: 1:00 PM – 12:00 AM",
+        "Saturday: 1:00 PM – 12:00 AM",
+        "Sunday: 1:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visited with my parents and brother for the weekend and we had a great experience! Cozy spot in the heart of Athens with a lively atmosphere, definite...",
+          "author": "Katerina Ourosevits",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "One of the best restaurants in the center of Athens! It's been a long time since we ate so good, with every plate to be amazing!! I totally reccomend ...",
+          "author": "Dimitra Paranou",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ambience was great. We chose to sit at the kitchen counter, always exciting to see the chefs operate in harmony and synchronization, especially when y...",
+          "author": "Sofia",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "LOT 51",
+      "cat": "Cafe",
+      "lat": 37.9788879,
+      "lng": 23.7560798,
+      "buzz": 65,
+      "area": "Papadiamantopoulou 24Β",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.3",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Hip coffeehouse featuring brunch fare & cocktails in a lively space that has a t",
+      "summary": "Hip coffeehouse featuring brunch fare & cocktails in a lively space that has a terrace.",
+      "websiteUri": "http://www.lot51.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12925350511531815021&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1115 5024",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:00 AM",
+        "Tuesday: 7:00 AM – 2:00 AM",
+        "Wednesday: 7:00 AM – 2:00 AM",
+        "Thursday: 7:00 AM – 2:00 AM",
+        "Friday: 7:00 AM – 3:00 AM",
+        "Saturday: 8:00 AM – 3:00 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The place has a chill and cozy vibe blasting old school rap and offering great service. I had a freddo espresso that was just perfect , a delicious ch...",
+          "author": "Stathis",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "Great brunch spot in Zografou area.\n\nNot many different brunch options on the menu (eggs Benedict, scrambled eggs, fried eggs, avocado toast), but all...",
+          "author": "George",
+          "time": "10 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Busy place, in a very popular location. Was alone, sitting at the high chairs inside, it took a waitress a MOMENT to notice and take the order, when t...",
+          "author": "amaj (piugethi)",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Line Athens",
+      "cat": "Bar",
+      "lat": 37.968616499999996,
+      "lng": 23.7033509,
+      "buzz": 61,
+      "area": "Agathodemonos 37",
+      "price": "€",
+      "rating": "4.4",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.lineathens.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=7282327964770203740&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 1750 7185",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 10:00 AM – 2:00 AM",
+        "Tuesday: 10:00 AM – 2:00 AM",
+        "Wednesday: 10:00 AM – 2:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Line Athens is not just a bar; it is a profound lesson in the \"Method of Anarchy\"—a philosophy that balances meticulous scientific precision with the ...",
+          "author": "Dr .Ovilia Fernandes",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Line Athens is truly one of the most special projects in the city — a place that perfectly captures the creative pulse of modern Athens. Every detail ...",
+          "author": "markos paterakis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Line Athens is an essential stop for anyone serious about cocktails!\n\nThe drinks are truly wonderful and highly inventive, focusing on unique flavors ...",
+          "author": "M G",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Jackaroo",
+      "cat": "American",
+      "lat": 37.9620834,
+      "lng": 23.7252859,
+      "buzz": 60,
+      "area": "Kallirrois 73",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.4",
+      "reviews": "2.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://jackaroo.gr/?utm_source_platform=nearby&utm_creative_format=gbp+link+website&utm_source=google+business+profile&utm_medium=organic&utm_campaign=google+business+profile+4950472763182469130&utm_content=gbp+link+website",
+      "googleMapsUri": "https://maps.google.com/?cid=940890752116049788&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 695 197 1218",
+      "openNow": false,
+      "openingHours": [
+        "Monday: Closed",
+        "Tuesday: 12:30 PM – 1:00 AM",
+        "Wednesday: 12:30 PM – 1:00 AM",
+        "Thursday: 12:30 PM – 1:00 AM",
+        "Friday: 12:30 PM – 1:00 AM",
+        "Saturday: 12:30 PM – 1:00 AM",
+        "Sunday: 12:30 PM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "4.2 stars (yelper)\n• Double cheese burger 4/5\n• Spicy chicken sandwich 4.5/5\n• Chicken strips 4.3/5\n\nEverything was good here. Shout out to the chicke...",
+          "author": "Noah Bryan",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "People are friendly and work really fast. Had a giant chicken burger served in around 3 minutes. The food is really awesome, specially for its price. ...",
+          "author": "Tomás Rodrigues",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Got the double cheeseburger it lacked flavor. Got the double spicy crispy chicken it was very oily i was barely able to eat it. Got the cheese bites t...",
+          "author": "M. Amin Elhelw",
+          "time": "3 weeks ago"
+        }
+      ],
+      "dineIn": false,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Roosters Ilisia",
+      "cat": "Cafe",
+      "lat": 37.9741259,
+      "lng": 23.751091499999998,
+      "buzz": 50,
+      "area": "Ionos Dragoumi 58",
+      "price": "€",
+      "priceRange": "€5~€10",
+      "rating": "4.2",
+      "reviews": "837",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 837 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.theroosters.gr/",
+      "googleMapsUri": "https://maps.google.com/?cid=12534503452583561492&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0722 0900",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 8:00 AM – 9:00 PM",
+        "Sunday: 8:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Great place for breakfast or brunch. Very cozy inside, Stopped here twice when I was in the area\" had the truffle egg Benedict and scrambled eggs lobs...",
+          "author": "Abboud A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The Roosters Ilisia is a great spot with a vibrant and welcoming student atmosphere. It’s the kind of place where you instantly feel comfortable, whet...",
+          "author": "Karolína Blažková",
+          "time": "6 months ago"
+        },
+        {
+          "rating": 3,
+          "text": "Spacious and airy, modern space with plenty of seating outside and inside, including a roof terrace. The food was okay, I was not mind blown, but it w...",
+          "author": "Vera Arva",
+          "time": "11 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Bless Me Father",
+      "cat": "Bar",
+      "lat": 37.9778566,
+      "lng": 23.7311817,
+      "buzz": 49,
+      "area": "Plateia Karytsi 2",
+      "price": "€",
+      "priceRange": "€5~€30",
+      "rating": "4",
+      "reviews": "983",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4 · 983 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "googleMapsUri": "https://maps.google.com/?cid=17627226624530616450&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 21 0324 9781",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 9:00 AM – 2:00 AM",
+        "Tuesday: 9:00 AM – 2:00 AM",
+        "Wednesday: 9:00 AM – 2:00 AM",
+        "Thursday: 9:00 AM – 2:00 AM",
+        "Friday: 9:00 AM – 3:00 AM",
+        "Saturday: 9:00 AM – 3:00 AM",
+        "Sunday: 9:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "The evening parties here are genuinely great, good vibe, good energy. Unfortunately, this review is strictly about the restaurant and the food, and th...",
+          "author": "Denis",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "What a. Ice morning breakfast in this cozy small local place. Great food blessed in front of a church. The theme fits perfectly the serene environment...",
+          "author": "WorldWanderer",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Vibe of the place is amazing!\nBut waiting more than 20 min for just 2 Aperol is quite interesting since it wasnt even rush hour",
+          "author": "Selin",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    },
+    {
+      "name": "Profitis",
+      "cat": "Bar",
+      "lat": 37.9656922,
+      "lng": 23.7460482,
+      "buzz": 46,
+      "area": "Pl. Profitou Ilia 5",
+      "price": "€",
+      "priceRange": "€10~€15",
+      "rating": "4.1",
+      "reviews": "322",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.1 · 322 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://linktr.ee/profitisspritzeria",
+      "googleMapsUri": "https://maps.google.com/?cid=5265606839774346033&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+30 698 450 8530",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 PM – 12:30 AM",
+        "Tuesday: 4:30 PM – 12:30 AM",
+        "Wednesday: 4:30 PM – 12:30 AM",
+        "Thursday: 4:30 PM – 12:30 AM",
+        "Friday: 4:30 PM – 12:30 AM",
+        "Saturday: 4:30 PM – 12:30 AM",
+        "Sunday: 3:00 PM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Nice bar with really good atmosphere. It mostly serves softer drinks/cocktails such as spritz. That’s the only reason why I didn’t give it 5 stars as ...",
+          "author": "Vasilis Vasileiou",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Nice music!\nFriendly staff!\nGood wine list/cheese/charcuterie selection.\nYou good choose bites from the fridge!\nMy fav spritzeria in Athens.\nMake sure...",
+          "author": "Eleftheria Chrys (Ec)",
+          "time": "a year ago"
+        },
+        {
+          "rating": 1,
+          "text": "We were there for a celebration and we had already informed that we are waiting guests. Everything was ok until the time that a waitress came and said...",
+          "author": "Eleni Mavr",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "EUR",
+      "priceLevel": 2
+    }
+  ]
+}

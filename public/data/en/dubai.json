@@ -1,0 +1,1810 @@
+{
+  "id": "dubai",
+  "name": "Dubai",
+  "nameKo": "두바이",
+  "lat": 25.2048,
+  "lng": 55.2708,
+  "zoom": 12,
+  "updatedAt": "2026-03-20T06:21:43.245Z",
+  "brief": [
+    "<strong>Fairmont Dubai</strong> is the hottest in Dubai with Buzz 90. <strong>AlSafadi Restaurant DIFC</strong> (Buzz 88) and <strong>HuQQabaz Jumeirah</strong> (Buzz 84) follow closely.",
+    "Hot zones in Dubai: Sheikh Zayed Rd - Trade Center First - Dubai - United Arab Emirates, 127 Sheikh Zayed Rd - Trade Center Second - DIFC - Dubai - United Arab Emirates, Jumeira St - Jumeirah - Jumeirah 2 - Dubai - United Arab Emirates. <strong>7</strong> places with Buzz 80+.",
+    "Top category in Dubai: <strong>Restaurant</strong> (15 places)."
+  ],
+  "restaurants": [
+    {
+      "name": "Fairmont Dubai",
+      "cat": "Restaurant",
+      "lat": 25.2263862,
+      "lng": 55.284387100000004,
+      "buzz": 90,
+      "area": "Sheikh Zayed Rd - Trade Center First - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.7",
+      "reviews": "13.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 13.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Trending — Top search volume",
+          "time": "6h"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 13.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Upscale lodging offering refined quarters, 8 restaurants & 2 rooftop pools, plus",
+      "summary": "Upscale lodging offering refined quarters, 8 restaurants & 2 rooftop pools, plus a circus theatre.",
+      "websiteUri": "https://www.fairmont.com/dubai/?goto=fiche_hotel&code_hotel=A5F0&merchantid=seo-maps-AE-A5F0&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+      "googleMapsUri": "https://maps.google.com/?cid=7404028897436534746&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 332 5555",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Our stay at Fairmont Dubai was nothing short of exceptional. From the moment we arrived, the warm hospitality and professionalism of the team made us ...",
+          "author": "Phillip Choo [MSCA]",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "My stay at this hotel was absolutely spectacular. The property feels truly luxurious, with elegant facilities and attention to detail everywhere. One ...",
+          "author": "G M96",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Kritika in the breakfast & sushi area- 11/10 kind, professional. This woman deserves a raise, seriously went above & beyond to make us feel comfortabl...",
+          "author": "Caroline Chatham",
+          "time": "3 weeks ago"
+        }
+      ],
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "AlSafadi Restaurant DIFC",
+      "cat": "Brunch",
+      "lat": 25.207494,
+      "lng": 55.273544699999995,
+      "buzz": 88,
+      "area": "127 Sheikh Zayed Rd - Trade Center Second - DIFC - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED150",
+      "rating": "4.6",
+      "reviews": "18.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 18.4K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 18.4K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Lebanese cuisine served in a long-established restaurant, part of a ",
+      "summary": "Traditional Lebanese cuisine served in a long-established restaurant, part of a small chain.",
+      "websiteUri": "https://www.alsafadi.ae/",
+      "googleMapsUri": "https://maps.google.com/?cid=14054583595823482409&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 600 500601",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 1:00 AM",
+        "Tuesday: 9:00 AM – 1:00 AM",
+        "Wednesday: 9:00 AM – 1:00 AM",
+        "Thursday: 9:00 AM – 1:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Al Safadi was an amazing experience. The food was absolutely delicious, we ordered a variety of authentic dishes, and everything tasted incredible. Th...",
+          "author": "Diya Shah",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "A wonderful restaurant with a consistently high level of quality. We visit Al Safadi regularly, and the cuisine never fails to impress. There is a mag...",
+          "author": "Aleksandr P.",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The food was absolutely amazing. All the menus we ordered were sensational. The data pudding with ice cream we ordered for dessert was just out of thi...",
+          "author": "JJ",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "HuQQabaz Jumeirah",
+      "cat": "Steak",
+      "lat": 25.2050834,
+      "lng": 55.243338,
+      "buzz": 84,
+      "area": "Jumeira St - Jumeirah - Jumeirah 2 - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.6",
+      "reviews": "8.6K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 8.6K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.6K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://huqqabaz.com/?utm_source=google_profile&utm_campaign=localo&utm_medium=mainlink",
+      "googleMapsUri": "https://maps.google.com/?cid=12611108763444475454&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 800 47229",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had a great experience at HuQQabaz Jumeirah! The atmosphere is stylish and lively, perfect for relaxing with friends. The shisha quality was excellent...",
+          "author": "Diana Bora",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Huqqabaz Jumeirah is amazing shisha restaurant with authentic turkish food and smooth shisha. We had an amazing iftar with the best and genuine tastes...",
+          "author": "Nazreen E",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Such cozy Iftar time, felt blessed with their fantastic atmosphere and delicious food. Service is impeccable attention to details and help from staff,...",
+          "author": "Dari Happy",
+          "time": "2 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Time Out Market Dubai",
+      "cat": "Bar",
+      "lat": 25.1946394,
+      "lng": 55.2765141,
+      "buzz": 83,
+      "area": "Level 3",
+      "price": "AED",
+      "priceRange": "AED50~AED300",
+      "rating": "4.7",
+      "reviews": "6.7K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 6.7K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 6.7K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "Grand, sprawling food hall with a terrace offering vegan eats, pizza & fine dini",
+      "summary": "Grand, sprawling food hall with a terrace offering vegan eats, pizza & fine dining, plus wine.",
+      "websiteUri": "https://www.timeoutmarket.com/dubai/",
+      "googleMapsUri": "https://maps.google.com/?cid=5523745515605730806&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 54 375 2421",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 12:00 AM",
+        "Tuesday: 12:00 PM – 12:00 AM",
+        "Wednesday: 12:00 PM – 12:00 AM",
+        "Thursday: 12:00 PM – 12:00 AM",
+        "Friday: 12:00 PM – 1:00 AM",
+        "Saturday: 10:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "If you are around Dubai Mall, Time Out Market is definitely one of the best dining options. It deserves high praise for its incredible variety, its vi...",
+          "author": "Eren G.",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Time Out Market is such a vibrant and exciting place to visit! The atmosphere is lively without feeling overwhelming, and there’s an amazing variety o...",
+          "author": "Ahmed Hassan",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Time Out Market Dubai is an excellent spot if you want to easily grab good food and drinks while enjoying great vibes. Everything is well laid out, so...",
+          "author": "A JP DUBAI",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Hadoota Masreya",
+      "cat": "Vegan",
+      "lat": 25.177681099999997,
+      "lng": 55.245892600000005,
+      "buzz": 82,
+      "area": "بناية مطلوب - Sheikh Zayed Rd - Al Safa 1 - Al Safa - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "12.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 12.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 12.0K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Traditional Egyptian choice with a warm atmosphere offering a classic menu, alon",
+      "summary": "Traditional Egyptian choice with a warm atmosphere offering a classic menu, along with a buffet.",
+      "websiteUri": "http://www.hadootamasreya.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=5071520577554930759&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 380 9000",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:00 AM",
+        "Tuesday: 9:00 AM – 12:00 AM",
+        "Wednesday: 9:00 AM – 12:00 AM",
+        "Thursday: 9:00 AM – 12:00 AM",
+        "Friday: 9:00 AM – 1:00 AM",
+        "Saturday: 9:00 AM – 1:00 AM",
+        "Sunday: 9:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Here’s a beautiful and expressive review in English that captures everything you described — the Egyptian food, the flavors, and the authentic atmosph...",
+          "author": "sultan alfalasi",
+          "time": "4 months ago"
+        },
+        {
+          "rating": 4,
+          "text": "First time to try Egyptian food. You need to research before coming here. We ended up ordering a lot of dishes stuffed with rice. But it was all good....",
+          "author": "Louise",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Best place for Egyptian food! We came for dinner and everything was perfect. From the authentic taste of the dishes to the wonderful service and cozy ...",
+          "author": "Mohammed Saqa",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "The Museum of the Future",
+      "cat": "Restaurant",
+      "lat": 25.219203399999998,
+      "lng": 55.2819328,
+      "buzz": 81,
+      "area": "67CP+H4Q - Sheikh Zayed Rd - Trade Center Second - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "53.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 53.1K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 53.1K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://museumofthefuture.ae/ar",
+      "googleMapsUri": "https://maps.google.com/?cid=3169697407644479428&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 800 2071",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 9:00 PM",
+        "Tuesday: 9:00 AM – 9:00 PM",
+        "Wednesday: 9:00 AM – 9:00 PM",
+        "Thursday: 9:00 AM – 9:00 PM",
+        "Friday: 9:00 AM – 9:00 PM",
+        "Saturday: 9:00 AM – 9:00 PM",
+        "Sunday: 9:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Visiting the **Museum of the Future** in Dubai was one of the most inspiring and thought-provoking experiences I’ve had in recent years. From the mome...",
+          "author": "Pushpendra Singh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "T he Museum of the Future is an absolute architectural masterpiece and easily one of the most stunning buildings I’ve ever seen. The Arabic calligraph...",
+          "author": "Weiting Wang",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "Museum of the Future has the most jaw-dropping building ever - it seriously looks like it's from another world, total futuristic dream straight out of...",
+          "author": "Andrei Odajiu",
+          "time": "2 weeks ago"
+        }
+      ],
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Samad Al Iraqi Restaurant",
+      "cat": "Restaurant",
+      "lat": 25.198268799999997,
+      "lng": 55.238407099999996,
+      "buzz": 80,
+      "area": "Jumeirah Beach Park Plaza - شارع شاطئ جميرة - opp. Jumeirah Beach Park Centre - Jumeirah - Jumeira Second - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "8.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 8.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "Consistently popular — 8.9K reviews",
+          "time": "12h"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "Restaurant serving Iraqi specialities in a traditional setting with stone walls ",
+      "summary": "Restaurant serving Iraqi specialities in a traditional setting with stone walls and arched windows.",
+      "websiteUri": "https://samadaliraqirestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=7953946428604456402&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 342 7887",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 PM – 3:00 AM",
+        "Tuesday: 4:30 PM – 3:00 AM",
+        "Wednesday: 4:30 PM – 3:00 AM",
+        "Thursday: 4:30 PM – 3:00 AM",
+        "Friday: 4:30 PM – 3:00 AM",
+        "Saturday: 4:30 PM – 3:00 AM",
+        "Sunday: 4:30 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Wow!! What an amazing experience from the moment we walked through the door. For anyone who wants to experience true culture and hospitality, this res...",
+          "author": "Elisha Ide",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Samad Al Iraqi is widely celebrated as one of the most authentic Iraqi dining experiences in Dubai, offering a soulful journey into Mesopotamian culin...",
+          "author": "aadhavan jiju",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Salad Al Iraqi in Jumeirah is a true gem for anyone who appreciates authentic, flavorful food served with generosity. From the moment the dishes arriv...",
+          "author": "Rich Youth",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Orto cafe",
+      "cat": "Cafe",
+      "lat": 25.195009499999998,
+      "lng": 55.2357981,
+      "buzz": 79,
+      "area": "395 Al Athar Street - Jumeirah - Jumeira Second - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED100",
+      "rating": "4.7",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.7 · 5.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.7",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/ortodubai?igshid=MzRlODBiNWFlZA==",
+      "googleMapsUri": "https://maps.google.com/?cid=1848913535781186345&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 345 5060",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 12:00 AM",
+        "Tuesday: 7:00 AM – 12:00 AM",
+        "Wednesday: 7:00 AM – 12:00 AM",
+        "Thursday: 7:00 AM – 12:00 AM",
+        "Friday: 7:00 AM – 12:00 AM",
+        "Saturday: 7:00 AM – 12:00 AM",
+        "Sunday: 7:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Orto at Jumeira is truly a gem 🌿✨ Fresh, beautifully prepared food, a stunning outdoor ambiance overlooking the Dubai Creek, and an atmosphere that m...",
+          "author": "Hessa A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited Orto Cafe Jumeirah on Sunday around midday and overall had a great experience.\n\nWe ordered the Smurf matcha, an oat milk latte, the turkey b...",
+          "author": "Bilsel Buse Kadıoğlu",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "Amazing location, view and atmosphere. I like the fact that they serve breakfast late I think till 3 pm and their breakfast is good. To be honest not ...",
+          "author": "Maitha Alamoodi",
+          "time": "4 weeks ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "CÉ LA VI",
+      "cat": "Restaurant",
+      "lat": 25.202026,
+      "lng": 55.270675499999996,
+      "buzz": 78,
+      "area": "Tower 2 - Level 54",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "7.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 7.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://dxb.celavi.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9336458325738468611&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 582 6111",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 3:00 AM",
+        "Tuesday: 12:00 PM – 3:00 AM",
+        "Wednesday: 12:00 PM – 3:00 AM",
+        "Thursday: 12:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:30 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This was an amazing experience. The appetizers were delicious and didn’t take much time to get to our table. The mains were also very good and arrived...",
+          "author": "Dani",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "CÉ LA VI Dubai is one of those truly iconic spots in the city, with spectacular views right in front of the Burj Khalifa. If you go before 6:00 pm, th...",
+          "author": "Vanessa Gonçalves",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Out second time at Će La Vi, we enjoyed it as much as the first time. We chose the Grand Business Lunch at 180 AED and it was a great option. The food...",
+          "author": "dan ruget",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AED",
+      "priceLevel": 4
+    },
+    {
+      "name": "3Fils",
+      "cat": "Japanese",
+      "lat": 25.210421,
+      "lng": 55.243188499999995,
+      "buzz": 78,
+      "area": "Jumeirah Fishing Harbour - Shop 02 - 1 Al Urouba St - Jumeira First - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.6",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 6.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish harbourfront restaurant serving international cuisine with a Japanese em",
+      "summary": "Stylish harbourfront restaurant serving international cuisine with a Japanese emphasis.",
+      "websiteUri": "http://www.3fils.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=16419281261922339213&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 56 273 0030",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 11:30 PM",
+        "Tuesday: 12:00 – 11:30 PM",
+        "Wednesday: 12:00 – 11:30 PM",
+        "Thursday: 12:00 – 11:30 PM",
+        "Friday: 12:00 – 11:30 PM",
+        "Saturday: 12:00 – 11:30 PM",
+        "Sunday: 12:00 – 11:30 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a very nice food experience. Everything we ordered was fresh, tasty, and well prepared. The service was friendly, attentive, and fast, which ma...",
+          "author": "P H",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "I had an amazing experience at 3Fils. The food was absolutely incredible: every dish was full of flavour and beautifully presented. You can really tel...",
+          "author": "Aneesa Ahmed",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "Really delicious Asian inspired food in Jumeirah. All dishes are creative and were delicious. Service is super quick! We especially loved the salmon c...",
+          "author": "Béa G",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lune lounge",
+      "cat": "Cafe",
+      "lat": 25.202918600000004,
+      "lng": 55.250562699999996,
+      "buzz": 77,
+      "area": "Al Wasl Rd - Jumeirah - Jumeira Second - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED100",
+      "rating": "4.6",
+      "reviews": "5.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.8K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://instagram.com/lunedubai?igshid=YmMyMTA2M2Y=",
+      "googleMapsUri": "https://maps.google.com/?cid=13076582390616583051&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 223 9544",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 5:00 AM",
+        "Tuesday: 7:00 AM – 5:00 AM",
+        "Wednesday: 7:00 AM – 5:00 AM",
+        "Thursday: 7:00 AM – 5:00 AM",
+        "Friday: 7:00 AM – 5:00 AM",
+        "Saturday: 7:00 AM – 5:00 AM",
+        "Sunday: 7:00 AM – 5:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The food - 8/10\nThe service - 7/10\nThe view? - 1million/10 !!!!\nMy coffee + desert combination was a bit too sweet, the pasta was lovely but a bit col...",
+          "author": "Shezia Hassan",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I visited today for the first to have breakfast and I was more than satisfied. The place has a wonderful location, within ease of access. Their staff ...",
+          "author": "FAISAL A",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had to try this cafe because it offers a stunning view of the Burj Khalifa from their rooftop outdoor dining area. The food and drinks were both de...",
+          "author": "Jayra",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "PUBLIC",
+      "cat": "Restaurant",
+      "lat": 25.194840600000003,
+      "lng": 55.278978599999995,
+      "buzz": 77,
+      "area": "Dubai Mall - Emar - Financial Ctr St - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "6.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 6.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.5",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://thepublicrestaurant.com/social-media-ua",
+      "googleMapsUri": "https://maps.google.com/?cid=9890405535849537896&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 600 555551",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 9:00 AM – 12:30 AM",
+        "Tuesday: 9:00 AM – 12:30 AM",
+        "Wednesday: 9:00 AM – 12:30 AM",
+        "Thursday: 9:00 AM – 12:30 AM",
+        "Friday: 9:00 AM – 1:30 AM",
+        "Saturday: 9:00 AM – 1:30 AM",
+        "Sunday: 9:00 AM – 1:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Public Pizza is a fantastic spot with unbeatable views of the Burj Khalifa. Dining here feels extra special because you get to enjoy delicious food wh...",
+          "author": "Kanika Sharma",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 2,
+          "text": "Ok, I am giving 2 stars for your staff Vishal and the tiramisu.\n\nLocation is great, yes. The hype is just a hype. I ordered crispy lasagna, latte, tir...",
+          "author": "Aaliyah",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️⭐️⭐️⭐️⭐️\nThe service was absolutely impeccable! Our waiter, Kamal , was very professional and attentive.\nThe restaurant is perfectly located right i...",
+          "author": "Shama El Alaouii Esharifii",
+          "time": "4 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Al Beiruti Cafe DIFC",
+      "cat": "Cafe",
+      "lat": 25.207831499999998,
+      "lng": 55.2758324,
+      "buzz": 74,
+      "area": "Innovations hub 1 - Al Sukook street - Zaa'beel Second - DIFC - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.8",
+      "reviews": "3.9K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.8 · 3.9K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.8",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.albeiruticafe.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=13048954410265410027&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 564 4111",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 3:00 AM",
+        "Tuesday: 8:00 AM – 3:00 AM",
+        "Wednesday: 8:00 AM – 3:00 AM",
+        "Thursday: 8:00 AM – 3:00 AM",
+        "Friday: 8:00 AM – 3:00 AM",
+        "Saturday: 8:00 AM – 3:00 AM",
+        "Sunday: 8:00 AM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Vibrant, energetic and overall really nice. Upscale vibe, good pricing - considering the high end area as well. Our shisha needed some adjustments. Fo...",
+          "author": "Mother May I",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Lovely eftar with the family. Very delicious set menu. And great atmosphere for dinner an eftar. We sat outside, and Ali Mohamad ensured the table was...",
+          "author": "Ibrahim Saleh",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Fantastic experience!! Decent prices to considering the location. Fantastic service from Anthony would recommend for you to come here if you are visit...",
+          "author": "Safyana Younas",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "NAC Dubai",
+      "cat": "Restaurant",
+      "lat": 25.177280099999997,
+      "lng": 55.233602,
+      "buzz": 73,
+      "area": "H Residence - Al Wasl Rd - Al Safa 1 - Al Safa - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.6",
+      "reviews": "5.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 5.0K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.6",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://nacdubai.com/menu",
+      "googleMapsUri": "https://maps.google.com/?cid=15926151551682381948&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 379 1774",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 1:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "We had a truly wonderful experience at NAC Dubai recently! The breakfast was delicious, with a great variety, and the cookies and icecream for dessert...",
+          "author": "Khairul Ahmad",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a delicious lunch at the place. We had the Chicken popcorn and halloumi fries for starters and for the mains we had the truffle wagyu burger, Caju...",
+          "author": "Alia Alawi",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "The service was great and the food was excellent. Everything came out perfectly, and the experience overall was wonderful. Ayman was our server and di...",
+          "author": "Nour Shreim",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Karamna Alkhaleej Restaurant & Gahwa",
+      "cat": "Restaurant",
+      "lat": 25.193842000000004,
+      "lng": 55.279503,
+      "buzz": 71,
+      "area": "The Address Downtown Burj Dubai - Sheikh Mohammed bin Rashid Blvd - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "6.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 6.3K reviews",
+          "time": "1d"
+        },
+        {
+          "src": "google",
+          "text": "High rating maintained — 4.4",
+          "time": "1d"
+        }
+      ],
+      "menu": "Polished restaurant serving an extensive menu of Lebanese & local cuisine, plus ",
+      "summary": "Polished restaurant serving an extensive menu of Lebanese & local cuisine, plus shisha.",
+      "websiteUri": "https://karamna.ae/",
+      "googleMapsUri": "https://maps.google.com/?cid=15647107727509899236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had a 10-hour stopover in Dubai and decided to take a quick late-night tour to Burj Khalifa around 1 AM. By chance, I stumbled upon this amazing res...",
+          "author": "Mrgreatguy Special",
+          "time": "5 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I’ve been to this place 8 years after my first time in 2018. And after all this years, the quality of the food and the service was top of the top. Fro...",
+          "author": "Arturo Palladino",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Yasir Arfat provided outstanding service.\nHe was professional, attentive, and made sure everything was perfect throughout our visit.\nHis friendly atti...",
+          "author": "Zee",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 3
+    },
+    {
+      "name": "Al Ijaza Cafeteria Jumeira كافتيريا الاجازة‎",
+      "cat": "Restaurant",
+      "lat": 25.212940999999997,
+      "lng": 55.2485151,
+      "buzz": 67,
+      "area": "Shop Number 1 - 1 Beach Road - near Mercato Shopping Mall - Jumeirah - Jumeirah 1 - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED1~AED50",
+      "rating": "4.3",
+      "reviews": "6.0K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.3 · 6.0K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.alijaza.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=9172920621775767164&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 344 4874",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:30 PM – 4:30 AM",
+        "Tuesday: 4:30 PM – 4:30 AM",
+        "Wednesday: 4:30 PM – 4:30 AM",
+        "Thursday: 4:30 PM – 4:30 AM",
+        "Friday: 4:30 PM – 4:30 AM",
+        "Saturday: 4:30 PM – 4:30 AM",
+        "Sunday: 4:30 PM – 4:30 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "The og hasan matar is must try with the abood , one of my go to place for hasan matar and abood . It’s the one of the best abood place.\nBest place for...",
+          "author": "Akash tv",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "A true Dubai street legend, Ijaza Cafeteria is the kind of place that proves great food doesn’t need luxury interiors — just legendary taste.\n\nTheir s...",
+          "author": "Lakshman sunil",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "Nice street seating. We tried Abood drink ( mix of mango, melon and ice cream ). They add some honey on top\n\nStaff are very friendly. We Didn’t try th...",
+          "author": "Amr Nosseir",
+          "time": "5 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "Al Ijaza Cafeteria (Jumeira) كافتيريا الاجازة‎",
+      "currency": "AED"
+    },
+    {
+      "name": "Amazónico Dubai",
+      "cat": "Restaurant",
+      "lat": 25.215168,
+      "lng": 55.2825292,
+      "buzz": 65,
+      "area": "DIFC Pavilion - زعبيل الثانية - DIFC - دبي - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish outlet serving South American cuisine in a dramatic venue with a lounge ",
+      "summary": "Stylish outlet serving South American cuisine in a dramatic venue with a lounge & a rooftop terrace.",
+      "websiteUri": "http://www.amazonicorestaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=11567474420058453639&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 571 3999",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 3:00 AM",
+        "Tuesday: 12:00 PM – 3:00 AM",
+        "Wednesday: 12:00 PM – 3:00 AM",
+        "Thursday: 12:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 3:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "This space is simply amazing, we booked in the terrace to have fresh air. Service was excellent and food incredible. We shared some. Raw fish starters...",
+          "author": "Priscila Bossi",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Amazing atmosphere with beautiful jungle-inspired decor and a lively vibe.   i like also DJ she play very nice music. food was delicious, especially t...",
+          "author": "Saladino Dubai",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great location with yummy delicious food and drinks! The only annoying thing about this place are the tables with round banks, a bit uncomfortable.\n\nT...",
+          "author": "JK Bolly",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Lazy Cat",
+      "cat": "Restaurant",
+      "lat": 25.1610485,
+      "lng": 55.267799499999995,
+      "buzz": 64,
+      "area": "Al QuozAl - Ghadeer Al Tair - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED100",
+      "rating": "4.5",
+      "reviews": "3.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 3.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://resto.guru/lazy-cat-dxb/waitlist",
+      "googleMapsUri": "https://maps.google.com/?cid=11866099984573348479&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 345 2542",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 9:00 PM",
+        "Tuesday: 7:00 AM – 9:00 PM",
+        "Wednesday: 7:00 AM – 9:00 PM",
+        "Thursday: 7:00 AM – 9:00 PM",
+        "Friday: 7:00 AM – 9:00 PM",
+        "Saturday: 7:00 AM – 9:00 PM",
+        "Sunday: 7:00 AM – 9:00 PM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "The ambience is so relaxing and nice with soft music playing at the background. Their must order is their Japanese and creme brûlée pancake. Their dri...",
+          "author": "Jacelyn",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Love this cafe. It is located in al quoz pond park and have a lovely view of the small lake around the around the greenery . The outdoor space is perf...",
+          "author": "Sagar",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "“Life feels better when you pause and truly enjoy the moment.”\n\n⭐️⭐️⭐️⭐️⭐️ Highly recommended.\n\nA totally unplanned visit, yet such a pleasant surpris...",
+          "author": "LYU JESSICA",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Dubai Bowling Center",
+      "cat": "Restaurant",
+      "lat": 25.1750643,
+      "lng": 55.2558094,
+      "buzz": 63,
+      "area": "Al Quoz 1",
+      "price": "AED",
+      "rating": "4.2",
+      "reviews": "5.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 5.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Amusement hub with bowling alleys, arcade games & a trampoline park, plus dodgem",
+      "summary": "Amusement hub with bowling alleys, arcade games & a trampoline park, plus dodgem rides & a pizzeria.",
+      "websiteUri": "http://www.bowlingdubai.com",
+      "googleMapsUri": "https://maps.google.com/?cid=12851950441219651607&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 339 1010",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 12:00 AM",
+        "Tuesday: 10:00 AM – 12:00 AM",
+        "Wednesday: 10:00 AM – 12:00 AM",
+        "Thursday: 10:00 AM – 1:00 AM",
+        "Friday: 10:00 AM – 1:00 AM",
+        "Saturday: 10:00 AM – 1:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an amazing time at Dubai Bowling Center! The lanes are well-maintained, the atmosphere is lively, and the staff are friendly and helpful. It’s a...",
+          "author": "Mr. Tauro",
+          "time": "2 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "We hosted our corporate event at Dubai Bowling Center, and it was a fantastic experience from start to finish. The venue was well-organized, spacious,...",
+          "author": "Sana Almasri",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "⭐️⭐️⭐️⭐️⭐️\nWe celebrated my son’s birthday at the bowling center, and it was an amazing experience! 🎉 The booking process was so easy, everything was...",
+          "author": "Elyana Alasker",
+          "time": "4 months ago"
+        }
+      ],
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "KNOT BAKEHOUSE Jumeirah",
+      "cat": "Bakery",
+      "lat": 25.1941641,
+      "lng": 55.2350547,
+      "buzz": 63,
+      "area": "403 jumeirah st - Al Athar Street - جميرا - جميرا الثانية - دبي - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED100",
+      "rating": "4.6",
+      "reviews": "2.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.6 · 2.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://knot-bakehouse-uae.deliverectdirect.com/?channel=googlemybusiness",
+      "googleMapsUri": "https://maps.google.com/?cid=2166328781626466324&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 263 1915",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 8:00 AM – 1:45 AM",
+        "Tuesday: 8:00 AM – 1:45 AM",
+        "Wednesday: 8:00 AM – 1:45 AM",
+        "Thursday: 8:00 AM – 2:45 AM",
+        "Friday: 8:00 AM – 2:45 AM",
+        "Saturday: 8:00 AM – 2:45 AM",
+        "Sunday: 8:00 AM – 1:45 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Their matcha topped with salted foam was SO good! Orange juice was fresh too. Their almond croissant wasn’t as good as it looks though. But their cook...",
+          "author": "Layyah",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Obsessed!! This coffee house has so many matcha varieties for match lovers, and great selection of coffee for coffee lovers. The service is top notch,...",
+          "author": "Rania Al Barrak",
+          "time": "a month ago"
+        },
+        {
+          "rating": 3,
+          "text": "I came here to try the matcha after seeing the reviews on TikTok. I asked the barista to recommend one and recommended a super complicated cloud match...",
+          "author": "Sana A",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "nameOriginal": "KNOT BAKEHOUSE (Jumeirah)",
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Zuma Dubai",
+      "cat": "Japanese",
+      "lat": 25.213935,
+      "lng": 55.2833272,
+      "buzz": 63,
+      "area": "Podium Level",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "4.3K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 4.3K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Chic Japanese restaurant with steel and granite decor, serving sushi, grill dish",
+      "summary": "Chic Japanese restaurant with steel and granite decor, serving sushi, grill dishes & sharing plates.",
+      "websiteUri": "https://www.zumarestaurant.com/en/dubai?utm_source=InfoButtonClick&utm_medium=Home&utm_campaign=GoogleBusinessProfile",
+      "googleMapsUri": "https://maps.google.com/?cid=12733616706334140021&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 425 5660",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 PM – 2:00 AM",
+        "Tuesday: 12:00 PM – 2:00 AM",
+        "Wednesday: 12:00 PM – 2:00 AM",
+        "Thursday: 12:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:30 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "During our vacation, we wanted to enjoy Japanese cuisine and sushi, and of course Zuma Dubai was our first choice. Upon arrival, the waiter was very f...",
+          "author": "Nam Truong",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 3,
+          "text": "I have been to many Zuma restaurants, but this one was one of the weaker experiences. Zuma locations usually offer great views and a stylish atmospher...",
+          "author": "P H",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Ambiance is really good.  Good music. Beautiful crowd. Good layout.  Interior aged well. Quiet luxury i would say..  Easy on the senses and will not b...",
+          "author": "Andrew",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 4
+    },
+    {
+      "name": "Bâoli Dubai",
+      "cat": "Restaurant",
+      "lat": 25.226120700000003,
+      "lng": 55.256325399999994,
+      "buzz": 61,
+      "area": "J1 BEACH BAOLI - 2A St - Jumeirah - Jumeirah 1 - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://baoli-restaurant.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=10228853414545278718&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 491 5500",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 1:00 AM",
+        "Tuesday: 10:00 AM – 1:00 AM",
+        "Wednesday: 10:00 AM – 1:00 AM",
+        "Thursday: 10:00 AM – 2:00 AM",
+        "Friday: 10:00 AM – 2:00 AM",
+        "Saturday: 10:00 AM – 2:00 AM",
+        "Sunday: 10:00 AM – 1:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Absolutely loved the vibe at Baoli! The environment is stunning—great views, comfortable loungers, and a very relaxed, chic atmosphere. It’s the perfe...",
+          "author": "Chloe Chen",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Great beach club with convenient parking and an amazing location by the water. The food was really delicious and the atmosphere in the evening was per...",
+          "author": "Екатерина Бажина",
+          "time": "a week ago"
+        },
+        {
+          "rating": 5,
+          "text": "An absolutely outstanding experience at Bâoli Dubai. From the moment you step in, everything is flawless — the ambiance is elegant, vibrant, and perfe...",
+          "author": "J C",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Saddle Cafe - Al Wasl",
+      "cat": "Cafe",
+      "lat": 25.204912600000004,
+      "lng": 55.252691000000006,
+      "buzz": 60,
+      "area": "Al Wasl Rd - Al Wasl - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED100",
+      "rating": "4.5",
+      "reviews": "2.4K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 2.4K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "http://www.saddledubai.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=15610543170385961381&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 56 401 5771",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 7:00 AM – 2:00 AM",
+        "Tuesday: 7:00 AM – 2:00 AM",
+        "Wednesday: 7:00 AM – 2:00 AM",
+        "Thursday: 7:00 AM – 2:00 AM",
+        "Friday: 7:00 AM – 2:00 AM",
+        "Saturday: 7:00 AM – 2:00 AM",
+        "Sunday: 7:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 4,
+          "text": "Saddle Cafe in Al Wasl was surprisingly quiet when I went, almost empty, which made the experience very relaxed. It is one of those places where you c...",
+          "author": "Sascha Burci",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "If you’re looking for a really good breakfast on the go, you should definitely choose Saddle Al Wasl.\n\nMy absolute favorites from their sourdough menu...",
+          "author": "Wedad AlNuaimi",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Definitely get the Iced Salted Caramel Latte!!!! Do not miss out on this. I have different lattes daily from everywhere and this is one of the best ca...",
+          "author": "Negin Haji Sabbagh",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Nammos Dubai",
+      "cat": "Restaurant",
+      "lat": 25.2022373,
+      "lng": 55.2382479,
+      "buzz": 60,
+      "area": "Beach",
+      "price": "AED",
+      "rating": "3.8",
+      "reviews": "5.1K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.8 · 5.1K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Stylish choice focusing on seafood in a clubby setup featuring a shisha lounge &",
+      "summary": "Stylish choice focusing on seafood in a clubby setup featuring a shisha lounge & beach views.",
+      "websiteUri": "https://www.nammos.com/dubai",
+      "googleMapsUri": "https://maps.google.com/?cid=1024273281546018720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 58 121 0000",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 11:00 AM – 2:00 AM",
+        "Tuesday: 11:00 AM – 2:00 AM",
+        "Wednesday: 11:00 AM – 2:00 AM",
+        "Thursday: 11:00 AM – 2:00 AM",
+        "Friday: 11:00 AM – 2:00 AM",
+        "Saturday: 11:00 AM – 2:00 AM",
+        "Sunday: 11:00 AM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "I had an absolutely exceptional experience at Nammos Dubai. From the moment we arrived, everything felt refined, elegant, and effortlessly luxurious. ...",
+          "author": "Veruncik D",
+          "time": "4 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "An absolutely exceptional experience at Nammos Dubai! From the moment you arrive, everything feels world-class — the ambience, the energy, and the stu...",
+          "author": "sagar lama",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "I absolutely loved Nammos new concepts! It feels fresher, more elegant, and modern. The food is incredibly tasty .the Whole Sea Bass is a must-try, an...",
+          "author": "Busra Duran",
+          "time": "a month ago"
+        }
+      ],
+      "dineIn": true,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 4
+    },
+    {
+      "name": "Boxpark by Dubai Retail",
+      "cat": "Restaurant",
+      "lat": 25.202005999999997,
+      "lng": 55.2507894,
+      "buzz": 58,
+      "area": "6722+R72 - 433 Al Wasl Rd - Al Wasl - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "2.8K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.8K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Colorful & contemporary shopping complex offering boutiques, a cinema & eateries",
+      "summary": "Colorful & contemporary shopping complex offering boutiques, a cinema & eateries with outdoor seats.",
+      "websiteUri": "https://www.boxpark.ae/en",
+      "googleMapsUri": "https://maps.google.com/?cid=14975100256841293594&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "openNow": true,
+      "openingHours": [
+        "Monday: 10:00 AM – 10:00 PM",
+        "Tuesday: 10:00 AM – 10:00 PM",
+        "Wednesday: 10:00 AM – 10:00 PM",
+        "Thursday: 10:00 AM – 10:00 PM",
+        "Friday: 10:00 AM – 12:00 AM",
+        "Saturday: 10:00 AM – 12:00 AM",
+        "Sunday: 10:00 AM – 12:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 3,
+          "text": "Boxpark in Dubai is a unique commercial area lined with container-style buildings, making it a nice place to stop by for a walk.\n\nThe area brings toge...",
+          "author": "D-log",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "An absolute hangout place for family and friends.. Highly recommended.",
+          "author": "Althaf Hussain",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "I’ve been visiting Boxpark for 6 years and there is always leakage at the exact same spot whenever it rains. Unbelievable 😡",
+          "author": "Rock Bison",
+          "time": "3 months ago"
+        }
+      ],
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Sexy Fish Dubai",
+      "cat": "Restaurant",
+      "lat": 25.2074161,
+      "lng": 55.275748699999994,
+      "buzz": 57,
+      "area": "Innovation One - Level 11 - زعبيل الثانية - DIFC - دبي - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "1.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 1.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://sexyfishdubai.me/",
+      "googleMapsUri": "https://maps.google.com/?cid=13897631386060370231&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 381 9000",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 12:00 – 3:00 PM, 6:00 PM – 2:00 AM",
+        "Tuesday: 12:00 – 3:00 PM, 6:00 PM – 2:00 AM",
+        "Wednesday: 12:00 – 3:00 PM, 6:00 PM – 2:00 AM",
+        "Thursday: 12:00 – 3:00 PM, 6:00 PM – 2:00 AM",
+        "Friday: 12:00 – 3:00 PM, 6:00 PM – 2:30 AM",
+        "Saturday: 12:30 – 3:00 PM, 6:00 PM – 2:30 AM",
+        "Sunday: 6:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Sexy Fish, a restaurant I’ve been wanting to visit for ages, exceeded my expectations during a business lunch.\n\nFrom the moment we arrived, we were gr...",
+          "author": "Jeni Fer",
+          "time": "3 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Sexy Fish for dinner and tried out their business lunch as well. Both times, the food was consistently great and service was even better. Our ...",
+          "author": "Maria Wynona",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "Visited Sexy Fish for dinner and had an amazing experience. The evening atmosphere was stunning, with beautiful city views and a stylish interior that...",
+          "author": "J",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "The First Collection Business Bay",
+      "cat": "Bar",
+      "lat": 25.1783788,
+      "lng": 55.267977599999995,
+      "buzz": 57,
+      "area": "Al A'amal St - Business Bay - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.4",
+      "reviews": "2.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.4 · 2.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "Choice quarters, some with balconies, in a luxe hotel offering a private beach, ",
+      "summary": "Choice quarters, some with balconies, in a luxe hotel offering a private beach, restaurants & a spa.",
+      "websiteUri": "https://www.thefirstcollection.ae/business-bay/?utm_source=listings&utm_medium=organic&utm_campaign=tfcbusinessbay",
+      "googleMapsUri": "https://maps.google.com/?cid=15424388660659905705&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 873 4444",
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Cherif the reception person was very helpful. Our flight got delayed by 5 hours. We asked for later check out and he understood our situation and help...",
+          "author": "Dāgs Ričards Gromskis",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "I stayed at this hotel for  5 nights and it was truly one of the best travel experiences I’ve had. Everything was absolutely perfect:\n✨ Room: Spacious...",
+          "author": "LILIANA Madalina GRADINARU",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "Absolutely wonderful stay! This hotel truly excels in every aspect. From the exceptional hospitality and spotless facilities to the thoughtful little ...",
+          "author": "J Aldobayan",
+          "time": "2 months ago"
+        }
+      ],
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "THE KANA CAFE BUSINESS BAY",
+      "cat": "Cafe",
+      "lat": 25.189996999999998,
+      "lng": 55.2841765,
+      "buzz": 57,
+      "area": "Empire Heights Tower B - Marasi Dr - Business Bay - Dubai - United Arab Emirates",
+      "price": "AED",
+      "priceRange": "AED50~AED350",
+      "rating": "4.2",
+      "reviews": "3.5K",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.2 · 3.5K reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://taplink.cc/thekanacafe?fbclid=PAAaas5D7jXehgRINImjZN6WVejkx7NcqMOYEoBQ-Nu462R2G8fhhsKITEqlQ",
+      "googleMapsUri": "https://maps.google.com/?cid=12511284290227120536&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 430 8454",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "It was so nice to visit here one evening! Just wanting to come for a tea and to play some backgammon.\n\nVisiting after dinner, there were a few custome...",
+          "author": "Tim Veyret",
+          "time": "a month ago"
+        },
+        {
+          "rating": 5,
+          "text": "We had a wonderful experience at the Iftar buffet. There was a wide variety of food with different choices to satisfy every taste. The quality was exc...",
+          "author": "soufian sabri",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 5,
+          "text": "This is my third visit to Kana Café in Business Bay, and it has become one of my favorite places to enjoy even a simple cup of karak tea. I’ve also vi...",
+          "author": "Thongtinaro",
+          "time": "2 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "Brass Monkey - City Walk",
+      "cat": "Bar",
+      "lat": 25.2077609,
+      "lng": 55.2615221,
+      "buzz": 56,
+      "area": "City Walk - C2 Licensed District - Al Safa St - Al Wasl - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "4.5",
+      "reviews": "873",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 4.5 · 873 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.brassmonkeysocial.com/",
+      "googleMapsUri": "https://maps.google.com/?cid=12895954908288406224&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 4 582 2244",
+      "openNow": false,
+      "openingHours": [
+        "Monday: 4:00 PM – 2:00 AM",
+        "Tuesday: 4:00 PM – 2:00 AM",
+        "Wednesday: 4:00 PM – 2:00 AM",
+        "Thursday: 4:00 PM – 3:00 AM",
+        "Friday: 12:00 PM – 3:00 AM",
+        "Saturday: 12:00 PM – 3:00 AM",
+        "Sunday: 12:00 PM – 2:00 AM"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 5,
+          "text": "Had such a great time at Brass Monkey! The servers are very attentive and made sure we were well taken care of throughout our visit. There wasn’t much...",
+          "author": "Erin De Leon",
+          "time": "2 months ago"
+        },
+        {
+          "rating": 5,
+          "text": "Had a great time at Brass Monkey, and a special shoutout to Shami for the outstanding service. He was extremely polite, attentive, and made sure every...",
+          "author": "Sana Bano",
+          "time": "a month ago"
+        },
+        {
+          "rating": 4,
+          "text": "First time there and the team enjoyed the experience! Bowling was fun and the food was overflowing. At 275dh per head, it's a bit high price tag but i...",
+          "author": "Dyan DG",
+          "time": "3 months ago"
+        }
+      ],
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "currency": "AED",
+      "priceLevel": 2
+    },
+    {
+      "name": "ADNOC Service Station",
+      "cat": "Bakery",
+      "lat": 25.189722699999997,
+      "lng": 55.283639699999995,
+      "buzz": 43,
+      "area": "Business Bay - Dubai - United Arab Emirates",
+      "price": "AED",
+      "rating": "3.5",
+      "reviews": "333",
+      "signals": [
+        {
+          "src": "google",
+          "text": "Rating 3.5 · 333 reviews",
+          "time": "1d"
+        }
+      ],
+      "menu": "",
+      "websiteUri": "https://www.adnocdistribution.ae/",
+      "googleMapsUri": "https://maps.google.com/?cid=7425236503448683431&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+      "phone": "+971 800 300",
+      "openNow": true,
+      "openingHours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours",
+        "Sunday: Open 24 hours"
+      ],
+      "reviewHighlights": [
+        {
+          "rating": 1,
+          "text": "Very unprofessional, rude and a Bad service\nThis guy with Employee ID # 207380 (attendant ID 3192654288)\nI am speaking to him politely, but he is not ...",
+          "author": "Maurice Jake Susa",
+          "time": "3 weeks ago"
+        },
+        {
+          "rating": 4,
+          "text": "We liked that a machine has been installed to put a separate petrol for the bike rider. Now we don't have to wait Earlier we used to look very long an...",
+          "author": "Zine Ali",
+          "time": "7 months ago"
+        },
+        {
+          "rating": 1,
+          "text": "This is very bad service at this petrol station coffee. The staff name is Saffia africa was very bad and rude she supposed not to work for the front l...",
+          "author": "kamal Bahadur",
+          "time": "3 months ago"
+        }
+      ],
+      "nameOriginal": "ADNOC Service Station | Business Bay (535)",
+      "currency": "AED",
+      "priceLevel": 2
+    }
+  ]
+}
