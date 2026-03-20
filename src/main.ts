@@ -4,6 +4,10 @@ import { CITIES, REGIONS, type CityMeta } from './cities'
 import { getBuzzClass, getBuzzColor } from './scoring'
 import { initLang, getLang, setLang, t, type Lang } from './i18n'
 import type { CityData, Restaurant } from './types'
+import { inject } from '@vercel/analytics'
+
+// Initialize Vercel Analytics
+inject()
 
 // === WORLD VIEW ===
 const WORLD_VIEW: CityMeta = {
